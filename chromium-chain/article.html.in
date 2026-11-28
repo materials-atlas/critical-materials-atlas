@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/chromium-chain/chromium-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Chromium · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">28 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Chromium is the element that makes steel stainless. It is mined as chromite ore. Most of the ore is smelted in electric furnaces into ferrochromium, an alloy of iron and chromium, and most ferrochromium goes into stainless steel. This note sets out who holds each of those stages, where six large markets buy their ore and their alloy, what the South African record shows about electricity and smelting, which export restrictions apply, and what is not measured. Chromium metal and chromium chemicals are separate and much smaller chains, and are treated near the end.</p>
+  <p><strong>Finding.</strong> The ore and the alloy are held in different places, and a buyer's exposure depends on which of the two it buys. China buys ore. It took $cn_ore_t million tonnes in $trade_year, $cn_ore_from_sa of it from South Africa, and made $cn_fe_2024 of the ferrochromium produced that year on the industry association's figures. The other five markets examined here buy almost no ore. They buy the alloy, and in $trade_year South Africa was the largest supplier of four of them and Kazakhstan of Japan. South Africa's own smelting about halved in 2025. The share of electricity in the cost of making ferrochromium, which this page used to give as about $el_old without a source, is stated as $el_low to $el_high in a consultation question of the South African energy regulator. $s_baci $s_oecd_raw $s_nersa_2024</p>
+
+  <h2>Who holds each stage</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="South Africa's and China's share of each stage">
+    <table>
+      <caption>South Africa's and China's share of each stage of the chain, with the year and the source. A range for trade gives the share on two bases, with and without the tonnage recorded as shipped to Mozambique, which is explained below, lower figure first. The sources differ in coverage and in their world totals, so the rows are not one series.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">Year</th><th scope="col">Source</th><th scope="col">South Africa</th><th scope="col">China</th></tr></thead>
+      <tbody>
+$stage_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Three things stand out. South Africa's share of mining depends on the source: $sa_mine on USGS figures and $sa_mine_assoc on the industry association's, for the same year. China mines almost no chromium ore, made about half of the ferrochromium in 2023 and 2024 and nearly three-fifths in 2025, and exports almost none of it. And China's share of stainless steel, $cn_stainless_2024 in 2024, is larger than its share of ferrochromium output, which fits with its being the largest importer of the alloy as well. $s_mcs_chromium $s_myb_chromium $s_oecd_raw $s_icda_market $s_worldstainless_2024</p>
+  <p class="note"><strong>Modelled.</strong> Adding China's 2024 output on the association's figure ($cn_fe_2024_t million tonnes) to its recorded imports ($cn_fc_m_t million) and taking off its exports ($cn_fc_x_t thousand tonnes) gives about $cn_avail_t million tonnes of ferrochromium, $cn_avail_share of world output on the same association total. The sum joins two sources and takes no account of stocks.</p>
+
+  <h2>Ore: grades, uses and a by-product stream</h2>
+  <p>Chromite is sold by grade and by use. The industry association writes: “$q_icda_metallurgical” The OECD, citing a 2023 paper, puts numbers on it: “$q_oecd_use”. A small part goes to the chemical industry: “$q_icda_chemical_grade” USGS describes that grade: “$q_usgs_chemical_grade” Chromite is also used as a sand in foundries and in refractories: “$q_icda_foundry”. No source read gives the share of ore that goes to foundry and refractory uses. $s_icda_market $s_oecd_raw $s_icda_chemicals $s_myb_chromium $s_icda_foundry</p>
+  <p>South African ore is mostly of the lower grade class. USGS records $sa_2023_t million tonnes of marketable output there in 2023, $sa_low_grade of it with less than 44% chromic oxide. Part of the South African supply is a by-product. The UG2 reef is mined for platinum-group metals, and the tailings are upgraded to a chromite concentrate: “$q_icda_ug2_grade” On the association's chart for 2025 this stream is $ug2_t million tonnes, $ug2_sa_share of South African output and $ug2_world_share of the world total on that chart. The association comments: “$q_icda_ug2_structure” The same chart puts South African output at $assoc_chart_sa_t million tonnes, and the regional chart on the same page at $sa_ore_assoc_2025_t million. The sources read here do not show how the volume of the by-product stream responds to the price of chromium. $s_myb_chromium $s_icda_ore $s_icda_market</p>
+  <p>On reserves the sources do not agree. USGS puts South African reserves at $sa_reserve_t million tonnes of ore, the largest of any country, in a world total it gives as more than $world_reserve_t million, so at most $sa_reserve. It gives Kazakhstan $kz_reserve_t million and Zimbabwe $zw_reserve_t million. The association's page says of the Bushveld Complex in South Africa: “$q_icda_bushveld”. A South African producer's annual report states: “$q_merafe_reserves”. The three statements are not on one basis, and the previous USGS edition used a different basis again. On resources, a wider measure, USGS writes: “$q_usgs_resources”. $s_mcs_chromium $s_icda_ore $s_merafe_ir2025</p>
+  <p class="note">Mine figures are estimates and are revised. USGS first put South African output in 2024 at $sa_mine_prev_t million tonnes and a year later at $sa_mine_t million. Its estimate for 2025 gives South Africa $sa_mine_2025. $s_mcs2025_chromium</p>
+
+  <h2>South African ore exports: one year, several figures</h2>
+  <p>The customs record used in this note has South Africa exporting $sa_ore_baci_t million tonnes of chromium ore in $trade_year, $sa_ore_x of world trade. Of that, $moz_ore_t million tonnes are recorded as shipped to Mozambique, together with $moz_fc_t million tonnes of ferrochromium. Mozambique has no ferrochromium output in the USGS table and records almost no exports of either product. The operator of the port of Maputo reported that of the cargo handled in 2023 “$q_maputo_ores”. The tonnage is consistent with South African cargo leaving through that port, though the record itself does not say so. Nor does it show whether the same tonnes appear a second time in the importing country's declaration: the record is reconciled from both sides, and in 2017, 2021 and 2022 it has no such flow. $s_baci $s_maputo_2023</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="South African exports of chromium ore and ferrochromium by recorded destination">
+    <table>
+      <caption>South African exports in the customs record, million tonnes gross weight, with the part recorded as going to China and to Mozambique, and China's ore imports from all origins. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Ore exports</th><th scope="col" class="n">Ore to China</th><th scope="col" class="n">Ore to Mozambique</th><th scope="col" class="n">China's ore imports, all origins</th><th scope="col" class="n">Ferrochromium exports</th><th scope="col" class="n">Ferrochromium to Mozambique</th></tr></thead>
+      <tbody>
+$series_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Other sources give other totals. The OECD's table, drawn from the International Steel Statistics Bureau and with no year stated, has South Africa exporting $sa_ore_oecd_t million tonnes of ore, $sa_ore_x_oecd of a world total of about $world_ore_oecd_t million. A South African producer, citing the country's revenue service, reports ore exports of $sa_ore_sars_2025_t million tonnes in 2025, $sa_ore_sars_change% more than the year before, which implies about $sa_ore_sars_2024_t million in 2024. The same report, citing a consultancy, has China importing $cn_from_sa_cru_2024 million tonnes of South African ore in 2024 and $cn_from_sa_cru_2025 million in 2025. Without the Mozambique tonnage the customs record has $sa_ore_direct_t million tonnes leaving South Africa and China taking $cn_ore_m_direct of ore imports. With it, China's share is $cn_ore_m, and Mozambique appears as the second-largest importer of ore, with $moz_ore_m. The OECD, by value and citing a trade-data website, gives the South African share of China's imports as the customs record does: “$q_oecd_china_ore”. For 2026 the producer, citing the revenue service, reports for imports of South African ore from January to May: “$q_merafe_china_86”. Against these, USGS puts South African mine output in 2024 at $sa_mine_t million tonnes, and the association's figures imply about $sa_ore_assoc_2024_t million. $s_oecd_raw $s_merafe_ir2025 $s_merafe_interim2026 $s_mcs_chromium</p>
+  <p>These figures do not fit together, and this note does not choose between them. On the three bases that give a world share, South Africa shipped $sa_ore_x_direct and $sa_ore_x of traded ore in $trade_year on the customs record, and $sa_ore_x_oecd in the OECD's table, which gives no year. The atlas's study of <a href="../steel-alloys-chain/steel-alloys-chain">steel alloying metals</a> reports South Africa's $sa_ore_x and China's $cn_ore_m from the same customs record; both figures include the Mozambique tonnage, and China's share of what reached an importer is nearer $cn_ore_m_direct.</p>
+
+  <h2>Ferrochromium: China makes more than half</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Ferrochromium production, 2019 and 2023">
+    <table>
+      <caption>Ferrochromium production, million tonnes gross weight, with the share of the 2023 world total and the change from 2019. The 2023 figures for China, South Africa, Kazakhstan, India and Zimbabwe are USGS estimates.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2019</th><th scope="col" class="n">2023</th><th scope="col" class="n">Share, 2023</th><th scope="col" class="n">Change</th></tr></thead>
+      <tbody>
+$ferro_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Between 2019 and 2023, on USGS figures, China's output rose by $cn_change_1923, from $cn_2019 to $cn_2023 million tonnes. Kazakhstan's fell by $kz_change, from $kz_2019 to $kz_2023 million. South Africa's was about the same in the two years, $sa_2019 and $sa_2023 million tonnes, after $sa_2022 million in 2022. The previous version of this page said that smelting had moved to Kazakhstan and China. The production record supports that for China and not for Kazakhstan. Output was well below capacity: USGS estimates world ferrochromium capacity in 2023 at $cap_world million tonnes a year, which puts output at $cap_use_world of capacity, $cap_use_cn in China and $cap_use_sa in South Africa. $s_myb_chromium</p>
+  <p>Later years come from other sources. For 2024 the OECD, publishing the association's figures, gives a world total of about $world_fe_2024 million tonnes, with China at $cn_fe_2024 and South Africa with Zimbabwe at $sazw_fe_2024. For 2025 the association's regional figures, added up here, come to $assoc_fe_total_2025 million tonnes: China $cn_fe_2025, up $cn_change% in the year, and South Africa with Zimbabwe $sazw_fe_2025, down $sazw_change%. A South African producer's annual report, citing a consultancy, has smaller world totals, $cru_world_2024 million tonnes in 2024 and $cru_world_2025 million in 2025. It puts South African output at $cru_sa_2024 million tonnes in 2024 and $cru_sa_2025 million in 2025, which is $cru_sa_share_2024 and $cru_sa_share_2025 of its totals, and China at about $cru_cn_2025 million tonnes in 2025. The sources have different totals and are not one series. Both sources for 2025 have China near three-fifths and South African output about halved. $s_oecd_raw $s_icda_market $s_merafe_ir2025</p>
+  <p>Ferrochromium is sold in grades. Customs separates alloy with more than 4% carbon from the rest. Within the first class the trade distinguishes two products by their chromium content: “$q_icda_grades” Of charge chrome the association writes that “$q_icda_charge_sa”. Low-carbon alloy is a small part of the whole, $lc_2025_kt thousand tonnes in 2025 or $lc_share_2025 of output on the association's figures, and has its own use: “$q_icda_low_carbon” On how China came to lead, the association writes: “$q_icda_china_2012” It adds: “$q_icda_china_no_ore” $s_icda_ferrochrome $s_icda_market</p>
+
+  <h2>Where each market buys ferrochromium and ore</h2>
+  <p>The tables give the three largest suppliers of six markets in $trade_year and in $base_year, by weight. The EU is treated as one market and trade between member states is left out.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Suppliers of ferrochromium to six markets">
+    <table>
+      <caption>Ferrochromium of all grades: imports in thousand tonnes and the three largest suppliers with their share of the market's imports, $trade_year and $base_year. CEPII BACI, customs net weight.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, $trade_year</th><th scope="col" class="n">Largest suppliers, $trade_year</th><th scope="col" class="n">Imports, $base_year</th><th scope="col" class="n">Largest suppliers, $base_year</th></tr></thead>
+      <tbody>
+$fc_supplier_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_suppliers</div>
+    <figcaption class="note">Share of each market's ferrochromium imports, by weight, that came from South Africa and from Kazakhstan in $trade_year. CEPII BACI.</figcaption>
+  </figure>
+  <p>South Africa was the largest supplier of ferrochromium to five of the six markets in $trade_year, and Kazakhstan to Japan, with $jp_kz against South Africa's $jp_sa. China is the largest importer as well as the largest producer. It took $cn_fc_m of recorded trade, and bought $cn_sa from South Africa and $cn_kz from Kazakhstan, whose share was $cn_kz_base in $base_year. The EU row counts imports from outside the EU, $eu_fc_t thousand tonnes, $eu_sa of them from South Africa. It leaves out Finland, a member state, which made $fi_2023 million tonnes of ferrochromium in 2023; the OECD reports that the integrated producer there meets about $eu_tornio% of EU demand, and, citing a consultancy, that “$q_oecd_eu”. The same OECD report gives other figures for the EU's suppliers: “$q_oecd_eu_imports”. It does not say what the percentages are shares of, and they do not match the customs record, in which South Africa supplied $eu_sa of the EU's imports from outside the EU, Kazakhstan $eu_kz, Zimbabwe $eu_zw and India $eu_in. $s_baci $s_oecd_raw</p>
+  <p>Indonesia, which is not one of the six markets, was the third-largest importer of both products in $trade_year, after China and Mozambique: $id_ore_t million tonnes of ore and $id_fc_t thousand tonnes of ferrochromium. USGS lists it among ferrochromium producers, with $id_fe_2023 million tonnes in 2023. $s_baci $s_myb_chromium</p>
+  <p>The low-carbon class is a separate and small market, $lc_world_t thousand tonnes of trade in $trade_year. In $base_year Russia was its largest exporter with $lc_leader_share_base and supplied $lc_eu_ru_base of EU imports. In $trade_year $lc_leader led with $lc_leader_share, Russia had $lc_ru_now of trade and $lc_eu_ru_now of EU imports, and China, which exports almost no high-carbon alloy, had $lc_cn_now. The trade record does not show why the shares moved.</p>
+  <p>For the United States the importer's own records differ from the table. US customs recorded $us_fc_census_t thousand tonnes of ferrochromium imports in 2024, $us_sa_census from South Africa, $us_kz_census from Kazakhstan and $us_fi_census from Finland. The reconciled record behind the table has $us_fc_baci_t thousand tonnes and gives South Africa $us_sa_baci and Finland $us_fi_baci. The table keeps one source so that the six markets can be compared; for the United States the national figures are the better guide. The US records also run a year further. In 2025, the year South African output fell, the United States imported $us_sa_2025_t thousand tonnes of high-carbon ferrochromium from South Africa, against $us_sa_2024_t thousand in 2024, a fall of $us_sa_change. The records do not show why the fall was so much smaller than the fall in output. $s_census</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Suppliers of chromium ore to six markets">
+    <table>
+      <caption>Chromium ores and concentrates: imports in thousand tonnes and the three largest suppliers with their share of the market's imports, $trade_year and $base_year. CEPII BACI, customs net weight.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, $trade_year</th><th scope="col" class="n">Largest suppliers, $trade_year</th><th scope="col" class="n">Imports, $base_year</th><th scope="col" class="n">Largest suppliers, $base_year</th></tr></thead>
+      <tbody>
+$ore_supplier_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Of the six markets, only China buys ore on a large scale: $cn_ore_t million tonnes in $trade_year, against $eu_ore_t thousand tonnes for the EU, which bought $eu_ore_tr of it from Turkey, and less for each of the other four. What those five markets buy from South Africa is alloy. The United States is a partial exception in kind, not in size. Its own customs recorded $us_ore_t thousand tonnes of ore imports in 2024, about twice the figure in the table, $us_ore_high of it in the class with 46% chromic oxide or more, and USGS writes: “$q_usgs_us_use” It also records for 2023: “$q_usgs_no_us_production” $s_mcs_chromium $s_myb_chromium</p>
+  <p class="note">Trade shares include re-exports. The Netherlands, which has no ferrochromium output in the USGS table, appears with $nl_fc of exports of the high-carbon class, and Hong Kong and Singapore appear among importers of ore. That tonnage is counted a second time in the world total.</p>
+
+  <h2 id="content">The same trade in chromium</h2>
+  <p>The tables above count tonnes of alloy. Alloy from different countries does not carry the same amount of chromium. US customs records both the gross weight and the chromium content of ferrochromium imports by country of origin. This section takes the content of US imports from each origin in $trade_year, or in the nearest year from 2022 to 2025 where the $trade_year flow was under 1,000 tonnes, and applies it to everything that origin exported in $trade_year. Origins with a measurement of their own account for $c_measured of traded tonnage. $s_census</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Ferrochromium exports restated in contained chromium">
+    <table>
+      <caption>The four largest exporters of ferrochromium in $trade_year: chromium content of US imports from each, share of traded tonnage, and share of the chromium in that tonnage, on all recorded flows and without the tonnage recorded as shipped to Mozambique. A range sets the exporter's lowest case against the others' highest, and the reverse.</caption>
+      <thead><tr><th scope="col">Exporter</th><th scope="col" class="n">Chromium content</th><th scope="col" class="n">Share of tonnage, all flows</th><th scope="col" class="n">Share of chromium, all flows</th><th scope="col" class="n">Share of tonnage, without Mozambique</th><th scope="col" class="n">Share of chromium, without Mozambique</th></tr></thead>
+      <tbody>
+$content_rows
+      </tbody>
+    </table>
+  </div>
+  <p>South African alloy is the lower-grade kind. US imports from South Africa contained $c_sa_grade chromium in $trade_year and those from Kazakhstan $c_kz_grade, inside the ranges the association gives for charge chrome ($g_charge) and for high-carbon ferrochromium ($g_hc). On all recorded flows South Africa's $c_sa_gross of tonnage is about $c_sa_cont of the chromium, and Kazakhstan's $c_kz_gross is about $c_kz_cont. The first pair of figures is the one the atlas's study of steel alloying metals reports. Without the tonnage recorded as shipped to Mozambique, South Africa has $c_sa_gross_d of tonnage and about $c_sa_cont_d of the chromium, and Kazakhstan $c_kz_gross_d and about $c_kz_cont_d. On that basis the gap between the two largest exporters is under ten points. $s_icda_ferrochrome</p>
+  <p class="note">Limits. The grade an origin ships to the United States is assumed for all its exports, and the US sample is small: $c_sa_sample of South Africa's exports of the high-carbon class and $c_kz_sample of Kazakhstan's. Ore is not converted. The chromic oxide content that the same import records imply for high-grade ore is above 65% in every year, which is not credible, and no other source read gives the grade of traded ore by origin.</p>
+
+  <h2>Electricity and the South African smelters</h2>
+  <p>The previous version of this page said that electricity is about $el_old of the cost of making ferrochromium, and gave no source. The South African energy regulator's documents give a lower range. Its consultation paper for the electricity pricing agreements approved in 2023 and 2024 asked for comment on a consultancy's view that South African smelters pay more for electricity than the world average, and on how to handle the applications, “considering that $q_nersa_share”. The range is a premise of the question, not a measurement the regulator reports. The share that Eskom, the state utility, gave in its applications is blanked out in the published decisions. Those decisions do record its position: “$q_nersa_largest”, and the industry “$q_nersa_winter”. In 2025 the regulator gave the physical quantity: “$q_nersa_2800” It cites the South African ferroalloy producers' association for the figure. The same footnote gives $el_other_alloys, so on these figures ferrochromium takes the least electricity per tonne of the five alloys listed. The same decision, citing a consultancy, states: “$q_nersa_947”. No official figure was found for the share of electricity in cost in China, Kazakhstan or India. $s_nersa_2023 $s_nersa_2024 $s_nersa_2025</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Electricity tariffs for South African ferrochromium smelters">
+    <table>
+      <caption>Electricity tariffs for the two South African ferrochromium producers, South African cents per kilowatt-hour, as recorded by the regulator. The last column is modelled: the tariff multiplied by $el_kwh kWh per tonne of alloy, in rand per tonne.</caption>
+      <thead><tr><th scope="col">Tariff</th><th scope="col" class="n">Cents per kWh</th><th scope="col" class="n">Modelled electricity cost, rand per tonne of alloy</th></tr></thead>
+      <tbody>
+$tariff_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note"><strong>Modelled.</strong> At $el_kwh kWh per tonne, the tariff in force before January 2026 corresponds to about R$el_r_npa of electricity per tonne of alloy and the tariff from June 2026 to about R$el_r_62. The calculation applies one consumption figure to every furnace and leaves out fixed charges. It is not a share of cost: no cost of production per tonne was read in an official source.</p>
+  <p>The record of events is as follows. For 2023 USGS reports that one producer cut its guidance because “$q_usgs_glencore_2023”, and of its partner: “$q_usgs_merafe_2023” In the second quarter of 2025 the venture of those two companies, one of two ferrochromium producers left in the country on the OECD's account, suspended all of its operating smelters. The partner's annual report says: “$q_merafe_suspend” Its attributable output fell from $co_2024 thousand tonnes in 2024 to $co_2025 thousand in 2025, by $co_change. On 29 January 2026 the regulator approved “$q_nersa_relief” for both producers for the calendar year, $el_cut_jan below the agreement tariff of $el_npa cents. In May it recorded that “$q_nersa_breakeven” and approved amended agreements from 1 June 2026, for $el_years_samancor years with Samancor Chrome and $el_years_venture with the Glencore-Merafe venture: “$q_nersa_62” That is $el_cut_total below the earlier agreement tariff. The partner had written in its annual report that “$q_merafe_62_needed”. It then reported that “$q_merafe_restart”. Its attributable output in the first nine months of 2026 was $co_9m_2026 thousand tonnes, against $co_9m_2025 thousand a year earlier. $s_myb_chromium $s_merafe_ir2025 $s_nersa_jan2026 $s_nersa_may2026 $s_eskom_apr2026 $s_merafe_nov2026</p>
+  <p>The sources attribute the contraction to more than electricity. The OECD lists low ferrochromium prices, “$q_oecd_700” (a different measure from the regulator's 947% since 2005) and competition from producers in China and Indonesia, and writes that the industry went “$q_oecd_two_producers”. It reports South Africa's share of world ferrochromium output “$q_oecd_share_fall”, citing the South African minerals department. The South African government's notice of October 2025 says of the chromium industry: “$q_gazette_decline” The producer attributes part of China's growth to power: “$q_merafe_china_power” In August 2026 it wrote: “$q_merafe_displaced” The association, quoted above, attributes China's lead to its stainless steel industry. These are statements by a company, an association and governments, each with an interest in the outcome. They agree on the direction. No source read measures how much of the fall in output each factor explains, and no official source was found for the electricity prices paid by smelters in China. $s_oecd_raw $s_gazette_2025 $s_merafe_ir2025 $s_merafe_interim2026</p>
+  <p>Electricity prices have stopped furnaces elsewhere as well. USGS records: “$q_usgs_finland_2022”</p>
+
+  <h2>Export restrictions and proposals</h2>
+  <p>The OECD counts export restrictions by exporter and sets them beside each exporter's share of trade. It writes that South Africa and Zimbabwe have restrictions on ore and that “$q_oecd_restrictions”. Its table counts no restriction on ferrochromium for any exporter. $s_oecd_raw</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Export restrictions on chromium ore counted by the OECD">
+    <table>
+      <caption>Chromium ore: exports in million tonnes, share of world exports and the number of export restrictions the OECD counts as active, for the five largest exporters in its table and for two others with restrictions. The table gives no year for the trade figures and does not describe the restrictions.</caption>
+      <thead><tr><th scope="col">Exporter</th><th scope="col" class="n">Ore exports</th><th scope="col" class="n">Share of world exports</th><th scope="col" class="n">Restrictions counted</th></tr></thead>
+      <tbody>
+$restriction_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Export restrictions on ferrochromium counted by the OECD">
+    <table>
+      <caption>Ferrochromium: the same three columns for the five largest exporters in the OECD's table.</caption>
+      <thead><tr><th scope="col">Exporter</th><th scope="col" class="n">Ferrochromium exports</th><th scope="col" class="n">Share of world exports</th><th scope="col" class="n">Restrictions counted</th></tr></thead>
+      <tbody>
+$restriction_fe_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Measures on chromium ore exports, 2023 to 2025">
+    <table>
+      <caption>Measures on chromium ore exports in three countries, in order of date.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Country</th><th scope="col">Measure</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$timeline_rows
+      </tbody>
+    </table>
+  </div>
+  <p>South Africa's measures are, on the documents found, a decision and a consultation, not a permit or a tax in force. The Cabinet statement reads: “$q_cabinet_control”, and “$q_cabinet_tax”. The notice of 3 October 2025 invited comment and said that “$q_gazette_permit”. The trade commission's list of gazette notices, as read on 26 November 2026, has no later notice on chrome ore, and no gazetted export tax was found. The OECD's table counts one active restriction for South Africa and does not say what it is. USGS, in February 2026, wrote of what might follow: “$q_usgs_potential” $s_cabinet_2025 $s_gazette_2025 $s_itac_notices $s_mcs_chromium</p>
+  <p>India's notification of June 2023 states: “$q_india_restricted” India's ore exports are small in the OECD's table. For Zimbabwe the OECD describes a requirement of June 2025 that links new mining titles to smelting capacity, “alongside $q_oecd_zimbabwe”. The texts of the Zimbabwean measures were not opened for this review. $s_india_dgft $s_oecd_raw</p>
+
+  <h2>What stainless steel takes</h2>
+  <p>Stainless steel is defined by its chromium: “$q_stainless_minimum” USGS converts stainless steel to chromium at an assumed average of $cr_avg, and on that basis puts the chromium in world stainless steel output in 2023 at $cr_in_stainless million tonnes. The association writes: “$q_icda_stainless_80” and “$q_icda_special_15”. A table from the South African ferroalloy producers' association, reproduced by the regulator, puts ferrochromium at $fc_per_1000 tonnes for each 1,000 tonnes of stainless steel. Not all of the chromium arrives as new alloy. USGS: “$q_usgs_addition” $s_worldstainless_intro $s_myb_chromium $s_icda_applications $s_nersa_2025</p>
+  <p>Stainless steel output was $stainless_2024 million tonnes in 2024 and $stainless_2025 million in 2025. China melted $cn_stainless_2024 of it in 2024 and $cn_stainless_2025 in 2025. $s_worldstainless_2024 $s_worldstainless_2025</p>
+
+  <h2>Chromium metal and chemicals are separate, small chains</h2>
+  <p>Chromium metal, which the association describes as a fundamental ingredient of superalloys, is not made from ferrochromium. Low-carbon ferrochromium, as noted above, is also used for superalloys. The association describes the main route as the reduction of chromic oxide with aluminium, in which “$q_icda_metal_route”. The oxide comes from the chemical chain, which starts from chemical-grade ore: “$q_icda_dichromate” On that route the supply of metal depends on the chemical producers and not on the ferrochromium smelters. USGS estimates world capacity for chromium metal in 2023 at $metal_cap thousand tonnes a year, $metal_cap_cn of it in China, and for chromium chemicals at $chem_cap thousand tonnes of chromium content, $chem_cap_cn in China. $s_icda_metal $s_icda_chemicals $s_myb_chromium</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Trade in chromium metal and three chromium chemicals">
+    <table>
+      <caption>World trade in $trade_year, thousand tonnes gross weight, with the two largest exporters, and the largest exporter in $base_year. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Largest exporter</th><th scope="col" class="n">Second</th><th scope="col" class="n">Largest exporter, $base_year</th></tr></thead>
+      <tbody>
+$small_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Trade in chromium metal was $metal_t thousand tonnes in $trade_year, $metal_vs_fc of the tonnage of ferrochromium. China's share of it was $metal_cn, against $metal_cn_base in $base_year, when Russia led with $metal_ru_base; Russia had $metal_ru in $trade_year. The United States took $metal_us_take of recorded imports and bought $metal_us_cn of them from China in $trade_year, against $metal_us_cn_base in $base_year. For 2021 to 2024 USGS gives the US sources of chromium metal as: $us_src_metal. The trade record does not show why the shares moved. $s_baci $s_mcs_chromium</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Uses of chromium chemicals">
+    <table>
+      <caption>Products made from sodium dichromate and their main uses, per cent, as given by the industry association. No year is stated.</caption>
+      <thead><tr><th scope="col">Product and main uses</th><th scope="col" class="n">Share</th></tr></thead>
+      <tbody>
+$chem_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Recycling and substitutes</h2>
+  <p>USGS writes: “$q_usgs_substitute” It adds: “$q_usgs_scrap_substitute” The statement on the previous page that chromium has no substitute in stainless steel is supported. Recycling figures are national or come from the industry. In the United States, “$q_usgs_recycling” in 2025, and net import reliance was $us_reliance%. USGS also reports that steelmaking took $us_steel_share% of the chromium materials consumed there in 2023. For the world, the chromium association reports a summary by the stainless steel industry of a university study on 2019 data: “$q_icda_recycling” The summary document did not open for this review. Stainless-steel scrap is traded in quantity: $scrap_t million tonnes crossed a border in $trade_year, with trade between EU member states included. No official world figure was found for the share of chromium supply that comes from scrap. $s_mcs_chromium $s_myb_chromium $s_icda_recycling</p>
+
+  <h2>What the customs records cover</h2>
+  <p>Customs records ore and alloy by gross weight. There is one code for chromium ore of every grade and use, and two for ferrochromium, divided at 4% carbon. Ferro-silico-chromium, chromium metal and each of the chemicals have codes of their own. Chromium also crosses borders inside stainless steel and the goods made from it, and that trade is not counted on this page. The table below shows trade by value for the two codes carried by the earlier version of the page.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What is not measured</h2>
+  <p>Mine shares, alloy shares and trade shares are published, with the disagreements shown above. Several things are not. Stocks of ore and ferrochromium at ports, smelters and steelworks are not published in an official source, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one on stainless steel output. The share of electricity in cost is documented for South Africa only, and the figure Eskom itself supplied is withheld. The electricity prices paid by Chinese smelters are not documented in any source read. The grade of traded ore by origin is not measured. How much of the tonnage recorded as shipped to Mozambique is counted twice is not known. The trade record ends in 2024, so the six-market tables do not show the year in which South African output fell. The share of ore used in foundries and refractories was not found, nor an official world recycling rate.</p>
+
+  <h2>Revision note · 28 November 2026</h2>
+  <p>The previous overview said in its heading that the smelter had moved to cheap power. It gave electricity as about $el_old of the cost of ferrochromium without a source, said that South Africa held most chromite reserves, and said that smelting had moved to Kazakhstan and China. This revision uses the published tables for ore and ferrochromium, adds trade by weight for six importing markets and the chromium content of the alloy by origin, sets out the South African regulator's record on electricity, and separates world figures from United States ones. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables and quotations</a>, the <a href="out/chromium_chain.json">evidence and calculations</a>, the <a href="content_inputs.json">chromium content by origin</a>, the <a href="out/chromium_exposure.json">trade by weight and by market</a> and the <a href="out/chromium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../steel-alloys-chain/steel-alloys-chain">Steel alloying metals</a><br><a href="../nickel-chain/nickel-chain">Nickel chain</a><br><a href="../aerospace-chain/aerospace-chain">Aerospace chain</a></div><div><h4>Evidence</h4><a href="out/chromium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/chromium_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

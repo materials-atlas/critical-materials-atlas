@@ -1,6 +1,6 @@
 {
  "note": "Observed, not declared. See ARCHITECTURE.md section 3.",
- "recorded_at": "2026-11-26",
+ "recorded_at": "2026-11-28",
  "builders": {
   "add_canonicals.py": {
    "reads": [
@@ -6627,13 +6627,22 @@
    "restored": 0
   },
   "chromium-chain/record_chromium.py": {
-   "reads": [],
+   "reads": [
+    "chromium-chain/",
+    "chromium-chain/article.html.in",
+    "chromium-chain/content_inputs.json",
+    "chromium-chain/evidence_inputs.json",
+    "chromium-chain/out/chromium_exposure.json",
+    "chromium-chain/out/chromium_trade.json"
+   ],
    "writes": [
+    "chromium-chain/chromium-chain.html",
     "chromium-chain/out/chromium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.3,
-   "code_sha": "81ef6f8b905f0804"
+   "secs": 0.1,
+   "code_sha": "f4170464454e0d9b",
+   "restored": 2
   },
   "cobalt-chain/record_cobalt.py": {
    "reads": [
@@ -7194,14 +7203,21 @@
   },
   "nickel-chain/record_nickel.py": {
    "reads": [
-    "out/mined_years.json"
+    "nickel-chain/",
+    "nickel-chain/article.html.in",
+    "nickel-chain/evidence_inputs.json",
+    "nickel-chain/out/nickel_tonnage.json",
+    "nickel-chain/out/nickel_trade.json",
+    "steel-alloys-chain/out/steel_chain.json"
    ],
    "writes": [
+    "nickel-chain/nickel-chain.html",
     "nickel-chain/out/nickel_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "79d61774ee496207"
+   "code_sha": "3195f59b1fe022bc",
+   "restored": 2
   },
   "nuclear-chain/record_nuclear.py": {
    "reads": [
@@ -8208,14 +8224,20 @@
   },
   "vanadium-chain/record_vanadium.py": {
    "reads": [
-    "out/mined_years.json"
+    "vanadium-chain/",
+    "vanadium-chain/article.html.in",
+    "vanadium-chain/evidence_inputs.json",
+    "vanadium-chain/out/vanadium_exposure.json",
+    "vanadium-chain/out/vanadium_trade.json"
    ],
    "writes": [
-    "vanadium-chain/out/vanadium_chain.json"
+    "vanadium-chain/out/vanadium_chain.json",
+    "vanadium-chain/vanadium-chain.html"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "2692c68413205eaf"
+   "code_sha": "539b59a2fb5c6716",
+   "restored": 2
   },
   "wind-chain/record_wind.py": {
    "reads": [],

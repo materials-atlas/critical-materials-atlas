@@ -160,11 +160,15 @@
       "product": "Stainless steel",
       "stage": "Ferrochrome smelting",
       "mechanism": "thermodynamic",
-      "physics": "Ferrochrome is ~40% power by cost — the furnace follows cheap electricity (KZ/CN)",
-      "holder": "S.Africa · KZ · CN",
-      "share": "—",
+      "physics": "Smelting takes about 2,800 kWh per tonne of alloy (figure cited by the South African energy regulator); a consultation question of the same regulator states electricity at 30% to 35% of production cost in South Africa. USGS: chromium has no substitute in stainless steel",
+      "holder": "China · South Africa",
+      "share": "China 51% of ferrochromium output (2024, industry association) and 49% (2023, USGS); South Africa 46% of ore mined (2024, USGS) and 79% to 83% of ore traded (2024, by weight, without and with the tonnage recorded as shipped to Mozambique)",
       "control": "—",
-      "conf": "measured"
+      "conf": "estimate",
+      "basis": {
+        "kind": "reported",
+        "text": "USGS Minerals Yearbook (table 8): China 49% of ferrochromium output in 2023; industry association figures published by the OECD (DSTI/SC(2025)15/FINAL): 51.18% in 2024. USGS Mineral Commodity Summaries 2026: South Africa 22,900 of 49,600 thousand tonnes of chromium ore mined in 2024 (46%); the association's figure via the OECD is 61.03%. CEPII BACI, 2024, by weight: South Africa 79% to 83% of traded ore, depending on whether flows recorded as going to Mozambique are counted. Limit: these are different stages and sources, not one series; the 30% to 35% share of electricity in cost is for South Africa only, given by the energy regulator as the premise of a consultation question."
+      }
     },
     {
       "chain": "cobalt",
@@ -512,13 +516,17 @@
       "chain": "nickel",
       "href": "nickel-chain/nickel-chain.html",
       "product": "Stainless + battery Ni",
-      "stage": "Smelting",
+      "stage": "Smelting of laterite ore",
       "mechanism": "policy",
-      "physics": "Indonesia's raw-ore export BAN forced (China-financed) domestic smelting — built by a rule",
-      "holder": "Indonesia · China",
-      "share": "~67%",
+      "physics": "Indonesia prohibits the export of nickel ore (January 2014, eased 2017 to 2019, in full since January 2020). The ore is smelted there into nickel pig iron, matte and hydroxide, and 72% to 100% of each exported form went to China in 2024. USGS and the OECD attribute the smelters to the ban; the IEA lists it among several conditions",
+      "holder": "Indonesia (mining and smelting) · China (main buyer of the intermediates)",
+      "share": "62% of nickel mined (2024); 93% of traded ferronickel and nickel pig iron by weight (2024); 42% of primary nickel output (2023, USGS)",
       "control": "—",
-      "conf": "measured"
+      "conf": "estimate",
+      "basis": {
+        "kind": "reported",
+        "text": "USGS Mineral Commodity Summaries 2026: Indonesia 2,310,000 of 3,710,000 tonnes of nickel mined in 2024 (62%; 67% estimated for 2025). USGS Minerals Yearbook 2023: Indonesia 42% of primary nickel in 2023, all of it Class 2. CEPII BACI, 2024, by weight: Indonesia 93% of traded ferronickel and nickel pig iron (HS 720260); Norway, the largest exporter of refined metal, 16%. Limit: published shares of processed nickel run from 42% (USGS) to 61% (OECD, citing a newspaper), depending on what is counted; trade is gross weight, not nickel content."
+      }
     },
     {
       "chain": "nuclear",
@@ -772,16 +780,20 @@
     {
       "chain": "vanadium",
       "href": "vanadium-chain/vanadium-chain.html",
-      "product": "Steel + storage",
+      "product": "Steel alloying and flow batteries",
       "stage": "Recovery",
       "mechanism": "byproduct",
-      "physics": "Recovered from vanadium-bearing iron ore + steel slag — rides on China's steel",
+      "physics": "About three-fifths of vanadium comes from the slag of steelworks that smelt titanomagnetite ore, mainly in China and Russia; the oxide is turned into ferrovanadium, partly in countries that mine none",
       "holder": "China",
-      "share": "~75%",
+      "share": "71% of mine output (2024, USGS; 75% estimated for 2025); 20% of ferrovanadium trade by weight",
       "control": "—",
-      "conf": "measured",
+      "conf": "estimate",
       "secondary": "capability",
-      "research": true
+      "research": true,
+      "basis": {
+        "kind": "reported",
+        "text": "USGS Mineral Commodity Summaries 2026: China 84,000 of 118,000 tonnes of vanadium mined in 2024 (71%) and an estimated 82,000 of 110,000 tonnes in 2025 (75%; 72% on the sum of the country rows). Most comes as a coproduct of steelmaking slag. CEPII BACI, 2024, by weight: China 20% of traded ferrovanadium. Limit: the USGS totals leave out secondary production, and the industry association Vanitec's totals are 11,000 to 13,000 tonnes higher; trade is gross weight, not vanadium content."
+      }
     },
     {
       "chain": "wind",

@@ -1,0 +1,540 @@
+{
+ "checked": "2026-11-26",
+ "note": "Chromium content of traded ferrochromium by origin, measured on US imports. US customs records both gross weight and contained chromium for each tariff line and country. The figure is contained weight divided by gross weight for US imports from that origin, in 2024 where the flow was at least 1,000 tonnes and otherwise in the latest such year from 2022 to 2025. It measures what the United States imported and is applied here to what that origin shipped to everyone. Origins with no flow above the threshold take the lowest and highest measured contents for the code. The chromic oxide content that the same records imply for ore of 46% or more is not credible (above 65% in every year) and ore is not converted.",
+ "sources": {
+  "census": {
+   "title": "US Census Bureau, International Trade data, imports for consumption by 10-digit tariff line, first and second quantity",
+   "url": "https://www.census.gov/data/developers/data-sets/international-trade.html",
+   "vintage": "years 2022 to 2025, read 25 November 2026"
+  },
+  "icda_ferrochrome": {
+   "title": "International Chromium Development Association, Ferrochrome",
+   "url": "https://www.icdacr.com/about-chrome/ferrochrome/",
+   "vintage": "read 26 November 2026"
+  }
+ },
+ "codes": {
+  "720241": {
+   "origins": {
+    "South Africa": {
+     "content": 0.4892,
+     "year": 2024,
+     "gross_t": 177863,
+     "range_2022_2025": [
+      0.4886,
+      0.495
+     ]
+    },
+    "Kazakhstan": {
+     "content": 0.6941,
+     "year": 2024,
+     "gross_t": 41612,
+     "range_2022_2025": [
+      0.6854,
+      0.6941
+     ]
+    },
+    "Zimbabwe": {
+     "content": 0.555,
+     "year": 2023,
+     "gross_t": 34424,
+     "range_2022_2025": [
+      0.555,
+      0.5641
+     ]
+    },
+    "Albania": {
+     "content": 0.6781,
+     "year": 2024,
+     "gross_t": 29315,
+     "range_2022_2025": [
+      0.6642,
+      0.6828
+     ]
+    },
+    "Russia": {
+     "content": 0.614,
+     "year": 2022,
+     "gross_t": 20511,
+     "range_2022_2025": [
+      0.614,
+      0.614
+     ]
+    },
+    "Finland": {
+     "content": 0.5217,
+     "year": 2024,
+     "gross_t": 19997,
+     "range_2022_2025": [
+      0.5217,
+      0.5436
+     ]
+    },
+    "Turkey": {
+     "content": 0.6732,
+     "year": 2023,
+     "gross_t": 15482,
+     "range_2022_2025": [
+      0.6457,
+      0.6732
+     ]
+    },
+    "India": {
+     "content": 0.6347,
+     "year": 2024,
+     "gross_t": 8969,
+     "range_2022_2025": [
+      0.6001,
+      0.6347
+     ]
+    },
+    "Brazil": {
+     "content": 0.5522,
+     "year": 2024,
+     "gross_t": 4697,
+     "range_2022_2025": [
+      0.5479,
+      0.5522
+     ]
+    },
+    "Sweden": {
+     "content": 0.6641,
+     "year": 2024,
+     "gross_t": 4260,
+     "range_2022_2025": [
+      0.6641,
+      0.6738
+     ]
+    },
+    "Switzerland": {
+     "content": 0.6743,
+     "year": 2022,
+     "gross_t": 1788,
+     "range_2022_2025": [
+      0.6743,
+      0.6743
+     ]
+    },
+    "Oman": {
+     "content": 0.6046,
+     "year": 2024,
+     "gross_t": 1200,
+     "range_2022_2025": [
+      0.6046,
+      0.6222
+     ]
+    }
+   },
+   "all_us_imports_2024": {
+    "content": 0.5491,
+    "gross_t": 288581
+   },
+   "other_origins": [
+    0.4892,
+    0.6941
+   ],
+   "dropped_as_anomalies": {}
+  },
+  "720249": {
+   "origins": {
+    "Kazakhstan": {
+     "content": 0.7137,
+     "year": 2024,
+     "gross_t": 16335,
+     "range_2022_2025": [
+      0.7104,
+      0.7196
+     ]
+    },
+    "Russia": {
+     "content": 0.6749,
+     "year": 2022,
+     "gross_t": 10846,
+     "range_2022_2025": [
+      0.6749,
+      0.6749
+     ]
+    },
+    "Germany": {
+     "content": 0.6973,
+     "year": 2024,
+     "gross_t": 10123,
+     "range_2022_2025": [
+      0.6878,
+      0.7031
+     ]
+    },
+    "India": {
+     "content": 0.5627,
+     "year": 2024,
+     "gross_t": 4126,
+     "range_2022_2025": [
+      0.5627,
+      0.5948
+     ]
+    },
+    "China": {
+     "content": 0.7492,
+     "year": 2022,
+     "gross_t": 2468,
+     "range_2022_2025": [
+      0.7492,
+      0.7492
+     ]
+    },
+    "Japan": {
+     "content": 0.6895,
+     "year": 2024,
+     "gross_t": 2118,
+     "range_2022_2025": [
+      0.6835,
+      0.7104
+     ]
+    },
+    "Brazil": {
+     "content": 0.6145,
+     "year": 2024,
+     "gross_t": 1645,
+     "range_2022_2025": [
+      0.6046,
+      0.6331
+     ]
+    },
+    "Turkey": {
+     "content": 0.6993,
+     "year": 2024,
+     "gross_t": 1490,
+     "range_2022_2025": [
+      0.6959,
+      0.6993
+     ]
+    }
+   },
+   "all_us_imports_2024": {
+    "content": 0.6849,
+    "gross_t": 36008
+   },
+   "other_origins": [
+    0.5627,
+    0.7492
+   ],
+   "dropped_as_anomalies": {}
+  }
+ },
+ "us_high_carbon_ferrochromium_imports": {
+  "2022": {
+   "all_origins_t": 399246,
+   "all_origins_content": 0.5622,
+   "origins": {
+    "South Africa": {
+     "gross_t": 193591,
+     "content": 0.4886
+    },
+    "Kazakhstan": {
+     "gross_t": 72071,
+     "content": 0.6854
+    },
+    "Zimbabwe": {
+     "gross_t": 35081,
+     "content": 0.5641
+    },
+    "Finland": {
+     "gross_t": 25386,
+     "content": 0.5302
+    },
+    "Turkey": {
+     "gross_t": 24459,
+     "content": 0.6457
+    },
+    "Russia": {
+     "gross_t": 20511,
+     "content": 0.614
+    },
+    "Albania": {
+     "gross_t": 18867,
+     "content": 0.6745
+    },
+    "Sweden": {
+     "gross_t": 4628,
+     "content": 0.6738
+    },
+    "India": {
+     "gross_t": 2528,
+     "content": 0.6313
+    },
+    "Switzerland": {
+     "gross_t": 1788,
+     "content": 0.6743
+    }
+   }
+  },
+  "2023": {
+   "all_origins_t": 252466,
+   "all_origins_content": 0.5545,
+   "origins": {
+    "South Africa": {
+     "gross_t": 127408,
+     "content": 0.4907
+    },
+    "Kazakhstan": {
+     "gross_t": 37691,
+     "content": 0.6864
+    },
+    "Zimbabwe": {
+     "gross_t": 34424,
+     "content": 0.555
+    },
+    "Finland": {
+     "gross_t": 15768,
+     "content": 0.5268
+    },
+    "Turkey": {
+     "gross_t": 15482,
+     "content": 0.6732
+    },
+    "India": {
+     "gross_t": 13373,
+     "content": 0.6245
+    },
+    "Sweden": {
+     "gross_t": 5507,
+     "content": 0.6672
+    },
+    "Albania": {
+     "gross_t": 1089,
+     "content": 0.6642
+    }
+   }
+  },
+  "2024": {
+   "all_origins_t": 288581,
+   "all_origins_content": 0.5491,
+   "origins": {
+    "South Africa": {
+     "gross_t": 177863,
+     "content": 0.4892
+    },
+    "Kazakhstan": {
+     "gross_t": 41612,
+     "content": 0.6941
+    },
+    "Albania": {
+     "gross_t": 29315,
+     "content": 0.6781
+    },
+    "Finland": {
+     "gross_t": 19997,
+     "content": 0.5217
+    },
+    "India": {
+     "gross_t": 8969,
+     "content": 0.6347
+    },
+    "Brazil": {
+     "gross_t": 4697,
+     "content": 0.5522
+    },
+    "Sweden": {
+     "gross_t": 4260,
+     "content": 0.6641
+    },
+    "Oman": {
+     "gross_t": 1200,
+     "content": 0.6046
+    }
+   }
+  },
+  "2025": {
+   "all_origins_t": 270548,
+   "all_origins_content": 0.5493,
+   "origins": {
+    "South Africa": {
+     "gross_t": 161432,
+     "content": 0.495
+    },
+    "Kazakhstan": {
+     "gross_t": 48060,
+     "content": 0.6881
+    },
+    "Finland": {
+     "gross_t": 33757,
+     "content": 0.5436
+    },
+    "India": {
+     "gross_t": 10916,
+     "content": 0.6001
+    },
+    "Albania": {
+     "gross_t": 10496,
+     "content": 0.6828
+    },
+    "Oman": {
+     "gross_t": 2677,
+     "content": 0.6222
+    },
+    "Brazil": {
+     "gross_t": 1990,
+     "content": 0.5479
+    }
+   }
+  }
+ },
+ "us_ferrochromium_imports_all_grades": {
+  "2024": {
+   "total_t": 324589,
+   "origins": {
+    "South Africa": {
+     "gross_t": 177863,
+     "share": 0.548
+    },
+    "Kazakhstan": {
+     "gross_t": 57948,
+     "share": 0.1785
+    },
+    "Albania": {
+     "gross_t": 29315,
+     "share": 0.0903
+    },
+    "Finland": {
+     "gross_t": 19997,
+     "share": 0.0616
+    },
+    "India": {
+     "gross_t": 13094,
+     "share": 0.0403
+    },
+    "Germany": {
+     "gross_t": 10123,
+     "share": 0.0312
+    },
+    "Brazil": {
+     "gross_t": 6342,
+     "share": 0.0195
+    },
+    "Sweden": {
+     "gross_t": 4261,
+     "share": 0.0131
+    }
+   }
+  },
+  "2025": {
+   "total_t": 315163,
+   "origins": {
+    "South Africa": {
+     "gross_t": 161432,
+     "share": 0.5122
+    },
+    "Kazakhstan": {
+     "gross_t": 61236,
+     "share": 0.1943
+    },
+    "Finland": {
+     "gross_t": 33757,
+     "share": 0.1071
+    },
+    "India": {
+     "gross_t": 13112,
+     "share": 0.0416
+    },
+    "Turkey": {
+     "gross_t": 12916,
+     "share": 0.041
+    },
+    "Germany": {
+     "gross_t": 12497,
+     "share": 0.0397
+    },
+    "Albania": {
+     "gross_t": 10496,
+     "share": 0.0333
+    },
+    "Brazil": {
+     "gross_t": 3817,
+     "share": 0.0121
+    }
+   }
+  }
+ },
+ "us_chromium_ore_imports_by_class": {
+  "2022": {
+   "2610.00.0020": {
+    "class": "not more than 40% chromic oxide",
+    "gross_t": 5750,
+    "from_south_africa_t": 4857
+   },
+   "2610.00.0040": {
+    "class": "more than 40% but less than 46% chromic oxide",
+    "gross_t": 17095,
+    "from_south_africa_t": 16345
+   },
+   "2610.00.0060": {
+    "class": "46% chromic oxide or more",
+    "gross_t": 98161,
+    "from_south_africa_t": 97989
+   }
+  },
+  "2023": {
+   "2610.00.0020": {
+    "class": "not more than 40% chromic oxide",
+    "gross_t": 6222,
+    "from_south_africa_t": 4886
+   },
+   "2610.00.0040": {
+    "class": "more than 40% but less than 46% chromic oxide",
+    "gross_t": 20863,
+    "from_south_africa_t": 20643
+   },
+   "2610.00.0060": {
+    "class": "46% chromic oxide or more",
+    "gross_t": 75949,
+    "from_south_africa_t": 75689
+   }
+  },
+  "2024": {
+   "2610.00.0020": {
+    "class": "not more than 40% chromic oxide",
+    "gross_t": 1191,
+    "from_south_africa_t": 0
+   },
+   "2610.00.0040": {
+    "class": "more than 40% but less than 46% chromic oxide",
+    "gross_t": 29156,
+    "from_south_africa_t": 28723
+   },
+   "2610.00.0060": {
+    "class": "46% chromic oxide or more",
+    "gross_t": 83355,
+    "from_south_africa_t": 83101
+   }
+  },
+  "2025": {
+   "2610.00.0020": {
+    "class": "not more than 40% chromic oxide",
+    "gross_t": 14913,
+    "from_south_africa_t": 14317
+   },
+   "2610.00.0040": {
+    "class": "more than 40% but less than 46% chromic oxide",
+    "gross_t": 46180,
+    "from_south_africa_t": 45893
+   },
+   "2610.00.0060": {
+    "class": "46% chromic oxide or more",
+    "gross_t": 78091,
+    "from_south_africa_t": 77736
+   }
+  }
+ },
+ "ferrochromium_grades_icda": {
+  "charge_chrome": [
+   0.45,
+   0.56
+  ],
+  "high_carbon": [
+   0.6,
+   0.7
+  ],
+  "quote": "Charge chrome typically contains 45-56% of chromium and 3-7% of silicon While HC FeCr typically contains 60-70% in chromium content and 1-3% silicon",
+  "source": "icda_ferrochrome"
+ }
+}
