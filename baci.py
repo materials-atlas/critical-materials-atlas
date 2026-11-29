@@ -85,6 +85,26 @@ QUANTITY_REPAIRS = {
     ('HS17', 2019, '284690', 795, 204): (None, _REE_BENIN),
     ('HS02', 2004, '284690', 842, 484): (None, 'USA -> Mexico 2004: 30,384 t of rare-earth compounds for '
                                                '$3.42m ($112/t) - the same order of error, 2% of the line price.'),
+    # Added 30 Nov 2026, found by the copper, zinc and silver evidence reviews (same test: a large flow
+    # priced at a small fraction of the product, and more tonnes than the exporter produces).
+    **{(n_, y_, '260300', 598, j_): (None, _PNG_CU := (
+        'Papua New Guinea -> North Korea, the Philippines, Germany and India, copper ores and concentrates '
+        '2019-2022: 1.1 to 21.3 Mt per flow at $3-26/t, against $1,500-3,000/t for concentrate on the '
+        'same line. USGS puts Papua New Guinea at 75,800 t of copper mined in 2022; unblanked, these flows '
+        'make it 13-38% of world concentrate tonnage.'))
+       for n_ in ('HS02', 'HS17')
+       for y_, j_ in ((2019, 408), (2019, 608), (2020, 408), (2020, 608), (2020, 276), (2020, 699),
+                      (2021, 408), (2022, 408), (2022, 608))},
+    ('HS02', 2024, '790111', 724, 484): (None, _ESP_ZN := (
+        'Spain -> Mexico 2024, unwrought zinc >=99.99%: 5,012,760 t for $50m ($10/t, against about '
+        '$2,800/t for zinc that year). That is ten times Spain\'s smelter output and 61% of world tonnage '
+        'on the line; the dollar value is kept.')),
+    ('HS17', 2024, '790111', 724, 484): (None, _ESP_ZN),
+    ('HS02', 2024, '710691', 643, 51): (None, _RUS_AG := (
+        'Russia -> Armenia 2024, unwrought silver: 4,989 t for $389m ($78/kg, about a tenth of the 2024 '
+        'silver price of roughly $900/kg). The value may be real; the tonnage cannot be. Unblanked it is '
+        '15% of world tonnage on the line.')),
+    ('HS17', 2024, '710691', 643, 51): (None, _RUS_AG),
 }
 
 # The two overrides that twenty files carried separately. Taiwan is not in CEPII's ISO table;

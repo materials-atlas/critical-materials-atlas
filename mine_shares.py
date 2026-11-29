@@ -50,6 +50,13 @@ def shares(usgs=None, cube=(), year=2024, native_label=None):
             s = s.dropna(subset=['iso3'])
             ed = U.panel(usgs, 'mine')
             ed = int(ed[ed.year == year].edition_year.max())
+            # ONE edition per year (fixed 30 Nov 2026): U.panel keeps each country's figure from the
+            # latest edition that prints it, so a country a newer edition drops (Namibia, lithium 2024,
+            # gone from MCS 2026) survived from the older one and its share was added to the newer
+            # table's. Keep only the countries the latest edition reporting the year prints.
+            r = U.revisions(usgs, 'mine', year=year)
+            keep = set(r[r.edition_year == ed].iso3.dropna())
+            s = s[s.iso3.isin(keep)]
             return ('USGS Mineral Commodity Summaries', dict(zip(s.iso3, s.share * 100)),
                     {'edition': ed, 'year': year})
     c = _cube()

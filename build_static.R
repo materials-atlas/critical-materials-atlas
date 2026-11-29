@@ -144,7 +144,7 @@ mine <- list(
   phosphorus= list(o("CN",70),o("VN",12),o("KZ",8),o("US",5)),  # elemental P
   tantalum  = list(o("CD",40),o("RW",30),o("BR",9),o("NG",7)),
   cokingcoal= list(o("AU",30),o("CN",25),o("RU",12),o("US",10)),# metallurgical coal
-  helium    = list(o("US",46),o("QA",38),o("DZ",8),o("RU",5)),
+  helium    = list(o("US",44),o("QA",35),o("RU",9),o("DZ",6)),  # USGS MCS 2026, 2024: 80/64/17/11 of 183 million m3 (typed 30 Nov 2026: no helium table in the store)
   copper    = list(o("CL",23),o("CD",13),o("PE",10),o("CN",8)),
   nickel    = list(o("ID",60),o("PH",11),o("RU",6),o("NC",4))
 )

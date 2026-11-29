@@ -1,7 +1,7 @@
 {
  "note": "Harmonized long fact table. One row = one (material, country, year, measure, form). Analyses are queries against this, not separate pipelines. v1 spine = BGS World Mineral Statistics; BACI trade and USGS/WMD are the next ingests.",
- "rows": 12069072,
- "published_rows": 1529353,
+ "rows": 12069070,
+ "published_rows": 1529351,
  "published_note": "out/cube.parquet and out/cube.csv.gz hold published_rows; rows counts the full store, which keeps monthly trade partner by partner and the sources whose licence does not allow redistribution (see licences.py).",
  "materials": 98,
  "materials_in_atlas": 32,
@@ -11,7 +11,7 @@
  "by_measure": {
   "exports_value": 3816867,
   "exports": 3504316,
-  "imports": 2355348,
+  "imports": 2355346,
   "imports_value": 2217757,
   "production": 137885,
   "unit_value_nominal": 8874,
@@ -41,7 +41,7 @@
   "unspecified": 8507038,
   "compound": 2670896,
   "processed": 219402,
-  "mine": 155392,
+  "mine": 155390,
   "smelter": 782
  },
  "tonnage_convertible_pct": 49.8,
@@ -52,7 +52,7 @@
   "CMA monthly BACI (single declaration)": 1137927,
   "CMA annual world reconciliation": 368838,
   "BGS World Mineral Statistics": 275297,
-  "CEPII BACI (HS02)": 207366,
+  "CEPII BACI (HS02)": 207364,
   "Eurostat Comext (CN8)": 146724,
   "USGS Historical Statistics (DS 140)": 67084,
   "World Mining Data": 9187,
@@ -112,7 +112,7 @@
  "geographies": 248,
  "world_rows": 7956,
  "by_measure_family": {
-  "trade": 11896898,
+  "trade": 11896896,
   "production": 139847,
   "price": 17777,
   "derived_by_source": 8448,
