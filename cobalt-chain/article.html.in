@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/cobalt-chain/cobalt-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Cobalt · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Cobalt is recovered mostly as a by-product of copper and of nickel. It leaves the mine site as concentrate or as an intermediate such as crude hydroxide, is refined into metal or into chemicals such as sulphate and oxide, and is used in battery cathodes, superalloys, hard metals and catalysts. This note keeps those stages apart. It sets out where each stage is located, who owns the largest Congolese mines, how the intermediate is traded and where six large markets buy each form, and what official sources say about the export suspension and the quotas that the Democratic Republic of the Congo has applied since February 2025. Cobalt in battery cells, and the chemistries that use less of it, are covered by the <a href="../battery-chain/battery-chain">battery study</a>, which this note does not repeat.</p>
+  <p><strong>Finding.</strong> On the USGS figures the DR Congo mined $drc_2024 of cobalt in 2024, and China, which produced about $cn_mine_t tonnes from its own mines, made $cn_ref_2023 of refined cobalt in 2023. One customs code connects the two stages. In $trade_year the DR Congo shipped $int_drc_w of world trade under HS 8105.20 by weight, $int_drc_to_cn of its own shipments went to China, and China took $int_cn_m of the code's trade. Ownership is a third measure: the two mines majority-owned by CMOC Group of China produced $cmoc_share of Congolese output in 2024. Exposure depends on the buyer and the form. China bought $cn_int_drc of its 8105.20 imports by weight from the DR Congo and South Korea $kr_int_drc. The United States, Japan and India bought none there, and buy their metal and oxide mainly from Norway, Finland, Canada and Japan. Since February 2025 the Congolese flow has been set by policy: a suspension of exports, then quotas of $q_total tonnes of cobalt a year for 2026 and 2027, which is $q_share_2024 of the USGS estimate of the country's 2024 output. $s_mcs2026 $s_myb2023 $s_myb_drc $s_baci</p>
+
+  <h2>Stages, and the customs codes that carry them</h2>
+  <p>USGS counts mine output in cobalt content, and for the DR Congo it counts the cobalt in intermediates made at the mine sites, including “crude cobalt hydroxide”. Its yearbook for 2023 says where the ore goes: “$q_usgs_myb_hydroxide” Refinery output is metal, metal powder, oxides and salts made from ores, concentrates or intermediates, and excludes products made from refined cobalt. Of China's refinery output in 2023, “$q_usgs_myb_china_forms” USGS also writes: “$q_usgs_myb_byproduct”. Of a project in Idaho it writes: “$q_usgs_myb_primary_mine”. $s_myb2023</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs categories for cobalt">
+    <table>
+      <caption>Customs categories for cobalt in the 2017 edition of the Harmonized System, world trade by gross weight in $base_year and $trade_year in tonnes, and the largest exporter in $trade_year by weight and by value. BACI. Gross weights of different forms cannot be added: hydroxide carries a fraction of its weight in cobalt.</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col">Heading</th><th scope="col" class="n">$base_year</th><th scope="col" class="n">$trade_year</th><th scope="col" class="n">Leader by weight</th><th scope="col" class="n">Leader by value</th><th scope="col">What it holds</th></tr></thead>
+      <tbody>
+$code_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Three limits of these codes matter. First, 8105.20 holds both the Congolese hydroxide and refined metal and powder; its heading is the same in the 2017 and 2022 editions. In $trade_year the DR Congo's shipments under it averaged $drc_uv US dollars a tonne, against $ca_uv for Canada's and $cn_uv for China's, and the DR Congo had $int_drc_w of the trade by weight and $int_drc_v by value. Second, cobalt sulphate, the battery chemical, has no subheading of its own in either edition. It falls in 2833.29, “Other” sulphates, a basket of many salts; USGS lists the US national line 2833.29.1000 for cobalt sulphates. World trade in cobalt sulphate therefore cannot be read from these records. Third, the cobalt in Indonesian nickel-cobalt hydroxide travels under nickel codes: the <a href="../nickel-chain/nickel-chain">nickel study</a> infers that it is recorded under 7501.20. The trade record points to 8105.20 for the Congolese hydroxide, from the tonnage and the unit value of the DR Congo's shipments; no customs authority's statement of where the hydroxide is recorded was read. None of the codes gives cobalt content. The industry association writes: “$q_ci_hydroxide” Modelled: if all of the $drc_int_kt thousand tonnes that the DR Congo shipped under 8105.20 in $trade_year were hydroxide at $ci_hyd_lo to $ci_hyd_hi cobalt, they carried $mod_lo to $mod_hi thousand tonnes of cobalt, a range that contains the USGS estimate of $drc_2024_kt thousand tonnes for that year's output and is too wide to say more. $s_wco_ch81 $s_wco_ch81_2022 $s_wco_ch28 $s_wco_ch28_2022 $s_wco_ch26 $s_mcs2026 $s_cobalt_institute</p>
+  <p>The code for oxides and hydroxides, 2822.00, is not clean either. By weight its largest exporter in $trade_year was the DR Congo, with $ox_drc, at an average of $ox_drc_uv US dollars a tonne against $fi_ox_uv for Finland's and $cn_ox_uv for China's, and the DR Congo sent $ox_drc_na of it to Namibia and $ox_drc_zm to Zambia. Namibia, which has no row in the USGS mine and refinery tables read here, was the largest importer under the code ($ox_na_m) and also exported $ox_na_x of the trade, and China bought $cn_ox_na of its imports under the code from Namibia. The record does not show whether this is Congolese material in transit. $s_baci $s_myb2023</p>
+
+  <h2>The DR Congo's share of mine output rose from $d2000 in 2000, and China's share of refined output from $c2000</h2>
+  <p>In 2000 the DR Congo produced $d2000_kt thousand tonnes of cobalt, $d2000 of the world total in the 2003 yearbook, and Russia $ru_2000. Refining was spread out. Finland made $fi2000 of refined cobalt, the DR Congo $drcref2000 and China $c2000. Over the next two decades both stages concentrated, in different countries. The Congolese share of output reached $d2010 in 2010, $d2020 in 2020 and $drc_2024 in 2024. China's share of refined output went from $c2005 in 2005 to $c2010 in 2010, $c2020 in 2020 and $c2023 in 2023, when Finland, second, had $fi2023. The 2023 yearbook's refinery table has no row for the DR Congo, though its capacity table lists $drc_cap_t tonnes a year there. $s_myb2003 $s_myb2008 $s_myb2013 $s_myb2018 $s_myb2023 $s_mcs2026</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_shares</div>
+    <figcaption class="note">Navy: the DR Congo's share of world mine output, cobalt content. Teal: China's share of world refinery output. Each year from the latest USGS edition read that covers it: yearbooks 2003, 2008, 2013, 2018 and 2023, and the annual summary of 2026 for 2024 and the 2025 estimate, which is divided by the printed world total. Before 2004 the China refinery row covers metal only. Refinery figures for 2024 and 2025 were not published in the editions read.</figcaption>
+  </figure>
+  <p>The share depends on the edition and on the source. USGS first put the DR Congo at $drc_first of 2024 output and revised it to $drc_2024, while the world total was raised by $world_revision and Indonesia's 2024 figure by $id_revision. For 2025 the USGS country rows add to $rows_2025_kt thousand tonnes against a printed world total of $world_2025_kt thousand; divided by the rows, the DR Congo has $drc_2025_rows, the figure in the USGS text, and by the printed total $drc_2025_total. Two other bodies publish different world totals for 2025, so their shares are not on the same denominator. The battery study quotes the IEA's “almost two-thirds” for 2023, a year for which USGS gives $d2023. $s_mcs2025 $s_mcs2026 $s_iea2026 $s_cobalt_institute $s_battery_study</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Published measures of the DR Congo's share of mined cobalt and China's share of refined cobalt">
+    <table>
+      <caption>The DR Congo's share of mined cobalt and China's share of refined cobalt, as published, by source and year.</caption>
+      <thead><tr><th scope="col">What is measured</th><th scope="col" class="n">Year</th><th scope="col" class="n">Share</th><th scope="col">Source and denominator</th></tr></thead>
+      <tbody>
+$measure_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Most Congolese output comes from industrial operations. The 2023 yearbook writes: “$q_usgs_myb_methods” It adds: “$q_usgs_myb_artisanal” The industry association puts artisanal and small-scale output at $art_ci of Congolese supply at the end of 2024, a low point it attributes to low prices. USGS puts $drc_reserves of world reserves in the DR Congo, and writes that identified resources are concentrated in copper deposits, “$q_usgs_2026_resources”. $s_myb2023 $s_cobalt_institute $s_mcs2026</p>
+
+  <h2>China refines cobalt it does not mine</h2>
+  <p>China produced an estimated $cn_mine_t tonnes of cobalt from its own mines in 2023 and $cn_ref_2023_kt thousand tonnes of refined cobalt, $cn_ref_2023 of a world total of $world_ref_2023_kt thousand. USGS, citing Darton Commodities, describes its feed: “$q_usgs_myb_china_feed” And: “$q_usgs_myb_china_imports” China imported $cn_imports_kt thousand tonnes of cobalt in concentrate and intermediates in that year. The 2025 annual summary writes: “$q_usgs_2025_china” $s_myb2023 $s_mcs2025</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Refinery output and capacity by country, 2023">
+    <table>
+      <caption>Refinery output in 2023 and refinery capacity at the end of 2023, tonnes of cobalt. USGS Minerals Yearbook 2023, tables 6 and 8. China's output is an estimate that USGS sources to Darton Commodities. Capacity includes standby plants.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">Output</th><th scope="col" class="n">Share of output</th><th scope="col" class="n">Capacity</th></tr></thead>
+      <tbody>
+$refinery_rows
+      </tbody>
+    </table>
+  </div>
+  <p>China had $cn_cap_share of listed refinery capacity, $cn_cap_kt of $world_cap_kt thousand tonnes, a smaller share than of output: its plants ran at about $cn_util of listed capacity against $world_util for the world. For 2025 the IEA writes: “$q_iea_refiner”. The industry association puts China at $ci_cn_ref of $ci_refined thousand tonnes of refined cobalt in 2025, Indonesia third with $ci_id_ref, and notes of the two Indonesian metal producers that grew in that year: “$q_ci_refined_indonesia”. On the market for battery sulphate the IEA writes: “$q_iea_sulphate” Global sulphate output was $ci_sulphate_kt thousand tonnes of contained cobalt in 2025, on the industry association's figures. $s_myb2023 $s_iea2026 $s_cobalt_institute</p>
+
+  <h2>Who owns the Congolese mines is a different measure from where cobalt is refined</h2>
+  <p>A mine's location and its owner answer different questions. A Congolese mine owned by a Chinese company counts in the DR Congo's mine share, and its hydroxide counts in China's refinery output only if it is refined there. USGS writes that in the DR Congo “$q_usgs_drc_foreign”, with the state company Gécamines and the government holding stakes in many of them. Its chapter for 2024 adds: “$q_usgs_drc_cmoc” The table lists the operations for which the chapter gives a 2024 cobalt figure, with the owners as listed in its facilities table. $s_myb_drc</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Congolese cobalt operations and their owners, 2024">
+    <table>
+      <caption>Cobalt output of Congolese operations in 2024 as reported in the USGS chapter (company figures), the owners as listed by USGS, and the share of the USGS estimate of $drc_ops_total tonnes for the country. The measures differ: some rows are sales or hydroxide output rather than mine output.</caption>
+      <thead><tr><th scope="col">Operation</th><th scope="col">Owners as listed</th><th scope="col" class="n">Cobalt, t</th><th scope="col" class="n">Share</th><th scope="col">Measure</th></tr></thead>
+      <tbody>
+$owner_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The two CMOC mines produced $cmoc_t tonnes of cobalt in hydroxide in 2024, against $cmoc_2023_t tonnes in 2023, and that is $cmoc_share of the USGS estimate for the country. The two Glencore operations produced $glen_t tonnes, $glen_share, and ERG's tailings plant $erg_share. Operations whose majority owner USGS describes as Chinese produced $cn_own_t tonnes, $cn_own_share. Three limits apply. The shares count each operation's whole output, not the owner's equity. The nationality test is narrow. $nationality_basis And company figures are set against a USGS estimate made on another basis. Modelled: if CMOC's equity of 71.25% to 80% is applied to the combined output of the two mines, whose split USGS does not give for 2024, CMOC's attributable share is $eq_lo to $eq_hi of the Congolese total. The industry association puts CMOC's 2025 output at $ci_cmoc_kt thousand tonnes and its share of the world market at $ci_cmoc_share, and writes: “$q_ci_majors” $s_myb_drc $s_cobalt_institute</p>
+  <p>The IEA describes the pattern in words without a share: “$q_iea_ownership” In Indonesia, USGS writes that four acid-leaching plants produced cobalt in 2023, “$q_usgs_myb_indonesia”. Ownership does not move the refining: the cobalt from CMOC's mines is counted in the DR Congo when it is mined and, if it is refined in China, in China when it is refined. $s_iea2026 $s_myb2023</p>
+
+  <h2>Where each market buys each form</h2>
+  <p>The table sets the leading exporter's share of world trade in each code beside the share that each of six markets bought from that exporter. Trade is by weight, with one row by value for 8105.20 because the code holds both hydroxide and metal. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is another country, it is named in brackets.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market and form">
+    <table>
+      <caption>World trade in $trade_year in tonnes (gross weight) unless stated, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. A market that imported less than 100 tonnes of a form is shown as such. BACI, customs net weight; the value row in nominal US dollars.</caption>
+      <thead><tr><th scope="col">Form</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The world shares describe the Chinese market. Under 8105.20 China took $int_cn_m of world trade by weight in $trade_year and bought $cn_int_drc of it from the DR Congo. South Korea bought $kr_int_drc of its 8105.20 imports from the DR Congo by weight and $kr_int_drc_v by value. The EU bought $eu_int_drc by weight and $eu_int_drc_v by value, against $eu_int_drc_base by weight in $base_year; its largest supplier by weight was the $eu_int_top ($eu_int_top_share). The United States, Japan and India bought none of their 8105.20 imports from the DR Congo; the United States bought mainly from $us_int_top ($us_int_top_share by weight) and Japan from $jp_int_top ($jp_int_top_share). For oxides and hydroxides the suppliers differ again: Finland supplied $us_ox_fi of US imports by weight, $jp_ox_fi of Japan's and $in_ox_fi of India's, and China supplied $kr_ox_cn of South Korea's and $eu_ox_cn of the EU's. China's own exports are small in these codes, $int_cn_x of 8105.20 by weight and $ox_cn_x of 2822.00. USGS writes: “$q_usgs_2026_china” What leaves China inside cathode materials and batteries is recorded under other codes. For the country of origin, the USGS chapter on the DR Congo writes: “$q_usgs_drc_exports” $s_baci $s_mcs2026</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_exports</div>
+    <figcaption class="note">Exports by the DR Congo, thousand tonnes gross weight: amber, ores and concentrates (2605.00); navy, intermediates and unwrought cobalt (8105.20). BACI; the 2002 edition of the nomenclature to 2016 and the 2017 edition from 2017. The 2002 wording of 8105.20 was not checked against the nomenclature text. The two series are not on one scale of cobalt content.</figcaption>
+  </figure>
+  <p>The form of Congolese exports has changed. Its exports of ore and concentrate peaked at $ore_peak_kt thousand tonnes in $ore_peak_year and were $ore_last_kt thousand tonnes in $trade_year, when world trade in ore was $ore_world_kt thousand tonnes and its largest importer $ore_lead_imp ($ore_lead_imp_share). Its exports under 8105.20 went from $drc_int_2012_kt thousand tonnes in 2012 to $drc_int_kt thousand in $trade_year. World trade counts re-exports twice; Namibia's place under 2822.00 is one example. $s_baci</p>
+
+  <h2>The export suspension and the quotas</h2>
+  <p>The measures are set by the Autorité de Régulation et de Contrôle des Marchés des Substances Minérales Stratégiques (ARECOMS), the Congolese regulator for strategic minerals. Its decisions and communiqués were not opened for this review: no website of the regulator was found and no copy of the texts was found elsewhere. The table therefore follows the IEA's policies database, which summarises the decisions, and USGS, the IEA's outlook and the state press agency where they add to it. USGS, February 2026: “$q_usgs_2026_ban” “$q_usgs_2026_quota” $s_iea_policy_ban $s_iea_policy_quota $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Congolese measures on cobalt exports">
+    <table>
+      <caption>Congolese measures on cobalt exports, as summarised by the sources named. Quota tonnages are cobalt content.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Measure or event</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$timeline_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The figures agree: the three monthly quotas of the fourth quarter of 2025 add to $q4 tonnes, the USGS figure, and the 2026 quota of $q_total tonnes is a base quota of $q_base and a strategic quota of $q_strat. One IEA passage gives the total quota as $q_iea_total tonnes. The 2026 quota is $q_share_2024 of the USGS estimate of 2024 output and $q_share_2025 of the 2025 estimate; the IEA writes: “$q_iea_quota_half” On the aim, the IEA says the quota was “$q_iea_aim”, and its database adds: “$q_iea_policy_revise” $s_iea2026 $s_iea_policy_quota $s_mcs2026</p>
+  <p>Two sources describe the allocation differently. The IEA writes: “$q_iea_quota_cmoc” It also writes that “$q_iea_quota_chinese”. The industry association writes, of the rule that shares quotas by past exports: “$q_ci_allocation” The two can be set side by side with the IEA's own figures. CMOC's 2026 quota of $q_cmoc tonnes is $q_cmoc_ratio of the $q_cmoc_out thousand tonnes the IEA reports it produced in 2025, and Glencore's quota of $q_glen tonnes is $q_glen_ratio of its $q_glen_out thousand tonnes. The two companies together hold $q_two_share of the 2026 total. $s_iea2026 $s_cobalt_institute</p>
+  <p>What followed, as the sources record it. The industry association writes that in 2025 “$q_ci_stockpiles”, that about $ci_41 thousand tonnes were exported before the ban, which set against the USGS estimate of 2025 output is $ci_41_share, and that there were “$q_ci_delays”. The IEA writes that “$q_iea_inventories” and that “$q_iea_cmoc_sales”, of the last quarter of 2025. It reports that “$q_iea_price” between the start of 2025 and April 2026, and writes: “$q_iea_deficit”. The industry association reports increases over 2025 of $ci_hydroxide_rise for hydroxide, $ci_sulphate_rise for sulphate and $ci_metal_rise for metal. USGS gives the US spot price of cathode as $spot_2024 dollars a pound in 2024 and an estimated $spot_2025 in 2025, and the London Metal Exchange cash price as $lme_2024 and $lme_2025. US imports rose from $us_imp_2024 to an estimated $us_imp_2025 tonnes, by $us_imp_change, and industry stocks from $us_stk_2024 to $us_stk_2025 tonnes; USGS writes: “$q_usgs_2026_us_imports” This note does not estimate what the measures caused. It covers the measures that the sources read describe, to the IEA database's update of 28 May 2026. A further suspension from 30 November 2026 has been reported in the press; no official text of it was opened, and it is not used here. $s_cobalt_institute $s_iea2026 $s_mcs2026</p>
+
+  <h2>Indonesia, the second producer, recovers cobalt with nickel</h2>
+  <p>Indonesia produced an estimated $id_2025_kt thousand tonnes of cobalt in 2025, $id_2025_rows of the USGS country rows, against $id_2024_kt thousand in 2024. The IEA writes: “$q_iea_indonesia” The industry association gives $ci_id_kt thousand tonnes and writes that “$q_ci_mhp”. The cobalt comes from acid-leaching plants that make nickel-cobalt hydroxide from laterite ore, and from nickel matte. It is traded under nickel codes, it is refined mainly in China and, on the industry association's figures, increasingly in Indonesia, and its plants were under majority Chinese ownership in 2023 according to USGS. The <a href="../nickel-chain/nickel-chain">nickel study</a> sets out the ore export ban behind those plants, their owners and the trade in the intermediates. $s_mcs2026 $s_iea2026 $s_cobalt_institute $s_myb2023 $s_nickel_study</p>
+
+  <h2>Batteries take most cobalt worldwide; superalloys take half of US use</h2>
+  <p>On the industry association's figures, world demand was $ci_demand thousand tonnes in 2025: electric vehicles $ci_ev thousand ($ci_ev_share), portable electronics $ci_port thousand, so that batteries in these two uses took $ci_batt_share, and superalloys $ci_super thousand ($ci_super_share). The IEA counts on another basis, energy technologies only: “$q_iea_energy_share”. On chemistry, the IEA writes: “$q_iea_lfp” It adds that “$q_iea_ncm”. USGS writes: “$q_usgs_2026_substitutes” How much cobalt a battery factory needs, and what replaces it, is set out in the <a href="../battery-chain/battery-chain">battery study</a>. $s_cobalt_institute $s_iea2026 $s_mcs2026 $s_battery_study</p>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS figures on use, recycling and import reliance are for the United States and are not world figures. In 2025 an estimated $us_super of US cobalt consumption went into superalloys, mainly for aircraft gas turbines, $us_chem into chemical applications, $us_othmet into other metallic uses and $us_carb into cemented carbides. The cobalt in purchased scrap was $us_recycling of estimated consumption. Net import reliance was $us_nir of apparent consumption. Imports of metal, oxide and salts from 2021 to 2024 came from Norway ($us_no), Finland ($us_fi), Canada ($us_ca) and Japan ($us_jp), none of which is a large miner of cobalt: the trade record shows the refiner, not the mine. The one US mine produced about $us_mine tonnes of cobalt in nickel concentrate in 2025, which was exported for processing. A US solicitation to buy $us_stockpile_t tonnes for the national stockpile over five years was published in 2025 and cancelled before the end of the year. $s_mcs2026</p>
+
+  <h2>What the customs records cover</h2>
+  <p>The table of trade by value below covers two codes, ore and 8105.20, the two the earlier page used. The value shares differ from the weight shares above because 8105.20 mixes low-value hydroxide with high-value metal: by value China took $int_cn_m_v of the code's trade in $trade_year, and China's own exports were $int_cn_x_v. Refined chemicals are under 2822.00, and sulphate under a basket that cannot be read. $s_baci</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What is not measured</h2>
+  <p>Mine output, refinery output and capacity by country, and trade by weight and value, are measured, with revisions; refinery figures stop at 2023 in the editions read. Several things are not. The trade record does not give the cobalt content of hydroxide, matte, oxide or sulphate, and it puts hydroxide and metal under one code and sulphate in a basket, so trade cannot be added up in tonnes of cobalt. The cobalt in Indonesian intermediates travels under nickel codes. World shares of output differ by source because the world totals differ: about $iea_world thousand tonnes for 2025 for the IEA, $world_2025_kt thousand for USGS and $ci_world thousand for the industry association. Ownership is reported for operations, not as a register of equity, and the nationality of several owners is not stated by USGS. The texts of the Congolese decisions were not opened. The trade record ends in 2024, before the suspension, so its effect on trade by country is not shown here. Stocks held by producers, traders and governments are not compiled in any source read beyond the US figures, so this note says nothing about how long an interruption could be absorbed and makes no estimate of the effect of one. No world figure for the share of cobalt recycled was read other than the industry association's estimate that recycling and secondary supply made about $ci_recycling of total supply in 2025.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “Cobalt has a mine problem in one country and a refining problem in another”. It gave “~70%” as the DR Congo's mine share, “~75%” as China's refining share, called a “meaningful” share of Congolese output artisanal, and said that battery makers had answered by “engineering cobalt down, not by finding new mines”. This revision gives the USGS shares by year and edition: $drc_2024 for 2024, $drc_2025_rows for 2025 in the USGS text, and $cn_ref_2023 of refined cobalt for China in 2023. USGS reports artisanal output at 3% of the Congolese total in 2023. Indonesian output grew from $id_2023 of the world total in 2023 to $id_2025_rows in 2025, so new supply did come, from nickel operations. The revision adds ownership, trade by weight and value for five codes and six markets, and the Congolese measures since February 2025. The previous chart of mine shares came from the atlas's own store and differed from the USGS yearbooks for several years, by 15 points in 2010. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables and quotations</a>, the <a href="out/cobalt_chain.json">evidence and calculations</a>, the <a href="out/cobalt_exposure.json">trade by weight and value and by market</a> and the <a href="out/cobalt_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../battery-chain/battery-chain">Battery chain</a><br><a href="../nickel-chain/nickel-chain">Nickel chain</a><br><a href="../graphite-chain/graphite-chain">Graphite chain</a></div><div><h4>Evidence</h4><a href="out/cobalt_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/cobalt_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

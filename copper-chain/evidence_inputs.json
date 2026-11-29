@@ -1,0 +1,189 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact. USGS tables are in thousand tonnes of copper content unless a block says otherwise. Where a share is this note's own division of two published numbers it is computed by the builder, not typed here.",
+  "sources": {
+    "mcs2026": {"title": "USGS Mineral Commodity Summaries 2026, Copper", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf", "vintage": "February 2026"},
+    "mcs2025": {"title": "USGS Mineral Commodity Summaries 2025, Copper", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-copper.pdf", "vintage": "January 2025"},
+    "myb2022": {"title": "USGS Minerals Yearbook 2022, Copper, tables 20 to 22", "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-copper.xlsx", "vintage": "advance release, data to October 2023"},
+    "myb2017": {"title": "USGS Minerals Yearbook 2017, Copper, table 20", "url": "https://pubs.usgs.gov/myb/vol1/2017/myb1-2017-copper.xlsx", "vintage": "data to May 2021"},
+    "myb2012": {"title": "USGS Minerals Yearbook 2012, Copper, table 20", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/myb1-2012-coppe.pdf", "vintage": "2012 edition"},
+    "myb2007": {"title": "USGS Minerals Yearbook 2007, Copper, table 20", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/myb1-2007-coppe.pdf", "vintage": "2007 edition"},
+    "myb2003": {"title": "USGS Minerals Yearbook 2003, Copper, tables 20 to 22", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/coppemyb03.xls", "vintage": "data to July 2004"},
+    "iea2026": {"title": "IEA, Global Critical Minerals Outlook 2026", "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026", "vintage": "16 July 2026"},
+    "iea2025": {"title": "IEA, Global Critical Minerals Outlook 2025, Overview of outlook for key minerals", "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals", "vintage": "2025 edition, web page"},
+    "icsg_forecast": {"title": "International Copper Study Group, Copper Market Forecast 2026/2027, press release", "url": "https://icsg.org/press-releases/", "vintage": "14 October 2026"},
+    "icsg_monthly": {"title": "International Copper Study Group, Copper: Preliminary Data for September 2026, press release", "url": "https://icsg.org/press-releases/", "vintage": "23 November 2026"},
+    "req": {"title": "Australian Government, Resources and Energy Quarterly, September 2026, chapter 11, Copper", "url": "http://web.archive.org/web/20261012153449/https://www.industry.gov.au/sites/default/files/2026-10/resources-and-energy-quarterly-september-2026.pdf", "vintage": "September 2026, archived copy"},
+    "wco_ch74": {"title": "World Customs Organization, HS Nomenclature 2017, Chapter 74", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1574_2017e.pdf", "vintage": "2017 edition"},
+    "wco_ch26": {"title": "World Customs Organization, HS Nomenclature 2017, Chapter 26", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf", "vintage": "2017 edition"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026 release, trade to 2024"}
+  },
+  "mine_production": {
+    "source": "mcs2026",
+    "world_2024": 23000, "world_2025": 23000,
+    "rows_2024": {"United States": 1050, "Australia": 765, "Canada": 515, "Chile": 5510, "China": 1840, "DR Congo": 2990, "India": 27, "Indonesia": 1010,
+                  "Kazakhstan": 724, "Mexico": 717, "Peru": 2740, "Poland": 400, "Russia": 1020, "Zambia": 823, "Other countries": 2850},
+    "rows_2025": {"United States": 1000, "Australia": 730, "Canada": 500, "Chile": 5300, "China": 1800, "DR Congo": 3200, "India": 23, "Indonesia": 710,
+                  "Kazakhstan": 710, "Mexico": 690, "Peru": 2700, "Poland": 410, "Russia": 1300, "Zambia": 940, "Other countries": 3000}
+  },
+  "refinery_production": {
+    "source": "mcs2026",
+    "world_2024": 27600, "world_2025": 29000,
+    "rows_2024": {"United States": 921, "Australia": 434, "Canada": 324, "Chile": 1940, "China": 12400, "DR Congo": 2560, "Germany": 597, "India": 545,
+                  "Indonesia": 349, "Japan": 1570, "Kazakhstan": 498, "South Korea": 604, "Mexico": 489, "Peru": 385, "Poland": 589, "Russia": 896,
+                  "Zambia": 189, "Other countries": 2310},
+    "rows_2025": {"United States": 850, "Australia": 460, "Canada": 320, "Chile": 1700, "China": 14000, "DR Congo": 2800, "Germany": 610, "India": 620,
+                  "Indonesia": 400, "Japan": 1400, "Kazakhstan": 500, "South Korea": 610, "Mexico": 480, "Peru": 340, "Poland": 560, "Russia": 950,
+                  "Zambia": 270, "Other countries": 2100}
+  },
+  "mcs2025_tables": {
+    "source": "mcs2025",
+    "note": "2023 figures and the first estimates for 2024. Kazakhstan 2023 and Russia 2023 are estimates.",
+    "mine_world_2023": 22600, "mine_world_2024": 23000,
+    "mine_2023": {"United States": 1130, "Australia": 778, "Canada": 500, "Chile": 5250, "China": 1820, "DR Congo": 2930, "India": 27, "Indonesia": 907,
+                  "Kazakhstan": 740, "Mexico": 699, "Peru": 2760, "Poland": 395, "Russia": 890, "Zambia": 712, "Other countries": 3020},
+    "mine_2024_first": {"United States": 1100, "Australia": 800, "Canada": 450, "Chile": 5300, "China": 1800, "DR Congo": 3300, "India": 30, "Indonesia": 1100,
+                        "Kazakhstan": 740, "Mexico": 700, "Peru": 2600, "Poland": 410, "Russia": 930, "Zambia": 680, "Other countries": 2700},
+    "refinery_world_2024_first": 27000, "refinery_china_2024_first": 12000
+  },
+  "history": {
+    "note": "World mine production by copper content. Each year from the latest USGS edition read that covers it; later revisions are not carried back.",
+    "years": {
+      "2000": {"source": "myb2003", "Chile": 4602.4, "Peru": 553.924, "DR Congo": 21.0, "China": 613.0, "world": 13200},
+      "2005": {"source": "myb2007", "Chile": 5320.5, "Peru": 1009.898, "DR Congo": 93.738, "China": 777.0, "world": 15000},
+      "2010": {"source": "myb2012", "Chile": 5418.9, "Peru": 1247.145, "DR Congo": 430.0, "China": 1200.0, "world": 16200},
+      "2015": {"source": "myb2017", "Chile": 5772.1, "Peru": 1700.818, "DR Congo": 995.805, "China": 1714.9, "world": 19200},
+      "2020": {"source": "myb2022", "Chile": 5733.1, "Peru": 2153.952, "DR Congo": 1566.218, "China": 1723.1, "world": 20600},
+      "2021": {"source": "myb2022", "Chile": 5624.9, "Peru": 2329.886, "DR Congo": 1774.692, "China": 1818.0, "world": 21100},
+      "2022": {"source": "myb2022", "Chile": 5328.3, "Peru": 2445.11, "DR Congo": 2347.414, "China": 1937.7, "world": 21900},
+      "2023": {"source": "mcs2025", "Chile": 5250, "Peru": 2760, "DR Congo": 2930, "China": 1820, "world": 22600}
+    },
+    "top_five_2000": {"source": "myb2003", "rows": {"Chile": 4602.4, "United States": 1440.0, "Indonesia": 1012.054, "Australia": 829.0, "Canada": 633.855}, "world": 13200},
+    "old_page_percent": {
+      "Chile": {"2000": 35, "2005": 36, "2010": 34, "2015": 30, "2020": 28, "2021": 26, "2022": 24, "2023": 23, "2024": 24},
+      "DR Congo": {"2000": 0, "2005": 1, "2010": 2, "2015": 5, "2020": 8, "2021": 9, "2022": 11, "2023": 14, "2024": 14},
+      "Peru": {"2000": 4, "2005": 7, "2010": 8, "2015": 9, "2020": 10, "2021": 11, "2022": 11, "2023": 12, "2024": 12}
+    }
+  },
+  "routes_2022": {
+    "source": "myb2022",
+    "note": "Table 20 (mine) and table 22 (refinery), tonnes of copper. Leaching, electrowon is copper made at or near the mine by solvent extraction and electrowinning; it is refined copper and never passes a smelter.",
+    "mine_world_t": 21900000, "mine_concentrates_t": 17600000, "mine_sxew_t": 4320000, "png_mine_t": 75800,
+    "mine": {"Chile": [5328300, 1414400], "DR Congo": [2347414, 1763135], "Peru": [2445110, 101182], "China": [1937700, 64200],
+             "United States": [1230000, 555000], "Zambia": [797000, 116600], "Mexico": [753900, 155000]}
+  },
+  "smelter_2022": {
+    "source": "myb2022",
+    "note": "Table 21, tonnes of copper content (USGS notes that many sources do not separate content from gross weight). United States figure is a USGS estimate.",
+    "world": 21600000, "world_primary": 18000000, "world_secondary": 3520000, "world_2018": 20100000,
+    "rows": {"China": 10390000, "Japan": 1586400, "Chile": 1112000, "Russia": 985000, "Zambia": 771500, "South Korea": 690000, "Poland": 560724,
+             "Germany": 476500, "India": 398400, "United States": 375000},
+    "china_primary": 8390000, "china_2018": 8597400
+  },
+  "refinery_2022": {
+    "source": "myb2022",
+    "note": "Table 22, tonnes.",
+    "world": 25900000, "world_sxew": 4320000, "world_secondary": 4240000, "world_2018": 24400000,
+    "rows": {"China": 11062000, "Chile": 2149300, "DR Congo": 1774550, "Japan": 1551100},
+    "china_primary": 8716000, "china_secondary": 2346000, "china_2018": 9291400, "congo_brazzaville_t": 9042,
+    "china_usage_share_2022": 0.56, "china_usage_note": "USGS text citing ICSG: China, including Hong Kong, 56% of world refined copper use in 2022"
+  },
+  "year_2000": {
+    "source": "myb2003",
+    "note": "Table 21 (smelter, gross weight) and table 22 (refinery).",
+    "smelter_world_gross_t": 12000000, "smelter_china_gross_t": 1200000,
+    "refinery_world_t": 14900000, "refinery_china_t": 1370800
+  },
+  "iea": {
+    "source": "iea2026",
+    "demand_kt": {
+      "note": "Annex, page 347. Refined copper, excluding the direct use of scrap.",
+      "2021": {"electricity_networks": 4189, "electric_vehicles": 264, "solar_pv": 707, "other_clean": 493, "other_uses": 19296, "total": 24950},
+      "2025": {"electricity_networks": 4544, "electric_vehicles": 794, "solar_pv": 1970, "other_clean": 695, "other_uses": 19772, "total": 27775},
+      "2040_cps": {"electricity_networks": 6693, "electric_vehicles": 2359, "solar_pv": 1755, "other_clean": 1015, "other_uses": 21757, "total": 33580},
+      "2040_steps": {"electricity_networks": 6631, "electric_vehicles": 3046, "solar_pv": 2219, "other_clean": 1177, "other_uses": 21911, "total": 34984},
+      "2040_hds": {"electricity_networks": 7181, "electric_vehicles": 4143, "solar_pv": 2626, "other_clean": 1719, "other_uses": 20051, "total": 35719}
+    },
+    "supply_kt": {
+      "note": "Annex, page 348. Base case.",
+      "mining": {"2021": 21457, "2025": 23227, "2030": 24571, "2040": 17183},
+      "mining_2025": {"Chile": 5485, "DR Congo": 3338, "Peru": 2726, "China": 1838, "Russia": 1145, "United States": 1101},
+      "refining": {"2021": 24965, "2025": 27955, "2030": 36383, "2040": 33710},
+      "refining_china": {"2021": 10378, "2025": 13069, "2030": 17121, "2040": 17221}
+    },
+    "gap_2035": 0.25, "gap_2035_previous_outlook": 0.30,
+    "lead_time_years": 17, "grade_decline_since_1991": 0.40,
+    "smelter_share_china_2005": 0.15, "smelter_share_china_2025": 0.5,
+    "utilisation_2025": {"outside_china_below": 0.70, "china": 0.85},
+    "secondary_share_of_demand": {"2024": 0.17, "2025": 0.18},
+    "sxew_share_of_primary_over": 0.15, "drc_leaching_share_2025": 0.45, "chile_leaching_share_2025": 0.20,
+    "us_cathode_net_imports_mt_2025": 1.5
+  },
+  "iea2025": {"source": "iea2025", "demand_growth_to_2040": 0.30, "gap_2035": 0.30},
+  "icsg": {
+    "forecast": {"source": "icsg_forecast", "mine_growth": {"2026": 0.013, "2027": 0.031}, "refined_growth": {"2026": 0.004, "2027": 0.034},
+                 "usage_growth": {"2026": 0.015, "2027": 0.025}, "balance_kt": {"2025": 419, "2026": 104, "2027": 368},
+                 "mine_kt_adjusted": {"2025": 23180, "2026": 23485, "2027": 24217}},
+    "monthly": {"source": "icsg_monthly", "mine_2025": 23181, "mine_capacity_2025": 28807, "utilisation_2025": 80.5,
+                "refined_2025": 28578, "secondary_refined_2025": 5348, "usage_2025": 28159, "balance_2025": 419,
+                "balance_2022_2024": {"2022": -579, "2023": -125, "2024": -24}, "china_usage_share": 0.59,
+                "balance_jan_sep_2026": 222, "exchange_stocks_oct_2026_t": 1068086}
+  },
+  "req": {"source": "req", "note": "Table 11.1. 2026 to 2027 forecasts, 2028 to 2031 projections, by the Office of the Chief Economist.",
+          "mine_kt": {"2025": 23654, "2026": 23792, "2027": 24339, "2030": 26297, "2031": 27082},
+          "refined_kt": {"2025": 28557, "2031": 32443}, "consumption_kt": {"2025": 27906, "2031": 32441},
+          "china_capacity_mt": {"2025": 13.6, "2031": 17}},
+  "united_states": {
+    "source": "mcs2026",
+    "mine_kt": {"2024": 1050, "2025": 1000}, "refined_imports_kt": {"2024": 903, "2025": 1700},
+    "concentrate_exports_kt": {"2024": 326, "2025": 340}, "net_import_reliance": {"2021": 0.44, "2022": 0.41, "2023": 0.42, "2024": 0.45, "2025": 0.57},
+    "refined_import_sources_2021_24": {"Chile": 0.68, "Canada": 0.16, "Peru": 0.07, "Mexico": 0.06, "other": 0.03},
+    "end_use": {"building construction": 0.42, "electrical and electronic products": 0.23, "transportation equipment": 0.18,
+                "consumer and general products": 0.10, "industrial machinery and equipment": 0.07}
+  },
+  "quotes": {
+    "iea_gap": {"source": "iea2026", "page": 135, "text": "Based on the project pipeline, global primary copper supply could face a 25% deficit in 2035 under today’s policy settings."},
+    "iea_narrowed": {"source": "iea2026", "page": 135, "text": "This has led to a slight narrowing of the projected deficit, from 30% in last year’s Outlook to over 25% in this year’s base case for 2035."},
+    "iea_basecase": {"source": "iea2026", "page": 17, "text": "Neither case considers projects that are in the very early stages of development, nor does it include theoretical projects for which resources might be adequate, but which have not been proposed."},
+    "iea_lead": {"source": "iea2026", "page": 135, "text": "lead times for new copper projects are long, at around 17 years from discovery to production"},
+    "iea_grade": {"source": "iea2026", "page": 135, "text": "the average global grade of copper mines having decreased by 40% since 1991"},
+    "iea_discovery": {"source": "iea2026", "page": 135, "text": "Of all the copper deposits discovered in the last 35 years, only 5% have been discovered in the last decade."},
+    "iea_smelter": {"source": "iea2026", "page": 130, "text": "Since 2005, China has accounted for over 90% of growth in global copper smelter output, lifting its share from around 15% to half of global supply in 2025."},
+    "iea_tc": {"source": "iea2026", "page": 130, "text": "The annual TC/RC benchmark, which is based on an agreement between Chilean miner Antofagasta and major Chinese smelters, settled at USD 0 per tonne in January 2026, the lowest level ever agreed in annual negotiations."},
+    "iea_utilisation": {"source": "iea2026", "page": 10, "text": "Smelter utilisation rates have also diverged sharply since 2020, falling below 70% outside China by 2025 while remaining around 85% in China."},
+    "iea_net_importer": {"source": "iea2026", "page": 132, "text": "Moreover, China remains a net importer of refined copper, making large-scale smelter closures unlikely."},
+    "iea_cuts": {"source": "iea2026", "page": 132, "text": "China’s top smelters have agreed to cut production capacity by over 10% in 2026, and the government has halted around 2 Mt of planned new smelting capacity to address the issue."},
+    "iea_refining_capacity": {"source": "iea2026", "page": 121, "text": "China accounts for just under 50% of global copper refining capacity"},
+    "iea_sxew": {"source": "iea2026", "page": 127, "text": "Over 15% of global primary copper output is produced via this route."},
+    "iea_drc_acid": {"source": "iea2026", "page": 127, "text": "The DRC is particularly vulnerable, with almost 45% of its total copper production using sulphuric acid leaching, compared to 20% for Chile."},
+    "iea_disruptions": {"source": "iea2026", "page": 126, "text": "On the supply side, there were major supply disruptions of 1.5 Mt in 2025, equivalent to over 6% of global mined supply for the year."},
+    "iea_deficit_2025": {"source": "iea2026", "page": 127, "text": "tipped the refined market into deficit"},
+    "iea_tariff": {"source": "iea2026", "page": 128, "text": "The prospect of tariffs on copper cathode led to net imports of 1.5 Mt of cathode to the United States and a build-up of 0.5 Mt on the COMEX, while inventories fell to low levels at Asian and European exchanges."},
+    "iea_scrap_flows": {"source": "iea2026", "page": 128, "text": "However, countries in Southeast Asia, such as Viet Nam and Thailand, have tightened their rules on scrap imports in recent years, leading to India and Pakistan emerging as two of the leading hubs for low-grade scrap processing."},
+    "iea_secondary": {"source": "iea2026", "page": 137, "text": "The share of demand met by secondary supply increased in 2025 to 18%, from 17% in 2024, following the increase in copper prices."},
+    "iea_conductivity": {"source": "iea2026", "page": 136, "text": "lower conductivity (around 60% of copper)"},
+    "iea_aluminium": {"source": "iea2026", "page": 136, "text": "Aluminium is the leading substitute for copper, with substitution already occurring in some applications, such as overhead power lines, heat exchangers and certain EV cabling."},
+    "iea_demand_2025": {"source": "iea2026", "page": 126, "text": "Global demand for refined copper reached almost 28 Mt in 2025, a robust increase of 3.7% from 2024."},
+    "iea_china_demand": {"source": "iea2026", "page": 126, "text": "Demand in China grew by almost 5%, led by particularly strong demand from the industrial and manufacturing sector."},
+    "iea25_demand": {"source": "iea2025", "text": "Copper is the material with the largest established market, and its demand is projected to grow by 30% over the same period."},
+    "iea25_gap": {"source": "iea2025", "text": "Copper and lithium are major exceptions where expected mined supply from announced projects falls short of projected demand in 2035, with implied deficits of 30% for copper and 40% for lithium in the STEPS."},
+    "icsg_balance": {"source": "icsg_forecast", "text": "World refined copper balance projections indicate a surplus of about 104,000 tonnes for 2026 and 368,000 tonnes for 2027"},
+    "icsg_caveat": {"source": "icsg_forecast", "text": "it should be noted that actual market balance outcomes have, on recent occasions, deviated from ICSG market balance forecasts due to unforeseen developments."},
+    "icsg_china": {"source": "icsg_monthly", "text": "China's share of total world refined copper usage is currently about 59%."},
+    "myb_refinery": {"source": "myb2022", "text": "China was the leading producer and accounted for 43% of world refinery production"},
+    "myb_usage": {"source": "myb2022", "text": "China (including Hong Kong) was the leading user of refined copper and accounted for 56% of worldwide consumption"},
+    "mcs_substitutes": {"source": "mcs2026", "text": "Aluminum substitutes for copper in automobile radiators, cooling and refrigeration tube, electrical equipment, and power cable."},
+    "mcs_scrap": {"source": "mcs2026", "text": "Copper recovered from scrap contributed about 30% of the U.S. copper supply"},
+    "mcs_tariffs": {"source": "mcs2026", "text": "Analysts attributed the increase primarily to uncertainty regarding the implementation of tariffs on U.S. imports of copper materials."},
+    "mcs_refined_sources": {"source": "mcs2026", "text": "Refined copper: Chile, 68%; Canada, 16%; Peru, 7%; Mexico, 6%; and other, 3%."},
+    "hs_2603": {"source": "wco_ch26", "text": "Copper ores and concentrates."},
+    "hs_7402": {"source": "wco_ch74", "text": "Unrefined copper; copper anodes for electrolytic refining."},
+    "hs_7404": {"source": "wco_ch74", "text": "Copper waste and scrap."}
+  },
+  "trade_boundaries": {
+    "260300": "Copper ores and concentrates (HS 2603). Gross weight of concentrate, not copper content. China takes most of it; the United States exports concentrate and imports almost none.",
+    "740311": "Refined copper cathodes (HS 7403.11). The DR Congo, whose mines make much of their copper as cathode on site, and Chile lead exports; China is the largest importer although it is also the largest refiner.",
+    "740811": "Refined copper wire over 6 mm (HS 7408.11), the code USGS lists for wire rod of refined copper. Exporters are spread.",
+    "740400": "Copper waste and scrap (HS 7404). Copper and copper-alloy scrap of every grade. Scrap used in the country where it is collected does not appear in trade."
+  }
+}

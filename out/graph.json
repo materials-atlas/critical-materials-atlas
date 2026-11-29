@@ -6653,14 +6653,20 @@
   },
   "cobalt-chain/record_cobalt.py": {
    "reads": [
-    "out/mined_years.json"
+    "cobalt-chain/",
+    "cobalt-chain/article.html.in",
+    "cobalt-chain/evidence_inputs.json",
+    "cobalt-chain/out/cobalt_exposure.json",
+    "cobalt-chain/out/cobalt_trade.json"
    ],
    "writes": [
+    "cobalt-chain/cobalt-chain.html",
     "cobalt-chain/out/cobalt_chain.json"
    ],
    "exit": 0,
    "secs": 0.2,
-   "code_sha": "c190598665a66d77"
+   "code_sha": "4cf6afb4f33ba01d",
+   "restored": 2
   },
   "copper-chain/extract_baci.py": {
    "reads": [
@@ -6700,14 +6706,20 @@
   },
   "copper-chain/record_copper.py": {
    "reads": [
-    "out/mined_years.json"
+    "copper-chain/",
+    "copper-chain/article.html.in",
+    "copper-chain/evidence_inputs.json",
+    "copper-chain/out/copper_exposure.json",
+    "copper-chain/out/copper_trade.json"
    ],
    "writes": [
+    "copper-chain/copper-chain.html",
     "copper-chain/out/copper_chain.json"
    ],
    "exit": 0,
-   "secs": 0.3,
-   "code_sha": "d4996eee0316e2ce"
+   "secs": 0.2,
+   "code_sha": "461a8c7a89b210cb",
+   "restored": 2
   },
   "cube_query.py": {
    "reads": [
@@ -7014,20 +7026,24 @@
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "b0ffe81669a57876",
+   "code_sha": "9c44cd211088d40e",
    "restored": 2
   },
   "germanium-chain/record_germanium.py": {
    "reads": [
-    "germanium-chain/"
+    "germanium-chain/",
+    "germanium-chain/article.html.in",
+    "germanium-chain/evidence_inputs.json",
+    "germanium-chain/out/germanium_trade.json"
    ],
    "writes": [
+    "germanium-chain/germanium-chain.html",
     "germanium-chain/out/germanium_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "df84aa1211f8babf",
-   "restored": 1
+   "code_sha": "6ed09e22a68ffe67",
+   "restored": 2
   },
   "grid-chain/build_goes.py": {
    "reads": [
@@ -7121,17 +7137,21 @@
   },
   "lithium-chain/record_lithium.py": {
    "reads": [
-    "__pycache__/usgs_mcs_cube.cpython-311.pyc",
-    "out/mined_shares.json",
-    "pipeline/data/usgs_mcs_history.parquet"
+    "lithium-chain/",
+    "lithium-chain/article.html.in",
+    "lithium-chain/evidence_inputs.json",
+    "lithium-chain/out/lithium_tonnage.json",
+    "lithium-chain/out/lithium_trade.json",
+    "out/mined_shares.json"
    ],
    "writes": [
+    "lithium-chain/lithium-chain.html",
     "lithium-chain/out/lithium_chain.json"
    ],
    "exit": 0,
-   "secs": 1.3,
-   "code_sha": "c8803922b30482ab",
-   "restored": 1
+   "secs": 0.1,
+   "code_sha": "9ed7b2c609418ef5",
+   "restored": 2
   },
   "magnesium-chain/record_magnesium.py": {
    "reads": [
@@ -7883,13 +7903,22 @@
    "restored": 2
   },
   "rare-earths-chain/record_rare_earths.py": {
-   "reads": [],
+   "reads": [
+    "out/export_controls_origins.json",
+    "rare-earths-chain/",
+    "rare-earths-chain/article.html.in",
+    "rare-earths-chain/evidence_inputs.json",
+    "rare-earths-chain/out/rare_earths_exposure.json",
+    "rare-earths-chain/out/rare_earths_trade.json"
+   ],
    "writes": [
-    "rare-earths-chain/out/rare_earths_chain.json"
+    "rare-earths-chain/out/rare_earths_chain.json",
+    "rare-earths-chain/rare-earths-chain.html"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "a16fe1ef55257349"
+   "code_sha": "45f3075d906c171d",
+   "restored": 2
   },
   "reconcile/backtest.py": {
    "reads": [
@@ -16046,18 +16075,22 @@
   },
   "graphite-chain/record_graphite.py": {
    "reads": [
-    "__pycache__/revision_note.cpython-311.pyc",
     "graphite-chain/",
-    "out/mined_years.json",
-    "out/usgs_revisions.json"
+    "graphite-chain/article.html.in",
+    "graphite-chain/evidence_inputs.json",
+    "graphite-chain/out/graphite_exposure.json",
+    "graphite-chain/out/graphite_trade.json",
+    "out/export_controls.json",
+    "out/export_controls_origins.json"
    ],
    "writes": [
+    "graphite-chain/graphite-chain.html",
     "graphite-chain/out/graphite_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "dd226de365d17878",
-   "restored": 1
+   "secs": 0.2,
+   "code_sha": "f155dde16351f705",
+   "restored": 2
   },
   "build_risk_hub.py": {
    "reads": [

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/rare-earths-chain/rare-earths-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+  blockquote { margin: .8rem 0; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--acc); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Rare earths · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>The rare earths are a group of 17 elements. The IEA writes: “$q_iea_rare” They leave the mine together in a mineral concentrate, are dissolved and separated into single-element oxides, and are then reduced to metals and made into alloys. The IEA calls the separation step the centre of the chain: “$q_iea_separation” This note sets out where each stage is, keeping mine output, separated oxides, metals and magnets apart, and light and heavy rare earths apart; what China imports for processing and from whom; where six importing markets buy; and what China's export controls cover, read from the official texts. Permanent magnets, the largest use by value, are the subject of the atlas's <a href="../magnet-chain/magnet-chain">magnet study</a>, which also covers their trade, and are not repeated here. $s_iea_ree</p>
+  <p><strong>Finding.</strong> China's share is higher at separation than at the mine. Of the rare earths mined in 2024, USGS puts China at $cn24, in tonnes of rare-earth oxide. For the four magnet rare earths, neodymium, praseodymium, dysprosium and terbium, the IEA gives China $iea_refined of refined output in 2024 against $iea_mined of mined output, a gap of $iea_gap points for the same elements and year. The European Commission put China at $ec_l of light and $ec_h of heavy rare-earth processing in 2016 to 2020. The feed comes partly from outside China. By weight, $mm_cn_share24 of the rare-earth compounds China recorded importing in 2024 (HS 284690) came from Myanmar, whose output USGS estimates from those same Chinese records, and most of the rest from Malaysia and Laos. Outside China, $big_markets bought between $big_lo and $big_hi of their imports of these compounds from China. $s_mcs2026 $s_iea_ree $s_ec2023 $s_comtrade $s_baci</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_shares</div>
+    <figcaption class="note">China's share, by stage and measure. Navy: production and processing (USGS, IEA, European Commission), each with its own scope and years. Teal: China's share of world exports by weight, $trade_year (BACI), for two customs codes that mix many products. The bars measure different things and are shown together only to set them side by side.</figcaption>
+  </figure>
+
+  <h2>Each stage measured on its own terms</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of rare earths by stage">
+    <table>
+      <caption>China's share by stage. Each row names its measure, year and source; rows from different sources are not a series. The IEA's 2025 refining figure is for the top supplier, which the release does not name.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">Measure</th><th scope="col" class="n">Year</th><th scope="col" class="n">China</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$stage_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The shares differ because the measures do. The USGS mine figure counts every rare earth in oxide equivalent; the IEA's counts four elements. For refining, the IEA writes of 2024: “$q_iea_refined” It gives the top three countries $iea_top3_ref of refined magnet rare earths and $iea_top3_mine of mined output, and names $iea_refiners as the notable industrial-scale refiners outside China. In a release of July 2026 it reported a fall: “$q_iea_news_refining” No source read gives output of rare-earth metals or alloys by country; the magnet study reports the same gap. $s_iea_ree $s_iea_news</p>
+
+  <h2>Where rare earths are mined</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Rare-earth mine production, 2024 and 2025">
+    <table>
+      <caption>Mine production, tonnes of rare-earth-oxide equivalent, and share of the published world total. USGS, 2026 edition; most figures are estimates. The fifth column is the 2025 edition's estimate for 2024, the last the British Geological Survey's figure for 2024, whose total is the sum of the countries it lists. * USGS: “$fn12” USGS writes Burma for Myanmar.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share</th><th scope="col" class="n">2025</th><th scope="col" class="n">Share</th><th scope="col" class="n">2024, 2025 edition</th><th scope="col" class="n">BGS, 2024</th></tr></thead>
+      <tbody>
+$mine_rows
+      </tbody>
+    </table>
+  </div>
+  <p>USGS puts world output at $w24 tonnes of rare-earth oxide in 2024 and $w25 in 2025, with China at $cn_t in both years. Of the 2024 total China had $cn24, the United States $us24, Australia $au24 and Myanmar $mm24; for 2025 China's share is $cn25. USGS's figure for China has been the state quota. Its 2025 edition notes: “$fn_quota” Its yearbook tables note: “$fn_myb” For 2023 it reported: “$q_quota23” On those figures ion-adsorption clays, which the IEA describes as having a “$q_iea_iac”, were $quota_ion of the mining quota. For 2025 it writes that “$q_quota25” $s_mcs2026 $s_mcs2025 $s_mcs2024 $s_myb2022 $s_mcs2026_yttrium</p>
+  <p>The estimates move a great deal between editions. The 2026 edition revised 2024 output for Thailand from $rev_th tonnes, Nigeria from $rev_ng, Myanmar from $rev_mm and Australia from $rev_au. USGS writes: “$q_revision” Five of the countries in the table, Myanmar among them, are estimated from China's import records. On the yearbook's figures China produced $cn18_t tonnes in 2018, $cn18 of a world total of $w18_t; by 2024 both had roughly doubled. On the British Geological Survey's figures China had $bgs_cn24 of the $bgs_total24 tonnes it records for 2024 and Myanmar $bgs_mm24. The atlas's <a href="../export-controls">export-controls study</a> used the British figures for 2021 to 2023, which give China $ec_bgs, and World Mining Data, which gives $ec_wmd. $s_mcs2026 $s_myb2022 $s_bgs</p>
+
+  <h2>Light and heavy rare earths are two supply chains</h2>
+  <p>The sources do not draw the line between light and heavy in the same place. USGS's chapter on heavy rare earths opens: “$q_usgs_heavy_def” It counts yttrium as heavy but leaves it out of those data. The European Commission's heavy group is $ec_hree, and its light group $ec_lree. The IEA writes: “$q_iea_classification” China's announcements speak of “<span lang="zh">中重稀土</span>” (medium and heavy rare earths) and in April 2025 included samarium, which the Commission counts as light, and scandium. A share for heavy rare earths is a share of whichever list its source uses. $s_mcs2026_heavy $s_ec2023 $s_iea_ree $s_mofcom18</p>
+  <p><strong>Mining.</strong> Ion-adsorption clays, which the IEA singles out for their heavy rare earths, were $quota_ion of China's 2023 mining quota. For the two heavy magnet rare earths, dysprosium and terbium, the IEA attributes over $iea_mm_dytb of 2024 extraction to Myanmar, where it describes the sector as “$q_iea_informal”. It puts Myanmar and China together at around $iea_83 of the heavy magnet rare earths extracted worldwide, against $iea_76 of the light ones. These are IEA figures for magnet rare earths only. $s_iea_ree $s_mcs2024</p>
+  <p><strong>Separation.</strong> The IEA writes: “$q_iea_hree_stages” The European Commission put China at $ec_l of light and $ec_h of heavy rare-earth processing in 2016 to 2020, the heavy figure covering every element on its list. Of the companies developing heavy-rare-earth capacity in the United States, USGS writes that “$q_usgs_heavy_us” It also reports: “$q_usgs_heavy_malaysia” $s_iea_ree $s_ec2023 $s_mcs2026_heavy</p>
+  <p><strong>Trade.</strong> No six-digit customs code separates light from heavy rare earths: metals of every element share 280530 and compounds share 284690. China's own ten-digit lines do separate them, as its export-control announcements show below. US customs has no line for each heavy rare earth either; USGS reports import sources from shipping records instead (see the United States section).</p>
+
+  <h2>Myanmar: output known only from China's import records</h2>
+  <p>No source read reports Myanmar's output from inside the country. USGS marks its figure for Burma: “$fn12” The British Geological Survey's figures for 2023 and 2024, $mm23_bgs and $mm24_bgs tonnes, match to the nearest hundred tonnes the gross weight of rare-earth compounds China recorded importing from Myanmar, $mm23_g and $mm24_g tonnes, though the survey describes its table as oxide equivalent. USGS's estimates, $mm23_u tonnes for 2023, $mm24_u for 2024 and $mm25_u for 2025, are $mm_ratio_lo to $mm_ratio_hi of that gross weight; its summaries do not state the conversion. The two official sources are therefore on different bases, and Myanmar's share of world output depends on which is used. $s_mcs2026 $s_mcs2025 $s_bgs $s_comtrade</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Myanmar rare-earth output estimates and China's recorded imports">
+    <table>
+      <caption>Myanmar. USGS estimates (tonnes of rare-earth oxide), the British Geological Survey's figure, and China's recorded imports from Myanmar of other rare-earth compounds (HS 284690): net weight of the product in tonnes and CIF value in million US dollars. The last column divides the latest USGS estimate by China's recorded weight.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">USGS, 2025 edition</th><th scope="col" class="n">USGS, 2026 edition</th><th scope="col" class="n">BGS</th><th scope="col" class="n">China's imports, t</th><th scope="col" class="n">USD million</th><th scope="col" class="n">USGS / China's tonnes</th></tr></thead>
+      <tbody>
+$myanmar_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The IEA describes the trade: “$q_iea_kachin” China's recorded imports from Myanmar fell from $mm23_g tonnes in 2023 to $mm24_g in 2024 and $mm25_g in 2025, and Myanmar's share of China's imports of these compounds from $mm_cn_share23 to $mm_cn_share24 and $mm_cn_share25. Earlier USGS figures moved too: the 2020 yearbook gave Myanmar $mm16 tonnes for 2016 and $mm20_old for 2020, and the 2022 yearbook revised 2020 to $mm20_new and gave $mm22 for 2022. In its yttrium chapter USGS writes that “$q_usgs_yttrium_burma” $s_iea_ree $s_comtrade $s_myb2020 $s_myb2022 $s_mcs2026_yttrium</p>
+  <p class="note">What the record cannot show. China's import records count what crosses the border declared under a customs code; informal shipments are not in them, and the IEA calls the sector largely informal and underreported. They give the weight of the product, not its rare-earth content, and do not separate heavy from light elements. Any Myanmar output sold elsewhere, or stocked, is not in them. In BACI, every tonne of Myanmar's recorded exports of these compounds goes to China, because BACI takes the figure from China's report. Laos, absent from USGS's country list, is in the same position: China recorded $la24 tonnes from Laos in 2024 and $la25 in 2025.</p>
+
+  <h2>What China imports for processing</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's recorded imports of rare-earth feed and products">
+    <table>
+      <caption>China's recorded imports by customs code, net weight in tonnes of product, and the leading suppliers in 2025. UN Comtrade, as reported by China. Rare-earth ore is China's own eight-digit line within the six-digit basket 2530.90; the other rows are six-digit codes.</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col">Leading suppliers, 2025</th></tr></thead>
+      <tbody>
+$china_imp_rows
+      </tbody>
+    </table>
+  </div>
+  <p>China recorded $ci_c24 tonnes of other rare-earth compounds in 2024: $mm_cn_share24 from Myanmar, $ci_my24 from Malaysia and $ci_la24 from Laos. Under its tariff line for rare-earth ores it recorded $ci_ore24 tonnes, $ci_ore_us24 from the United States, and under thorium ores and concentrates $ci_th24 tonnes, from Nigeria, Madagascar and Thailand, rising to $ci_th25 in 2025. Its recorded ore imports from the United States fell from $ci_ore_us24_t tonnes in 2024 to $ci_ore_us25_t in 2025, and USGS estimates that US exports of ores and compounds fell from $us_x24 to $us_x25 tonnes of oxide over the same years. The records do not show why. Its imports of rare-earth metals are small and come mainly from Vietnam. $s_comtrade $s_mcs2026</p>
+  <p>In world trade, reconciled by BACI, China took $cn_imp_share of the other rare-earth compounds traded by weight in $trade_year, $cn_imp_t tonnes, $cm_cn_mm of them from Myanmar, and exported $cn_exp_t tonnes, mostly to the $cn_exp_dest. It also took $th_cn of the $th_t tonnes of thorium ores and concentrates traded, which came mainly from $th_lead. The same rare earths can be counted twice in world trade, once as feed entering China and again as separated product leaving it. $s_baci</p>
+
+  <h2>Where six importing markets buy</h2>
+  <p>The table gives, for each code, world trade by weight, the leading exporter, and for each of six markets the tonnes it imported and the share that came from China. Where a market's largest supplier is another country, it is named in brackets. For China the column gives its largest supplier. The EU is treated as one market and trade between member states is left out. Trade is by customs net weight of the product, not rare-earth oxide; about $noweight of flows carry no weight and are left out of the shares.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of rare-earth imports from China, by market and code">
+    <table>
+      <caption>World trade in $trade_year, tonnes, the leading exporter, and each market's imports in tonnes with the share from China (largest supplier in brackets when not China). Markets buying under 50 tonnes get no share. CEPII BACI, six-digit codes in brackets.</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col" class="n">World trade, t</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China (largest supplier)</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Compounds (284690).</strong> Myanmar led world exports by weight in $trade_year with $cm_mm of $cm_t tonnes, all of it to China; China had $cm_cn, Malaysia $cm_my and Laos $cm_la. For importers outside China the picture is different: the United States bought $cm_us of its compounds from China, the EU $cm_eu, Japan $cm_jp and South Korea $cm_kr. India bought $cm_in from China, of only $cm_in_t tonnes. The EU changed supplier: in $base_year it bought $eu_ru_base of these compounds from Russia and $eu_cn_base from China, and in 2022 to $trade_year China supplied between $eu_cn_lo and $eu_cn_hi. The record does not show why. $s_baci</p>
+  <p><strong>Metals (280530).</strong> China sold $met_cn of the $met_t tonnes of rare-earth metal traded in $trade_year, against $met_cn_base in $base_year, and Vietnam $met_vn. By value the order reverses: Vietnam had $met_v_vn and China $met_v_cn. China's metal averaged about $$$met_uv_cn a kilogram and Vietnam's about $$$met_uv_vn, which suggests different metals under one code; the record does not show which. Japan took $met_jp_take of traded metal by weight and bought $met_jp_cn of it from China and $met_jp_vn from Vietnam. The EU bought $met_eu_cn of its small imports from China. Shipments from Australia to Malaysia declared under this code are concentrate for Malaysian separation, at a fraction of metal prices; the atlas leaves them out of the metal figures. $s_baci</p>
+  <p><strong>Cerium compounds (284610).</strong> China sold $ce_cn of the $ce_t tonnes traded. The EU bought $ce_eu_ru of its cerium compounds from Russia, $ce_eu_my from Malaysia and $ce_eu_cn from China. World trade counts re-exports twice. $hubs USGS notes for the United States that “$q_usgs_derived” $s_baci $s_mcs2026</p>
+
+  <h2>China's export controls, as written</h2>
+  <p>On 4 April 2025 China's Ministry of Commerce and General Administration of Customs issued Announcement 2025 No. 18, “<span lang="zh">$no18_title</span>” ($no18_title_en). It lists seven elements with their metals, alloys, targets, oxides and compounds, and three kinds of permanent-magnet material, with Chinese customs codes for reference, and states: “<span lang="zh">$no18_lic</span>” ($no18_lic_en) And: “<span lang="zh">$no18_force</span>” ($no18_force_en) On the magnets it notes: “<span lang="zh">$no18_mag</span>” ($no18_mag_en) $s_mofcom18</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Elements in Announcement 2025 No. 18">
+    <table>
+      <caption>Elements in Announcement 2025 No. 18, with the Chinese customs codes it gives for reference for the metal and the oxide, and the magnet material listed. English renderings are this note's translation.</caption>
+      <thead><tr><th scope="col">Control code</th><th scope="col">Element</th><th scope="col">Metal, reference code</th><th scope="col">Oxide, reference codes</th><th scope="col">Magnet material</th></tr></thead>
+      <tbody>
+$item_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The announcement is a licence requirement, not a ban. It does not list lanthanum, cerium, praseodymium or neodymium as elements, nor rare-earth ores; neodymium-iron-boron magnets are covered only when they contain terbium or dysprosium. USGS's 2026 edition reports how it has been applied: “$q_usgs_controls” A list of the Ministry's 2026 announcements, read on 29 November 2026, shows no notice that lifts it. $s_mofcom18 $s_mcs2026 $s_mofcom_list</p>
+  <p>On 9 October 2025 the Ministry issued six further announcements. No. 57 adds five elements, $no57_el, and states: “<span lang="zh">$no57_force</span>” ($no57_force_en) No. 56, “<span lang="zh">$no56_title</span>” ($no56_title_en), covers separation and magnet-making equipment, extractants, and “<span lang="zh">$no56_ore</span>” ($no56_ore_en), naming <span lang="zh">$no56_kinds</span> (bastnaesite, monazite and ion-adsorption ore). No. 61 requires a Chinese licence for some goods made abroad, including those containing Chinese rare-earth items “<span lang="zh">$no61_thr</span>” ($no61_thr_en). No. 62 covers “<span lang="zh">$no62_scope</span>” ($no62_scope_en). No. 55 covers superhard materials and No. 58 lithium batteries and graphite anode material. On 7 November 2025 Announcement No. 70 suspended all six: “<span lang="zh">$no70</span>” ($no70_en) On 9 November 2026 Announcement 2026 No. 58 extended it: “<span lang="zh">$no2658</span>” ($no2658_en) $s_mofcom57 $s_mofcom56 $s_mofcom61 $s_mofcom62 $s_mofcom55 $s_mofcom58 $s_mofcom70 $s_mofcom2658</p>
+  <p>USGS describes the October measure in two ways. Its rare-earths chapter names the five elements; its heavy rare-earths chapter writes: “$q_usgs_heavy_controls” The announcement itself lists five elements. Neither USGS chapter mentions the ores, equipment or technologies, which the suspended announcements covered. $s_mcs2026 $s_mcs2026_heavy $s_mofcom57</p>
+  <p class="note">The atlas's <a href="../export-controls">export-controls study</a> followed EU imports of gadolinium, terbium and dysprosium metals and compounds after the April 2025 control. China supplied $ec_hree_cn of those tonnes before it; imports from China fell from $ec_hree_pre tonnes a month in the two years to March 2025 to $ec_hree_post from November 2025 to April 2026, a series too small and erratic, the study found, to say whose supply moved, and the unit value of all imports rose $ec_hree_uv-fold. Its magnet result is discussed in the magnet study.</p>
+
+  <h2>The United States</h2>
+  <p>These figures are for the United States only, from USGS, in tonnes of rare-earth oxide; 2025 figures are estimates. US mines produced $us24_t tonnes of concentrate in 2024 and $us25_t in 2025, and US plants $us_cm24 and $us_cm25 tonnes of compounds and metals. Imports of compounds rose from $us_imp24 to $us_imp25 tonnes. Net import reliance for compounds and metals was $us_nir24 of apparent consumption in 2024 and $us_nir25 in 2025; for concentrates the country is a net exporter. Import sources of compounds and metals for 2021 to 2024 were $us_src. For the heavy rare earths, which have no customs line of their own, USGS gives shipping-record sources: $us_heavy. For yttrium China supplied $us_y_cn. USGS also notes: “$q_usgs_embedded” $s_mcs2026 $s_mcs2026_heavy $s_mcs2026_yttrium</p>
+
+  <h2>Uses</h2>
+  <p>USGS writes: “$q_usgs_enduse” “$q_usgs_other_uses” The IEA describes permanent magnets as “$q_iea_value”; its executive summary gives the value share as around 95%. Of the other uses it writes: “$q_iea_uses” It adds that “$q_iea_phosphors”. The magnet study follows the magnet chain from here. $s_mcs2026 $s_iea_ree</p>
+
+  <h2>What the customs codes cover</h2>
+  <p>No world customs code measures one rare earth or one stage. HS 2805.30 holds “rare-earth metals, scandium and yttrium, whether or not intermixed or interalloyed”, light and heavy together. Heading 28.46 holds compounds “of rare-earth metals, of yttrium or of scandium or of mixtures of these metals”, split only into cerium compounds (2846.10) and all others (2846.90), so separated oxides and the mixed compounds Myanmar ships as feed fall under one code. Ores have no six-digit code of their own. China's tariff places ores of rare-earth metals in line 25309020, inside 2530.90, the “other” mineral substances not elsewhere specified, and Announcement No. 56 cites that line for bastnaesite, monazite and ion-adsorption ore alike. Monazite, a phosphate mineral that carries thorium as well as rare earths (USGS gives it a depletion allowance on both contents), also appears under 2612.20, thorium ores and concentrates, a subheading that names thorium, not rare earths; China's imports under it come from Nigeria, Madagascar and Thailand. Magnets are in 8505.11, permanent magnets of metal, which also holds magnets with no rare earths; the magnet study treats that code. National lines go further: China's announcements cite ten-digit codes for single metals and oxides, and US lines separate cerium compounds, oxides or chlorides and carbonates. $s_wco28 $s_wco26 $s_wco25 $s_wco85 $s_tariff_db $s_mofcom56 $s_mcs2026 $s_mcs2025</p>
+  <p>The table below gives world trade by value for the two codes in the atlas's value extract. Read by value, rare-earth metal is led by Vietnam and compounds by Myanmar, whose shipments are feed to China. $s_baci</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars. Each code mixes many products.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Mine output, China's import records and world trade by weight are measured, with the disagreements shown above. Several things are not. No public source gives separated-oxide, metal or alloy output by country and element; the IEA's refining shares cover four magnet elements, and the Commission's processing shares are for 2016 to 2020. Myanmar's and Laos's output is known only through China's customs records, which miss informal trade and give product weight, not rare-earth content. China's figure is a quota, and the quota for 2025 was not published. No customs code separates light from heavy rare earths. Stocks held by producers, buyers and governments are not published, so this note says nothing about how long an interruption could be absorbed and makes no estimate of the effect of the controls. Rare earths contained in imported magnets and finished goods are not counted in any of the codes above.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “Rare earths are not rare — separating them is the whole game”. For mining it gave China about 70% and for separation about 85% (90% in the page description), the second figure without a year or a named measure, and said that separation gates magnets, phosphors, polishing and catalysts alike. It described the heavy rare earths as the tightest without a source, said that mines in Australia or the United States do not solve the problem, and read traded compounds as showing China's separation share. This revision gives each stage its own source, year and scope, separates light from heavy rare earths with the source for each split, traces the feed China imports and Myanmar's output through China's records, shows that by weight China is not the largest exporter of rare-earth compounds, reads six markets' imports, and quotes the export-control texts. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables and texts</a>, the <a href="out/rare_earths_chain.json">evidence and calculations</a>, the <a href="out/rare_earths_exposure.json">trade by weight and by market</a> and the <a href="out/rare_earths_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../magnet-chain/magnet-chain">Rare-earth magnet chain</a><br><a href="../export-controls">Export-controls study</a><br><a href="../phosphate-food-chain/phosphate-food-chain">Phosphate and food chain</a></div><div><h4>Evidence</h4><a href="out/rare_earths_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/rare_earths_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

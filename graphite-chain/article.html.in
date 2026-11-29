@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/graphite-chain/graphite-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+  blockquote.src { margin: .8rem 0; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--acc); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Graphite · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Graphite reaches industry by two routes. Natural graphite is mined as crystalline flake, as finer amorphous graphite or, in Sri Lanka only, as vein graphite. Synthetic graphite is made by baking and graphitising petroleum or needle coke. USGS lists batteries, brake linings, lubricants, powdered metals, refractories and steelmaking among the uses of natural graphite. Synthetic graphite also goes into batteries, and into the electrodes of electric arc furnaces: “$q_electrode” In a lithium-ion cell the negative electrode, the anode, is mostly graphite. For natural graphite this means a further stage: “$q_spg_def” Synthetic graphite is made into anode material directly. This note keeps four things apart: natural graphite at the mine, synthetic graphite, spherical and coated anode material, and electrodes. Cell making and the anode inside the cell are covered by the atlas's <a href="../battery-chain/battery-chain">battery-chain study</a> and are not repeated here. $s_mcs2026 $s_myb2022</p>
+  <p><strong>Finding.</strong> China leads every stage that is measured, but the stages are measured in different ways, and its share runs from about two-thirds to over 95% in production and from about a third to two-thirds in the trade of natural flake and synthetic graphite. On USGS figures China had $cn24 of the natural graphite mined in 2024. Synthetic graphite is the larger route by weight: the IEA puts its output above 4.3 million tonnes in 2024, against $w24_t million tonnes of natural graphite in the USGS table. For battery-grade graphite the IEA puts China's share above 95%. In trade the picture differs by form: in $trade_year China sold $fl_cn of the natural graphite in powder or flakes traded, by weight, and $sy_cn of the artificial graphite, up from $sy_cn_base in $base_year. China's recorded flake exports, $cn_exp tonnes in $trade_year, were small beside its output, while its artificial graphite made up $sy_jp, $sy_kr and $sy_in of what Japan, South Korea and India bought. China's imports of flake fell from $cn_imp_base tonnes in $base_year to $cn_imp in $trade_year, and Mozambique, which sent $mz_cn_base of its flake exports to China in $base_year, sent $mz_cn in $trade_year. $s_mcs2026 $s_iea_gcmo2025 $s_baci</p>
+
+  <h2>Four stages, four measures</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share at each stage of the graphite chain">
+    <table>
+      <caption>China's share by stage, with the year, what is counted and the source. The shares come from different sources and denominators and do not add up along the chain. Quotation marks show where a source gives words, not a number.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">Year</th><th scope="col">China's share</th><th scope="col">What is counted</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$stage_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Where natural graphite is mined</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Natural graphite mine production, 2024 and 2025">
+    <table>
+      <caption>Mine production of natural graphite, tonnes, and share of the published world total. USGS, 2026 edition; 2025 figures are estimates and the 2025 world total is rounded to two significant figures. The last column gives the British Geological Survey's figure for 2024, whose world figure is the sum of the countries it lists.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share</th><th scope="col" class="n">2025</th><th scope="col" class="n">Share</th><th scope="col" class="n">BGS, 2024</th></tr></thead>
+      <tbody>
+$mine_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The 2026 USGS edition puts China at $cn24_t million tonnes of the $w24_t million tonnes of natural graphite mined in 2024, which is $cn24. For 2025 its table gives China $cn25_t million tonnes of a world total rounded to $w25_t million, which is $cn25, or $cn25_rows of the sum of the country rows ($w25_rows million tonnes). The text of the same edition says: “$q_text82” The table and the text do not agree for 2025; the 82% in the text matches the table's 2024 figures. Madagascar was second in both years, and Tanzania's output went from $tz24_t tonnes in 2024 to $tz25_t in 2025, both estimates. USGS adds: “$q_flake” $s_mcs2026</p>
+  <p>The figures for 2024 moved between editions. USGS writes: “$q_rev” The 2025 edition had put Mozambique at $rev_mz_old tonnes for 2024; the 2026 edition gives $rev_mz_new. It had put Brazil at $rev_br_old tonnes; the 2026 edition gives $rev_br_new. The world total for 2024 went from $rev_w_old to $rev_w_new million tonnes, with China unchanged, so on the 2025 edition China's 2024 share was $rev_cn_old. That edition's text said: “$q_text78” It also said: “$q_type” $s_mcs2025</p>
+  <p>Flake and amorphous graphite are different goods, and China's share differs between them. In the 2022 yearbook tables, the latest by type, China had $flake22 of world crystalline flake output and $amor22 of amorphous output, and flake was $flake_world22 of all natural graphite. $s_myb2022</p>
+  <p class="note">The British Geological Survey's figures for 2024 add to $bgs_total million tonnes, and on them China had $bgs_cn. They are on a different basis: India is given as $bgs_in tonnes of crude output, against $in24_t tonnes in the USGS table, and France is listed at $bgs_fr tonnes, a country USGS does not list as a producer. The previous version of this page charted these figures, without naming their source. The atlas's <a href="../export-controls">export-controls study</a> uses the same agency's figures for 2021 to 2023 ($ec_bgs for China) and World Mining Data ($ec_wmd). $s_bgs</p>
+
+  <h2>Synthetic graphite and anode material</h2>
+  <p>Synthetic graphite outweighs natural graphite. The IEA writes: “$q_iea_syn” and “$q_iea_cons” It puts synthetic graphite supplied for battery anodes at about 1.55 million tonnes and spherical natural graphite at 310,000 tonnes: “$q_iea_synanode” and “$q_iea_sph24” On the natural route the IEA's figures imply about 2.5 tonnes of flake for each tonne of refined anode material: “$q_iea_natanode” These are IEA figures; the USGS tables do not cover synthetic graphite outside the United States. $s_iea_gcmo2025</p>
+  <p>For China's share of synthetic graphite two sources disagree, and they may count different things. The USGS yearbook, citing the consultancy Benchmark Mineral Intelligence, says for all synthetic graphite: “$q_syn22” The IEA, in its paragraph on battery anodes, says: “$q_iea_synctl” Neither gives a world table by country. $s_myb2022 $s_iea_gcmo2025</p>
+  <p>For the anode stage the sources give words or rounded shares, not country tables. The USGS yearbook, again citing Benchmark, writes of spherical purified graphite: “$q_spg22” It adds that “$q_outside”, and that “$q_coat” (citing Roskill, 2020). The IEA writes: “$q_iea95” and “$q_iea_sph” For the next stage, anode active material in electric-car batteries, the IEA's 2026 figure is given in the <a href="../battery-chain/battery-chain">battery-chain study</a>: “$q_aam” $s_myb2022 $s_iea_gcmo2025 $s_iea_gevo2026</p>
+  <p>New capacity is being built, and some of it is Chinese capacity outside China. USGS reports for 2025: “$q_spg25” and “$q_spg_rec” It adds: “$q_indonesia” and “$q_elsewhere” In the United States: “$q_us_spg” On substitution it writes: “$q_subst” $s_mcs2026</p>
+  <p>The two products also go to different uses. USGS, citing the consultancy Project Blue, writes: “$q_enduse” $s_myb2022</p>
+
+  <h2>How each form is traded, and where six markets buy</h2>
+  <p>The table sets the leading exporter of each form beside the share that each of six markets bought from it. Trade is by customs net weight of the product. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets. What each code holds matters here. Natural graphite in powder or flakes (250410) covers natural graphite in powder form whatever its processing, so the six-digit code used in world trade does not separate flake concentrate from spherical graphite. Artificial graphite (380110) holds synthetic graphite of every grade, anode powder among it. No six-digit code identifies coated anode material. The furnace-electrode code (854511) holds carbon electrodes of any kind used for furnaces, not only graphite electrodes for steel, and the record does not separate them; Iceland was its largest buyer, with $el_is of imports. $s_wco_ch25 $s_wco_ch38 $s_wco_ch85 $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market and form of graphite">
+    <table>
+      <caption>World trade in $trade_year, tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. Markets that bought less than 500 tonnes get no share. CEPII BACI, customs net weight, six-digit codes in brackets.</caption>
+      <thead><tr><th scope="col">Form (code)</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_china</div>
+    <figcaption class="note">Share of each market's imports, by weight, bought from China in $trade_year: natural graphite in powder or flakes (250410) and artificial graphite (380110). CEPII BACI.</figcaption>
+  </figure>
+  <p><strong>Synthetic graphite.</strong> China sold $sy_cn of the $sy_t tonnes of artificial graphite traded in $trade_year, against $sy_cn_base in $base_year, $sy_cn_22 in 2022 and $sy_cn_23 in 2023. Next came $sy_2 and $sy_3. China's recorded exports went from $sy_cn_x_base to $sy_cn_x tonnes; in $trade_year the largest buyers were $sy_dest. Japan bought $sy_jp of its artificial graphite from China, South Korea $sy_kr, India $sy_in, the United States $sy_us and the EU $sy_eu. The code mixes anode powder with other grades, so these shares are for synthetic graphite as a whole. $s_baci</p>
+  <p><strong>Natural flake.</strong> China sold $fl_cn of the $fl_t tonnes of natural graphite in powder or flakes traded in $trade_year, against $fl_cn_base in $base_year; Mozambique ($fl_mz) and Madagascar ($fl_mg) came next. China's export share is far below its share of output: its recorded flake exports of $cn_exp tonnes compare with the $cn24_t million tonnes of natural graphite USGS gives it for 2024. Buyers differ. South Korea bought $fl_kr of its flake from China and Japan $fl_jp. The United States bought $fl_us from China and $fl_us_ca from Canada. The EU bought $fl_eu from China, $fl_eu_mz from Mozambique and $fl_eu_mg from Madagascar. India bought $fl_in from China and most of the rest from Madagascar ($fl_in_mg) and Mozambique ($fl_in_mz). World trade counts re-exports twice: in 2023 the United Arab Emirates, which USGS does not list as a producer, had $uae23 of flake exports. $s_baci</p>
+  <p><strong>Other forms.</strong> In other natural graphite (250490) China led with $no_cn of $no_t tonnes and Tanzania followed with $no_tz; Tanzania supplied $no_cn_tz of what China bought in this code. The recorded tonnage in this code is unreliable: the value extract has $no_t21 tonnes for 2021 and $no_t22 for 2022. Graphite preparations and semi-manufactures (380190), a code that China's control lists refer to, were led by China with $pp_cn, and Japan bought $pp_jp of its imports there from China. In furnace electrodes (854511) China had $el_cn of $el_t tonnes and the Netherlands $el_nl, and the United States bought $el_us_in of its electrodes from India. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of world exports by form of graphite">
+    <table>
+      <caption>China's share of world exports by weight, by form and year. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Form</th><th scope="col" class="n">2019</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
+      <tbody>
+$china_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Where African flake goes.</strong> In $base_year Mozambique exported $mz_t_base tonnes of flake and sent $mz_cn_base of it to China; Madagascar sent $mg_cn_base of its flake to China. In $trade_year Mozambique exported $mz_t tonnes, of which $mz_cn went to China; its largest buyers were $mz_top. Madagascar sent $mg_cn. Mozambique's recorded flake exports in $trade_year are larger than the $rev_mz_new tonnes USGS now gives for its 2024 output; the record does not show whether the difference is stock, reporting or the revision. China's recorded imports of flake fell from $cn_imp_base tonnes to $cn_imp, led in $trade_year by $cn_sup, while its exports went from $cn_exp_base to $cn_exp tonnes, led by $cn_dest. USGS writes of 2025: “$q_mozambique” The trade record does not show why the destinations changed. The six-digit code does not show whether the flake bought by India or Indonesia went into anode material. $s_baci $s_mcs2026</p>
+
+  <h2>China's export controls: what the texts cover</h2>
+  <p>On 20 October 2023 China's Ministry of Commerce and General Administration of Customs issued Announcement 2023 No. 39. It replaced temporary controls in place since 2006: “$q39_pre” ($q39_pre_en) Under it the two items below may not be exported without a licence. $s_mofcom39</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Graphite items in Announcement 2023 No. 39">
+    <table>
+      <caption>Graphite items in Announcement 2023 No. 39, in the original, with a translation made for this note. The reference codes are China's ten-digit customs codes.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">Translation</th></tr></thead>
+      <tbody>
+$item_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Clause 2 lifted the rest of the 2006 list: “$q39_c2” ($q39_c2_en) Clause 9 reads: “$q39_force” ($q39_force_en) The controlled items therefore cover natural flake and spherical graphite as such, whatever their purity, and synthetic graphite only above the stated purity, strength and density. Amorphous natural graphite is not named. In world trade the reference codes of the natural-graphite item fall within 250410, 380190, 382499 and 681519, and those of the synthetic item within 380110, 380190 and 681519. Only part of 380110 is covered, by purity, strength and density, so the trade tables above cannot show how much of the synthetic graphite traded needed a licence. $s_mofcom39</p>
+  <p>USGS reported a fall in China's exports in the months that followed: “$q_ce_flake” It added: “$q_ce_early” and “$q_ce_lic” For spherical graphite: “$q_ce_sph” The IEA writes of the licences: “$q_permits” $s_mcs2025 $s_iea_gcmo2025</p>
+  <p>On 3 December 2024 Announcement 2024 No. 46 added, in clause 2: “$q46” ($q46_en) That clause was suspended by Announcement 2025 No. 72: “$q72” ($q72_en) On 24 November 2026 the Ministry published Announcement 2026 No. 59, dated 23 November: “$q59” ($q59_en) $s_mofcom46 $s_mofcom72 $s_mofcom59</p>
+  <p>On 9 October 2025 Announcement 2025 No. 58 listed lithium batteries, cathode materials and the graphite anode items below, with the equipment and technology to make them. It stated: “$q58_force” ($q58_force_en) On 7 November 2025, the day before, Announcement 2025 No. 70 suspended it with five other announcements: “$q70” ($q70_en) On 9 November 2026 Announcement 2026 No. 58 extended the suspension: “$q2658” ($q2658_en) So the graphite anode controls announced in October 2025 have not applied. $s_mofcom58 $s_mofcom70 $s_mofcom2658</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Graphite anode items in Announcement 2025 No. 58">
+    <table>
+      <caption>Graphite anode items in Announcement 2025 No. 58, section 3, in the original (headings only for equipment and technology), with a summary translation made for this note. The second item's code is printed as 3C902 in the announcement.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">Translation</th></tr></thead>
+      <tbody>
+$no58_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The atlas's <a href="../export-controls">export-controls study</a> tested the 2023 control on EU monthly imports of natural graphite in powder or flakes only (CN 2504 10 00), the line it locked before looking at the data; it left out other natural graphite and artificial graphite, and its US half has no reading because the comparison goods failed. Imports from China averaged $ec_pre tonnes a month in its pre-period and $ec_post in months 7 to 12 after the control, China held $ec_share of EU tonnes before, and the unit value of all EU imports moved by a factor of $ec_uv; as filed, the reading is untestable. It notes that the 2023 announcement revised controls in place since 2006, which the text above confirms. This page uses whole years from a different database, and its $trade_year figure for the EU's flake bought from China, $fl_eu, is close to that study's figure. This page also reports synthetic graphite, which that study did not test, and does not estimate any effect of the controls.</p>
+
+  <h2>The United States: imports, uses and reliance</h2>
+  <p>These figures are for the United States only. No natural graphite was mined there in 2025, and net import reliance was 100%. Imports were $us_imp24 tonnes in 2024 and $us_imp25 in 2025, an estimate, of which $us_flake was flake and high-purity graphite and $us_amor amorphous; apparent consumption was $us_ac25 tonnes. For 2021 to 2024 USGS gives the import sources as $us_src and other $us_other, with Hong Kong counted with China. USGS also reports: “$q_us_anode” and “$q_us_anode_src” and “$q_duties” The 2025 edition reported: “$q_tariff” $s_mcs2026 $s_mcs2025</p>
+  <p>The yearbook adds, for 2022: “$q_us_use” It writes that “$q_us_syn”, that US production of synthetic graphite was $us_syn22 tonnes against imports of $us_synimp22, and that “$q_hp” Imports of graphite electrodes were $us_el22 tonnes, from India, Mexico, China and Russia in shares of $us_el_src. $s_myb2022</p>
+
+  <h2>The European Union</h2>
+  <p>The European Commission's 2023 study gives figures for natural graphite at the extraction stage, averaged over 2016 to 2020: global supply $eu_gl; EU sourcing $eu_src; import reliance $eu_ir; and $eu_eol of demand met from end-of-life recycling. It lists batteries and refractories for steelmaking among the uses. It gives no figure for synthetic graphite or anode material. The EU's own trade in $trade_year is in the tables above. $s_ec2023</p>
+
+  <h2>What remains open</h2>
+  <p>Natural graphite output and trade are measured, with the disagreements shown above. Several things are not. No public source read for this note gives synthetic graphite output, spherical graphite output or anode material output by country in a table; the shares for those stages are rounded figures or words from the IEA and from consultancies cited by USGS. The world trade codes do not separate spherical or coated anode material from flake or from other synthetic graphite, so no trade figure on this page measures the anode stage. Stocks held by producers and buyers are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of the controls.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “Every lithium battery has a graphite anode — and China makes almost all of it”. It gave China about 80% of natural graphite mining in the text and charted about 74% for 2024 from British Geological Survey figures without naming them, said China made roughly 95% of spherical, coated anode graphite, said flake from Madagascar or Mozambique was typically shipped to China, and said the December 2023 controls put the anode step under licence. This revision prints the USGS 2024 and 2025 figures and the disagreement between its table and text, gives the anode-stage shares in the words of the IEA and of the consultancies cited by USGS, reads the export-control announcements in the original, including the October 2025 anode controls and their suspension, and adds trade by weight for each form and six importing markets, in which China's flake imports from Africa fell sharply after 2019. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>What the customs records cover</h2>
+  <p>The table below gives world trade by value for the three codes held in the atlas's value extract. Graphite preparations (380190) and furnace electrodes (854511) are in the weight table above. $s_baci</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/graphite_chain.json">evidence and calculations</a>, the <a href="out/graphite_exposure.json">trade by weight and by market</a> and the <a href="out/graphite_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../battery-chain/battery-chain">Battery chain</a><br><a href="../ev-chain/ev-chain">Electric-vehicle chain</a><br><a href="../export-controls">Export-controls study</a></div><div><h4>Evidence</h4><a href="out/graphite_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/graphite_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

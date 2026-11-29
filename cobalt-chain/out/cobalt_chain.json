@@ -1,295 +1,5319 @@
 {
   "title": "Cobalt chain",
+  "h1": "The DR Congo mined 75% of cobalt in 2024 and shipped it as hydroxide, almost all to China, which made 82% of refined cobalt in 2023",
+  "deck": "Two mines majority-owned by CMOC Group of China produced half of the Congolese output in 2024. By weight, the DR Congo supplied 88% of world trade under HS 8105.20, the code for cobalt intermediates and unwrought cobalt, and China bought 90% of that trade; the United States, Japan and India bought none of their imports under the code from the DR Congo. In 2025 the DR Congo suspended exports and then capped them at 96,600 tonnes of cobalt a year for 2026 and 2027, 43% of its 2024 output.",
+  "published": true,
+  "version": "2026-11-29",
   "chokepoint": {
     "product": "Battery cobalt",
-    "stage": "Mine + refine",
+    "stage": "Mining (Congo) and refining (China)",
     "mechanism": "byproduct",
-    "physics": "A by-product of Congolese copper; can't be mined alone, then refined in China",
-    "holder": "China refine",
-    "share": "~75%",
+    "physics": "Cobalt is recovered mostly as a by-product of copper in the DR Congo and of nickel in Indonesia. The DR Congo turns its ore into crude hydroxide, and 99% of its 2024 shipments under HS 8105.20 went to China, which refines it into salts, oxides and metal. Since February 2025 Congolese exports have been suspended and then held to quotas set by ARECOMS",
+    "holder": "DR Congo (mine output) · China (refining) · CMOC Group of China (majority owner of the two largest Congolese mines)",
+    "share": "75% of cobalt mine output (2024, USGS); 82% of refined cobalt (2023, USGS); 88% of world trade under HS 8105.20 by weight (2024, BACI); 51% of Congolese output from the two CMOC mines (2024, USGS)",
     "control": "—",
     "conf": "estimate"
   },
-  "published": true,
-  "related": [
-    {
-      "href": "../battery-chain/battery-chain",
-      "label": "Battery chain"
-    },
-    {
-      "href": "../nickel-chain/nickel-chain",
-      "label": "Nickel chain"
-    },
-    {
-      "href": "../graphite-chain/graphite-chain",
-      "label": "Graphite / anode chain"
-    }
-  ],
-  "accent": "#3a5a8a",
-  "eyebrow": "Product-chain pilot · a battery metal with two chokepoints",
-  "h1": "Cobalt has a mine problem in one country and a refining problem in another",
-  "deck": "Cobalt strengthens the cathode in many lithium-ion batteries — and it carries two separate concentrations. Roughly 70% is mined in the Democratic Republic of the Congo, a share that also raises artisanal-mining and child-labour concerns; and about three-quarters is refined in China. Battery makers have responded by engineering cobalt down, not by finding new mines.",
-  "byline": "DRC mine (~70%, some artisanal) ≠ China refining (~75%) ≠ cathode ≠ the cell (and chemistry is cutting it out)",
-  "correction": "Cobalt is a double chokepoint plus an ethics problem. The DR Congo mines ~70% of it — much as a by-product of copper, and a meaningful slice from artisanal miners in hazardous conditions — while China refines ~75% of the world's cobalt regardless of where it is dug. The industry's main answer has not been new supply but new chemistry: LFP and high-nickel low-cobalt cathodes cut the cobalt per cell, shrinking the exposure from the demand side.",
-  "stats": [
-    {
-      "v": "~70%",
-      "l": "of cobalt is mined in the DR Congo (Indonesia now ~15%)",
-      "conf": "measured"
-    },
-    {
-      "v": "~75%",
-      "l": "of cobalt is refined in China — wherever it was mined",
-      "conf": "estimate"
-    },
-    {
-      "v": "artisanal",
-      "l": "a meaningful DRC share is artisanal — child-labour and safety concerns",
-      "conf": "estimate"
-    },
-    {
-      "v": "engineered down",
-      "l": "LFP and low-cobalt cathodes are cutting cobalt per battery",
-      "conf": "estimate"
-    }
-  ],
-  "history": {
-    "title": "The DR Congo's grip tightened, 2000 → 2024",
-    "conf": "measured",
-    "note": "BGS/USGS mine production, from the atlas's own data. The DR Congo's share of cobalt mining rose from ~21% in 2000 to a ~75% peak, easing to ~70% by 2025 as Indonesia surged to ~15% (a nickel by-product); note that the DRC's 2025 export quota cut its MARKETED supply further (IEA reports ~two-thirds sold). Older producers (Canada, Russia, Zambia) had faded as Congolese copper-cobalt output surged. The mine concentration is real — but so is the second one, in refining, which no mine-side chart shows.",
-    "revision": "The most recent year on this chart is a first estimate. Measured across the USGS editions 1996-2026, the world cobalt total ends up a median 5.7% from its first printing (3.6% over the last ten years; the largest move was 29.0%), with no consistent direction.",
-    "series": [
-      {
-        "label": "DR Congo",
-        "points": [
-          {
-            "y": 2000,
-            "v": 21
-          },
-          {
-            "y": 2005,
-            "v": 41
-          },
-          {
-            "y": 2010,
-            "v": 71
-          },
-          {
-            "y": 2015,
-            "v": 58
-          },
-          {
-            "y": 2020,
-            "v": 67
-          },
-          {
-            "y": 2021,
-            "v": 70
-          },
-          {
-            "y": 2022,
-            "v": 70
-          },
-          {
-            "y": 2023,
-            "v": 69
-          },
-          {
-            "y": 2024,
-            "v": 75
-          }
-        ]
-      },
-      {
-        "label": "Indonesia",
-        "points": [
-          {
-            "y": 2000,
-            "v": 2
-          },
-          {
-            "y": 2005,
-            "v": 1
-          },
-          {
-            "y": 2010,
-            "v": 1
-          },
-          {
-            "y": 2015,
-            "v": 0
-          },
-          {
-            "y": 2020,
-            "v": 1
-          },
-          {
-            "y": 2021,
-            "v": 2
-          },
-          {
-            "y": 2022,
-            "v": 6
-          },
-          {
-            "y": 2023,
-            "v": 11
-          },
-          {
-            "y": 2024,
-            "v": 12
-          }
-        ]
-      },
-      {
-        "label": "Russia",
-        "points": [
-          {
-            "y": 2000,
-            "v": 12
-          },
-          {
-            "y": 2005,
-            "v": 8
-          },
-          {
-            "y": 2010,
-            "v": 2
-          },
-          {
-            "y": 2015,
-            "v": 4
-          },
-          {
-            "y": 2020,
-            "v": 7
-          },
-          {
-            "y": 2021,
-            "v": 6
-          },
-          {
-            "y": 2022,
-            "v": 6
-          },
-          {
-            "y": 2023,
-            "v": 4
-          },
-          {
-            "y": 2024,
-            "v": 3
-          }
-        ]
-      }
-    ]
-  },
-  "hops": [
-    {
-      "n": "1 · Mine",
-      "t": "DR Congo ~70% — largely a by-product of copper, plus artisanal output"
-    },
-    {
-      "n": "2 · Refine",
-      "t": "cobalt intermediates refined to battery-grade sulphate — ~75% China"
-    },
-    {
-      "n": "3 · Cathode",
-      "t": "cobalt in NMC/NCA cathode powders (LFP uses none)"
-    },
-    {
-      "n": "4 · Cell",
-      "t": "the battery — cobalt improves stability and energy density in some chemistries"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · The mine: concentration plus an ethics problem",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "Where cobalt comes out of the ground",
-          "big": "~70% DRC",
-          "conf": "measured",
-          "text": "Most cobalt is a by-product of Congolese copper mining, so its supply is tied to copper economics as well as to one country. A significant share comes from artisanal and small-scale miners working in hazardous conditions, which is why cobalt carries reputational and due-diligence weight beyond its tonnage — a governance dimension alongside the geographic one.",
-          "note": "USGS MCS 2026; IEA."
-        },
-        {
-          "kind": "text",
-          "h3": "A by-product of copper, so hard to steer",
-          "text": "Because cobalt rides on copper (and, in Indonesia, on nickel), you cannot easily open a cobalt-only mine — output moves with copper and nickel demand. That coupling, plus the country concentration, is what makes the mine side hard to diversify quickly even when prices spike.",
-          "flag": "a by-product, not a standalone mine"
-        }
-      ]
-    },
-    {
-      "h2": "2 · The second chokepoint: refining",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "China refines what the DRC digs",
-          "conf": "estimate",
-          "text": "As with lithium and graphite, the ore's origin and the refining geography are different maps: roughly three-quarters of cobalt is refined into battery-grade chemical in China, whatever its mined origin. So even Congolese or Indonesian cobalt typically becomes battery material only after passing through Chinese refineries — the industrial chokepoint that a mine-share map misses.",
-          "note": "IEA Global Critical Minerals Outlook 2025.",
-          "flag": "the refinery, a second concentration"
-        }
-      ]
-    },
-    {
-      "h2": "3 · The demand-side answer: use less",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Chemistry is cutting cobalt out",
-          "text": "Rather than solve the supply concentration head-on, battery makers have reduced their exposure: cobalt-free LFP cells took roughly half the EV market (see the battery chain), and NMC cathodes moved to higher nickel and less cobalt. Cobalt demand from batteries is still large, but the cobalt per cell is falling — a reminder that in battery chains the recipe, not just the mine, moves the risk.",
-          "flag": "the recipe shrinks the exposure"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries cobalt ores and unwrought/intermediate cobalt (260500, 810520), but not battery-grade cobalt sulphate cleanly, and refined-cobalt origin is the refinery, not the mine. Read the shares below as the traded raw and semi-refined forms, not the DRC mine share or the China refining share, which customs data does not isolate.",
-  "method": [
-    {
-      "stage": "Mine",
-      "lens": "USGS/BGS mine share + history",
-      "why": "~70% DRC; a copper by-product with an ethics dimension"
-    },
-    {
-      "stage": "Refine",
-      "lens": "IEA refining share",
-      "why": "~75% China — the second, industrial chokepoint"
-    },
-    {
-      "stage": "Chemistry",
-      "lens": "LFP / low-cobalt cathodes",
-      "why": "demand-side de-risking — marked as a trend"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 260500 ores + 810520 cobalt",
-      "why": "raw/semi-refined forms only — flagged context"
-    }
-  ],
   "sources": {
-    "usgs_cobalt": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Cobalt",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf"
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Cobalt",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+      "vintage": "February 2026"
     },
-    "iea_minerals_2025": {
-      "title": "IEA, Global Critical Minerals Outlook 2025",
-      "year": 2025,
-      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Cobalt",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-cobalt.pdf",
+      "vintage": "January 2025"
     },
-    "bgs_wms": {
-      "title": "BGS, World Mineral Statistics — cobalt mine production",
-      "year": 2024,
-      "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/"
+    "myb2023": {
+      "title": "USGS Minerals Yearbook 2023, Cobalt (text and tables 6 to 8)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-cobalt.xlsx",
+      "vintage": "advance release, March 2026"
+    },
+    "myb2018": {
+      "title": "USGS Minerals Yearbook 2018, Cobalt, world production tables",
+      "url": "https://pubs.usgs.gov/myb/vol1/2018/myb1-2018-cobalt.xlsx",
+      "vintage": "2018 edition"
+    },
+    "myb2013": {
+      "title": "USGS Minerals Yearbook 2013, Cobalt, world production tables",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/cobalt/myb1-2013-cobal.xls",
+      "vintage": "2013 edition"
+    },
+    "myb2008": {
+      "title": "USGS Minerals Yearbook 2008, Cobalt, world production tables",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/cobalt/myb1-2008-cobal.xls",
+      "vintage": "2008 edition"
+    },
+    "myb2003": {
+      "title": "USGS Minerals Yearbook 2003, Cobalt, world production tables",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/cobalt/cobalmyb03.xls",
+      "vintage": "2003 edition"
+    },
+    "myb_drc": {
+      "title": "USGS Minerals Yearbook 2024, The Democratic Republic of the Congo",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-congo-kinshasa.pdf",
+      "vintage": "August 2026"
+    },
+    "myb_indonesia": {
+      "title": "USGS Minerals Yearbook 2024, Indonesia",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-indonesia.pdf",
+      "vintage": "August 2026"
+    },
+    "iea2026": {
+      "title": "IEA, Global Critical Minerals Outlook 2026",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026",
+      "vintage": "July 2026"
+    },
+    "iea_policy_ban": {
+      "title": "IEA policies database, Temporary suspension of cobalt export from the Democratic Republic of Congo",
+      "url": "https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo",
+      "vintage": "last updated 28 May 2026, read 29 November 2026"
+    },
+    "iea_policy_quota": {
+      "title": "IEA policies database, DRC ARECOMS Decision No. 004/2025, Cobalt Quota System",
+      "url": "https://www.iea.org/policies/29138-drc-arecoms-decision-no-0042025-cobalt-quota-system",
+      "vintage": "last updated 28 May 2026, read 29 November 2026"
+    },
+    "acp_2025": {
+      "title": "Agence Congolaise de Presse (state press agency), RDC: fixation des conditions d'obtention et d'exécution des quotas d'exportation du cobalt",
+      "url": "https://acp.cd/economie/rdc-fixation-des-conditions-dobtention-et-dexecution-des-quotas-dexportation-du-cobalt/",
+      "vintage": "12 October 2025"
+    },
+    "cobalt_institute": {
+      "title": "Cobalt Institute (industry association), Cobalt Market Report 2025, prepared by Benchmark Mineral Intelligence",
+      "url": "https://www.cobaltinstitute.org/wp-content/uploads/2026/05/Cobalt-Market-Report-2025.pdf",
+      "vintage": "May 2026"
+    },
+    "wco_ch81": {
+      "title": "World Customs Organization, HS Nomenclature 2017, Chapter 81",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1581_2017e.pdf",
+      "vintage": "2017 edition"
+    },
+    "wco_ch81_2022": {
+      "title": "World Customs Organization, HS Nomenclature 2022, Chapter 81",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1581_2022e.pdf",
+      "vintage": "2022 edition"
+    },
+    "wco_ch28": {
+      "title": "World Customs Organization, HS Nomenclature 2017, Chapter 28",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf",
+      "vintage": "2017 edition"
+    },
+    "wco_ch28_2022": {
+      "title": "World Customs Organization, HS Nomenclature 2022, Chapter 28",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0628_2022e.pdf",
+      "vintage": "2022 edition"
+    },
+    "wco_ch26": {
+      "title": "World Customs Organization, HS Nomenclature 2017, Chapter 26",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf",
+      "vintage": "2017 edition"
+    },
+    "battery_study": {
+      "title": "Critical Materials Atlas, battery input replacement, evidence release of 24 November 2026",
+      "url": "https://criticalmaterialsatlas.org/battery-chain/battery-chain",
+      "vintage": "24 November 2026"
+    },
+    "nickel_study": {
+      "title": "Critical Materials Atlas, nickel, evidence review of 28 November 2026",
+      "url": "https://criticalmaterialsatlas.org/nickel-chain/nickel-chain",
+      "vintage": "28 November 2026"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026 release, trade to 2024"
+    }
+  },
+  "inputs": {
+    "mine_production": {
+      "source": "mcs2026",
+      "unit": "tonnes of cobalt content",
+      "rows_2024": {
+        "United States": 200,
+        "Australia": 4780,
+        "Canada": 3350,
+        "China": 2000,
+        "Congo (Kinshasa)": 226000,
+        "Cuba": 3450,
+        "Indonesia": 35000,
+        "Madagascar": 3100,
+        "Papua New Guinea": 2630,
+        "Philippines": 3100,
+        "Russia": 8000,
+        "Turkey": 2200,
+        "Other countries": 7780
+      },
+      "rows_2025": {
+        "United States": 300,
+        "Australia": 3700,
+        "Canada": 3500,
+        "China": 2000,
+        "Congo (Kinshasa)": 230000,
+        "Cuba": 2000,
+        "Indonesia": 44000,
+        "Madagascar": 3900,
+        "Papua New Guinea": 2800,
+        "Philippines": 3700,
+        "Russia": 7700,
+        "Turkey": 1900,
+        "Other countries": 9100
+      },
+      "world_2024": 302000,
+      "world_2025": 310000,
+      "reserves": {
+        "Congo (Kinshasa)": 6000000,
+        "Indonesia": 760000,
+        "World": 12000000
+      },
+      "text_shares_2025": {
+        "Congo (Kinshasa)": 0.73,
+        "Indonesia": 0.14
+      }
+    },
+    "first_estimates_mcs2025": {
+      "source": "mcs2025",
+      "rows_2024": {
+        "Congo (Kinshasa)": 220000,
+        "Indonesia": 28000
+      },
+      "world_2024": 290000,
+      "text_share_2024": {
+        "Congo (Kinshasa)": 0.76,
+        "Indonesia": 0.1
+      }
+    },
+    "history": {
+      "note": "Each year from the latest USGS edition read that covers it. Mine output in cobalt content; refinery output in cobalt content. Before 2004 the China refinery row covers metal only.",
+      "mine": {
+        "2000": {
+          "source": "myb2003",
+          "drc": 11000,
+          "indonesia": 0,
+          "russia": 4000,
+          "world": 38300
+        },
+        "2005": {
+          "source": "myb2008",
+          "drc": 24500,
+          "indonesia": 1600,
+          "russia": 6300,
+          "world": 66200
+        },
+        "2010": {
+          "source": "myb2013",
+          "drc": 60000,
+          "indonesia": 1600,
+          "russia": 6200,
+          "world": 107000
+        },
+        "2015": {
+          "source": "myb2018",
+          "drc": 72000,
+          "indonesia": 1300,
+          "russia": 6200,
+          "world": 122000
+        },
+        "2019": {
+          "source": "myb2023",
+          "drc": 107000,
+          "indonesia": 1100,
+          "russia": 9400,
+          "world": 153000
+        },
+        "2020": {
+          "source": "myb2023",
+          "drc": 100000,
+          "indonesia": 1100,
+          "russia": 9700,
+          "world": 147000
+        },
+        "2021": {
+          "source": "myb2023",
+          "drc": 118000,
+          "indonesia": 2700,
+          "russia": 8000,
+          "world": 162000
+        },
+        "2022": {
+          "source": "myb2023",
+          "drc": 144000,
+          "indonesia": 9600,
+          "russia": 9200,
+          "world": 198000
+        },
+        "2023": {
+          "source": "myb2023",
+          "drc": 175000,
+          "indonesia": 19000,
+          "russia": 8700,
+          "world": 238000
+        },
+        "2024": {
+          "source": "mcs2026",
+          "drc": 226000,
+          "indonesia": 35000,
+          "russia": 8000,
+          "world": 302000
+        },
+        "2025": {
+          "source": "mcs2026",
+          "drc": 230000,
+          "indonesia": 44000,
+          "russia": 7700,
+          "world": 310000,
+          "estimate": true
+        }
+      },
+      "refinery": {
+        "2000": {
+          "source": "myb2003",
+          "china": 410,
+          "drc": 4320,
+          "finland": 7700,
+          "world": 35000
+        },
+        "2005": {
+          "source": "myb2008",
+          "china": 12700,
+          "drc": 600,
+          "finland": 8171,
+          "world": 54100
+        },
+        "2010": {
+          "source": "myb2013",
+          "china": 35900,
+          "drc": 4222,
+          "finland": 9429,
+          "world": 79500
+        },
+        "2015": {
+          "source": "myb2018",
+          "china": 53500,
+          "drc": 3141,
+          "finland": 9615,
+          "world": 99800
+        },
+        "2019": {
+          "source": "myb2023",
+          "china": 95000,
+          "drc": 0,
+          "finland": 14283,
+          "world": 139000
+        },
+        "2020": {
+          "source": "myb2023",
+          "china": 106000,
+          "drc": 0,
+          "finland": 15148,
+          "world": 146000
+        },
+        "2021": {
+          "source": "myb2023",
+          "china": 128000,
+          "drc": 0,
+          "finland": 14287,
+          "world": 166000
+        },
+        "2022": {
+          "source": "myb2023",
+          "china": 125000,
+          "drc": 0,
+          "finland": 12781,
+          "world": 161000
+        },
+        "2023": {
+          "source": "myb2023",
+          "china": 147000,
+          "drc": 0,
+          "finland": 10627,
+          "world": 180000
+        }
+      },
+      "drc_refinery_note": "The 2023 yearbook's refinery table (2019 to 2023) has no row for Congo (Kinshasa); its capacity table lists 6,050 t a year there (estimate)."
+    },
+    "refinery_2023": {
+      "source": "myb2023",
+      "rows": {
+        "China": 147000,
+        "Finland": 10627,
+        "Canada": 4835,
+        "Japan": 3800,
+        "Norway": 3500,
+        "Madagascar": 3400,
+        "Australia": 2400,
+        "Morocco": 1506,
+        "Russia": 1000,
+        "Belgium": 700,
+        "South Africa": 500,
+        "Indonesia": 400,
+        "France": 127,
+        "Mexico": 50
+      },
+      "world": 180000,
+      "text_china_share": 0.82,
+      "china_forms": {
+        "salts_and_oxides": 0.82,
+        "metal_and_powder": 0.18
+      },
+      "china_feed": {
+        "domestic_mine": "less than 1%",
+        "scrap": 0.08,
+        "imports": 0.91
+      },
+      "china_imports_of_intermediates_t": 158400,
+      "china_mine_t": 2000
+    },
+    "refinery_capacity_2023": {
+      "source": "myb2023",
+      "rows": {
+        "China": 182000,
+        "Finland": 18000,
+        "Zambia": 9600,
+        "Canada": 8120,
+        "Australia": 6900,
+        "Congo (Kinshasa)": 6050,
+        "Madagascar": 5600,
+        "Japan": 5500,
+        "Norway": 5200
+      },
+      "world": 271000
+    },
+    "other_estimates": {
+      "iea_2025": {
+        "source": "iea2026",
+        "world_mined_kt": 320,
+        "drc_share_words": "two-thirds",
+        "china_refined_share_words": "more than 75%",
+        "indonesia_share_2020": 0.015,
+        "indonesia_share_2025": 0.15
+      },
+      "cobalt_institute_2025": {
+        "source": "cobalt_institute",
+        "world_mined_kt": 270,
+        "world_mined_2024_kt": 270,
+        "drc_share": 0.73,
+        "drc_share_2024": 0.77,
+        "indonesia_kt": 42.5,
+        "indonesia_share": 0.14,
+        "indonesia_share_2024": 0.11,
+        "refined_kt": 240,
+        "china_refined_share": 0.79,
+        "indonesia_refined_share": 0.03,
+        "cmoc_kt": 117.5,
+        "cmoc_global_share": 0.395,
+        "glencore_drc_kt": 33.5,
+        "three_majors_share_of_drc": "over 78%",
+        "three_majors_share_of_world": "over 57%",
+        "drc_exports_before_ban_kt": 41,
+        "artisanal_share_of_drc_end_2024": 0.013,
+        "hydroxide_cobalt_content": [
+          0.2,
+          0.4
+        ],
+        "sulphate_production_kt": 90,
+        "recycling_share_of_supply": 0.1,
+        "demand_kt": 276,
+        "demand_ev_kt": 113,
+        "demand_portables_kt": 93,
+        "demand_superalloys_kt": 20,
+        "price_rise_2025": {
+          "hydroxide": "over 300%",
+          "sulphate": 2.66,
+          "metal": 1.3
+        },
+        "egc_monthly_quota_t": 470
+      }
+    },
+    "drc_operations_2024": {
+      "source": "myb_drc",
+      "drc_total_2024": 226000,
+      "rows": [
+        {
+          "operation": "Tenke Fungurume and Kisanfu",
+          "company": "CMOC Group Ltd.",
+          "owners": "Tenke Fungurume: China Molybdenum Co. Ltd. 80%, Gécamines 20%. Kisanfu: China Molybdenum Co. Ltd. 71.25%, CATL 23.75%, Government of Congo (Kinshasa) 5%",
+          "cobalt_t": 114165,
+          "measure": "cobalt in hydroxide",
+          "majority_owner_described_as_chinese": true,
+          "equity_range": [
+            0.7125,
+            0.8
+          ]
+        },
+        {
+          "operation": "Kamoto (KCC)",
+          "company": "Glencore plc",
+          "owners": "Katanga Mining Ltd.: Glencore plc 75%, Gécamines 25%",
+          "cobalt_t": 27200,
+          "measure": "cobalt in hydroxide",
+          "majority_owner_described_as_chinese": false
+        },
+        {
+          "operation": "Metalkol Roan tailings",
+          "company": "Eurasian Resources Group (ERG)",
+          "owners": "ERG (share not given)",
+          "cobalt_t": 19000,
+          "measure": "cobalt hydroxide",
+          "majority_owner_described_as_chinese": false
+        },
+        {
+          "operation": "Mutanda",
+          "company": "Glencore plc",
+          "owners": "Glencore plc 95%, Gécamines 5%",
+          "cobalt_t": 7900,
+          "measure": "cobalt",
+          "majority_owner_described_as_chinese": false
+        },
+        {
+          "operation": "Mashamba West (Sicomines)",
+          "company": "La Sino-Congolaise des Mines SA",
+          "owners": "Sicomines Chinese consortium 68%, Gécamines 32%",
+          "cobalt_t": 5498,
+          "measure": "cobalt in hydroxide",
+          "majority_owner_described_as_chinese": true
+        },
+        {
+          "operation": "Pompi (Kalukundi)",
+          "company": "La Minière de Kalukundi SA",
+          "owners": "Wanbao Kingco Ltd. 75%, Managem Group 20%, Gécamines 5%",
+          "cobalt_t": 4845,
+          "measure": "cobalt in hydroxide sold",
+          "majority_owner_described_as_chinese": false
+        },
+        {
+          "operation": "Kinsevere",
+          "company": "MMG Ltd.",
+          "owners": "MMG Ltd.: China Minmetals Corp. 67.49%",
+          "cobalt_t": 2926,
+          "measure": "cobalt",
+          "majority_owner_described_as_chinese": true
+        },
+        {
+          "operation": "Kamoya and other Kambove mines (Comika)",
+          "company": "La Compagnie Minière de Kambove SARL",
+          "owners": "Wanbao Kingco Ltd. 70%",
+          "cobalt_t": 2182,
+          "measure": "cobalt in concentrate and hydroxide sold",
+          "majority_owner_described_as_chinese": false
+        },
+        {
+          "operation": "Kalongwe",
+          "company": "operated by Chengtun Congo Ressources SARL",
+          "owners": "Kalongwe Mining: Nzuri Copper Ltd. 85%, GICC 10%, Government of Congo (Kinshasa) 5%",
+          "cobalt_t": 1343,
+          "measure": "cobalt in hydroxide",
+          "majority_owner_described_as_chinese": false
+        },
+        {
+          "operation": "Ruashi",
+          "company": "Ruashi Mining SPRL",
+          "owners": "Jinchuan Group International Resources Co. Ltd. 75%, Gécamines 25%",
+          "cobalt_t": 855,
+          "measure": "cobalt in hydroxide",
+          "majority_owner_described_as_chinese": false
+        },
+        {
+          "operation": "Kolwezi (Musonoie)",
+          "company": "La Compagnie Minière de Musonoie Global SAS",
+          "owners": "Zijin Mining (Group) Co. Ltd. 67%, Government of Congo (Kinshasa) 33%",
+          "cobalt_t": 830,
+          "measure": "cobalt",
+          "majority_owner_described_as_chinese": true
+        }
+      ],
+      "cmoc_2023_t": 55526,
+      "nationality_basis": "A majority owner counts as Chinese only where the USGS chapter describes the company, its majority owner or the consortium as Chinese or 'of China': CMOC Group Ltd. of China; Sicomines Chinese consortium; MMG Ltd. of China (China Minmetals Corp.); La Compagnie Minière de Musonoie Global SAS, 'a Chinese-owned company'. The chapter does not state the nationality of Wanbao Kingco, Nzuri Copper or Jinchuan Group International Resources in these passages, and these are not counted."
+    },
+    "quotas": {
+      "source": "iea_policy_quota",
+      "q4_2025_t": {
+        "October": 3625,
+        "November": 7250,
+        "December": 7250
+      },
+      "usgs_remainder_2025_t": 18125,
+      "base_2026_t": 87000,
+      "base_monthly_t": 7250,
+      "strategic_2026_t": 9600,
+      "total_2026_t": 96600,
+      "iea_total_quota_words_t": 96000,
+      "cmoc_quota_2026_t": 31200,
+      "glencore_quota_2026_t": 22800,
+      "cmoc_output_2025_kt_iea": 117,
+      "glencore_output_2025_kt_iea": 36
+    },
+    "timeline": [
+      {
+        "date": "22 February 2025",
+        "event": "ARECOMS Decision No. 001/ARECOMS/2025 suspends the export of cobalt, from industrial, semi-industrial and artisanal mining, until 21 June 2025.",
+        "source": "iea_policy_ban"
+      },
+      {
+        "date": "21 June 2025",
+        "event": "The suspension is extended by three months, to 21 September 2025.",
+        "source": "iea_policy_ban"
+      },
+      {
+        "date": "20 September 2025",
+        "event": "Decision No. 004/ARECOMS/2025 extends the suspension to 15 October 2025 and sets export quotas from 16 October: 3,625 t in October, 7,250 t in November and in December, and 96,600 t for 2026 (a base quota of 87,000 t, 7,250 t a month, and a strategic quota of 9,600 t at ARECOMS's discretion). 2027 is to be the same, subject to quarterly adjustment.",
+        "source": "iea_policy_quota"
+      },
+      {
+        "date": "10 October 2025",
+        "event": "Decision No. 005/ARECOMS/2025 sets the conditions for obtaining and distributing the quotas. As the state press agency reports the communiqué, the base quota is counted in contained cobalt and shared pro rata to exports from 1 January 2022 to 31 December 2024; companies that exported less than 100 t in 2024, refiners without their own mine in the past five years and companies with depleted reserves are excluded.",
+        "source": "acp_2025"
+      },
+      {
+        "date": "Fourth quarter 2025 to early 2026",
+        "event": "No cobalt left the country until 2026, because procedures were not ready; the 2025 quotas were carried into the first months of 2026.",
+        "source": "cobalt_institute"
+      },
+      {
+        "date": "April 2026",
+        "event": "A strategic reserve for cobalt, coltan and germanium is established, administered by ARECOMS.",
+        "source": "iea2026"
+      }
+    ],
+    "us": {
+      "source": "mcs2026",
+      "mine_2025_t": 300,
+      "imports_2024_t": 10800,
+      "imports_2025_t": 14000,
+      "industry_stocks_2024_t": 956,
+      "industry_stocks_2025_t": 1500,
+      "net_import_reliance_2025": 0.79,
+      "recycling_share_2025": 0.25,
+      "end_use_2025": {
+        "Superalloys": 0.51,
+        "Chemical applications": 0.25,
+        "Other metallic applications": 0.15,
+        "Cemented carbides": 0.09
+      },
+      "import_sources_2021_24": {
+        "Norway": 0.26,
+        "Finland": 0.16,
+        "Canada": 0.14,
+        "Japan": 0.14,
+        "Other": 0.3
+      },
+      "price_us_spot_cathode_usd_lb": {
+        "2021": 24.21,
+        "2022": 30.78,
+        "2023": 17.2,
+        "2024": 16.77,
+        "2025": 21
+      },
+      "price_lme_cash_usd_lb": {
+        "2021": 23.17,
+        "2022": 28.83,
+        "2023": 15.48,
+        "2024": 11.84,
+        "2025": 15
+      },
+      "stockpile_solicitation_t": 7480
+    },
+    "artisanal_2023": {
+      "source": "myb2023",
+      "t": 4500,
+      "share_of_drc": 0.03
+    },
+    "codes": {
+      "260500": {
+        "source": "wco_ch26",
+        "heading": "Cobalt ores and concentrates."
+      },
+      "282200": {
+        "source": "wco_ch28",
+        "heading": "Cobalt oxides and hydroxides; commercial cobalt oxides."
+      },
+      "810520": {
+        "source": "wco_ch81",
+        "heading": "Cobalt mattes and other intermediate products of cobalt metallurgy; unwrought cobalt; powders"
+      },
+      "810530": {
+        "source": "wco_ch81",
+        "heading": "Waste and scrap"
+      },
+      "810590": {
+        "source": "wco_ch81",
+        "heading": "Other"
+      },
+      "283329": {
+        "source": "wco_ch28",
+        "heading": "Other sulphates: Other"
+      },
+      "us_cobalt_sulphate_line": "2833.29.1000"
+    },
+    "quotes": {
+      "usgs_2026_ban": {
+        "text": "In February, Congo (Kinshasa) temporarily banned cobalt exports to address market oversupply and low prices.",
+        "source": "mcs2026"
+      },
+      "usgs_2026_quota": {
+        "text": "In October, the temporary ban was replaced with export quotas of 18,125 tons of contained cobalt for the remainder of 2025, and up to 96,600 tons contained cobalt per year in 2026 and 2027, inclusive of 9,600 tons for national strategic reserves.",
+        "source": "mcs2026"
+      },
+      "usgs_2026_us_imports": {
+        "text": "Uncertainty in supply availability following the announcement of the Congo (Kinshasa) export ban likely contributed to the sharp increase in estimated United States imports and industry stocks during the year.",
+        "source": "mcs2026"
+      },
+      "usgs_2026_substitutes": {
+        "text": "The cobalt content of lithium-ion batteries, the leading global use for cobalt, was being decreased; cobalt-free substitutes that use iron and phosphorus held significant market share in China.",
+        "source": "mcs2026"
+      },
+      "usgs_2026_resources": {
+        "text": "the vast majority of which are in sediment-hosted stratiform copper deposits in Congo (Kinshasa) and Zambia",
+        "source": "mcs2026"
+      },
+      "usgs_2026_china": {
+        "text": "China remained the world leading producer of refined cobalt and the world leading consumer, primarily for the lithium-ion battery industry.",
+        "source": "mcs2026"
+      },
+      "usgs_2025_china": {
+        "text": "The majority of China's refinery production was from partially refined cobalt imported from Congo (Kinshasa) and Indonesia.",
+        "source": "mcs2025"
+      },
+      "usgs_myb_china_feed": {
+        "text": "Domestic mine production was estimated to represent less than 1% of China's cobalt raw material supply, recycled scrap was estimated to represent 8%, and imported raw materials, 91%.",
+        "source": "myb2023"
+      },
+      "usgs_myb_china_imports": {
+        "text": "Most of China's refinery production was from imported intermediate cobalt chemical compounds, the majority of which was sourced from Congo (Kinshasa).",
+        "source": "myb2023"
+      },
+      "usgs_myb_china_forms": {
+        "text": "Most of the production was in the form of cobalt salts and oxides (82%), with the remainder as metal and metal powder (18%).",
+        "source": "myb2023"
+      },
+      "usgs_myb_methods": {
+        "text": "Most of the country's cobalt mine production was from copper-cobalt ores mined using industrial or mechanized methods. The rest was gathered by tens of thousands of artisanal miners handpicking cobalt-rich ores.",
+        "source": "myb2023"
+      },
+      "usgs_myb_artisanal": {
+        "text": "The Project Blue Group Ltd. estimated artisanal mining produced 4,500 t in 2023, representing 3% of Congo (Kinshasa)'s mine production.",
+        "source": "myb2023"
+      },
+      "usgs_myb_hydroxide": {
+        "text": "The majority of ores and concentrates produced in Congo (Kinshasa) were processed domestically into crude cobalt hydroxide, an intermediate material that was mostly exported for further refinement.",
+        "source": "myb2023"
+      },
+      "usgs_myb_three": {
+        "text": "In 2023, three companies accounted for more than one-half of Congo (Kinshasa)'s estimated cobalt mine production.",
+        "source": "myb2023"
+      },
+      "usgs_myb_indonesia": {
+        "text": "all of which were under majority Chinese ownership",
+        "source": "myb2023"
+      },
+      "usgs_myb_byproduct": {
+        "text": "Cobalt was produced as a byproduct of copper, nickel, and other metals, and as a primary product",
+        "source": "myb2023"
+      },
+      "usgs_myb_primary_mine": {
+        "text": "The mine would be one of only two mines in the world where cobalt was the principal product",
+        "source": "myb2023"
+      },
+      "usgs_myb_lfp": {
+        "text": "Lithium iron phosphate (LFP) batteries for EVs held a majority market share in China in 2023",
+        "source": "myb2023"
+      },
+      "usgs_drc_cmoc": {
+        "text": "In 2024, CMOC Group Ltd. of China held the majority ownership stake in both the Tenke Fungurume Mine (TFM) and the Kisanfu Mine (KFM).",
+        "source": "myb_drc"
+      },
+      "usgs_drc_foreign": {
+        "text": "the extraction of key minerals such as cobalt, copper, diamond, gold, and tin was carried out predominantly by private foreign companies",
+        "source": "myb_drc"
+      },
+      "usgs_drc_exports": {
+        "text": "In 2024, cobalt, copper, niobium, tantalum, tin, tungsten, vanadium, and zinc were exported mainly to China.",
+        "source": "myb_drc"
+      },
+      "iea_refiner": {
+        "text": "China remains the leading cobalt refiner, accounting for more than 75% of the market in 2025",
+        "source": "iea2026",
+        "page": 162
+      },
+      "iea_two_thirds": {
+        "text": "The DRC remains the world's largest cobalt producer, accounting for two-thirds of global mined output.",
+        "source": "iea2026",
+        "page": 157
+      },
+      "iea_mined_2025": {
+        "text": "In 2025, mined cobalt production stood at around 320 kt, similar to production levels in 2024.",
+        "source": "iea2026",
+        "page": 156
+      },
+      "iea_ban_hydroxide": {
+        "text": "the DRC implemented an export ban on cobalt, including cobalt hydroxide, the country's prevalent export form, in early 2025",
+        "source": "iea2026",
+        "page": 156
+      },
+      "iea_quota_half": {
+        "text": "Later in 2025, this was followed by a quota system capping cobalt exports at 96 600 tonnes, less than half of 2024 production volumes.",
+        "source": "iea2026",
+        "page": 156
+      },
+      "iea_aim": {
+        "text": "aimed at supporting prices while maintaining export revenue",
+        "source": "iea2026",
+        "page": 94
+      },
+      "iea_ownership": {
+        "text": "China not only dominates mined and refined output by geography, but also by ownership, with Chinese firms holding major positions in upstream mining in countries such as the DRC and Indonesia and dominating midstream processing globally.",
+        "source": "iea2026",
+        "page": 33
+      },
+      "iea_quota_chinese": {
+        "text": "quota allocations have been directed primarily to Chinese-invested DRC operations",
+        "source": "iea2026",
+        "page": 162
+      },
+      "iea_quota_cmoc": {
+        "text": "For 2026, CMOC received 31 200 tonnes of the total quota of 96 000 tonnes, including the DRC's strategic quota to be distributed by ARECOMS to projects of national strategic importance, while Glencore received 22 800 tonnes.",
+        "source": "iea2026",
+        "page": 161
+      },
+      "iea_cmoc_sales": {
+        "text": "while CMOC's cobalt production was up 0.3% year-on-year, sales were down 92% year-on-year",
+        "source": "iea2026",
+        "page": 161
+      },
+      "iea_inventories": {
+        "text": "inventories of cobalt hydroxide in the DRC continue to build",
+        "source": "iea2026",
+        "page": 157
+      },
+      "iea_price": {
+        "text": "cobalt prices rose by around 130%, largely due to export restrictions imposed by the Democratic Republic of the Congo (DRC)",
+        "source": "iea2026"
+      },
+      "iea_deficit": {
+        "text": "If existing export quotas persist at current levels, the market will move into deficit from 2026 onwards",
+        "source": "iea2026",
+        "page": 162
+      },
+      "iea_indonesia": {
+        "text": "Its share of global production has increased from around 1.5% in 2020 to approximately 15% in 2025.",
+        "source": "iea2026",
+        "page": 156
+      },
+      "iea_lfp": {
+        "text": "LFP is now the dominant battery chemistry, accounting for 55% of global EV batteries sold in 2025, up from nearly half in 2024.",
+        "source": "iea2026",
+        "page": 71
+      },
+      "iea_ncm": {
+        "text": "NCM 622 and NCM 532, both more cobalt-intensive than higher-nickel chemistries such as NCM 811, are maintaining stronger market shares in premium EV segments",
+        "source": "iea2026",
+        "page": 160
+      },
+      "iea_energy_share": {
+        "text": "the share of energy technologies in total cobalt demand rises from 31% today to 43% by 2030",
+        "source": "iea2026",
+        "page": 114
+      },
+      "iea_sulphate": {
+        "text": "For cobalt sulphate, a key precursor for EV batteries, the market is set to grow by almost 60% by 2035, with few operations outside China and Indonesia.",
+        "source": "iea2026",
+        "page": 162
+      },
+      "iea_policy_revise": {
+        "text": "The Decision is to remain in force until further notice and may be revised by ARECOMS depending on market conditions, domestic policy priorities, or strategic considerations.",
+        "source": "iea_policy_quota"
+      },
+      "ci_hydroxide": {
+        "text": "Cobalt hydroxide is the main form of cobalt exported from the DRC, and has a wide range of typical cobalt content, ranging from 20-40%.",
+        "source": "cobalt_institute"
+      },
+      "ci_41kt": {
+        "text": "Indonesian production likely exceeded the approximately 41kt the DRC was able to export before the ban was put in place",
+        "source": "cobalt_institute"
+      },
+      "ci_delays": {
+        "text": "delays that prevented any material leaving the country until 2026",
+        "source": "cobalt_institute"
+      },
+      "ci_stockpiles": {
+        "text": "cobalt accumulated in domestic stockpiles within the DRC, while ex-DRC markets experienced tightening supply",
+        "source": "cobalt_institute"
+      },
+      "ci_majors": {
+        "text": "The combined production of these three majors accounted for over 78% of DRC production in 2025 and over 57% of global production.",
+        "source": "cobalt_institute"
+      },
+      "ci_allocation": {
+        "text": "This resulted in more recent producers, like CMOC's KFM, having proportionally smaller quota allocations compared to more established mines such as Glencore's Mutanda.",
+        "source": "cobalt_institute"
+      },
+      "ci_mhp": {
+        "text": "MHP accounted for 92% of all cobalt in the country in 2025",
+        "source": "cobalt_institute"
+      },
+      "ci_refined_indonesia": {
+        "text": "Both producers had Chinese involvement in their development",
+        "source": "cobalt_institute"
+      }
+    },
+    "trade_boundaries": {
+      "260500": "Cobalt ores and concentrates (HS 2605.00). Gross weight of concentrate. Most Congolese ore is now processed in the country into hydroxide, which is recorded under 8105.20.",
+      "810520": "Cobalt mattes and other intermediate products of cobalt metallurgy; unwrought cobalt; powders (HS 8105.20). One code for Congolese hydroxide and for refined metal, so value and weight give different leaders. Cobalt sulphate is under the basket 2833.29 and is not separable."
+    }
+  },
+  "results": {
+    "trade_year": 2024,
+    "base_year": 2019,
+    "mine": {
+      "leader": "Congo (Kinshasa)",
+      "second": "Indonesia",
+      "drc_share_2024": 0.7483443708609272,
+      "indonesia_share_2024": 0.11589403973509933,
+      "drc_share_2025_printed_total": 0.7419354838709677,
+      "drc_share_2025_rows": 0.7310870947234583,
+      "indonesia_share_2025_printed_total": 0.14193548387096774,
+      "indonesia_share_2025_rows": 0.13986013986013987,
+      "rows_sum_2025": 314600,
+      "rows_sum_2024": 301590,
+      "drc_first_estimate_share_2024": 0.7586206896551724,
+      "world_revision_2024": 0.04137931034482767,
+      "indonesia_revision_2024": 0.25,
+      "drc_reserve_share": 0.5
+    },
+    "mine_series": {
+      "2000": {
+        "drc": 0.28720626631853785,
+        "indonesia": 0.0,
+        "russia": 0.10443864229765012,
+        "drc_t": 11000,
+        "world_t": 38300,
+        "estimate": false
+      },
+      "2005": {
+        "drc": 0.37009063444108764,
+        "indonesia": 0.02416918429003021,
+        "russia": 0.09516616314199396,
+        "drc_t": 24500,
+        "world_t": 66200,
+        "estimate": false
+      },
+      "2010": {
+        "drc": 0.5607476635514018,
+        "indonesia": 0.014953271028037384,
+        "russia": 0.05794392523364486,
+        "drc_t": 60000,
+        "world_t": 107000,
+        "estimate": false
+      },
+      "2015": {
+        "drc": 0.5901639344262295,
+        "indonesia": 0.010655737704918032,
+        "russia": 0.05081967213114754,
+        "drc_t": 72000,
+        "world_t": 122000,
+        "estimate": false
+      },
+      "2019": {
+        "drc": 0.6993464052287581,
+        "indonesia": 0.00718954248366013,
+        "russia": 0.06143790849673202,
+        "drc_t": 107000,
+        "world_t": 153000,
+        "estimate": false
+      },
+      "2020": {
+        "drc": 0.6802721088435374,
+        "indonesia": 0.007482993197278911,
+        "russia": 0.06598639455782312,
+        "drc_t": 100000,
+        "world_t": 147000,
+        "estimate": false
+      },
+      "2021": {
+        "drc": 0.7283950617283951,
+        "indonesia": 0.016666666666666666,
+        "russia": 0.04938271604938271,
+        "drc_t": 118000,
+        "world_t": 162000,
+        "estimate": false
+      },
+      "2022": {
+        "drc": 0.7272727272727273,
+        "indonesia": 0.048484848484848485,
+        "russia": 0.046464646464646465,
+        "drc_t": 144000,
+        "world_t": 198000,
+        "estimate": false
+      },
+      "2023": {
+        "drc": 0.7352941176470589,
+        "indonesia": 0.07983193277310924,
+        "russia": 0.0365546218487395,
+        "drc_t": 175000,
+        "world_t": 238000,
+        "estimate": false
+      },
+      "2024": {
+        "drc": 0.7483443708609272,
+        "indonesia": 0.11589403973509933,
+        "russia": 0.026490066225165563,
+        "drc_t": 226000,
+        "world_t": 302000,
+        "estimate": false
+      },
+      "2025": {
+        "drc": 0.7419354838709677,
+        "indonesia": 0.14193548387096774,
+        "russia": 0.024838709677419354,
+        "drc_t": 230000,
+        "world_t": 310000,
+        "estimate": true
+      }
+    },
+    "refinery_series": {
+      "2000": {
+        "china": 0.011714285714285714,
+        "drc": 0.12342857142857143,
+        "finland": 0.22,
+        "china_t": 410,
+        "world_t": 35000
+      },
+      "2005": {
+        "china": 0.23475046210720887,
+        "drc": 0.011090573012939002,
+        "finland": 0.15103512014787432,
+        "china_t": 12700,
+        "world_t": 54100
+      },
+      "2010": {
+        "china": 0.45157232704402517,
+        "drc": 0.05310691823899371,
+        "finland": 0.11860377358490566,
+        "china_t": 35900,
+        "world_t": 79500
+      },
+      "2015": {
+        "china": 0.5360721442885772,
+        "drc": 0.031472945891783566,
+        "finland": 0.09634268537074148,
+        "china_t": 53500,
+        "world_t": 99800
+      },
+      "2019": {
+        "china": 0.6834532374100719,
+        "drc": 0.0,
+        "finland": 0.10275539568345324,
+        "china_t": 95000,
+        "world_t": 139000
+      },
+      "2020": {
+        "china": 0.726027397260274,
+        "drc": 0.0,
+        "finland": 0.10375342465753425,
+        "china_t": 106000,
+        "world_t": 146000
+      },
+      "2021": {
+        "china": 0.7710843373493976,
+        "drc": 0.0,
+        "finland": 0.08606626506024097,
+        "china_t": 128000,
+        "world_t": 166000
+      },
+      "2022": {
+        "china": 0.7763975155279503,
+        "drc": 0.0,
+        "finland": 0.07938509316770187,
+        "china_t": 125000,
+        "world_t": 161000
+      },
+      "2023": {
+        "china": 0.8166666666666667,
+        "drc": 0.0,
+        "finland": 0.05903888888888889,
+        "china_t": 147000,
+        "world_t": 180000
+      }
+    },
+    "refinery": {
+      "china_share": 0.8166666666666667,
+      "finland_share": 0.05903888888888889,
+      "china_capacity_share": 0.6715867158671587,
+      "china_utilisation": 0.8076923076923077,
+      "world_utilisation": 0.6642066420664207,
+      "china_refined_over_mined": 73.5
+    },
+    "ownership": {
+      "cmoc_t": 114165,
+      "cmoc_share": 0.5051548672566372,
+      "glencore_t": 35100,
+      "glencore_share": 0.15530973451327434,
+      "erg_share": 0.084070796460177,
+      "chinese_majority_t": 123419,
+      "chinese_majority_share": 0.5461017699115044,
+      "listed_t": 186744,
+      "listed_share": 0.8263008849557522,
+      "cmoc_equity_share_range": [
+        0.359922842920354,
+        0.4041238938053097
+      ],
+      "cmoc_growth_2023_2024": 1.0560638259554085
+    },
+    "quotas": {
+      "q4_total": 18125,
+      "share_of_2024_output": 0.42743362831858406,
+      "share_of_2025_output": 0.42,
+      "output_over_quota_2024": 2.339544513457557,
+      "cmoc_quota_over_output": 0.26666666666666666,
+      "glencore_quota_over_output": 0.6333333333333333,
+      "cmoc_glencore_share_of_quota": 0.5590062111801242
+    },
+    "trade": {
+      "ore": {
+        "label": "Cobalt ores and concentrates",
+        "codes": [
+          "260500"
+        ],
+        "weight": {
+          "world": 7543,
+          "world_base_year": 106429,
+          "leader": "DR Congo",
+          "leader_share": 0.6151,
+          "leader_base_year": "DR Congo",
+          "leader_share_base_year": 0.8819,
+          "exporters": {
+            "DR Congo": 0.6151,
+            "China": 0.0024,
+            "Finland": 0.0,
+            "Belgium": 0.0005,
+            "Zambia": 0.0128,
+            "Namibia": 0.0,
+            "Canada": 0.0346,
+            "Norway": 0.0,
+            "Japan": 0.0009,
+            "United States": 0.0009,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0023,
+            "Morocco": 0.0001,
+            "South Korea": 0.0063,
+            "Netherlands": 0.0017
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.8819,
+            "China": 0.003,
+            "Finland": 0.0,
+            "Belgium": 0.0001,
+            "Zambia": 0.0159,
+            "Namibia": 0.0,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0035,
+            "United States": 0.0009,
+            "Indonesia": 0.0422,
+            "Malaysia": 0.003,
+            "Morocco": 0.0,
+            "South Korea": 0.0004,
+            "Netherlands": 0.0019
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.093,
+            "Finland": 0.0236,
+            "Belgium": 0.0012,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0,
+            "United States": 0.0018,
+            "Indonesia": 0.0001,
+            "Malaysia": 0.008,
+            "Morocco": 0.5623,
+            "South Korea": 0.0,
+            "Netherlands": 0.0002
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.8339,
+            "Finland": 0.0,
+            "Belgium": 0.0015,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0,
+            "United States": 0.0009,
+            "Indonesia": 0.0,
+            "Malaysia": 0.003,
+            "Morocco": 0.0695,
+            "South Korea": 0.0349,
+            "Netherlands": 0.0
+          },
+          "top_exporters": [
+            [
+              "DR Congo",
+              0.6151
+            ],
+            [
+              "Italy",
+              0.2553
+            ],
+            [
+              "Tanzania",
+              0.0376
+            ],
+            [
+              "Canada",
+              0.0346
+            ],
+            [
+              "Germany",
+              0.0149
+            ],
+            [
+              "Zambia",
+              0.0128
+            ]
+          ],
+          "top_importers": [
+            [
+              "Morocco",
+              0.5623
+            ],
+            [
+              "France",
+              0.2553
+            ],
+            [
+              "China",
+              0.093
+            ],
+            [
+              "India",
+              0.0342
+            ],
+            [
+              "Finland",
+              0.0236
+            ],
+            [
+              "South Africa",
+              0.0158
+            ]
+          ],
+          "destinations": {
+            "DR Congo": [
+              [
+                "Morocco",
+                0.9141
+              ],
+              [
+                "China",
+                0.0859
+              ],
+              [
+                "Taiwan",
+                0.0
+              ]
+            ],
+            "Italy": [
+              [
+                "France",
+                1.0
+              ],
+              [
+                "Serbia",
+                0.0
+              ],
+              [
+                "Romania",
+                0.0
+              ]
+            ],
+            "Tanzania": [
+              [
+                "China",
+                1.0
+              ]
+            ],
+            "Canada": [
+              [
+                "India",
+                0.9847
+              ],
+              [
+                "United States",
+                0.0153
+              ],
+              [
+                "Turkey",
+                0.0
+              ]
+            ],
+            "Germany": [
+              [
+                "Finland",
+                0.967
+              ],
+              [
+                "United States",
+                0.033
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 14,
+              "total_base_year": 92,
+              "from_world_leader": 0.0,
+              "largest_supplier": "China",
+              "largest_supplier_share": 0.4412,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.4412,
+                "Finland": 0.0,
+                "Canada": 0.2898,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0215,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 11,
+              "total_base_year": 127,
+              "from_world_leader": 0.0,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.564,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0138,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.007
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0011,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0001
+              }
+            },
+            "Japan": {
+              "total": 0,
+              "total_base_year": 0,
+              "from_world_leader": null,
+              "largest_supplier": null,
+              "largest_supplier_share": null,
+              "from": {
+                "DR Congo": null,
+                "China": null,
+                "Finland": null,
+                "Canada": null,
+                "Norway": null,
+                "Japan": null,
+                "Belgium": null,
+                "Zambia": null,
+                "Namibia": null,
+                "Madagascar": null,
+                "Morocco": null
+              },
+              "from_base_year": {
+                "DR Congo": null,
+                "China": null,
+                "Finland": null,
+                "Canada": null,
+                "Norway": null,
+                "Japan": null,
+                "Belgium": null,
+                "Zambia": null,
+                "Namibia": null,
+                "Madagascar": null,
+                "Morocco": null
+              }
+            },
+            "South Korea": {
+              "total": 0,
+              "total_base_year": 3712,
+              "from_world_leader": 0.0,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.865,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0219,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0949,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0342,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.001,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "India": {
+              "total": 258,
+              "total_base_year": 1,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Canada",
+              "largest_supplier_share": 0.9976,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.9976,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0095,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 701,
+              "total_base_year": 88747,
+              "from_world_leader": 0.568,
+              "largest_supplier": "DR Congo",
+              "largest_supplier_share": 0.568,
+              "from": {
+                "DR Congo": 0.568,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0001,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0007
+              },
+              "from_base_year": {
+                "DR Congo": 0.977,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0185,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "value": {
+          "world": 46733,
+          "world_base_year": 237353,
+          "leader": "DR Congo",
+          "leader_share": 0.7086,
+          "leader_base_year": "DR Congo",
+          "leader_share_base_year": 0.8728,
+          "exporters": {
+            "DR Congo": 0.7086,
+            "China": 0.0033,
+            "Finland": 0.0,
+            "Belgium": 0.0025,
+            "Zambia": 0.0079,
+            "Namibia": 0.0,
+            "Canada": 0.0014,
+            "Norway": 0.0,
+            "Japan": 0.0008,
+            "United States": 0.003,
+            "Indonesia": 0.0,
+            "Malaysia": 0.001,
+            "Morocco": 0.0,
+            "South Korea": 0.0037,
+            "Netherlands": 0.0085
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.8728,
+            "China": 0.0127,
+            "Finland": 0.0,
+            "Belgium": 0.0001,
+            "Zambia": 0.0155,
+            "Namibia": 0.0,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0052,
+            "United States": 0.0033,
+            "Indonesia": 0.0002,
+            "Malaysia": 0.0042,
+            "Morocco": 0.0003,
+            "South Korea": 0.0009,
+            "Netherlands": 0.0085
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.0673,
+            "Finland": 0.0072,
+            "Belgium": 0.0049,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0,
+            "United States": 0.0041,
+            "Indonesia": 0.0001,
+            "Malaysia": 0.0046,
+            "Morocco": 0.3995,
+            "South Korea": 0.0007,
+            "Netherlands": 0.0014
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.7541,
+            "Finland": 0.0455,
+            "Belgium": 0.0052,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0,
+            "United States": 0.0104,
+            "Indonesia": 0.0,
+            "Malaysia": 0.013,
+            "Morocco": 0.126,
+            "South Korea": 0.0192,
+            "Netherlands": 0.0
+          },
+          "top_exporters": [
+            [
+              "DR Congo",
+              0.7086
+            ],
+            [
+              "Italy",
+              0.1167
+            ],
+            [
+              "Laos",
+              0.0681
+            ],
+            [
+              "Taiwan",
+              0.0475
+            ],
+            [
+              "United Kingdom",
+              0.009
+            ],
+            [
+              "Netherlands",
+              0.0085
+            ]
+          ],
+          "top_importers": [
+            [
+              "Morocco",
+              0.3995
+            ],
+            [
+              "Taiwan",
+              0.3614
+            ],
+            [
+              "France",
+              0.1168
+            ],
+            [
+              "China",
+              0.0673
+            ],
+            [
+              "South Africa",
+              0.0111
+            ],
+            [
+              "Finland",
+              0.0072
+            ]
+          ],
+          "destinations": {
+            "DR Congo": [
+              [
+                "Morocco",
+                0.5638
+              ],
+              [
+                "Taiwan",
+                0.414
+              ],
+              [
+                "China",
+                0.0222
+              ]
+            ],
+            "Italy": [
+              [
+                "France",
+                0.9996
+              ],
+              [
+                "Serbia",
+                0.0004
+              ],
+              [
+                "Romania",
+                0.0001
+              ]
+            ],
+            "Laos": [
+              [
+                "Taiwan",
+                1.0
+              ]
+            ],
+            "Taiwan": [
+              [
+                "China",
+                0.9917
+              ],
+              [
+                "Bangladesh",
+                0.0082
+              ],
+              [
+                "Malaysia",
+                0.0002
+              ],
+              [
+                "Indonesia",
+                0.0
+              ]
+            ],
+            "United Kingdom": [
+              [
+                "United Arab Emirates",
+                0.2912
+              ],
+              [
+                "Netherlands",
+                0.1569
+              ],
+              [
+                "India",
+                0.131
+              ],
+              [
+                "Ireland",
+                0.0941
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 190,
+              "total_base_year": 2457,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Germany",
+              "largest_supplier_share": 0.5126,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.4151,
+                "Finland": 0.0,
+                "Canada": 0.0676,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0187,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 329,
+              "total_base_year": 2585,
+              "from_world_leader": 0.0,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.7115,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0419,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0012
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0019,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "Japan": {
+              "total": 0,
+              "total_base_year": 0,
+              "from_world_leader": null,
+              "largest_supplier": null,
+              "largest_supplier_share": null,
+              "from": {
+                "DR Congo": null,
+                "China": null,
+                "Finland": null,
+                "Canada": null,
+                "Norway": null,
+                "Japan": null,
+                "Belgium": null,
+                "Zambia": null,
+                "Namibia": null,
+                "Madagascar": null,
+                "Morocco": null
+              },
+              "from_base_year": {
+                "DR Congo": null,
+                "China": null,
+                "Finland": null,
+                "Canada": null,
+                "Norway": null,
+                "Japan": null,
+                "Belgium": null,
+                "Zambia": null,
+                "Namibia": null,
+                "Madagascar": null,
+                "Morocco": null
+              }
+            },
+            "South Korea": {
+              "total": 33,
+              "total_base_year": 4546,
+              "from_world_leader": 0.0,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.9617,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0091,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0257,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0009
+              },
+              "from_base_year": {
+                "DR Congo": 0.8889,
+                "China": 0.0086,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0134,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "India": {
+              "total": 112,
+              "total_base_year": 65,
+              "from_world_leader": 0.0,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.4909,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.4882,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0344,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 3146,
+              "total_base_year": 178987,
+              "from_world_leader": 0.2332,
+              "largest_supplier": "Taiwan",
+              "largest_supplier_share": 0.6992,
+              "from": {
+                "DR Congo": 0.2332,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0019,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0003
+              },
+              "from_base_year": {
+                "DR Congo": 0.9744,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0002,
+                "Belgium": 0.0,
+                "Zambia": 0.0193,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "unit_values": {
+          "DR Congo": 4183,
+          "Italy": 2833,
+          "Tanzania": 544,
+          "Canada": 258,
+          "Germany": 2696,
+          "Zambia": 3824
+        }
+      },
+      "intermediates": {
+        "label": "Cobalt mattes and other intermediate products; unwrought cobalt; powders",
+        "codes": [
+          "810520"
+        ],
+        "weight": {
+          "world": 720638,
+          "world_base_year": 409332,
+          "leader": "DR Congo",
+          "leader_share": 0.8812,
+          "leader_base_year": "DR Congo",
+          "leader_share_base_year": 0.7413,
+          "exporters": {
+            "DR Congo": 0.8812,
+            "China": 0.0074,
+            "Finland": 0.0055,
+            "Belgium": 0.0024,
+            "Zambia": 0.0001,
+            "Namibia": 0.0009,
+            "Canada": 0.0115,
+            "Norway": 0.0043,
+            "Japan": 0.0057,
+            "United States": 0.0065,
+            "Indonesia": 0.0032,
+            "Malaysia": 0.0013,
+            "Morocco": 0.0029,
+            "South Korea": 0.0002,
+            "Netherlands": 0.0023
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.7413,
+            "China": 0.0112,
+            "Finland": 0.0147,
+            "Belgium": 0.0062,
+            "Zambia": 0.0031,
+            "Namibia": 0.0,
+            "Canada": 0.0251,
+            "Norway": 0.0104,
+            "Japan": 0.0073,
+            "United States": 0.0107,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0439,
+            "Morocco": 0.0052,
+            "South Korea": 0.0059,
+            "Netherlands": 0.007
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.8959,
+            "Finland": 0.0015,
+            "Belgium": 0.0088,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0007,
+            "Norway": 0.0025,
+            "Japan": 0.0063,
+            "United States": 0.0121,
+            "Indonesia": 0.0003,
+            "Malaysia": 0.0201,
+            "Morocco": 0.0,
+            "South Korea": 0.0118,
+            "Netherlands": 0.0069
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.7802,
+            "Finland": 0.0018,
+            "Belgium": 0.022,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0046,
+            "Norway": 0.0085,
+            "Japan": 0.0224,
+            "United States": 0.0301,
+            "Indonesia": 0.0001,
+            "Malaysia": 0.0503,
+            "Morocco": 0.0012,
+            "South Korea": 0.0087,
+            "Netherlands": 0.0187
+          },
+          "top_exporters": [
+            [
+              "DR Congo",
+              0.8812
+            ],
+            [
+              "Canada",
+              0.0115
+            ],
+            [
+              "Philippines",
+              0.0107
+            ],
+            [
+              "Republic of the Congo",
+              0.0094
+            ],
+            [
+              "Russia",
+              0.008
+            ],
+            [
+              "China",
+              0.0074
+            ]
+          ],
+          "top_importers": [
+            [
+              "China",
+              0.8959
+            ],
+            [
+              "Malaysia",
+              0.0201
+            ],
+            [
+              "United States",
+              0.0121
+            ],
+            [
+              "South Korea",
+              0.0118
+            ],
+            [
+              "Belgium",
+              0.0088
+            ],
+            [
+              "Netherlands",
+              0.0069
+            ]
+          ],
+          "destinations": {
+            "DR Congo": [
+              [
+                "China",
+                0.9892
+              ],
+              [
+                "South Korea",
+                0.0092
+              ],
+              [
+                "Belgium",
+                0.0016
+              ],
+              [
+                "Turkey",
+                0.0
+              ]
+            ],
+            "Canada": [
+              [
+                "Norway",
+                0.2176
+              ],
+              [
+                "United States",
+                0.1592
+              ],
+              [
+                "China",
+                0.1483
+              ],
+              [
+                "Netherlands",
+                0.0953
+              ]
+            ],
+            "Philippines": [
+              [
+                "China",
+                0.8991
+              ],
+              [
+                "Cambodia",
+                0.0517
+              ],
+              [
+                "Indonesia",
+                0.0207
+              ],
+              [
+                "Malaysia",
+                0.0182
+              ]
+            ],
+            "Republic of the Congo": [
+              [
+                "Malaysia",
+                0.8456
+              ],
+              [
+                "Belgium",
+                0.1296
+              ],
+              [
+                "China",
+                0.0248
+              ]
+            ],
+            "Russia": [
+              [
+                "China",
+                0.9695
+              ],
+              [
+                "United States",
+                0.0098
+              ],
+              [
+                "Austria",
+                0.0074
+              ],
+              [
+                "Brazil",
+                0.0056
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 8755,
+              "total_base_year": 12318,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Norway",
+              "largest_supplier_share": 0.2841,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0283,
+                "Finland": 0.0168,
+                "Canada": 0.1511,
+                "Norway": 0.2841,
+                "Japan": 0.1822,
+                "Belgium": 0.0218,
+                "Zambia": 0.0042,
+                "Namibia": 0.0,
+                "Madagascar": 0.114,
+                "Morocco": 0.0189
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0171,
+                "Finland": 0.0387,
+                "Canada": 0.1936,
+                "Norway": 0.2631,
+                "Japan": 0.1052,
+                "Belgium": 0.0133,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0856,
+                "Morocco": 0.0193
+              }
+            },
+            "European Union": {
+              "total": 13656,
+              "total_base_year": 20780,
+              "from_world_leader": 0.0728,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.1971,
+              "from": {
+                "DR Congo": 0.0728,
+                "China": 0.1477,
+                "Finland": 0.0,
+                "Canada": 0.1197,
+                "Norway": 0.0077,
+                "Japan": 0.0379,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0572,
+                "Morocco": 0.0455
+              },
+              "from_base_year": {
+                "DR Congo": 0.2066,
+                "China": 0.0451,
+                "Finland": 0.0,
+                "Canada": 0.0862,
+                "Norway": 0.0273,
+                "Japan": 0.0151,
+                "Belgium": 0.0,
+                "Zambia": 0.0026,
+                "Namibia": 0.0,
+                "Madagascar": 0.0523,
+                "Morocco": 0.0536
+              }
+            },
+            "Japan": {
+              "total": 4558,
+              "total_base_year": 9181,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.396,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.1019,
+                "Finland": 0.396,
+                "Canada": 0.1377,
+                "Norway": 0.0417,
+                "Japan": 0.0,
+                "Belgium": 0.0217,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.1047,
+                "Morocco": 0.077
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0403,
+                "Finland": 0.5326,
+                "Canada": 0.1534,
+                "Norway": 0.0422,
+                "Japan": 0.0,
+                "Belgium": 0.0188,
+                "Zambia": 0.0706,
+                "Namibia": 0.0,
+                "Madagascar": 0.0374,
+                "Morocco": 0.0391
+              }
+            },
+            "South Korea": {
+              "total": 8502,
+              "total_base_year": 3574,
+              "from_world_leader": 0.6894,
+              "largest_supplier": "DR Congo",
+              "largest_supplier_share": 0.6894,
+              "from": {
+                "DR Congo": 0.6894,
+                "China": 0.0609,
+                "Finland": 0.0024,
+                "Canada": 0.0225,
+                "Norway": 0.0,
+                "Japan": 0.0162,
+                "Belgium": 0.0115,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.3871,
+                "China": 0.076,
+                "Finland": 0.01,
+                "Canada": 0.0694,
+                "Norway": 0.0039,
+                "Japan": 0.0233,
+                "Belgium": 0.0357,
+                "Zambia": 0.0095,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0067
+              }
+            },
+            "India": {
+              "total": 1091,
+              "total_base_year": 1131,
+              "from_world_leader": 0.0,
+              "largest_supplier": "China",
+              "largest_supplier_share": 0.305,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.305,
+                "Finland": 0.0955,
+                "Canada": 0.0253,
+                "Norway": 0.022,
+                "Japan": 0.0944,
+                "Belgium": 0.1522,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0266
+              },
+              "from_base_year": {
+                "DR Congo": 0.0213,
+                "China": 0.2231,
+                "Finland": 0.0377,
+                "Canada": 0.0,
+                "Norway": 0.0044,
+                "Japan": 0.1061,
+                "Belgium": 0.1161,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0027
+              }
+            },
+            "China": {
+              "total": 645642,
+              "total_base_year": 319361,
+              "from_world_leader": 0.973,
+              "largest_supplier": "DR Congo",
+              "largest_supplier_share": 0.973,
+              "from": {
+                "DR Congo": 0.973,
+                "China": 0.0,
+                "Finland": 0.0001,
+                "Canada": 0.0019,
+                "Norway": 0.0,
+                "Japan": 0.0012,
+                "Belgium": 0.0001,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0004,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.926,
+                "China": 0.0,
+                "Finland": 0.0001,
+                "Canada": 0.0023,
+                "Norway": 0.0,
+                "Japan": 0.0014,
+                "Belgium": 0.0003,
+                "Zambia": 0.0016,
+                "Namibia": 0.0,
+                "Madagascar": 0.0005,
+                "Morocco": 0.0003
+              }
+            }
+          }
+        },
+        "value": {
+          "world": 4765557,
+          "world_base_year": 4252949,
+          "leader": "DR Congo",
+          "leader_share": 0.6402,
+          "leader_base_year": "DR Congo",
+          "leader_share_base_year": 0.4497,
+          "exporters": {
+            "DR Congo": 0.6402,
+            "China": 0.0355,
+            "Finland": 0.0246,
+            "Belgium": 0.0156,
+            "Zambia": 0.0003,
+            "Namibia": 0.0006,
+            "Canada": 0.0542,
+            "Norway": 0.0218,
+            "Japan": 0.0213,
+            "United States": 0.0293,
+            "Indonesia": 0.0056,
+            "Malaysia": 0.0091,
+            "Morocco": 0.0108,
+            "South Korea": 0.0004,
+            "Netherlands": 0.0096
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.4497,
+            "China": 0.0316,
+            "Finland": 0.0644,
+            "Belgium": 0.0249,
+            "Zambia": 0.008,
+            "Namibia": 0.0,
+            "Canada": 0.0817,
+            "Norway": 0.0393,
+            "Japan": 0.0262,
+            "United States": 0.0271,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0117,
+            "Morocco": 0.0234,
+            "South Korea": 0.0016,
+            "Netherlands": 0.028
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.6771,
+            "Finland": 0.0005,
+            "Belgium": 0.0219,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0026,
+            "Norway": 0.0085,
+            "Japan": 0.0311,
+            "United States": 0.0639,
+            "Indonesia": 0.0004,
+            "Malaysia": 0.0182,
+            "Morocco": 0.0,
+            "South Korea": 0.0146,
+            "Netherlands": 0.0321
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.4799,
+            "Finland": 0.0016,
+            "Belgium": 0.0311,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0083,
+            "Norway": 0.0155,
+            "Japan": 0.0926,
+            "United States": 0.1122,
+            "Indonesia": 0.0004,
+            "Malaysia": 0.015,
+            "Morocco": 0.0003,
+            "South Korea": 0.0136,
+            "Netherlands": 0.0807
+          },
+          "top_exporters": [
+            [
+              "DR Congo",
+              0.6402
+            ],
+            [
+              "Canada",
+              0.0542
+            ],
+            [
+              "China",
+              0.0355
+            ],
+            [
+              "United States",
+              0.0293
+            ],
+            [
+              "Finland",
+              0.0246
+            ],
+            [
+              "Norway",
+              0.0218
+            ]
+          ],
+          "top_importers": [
+            [
+              "China",
+              0.6771
+            ],
+            [
+              "United States",
+              0.0639
+            ],
+            [
+              "Netherlands",
+              0.0321
+            ],
+            [
+              "Japan",
+              0.0311
+            ],
+            [
+              "Taiwan",
+              0.0231
+            ],
+            [
+              "Belgium",
+              0.0219
+            ]
+          ],
+          "destinations": {
+            "DR Congo": [
+              [
+                "China",
+                0.9898
+              ],
+              [
+                "South Korea",
+                0.0088
+              ],
+              [
+                "Belgium",
+                0.0014
+              ],
+              [
+                "Turkey",
+                0.0
+              ]
+            ],
+            "Canada": [
+              [
+                "Netherlands",
+                0.1575
+              ],
+              [
+                "Norway",
+                0.1556
+              ],
+              [
+                "United States",
+                0.1555
+              ],
+              [
+                "China",
+                0.1414
+              ]
+            ],
+            "China": [
+              [
+                "Netherlands",
+                0.3577
+              ],
+              [
+                "United Kingdom",
+                0.1203
+              ],
+              [
+                "South Korea",
+                0.0872
+              ],
+              [
+                "Japan",
+                0.0814
+              ]
+            ],
+            "United States": [
+              [
+                "Ireland",
+                0.2386
+              ],
+              [
+                "France",
+                0.1536
+              ],
+              [
+                "Germany",
+                0.1153
+              ],
+              [
+                "India",
+                0.0684
+              ]
+            ],
+            "Finland": [
+              [
+                "Japan",
+                0.4964
+              ],
+              [
+                "Belgium",
+                0.2114
+              ],
+              [
+                "United States",
+                0.0527
+              ],
+              [
+                "Germany",
+                0.047
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 304357,
+              "total_base_year": 477268,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Norway",
+              "largest_supplier_share": 0.2806,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0216,
+                "Finland": 0.0203,
+                "Canada": 0.1319,
+                "Norway": 0.2806,
+                "Japan": 0.1467,
+                "Belgium": 0.0386,
+                "Zambia": 0.0038,
+                "Namibia": 0.0,
+                "Madagascar": 0.1571,
+                "Morocco": 0.0123
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0213,
+                "Finland": 0.0406,
+                "Canada": 0.1839,
+                "Norway": 0.2631,
+                "Japan": 0.1015,
+                "Belgium": 0.0255,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.093,
+                "Morocco": 0.0191
+              }
+            },
+            "European Union": {
+              "total": 373430,
+              "total_base_year": 605171,
+              "from_world_leader": 0.0113,
+              "largest_supplier": "Canada",
+              "largest_supplier_share": 0.2373,
+              "from": {
+                "DR Congo": 0.0113,
+                "China": 0.208,
+                "Finland": 0.0,
+                "Canada": 0.2373,
+                "Norway": 0.012,
+                "Japan": 0.0337,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0407,
+                "Morocco": 0.0266
+              },
+              "from_base_year": {
+                "DR Congo": 0.026,
+                "China": 0.0999,
+                "Finland": 0.0,
+                "Canada": 0.1402,
+                "Norway": 0.0357,
+                "Japan": 0.036,
+                "Belgium": 0.0,
+                "Zambia": 0.0031,
+                "Namibia": 0.0,
+                "Madagascar": 0.0526,
+                "Morocco": 0.1068
+              }
+            },
+            "Japan": {
+              "total": 148148,
+              "total_base_year": 394007,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.3925,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0929,
+                "Finland": 0.3925,
+                "Canada": 0.1059,
+                "Norway": 0.0441,
+                "Japan": 0.0,
+                "Belgium": 0.0345,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.082,
+                "Morocco": 0.1289
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0455,
+                "Finland": 0.5618,
+                "Canada": 0.1453,
+                "Norway": 0.0398,
+                "Japan": 0.0,
+                "Belgium": 0.0267,
+                "Zambia": 0.0564,
+                "Namibia": 0.0,
+                "Madagascar": 0.0304,
+                "Morocco": 0.0314
+              }
+            },
+            "South Korea": {
+              "total": 69648,
+              "total_base_year": 57944,
+              "from_world_leader": 0.3873,
+              "largest_supplier": "DR Congo",
+              "largest_supplier_share": 0.3873,
+              "from": {
+                "DR Congo": 0.3873,
+                "China": 0.2117,
+                "Finland": 0.0101,
+                "Canada": 0.083,
+                "Norway": 0.0,
+                "Japan": 0.0483,
+                "Belgium": 0.0751,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.2352,
+                "China": 0.1945,
+                "Finland": 0.0307,
+                "Canada": 0.0423,
+                "Norway": 0.0079,
+                "Japan": 0.0502,
+                "Belgium": 0.1354,
+                "Zambia": 0.0193,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0124
+              }
+            },
+            "India": {
+              "total": 43674,
+              "total_base_year": 49185,
+              "from_world_leader": 0.0,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.2182,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.2092,
+                "Finland": 0.0595,
+                "Canada": 0.0318,
+                "Norway": 0.0208,
+                "Japan": 0.1205,
+                "Belgium": 0.2173,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0157
+              },
+              "from_base_year": {
+                "DR Congo": 0.019,
+                "China": 0.1818,
+                "Finland": 0.0319,
+                "Canada": 0.0,
+                "Norway": 0.0036,
+                "Japan": 0.0969,
+                "Belgium": 0.1244,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0019
+              }
+            },
+            "China": {
+              "total": 3226679,
+              "total_base_year": 2040881,
+              "from_world_leader": 0.9358,
+              "largest_supplier": "DR Congo",
+              "largest_supplier_share": 0.9358,
+              "from": {
+                "DR Congo": 0.9358,
+                "China": 0.0,
+                "Finland": 0.0011,
+                "Canada": 0.0113,
+                "Norway": 0.0,
+                "Japan": 0.0066,
+                "Belgium": 0.0006,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0019,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.9178,
+                "China": 0.0,
+                "Finland": 0.0009,
+                "Canada": 0.0129,
+                "Norway": 0.0,
+                "Japan": 0.0083,
+                "Belgium": 0.002,
+                "Zambia": 0.0032,
+                "Namibia": 0.0,
+                "Madagascar": 0.0025,
+                "Morocco": 0.001
+              }
+            }
+          }
+        },
+        "unit_values": {
+          "DR Congo": 4804,
+          "Canada": 31057,
+          "Philippines": 6000,
+          "Republic of the Congo": 4352,
+          "Russia": 5288,
+          "China": 31793
+        }
+      },
+      "oxides": {
+        "label": "Cobalt oxides and hydroxides",
+        "codes": [
+          "282200"
+        ],
+        "weight": {
+          "world": 70938,
+          "world_base_year": 25436,
+          "leader": "DR Congo",
+          "leader_share": 0.3314,
+          "leader_base_year": "China",
+          "leader_share_base_year": 0.283,
+          "exporters": {
+            "DR Congo": 0.3314,
+            "China": 0.0672,
+            "Finland": 0.107,
+            "Belgium": 0.0388,
+            "Zambia": 0.1351,
+            "Namibia": 0.1908,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0004,
+            "United States": 0.0043,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0018,
+            "Morocco": 0.0,
+            "South Korea": 0.0006,
+            "Netherlands": 0.0016
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.1551,
+            "China": 0.283,
+            "Finland": 0.2329,
+            "Belgium": 0.1131,
+            "Zambia": 0.0017,
+            "Namibia": 0.0,
+            "Canada": 0.0004,
+            "Norway": 0.0,
+            "Japan": 0.0028,
+            "United States": 0.0034,
+            "Indonesia": 0.0,
+            "Malaysia": 0.009,
+            "Morocco": 0.0,
+            "South Korea": 0.0152,
+            "Netherlands": 0.0061
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.1817,
+            "Finland": 0.0047,
+            "Belgium": 0.0483,
+            "Zambia": 0.1093,
+            "Namibia": 0.206,
+            "Canada": 0.0003,
+            "Norway": 0.0,
+            "Japan": 0.011,
+            "United States": 0.0275,
+            "Indonesia": 0.0019,
+            "Malaysia": 0.0114,
+            "Morocco": 0.0,
+            "South Korea": 0.0673,
+            "Netherlands": 0.0105
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.0527,
+            "Finland": 0.0,
+            "Belgium": 0.0055,
+            "Zambia": 0.0958,
+            "Namibia": 0.0,
+            "Canada": 0.0009,
+            "Norway": 0.0,
+            "Japan": 0.0353,
+            "United States": 0.069,
+            "Indonesia": 0.0061,
+            "Malaysia": 0.0601,
+            "Morocco": 0.0,
+            "South Korea": 0.2734,
+            "Netherlands": 0.0137
+          },
+          "top_exporters": [
+            [
+              "DR Congo",
+              0.3314
+            ],
+            [
+              "Namibia",
+              0.1908
+            ],
+            [
+              "Zambia",
+              0.1351
+            ],
+            [
+              "Finland",
+              0.107
+            ],
+            [
+              "China",
+              0.0672
+            ],
+            [
+              "South Africa",
+              0.0543
+            ]
+          ],
+          "top_importers": [
+            [
+              "Namibia",
+              0.206
+            ],
+            [
+              "China",
+              0.1817
+            ],
+            [
+              "South Africa",
+              0.1312
+            ],
+            [
+              "Zambia",
+              0.1093
+            ],
+            [
+              "South Korea",
+              0.0673
+            ],
+            [
+              "Belgium",
+              0.0483
+            ]
+          ],
+          "destinations": {
+            "DR Congo": [
+              [
+                "Namibia",
+                0.615
+              ],
+              [
+                "Zambia",
+                0.3298
+              ],
+              [
+                "Taiwan",
+                0.0468
+              ],
+              [
+                "South Korea",
+                0.0057
+              ]
+            ],
+            "Namibia": [
+              [
+                "China",
+                0.6173
+              ],
+              [
+                "Saudi Arabia",
+                0.1252
+              ],
+              [
+                "Switzerland",
+                0.1118
+              ],
+              [
+                "Malaysia",
+                0.0558
+              ]
+            ],
+            "Zambia": [
+              [
+                "South Africa",
+                0.9664
+              ],
+              [
+                "Namibia",
+                0.0163
+              ],
+              [
+                "China",
+                0.0133
+              ],
+              [
+                "Brazil",
+                0.0038
+              ]
+            ],
+            "Finland": [
+              [
+                "Belgium",
+                0.4286
+              ],
+              [
+                "United States",
+                0.1349
+              ],
+              [
+                "Germany",
+                0.1315
+              ],
+              [
+                "South Korea",
+                0.0666
+              ]
+            ],
+            "China": [
+              [
+                "South Korea",
+                0.5977
+              ],
+              [
+                "Spain",
+                0.0826
+              ],
+              [
+                "Brazil",
+                0.0302
+              ],
+              [
+                "Thailand",
+                0.03
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 1949,
+              "total_base_year": 1755,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.5257,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0299,
+                "Finland": 0.5257,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.2031,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.1145,
+                "Finland": 0.1667,
+                "Canada": 0.0053,
+                "Norway": 0.0,
+                "Japan": 0.0004,
+                "Belgium": 0.3144,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 1447,
+              "total_base_year": 1696,
+              "from_world_leader": 0.0,
+              "largest_supplier": "China",
+              "largest_supplier_share": 0.4286,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.4286,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0046,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.227,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.6724,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0089,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "Japan": {
+              "total": 781,
+              "total_base_year": 897,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.5575,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.1428,
+                "Finland": 0.5575,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.1546,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.4246,
+                "Finland": 0.2243,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.118,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "South Korea": {
+              "total": 4778,
+              "total_base_year": 6954,
+              "from_world_leader": 0.028,
+              "largest_supplier": "China",
+              "largest_supplier_share": 0.5961,
+              "from": {
+                "DR Congo": 0.028,
+                "China": 0.5961,
+                "Finland": 0.1059,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0042,
+                "Belgium": 0.0646,
+                "Zambia": 0.0,
+                "Namibia": 0.0946,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.5771,
+                "Finland": 0.3685,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0005,
+                "Belgium": 0.0533,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "India": {
+              "total": 667,
+              "total_base_year": 272,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.5773,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.1438,
+                "Finland": 0.5773,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.1515,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0015
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.1256,
+                "Finland": 0.2399,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.514,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 12892,
+              "total_base_year": 1340,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Namibia",
+              "largest_supplier_share": 0.6482,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0019,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0029,
+                "Zambia": 0.0099,
+                "Namibia": 0.6482,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0001,
+                "China": 0.0,
+                "Finland": 0.5705,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0127,
+                "Belgium": 0.0553,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "value": {
+          "world": 777232,
+          "world_base_year": 688502,
+          "leader": "DR Congo",
+          "leader_share": 0.2861,
+          "leader_base_year": "China",
+          "leader_share_base_year": 0.3185,
+          "exporters": {
+            "DR Congo": 0.2861,
+            "China": 0.1206,
+            "Finland": 0.18,
+            "Belgium": 0.078,
+            "Zambia": 0.1054,
+            "Namibia": 0.1529,
+            "Canada": 0.0,
+            "Norway": 0.0,
+            "Japan": 0.0003,
+            "United States": 0.0041,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0016,
+            "Morocco": 0.0,
+            "South Korea": 0.0014,
+            "Netherlands": 0.0034
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.1101,
+            "China": 0.3185,
+            "Finland": 0.2771,
+            "Belgium": 0.1241,
+            "Zambia": 0.0003,
+            "Namibia": 0.0,
+            "Canada": 0.0003,
+            "Norway": 0.0,
+            "Japan": 0.0028,
+            "United States": 0.0036,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0095,
+            "Morocco": 0.0,
+            "South Korea": 0.0167,
+            "Netherlands": 0.0061
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.114,
+            "Finland": 0.0042,
+            "Belgium": 0.0791,
+            "Zambia": 0.0865,
+            "Namibia": 0.185,
+            "Canada": 0.0008,
+            "Norway": 0.0,
+            "Japan": 0.0227,
+            "United States": 0.051,
+            "Indonesia": 0.0031,
+            "Malaysia": 0.0109,
+            "Morocco": 0.0,
+            "South Korea": 0.1055,
+            "Netherlands": 0.0126
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.0646,
+            "Finland": 0.0,
+            "Belgium": 0.0053,
+            "Zambia": 0.0991,
+            "Namibia": 0.0,
+            "Canada": 0.0016,
+            "Norway": 0.0001,
+            "Japan": 0.0417,
+            "United States": 0.0687,
+            "Indonesia": 0.0066,
+            "Malaysia": 0.0104,
+            "Morocco": 0.0,
+            "South Korea": 0.3617,
+            "Netherlands": 0.0142
+          },
+          "top_exporters": [
+            [
+              "DR Congo",
+              0.2861
+            ],
+            [
+              "Finland",
+              0.18
+            ],
+            [
+              "Namibia",
+              0.1529
+            ],
+            [
+              "China",
+              0.1206
+            ],
+            [
+              "Zambia",
+              0.1054
+            ],
+            [
+              "Belgium",
+              0.078
+            ]
+          ],
+          "top_importers": [
+            [
+              "Namibia",
+              0.185
+            ],
+            [
+              "China",
+              0.114
+            ],
+            [
+              "South Korea",
+              0.1055
+            ],
+            [
+              "South Africa",
+              0.1022
+            ],
+            [
+              "Zambia",
+              0.0865
+            ],
+            [
+              "Belgium",
+              0.0791
+            ]
+          ],
+          "destinations": {
+            "DR Congo": [
+              [
+                "Namibia",
+                0.64
+              ],
+              [
+                "Zambia",
+                0.3024
+              ],
+              [
+                "Taiwan",
+                0.0518
+              ],
+              [
+                "South Korea",
+                0.0041
+              ]
+            ],
+            "Finland": [
+              [
+                "Belgium",
+                0.4002
+              ],
+              [
+                "Germany",
+                0.1575
+              ],
+              [
+                "United States",
+                0.1456
+              ],
+              [
+                "South Korea",
+                0.0812
+              ]
+            ],
+            "Namibia": [
+              [
+                "China",
+                0.6122
+              ],
+              [
+                "Saudi Arabia",
+                0.1353
+              ],
+              [
+                "Switzerland",
+                0.1261
+              ],
+              [
+                "Malaysia",
+                0.0596
+              ]
+            ],
+            "China": [
+              [
+                "South Korea",
+                0.6058
+              ],
+              [
+                "Spain",
+                0.0878
+              ],
+              [
+                "Belgium",
+                0.0404
+              ],
+              [
+                "Thailand",
+                0.0253
+              ]
+            ],
+            "Zambia": [
+              [
+                "South Africa",
+                0.9639
+              ],
+              [
+                "Namibia",
+                0.0184
+              ],
+              [
+                "China",
+                0.0149
+              ],
+              [
+                "Brazil",
+                0.0025
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 39669,
+              "total_base_year": 47300,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.5135,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0229,
+                "Finland": 0.5135,
+                "Canada": 0.0002,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.202,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.1017,
+                "Finland": 0.1656,
+                "Canada": 0.0044,
+                "Norway": 0.0,
+                "Japan": 0.0005,
+                "Belgium": 0.331,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 28366,
+              "total_base_year": 47849,
+              "from_world_leader": 0.0,
+              "largest_supplier": "China",
+              "largest_supplier_share": 0.5597,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.5597,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0005,
+                "Japan": 0.0018,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.1142,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.7269,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0001,
+                "Japan": 0.0077,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "Japan": {
+              "total": 17672,
+              "total_base_year": 28721,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.4328,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.1004,
+                "Finland": 0.4328,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.3204,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.4056,
+                "Finland": 0.2454,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.1275,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "South Korea": {
+              "total": 82034,
+              "total_base_year": 249041,
+              "from_world_leader": 0.0111,
+              "largest_supplier": "China",
+              "largest_supplier_share": 0.6923,
+              "from": {
+                "DR Congo": 0.0111,
+                "China": 0.6923,
+                "Finland": 0.1385,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0016,
+                "Belgium": 0.0874,
+                "Zambia": 0.0,
+                "Namibia": 0.0545,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.5602,
+                "Finland": 0.3872,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0013,
+                "Belgium": 0.0507,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "India": {
+              "total": 9731,
+              "total_base_year": 7222,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Finland",
+              "largest_supplier_share": 0.619,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.1572,
+                "Finland": 0.619,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.1795,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0022
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.1078,
+                "Finland": 0.2308,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.4835,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 88616,
+              "total_base_year": 44498,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Namibia",
+              "largest_supplier_share": 0.8211,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.007,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0004,
+                "Belgium": 0.0094,
+                "Zambia": 0.0138,
+                "Namibia": 0.8211,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.5236,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0069,
+                "Belgium": 0.0701,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "unit_values": {
+          "DR Congo": 9459,
+          "Namibia": 8779,
+          "Zambia": 8552,
+          "Finland": 18382,
+          "China": 19674,
+          "South Africa": 451
+        }
+      },
+      "scrap": {
+        "label": "Cobalt waste and scrap",
+        "codes": [
+          "810530"
+        ],
+        "weight": {
+          "world": 10475,
+          "world_base_year": 8941,
+          "leader": "Japan",
+          "leader_share": 0.241,
+          "leader_base_year": "United States",
+          "leader_share_base_year": 0.1575,
+          "exporters": {
+            "DR Congo": 0.0,
+            "China": 0.0219,
+            "Finland": 0.0002,
+            "Belgium": 0.0075,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0196,
+            "Norway": 0.0,
+            "Japan": 0.241,
+            "United States": 0.1472,
+            "Indonesia": 0.0002,
+            "Malaysia": 0.0145,
+            "Morocco": 0.0001,
+            "South Korea": 0.0013,
+            "Netherlands": 0.0357
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.0438,
+            "Finland": 0.0077,
+            "Belgium": 0.0127,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0115,
+            "Norway": 0.0,
+            "Japan": 0.1011,
+            "United States": 0.1575,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0045,
+            "Morocco": 0.0002,
+            "South Korea": 0.0579,
+            "Netherlands": 0.0229
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.0205,
+            "Finland": 0.1389,
+            "Belgium": 0.0174,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.1973,
+            "Norway": 0.0,
+            "Japan": 0.0306,
+            "United States": 0.183,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0125,
+            "Morocco": 0.0,
+            "South Korea": 0.0514,
+            "Netherlands": 0.0024
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.0022,
+            "Finland": 0.002,
+            "Belgium": 0.0082,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.3021,
+            "Norway": 0.0,
+            "Japan": 0.0148,
+            "United States": 0.2294,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0591,
+            "Morocco": 0.0,
+            "South Korea": 0.075,
+            "Netherlands": 0.0068
+          },
+          "top_exporters": [
+            [
+              "Japan",
+              0.241
+            ],
+            [
+              "United States",
+              0.1472
+            ],
+            [
+              "Austria",
+              0.1228
+            ],
+            [
+              "United Kingdom",
+              0.096
+            ],
+            [
+              "France",
+              0.06
+            ],
+            [
+              "Ireland",
+              0.0558
+            ]
+          ],
+          "top_importers": [
+            [
+              "Canada",
+              0.1973
+            ],
+            [
+              "United States",
+              0.183
+            ],
+            [
+              "Finland",
+              0.1389
+            ],
+            [
+              "Philippines",
+              0.1269
+            ],
+            [
+              "United Kingdom",
+              0.1127
+            ],
+            [
+              "South Korea",
+              0.0514
+            ]
+          ],
+          "destinations": {
+            "Japan": [
+              [
+                "Philippines",
+                0.5264
+              ],
+              [
+                "South Korea",
+                0.1663
+              ],
+              [
+                "China",
+                0.085
+              ],
+              [
+                "Canada",
+                0.0774
+              ]
+            ],
+            "United States": [
+              [
+                "Canada",
+                0.799
+              ],
+              [
+                "United Kingdom",
+                0.1232
+              ],
+              [
+                "Costa Rica",
+                0.0253
+              ],
+              [
+                "Japan",
+                0.0195
+              ]
+            ],
+            "Austria": [
+              [
+                "Finland",
+                0.9676
+              ],
+              [
+                "Sweden",
+                0.021
+              ],
+              [
+                "Germany",
+                0.0114
+              ]
+            ],
+            "United Kingdom": [
+              [
+                "United States",
+                0.4517
+              ],
+              [
+                "Japan",
+                0.1818
+              ],
+              [
+                "Germany",
+                0.0812
+              ],
+              [
+                "France",
+                0.0614
+              ]
+            ],
+            "France": [
+              [
+                "United States",
+                0.3027
+              ],
+              [
+                "Canada",
+                0.2485
+              ],
+              [
+                "Germany",
+                0.1825
+              ],
+              [
+                "United Kingdom",
+                0.1244
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 1917,
+              "total_base_year": 2052,
+              "from_world_leader": 0.0211,
+              "largest_supplier": "Ireland",
+              "largest_supplier_share": 0.2535,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0141,
+                "Finland": 0.0,
+                "Canada": 0.1025,
+                "Norway": 0.0,
+                "Japan": 0.0211,
+                "Belgium": 0.0137,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0232,
+                "Finland": 0.0,
+                "Canada": 0.0475,
+                "Norway": 0.0,
+                "Japan": 0.0665,
+                "Belgium": 0.015,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 689,
+              "total_base_year": 827,
+              "from_world_leader": 0.0894,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.3168,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0001,
+                "Finland": 0.0,
+                "Canada": 0.0119,
+                "Norway": 0.0,
+                "Japan": 0.0894,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.029,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0122,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0322,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.2115,
+                "Morocco": 0.0
+              }
+            },
+            "Japan": {
+              "total": 320,
+              "total_base_year": 132,
+              "from_world_leader": null,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.571,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0718,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0268,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "South Korea": {
+              "total": 539,
+              "total_base_year": 671,
+              "from_world_leader": 0.7792,
+              "largest_supplier": "Japan",
+              "largest_supplier_share": 0.7792,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0005,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.7792,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.4428,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.2746,
+                "Belgium": 0.0321,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "India": {
+              "total": 27,
+              "total_base_year": 11,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Belgium",
+              "largest_supplier_share": 0.3537,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0004,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.3537,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.4373,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 215,
+              "total_base_year": 20,
+              "from_world_leader": 1.0,
+              "largest_supplier": "Japan",
+              "largest_supplier_share": 1.0,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 1.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 1.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "value": {
+          "world": 98162,
+          "world_base_year": 93146,
+          "leader": "United Kingdom",
+          "leader_share": 0.2004,
+          "leader_base_year": "United Kingdom",
+          "leader_share_base_year": 0.2144,
+          "exporters": {
+            "DR Congo": 0.0,
+            "China": 0.0341,
+            "Finland": 0.0003,
+            "Belgium": 0.0094,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0254,
+            "Norway": 0.0,
+            "Japan": 0.1486,
+            "United States": 0.1253,
+            "Indonesia": 0.0002,
+            "Malaysia": 0.003,
+            "Morocco": 0.0007,
+            "South Korea": 0.0034,
+            "Netherlands": 0.035
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.0191,
+            "Finland": 0.0196,
+            "Belgium": 0.0328,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0131,
+            "Norway": 0.0,
+            "Japan": 0.0724,
+            "United States": 0.1298,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0078,
+            "Morocco": 0.001,
+            "South Korea": 0.0168,
+            "Netherlands": 0.0417
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.0185,
+            "Finland": 0.052,
+            "Belgium": 0.0372,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.1008,
+            "Norway": 0.0,
+            "Japan": 0.0779,
+            "United States": 0.2597,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0099,
+            "Morocco": 0.0,
+            "South Korea": 0.03,
+            "Netherlands": 0.005
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.0061,
+            "Finland": 0.0083,
+            "Belgium": 0.0145,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.1947,
+            "Norway": 0.0,
+            "Japan": 0.0237,
+            "United States": 0.3,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0008,
+            "Morocco": 0.0,
+            "South Korea": 0.0236,
+            "Netherlands": 0.0151
+          },
+          "top_exporters": [
+            [
+              "United Kingdom",
+              0.2004
+            ],
+            [
+              "Japan",
+              0.1486
+            ],
+            [
+              "United States",
+              0.1253
+            ],
+            [
+              "India",
+              0.062
+            ],
+            [
+              "Austria",
+              0.058
+            ],
+            [
+              "France",
+              0.0571
+            ]
+          ],
+          "top_importers": [
+            [
+              "United States",
+              0.2597
+            ],
+            [
+              "United Kingdom",
+              0.1776
+            ],
+            [
+              "Canada",
+              0.1008
+            ],
+            [
+              "Japan",
+              0.0779
+            ],
+            [
+              "Philippines",
+              0.0643
+            ],
+            [
+              "Germany",
+              0.0635
+            ]
+          ],
+          "destinations": {
+            "United Kingdom": [
+              [
+                "United States",
+                0.4057
+              ],
+              [
+                "Japan",
+                0.2694
+              ],
+              [
+                "Germany",
+                0.0754
+              ],
+              [
+                "Belgium",
+                0.0667
+              ]
+            ],
+            "Japan": [
+              [
+                "Philippines",
+                0.4326
+              ],
+              [
+                "South Korea",
+                0.1554
+              ],
+              [
+                "China",
+                0.1242
+              ],
+              [
+                "Malaysia",
+                0.0663
+              ]
+            ],
+            "United States": [
+              [
+                "Canada",
+                0.5629
+              ],
+              [
+                "United Kingdom",
+                0.2756
+              ],
+              [
+                "Japan",
+                0.0828
+              ],
+              [
+                "France",
+                0.0292
+              ]
+            ],
+            "India": [
+              [
+                "United States",
+                0.7796
+              ],
+              [
+                "United Kingdom",
+                0.2032
+              ],
+              [
+                "Germany",
+                0.0172
+              ]
+            ],
+            "Austria": [
+              [
+                "Finland",
+                0.8157
+              ],
+              [
+                "Sweden",
+                0.1623
+              ],
+              [
+                "Germany",
+                0.022
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 25493,
+              "total_base_year": 27940,
+              "from_world_leader": 0.3131,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.3131,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0065,
+                "Finland": 0.0,
+                "Canada": 0.0923,
+                "Norway": 0.0,
+                "Japan": 0.0179,
+                "Belgium": 0.026,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0117,
+                "Finland": 0.0,
+                "Canada": 0.0403,
+                "Norway": 0.0,
+                "Japan": 0.0529,
+                "Belgium": 0.05,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 9348,
+              "total_base_year": 18767,
+              "from_world_leader": 0.5421,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.5421,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0002,
+                "Finland": 0.0,
+                "Canada": 0.0137,
+                "Norway": 0.0,
+                "Japan": 0.0226,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0505,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0181,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0121,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.301,
+                "Morocco": 0.0
+              }
+            },
+            "Japan": {
+              "total": 7644,
+              "total_base_year": 2210,
+              "from_world_leader": 0.6933,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.6933,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0474,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0695,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "South Korea": {
+              "total": 2942,
+              "total_base_year": 2201,
+              "from_world_leader": 0.0846,
+              "largest_supplier": "Japan",
+              "largest_supplier_share": 0.7708,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0009,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.7708,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.1255,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.46,
+                "Belgium": 0.0428,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "India": {
+              "total": 243,
+              "total_base_year": 195,
+              "from_world_leader": 0.3934,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.3934,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.041,
+                "Norway": 0.0,
+                "Japan": 0.0,
+                "Belgium": 0.1482,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 0.0111,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 1812,
+              "total_base_year": 572,
+              "from_world_leader": 0.0,
+              "largest_supplier": "Japan",
+              "largest_supplier_share": 1.0,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 1.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0,
+                "Norway": 0.0,
+                "Japan": 1.0,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "unit_values": {
+          "Japan": 5779,
+          "United States": 7973,
+          "Austria": 4424,
+          "United Kingdom": 19556,
+          "France": 8924,
+          "Ireland": 3965
+        }
+      },
+      "articles": {
+        "label": "Wrought cobalt and articles of cobalt",
+        "codes": [
+          "810590"
+        ],
+        "weight": {
+          "world": 7641,
+          "world_base_year": 6946,
+          "leader": "United States",
+          "leader_share": 0.2917,
+          "leader_base_year": "United States",
+          "leader_share_base_year": 0.2852,
+          "exporters": {
+            "DR Congo": 0.0,
+            "China": 0.0743,
+            "Finland": 0.0,
+            "Belgium": 0.0307,
+            "Zambia": 0.0001,
+            "Namibia": 0.0,
+            "Canada": 0.019,
+            "Norway": 0.0335,
+            "Japan": 0.0339,
+            "United States": 0.2917,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0454,
+            "Morocco": 0.0007,
+            "South Korea": 0.002,
+            "Netherlands": 0.0107
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.019,
+            "Finland": 0.0001,
+            "Belgium": 0.017,
+            "Zambia": 0.0516,
+            "Namibia": 0.0004,
+            "Canada": 0.0236,
+            "Norway": 0.0569,
+            "Japan": 0.0388,
+            "United States": 0.2852,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0321,
+            "Morocco": 0.0031,
+            "South Korea": 0.0011,
+            "Netherlands": 0.0036
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.0766,
+            "Finland": 0.0417,
+            "Belgium": 0.0202,
+            "Zambia": 0.0011,
+            "Namibia": 0.0,
+            "Canada": 0.011,
+            "Norway": 0.0002,
+            "Japan": 0.0542,
+            "United States": 0.0709,
+            "Indonesia": 0.0045,
+            "Malaysia": 0.0479,
+            "Morocco": 0.0025,
+            "South Korea": 0.0179,
+            "Netherlands": 0.0058
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0005,
+            "China": 0.0961,
+            "Finland": 0.0334,
+            "Belgium": 0.0216,
+            "Zambia": 0.0009,
+            "Namibia": 0.0004,
+            "Canada": 0.0202,
+            "Norway": 0.0006,
+            "Japan": 0.0647,
+            "United States": 0.0628,
+            "Indonesia": 0.0044,
+            "Malaysia": 0.0328,
+            "Morocco": 0.0002,
+            "South Korea": 0.0366,
+            "Netherlands": 0.0085
+          },
+          "top_exporters": [
+            [
+              "United States",
+              0.2917
+            ],
+            [
+              "United Kingdom",
+              0.1608
+            ],
+            [
+              "Germany",
+              0.1304
+            ],
+            [
+              "China",
+              0.0743
+            ],
+            [
+              "Malaysia",
+              0.0454
+            ],
+            [
+              "Brazil",
+              0.0442
+            ]
+          ],
+          "top_importers": [
+            [
+              "United Kingdom",
+              0.1223
+            ],
+            [
+              "France",
+              0.0858
+            ],
+            [
+              "Germany",
+              0.0851
+            ],
+            [
+              "China",
+              0.0766
+            ],
+            [
+              "United States",
+              0.0709
+            ],
+            [
+              "India",
+              0.0599
+            ]
+          ],
+          "destinations": {
+            "United States": [
+              [
+                "United Kingdom",
+                0.1794
+              ],
+              [
+                "China",
+                0.1356
+              ],
+              [
+                "France",
+                0.1056
+              ],
+              [
+                "Singapore",
+                0.0588
+              ]
+            ],
+            "United Kingdom": [
+              [
+                "France",
+                0.2529
+              ],
+              [
+                "United States",
+                0.2231
+              ],
+              [
+                "Germany",
+                0.1853
+              ],
+              [
+                "China",
+                0.1542
+              ]
+            ],
+            "Germany": [
+              [
+                "United Kingdom",
+                0.4194
+              ],
+              [
+                "Italy",
+                0.084
+              ],
+              [
+                "Austria",
+                0.0785
+              ],
+              [
+                "United States",
+                0.0586
+              ]
+            ],
+            "China": [
+              [
+                "India",
+                0.2547
+              ],
+              [
+                "Japan",
+                0.2445
+              ],
+              [
+                "Australia",
+                0.1014
+              ],
+              [
+                "Germany",
+                0.0625
+              ]
+            ],
+            "Malaysia": [
+              [
+                "Finland",
+                0.9043
+              ],
+              [
+                "Thailand",
+                0.0797
+              ],
+              [
+                "Singapore",
+                0.0076
+              ],
+              [
+                "United States",
+                0.004
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 542,
+              "total_base_year": 436,
+              "from_world_leader": null,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.5061,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0313,
+                "Finland": 0.0001,
+                "Canada": 0.0534,
+                "Norway": 0.0,
+                "Japan": 0.006,
+                "Belgium": 0.0061,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0241,
+                "Finland": 0.0,
+                "Canada": 0.0968,
+                "Norway": 0.0639,
+                "Japan": 0.009,
+                "Belgium": 0.005,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 1824,
+              "total_base_year": 1837,
+              "from_world_leader": 0.3706,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.3706,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.043,
+                "Finland": 0.0,
+                "Canada": 0.0143,
+                "Norway": 0.0,
+                "Japan": 0.0106,
+                "Belgium": 0.0,
+                "Zambia": 0.0005,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0012
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.017,
+                "Finland": 0.0,
+                "Canada": 0.0158,
+                "Norway": 0.0,
+                "Japan": 0.0046,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0016,
+                "Morocco": 0.0
+              }
+            },
+            "Japan": {
+              "total": 414,
+              "total_base_year": 449,
+              "from_world_leader": 0.1168,
+              "largest_supplier": "Norway",
+              "largest_supplier_share": 0.4397,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.3354,
+                "Finland": 0.0,
+                "Canada": 0.0045,
+                "Norway": 0.4397,
+                "Japan": 0.0,
+                "Belgium": 0.0049,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0006,
+                "Finland": 0.0,
+                "Canada": 0.0044,
+                "Norway": 0.8099,
+                "Japan": 0.0,
+                "Belgium": 0.0002,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "South Korea": {
+              "total": 137,
+              "total_base_year": 254,
+              "from_world_leader": 0.2854,
+              "largest_supplier": "Canada",
+              "largest_supplier_share": 0.3751,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0331,
+                "Finland": 0.0,
+                "Canada": 0.3751,
+                "Norway": 0.0,
+                "Japan": 0.1591,
+                "Belgium": 0.0109,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0432,
+                "Finland": 0.0,
+                "Canada": 0.0004,
+                "Norway": 0.0,
+                "Japan": 0.3114,
+                "Belgium": 0.0017,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0394
+              }
+            },
+            "India": {
+              "total": 458,
+              "total_base_year": 150,
+              "from_world_leader": 0.1363,
+              "largest_supplier": "Belgium",
+              "largest_supplier_share": 0.3265,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.316,
+                "Finland": 0.0,
+                "Canada": 0.0038,
+                "Norway": 0.0262,
+                "Japan": 0.0166,
+                "Belgium": 0.3265,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.1714,
+                "Finland": 0.0,
+                "Canada": 0.0128,
+                "Norway": 0.0,
+                "Japan": 0.067,
+                "Belgium": 0.0001,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 585,
+              "total_base_year": 668,
+              "from_world_leader": 0.5165,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.5165,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0177,
+                "Norway": 0.0,
+                "Japan": 0.0078,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0017
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0061,
+                "Norway": 0.0,
+                "Japan": 0.0198,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0171,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "value": {
+          "world": 777296,
+          "world_base_year": 660944,
+          "leader": "United States",
+          "leader_share": 0.3486,
+          "leader_base_year": "United States",
+          "leader_share_base_year": 0.2775,
+          "exporters": {
+            "DR Congo": 0.0,
+            "China": 0.047,
+            "Finland": 0.0,
+            "Belgium": 0.0151,
+            "Zambia": 0.0,
+            "Namibia": 0.0,
+            "Canada": 0.0298,
+            "Norway": 0.0605,
+            "Japan": 0.0519,
+            "United States": 0.3486,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0254,
+            "Morocco": 0.0014,
+            "South Korea": 0.0022,
+            "Netherlands": 0.0101
+          },
+          "exporters_base_year": {
+            "DR Congo": 0.0,
+            "China": 0.0175,
+            "Finland": 0.0002,
+            "Belgium": 0.0232,
+            "Zambia": 0.0694,
+            "Namibia": 0.0001,
+            "Canada": 0.0344,
+            "Norway": 0.0773,
+            "Japan": 0.0568,
+            "United States": 0.2775,
+            "Indonesia": 0.0,
+            "Malaysia": 0.0008,
+            "Morocco": 0.0021,
+            "South Korea": 0.0017,
+            "Netherlands": 0.0057
+          },
+          "importers": {
+            "DR Congo": 0.0,
+            "China": 0.0797,
+            "Finland": 0.0258,
+            "Belgium": 0.0254,
+            "Zambia": 0.0001,
+            "Namibia": 0.0,
+            "Canada": 0.0193,
+            "Norway": 0.001,
+            "Japan": 0.035,
+            "United States": 0.1288,
+            "Indonesia": 0.0027,
+            "Malaysia": 0.0082,
+            "Morocco": 0.0021,
+            "South Korea": 0.0273,
+            "Netherlands": 0.0213
+          },
+          "importers_base_year": {
+            "DR Congo": 0.0001,
+            "China": 0.103,
+            "Finland": 0.0018,
+            "Belgium": 0.0223,
+            "Zambia": 0.0013,
+            "Namibia": 0.0001,
+            "Canada": 0.0257,
+            "Norway": 0.0014,
+            "Japan": 0.0587,
+            "United States": 0.1487,
+            "Indonesia": 0.0038,
+            "Malaysia": 0.0056,
+            "Morocco": 0.0001,
+            "South Korea": 0.0373,
+            "Netherlands": 0.0095
+          },
+          "top_exporters": [
+            [
+              "United States",
+              0.3486
+            ],
+            [
+              "United Kingdom",
+              0.1505
+            ],
+            [
+              "Germany",
+              0.1157
+            ],
+            [
+              "Norway",
+              0.0605
+            ],
+            [
+              "Japan",
+              0.0519
+            ],
+            [
+              "France",
+              0.0517
+            ]
+          ],
+          "top_importers": [
+            [
+              "United States",
+              0.1288
+            ],
+            [
+              "Germany",
+              0.0886
+            ],
+            [
+              "China",
+              0.0797
+            ],
+            [
+              "France",
+              0.0795
+            ],
+            [
+              "United Kingdom",
+              0.064
+            ],
+            [
+              "India",
+              0.0536
+            ]
+          ],
+          "destinations": {
+            "United States": [
+              [
+                "United Kingdom",
+                0.1151
+              ],
+              [
+                "China",
+                0.1127
+              ],
+              [
+                "France",
+                0.104
+              ],
+              [
+                "Ireland",
+                0.0639
+              ]
+            ],
+            "United Kingdom": [
+              [
+                "United States",
+                0.2279
+              ],
+              [
+                "Germany",
+                0.1994
+              ],
+              [
+                "France",
+                0.146
+              ],
+              [
+                "India",
+                0.1166
+              ]
+            ],
+            "Germany": [
+              [
+                "Switzerland",
+                0.1086
+              ],
+              [
+                "United Kingdom",
+                0.1077
+              ],
+              [
+                "United States",
+                0.1039
+              ],
+              [
+                "Italy",
+                0.0775
+              ]
+            ],
+            "Norway": [
+              [
+                "United States",
+                0.6631
+              ],
+              [
+                "Netherlands",
+                0.2058
+              ],
+              [
+                "Japan",
+                0.0922
+              ],
+              [
+                "United Kingdom",
+                0.0317
+              ]
+            ],
+            "Japan": [
+              [
+                "Singapore",
+                0.3081
+              ],
+              [
+                "Taiwan",
+                0.2289
+              ],
+              [
+                "South Korea",
+                0.1922
+              ],
+              [
+                "Thailand",
+                0.0658
+              ]
+            ]
+          },
+          "markets": {
+            "United States": {
+              "total": 100143,
+              "total_base_year": 98253,
+              "from_world_leader": null,
+              "largest_supplier": "Norway",
+              "largest_supplier_share": 0.3112,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0183,
+                "Finland": 0.0001,
+                "Canada": 0.1345,
+                "Norway": 0.3112,
+                "Japan": 0.0049,
+                "Belgium": 0.0082,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0293,
+                "Finland": 0.0,
+                "Canada": 0.1414,
+                "Norway": 0.3909,
+                "Japan": 0.0052,
+                "Belgium": 0.0033,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "European Union": {
+              "total": 206967,
+              "total_base_year": 114664,
+              "from_world_leader": 0.4594,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.4594,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0415,
+                "Finland": 0.0,
+                "Canada": 0.0148,
+                "Norway": 0.0468,
+                "Japan": 0.008,
+                "Belgium": 0.0,
+                "Zambia": 0.0001,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0048
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0281,
+                "Finland": 0.0,
+                "Canada": 0.0381,
+                "Norway": 0.0002,
+                "Japan": 0.0119,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0011,
+                "Morocco": 0.0
+              }
+            },
+            "Japan": {
+              "total": 27231,
+              "total_base_year": 38780,
+              "from_world_leader": 0.3908,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.3908,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.1357,
+                "Finland": 0.0,
+                "Canada": 0.0242,
+                "Norway": 0.1592,
+                "Japan": 0.0,
+                "Belgium": 0.0049,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0009,
+                "Finland": 0.0,
+                "Canada": 0.0157,
+                "Norway": 0.3236,
+                "Japan": 0.0,
+                "Belgium": 0.0003,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "South Korea": {
+              "total": 21220,
+              "total_base_year": 24675,
+              "from_world_leader": 0.3924,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.3924,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0274,
+                "Finland": 0.0,
+                "Canada": 0.0457,
+                "Norway": 0.0,
+                "Japan": 0.3654,
+                "Belgium": 0.0083,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0193,
+                "Finland": 0.0006,
+                "Canada": 0.0017,
+                "Norway": 0.0,
+                "Japan": 0.5147,
+                "Belgium": 0.001,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.011
+              }
+            },
+            "India": {
+              "total": 41695,
+              "total_base_year": 15825,
+              "from_world_leader": 0.1869,
+              "largest_supplier": "United Kingdom",
+              "largest_supplier_share": 0.3271,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.2533,
+                "Finland": 0.0,
+                "Canada": 0.0058,
+                "Norway": 0.0074,
+                "Japan": 0.0147,
+                "Belgium": 0.0045,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0938,
+                "Finland": 0.0,
+                "Canada": 0.0158,
+                "Norway": 0.0,
+                "Japan": 0.0351,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0
+              }
+            },
+            "China": {
+              "total": 61934,
+              "total_base_year": 68107,
+              "from_world_leader": 0.4928,
+              "largest_supplier": "United States",
+              "largest_supplier_share": 0.4928,
+              "from": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0002,
+                "Canada": 0.0269,
+                "Norway": 0.0,
+                "Japan": 0.011,
+                "Belgium": 0.0006,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0,
+                "Morocco": 0.0005
+              },
+              "from_base_year": {
+                "DR Congo": 0.0,
+                "China": 0.0,
+                "Finland": 0.0,
+                "Canada": 0.0129,
+                "Norway": 0.0,
+                "Japan": 0.025,
+                "Belgium": 0.0,
+                "Zambia": 0.0,
+                "Namibia": 0.0,
+                "Madagascar": 0.0034,
+                "Morocco": 0.0
+              }
+            }
+          }
+        },
+        "unit_values": {
+          "United States": 121573,
+          "United Kingdom": 95182,
+          "Germany": 90281,
+          "China": 64370,
+          "Malaysia": 56892,
+          "Brazil": 3886
+        }
+      }
+    },
+    "drc_flows": {
+      "ore_peak_year": 2015,
+      "intermediates_to_china": 0.9892,
+      "intermediates_to_korea": 0.0092,
+      "intermediates_t": 635046,
+      "intermediates_t_2012": 129197,
+      "ore_t": 4639,
+      "modelled_cobalt_t": [
+        127009.20000000001,
+        254018.40000000002
+      ],
+      "oxides_to": {
+        "Namibia": 0.615,
+        "Zambia": 0.3298,
+        "Taiwan": 0.0468,
+        "South Korea": 0.0057
+      },
+      "ore_peak_t": 235311
+    },
+    "unit_values": {
+      "drc_intermediates": 4804,
+      "canada_intermediates": 31057,
+      "china_intermediates": 31793,
+      "drc_oxides": 9459,
+      "finland_oxides": 18382,
+      "china_oxides": 19674
+    },
+    "us": {
+      "imports_change": 0.2962962962962963,
+      "stocks_change": 0.5690376569037656,
+      "spot_change": 0.2522361359570662,
+      "lme_change": 0.2668918918918919
+    },
+    "demand": {
+      "ev_share": 0.40942028985507245,
+      "portables_share": 0.33695652173913043,
+      "superalloys_share": 0.07246376811594203,
+      "battery_share": 0.7463768115942029
+    },
+    "exports_2025": {
+      "ci_share_of_output": 0.1782608695652174
     }
   }
 }

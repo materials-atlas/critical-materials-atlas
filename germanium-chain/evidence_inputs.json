@@ -1,0 +1,1884 @@
+{
+ "version": "2026-11-29",
+ "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact; Chinese texts are quoted in the original and the English renderings are this note's own translation. US Census and Eurostat figures are the annual sums of the monthly records returned by each agency's public interface (retrieval recipe under each source). Shares that the page states are computed by the builder, not typed here.",
+ "sources": {
+  "mcs2026_germanium": {
+   "title": "USGS Mineral Commodity Summaries 2026, Germanium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf",
+   "vintage": "February 2026"
+  },
+  "mcs2025_germanium": {
+   "title": "USGS Mineral Commodity Summaries 2025, Germanium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-germanium.pdf",
+   "vintage": "January 2025"
+  },
+  "mcs2024_germanium": {
+   "title": "USGS Mineral Commodity Summaries 2024, Germanium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-germanium.pdf",
+   "vintage": "January 2024"
+  },
+  "mcs2023_germanium": {
+   "title": "USGS Mineral Commodity Summaries 2023, Germanium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-germanium.pdf",
+   "vintage": "January 2023"
+  },
+  "mcs2022_germanium": {
+   "title": "USGS Mineral Commodity Summaries 2022, Germanium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-germanium.pdf",
+   "vintage": "January 2022"
+  },
+  "myb2023_germanium": {
+   "title": "USGS Minerals Yearbook 2023, Germanium",
+   "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-germanium.pdf",
+   "vintage": "advance release, January 2026"
+  },
+  "myb2021_germanium": {
+   "title": "USGS Minerals Yearbook 2021, Germanium",
+   "url": "https://pubs.usgs.gov/myb/vol1/2021/myb1-2021-germanium.pdf",
+   "vintage": "advance release, June 2025"
+  },
+  "myb2020_germanium": {
+   "title": "USGS Minerals Yearbook 2020, Germanium",
+   "url": "https://pubs.usgs.gov/myb/vol1/2020/myb1-2020-germanium.pdf",
+   "vintage": "advance release, March 2025"
+  },
+  "bgs_wms": {
+   "title": "British Geological Survey, World Mineral Statistics, production of germanium metal",
+   "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?f=json&limit=500&erml_group=Germanium",
+   "vintage": "read 29 November 2026; tonnes, 1970 to 2024"
+  },
+  "ec_crm_2023": {
+   "title": "European Commission, Study on the Critical Raw Materials for the EU 2023, Final Report",
+   "url": "https://op.europa.eu/en/publication-detail/-/publication/57318397-fdd4-11ed-a05c-01aa75ed71a1",
+   "vintage": "2023; reference period 2016 to 2020 where possible"
+  },
+  "mofcom_2023_23": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2023 No. 23 on export controls on gallium- and germanium-related items (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html",
+   "vintage": "3 July 2023"
+  },
+  "mofcom_2024_46": {
+   "title": "Ministry of Commerce of China, Announcement 2024 No. 46 on strengthening export controls on dual-use items to the United States (in Chinese)",
+   "url": "http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html",
+   "vintage": "3 December 2024"
+  },
+  "mofcom_2025_72": {
+   "title": "Ministry of Commerce of China, Announcement 2025 No. 72 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html",
+   "vintage": "9 November 2025"
+  },
+  "mofcom_2026_59": {
+   "title": "Ministry of Commerce of China, Announcement 2026 No. 59 (in Chinese)",
+   "url": "https://aqygzj.mofcom.gov.cn/qdml/art/2026/art_98ae61c2a60f43638304f2e6a43f952f.html",
+   "vintage": "dated 23 November 2026, published 24 November 2026"
+  },
+  "mofcom_2026_list": {
+   "title": "Ministry of Commerce of China, list of 2026 announcements (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/index.html",
+   "vintage": "read 29 November 2026"
+  },
+  "census": {
+   "title": "US Census Bureau, international trade API, imports by ten-digit tariff line and country",
+   "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+   "vintage": "read 29 November 2026; January 2017 to September 2026. Recipe: COMM_LVL=HS10, I_COMMODITY=811292* (lines 8112926000 and 8112926500), 8112991000 and 282560*, fields CON_VAL_MO and CON_QY1_MO, summed by year"
+  },
+  "comext": {
+   "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409",
+   "vintage": "updated 13 November 2026, read 29 November 2026. Recipe: freq=A, reporter=EU27_2020, flow=1, product=81129295 (and 811292, 28256000), indicators VALUE_IN_EUROS and QUANTITY_IN_100KG; partner rows outside the EU, total from EXT_EU27_2020"
+  },
+  "wco_2017_ch81": {
+   "title": "WCO, HS 2017, Chapter 81",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1581_2017e.pdf",
+   "vintage": "HS 2017"
+  },
+  "wco_2022_ch81": {
+   "title": "WCO, HS 2022, Chapter 81",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1581_2022e.pdf",
+   "vintage": "HS 2022"
+  },
+  "baci": {
+   "title": "CEPII BACI V202601, based on UN Comtrade",
+   "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+   "vintage": "January 2026 release, trade to 2024"
+  }
+ },
+ "production": {
+  "usgs_refinery": {
+   "source": "myb2023_germanium",
+   "basis": "World refinery production, estimated, kilograms; includes primary and secondary production (MCS 2022 note); Other includes Belgium, Canada, Germany and other countries; US production not included",
+   "years": {
+    "2019": {
+     "China": 85700,
+     "Russia": 5000,
+     "Other": 40000,
+     "world": 131000
+    },
+    "2020": {
+     "China": 95000,
+     "Russia": 5000,
+     "Other": 40000,
+     "world": 140000
+    }
+   },
+   "not_available_years": [
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "withdrawn_2021": {
+    "source": "mcs2022_germanium",
+    "China": 95000,
+    "Russia": 5000,
+    "Other": 40000,
+    "world": 140000,
+    "later": "NA in MCS 2023 and the 2023 yearbook"
+   },
+   "world_range_2023_kg": [
+    100000,
+    200000
+   ]
+  },
+  "bgs": {
+   "source": "bgs_wms",
+   "basis": "Production of germanium metal, tonnes; rows recorded for three countries only",
+   "years": {
+    "2019": {
+     "China": 86,
+     "Russia": 5,
+     "United States": 5
+    },
+    "2020": {
+     "China": 95,
+     "Russia": 5,
+     "United States": 4
+    },
+    "2021": {
+     "China": 155,
+     "Russia": 5,
+     "United States": 6
+    },
+    "2022": {
+     "China": 180,
+     "Russia": 5,
+     "United States": 7
+    },
+    "2023": {
+     "China": 200,
+     "Russia": 5,
+     "United States": 6
+    },
+    "2024": {
+     "China": 200,
+     "Russia": 5,
+     "United States": 7
+    }
+   },
+   "note_2018_2021": "Germanium is also believed to be recovered from imported or domestic material in Belgium, Canada, Germany, Japan and Ukraine"
+  },
+  "ec_crm_2023": {
+   "source": "ec_crm_2023",
+   "stage": "Processing",
+   "period": "2016-2020",
+   "global_supply": {
+    "China": 0.83,
+    "Russia": 0.05,
+    "Belgium": 0.04,
+    "Germany": 0.03,
+    "Japan": 0.02,
+    "United States": 0.02
+   },
+   "eu_sourcing": {
+    "China": 0.45,
+    "Belgium": 0.32,
+    "Germany": 0.19
+   },
+   "import_reliance": 0.42,
+   "eol_rir": 0.02,
+   "eu_share_of_global_processing": 0.07,
+   "selected_uses": [
+    "Optical fibres and Infrared optics",
+    "Satellite solar cells",
+    "Polymerisation catalysts"
+   ]
+  },
+  "china_company_statements": {
+   "source": "myb2023_germanium",
+   "Yunnan Chihong Zinc and Germanium": {
+    "2022": 55900,
+    "2023": 65900,
+    "capacity_kg_yr": 60000
+   },
+   "Yunnan Lincang Xinyuan Germanium Industry": {
+    "2022": 31200,
+    "2023": 47700,
+    "capacity_kg_yr": 47600
+   }
+  },
+  "antaike_china_2021_kg": 110000,
+  "russia_capacity_kg_yr": {
+   "Germanium and Applications": 21000,
+   "JSC Germanium": 20000
+  },
+  "zinc_recovery_share": 0.03,
+  "scrap_share_2020": 0.3,
+  "russia_capacity_statement_years": {
+   "Germanium and Applications": 2018,
+   "JSC Germanium": 2016
+  }
+ },
+ "china_exports": {
+  "note": "China's reported exports of germanium metal, as reported by USGS (codes 8112.92.10 and 8112.99.10), kilograms",
+  "full_year": {
+   "2018": 20300,
+   "2019": 22800,
+   "2020": 29000,
+   "2021": 42300,
+   "2022": 43700,
+   "2023": 39400
+  },
+  "full_year_sources": {
+   "2018": "myb2021_germanium",
+   "2019": "myb2021_germanium",
+   "2020": "myb2021_germanium",
+   "2021": "myb2023_germanium",
+   "2022": "myb2023_germanium",
+   "2023": "myb2023_germanium"
+  },
+  "jan_sep": {
+   "2023": 36656,
+   "2024": 18787,
+   "2025": 7520
+  },
+  "jan_sep_2023_earlier_estimate": 34600,
+  "monthly_2023": {
+   "2023-08": 0,
+   "2023-09": 1,
+   "2023-10": 648,
+   "2023-11": 721,
+   "2023-12": 3400
+  },
+  "destinations_2023": {
+   "Russia": 0.23,
+   "Germany": 0.18,
+   "Hong Kong": 0.15,
+   "United States": 0.15,
+   "Belgium": 0.12,
+   "Japan": 0.08
+  },
+  "destinations_2025_jan_sep": {
+   "Russia": 0.28,
+   "Belgium": 0.26,
+   "Germany": 0.26,
+   "Japan": 0.18
+  }
+ },
+ "usgs_us": {
+  "source": "mcs2026_germanium",
+  "imports_metal_kg": {
+   "2021": 13000,
+   "2022": 14000,
+   "2023": 22000,
+   "2024": 21000,
+   "2025": 7000
+  },
+  "imports_dioxide_ge_kg": {
+   "2021": 17000,
+   "2022": 15000,
+   "2023": 14000,
+   "2024": 11000,
+   "2025": 17000
+  },
+  "exports_metal_kg": {
+   "2021": 5500,
+   "2022": 6600,
+   "2023": 6000,
+   "2024": 9000,
+   "2025": 7000
+  },
+  "price_metal_usd_kg": {
+   "2021": 1187,
+   "2022": 1294,
+   "2023": 1392,
+   "2024": 1991,
+   "2025": 4100
+  },
+  "price_dioxide_usd_kg": {
+   "2021": 770,
+   "2022": 828,
+   "2023": 883,
+   "2024": 1281,
+   "2025": 2500
+  },
+  "import_sources_metal_2021_2024": {
+   "China": 0.41,
+   "Belgium": 0.27,
+   "Germany": 0.25,
+   "Russia": 0.03,
+   "Other": 0.04
+  },
+  "import_sources_dioxide_2021_2024": {
+   "Belgium": 0.57,
+   "Canada": 0.37,
+   "Japan": 0.03,
+   "Other": 0.03
+  },
+  "import_sources_combined_2021_2024": {
+   "Belgium": 0.41,
+   "China": 0.23,
+   "Canada": 0.17,
+   "Germany": 0.14,
+   "Other": 0.05
+  },
+  "import_value_2025_usd": 66000000,
+  "consumption_2021_kg": 30000,
+  "stockpile_fy2025": {
+   "potential_acquisitions_kg": 0,
+   "potential_disposals_gross_kg": 5000,
+   "fy2026": "NA (Annual Materials Plan not released)"
+  }
+ },
+ "quotes": {
+  "production_limited": "Because most producers do not publicly report germanium production, global production data were limited.",
+  "processed_few": "Germanium was known to have been processed or recycled commercially in only a few countries, including the United States, Belgium, Canada, China, Germany, and Russia, with China being the leading producer of germanium.",
+  "leading_2025": "China continued to be the leading global producer and exporter of germanium metal in 2025.",
+  "difficult_verify": "Global germanium refinery production and recycling data were limited, and available estimates were difficult to verify.",
+  "world_range": "Based on industry reports, it was estimated that global germanium production ranged between 100,000 and 200,000 kg.",
+  "recovery_process": "Germanium is recovered initially through the leaching of zinc-refining residues or coal ash, followed by precipitation of a germanium concentrate from the leachate.",
+  "primary_sources": "Primary germanium was recovered from zinc residues in Belgium and Canada (concentrates shipped from the United States), coal ash and zinc residues in China (multiple sources), and coal ash and zinc residues in Russia.",
+  "resources": "The available resources of germanium are associated with certain zinc and lead-zinc-copper sulfide ores and lignite coal deposits.",
+  "zinc_3pct": "On a global scale, as little as 3% of the germanium contained in zinc concentrates is recovered.",
+  "scrap_30": "Scrap was estimated to have supplied about 30% of the world’s total production of germanium.",
+  "secondary_unknown": "Available information was inadequate to make reliable estimates of the amount of secondary germanium produced.",
+  "umicore_recycled": "most of its germanium production was from recycled feed",
+  "chihong": "Yunnan Chihong reported that it produced 65,900 kg of germanium in germanium products in 2023, 18% more than production in 2022 and surpassing its capacity of 60,000 kilograms per year (kg/yr).",
+  "xinyuan": "In 2023, Yunnan Lincang Xinyuan Germanium produced 47,700 kg of germanium products and reported an annual production capacity of 47,600 kg of germanium ingot.",
+  "antaike": "Germanium metal production in China was estimated by state-owned Beijing Antaike Information Co., Ltd. to be 110,000 kilograms (kg) in 2021",
+  "fibre": "Germanium is used as a dopant (a substance added in small amounts) in the pure-silica glass core of optical fibers to increase the refractive index, preventing signal loss while not absorbing light.",
+  "infrared": "Germanium metal was used in infrared optics owing to its transparency to part of the infrared spectrum and its high refractive index.",
+  "us_end_uses": "The major end uses of germanium in the United States, in descending order, were fiber optics, infrared optics, semiconductor applications and solar cells, and radiation detectors.",
+  "substitutes_ir": "Chalcogenide glass has been used as a substitute for germanium metal in infrared applications.",
+  "alaska": "Some of the germanium-containing concentrates produced in Alaska were exported to a refinery in Canada for processing and germanium recovery in the form of dioxide and tetrachloride.",
+  "tennessee": "Operations at a mine in Tennessee that also produced germanium-containing zinc concentrates have been suspended since November 2023.",
+  "low_value": "adjusted by the USGS to exclude low unit-value shipments",
+  "tetrachloride_unquantified": "Germanium tetrachloride was imported under HTS code 2827.39.9000 (other chlorides not elsewhere specified or included) and could not be quantified.",
+  "after_controls_2023": "After China implemented the export controls on gallium and germanium, there were virtually no exports of germanium metal in August (0 kg) and September (1 kg), and export levels in October (648 kg) and November (721 kg) were much lower than those prior to the export controls.",
+  "december_2023": "Monthly exports returned to a comparatively normal quantity in December (3,400 kg).",
+  "no_us_2023": "There were no exports of germanium metal to the United States between August and December following the export controls.",
+  "exports_2025": "China’s reported exports of germanium metal for the year through September 2025 decreased to 7,520 kilograms from 18,787 kilograms and 36,656 kilograms in the same periods in 2024 and 2023, respectively.",
+  "destinations_2025": "In 2025, exports were mostly sent to Russia (28%), Belgium (26%), Germany (26%), and Japan (18%).",
+  "ban_2024": "In December 2024, China banned all exports of germanium to the United States.",
+  "us_imports_2025": "United States imports of germanium metal were estimated to have decreased by 67% in 2025 from those in 2024 to 7,000 kilograms owing to China’s ban on germanium exports to the United States in 2024.",
+  "dioxide_2025": "Imports of germanium dioxide increased by 55% from those in 2024 to an estimated 17,000 kilograms, likely owing to increased purchasing before potential tariff changes on imported goods from Canada.",
+  "prices_2025": "Germanium metal and germanium dioxide prices (Europe, minimum 99.999% purity) increased between January and October 2025, with the price for germanium metal increasing from $3,150 per kilogram to $5,380 per kilogram and the price for germanium dioxide increasing from $2,200 per kilogram to $2,850 per kilogram.",
+  "doe_2025": "In August, the U.S. Department of Energy announced several investment initiatives totaling $1 billion to advance the domestic supply chain of critical minerals and materials, including funding for the refining and alloying of select materials, including germanium, for semiconductors and funding for facilities to produce certain mineral byproducts, including germanium, from existing industrial processes.",
+  "dod_2024": "In April, the U.S. Department of Defense awarded a company $14.4 million to expand and upgrade its germanium wafer manufacturing capabilities at its facility in St. George, UT.",
+  "congo_2024": "In May, a germanium processor in Belgium and a company in Congo (Kinshasa) entered into a long-term agreement to recover germanium from a mine tailings site in Lubumbashi.",
+  "ec_concentrated": "The global supply of germanium is still highly concentrated in China.",
+  "ec_finland": "major production of germanium in Finland ceased in 2015",
+  "xinyuan_mined": "The company mined germanium from within the Lincang coal deposit",
+  "integrated": "Both companies were vertically integrated, involved in mining and refining germanium",
+  "tennessee_reason": "Nyrstar suspended production at the Middle Tennessee mines owing to market conditions, which included decreasing zinc prices and increasing operating costs owing to inflation",
+  "no_us_primary": "There was no primary production of germanium metal or compounds from concentrates in the United States",
+  "military": "Germanium optical blanks and windows incorporated into infrared devices are expected to continue to experience heavy use by military and law enforcement agencies.",
+  "global_uses": "The major global end uses of germanium were electronics, fiber-optic systems, infrared optics, polymerization catalysts, solar applications, and other uses (such as chemotherapy, metallurgy, and phosphors).",
+  "scrap_reclaimed": "new scrap generated during the manufacture of fiber-optic cables, infrared optics, and substrates was typically reclaimed and fed back into the production process"
+ },
+ "quote_sources": {
+  "production_limited": "mcs2026_germanium",
+  "processed_few": "mcs2026_germanium",
+  "leading_2025": "mcs2026_germanium",
+  "difficult_verify": "mcs2026_germanium",
+  "world_range": "myb2023_germanium",
+  "recovery_process": "myb2023_germanium",
+  "primary_sources": "myb2023_germanium",
+  "resources": "mcs2026_germanium",
+  "zinc_3pct": "mcs2023_germanium",
+  "scrap_30": "myb2020_germanium",
+  "secondary_unknown": "mcs2026_germanium",
+  "umicore_recycled": "myb2023_germanium",
+  "chihong": "myb2023_germanium",
+  "xinyuan": "myb2023_germanium",
+  "antaike": "myb2021_germanium",
+  "fibre": "myb2023_germanium",
+  "infrared": "myb2023_germanium",
+  "us_end_uses": "mcs2026_germanium",
+  "substitutes_ir": "mcs2026_germanium",
+  "alaska": "mcs2026_germanium",
+  "tennessee": "mcs2026_germanium",
+  "low_value": "myb2023_germanium",
+  "tetrachloride_unquantified": "myb2023_germanium",
+  "after_controls_2023": "myb2023_germanium",
+  "december_2023": "myb2023_germanium",
+  "no_us_2023": "myb2023_germanium",
+  "exports_2025": "mcs2026_germanium",
+  "destinations_2025": "mcs2026_germanium",
+  "ban_2024": "mcs2026_germanium",
+  "us_imports_2025": "mcs2026_germanium",
+  "dioxide_2025": "mcs2026_germanium",
+  "prices_2025": "mcs2026_germanium",
+  "doe_2025": "mcs2026_germanium",
+  "dod_2024": "mcs2025_germanium",
+  "congo_2024": "mcs2025_germanium",
+  "ec_concentrated": "ec_crm_2023",
+  "ec_finland": "ec_crm_2023",
+  "xinyuan_mined": "myb2023_germanium",
+  "integrated": "myb2023_germanium",
+  "tennessee_reason": "myb2023_germanium",
+  "no_us_primary": "myb2023_germanium",
+  "military": "myb2023_germanium",
+  "global_uses": "myb2023_germanium",
+  "scrap_reclaimed": "myb2020_germanium"
+ },
+ "controls": {
+  "no23": {
+   "source": "mofcom_2023_23",
+   "announced": "2023-07-03",
+   "in_force": "2023-08-01",
+   "licence_clause": "满足以下特性的物项，未经许可，不得出口",
+   "licence_clause_en": "items with the following characteristics may not be exported without a licence",
+   "in_force_clause": "本公告自2023年8月1日起正式实施。",
+   "germanium_items": [
+    {
+     "zh": "金属锗（单质，包括但不限于晶体、粉末、碎料等形态）",
+     "en": "germanium metal (elemental), including crystals, powder and scrap",
+     "codes": [
+      "8112921010",
+      "8112921090",
+      "8112991000"
+     ]
+    },
+    {
+     "zh": "区熔锗锭",
+     "en": "zone-refined germanium ingots",
+     "codes": [
+      "8112921090"
+     ]
+    },
+    {
+     "zh": "磷锗锌（包括但不限于晶体、粉末、碎料等形态）",
+     "en": "zinc germanium phosphide, including crystals, powder and scrap",
+     "codes": [
+      "2853904040",
+      "3818009008",
+      "3825690008"
+     ]
+    },
+    {
+     "zh": "锗外延生长衬底",
+     "en": "germanium substrates for epitaxial growth",
+     "codes": [
+      "8112921090"
+     ]
+    },
+    {
+     "zh": "二氧化锗",
+     "en": "germanium dioxide",
+     "codes": [
+      "2825600002",
+      "3818009009",
+      "3825690009"
+     ]
+    },
+    {
+     "zh": "四氯化锗",
+     "en": "germanium tetrachloride",
+     "codes": [
+      "2827399001",
+      "3818009010",
+      "3825690010"
+     ]
+    }
+   ],
+   "gallium_items_count": 8,
+   "purpose_clause": "为维护国家安全和利益",
+   "purpose_clause_en": "to safeguard national security and interests"
+  },
+  "no46": {
+   "source": "mofcom_2024_46",
+   "date": "2024-12-03",
+   "clause1": "禁止两用物项对美国军事用户或军事用途出口。",
+   "clause1_en": "The export of dual-use items to US military users or for military uses is prohibited.",
+   "clause2": "原则上不予许可镓、锗、锑、超硬材料相关两用物项对美国出口；",
+   "clause2_en": "In principle, licences will not be granted for exports to the United States of dual-use items related to gallium, germanium, antimony and superhard materials;",
+   "in_force": "本公告自公布之日起正式实施。"
+  },
+  "no72": {
+   "source": "mofcom_2025_72",
+   "date": "2025-11-09",
+   "text": "经批准，自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+   "text_en": "With approval, from today until 27 November 2026, the second clause of Ministry of Commerce Announcement 2024 No. 46 is suspended.",
+   "until": "2026-11-27"
+  },
+  "no59": {
+   "source": "mofcom_2026_59",
+   "signed": "2026-11-23",
+   "published": "2026-11-24",
+   "text": "经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+   "text_en": "With approval, from 28 November 2026 to 27 January 2027, the second clause of Ministry of Commerce Announcement 2024 No. 46 is suspended.",
+   "from": "2026-11-28",
+   "until": "2027-01-27"
+  }
+ },
+ "atlas_export_controls_page": {
+  "note": "Figures read from the atlas's published export-controls study on 29 November 2026, for comparison only. It tested gallium and germanium together (EU CN 8112 92 89 and 8112 92 95).",
+  "eu_tested_as": "unwrought gallium and germanium, and their powders",
+  "bgs_germanium_share_2021_2023": 0.94,
+  "wmd_germanium_share_2021_2023": 0.94,
+  "eu_china_share_before_combined": 0.91,
+  "china_tonnes_after_over_before_combined": 0.73,
+  "unit_value_multiple_combined": 1.4,
+  "suspension_status_written": "23 November 2026"
+ },
+ "trade_boundaries": {
+  "811292": "A basket. Under HS 2017, used here, it holds unwrought metal, powders, waste and scrap of germanium, vanadium, gallium, hafnium, indium, niobium and rhenium; HS 2022 moved hafnium and rhenium out. In US and EU imports of 2024 germanium was a minority of the basket's value. Not a germanium series."
+ },
+ "us_census_metal": {
+  "low_value_threshold_usd_per_kg": 500,
+  "lines": {
+   "8112926000": "GERMANIUM UNWROUGHT",
+   "8112926500": "GERMANIUM POWDER",
+   "8112991000": "GERMANIUM AND ARTICLES THEREOF, WROUGHT, WASTE AND SCRAP, POWDERS, NESOI"
+  },
+  "years": {
+   "2017": {
+    "months": [
+     "2017-01",
+     "2017-12"
+    ],
+    "kg": 11130,
+    "usd": 11823105,
+    "by_line": {
+     "8112926000": {
+      "kg": 7184,
+      "usd": 7121256
+     },
+     "8112926500": {
+      "kg": 1928,
+      "usd": 2197586
+     },
+     "8112991000": {
+      "kg": 2018,
+      "usd": 2504263
+     }
+    },
+    "by_country_kg": {
+     "China": 6807,
+     "Belgium": 1496,
+     "Russia": 1243,
+     "Germany": 1038,
+     "Switzerland": 257,
+     "United Kingdom": 239,
+     "South Africa": 23,
+     "Brazil": 18,
+     "Hungary": 6,
+     "Italy": 3
+    },
+    "by_country_usd": {
+     "China": 6959677,
+     "Belgium": 1920770,
+     "Germany": 1339187,
+     "Russia": 1163898,
+     "Switzerland": 274850,
+     "United Kingdom": 132240,
+     "South Africa": 19650,
+     "Hungary": 5705,
+     "Brazil": 4000,
+     "Italy": 3128
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "Germany",
+      "line": "8112926000",
+      "month": "2017-05",
+      "kg": 22,
+      "usd": 4325
+     },
+     {
+      "country": "United Kingdom",
+      "line": "8112926500",
+      "month": "2017-05",
+      "kg": 49,
+      "usd": 5850
+     },
+     {
+      "country": "United Kingdom",
+      "line": "8112926000",
+      "month": "2017-07",
+      "kg": 88,
+      "usd": 18000
+     },
+     {
+      "country": "Brazil",
+      "line": "8112991000",
+      "month": "2017-09",
+      "kg": 18,
+      "usd": 4000
+     },
+     {
+      "country": "China",
+      "line": "8112926000",
+      "month": "2017-10",
+      "kg": 114,
+      "usd": 34893
+     },
+     {
+      "country": "Germany",
+      "line": "8112926500",
+      "month": "2017-11",
+      "kg": 16,
+      "usd": 5796
+     }
+    ]
+   },
+   "2018": {
+    "months": [
+     "2018-01",
+     "2018-12"
+    ],
+    "kg": 11857,
+    "usd": 15758593,
+    "by_line": {
+     "8112926000": {
+      "kg": 8847,
+      "usd": 10683892
+     },
+     "8112926500": {
+      "kg": 1258,
+      "usd": 2321130
+     },
+     "8112991000": {
+      "kg": 1752,
+      "usd": 2753571
+     }
+    },
+    "by_country_kg": {
+     "China": 6560,
+     "Belgium": 2737,
+     "Germany": 1490,
+     "Russia": 723,
+     "United Kingdom": 325,
+     "South Korea": 8,
+     "Canada": 7,
+     "Philippines": 4,
+     "Bulgaria": 2,
+     "Japan": 1
+    },
+    "by_country_usd": {
+     "China": 7802957,
+     "Belgium": 4959079,
+     "Germany": 2031993,
+     "Russia": 867434,
+     "United Kingdom": 32815,
+     "Bulgaria": 21598,
+     "South Korea": 19250,
+     "Philippines": 16848,
+     "Canada": 4149,
+     "Japan": 2470
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "Russia",
+      "line": "8112926000",
+      "month": "2018-01",
+      "kg": 60,
+      "usd": 27199
+     },
+     {
+      "country": "China",
+      "line": "8112926500",
+      "month": "2018-02",
+      "kg": 69,
+      "usd": 33691
+     },
+     {
+      "country": "Russia",
+      "line": "8112926000",
+      "month": "2018-03",
+      "kg": 35,
+      "usd": 9102
+     },
+     {
+      "country": "Canada",
+      "line": "8112991000",
+      "month": "2018-06",
+      "kg": 5,
+      "usd": 2136
+     },
+     {
+      "country": "Germany",
+      "line": "8112926000",
+      "month": "2018-07",
+      "kg": 214,
+      "usd": 68302
+     },
+     {
+      "country": "Germany",
+      "line": "8112926000",
+      "month": "2018-08",
+      "kg": 206,
+      "usd": 50514
+     },
+     {
+      "country": "Russia",
+      "line": "8112926000",
+      "month": "2018-08",
+      "kg": 36,
+      "usd": 9000
+     },
+     {
+      "country": "United Kingdom",
+      "line": "8112926000",
+      "month": "2018-08",
+      "kg": 297,
+      "usd": 4931
+     },
+     {
+      "country": "China",
+      "line": "8112926500",
+      "month": "2018-10",
+      "kg": 30,
+      "usd": 14342
+     }
+    ]
+   },
+   "2019": {
+    "months": [
+     "2019-01",
+     "2019-12"
+    ],
+    "kg": 14040,
+    "usd": 18014977,
+    "by_line": {
+     "8112926000": {
+      "kg": 10925,
+      "usd": 13243777
+     },
+     "8112926500": {
+      "kg": 1683,
+      "usd": 2797647
+     },
+     "8112991000": {
+      "kg": 1432,
+      "usd": 1973553
+     }
+    },
+    "by_country_kg": {
+     "China": 8437,
+     "Belgium": 3392,
+     "Germany": 1563,
+     "Russia": 546,
+     "United Kingdom": 38,
+     "South Korea": 36,
+     "South Africa": 23,
+     "France": 2,
+     "Canada": 2,
+     "Netherlands": 1
+    },
+    "by_country_usd": {
+     "China": 9025632,
+     "Belgium": 5921288,
+     "Germany": 2343065,
+     "Russia": 596663,
+     "South Korea": 84764,
+     "South Africa": 25300,
+     "United Kingdom": 9905,
+     "Netherlands": 3000,
+     "Canada": 2841,
+     "France": 2519
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "United Kingdom",
+      "line": "8112926000",
+      "month": "2019-08",
+      "kg": 25,
+      "usd": 2529
+     },
+     {
+      "country": "Germany",
+      "line": "8112926000",
+      "month": "2019-09",
+      "kg": 241,
+      "usd": 109730
+     }
+    ]
+   },
+   "2020": {
+    "months": [
+     "2020-01",
+     "2020-12"
+    ],
+    "kg": 18280,
+    "usd": 18208739,
+    "by_line": {
+     "8112926000": {
+      "kg": 13296,
+      "usd": 12337544
+     },
+     "8112926500": {
+      "kg": 2874,
+      "usd": 3247502
+     },
+     "8112991000": {
+      "kg": 2110,
+      "usd": 2623693
+     }
+    },
+    "by_country_kg": {
+     "China": 7581,
+     "Belgium": 4487,
+     "Russia": 2580,
+     "Germany": 1929,
+     "Canada": 1527,
+     "United Kingdom": 147,
+     "Israel": 27,
+     "South Korea": 2
+    },
+    "by_country_usd": {
+     "Belgium": 7307201,
+     "China": 7132808,
+     "Germany": 2083465,
+     "Russia": 1314306,
+     "Canada": 250927,
+     "United Kingdom": 97002,
+     "Israel": 18830,
+     "South Korea": 4200
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "Germany",
+      "line": "8112926000",
+      "month": "2020-01",
+      "kg": 301,
+      "usd": 80812
+     },
+     {
+      "country": "Germany",
+      "line": "8112926000",
+      "month": "2020-05",
+      "kg": 317,
+      "usd": 85290
+     },
+     {
+      "country": "Russia",
+      "line": "8112926000",
+      "month": "2020-11",
+      "kg": 1711,
+      "usd": 477655
+     },
+     {
+      "country": "Canada",
+      "line": "8112926500",
+      "month": "2020-12",
+      "kg": 1517,
+      "usd": 240797
+     }
+    ]
+   },
+   "2021": {
+    "months": [
+     "2021-01",
+     "2021-12"
+    ],
+    "kg": 42067,
+    "usd": 19435192,
+    "by_line": {
+     "8112926000": {
+      "kg": 38118,
+      "usd": 13561539
+     },
+     "8112926500": {
+      "kg": 1223,
+      "usd": 2457526
+     },
+     "8112991000": {
+      "kg": 2726,
+      "usd": 3416127
+     }
+    },
+    "by_country_kg": {
+     "China": 29397,
+     "Belgium": 4084,
+     "South Africa": 3800,
+     "Russia": 2002,
+     "Germany": 1101,
+     "Luxembourg": 507,
+     "France": 505,
+     "Japan": 240,
+     "United Kingdom": 210,
+     "Canada": 92,
+     "Israel": 72,
+     "New Caledonia": 47,
+     "Slovakia": 5,
+     "Nauru": 3,
+     "Singapore": 1,
+     "Denmark": 1
+    },
+    "by_country_usd": {
+     "China": 7650103,
+     "Belgium": 6466433,
+     "Russia": 1996599,
+     "Germany": 1805506,
+     "South Africa": 851263,
+     "Luxembourg": 119419,
+     "United Kingdom": 111419,
+     "France": 110253,
+     "Japan": 79900,
+     "Israel": 73374,
+     "New Caledonia": 55184,
+     "Canada": 43846,
+     "Nauru": 36716,
+     "Slovakia": 27032,
+     "Denmark": 5929,
+     "Singapore": 2216
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "Canada",
+      "line": "8112991000",
+      "month": "2021-02",
+      "kg": 14,
+      "usd": 3000
+     },
+     {
+      "country": "Luxembourg",
+      "line": "8112926000",
+      "month": "2021-02",
+      "kg": 405,
+      "usd": 94811
+     },
+     {
+      "country": "South Africa",
+      "line": "8112926000",
+      "month": "2021-04",
+      "kg": 3800,
+      "usd": 851263
+     },
+     {
+      "country": "Canada",
+      "line": "8112926000",
+      "month": "2021-05",
+      "kg": 71,
+      "usd": 32411
+     },
+     {
+      "country": "China",
+      "line": "8112926000",
+      "month": "2021-06",
+      "kg": 15625,
+      "usd": 779530
+     },
+     {
+      "country": "Russia",
+      "line": "8112926000",
+      "month": "2021-09",
+      "kg": 104,
+      "usd": 28195
+     },
+     {
+      "country": "China",
+      "line": "8112926000",
+      "month": "2021-10",
+      "kg": 7860,
+      "usd": 1151996
+     },
+     {
+      "country": "France",
+      "line": "8112926000",
+      "month": "2021-10",
+      "kg": 504,
+      "usd": 100716
+     },
+     {
+      "country": "Japan",
+      "line": "8112926000",
+      "month": "2021-11",
+      "kg": 240,
+      "usd": 79900
+     },
+     {
+      "country": "Luxembourg",
+      "line": "8112926000",
+      "month": "2021-11",
+      "kg": 102,
+      "usd": 24608
+     }
+    ]
+   },
+   "2022": {
+    "months": [
+     "2022-01",
+     "2022-12"
+    ],
+    "kg": 16557,
+    "usd": 20290284,
+    "by_line": {
+     "8112926000": {
+      "kg": 15113,
+      "usd": 18076559
+     },
+     "8112926500": {
+      "kg": 339,
+      "usd": 520565
+     },
+     "8112991000": {
+      "kg": 1105,
+      "usd": 1693160
+     }
+    },
+    "by_country_kg": {
+     "China": 7990,
+     "Belgium": 5044,
+     "Russia": 1414,
+     "France": 800,
+     "Germany": 513,
+     "Estonia": 332,
+     "United Kingdom": 163,
+     "Japan": 101,
+     "Canada": 88,
+     "Brazil": 63,
+     "Chile": 45,
+     "Kazakhstan": 3,
+     "Singapore": 1
+    },
+    "by_country_usd": {
+     "China": 9517273,
+     "Belgium": 8307158,
+     "Germany": 874861,
+     "Russia": 694164,
+     "United Kingdom": 242236,
+     "Estonia": 241805,
+     "France": 144097,
+     "Canada": 79791,
+     "Brazil": 67242,
+     "Chile": 49500,
+     "Japan": 45242,
+     "Kazakhstan": 20465,
+     "Singapore": 6450
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "Russia",
+      "line": "8112926000",
+      "month": "2022-01",
+      "kg": 253,
+      "usd": 64453
+     },
+     {
+      "country": "France",
+      "line": "8112926000",
+      "month": "2022-02",
+      "kg": 800,
+      "usd": 144097
+     },
+     {
+      "country": "Russia",
+      "line": "8112926000",
+      "month": "2022-02",
+      "kg": 1018,
+      "usd": 453816
+     },
+     {
+      "country": "Japan",
+      "line": "8112926000",
+      "month": "2022-03",
+      "kg": 100,
+      "usd": 39792
+     },
+     {
+      "country": "Canada",
+      "line": "8112926000",
+      "month": "2022-04",
+      "kg": 15,
+      "usd": 2676
+     }
+    ]
+   },
+   "2023": {
+    "months": [
+     "2023-01",
+     "2023-12"
+    ],
+    "kg": 22069,
+    "usd": 28504574,
+    "by_line": {
+     "8112926000": {
+      "kg": 14939,
+      "usd": 19941655
+     },
+     "8112926500": {
+      "kg": 5728,
+      "usd": 6138553
+     },
+     "8112991000": {
+      "kg": 1402,
+      "usd": 2424366
+     }
+    },
+    "by_country_kg": {
+     "China": 11344,
+     "Germany": 6558,
+     "Belgium": 3876,
+     "United Kingdom": 124,
+     "Kazakhstan": 74,
+     "Taiwan": 50,
+     "Israel": 24,
+     "Japan": 9,
+     "Canada": 6,
+     "France": 3,
+     "Singapore": 1
+    },
+    "by_country_usd": {
+     "China": 14275365,
+     "Germany": 7865088,
+     "Belgium": 6002039,
+     "Kazakhstan": 133160,
+     "United Kingdom": 86059,
+     "Taiwan": 72543,
+     "France": 29708,
+     "Israel": 18400,
+     "Canada": 8305,
+     "Japan": 8247,
+     "Singapore": 5660
+    },
+    "excluded_low_value_records": []
+   },
+   "2024": {
+    "months": [
+     "2024-01",
+     "2024-12"
+    ],
+    "kg": 21038,
+    "usd": 37788343,
+    "by_line": {
+     "8112926000": {
+      "kg": 11025,
+      "usd": 23044875
+     },
+     "8112926500": {
+      "kg": 7850,
+      "usd": 10115047
+     },
+     "8112991000": {
+      "kg": 2163,
+      "usd": 4628421
+     }
+    },
+    "by_country_kg": {
+     "Germany": 9679,
+     "Belgium": 6601,
+     "China": 3504,
+     "South Korea": 603,
+     "Estonia": 350,
+     "Canada": 133,
+     "Singapore": 93,
+     "Morocco": 19,
+     "Latvia": 16,
+     "Denmark": 13,
+     "Japan": 11,
+     "United Kingdom": 9,
+     "France": 3,
+     "Taiwan": 2,
+     "Bulgaria": 2
+    },
+    "by_country_usd": {
+     "Germany": 14855957,
+     "Belgium": 13513803,
+     "China": 7280552,
+     "South Korea": 1072590,
+     "Estonia": 600096,
+     "Singapore": 125598,
+     "Canada": 117366,
+     "Japan": 55859,
+     "Morocco": 46908,
+     "Denmark": 29016,
+     "Latvia": 28958,
+     "France": 26701,
+     "United Kingdom": 18031,
+     "Bulgaria": 14052,
+     "Taiwan": 2856
+    },
+    "excluded_low_value_records": []
+   },
+   "2025": {
+    "months": [
+     "2025-01",
+     "2025-12"
+    ],
+    "kg": 7609,
+    "usd": 20837229,
+    "by_line": {
+     "8112926000": {
+      "kg": 6341,
+      "usd": 17134887
+     },
+     "8112926500": {
+      "kg": 873,
+      "usd": 2275575
+     },
+     "8112991000": {
+      "kg": 395,
+      "usd": 1426767
+     }
+    },
+    "by_country_kg": {
+     "Belgium": 4223,
+     "China": 1337,
+     "Germany": 1241,
+     "Morocco": 182,
+     "Estonia": 180,
+     "Taiwan": 99,
+     "Japan": 95,
+     "Canada": 78,
+     "Kazakhstan": 59,
+     "Israel": 51,
+     "Colombia": 27,
+     "Singapore": 25,
+     "India": 4,
+     "South Korea": 4,
+     "Latvia": 3,
+     "United Kingdom": 1
+    },
+    "by_country_usd": {
+     "Belgium": 13429674,
+     "Germany": 2779531,
+     "China": 2616507,
+     "Estonia": 569487,
+     "Japan": 416312,
+     "Kazakhstan": 279732,
+     "Morocco": 275407,
+     "Singapore": 143260,
+     "Canada": 127132,
+     "Taiwan": 83535,
+     "Israel": 45530,
+     "Colombia": 40100,
+     "Latvia": 16482,
+     "South Korea": 5980,
+     "India": 5860,
+     "United Kingdom": 2700
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "Germany",
+      "line": "8112926000",
+      "month": "2025-03",
+      "kg": 402,
+      "usd": 66670
+     },
+     {
+      "country": "Taiwan",
+      "line": "8112926000",
+      "month": "2025-04",
+      "kg": 12,
+      "usd": 3450
+     },
+     {
+      "country": "Morocco",
+      "line": "8112926000",
+      "month": "2025-05",
+      "kg": 23,
+      "usd": 7722
+     },
+     {
+      "country": "Taiwan",
+      "line": "8112926000",
+      "month": "2025-06",
+      "kg": 24,
+      "usd": 6300
+     },
+     {
+      "country": "Canada",
+      "line": "8112926500",
+      "month": "2025-07",
+      "kg": 20,
+      "usd": 7600
+     },
+     {
+      "country": "Israel",
+      "line": "8112926000",
+      "month": "2025-07",
+      "kg": 33,
+      "usd": 14850
+     }
+    ]
+   },
+   "2026": {
+    "months": [
+     "2026-01",
+     "2026-09"
+    ],
+    "kg": 6820,
+    "usd": 40193424,
+    "by_line": {
+     "8112926000": {
+      "kg": 3866,
+      "usd": 18605210
+     },
+     "8112926500": {
+      "kg": 964,
+      "usd": 4898401
+     },
+     "8112991000": {
+      "kg": 1990,
+      "usd": 16689813
+     }
+    },
+    "by_country_kg": {
+     "Belgium": 2918,
+     "China": 940,
+     "Singapore": 665,
+     "Germany": 485,
+     "Canada": 382,
+     "Türkiye": 363,
+     "Japan": 200,
+     "Morocco": 200,
+     "Taiwan": 192,
+     "United Kingdom": 140,
+     "Romania": 110,
+     "Israel": 106,
+     "Kazakhstan": 69,
+     "Vietnam": 24,
+     "Italy": 20,
+     "South Korea": 6
+    },
+    "by_country_usd": {
+     "Belgium": 18269642,
+     "China": 6009436,
+     "Singapore": 4435265,
+     "Germany": 3586094,
+     "Türkiye": 2732806,
+     "Japan": 1291769,
+     "Taiwan": 1089585,
+     "Romania": 759284,
+     "Israel": 503432,
+     "United Kingdom": 488192,
+     "Canada": 339698,
+     "Kazakhstan": 263251,
+     "Morocco": 208940,
+     "Vietnam": 147030,
+     "Italy": 42000,
+     "South Korea": 27000
+    },
+    "excluded_low_value_records": [
+     {
+      "country": "Israel",
+      "line": "8112926000",
+      "month": "2026-03",
+      "kg": 17,
+      "usd": 7650
+     },
+     {
+      "country": "United Kingdom",
+      "line": "8112926000",
+      "month": "2026-04",
+      "kg": 90,
+      "usd": 34842
+     },
+     {
+      "country": "China",
+      "line": "8112926000",
+      "month": "2026-05",
+      "kg": 90,
+      "usd": 35583
+     },
+     {
+      "country": "Taiwan",
+      "line": "8112926000",
+      "month": "2026-06",
+      "kg": 20,
+      "usd": 9999
+     },
+     {
+      "country": "Belgium",
+      "line": "8112991000",
+      "month": "2026-08",
+      "kg": 27,
+      "usd": 7849
+     },
+     {
+      "country": "Canada",
+      "line": "8112926000",
+      "month": "2026-09",
+      "kg": 250,
+      "usd": 74385
+     }
+    ]
+   }
+  },
+  "china_monthly_kg": {
+   "2023-01": 3625,
+   "2023-02": 792,
+   "2023-03": 2430,
+   "2023-04": 309,
+   "2023-05": 409,
+   "2023-06": 490,
+   "2023-07": 1577,
+   "2023-08": 1419,
+   "2023-09": 2,
+   "2023-10": 290,
+   "2023-11": 0,
+   "2023-12": 1,
+   "2024-01": 130,
+   "2024-02": 500,
+   "2024-03": 205,
+   "2024-04": 404,
+   "2024-05": 361,
+   "2024-06": 202,
+   "2024-07": 273,
+   "2024-08": 77,
+   "2024-09": 450,
+   "2024-10": 252,
+   "2024-11": 400,
+   "2024-12": 250,
+   "2025-01": 52,
+   "2025-02": 0,
+   "2025-03": 501,
+   "2025-04": 610,
+   "2025-05": 0,
+   "2025-06": 104,
+   "2025-07": 0,
+   "2025-08": 4,
+   "2025-09": 0,
+   "2025-10": 48,
+   "2025-11": 10,
+   "2025-12": 8,
+   "2026-01": 7,
+   "2026-02": 0,
+   "2026-03": 14,
+   "2026-04": 4,
+   "2026-05": 128,
+   "2026-06": 354,
+   "2026-07": 205,
+   "2026-08": 201,
+   "2026-09": 27
+  },
+  "china_monthly_usd": {
+   "2023-01": 4058894,
+   "2023-02": 864128,
+   "2023-03": 3138049,
+   "2023-04": 401302,
+   "2023-05": 543373,
+   "2023-06": 592491,
+   "2023-07": 2040493,
+   "2023-08": 2199123,
+   "2023-09": 2700,
+   "2023-10": 432111,
+   "2023-11": 0,
+   "2023-12": 2701,
+   "2024-01": 177773,
+   "2024-02": 750600,
+   "2024-03": 345326,
+   "2024-04": 632318,
+   "2024-05": 488600,
+   "2024-06": 339428,
+   "2024-07": 447044,
+   "2024-08": 200396,
+   "2024-09": 1258593,
+   "2024-10": 757175,
+   "2024-11": 1148393,
+   "2024-12": 734906,
+   "2025-01": 148425,
+   "2025-02": 0,
+   "2025-03": 1223508,
+   "2025-04": 652199,
+   "2025-05": 0,
+   "2025-06": 365650,
+   "2025-07": 0,
+   "2025-08": 16195,
+   "2025-09": 0,
+   "2025-10": 188147,
+   "2025-11": 15140,
+   "2025-12": 7243,
+   "2026-01": 12436,
+   "2026-02": 0,
+   "2026-03": 8425,
+   "2026-04": 3694,
+   "2026-05": 86531,
+   "2026-06": 1964148,
+   "2026-07": 1895971,
+   "2026-08": 2009690,
+   "2026-09": 28541
+  }
+ },
+ "us_census_geo2": {
+  "2025": {
+   "months": [
+    "2025-07",
+    "2025-12"
+   ],
+   "kg": 144183,
+   "usd": 26394701,
+   "by_country_kg": {
+    "France": 92000,
+    "Canada": 29008,
+    "China": 20106,
+    "Belgium": 2861,
+    "Japan": 190,
+    "Germany": 18
+   },
+   "by_country_usd": {
+    "Canada": 19683609,
+    "Belgium": 5439890,
+    "France": 1030640,
+    "China": 220800,
+    "Japan": 14820,
+    "Germany": 4942
+   }
+  },
+  "2026": {
+   "months": [
+    "2026-01",
+    "2026-09"
+   ],
+   "kg": 328201,
+   "usd": 117727460,
+   "by_country_kg": {
+    "Canada": 130782,
+    "France": 58774,
+    "Japan": 57334,
+    "China": 27239,
+    "Portugal": 25695,
+    "Germany": 11876,
+    "Belgium": 10449,
+    "United Kingdom": 6052
+   },
+   "by_country_usd": {
+    "Canada": 108591143,
+    "Belgium": 4611363,
+    "Germany": 1920000,
+    "Japan": 1032000,
+    "France": 707780,
+    "Portugal": 462500,
+    "China": 260387,
+    "United Kingdom": 142287
+   }
+  }
+ },
+ "us_census_basket_8112_92_2024": {
+  "8112920700": {
+   "usd": 21700343,
+   "kg": 117002,
+   "desc": "BASE METALS, WASTE AND SCRAP, NESOI"
+  },
+  "8112921000": {
+   "usd": 4823436,
+   "kg": 10994,
+   "desc": "UNWROUGHT GALLIUM INCL POWDERS"
+  },
+  "8112923000": {
+   "usd": 64764036,
+   "kg": 219618,
+   "desc": "UNWROUGHT INDIUM INCL POWDERS"
+  },
+  "8112924000": {
+   "usd": 140357672,
+   "kg": 2518542,
+   "desc": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS"
+  },
+  "8112926000": {
+   "usd": 23044875,
+   "kg": 11025,
+   "desc": "GERMANIUM UNWROUGHT"
+  },
+  "8112926500": {
+   "usd": 10115047,
+   "kg": 7850,
+   "desc": "GERMANIUM POWDER"
+  },
+  "8112927000": {
+   "usd": 1155732,
+   "kg": 10229,
+   "desc": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP"
+  }
+ },
+ "eu_comext": {
+  "line": "81129295",
+  "label": "Unwrought germanium; germanium powders",
+  "years": {
+   "2017": {
+    "extra_eu_kg": 5997.0,
+    "extra_eu_eur": 4357950,
+    "by_partner_kg": {
+     "China": 3110.0,
+     "Russia": 1399.0,
+     "United States": 1112.0,
+     "United Kingdom": 263.0,
+     "Switzerland": 65.0,
+     "Taiwan": 42.0,
+     "Hong Kong": 5.0,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 1.0
+    },
+    "by_partner_eur": {
+     "China": 2899550,
+     "Russia": 917266,
+     "United States": 220964,
+     "United Kingdom": 220767,
+     "Switzerland": 49767,
+     "Taiwan": 45297,
+     "Hong Kong": 3434,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 795,
+     "Japan": 110
+    }
+   },
+   "2018": {
+    "extra_eu_kg": 21237.0,
+    "extra_eu_eur": 23327667,
+    "by_partner_kg": {
+     "China": 16915.0,
+     "United States": 2018.0,
+     "Russia": 564.0,
+     "Hong Kong": 512.0,
+     "United Kingdom": 452.0,
+     "Taiwan": 382.0,
+     "Japan": 314.0,
+     "Liechtenstein": 46.0,
+     "Switzerland": 18.0,
+     "Canada": 7.0,
+     "Ukraine": 5.0,
+     "Thailand": 2.0,
+     "Mexico": 1.0,
+     "Countries and territories not specified within the framework of extra-Union trade": 1.0
+    },
+    "by_partner_eur": {
+     "China": 16829541,
+     "Taiwan": 3735812,
+     "United States": 1515115,
+     "United Kingdom": 395027,
+     "Russia": 380344,
+     "Japan": 292103,
+     "Hong Kong": 84336,
+     "Liechtenstein": 45295,
+     "Switzerland": 30826,
+     "Canada": 6003,
+     "Ukraine": 5598,
+     "Countries and territories not specified within the framework of extra-Union trade": 4200,
+     "Thailand": 2804,
+     "Mexico": 419,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 244
+    }
+   },
+   "2019": {
+    "extra_eu_kg": 11393.0,
+    "extra_eu_eur": 10358561,
+    "by_partner_kg": {
+     "China": 8260.0,
+     "Hong Kong": 2251.0,
+     "United States": 637.0,
+     "United Kingdom": 156.0,
+     "Switzerland": 37.0,
+     "Japan": 23.0,
+     "Canada": 19.0,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 5.0,
+     "Russia": 5.0
+    },
+    "by_partner_eur": {
+     "China": 7742693,
+     "United States": 1733080,
+     "Hong Kong": 603416,
+     "United Kingdom": 164106,
+     "Switzerland": 52660,
+     "Japan": 39786,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 10193,
+     "Russia": 7570,
+     "Canada": 5057
+    }
+   },
+   "2020": {
+    "extra_eu_kg": 6845.0,
+    "extra_eu_eur": 7220310,
+    "by_partner_kg": {
+     "China": 5376.0,
+     "United States": 1093.0,
+     "United Kingdom": 206.0,
+     "Taiwan": 67.0,
+     "Japan": 60.0,
+     "Russia": 24.0,
+     "Ukraine": 10.0,
+     "Canada": 5.0,
+     "Switzerland": 4.0
+    },
+    "by_partner_eur": {
+     "China": 4202716,
+     "United States": 2689119,
+     "United Kingdom": 166046,
+     "Japan": 71677,
+     "Taiwan": 49135,
+     "Russia": 29713,
+     "Switzerland": 5677,
+     "Canada": 3578,
+     "Ukraine": 2649
+    }
+   },
+   "2021": {
+    "extra_eu_kg": 21033.0,
+    "extra_eu_eur": 20115860,
+    "by_partner_kg": {
+     "China": 19610.0,
+     "United States": 619.0,
+     "Russia": 602.0,
+     "Japan": 115.0,
+     "Switzerland": 40.0,
+     "Canada": 28.0,
+     "United Kingdom": 8.0,
+     "Viet Nam (incl. North Viet Nam 'VD' from 1977)": 6.0,
+     "South Korea": 3.0,
+     "Liechtenstein": 1.0,
+     "Uruguay": 1.0
+    },
+    "by_partner_eur": {
+     "China": 16931092,
+     "United States": 2857194,
+     "Russia": 172681,
+     "Japan": 125382,
+     "United Kingdom": 9360,
+     "Viet Nam (incl. North Viet Nam 'VD' from 1977)": 7610,
+     "Liechtenstein": 5255,
+     "Switzerland": 5191,
+     "Canada": 1474,
+     "South Korea": 552,
+     "Uruguay": 42,
+     "Argentina": 27
+    }
+   },
+   "2022": {
+    "extra_eu_kg": 13294.0,
+    "extra_eu_eur": 14872806,
+    "by_partner_kg": {
+     "China": 11613.0,
+     "South Korea": 750.0,
+     "United States": 525.0,
+     "Switzerland": 263.0,
+     "Japan": 69.0,
+     "Canada": 39.0,
+     "United Kingdom": 22.0,
+     "Russia": 9.0,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 3.0,
+     "India": 1.0
+    },
+    "by_partner_eur": {
+     "China": 12307590,
+     "United States": 2291476,
+     "Japan": 108972,
+     "South Korea": 75682,
+     "Switzerland": 46554,
+     "United Kingdom": 24797,
+     "Russia": 11874,
+     "Canada": 4720,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 1048,
+     "India": 47,
+     "Argentina": 46
+    }
+   },
+   "2023": {
+    "extra_eu_kg": 11521.0,
+    "extra_eu_eur": 13366273,
+    "by_partner_kg": {
+     "China": 10839.0,
+     "United States": 424.0,
+     "South Korea": 200.0,
+     "Russia": 21.0,
+     "Switzerland": 10.0,
+     "United Kingdom": 8.0,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 8.0,
+     "Japan": 5.0,
+     "Canada": 4.0,
+     "Nigeria": 2.0
+    },
+    "by_partner_eur": {
+     "China": 11705478,
+     "United States": 1329570,
+     "South Korea": 290532,
+     "Russia": 20678,
+     "Japan": 8144,
+     "United Kingdom": 5849,
+     "Switzerland": 3026,
+     "Canada": 2046,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 500,
+     "Liechtenstein": 375,
+     "Nigeria": 72,
+     "Taiwan": 3
+    }
+   },
+   "2024": {
+    "extra_eu_kg": 20335.0,
+    "extra_eu_eur": 29311675,
+    "by_partner_kg": {
+     "China": 18141.0,
+     "United States": 1298.0,
+     "South Korea": 750.0,
+     "Taiwan": 50.0,
+     "Canada": 43.0,
+     "Japan": 27.0,
+     "Switzerland": 17.0,
+     "Mexico": 7.0,
+     "United Kingdom": 1.0,
+     "Liechtenstein": 1.0
+    },
+    "by_partner_eur": {
+     "China": 24449022,
+     "United States": 3521164,
+     "South Korea": 1089363,
+     "Taiwan": 122370,
+     "Japan": 55289,
+     "Switzerland": 34862,
+     "Canada": 27834,
+     "Liechtenstein": 8503,
+     "United Kingdom": 3182,
+     "Mexico": 86
+    }
+   },
+   "2025": {
+    "extra_eu_kg": 8307.0,
+    "extra_eu_eur": 20155605,
+    "by_partner_kg": {
+     "China": 4406.0,
+     "United States": 1764.0,
+     "Japan": 1380.0,
+     "United Kingdom": 462.0,
+     "Switzerland": 257.0,
+     "Canada": 14.0,
+     "South Korea": 13.0,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 10.0,
+     "Liechtenstein": 1.0
+    },
+    "by_partner_eur": {
+     "China": 11365832,
+     "Japan": 4135715,
+     "United States": 3936530,
+     "United Kingdom": 498105,
+     "Switzerland": 140998,
+     "South Korea": 43298,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 24696,
+     "Canada": 9045,
+     "Liechtenstein": 727,
+     "Türkiye": 659
+    }
+   }
+  },
+  "basket_811292_extra_eu": {
+   "2024": {
+    "kg": 2195691.0,
+    "eur": 147742784
+   },
+   "2025": {
+    "kg": 1400016.0,
+    "eur": 113123609
+   }
+  },
+  "oxide_28256000_extra_eu": {
+   "2024": {
+    "label": "Germanium oxides and zirconium dioxide",
+    "kg": 13127375.0,
+    "eur": 105884659,
+    "china_kg": 9479526.0
+   },
+   "2025": {
+    "label": "Germanium oxides and zirconium dioxide",
+    "kg": 14120279.0,
+    "eur": 110329352,
+    "china_kg": 10755359.0
+   }
+  }
+ }
+}

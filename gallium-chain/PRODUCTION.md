@@ -58,8 +58,8 @@ published world totals within 1.5%, or if a sentence on the page no longer match
 - Aluminium chain: the alumina figures (China 85.5 of 142 Mt in 2024, 60%) are the same USGS table.
 - Export-controls study: it tested gallium and germanium together in monthly EU records and found them too thin to
   test; this page reports gallium alone, annually, and tests nothing. Its production comparison used BGS (China 96%,
-  2021-23); the USGS yearbook gives 97% to 99% for those years, and both are stated. Its "What to watch" section,
-  written 23 November 2026, reported no extension of the US suspension; Announcement 2026 No. 59 appeared on 24 November.
+  2021-23); the USGS yearbook gives 97% to 99% for those years, and both are stated. Its "What to watch" section
+  reported no extension when written on 23 November 2026; it was updated on 29 November 2026 to record Announcement 2026 No. 59.
 - Germanium chain (old format, not edited): its statement that both metals were controlled by the same announcement
   agrees with the text of 2023 No. 23.
 - The frozen value extract `out/gallium_trade.json` keeps its old title for HS 811292 ("Gallium/indium/germanium

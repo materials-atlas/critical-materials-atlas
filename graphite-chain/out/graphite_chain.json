@@ -1,291 +1,1782 @@
 {
-  "title": "Graphite / battery-anode chain",
+  "title": "Graphite chain",
+  "h1": "Graphite: China sold two-thirds of traded synthetic graphite in 2024, and a third of traded natural flake",
+  "deck": "On USGS figures, 82% of the natural graphite mined in 2024 came from China, and the IEA puts over 95% of battery-grade graphite there. By weight, China sold 35% of the natural flake traded in 2024 and 66% of the synthetic graphite, up from 39% in 2019; Japan, South Korea and India bought 88% or more of their synthetic graphite from China.",
+  "published": true,
+  "version": "2026-11-29",
   "chokepoint": {
     "product": "Battery anode",
-    "stage": "Spherical anode",
+    "stage": "Spherical and synthetic anode material",
     "mechanism": "capability",
-    "physics": "Spheronising + purifying + coating flake into anode — ~95% China",
+    "physics": "Anode material is made by rounding, purifying and coating natural flake, or by graphitising petroleum coke into synthetic graphite. The IEA names spherodisation as the most concentrated step and puts over 95% of battery-grade graphite in China",
     "holder": "China",
-    "share": "~95%",
-    "control": "Dec 2023",
+    "share": "over 95% of battery-grade graphite (2024, IEA); 82% of natural graphite mine output (2024, USGS); 66% of artificial-graphite and 35% of natural-flake exports by weight (2024, BACI)",
+    "control": "Export licences from 1 Dec 2023 (natural flake, spherical graphite, high-grade synthetic); anode-material controls of Oct 2025 suspended to 10 Jan 2027",
     "conf": "estimate"
   },
-  "published": true,
-  "related": [
-    {
-      "href": "../battery-chain/battery-chain",
-      "label": "Battery chain"
-    },
-    {
-      "href": "../ev-chain/ev-chain",
-      "label": "Electric-vehicle chain"
-    }
-  ],
-  "accent": "#4a4a4a",
-  "eyebrow": "Product-chain pilot · the other half of the battery",
-  "h1": "Every lithium battery has a graphite anode — and China makes almost all of it",
-  "deck": "Cathodes get the attention, but the anode of essentially every lithium-ion cell is graphite. China mines about four-fifths of natural graphite — and turns nearly all of it, plus synthetic graphite, into the spherical, coated anode powder cells actually need. In December 2023 it put that step under export licensing.",
-  "byline": "flake graphite (~80% CN) ≠ spherical/purified anode graphite (~95% CN) ≠ the anode ≠ the cell",
-  "correction": "The graphite chokepoint is not the flake in the ground — it is the processing. China mines ~80% of natural graphite, but it makes roughly 95% of the spherical, purified and coated anode-grade graphite that batteries require, and it dominates synthetic anode graphite too. Mining flake elsewhere does little while the spheronising and coating stay in one country — which then export-controlled them in December 2023.",
-  "stats": [
-    {
-      "v": "~80%",
-      "l": "China's share of natural graphite mine output (2025)",
-      "conf": "measured"
-    },
-    {
-      "v": "~95%",
-      "l": "China's share of spherical / coated battery-anode graphite",
-      "conf": "estimate"
-    },
-    {
-      "v": "Dec 2023",
-      "l": "China placed graphite under export licensing",
-      "conf": "measured"
-    },
-    {
-      "v": "natural + synthetic",
-      "l": "both anode feedstocks are China-led — there is no easy second source",
-      "conf": "measured"
-    }
-  ],
-  "history": {
-    "title": "Concentration at the mine, 2000 → 2024",
-    "conf": "measured",
-    "note": "BGS/USGS mine production, from the atlas's own data. China's share of natural graphite mining rose from ~65% to a peak near 84% (2023) before easing to ~80% in 2025 as Mozambique and Tanzania restarted, while Madagascar and Brazil grew as small alternative sources. But the mine is the LESS concentrated stage — the ~95% grip is downstream, at the spherical-anode step, which no country series captures.",
-    "revision": "The most recent year on this chart is a first estimate. Measured across the USGS editions 1996-2026, the world graphite total ends up a median 6.8% from its first printing (8.3% over the last ten years; the largest move was 29.9%), with no consistent direction.",
-    "series": [
-      {
-        "label": "China",
-        "points": [
-          {
-            "y": 2000,
-            "v": 65
-          },
-          {
-            "y": 2005,
-            "v": 76
-          },
-          {
-            "y": 2010,
-            "v": 76
-          },
-          {
-            "y": 2015,
-            "v": 57
-          },
-          {
-            "y": 2020,
-            "v": 78
-          },
-          {
-            "y": 2021,
-            "v": 72
-          },
-          {
-            "y": 2022,
-            "v": 67
-          },
-          {
-            "y": 2023,
-            "v": 69
-          },
-          {
-            "y": 2024,
-            "v": 74
-          }
-        ]
-      },
-      {
-        "label": "Madagascar",
-        "points": [
-          {
-            "y": 2000,
-            "v": 1
-          },
-          {
-            "y": 2005,
-            "v": 0
-          },
-          {
-            "y": 2010,
-            "v": 0
-          },
-          {
-            "y": 2015,
-            "v": 0
-          },
-          {
-            "y": 2020,
-            "v": 3
-          },
-          {
-            "y": 2021,
-            "v": 6
-          },
-          {
-            "y": 2022,
-            "v": 6
-          },
-          {
-            "y": 2023,
-            "v": 3
-          },
-          {
-            "y": 2024,
-            "v": 7
-          }
-        ]
-      },
-      {
-        "label": "Brazil",
-        "points": [
-          {
-            "y": 2000,
-            "v": 3
-          },
-          {
-            "y": 2005,
-            "v": 3
-          },
-          {
-            "y": 2010,
-            "v": 4
-          },
-          {
-            "y": 2015,
-            "v": 6
-          },
-          {
-            "y": 2020,
-            "v": 5
-          },
-          {
-            "y": 2021,
-            "v": 5
-          },
-          {
-            "y": 2022,
-            "v": 4
-          },
-          {
-            "y": 2023,
-            "v": 4
-          },
-          {
-            "y": 2024,
-            "v": 4
-          }
-        ]
-      }
-    ]
-  },
-  "hops": [
-    {
-      "n": "1 · Flake / mine",
-      "t": "natural flake graphite (or synthetic from petroleum coke) — China ~80% of natural"
-    },
-    {
-      "n": "2 · Spheronise & purify",
-      "t": "grind to spheres, purify to >99.95% — the concentrated step, ~95% China"
-    },
-    {
-      "n": "3 · Coat",
-      "t": "carbon-coat into anode active material (natural or synthetic)"
-    },
-    {
-      "n": "4 · Anode / cell",
-      "t": "cast onto copper foil as the anode — the negative electrode of the cell"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · The chokepoint is the anode step, not the flake",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "Where the grip really is",
-          "big": "~95%",
-          "conf": "estimate",
-          "text": "Turning flake into battery anode means spheronising it into rounded particles, purifying to very high carbon and coating it — a wasteful, know-how-heavy process (much of the flake is lost) that is almost entirely in China. So even flake mined in Madagascar or Mozambique is typically shipped to China to become anode material. The mine share (~80%) understates the dependence.",
-          "note": "IEA / USGS: spherical graphite processing is overwhelmingly China."
-        },
-        {
-          "kind": "text",
-          "h3": "Synthetic doesn't escape it",
-          "text": "Anodes also use synthetic graphite, made by baking petroleum coke at high temperature — energy-intensive, and again led by China. So the two roads to an anode, natural and synthetic, both run through the same country. There is no ready second source for the negative electrode the way there is beginning to be for some cathode inputs.",
-          "flag": "both feedstocks, one country"
-        }
-      ]
-    },
-    {
-      "h2": "2 · The lever was pulled in 2023",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Graphite joined the export-control list",
-          "conf": "measured",
-          "text": "In December 2023 China placed several graphite items — including high-purity, high-hardness and high-intensity spherical graphite — under export licensing, the same instrument used for gallium, germanium and, later, rare-earth magnets. Because the anode step is ~95% China, this is a lever on the whole battery industry, not a niche material (see the battery and magnet chains).",
-          "note": "USGS MCS 2026; public policy record.",
-          "flag": "the same export-control playbook"
-        }
-      ]
-    },
-    {
-      "h2": "3 · Why it stays concentrated",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Cost, scale and the qualification wall",
-          "text": "Building spherical-graphite and synthetic-anode capacity outside China is under way (the US, Europe, Mozambique-to-elsewhere), but it is slow: the process is capital- and energy-heavy, and a new anode material must be qualified into cell designs over years before a carmaker will trust it. The chokepoint is being rebuilt elsewhere — but on a battery-qualification timescale, not a policy one.",
-          "flag": "a built chokepoint, rebuildable slowly"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries natural graphite (powder/flake and other) and artificial graphite, but customs lines do not separate battery-anode-grade spherical graphite from ordinary flake or refractory graphite. Read the export shares below as the traded raw forms; the anode-grade chokepoint is a processing step, not a customs line.",
-  "method": [
-    {
-      "stage": "Mine",
-      "lens": "USGS/BGS natural-graphite share + history",
-      "why": "~80% China — the less concentrated stage"
-    },
-    {
-      "stage": "Spheronise/coat",
-      "lens": "IEA anode-graphite processing",
-      "why": "~95% China — the actual chokepoint"
-    },
-    {
-      "stage": "Policy",
-      "lens": "Dec-2023 export licensing",
-      "why": "the lever on the whole battery anode"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 2504/380110 graphite",
-      "why": "raw forms only; anode grade not separable — flagged context"
-    }
-  ],
   "sources": {
-    "usgs_graphite": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Graphite (Natural)",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf"
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Graphite (Natural)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+      "vintage": "February 2026"
     },
-    "iea_minerals_2025": {
-      "title": "IEA, Global Critical Minerals Outlook 2025",
-      "year": 2025,
-      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Graphite (Natural)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-graphite.pdf",
+      "vintage": "January 2025"
     },
-    "bgs_wms": {
-      "title": "BGS, World Mineral Statistics — graphite mine production",
-      "year": 2024,
-      "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/"
+    "myb2022": {
+      "title": "USGS Minerals Yearbook 2022, Graphite (advance release, text and tables)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-graphite.pdf",
+      "vintage": "June 2025; tables with data to 21 August 2023"
+    },
+    "bgs": {
+      "title": "British Geological Survey, World Mineral Statistics, production of graphite",
+      "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?f=json&bgs_commodity_trans=graphite&limit=5000",
+      "vintage": "read 29 November 2026"
+    },
+    "iea_gcmo2025": {
+      "title": "IEA, Global Critical Minerals Outlook 2025 (full report)",
+      "url": "https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf",
+      "vintage": "May 2025"
+    },
+    "iea_gevo2026": {
+      "title": "IEA, Global EV Outlook 2026, Manufacturing and trade",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade",
+      "vintage": "2026"
+    },
+    "ec2023": {
+      "title": "European Commission (2023), Study on the Critical Raw Materials for the EU 2023, Final Report",
+      "url": "http://web.archive.org/web/20230316123633/https://single-market-economy.ec.europa.eu/system/files/2023-03/Study%202023%20CRM%20Assessment.pdf",
+      "vintage": "March 2023, archived copy"
+    },
+    "mofcom39": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2023 No. 39 on optimising the temporary export controls on graphite items (in Chinese; text as republished on the Ministry's export-control information site)",
+      "url": "http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202310/912.html",
+      "vintage": "20 October 2023"
+    },
+    "mofcom46": {
+      "title": "Ministry of Commerce of China, Announcement 2024 No. 46 on strengthening export controls on dual-use items to the United States (in Chinese)",
+      "url": "https://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html",
+      "vintage": "3 December 2024"
+    },
+    "mofcom72": {
+      "title": "Ministry of Commerce of China, Announcement 2025 No. 72, suspending clause 2 of Announcement 2024 No. 46 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html",
+      "vintage": "9 November 2025"
+    },
+    "mofcom59": {
+      "title": "Ministry of Commerce of China, Announcement 2026 No. 59, continuing the suspension of clause 2 of Announcement 2024 No. 46 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_fc4036b0e6b046e0a84c5579ce09e5b0.html",
+      "vintage": "dated 23 November 2026, published 24 November 2026"
+    },
+    "mofcom58": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 58 on export controls on lithium batteries and artificial-graphite anode materials (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_8ef8c6bf57e3437e826fcdf1c469aff8.html",
+      "vintage": "9 October 2025"
+    },
+    "mofcom70": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 70, suspending Announcements 2025 Nos. 55 to 58, 61 and 62 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_b1ec77dd3f0d4762952904df7cdaadec.html",
+      "vintage": "7 November 2025"
+    },
+    "mofcom2658": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2026 No. 58, continuing the suspension of Announcements 2025 Nos. 55 to 58, 61 and 62 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html",
+      "vintage": "9 November 2026"
+    },
+    "wco_ch25": {
+      "title": "WCO, Harmonized System 2017, Chapter 25",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0525_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch38": {
+      "title": "WCO, Harmonized System 2017, Chapter 38",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0638_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch85": {
+      "title": "WCO, Harmonized System 2017, Chapter 85",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1685_2017e.pdf",
+      "vintage": "HS 2017"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026"
+    }
+  },
+  "inputs": {
+    "mine_production": {
+      "source": "mcs2026",
+      "unit": "tonnes of natural graphite",
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "estimated_note": "2025 figures are estimates; Russia, Tanzania and North Korea 2024 are marked as estimates",
+      "rows": {
+        "United States": [
+          0,
+          0
+        ],
+        "Austria": [
+          100,
+          200
+        ],
+        "Brazil": [
+          58000,
+          65000
+        ],
+        "Canada": [
+          11700,
+          8000
+        ],
+        "China": [
+          1270000,
+          1400000
+        ],
+        "Germany": [
+          140,
+          140
+        ],
+        "India": [
+          17600,
+          17000
+        ],
+        "North Korea": [
+          8100,
+          8000
+        ],
+        "South Korea": [
+          1000,
+          500
+        ],
+        "Madagascar": [
+          85000,
+          80000
+        ],
+        "Mexico": [
+          706,
+          740
+        ],
+        "Mozambique": [
+          39000,
+          60000
+        ],
+        "Norway": [
+          5340,
+          6600
+        ],
+        "Russia": [
+          20000,
+          25000
+        ],
+        "Sri Lanka": [
+          3000,
+          3200
+        ],
+        "Tanzania": [
+          27000,
+          75000
+        ],
+        "Turkey": [
+          2600,
+          2200
+        ],
+        "Ukraine": [
+          900,
+          800
+        ],
+        "Vietnam": [
+          500,
+          500
+        ]
+      },
+      "world": [
+        1550000,
+        1800000
+      ],
+      "world_note": "World total (rounded)",
+      "china_text_quote": "In 2025, China was the world’s leading natural graphite supplier, producing an estimated 82% of total world production.",
+      "flake_quote": "Most production of natural graphite in China was crystalline flake.",
+      "revision_quote": "Significant revisions were made to the 2024 production for Austria, Brazil, Canada, India, the Republic of Korea, Mexico, Mozambique, Norway, Tanzania, Ukraine, and Vietnam based on company and Government reports.",
+      "mozambique_quote": "In Mozambique, a Chinese company began production at a new graphite mine in Niassa and an Australian company restarted production at the Balama Mine in June after being suspended since late 2024."
+    },
+    "mine_production_mcs2025": {
+      "source": "mcs2025",
+      "years": [
+        "2023",
+        "2024"
+      ],
+      "rows": {
+        "United States": [
+          0,
+          0
+        ],
+        "Austria": [
+          500,
+          500
+        ],
+        "Brazil": [
+          66300,
+          68000
+        ],
+        "Canada": [
+          5470,
+          20000
+        ],
+        "China": [
+          1210000,
+          1270000
+        ],
+        "Germany": [
+          180,
+          170
+        ],
+        "India": [
+          25600,
+          27800
+        ],
+        "North Korea": [
+          8100,
+          8100
+        ],
+        "South Korea": [
+          9620,
+          9600
+        ],
+        "Madagascar": [
+          63000,
+          89000
+        ],
+        "Mexico": [
+          1300,
+          900
+        ],
+        "Mozambique": [
+          98000,
+          75000
+        ],
+        "Norway": [
+          6480,
+          7000
+        ],
+        "Russia": [
+          15000,
+          20000
+        ],
+        "Sri Lanka": [
+          3000,
+          3300
+        ],
+        "Tanzania": [
+          13200,
+          25000
+        ],
+        "Turkey": [
+          2800,
+          3100
+        ],
+        "Ukraine": [
+          1670,
+          1200
+        ],
+        "Vietnam": [
+          2500,
+          2000
+        ]
+      },
+      "world": [
+        1530000,
+        1600000
+      ],
+      "china_text_quote": "In 2024, China was the world’s leading graphite producer, producing an estimated 78% of total world production.",
+      "china_type_quote": "Approximately 15% of graphite produced in China was amorphous and about 85% was flake."
+    },
+    "mine_by_type_2022": {
+      "source": "myb2022",
+      "unit": "tonnes",
+      "china": {
+        "amorphous": 182000,
+        "flake": 1030000,
+        "total": 1212000
+      },
+      "world": {
+        "amorphous": 208000,
+        "flake": 1470000,
+        "vein_or_lump": 3300,
+        "total": 1680000
+      },
+      "mozambique_flake": 165932,
+      "madagascar_flake": 130000
+    },
+    "mine_production_bgs": {
+      "source": "bgs",
+      "unit": "tonnes; BGS mixes crude and marketable output by country",
+      "year": "2024",
+      "rows": {
+        "China": 1270000,
+        "Madagascar": 128900,
+        "India": 85329,
+        "Brazil": 64588,
+        "France": 39282,
+        "Mozambique": 34899,
+        "Turkey": 26369,
+        "Russia": 24000,
+        "Austria": 17000,
+        "North Korea": 8100,
+        "Canada": 8000,
+        "Norway": 5339,
+        "Sri Lanka": 3122,
+        "Mexico": 1800,
+        "Ukraine": 1200,
+        "South Korea": 1000,
+        "Germany": 163,
+        "Bosnia and Herzegovina": 5,
+        "Pakistan": 0,
+        "Namibia": 0
+      },
+      "notes": {
+        "India": "Crude. Years ended 31 March following that stated.",
+        "Austria": "Estimates. Crude. Sales.",
+        "Madagascar": "Estimates. Exports.",
+        "China": "Estimates. Including flake graphite."
+      },
+      "old_page_series_source": "The previous page's chart (China 74% in 2024) was drawn from the atlas store, which holds these BGS figures."
+    },
+    "processing": {
+      "spg_definition_quote": "Spherical purified graphite (SPG) is the specialized form of graphite used as battery anode material. SPG is produced from natural flake graphite concentrate, which has been rounded, micronized, purified to 99.95%, and coated.",
+      "spg_china_2022_quote": "In 2022, China increased production of SPG by an estimated 28% from that in 2021, accounting for nearly 100% of the global supply",
+      "spg_attribution": "Benchmark Mineral Intelligence, cited by USGS",
+      "synthetic_china_2022_quote": "In 2022, China also led global synthetic graphite production, accounting for an estimated 66%",
+      "coating_quote": "Most SPG produced in China was uncoated. Traditionally, Japan and the Republic of Korea have added coatings to the imported SPG and exported the material back to China",
+      "coating_attribution": "Roskill, 2020, cited by USGS",
+      "outside_china_2022_quote": "No major SPG facilities existed outside of China; however, 12 were in development in 2022, of which 4 were in the United States",
+      "electrode_quote": "Synthetic graphite electrodes used to conduct electricity to melt scrap iron and steel or direct-reduced iron in electric arc furnaces (EAFs) are made from petroleum coke mixed with coal tar pitch.",
+      "world_end_use_2022_quote": "In 2022, the main end uses for natural graphite, globally, were batteries (42%) and refractories (32%). The main end uses for synthetic graphite, globally, were electrodes (49%) and batteries (16%).",
+      "world_end_use_attribution": "Project Blue, cited by USGS",
+      "china_exports_2022_t": {
+        "spg": 62300,
+        "synthetic_anode_material": 84600
+      },
+      "china_exports_2022_attribution": "Zen Innovations, cited by USGS",
+      "iea_battery_grade_quote": "By both geography and ownership, China produces over 95% of battery-grade graphite and rare earths.",
+      "iea_spherodisation_quote": "Spherodisation is the supply chain step with the highest level of geographic concentration, dominated by China, thus creating risks both for downstream consumers and upstream mine projects.",
+      "iea_synthetic_control_quote": "In 2024, China continued to control nearly all synthetic graphite production.",
+      "iea_synthetic_total_quote": "Total synthetic graphite production grew to over 4.3 Mt, requiring about 5.2 Mt of petroleum coke, the key feedstock for graphite synthesis.",
+      "iea_synthetic_anode_quote": "Synthetic graphite supply for battery anodes could reach 4 000 kt by 2030, up from 1 550 kt today.",
+      "iea_natural_anode_quote": "In contrast, demand for natural anode materials remains stable at around 280 kt of refined materials, equivalent to about 700 kt of flake graphite.",
+      "iea_spherical_2024_quote": "As a result, refined (spherical) natural graphite production slightly declined to 310 kt in 2024.",
+      "iea_flake_quote": "China’s graphite sector, which accounted for about 80% of global natural flake supply, saw a 7% increase this year.",
+      "iea_consumption_quote": "Global graphite consumption grew by 8% in 2024, reaching 4.8 Mt, with most of the growth driven by batteries.",
+      "iea_aam_2025_quote": "In 2025, China accounted for 70% of electric car production and over 80% of battery cell production, as well as about 85% of global production of cathode active material (CAM) and more than 90% of production of anode active material (AAM) used in electric car batteries.",
+      "iea_numbers": {
+        "synthetic_total_mt_2024": 4.3,
+        "natural_spherical_kt_2024": 310,
+        "synthetic_anode_kt_2024": 1550,
+        "consumption_mt_2024": 4.8
+      },
+      "usgs_spg_2025_quote": "During the first 9 months of 2025, China exported 37,400 tons of spherical purified graphite (SPG), 29% more than the 29,100 tons exported during the same period in 2024.",
+      "usgs_spg_recipients_quote": "The leading recipients of SPG from China in the first 9 months of 2025 were the Republic of Korea (40%), Indonesia (33%), Japan (16%), and the United States (11%).",
+      "usgs_indonesia_quote": "The increase of exports to Indonesia were likely owing to a Chinese company’s new SPG facility that began production in Central Java, Indonesia.",
+      "usgs_elsewhere_quote": "Chinese companies were also developing or considering SPG facilities in Finland, Malaysia, Morocco, Oman, and Sweden.",
+      "usgs_us_spg_quote": "SPG was produced in the United States by two companies in Illinois and Louisiana.",
+      "usgs_substitute_quote": "Synthetic graphite powder and secondary synthetic graphite from machining graphite shapes compete for use in battery applications."
+    },
+    "china_exports_2024_usgs": {
+      "source": "mcs2025",
+      "flake_quote": "During the first 8 months of the year, China exported 38,200 tons of flake graphite concentrate, 25% less than the 50,700 tons exported in the same period in 2023.",
+      "early_quote": "Exports during the first 2 months of 2024 were 78% less compared with those in 2023, but 4% less from March to October.",
+      "licensing_quote": "The decrease early in the year was likely due to licensing delays related to the export restrictions that took effect in December 2023.",
+      "spherical_quote": "During the first 8 months of 2024, China exported 25,500 tons of spherical graphite, 28% less than the 35,600 tons exported in 2023."
+    },
+    "controls": {
+      "no39": {
+        "dated": "20 October 2023",
+        "in_force": "1 December 2023",
+        "preamble_quote": "决定对商务部、国家国防科工委、海关总署公告2006年第50号（《决定对石墨类相关制品实施临时出口管制措施》）中所列的物项范围进行优化调整，对部分物项实施出口管制。",
+        "preamble_en": "it is decided to optimise and adjust the scope of the items listed in Announcement 2006 No. 50 of the Ministry of Commerce, the Commission of Science, Technology and Industry for National Defence and the General Administration of Customs (decision to apply temporary export control measures to graphite-related products), and to apply export controls to certain items.",
+        "item1_quote": "（一）高纯度（纯度>99.9%)、高强度（抗折强度>30Mpa）、高密度（密度>1.73克/立方厘米）的人造石墨材料及其制品（参考海关商品编号：3801100030、3801909010、6815190020）。",
+        "item1_en": "(1) High-purity (purity above 99.9%), high-strength (flexural strength above 30 MPa), high-density (density above 1.73 g/cm3) artificial graphite materials and their products (reference customs codes: 3801100030, 3801909010, 6815190020).",
+        "item2_quote": "（二）天然鳞片石墨及其制品（包含球化石墨、膨胀石墨等）（参考海关商品编号：2504101000、2504109100、3801901000、3801909010、3824999940、6815190020）。",
+        "item2_en": "(2) Natural flake graphite and its products (including spheroidised graphite, expanded graphite and others) (reference customs codes: 2504101000, 2504109100, 3801901000, 3801909010, 3824999940, 6815190020).",
+        "clause2_quote": "二、除上述物项外，商务部、国家国防科工委、海关总署公告2006年第50号（《决定对石墨类相关制品实施临时出口管制措施》）中其他物项取消临时出口管制。",
+        "clause2_en": "2. Apart from the items above, the temporary export control on the other items in Announcement 2006 No. 50 is lifted.",
+        "in_force_quote": "九、本公告自2023年12月1日起正式实施，商务部、国家国防科工委、海关总署公告2006年第50号（《决定对石墨类相关制品实施临时出口管制措施》）同时废止。",
+        "in_force_en": "9. This announcement formally takes effect from 1 December 2023, and Announcement 2006 No. 50 is repealed at the same time."
+      },
+      "no46": {
+        "dated": "3 December 2024",
+        "clause2_graphite_quote": "对石墨两用物项对美国出口，实施更严格的最终用户和最终用途审查。",
+        "clause2_graphite_en": "for exports of graphite dual-use items to the United States, stricter end-user and end-use review is applied."
+      },
+      "no72": {
+        "dated": "9 November 2025",
+        "quote": "经批准，自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+        "en": "As approved, from today until 27 November 2026, clause 2 of Ministry of Commerce Announcement 2024 No. 46 is suspended."
+      },
+      "no59": {
+        "dated": "23 November 2026",
+        "published": "24 November 2026",
+        "quote": "经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+        "en": "As approved, from 28 November 2026 to 27 January 2027, clause 2 of Ministry of Commerce Announcement 2024 No. 46 is suspended."
+      },
+      "no58": {
+        "dated": "9 October 2025",
+        "items": [
+          {
+            "zh": "3C901.b.1．人造石墨负极材料。",
+            "en": "3C901.b.1. Artificial-graphite anode material."
+          },
+          {
+            "zh": "3C902.b.2．人造石墨和天然石墨混合的负极材料。",
+            "en": "3C902.b.2. Anode material mixing artificial and natural graphite."
+          },
+          {
+            "zh": "3B901.c.1．用于生产石墨负极材料的造粒工艺设备",
+            "en": "3B901.c.1. Granulation equipment for producing graphite anode material (vessels of 5 m3 or more)."
+          },
+          {
+            "zh": "3B901.c.2．用于生产石墨负极材料的石墨化设备",
+            "en": "3B901.c.2. Graphitisation furnaces for producing graphite anode material (box, Acheson, lengthwise and continuous furnaces)."
+          },
+          {
+            "zh": "3B901.c.3．用于生产石墨负极材料的包覆改性设备",
+            "en": "3B901.c.3. Coating and modification equipment for producing graphite anode material."
+          },
+          {
+            "zh": "3E901.b．用于生产石墨负极材料的工艺及技术",
+            "en": "3E901.b. Processes and technology for producing graphite anode material: granulation, continuous graphitisation, liquid-phase coating."
+          }
+        ],
+        "in_force_quote": "本公告自2025年11月8日起正式实施。",
+        "in_force_en": "This announcement formally takes effect from 8 November 2025."
+      },
+      "no70": {
+        "dated": "7 November 2025",
+        "quote": "经批准，自即日起至2026年11月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号暂停实施。",
+        "en": "As approved, from today until 10 November 2026, Announcements 2025 Nos. 55, 56, 57 and 58 of the Ministry of Commerce and the General Administration of Customs, and Ministry of Commerce Announcements 2025 Nos. 61 and 62, are suspended."
+      },
+      "no2658": {
+        "dated": "9 November 2026",
+        "quote": "经批准，自2026年11月11日起至2027年1月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号继续暂停实施。",
+        "en": "As approved, from 11 November 2026 to 10 January 2027, Announcements 2025 Nos. 55, 56, 57 and 58 of the Ministry of Commerce and the General Administration of Customs, and Ministry of Commerce Announcements 2025 Nos. 61 and 62, remain suspended."
+      },
+      "iea_permits_quote": "While export volumes keep flowing, some consumers are wary of risks related to vulnerabilities related to the short duration of permits, which need to be renewed every six months."
+    },
+    "united_states": {
+      "source": "mcs2026",
+      "imports_t": {
+        "2024": 73900,
+        "2025": 79000
+      },
+      "apparent_consumption_t": {
+        "2024": 65200,
+        "2025": 71000
+      },
+      "import_mix_2025": {
+        "flake and high-purity": 0.734,
+        "amorphous": 0.262,
+        "lump and chip": 0.004
+      },
+      "net_import_reliance": 1.0,
+      "import_sources_2021_2024": {
+        "China": 0.46,
+        "Canada": 0.13,
+        "Mozambique": 0.13,
+        "Mexico": 0.12,
+        "Other": 0.16
+      },
+      "import_sources_note": "China includes Hong Kong",
+      "anode_imports_quote": "Imports of graphite battery anode material, natural and synthetic, during the first 8 months of 2025 were 43,400 tons compared with 28,100 tons for the same period in 2024.",
+      "anode_sources_quote": "The leading sources in 2025 were China (55%), Indonesia (31%), and the Republic of Korea (14%).",
+      "duties_quote": "In 2025, the DOC released its preliminary results, which set antidumping duties at 93.50% and countervailing duties ranging from 11.58% to 721.03% depending on the company.",
+      "tariff_quote": "In May, the President announced an increase of the tariff rate on natural graphite sourced from China from 0% to 25% beginning in 2026.",
+      "tariff_source": "mcs2025",
+      "end_use_2022_quote": "The main uses of natural graphite during 2022 were batteries (28%), refractories (16%), powdered metals (7%), and lubricants (5%)",
+      "synthetic_use_2022_quote": "The leading application for synthetic graphite was as electrodes (33%) used in steel production",
+      "synthetic_production_2022_t": 319000,
+      "synthetic_imports_2022_t": 151000,
+      "electrode_imports_2022_t": 101000,
+      "electrode_sources_2022": {
+        "India": 0.34,
+        "Mexico": 0.2,
+        "China": 0.11,
+        "Russia": 0.1
+      },
+      "high_purity_quote": "China was the main source of high-purity graphite varieties, such as battery anode material."
+    },
+    "european_union": {
+      "source": "ec2023",
+      "period": "2016-2020",
+      "stage": "extraction",
+      "global_supply": {
+        "China": 0.67,
+        "Brazil": 0.08,
+        "Mozambique": 0.05,
+        "India": 0.05,
+        "North Korea": 0.05
+      },
+      "eu_sourcing": {
+        "China": 0.4,
+        "Brazil": 0.13,
+        "Mozambique": 0.12,
+        "Norway": 0.08,
+        "Ukraine": 0.07
+      },
+      "import_reliance": 0.99,
+      "eol_rir": 0.03,
+      "uses": "Batteries; refractories for steelmaking"
+    },
+    "hs_codes": {
+      "2504": "Natural graphite.",
+      "250410": "In powder or in flakes",
+      "250490": "Other",
+      "3801": "Artificial graphite; colloidal or semi-colloidal graphite; preparations based on graphite or other carbon in the form of pastes, blocks, plates or other semi-manufactures.",
+      "380110": "Artificial graphite",
+      "380190": "Other",
+      "854511": "Electrodes: of a kind used for furnaces (heading 85.45: carbon electrodes, carbon brushes, lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes)"
+    },
+    "trade_boundaries": {
+      "250410": "Natural graphite in powder or flakes. The heading covers natural graphite in powder form whatever its processing, so it does not separate flake concentrate from spherical purified graphite.",
+      "250490": "Natural graphite, other (amorphous, lump and some flake). The recorded tonnage jumps from year to year ({t21} t in 2021 against {t22} t in 2022, in the HS 2017 tables), so shares in this line are unreliable.",
+      "380110": "Artificial (synthetic) graphite of every grade: anode powder, material for electrodes, refractories and other uses. Anode material is not separated."
+    }
+  },
+  "results": {
+    "trade_year": 2024,
+    "base_year": 2019,
+    "years": [
+      2019,
+      2022,
+      2023,
+      2024
+    ],
+    "mine": {
+      "2024": {
+        "world": 1550000,
+        "row_sum": 1550686,
+        "rows": {
+          "United States": 0,
+          "Austria": 100,
+          "Brazil": 58000,
+          "Canada": 11700,
+          "China": 1270000,
+          "Germany": 140,
+          "India": 17600,
+          "North Korea": 8100,
+          "South Korea": 1000,
+          "Madagascar": 85000,
+          "Mexico": 706,
+          "Mozambique": 39000,
+          "Norway": 5340,
+          "Russia": 20000,
+          "Sri Lanka": 3000,
+          "Tanzania": 27000,
+          "Turkey": 2600,
+          "Ukraine": 900,
+          "Vietnam": 500
+        },
+        "ranked": [
+          "China",
+          "Madagascar",
+          "Brazil",
+          "Mozambique",
+          "Tanzania",
+          "Russia",
+          "India",
+          "Canada"
+        ],
+        "share": {
+          "China": 0.8193548387096774,
+          "Madagascar": 0.054838709677419356,
+          "Brazil": 0.03741935483870968,
+          "Mozambique": 0.025161290322580646,
+          "Tanzania": 0.017419354838709676,
+          "Russia": 0.012903225806451613,
+          "India": 0.01135483870967742,
+          "Canada": 0.007548387096774194
+        },
+        "china_share_of_row_sum": 0.8189923685388273
+      },
+      "2025": {
+        "world": 1800000,
+        "row_sum": 1752880,
+        "rows": {
+          "United States": 0,
+          "Austria": 200,
+          "Brazil": 65000,
+          "Canada": 8000,
+          "China": 1400000,
+          "Germany": 140,
+          "India": 17000,
+          "North Korea": 8000,
+          "South Korea": 500,
+          "Madagascar": 80000,
+          "Mexico": 740,
+          "Mozambique": 60000,
+          "Norway": 6600,
+          "Russia": 25000,
+          "Sri Lanka": 3200,
+          "Tanzania": 75000,
+          "Turkey": 2200,
+          "Ukraine": 800,
+          "Vietnam": 500
+        },
+        "ranked": [
+          "China",
+          "Madagascar",
+          "Tanzania",
+          "Brazil",
+          "Mozambique",
+          "Russia",
+          "India",
+          "Canada"
+        ],
+        "share": {
+          "China": 0.7777777777777778,
+          "Madagascar": 0.044444444444444446,
+          "Tanzania": 0.041666666666666664,
+          "Brazil": 0.03611111111111111,
+          "Mozambique": 0.03333333333333333,
+          "Russia": 0.013888888888888888,
+          "India": 0.009444444444444445,
+          "Canada": 0.0044444444444444444
+        },
+        "china_share_of_row_sum": 0.7986855917119255
+      }
+    },
+    "mine_mcs2025": {
+      "2023": {
+        "world": 1530000,
+        "row_sum": 1532720,
+        "rows": {
+          "United States": 0,
+          "Austria": 500,
+          "Brazil": 66300,
+          "Canada": 5470,
+          "China": 1210000,
+          "Germany": 180,
+          "India": 25600,
+          "North Korea": 8100,
+          "South Korea": 9620,
+          "Madagascar": 63000,
+          "Mexico": 1300,
+          "Mozambique": 98000,
+          "Norway": 6480,
+          "Russia": 15000,
+          "Sri Lanka": 3000,
+          "Tanzania": 13200,
+          "Turkey": 2800,
+          "Ukraine": 1670,
+          "Vietnam": 2500
+        },
+        "ranked": [
+          "China",
+          "Mozambique",
+          "Brazil",
+          "Madagascar",
+          "India",
+          "Russia",
+          "Tanzania",
+          "South Korea"
+        ],
+        "share": {
+          "China": 0.7908496732026143,
+          "Mozambique": 0.06405228758169934,
+          "Brazil": 0.043333333333333335,
+          "Madagascar": 0.041176470588235294,
+          "India": 0.01673202614379085,
+          "Russia": 0.00980392156862745,
+          "Tanzania": 0.008627450980392156,
+          "South Korea": 0.006287581699346405
+        },
+        "china_share_of_row_sum": 0.7894462132679159
+      },
+      "2024": {
+        "world": 1600000,
+        "row_sum": 1630670,
+        "rows": {
+          "United States": 0,
+          "Austria": 500,
+          "Brazil": 68000,
+          "Canada": 20000,
+          "China": 1270000,
+          "Germany": 170,
+          "India": 27800,
+          "North Korea": 8100,
+          "South Korea": 9600,
+          "Madagascar": 89000,
+          "Mexico": 900,
+          "Mozambique": 75000,
+          "Norway": 7000,
+          "Russia": 20000,
+          "Sri Lanka": 3300,
+          "Tanzania": 25000,
+          "Turkey": 3100,
+          "Ukraine": 1200,
+          "Vietnam": 2000
+        },
+        "ranked": [
+          "China",
+          "Madagascar",
+          "Mozambique",
+          "Brazil",
+          "India",
+          "Tanzania",
+          "Canada",
+          "Russia"
+        ],
+        "share": {
+          "China": 0.79375,
+          "Madagascar": 0.055625,
+          "Mozambique": 0.046875,
+          "Brazil": 0.0425,
+          "India": 0.017375,
+          "Tanzania": 0.015625,
+          "Canada": 0.0125,
+          "Russia": 0.0125
+        },
+        "china_share_of_row_sum": 0.7788209754272784
+      }
+    },
+    "revision": {
+      "China": [
+        1270000,
+        1270000
+      ],
+      "Mozambique": [
+        75000,
+        39000
+      ],
+      "Brazil": [
+        68000,
+        58000
+      ],
+      "Madagascar": [
+        89000,
+        85000
+      ],
+      "Canada": [
+        20000,
+        11700
+      ],
+      "Tanzania": [
+        25000,
+        27000
+      ],
+      "India": [
+        27800,
+        17600
+      ],
+      "World": [
+        1600000,
+        1550000
+      ],
+      "china_share_2024": [
+        0.79375,
+        0.8193548387096774
+      ]
+    },
+    "by_type_2022": {
+      "flake": 0.7006802721088435,
+      "amorphous": 0.875,
+      "total": 0.7214285714285714,
+      "flake_share_of_world": 0.875
+    },
+    "bgs_2024": {
+      "total": 1719096,
+      "china": 0.7387603717302582,
+      "france_t": 39282,
+      "india_t": 85329
+    },
+    "trade_by_weight": {
+      "flake": {
+        "label": "Natural graphite, powder or flakes",
+        "codes": [
+          "250410"
+        ],
+        "world_tonnes": 421929,
+        "world_usd": 485119568,
+        "leader": "China",
+        "leader_share": 0.3491,
+        "top_exporters": [
+          [
+            "China",
+            0.3491
+          ],
+          [
+            "Mozambique",
+            0.1973
+          ],
+          [
+            "Madagascar",
+            0.196
+          ],
+          [
+            "Germany",
+            0.0345
+          ],
+          [
+            "Canada",
+            0.0316
+          ],
+          [
+            "Brazil",
+            0.0265
+          ]
+        ],
+        "top_importers": [
+          [
+            "United States",
+            0.1486
+          ],
+          [
+            "India",
+            0.1329
+          ],
+          [
+            "Germany",
+            0.1085
+          ],
+          [
+            "China",
+            0.0839
+          ],
+          [
+            "Japan",
+            0.0705
+          ],
+          [
+            "South Korea",
+            0.0684
+          ],
+          [
+            "Austria",
+            0.0372
+          ],
+          [
+            "Belgium",
+            0.036
+          ]
+        ],
+        "china_share_by_year": {
+          "2019": 0.3687,
+          "2022": 0.3156,
+          "2023": 0.3496,
+          "2024": 0.3491
+        },
+        "world_tonnes_by_year": {
+          "2019": 628053,
+          "2022": 667054,
+          "2023": 526932,
+          "2024": 421929
+        },
+        "markets": {
+          "United States": {
+            "tonnes": 62707,
+            "from_world_leader": 0.3881,
+            "from_china": 0.3881,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.3881,
+            "suppliers": {
+              "China": 0.3881,
+              "Canada": 0.1669,
+              "Madagascar": 0.1353,
+              "Mozambique": 0.1247
+            }
+          },
+          "European Union": {
+            "tonnes": 111772,
+            "from_world_leader": 0.2838,
+            "from_china": 0.2838,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.2838,
+            "suppliers": {
+              "China": 0.2838,
+              "Mozambique": 0.2492,
+              "Madagascar": 0.2239,
+              "Norway": 0.0887
+            }
+          },
+          "Japan": {
+            "tonnes": 29750,
+            "from_world_leader": 0.8407,
+            "from_china": 0.8407,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.8407,
+            "suppliers": {
+              "China": 0.8407,
+              "Madagascar": 0.077,
+              "Sri Lanka": 0.0257,
+              "Mozambique": 0.0188
+            }
+          },
+          "South Korea": {
+            "tonnes": 28849,
+            "from_world_leader": 0.9718,
+            "from_china": 0.9718,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9718,
+            "suppliers": {
+              "China": 0.9718,
+              "Japan": 0.0074,
+              "Germany": 0.0066,
+              "Sri Lanka": 0.0054
+            }
+          },
+          "India": {
+            "tonnes": 56068,
+            "from_world_leader": 0.1774,
+            "from_china": 0.1774,
+            "largest_supplier": "Madagascar",
+            "largest_supplier_share": 0.3486,
+            "suppliers": {
+              "Madagascar": 0.3486,
+              "Mozambique": 0.3282,
+              "China": 0.1774,
+              "Tanzania": 0.0816
+            }
+          },
+          "China": {
+            "tonnes": 35394,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "Madagascar",
+            "largest_supplier_share": 0.4994,
+            "suppliers": {
+              "Madagascar": 0.4994,
+              "Mozambique": 0.3237,
+              "Tanzania": 0.1082,
+              "Uganda": 0.0176
+            }
+          }
+        }
+      },
+      "natural_other": {
+        "label": "Natural graphite, other",
+        "codes": [
+          "250490"
+        ],
+        "world_tonnes": 72548,
+        "world_usd": 52324303,
+        "leader": "China",
+        "leader_share": 0.422,
+        "top_exporters": [
+          [
+            "China",
+            0.422
+          ],
+          [
+            "Tanzania",
+            0.3854
+          ],
+          [
+            "Madagascar",
+            0.0392
+          ],
+          [
+            "Germany",
+            0.0329
+          ],
+          [
+            "Spain",
+            0.0269
+          ],
+          [
+            "Brazil",
+            0.017
+          ]
+        ],
+        "top_importers": [
+          [
+            "China",
+            0.347
+          ],
+          [
+            "Japan",
+            0.2025
+          ],
+          [
+            "United States",
+            0.123
+          ],
+          [
+            "India",
+            0.0756
+          ],
+          [
+            "Germany",
+            0.0469
+          ],
+          [
+            "Spain",
+            0.0282
+          ],
+          [
+            "France",
+            0.0214
+          ],
+          [
+            "United Kingdom",
+            0.0162
+          ]
+        ],
+        "china_share_by_year": {
+          "2019": 0.2251,
+          "2022": 0.5197,
+          "2023": 0.44,
+          "2024": 0.422
+        },
+        "world_tonnes_by_year": {
+          "2019": 79068,
+          "2022": 43994,
+          "2023": 46930,
+          "2024": 72548
+        },
+        "markets": {
+          "United States": {
+            "tonnes": 8920,
+            "from_world_leader": 0.9466,
+            "from_china": 0.9466,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9466,
+            "suppliers": {
+              "China": 0.9466,
+              "Mexico": 0.02,
+              "Germany": 0.0085,
+              "Sri Lanka": 0.0085
+            }
+          },
+          "European Union": {
+            "tonnes": 6549,
+            "from_world_leader": 0.6157,
+            "from_china": 0.6157,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.6157,
+            "suppliers": {
+              "China": 0.6157,
+              "Madagascar": 0.3188,
+              "Brazil": 0.05,
+              "United States": 0.0069
+            }
+          },
+          "Japan": {
+            "tonnes": 14689,
+            "from_world_leader": 0.9842,
+            "from_china": 0.9842,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9842,
+            "suppliers": {
+              "China": 0.9842,
+              "Sri Lanka": 0.015,
+              "United States": 0.0007,
+              "India": 0.0002
+            }
+          },
+          "South Korea": {
+            "tonnes": 596,
+            "from_world_leader": 0.9979,
+            "from_china": 0.9979,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9979,
+            "suppliers": {
+              "China": 0.9979,
+              "United States": 0.0008,
+              "United Kingdom": 0.0004,
+              "Austria": 0.0004
+            }
+          },
+          "India": {
+            "tonnes": 5487,
+            "from_world_leader": 0.0519,
+            "from_china": 0.0519,
+            "largest_supplier": "Tanzania",
+            "largest_supplier_share": 0.7983,
+            "suppliers": {
+              "Tanzania": 0.7983,
+              "Madagascar": 0.1349,
+              "China": 0.0519,
+              "Germany": 0.0094
+            }
+          },
+          "China": {
+            "tonnes": 25175,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "Tanzania",
+            "largest_supplier_share": 0.9366,
+            "suppliers": {
+              "Tanzania": 0.9366,
+              "Australia": 0.0263,
+              "Uganda": 0.0238,
+              "Nigeria": 0.0099
+            }
+          }
+        }
+      },
+      "synthetic": {
+        "label": "Artificial graphite",
+        "codes": [
+          "380110"
+        ],
+        "world_tonnes": 776775,
+        "world_usd": 2309949891,
+        "leader": "China",
+        "leader_share": 0.6575,
+        "top_exporters": [
+          [
+            "China",
+            0.6575
+          ],
+          [
+            "Germany",
+            0.0425
+          ],
+          [
+            "United States",
+            0.0277
+          ],
+          [
+            "Spain",
+            0.027
+          ],
+          [
+            "Brazil",
+            0.0254
+          ],
+          [
+            "France",
+            0.0238
+          ]
+        ],
+        "top_importers": [
+          [
+            "United States",
+            0.1466
+          ],
+          [
+            "Japan",
+            0.087
+          ],
+          [
+            "India",
+            0.0851
+          ],
+          [
+            "Poland",
+            0.0671
+          ],
+          [
+            "South Korea",
+            0.0593
+          ],
+          [
+            "Germany",
+            0.0482
+          ],
+          [
+            "Iran",
+            0.0442
+          ],
+          [
+            "Thailand",
+            0.0384
+          ]
+        ],
+        "china_share_by_year": {
+          "2019": 0.3928,
+          "2022": 0.4957,
+          "2023": 0.5944,
+          "2024": 0.6575
+        },
+        "world_tonnes_by_year": {
+          "2019": 555561,
+          "2022": 767715,
+          "2023": 728840,
+          "2024": 776775
+        },
+        "markets": {
+          "United States": {
+            "tonnes": 113896,
+            "from_world_leader": 0.7391,
+            "from_china": 0.7391,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7391,
+            "suppliers": {
+              "China": 0.7391,
+              "France": 0.0513,
+              "Mexico": 0.0474,
+              "Spain": 0.0421
+            }
+          },
+          "European Union": {
+            "tonnes": 140722,
+            "from_world_leader": 0.6704,
+            "from_china": 0.6704,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.6704,
+            "suppliers": {
+              "China": 0.6704,
+              "India": 0.068,
+              "Brazil": 0.0529,
+              "Japan": 0.0399
+            }
+          },
+          "Japan": {
+            "tonnes": 67549,
+            "from_world_leader": 0.8939,
+            "from_china": 0.8939,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.8939,
+            "suppliers": {
+              "China": 0.8939,
+              "United States": 0.0264,
+              "Poland": 0.0199,
+              "South Korea": 0.017
+            }
+          },
+          "South Korea": {
+            "tonnes": 46073,
+            "from_world_leader": 0.8794,
+            "from_china": 0.8794,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.8794,
+            "suppliers": {
+              "China": 0.8794,
+              "Japan": 0.0693,
+              "United States": 0.0249,
+              "Switzerland": 0.0097
+            }
+          },
+          "India": {
+            "tonnes": 66065,
+            "from_world_leader": 0.9235,
+            "from_china": 0.9235,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9235,
+            "suppliers": {
+              "China": 0.9235,
+              "South Africa": 0.0173,
+              "Malaysia": 0.0152,
+              "Germany": 0.0092
+            }
+          },
+          "China": {
+            "tonnes": 13212,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "Japan",
+            "largest_supplier_share": 0.2802,
+            "suppliers": {
+              "Japan": 0.2802,
+              "South Korea": 0.201,
+              "Switzerland": 0.1338,
+              "Germany": 0.0754
+            }
+          }
+        }
+      },
+      "preparations": {
+        "label": "Graphite or carbon preparations and semi-manufactures, other",
+        "codes": [
+          "380190"
+        ],
+        "world_tonnes": 310933,
+        "world_usd": 722758050,
+        "leader": "China",
+        "leader_share": 0.2887,
+        "top_exporters": [
+          [
+            "China",
+            0.2887
+          ],
+          [
+            "Malaysia",
+            0.0812
+          ],
+          [
+            "Russia",
+            0.0739
+          ],
+          [
+            "Iceland",
+            0.0602
+          ],
+          [
+            "Germany",
+            0.0578
+          ],
+          [
+            "United Arab Emirates",
+            0.0532
+          ]
+        ],
+        "top_importers": [
+          [
+            "Germany",
+            0.0939
+          ],
+          [
+            "Netherlands",
+            0.0721
+          ],
+          [
+            "Kazakhstan",
+            0.0716
+          ],
+          [
+            "India",
+            0.0709
+          ],
+          [
+            "Japan",
+            0.0694
+          ],
+          [
+            "Malaysia",
+            0.0679
+          ],
+          [
+            "Thailand",
+            0.0663
+          ],
+          [
+            "China",
+            0.063
+          ]
+        ],
+        "china_share_by_year": {
+          "2019": 0.2792,
+          "2022": 0.2443,
+          "2023": 0.2277,
+          "2024": 0.2887
+        },
+        "world_tonnes_by_year": {
+          "2019": 240591,
+          "2022": 320753,
+          "2023": 353633,
+          "2024": 310933
+        },
+        "markets": {
+          "United States": {
+            "tonnes": 6789,
+            "from_world_leader": 0.0947,
+            "from_china": 0.0947,
+            "largest_supplier": "Mexico",
+            "largest_supplier_share": 0.3154,
+            "suppliers": {
+              "Mexico": 0.3154,
+              "Canada": 0.307,
+              "South Korea": 0.159,
+              "China": 0.0947
+            }
+          },
+          "European Union": {
+            "tonnes": 55937,
+            "from_world_leader": 0.3806,
+            "from_china": 0.3806,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.3806,
+            "suppliers": {
+              "China": 0.3806,
+              "Iceland": 0.3309,
+              "Norway": 0.2195,
+              "Ukraine": 0.0314
+            }
+          },
+          "Japan": {
+            "tonnes": 21581,
+            "from_world_leader": 0.9883,
+            "from_china": 0.9883,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9883,
+            "suppliers": {
+              "China": 0.9883,
+              "Sweden": 0.0045,
+              "Brazil": 0.0024,
+              "Thailand": 0.0023
+            }
+          },
+          "South Korea": {
+            "tonnes": 7123,
+            "from_world_leader": 0.6571,
+            "from_china": 0.6571,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.6571,
+            "suppliers": {
+              "China": 0.6571,
+              "Indonesia": 0.2229,
+              "Japan": 0.0993,
+              "Malaysia": 0.0077
+            }
+          },
+          "India": {
+            "tonnes": 22036,
+            "from_world_leader": 0.1768,
+            "from_china": 0.1768,
+            "largest_supplier": "Bahrain",
+            "largest_supplier_share": 0.2179,
+            "suppliers": {
+              "Bahrain": 0.2179,
+              "China": 0.1768,
+              "Germany": 0.1187,
+              "Saudi Arabia": 0.1151
+            }
+          },
+          "China": {
+            "tonnes": 19587,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "United States",
+            "largest_supplier_share": 0.3266,
+            "suppliers": {
+              "United States": 0.3266,
+              "South Korea": 0.1673,
+              "Germany": 0.1597,
+              "North Korea": 0.1375
+            }
+          }
+        }
+      },
+      "electrodes": {
+        "label": "Carbon or graphite electrodes for furnaces",
+        "codes": [
+          "854511"
+        ],
+        "world_tonnes": 964976,
+        "world_usd": 2286938614,
+        "leader": "China",
+        "leader_share": 0.4234,
+        "top_exporters": [
+          [
+            "China",
+            0.4234
+          ],
+          [
+            "Netherlands",
+            0.1591
+          ],
+          [
+            "India",
+            0.0882
+          ],
+          [
+            "Spain",
+            0.0738
+          ],
+          [
+            "Slovakia",
+            0.0466
+          ],
+          [
+            "Japan",
+            0.044
+          ]
+        ],
+        "top_importers": [
+          [
+            "Iceland",
+            0.2659
+          ],
+          [
+            "United States",
+            0.0624
+          ],
+          [
+            "Norway",
+            0.0539
+          ],
+          [
+            "Turkey",
+            0.0439
+          ],
+          [
+            "United Arab Emirates",
+            0.0391
+          ],
+          [
+            "Russia",
+            0.0364
+          ],
+          [
+            "Italy",
+            0.0358
+          ],
+          [
+            "South Korea",
+            0.0333
+          ]
+        ],
+        "china_share_by_year": {
+          "2019": 0.3682,
+          "2022": 0.4031,
+          "2023": 0.438,
+          "2024": 0.4234
+        },
+        "world_tonnes_by_year": {
+          "2019": 1157191,
+          "2022": 1010081,
+          "2023": 880095,
+          "2024": 964976
+        },
+        "markets": {
+          "United States": {
+            "tonnes": 60253,
+            "from_world_leader": 0.1873,
+            "from_china": 0.1873,
+            "largest_supplier": "India",
+            "largest_supplier_share": 0.4159,
+            "suppliers": {
+              "India": 0.4159,
+              "China": 0.1873,
+              "Mexico": 0.1523,
+              "Poland": 0.0745
+            }
+          },
+          "European Union": {
+            "tonnes": 40391,
+            "from_world_leader": 0.5208,
+            "from_china": 0.5208,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.5208,
+            "suppliers": {
+              "China": 0.5208,
+              "India": 0.255,
+              "Mexico": 0.0703,
+              "Japan": 0.0585
+            }
+          },
+          "Japan": {
+            "tonnes": 19957,
+            "from_world_leader": 0.6739,
+            "from_china": 0.6739,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.6739,
+            "suppliers": {
+              "China": 0.6739,
+              "India": 0.1176,
+              "France": 0.1053,
+              "Malaysia": 0.0705
+            }
+          },
+          "South Korea": {
+            "tonnes": 32117,
+            "from_world_leader": 0.4674,
+            "from_china": 0.4674,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.4674,
+            "suppliers": {
+              "China": 0.4674,
+              "Japan": 0.2717,
+              "India": 0.1811,
+              "Spain": 0.0414
+            }
+          },
+          "India": {
+            "tonnes": 14567,
+            "from_world_leader": 0.7237,
+            "from_china": 0.7237,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7237,
+            "suppliers": {
+              "China": 0.7237,
+              "Malaysia": 0.1107,
+              "Spain": 0.0486,
+              "France": 0.0424
+            }
+          },
+          "China": {
+            "tonnes": 2549,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "Russia",
+            "largest_supplier_share": 0.647,
+            "suppliers": {
+              "Russia": 0.647,
+              "Poland": 0.1164,
+              "Malaysia": 0.1109,
+              "El Salvador": 0.0337
+            }
+          }
+        }
+      }
+    },
+    "flake_routes": {
+      "mozambique_to_china": [
+        0.7583,
+        0.1376
+      ],
+      "madagascar_to_china": [
+        0.5985,
+        0.2137
+      ],
+      "mozambique_t": [
+        191377,
+        83263
+      ],
+      "madagascar_t": [
+        54978,
+        82690
+      ],
+      "mozambique_top": [
+        [
+          "India",
+          0.221
+        ],
+        [
+          "China",
+          0.1376
+        ],
+        [
+          "Indonesia",
+          0.1224
+        ]
+      ],
+      "madagascar_top": [
+        [
+          "India",
+          0.2364
+        ],
+        [
+          "China",
+          0.2137
+        ],
+        [
+          "Belgium",
+          0.1063
+        ]
+      ],
+      "china_imports_t": [
+        191698,
+        35394
+      ],
+      "china_exports_t": [
+        231551,
+        147294
+      ],
+      "china_suppliers": [
+        [
+          "Madagascar",
+          0.4994
+        ],
+        [
+          "Mozambique",
+          0.3237
+        ],
+        [
+          "Tanzania",
+          0.1082
+        ]
+      ],
+      "china_destinations": [
+        [
+          "South Korea",
+          0.1903
+        ],
+        [
+          "Japan",
+          0.1698
+        ],
+        [
+          "United States",
+          0.1652
+        ],
+        [
+          "Germany",
+          0.0981
+        ]
+      ],
+      "uae_2023": 0.0989
+    },
+    "china_synthetic_destinations": [
+      [
+        "United States",
+        0.1648
+      ],
+      [
+        "India",
+        0.1194
+      ],
+      [
+        "Japan",
+        0.1182
+      ],
+      [
+        "South Korea",
+        0.0793
+      ]
+    ],
+    "china_synthetic_exports_t": [
+      218204,
+      510768
+    ],
+    "natural_other_tonnes": {
+      "2002": 176310.0,
+      "2003": 134424.7,
+      "2004": 212553.5,
+      "2005": 241023.5,
+      "2006": 278843.9,
+      "2007": 403826.9,
+      "2008": 311867.1,
+      "2009": 233582.3,
+      "2010": 212777.3,
+      "2011": 199989.3,
+      "2012": 333340.0,
+      "2013": 133134.6,
+      "2014": 134446.8,
+      "2015": 137749.7,
+      "2016": 73569.8,
+      "2017": 212397.1,
+      "2018": 127120.9,
+      "2019": 79067.6,
+      "2020": 32806.8,
+      "2021": 539685.7,
+      "2022": 43994.0,
+      "2023": 46930.0,
+      "2024": 72548.0
+    },
+    "controls_study": {
+      "china_t_month": [
+        2495.91,
+        2859.26
+      ],
+      "others_t_month": [
+        5863.64,
+        4727.04
+      ],
+      "china_share_eu_imports_pre": 0.299,
+      "china_after_over_before": 1.146,
+      "unit_value_multiple": 0.944,
+      "china_share_bgs": 0.696,
+      "china_share_wmd": 0.704,
+      "pre": [
+        "202110",
+        "202309"
+      ],
+      "post": [
+        "202407",
+        "202412"
+      ],
+      "y_china_ci95": [
+        -0.3228,
+        0.3325
+      ],
+      "largest_falls": [
+        [
+          "Mozambique",
+          -521.79
+        ],
+        [
+          "Brazil",
+          -367.16
+        ],
+        [
+          "Rep. of Korea",
+          -231.74
+        ]
+      ]
     }
   }
 }

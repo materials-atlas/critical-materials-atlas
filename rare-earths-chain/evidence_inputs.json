@@ -1,0 +1,728 @@
+{
+ "version": "2026-11-29",
+ "note": "Every figure and quotation the rare-earths page uses, transcribed from the source and checked on 29 November 2026. Chinese texts are given in the original with a translation made for this note. Trade by weight for six markets is in out/rare_earths_exposure.json (BACI, written by extract_exposure.py); China's own import records are transcribed here from UN Comtrade. Shares are computed by record_rare_earths.py, not typed.",
+ "sources": {
+  "mcs2026": {
+   "title": "USGS, Mineral Commodity Summaries 2026, Rare earths",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+   "vintage": "February 2026 (file of May 2026)"
+  },
+  "mcs2026_heavy": {
+   "title": "USGS, Mineral Commodity Summaries 2026, Rare earths (heavy)",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths-heavy.pdf",
+   "vintage": "February 2026"
+  },
+  "mcs2026_yttrium": {
+   "title": "USGS, Mineral Commodity Summaries 2026, Yttrium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-yttrium.pdf",
+   "vintage": "February 2026"
+  },
+  "mcs2025": {
+   "title": "USGS, Mineral Commodity Summaries 2025, Rare earths",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-rare-earths.pdf",
+   "vintage": "January 2025"
+  },
+  "mcs2024": {
+   "title": "USGS, Mineral Commodity Summaries 2024, Rare earths",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-rare-earths.pdf",
+   "vintage": "January 2024"
+  },
+  "myb2022": {
+   "title": "USGS, Minerals Yearbook 2022, Rare earths, advance release of tables",
+   "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2022-raree-ert.xlsx",
+   "vintage": "posted 19 March 2025"
+  },
+  "myb2020": {
+   "title": "USGS, Minerals Yearbook 2020, Rare earths",
+   "url": "https://pubs.usgs.gov/myb/vol1/2020/myb1-2020-rare-earths.pdf",
+   "vintage": "2020 edition"
+  },
+  "bgs": {
+   "title": "British Geological Survey, World Mineral Statistics, production of rare earth oxides",
+   "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?f=json&limit=5000&erml_group=Rare%20earths&bgs_statistic_type_trans=Production",
+   "vintage": "read 29 November 2026"
+  },
+  "iea_ree": {
+   "title": "IEA (2026), Rare Earth Elements: Pathways to secure and diversified supply chains (CC BY 4.0)",
+   "url": "https://www.iea.org/reports/rare-earth-elements",
+   "vintage": "8 April 2026"
+  },
+  "iea_news": {
+   "title": "IEA press release on the Global Critical Minerals Outlook 2026",
+   "url": "https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk",
+   "vintage": "16 July 2026"
+  },
+  "ec2023": {
+   "title": "European Commission (2023), Study on the Critical Raw Materials for the EU 2023, Final Report",
+   "url": "http://web.archive.org/web/20230316123633/https://single-market-economy.ec.europa.eu/system/files/2023-03/Study%202023%20CRM%20Assessment.pdf",
+   "vintage": "March 2023, archived copy"
+  },
+  "mofcom18": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 18 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_9c2108ccaf754f22a34abab2fedaa944.html",
+   "vintage": "4 April 2025"
+  },
+  "mofcom55": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 55 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_49722fbf8f9b4a3bb0ee075bed195f6f.html",
+   "vintage": "9 October 2025"
+  },
+  "mofcom56": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 56 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_2212955575594a8f9c518d7317f6189e.html",
+   "vintage": "9 October 2025"
+  },
+  "mofcom57": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 57 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_9510f263c3c246d8936fbfa684a58ca8.html",
+   "vintage": "9 October 2025"
+  },
+  "mofcom58": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 58 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_8ef8c6bf57e3437e826fcdf1c469aff8.html",
+   "vintage": "9 October 2025"
+  },
+  "mofcom61": {
+   "title": "Ministry of Commerce of China, Announcement 2025 No. 61 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_e2587592fd774f23a62925ee51641071.html",
+   "vintage": "9 October 2025"
+  },
+  "mofcom62": {
+   "title": "Ministry of Commerce of China, Announcement 2025 No. 62 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_04a2df12aa7c4529be797fd70eaf0dc8.html",
+   "vintage": "9 October 2025"
+  },
+  "mofcom70": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 70 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_b1ec77dd3f0d4762952904df7cdaadec.html",
+   "vintage": "7 November 2025"
+  },
+  "mofcom2658": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2026 No. 58 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html",
+   "vintage": "9 November 2026"
+  },
+  "mofcom_list": {
+   "title": "Ministry of Commerce of China, list of 2026 announcements (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/index.html",
+   "vintage": "read 29 November 2026"
+  },
+  "comtrade": {
+   "title": "UN Comtrade, imports reported by China, annual, HS 2017 six-digit and tariff line 25309020 (public API)",
+   "url": "https://comtradeplus.un.org/",
+   "vintage": "read 29 November 2026"
+  },
+  "tariff_db": {
+   "title": "China tariff subheading 25309020, ores of rare earth metals (commercial tariff database, not the official schedule)",
+   "url": "https://www.htshub.com/cn-hs/detail/2530902000",
+   "vintage": "2026 edition, read 29 November 2026"
+  },
+  "wco28": {
+   "title": "WCO, Harmonized System 2017, Chapter 28",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf",
+   "vintage": "HS 2017"
+  },
+  "wco26": {
+   "title": "WCO, Harmonized System 2017, Chapter 26",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf",
+   "vintage": "HS 2017"
+  },
+  "wco25": {
+   "title": "WCO, Harmonized System 2017, Chapter 25",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0525_2017e.pdf",
+   "vintage": "HS 2017"
+  },
+  "wco85": {
+   "title": "WCO, Harmonized System 2017, Chapter 85",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1685_2017e.pdf",
+   "vintage": "HS 2017"
+  },
+  "baci": {
+   "title": "CEPII BACI V202601 (HS 2017), based on UN Comtrade",
+   "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+   "vintage": "January 2026"
+  }
+ },
+ "mine_production": {
+  "unit": "tonnes of rare-earth-oxide equivalent; lanthanides and yttrium, most scandium excluded (USGS footnote 1)",
+  "mcs2026": {
+   "years": [
+    "2024",
+    "2025"
+   ],
+   "rows": {
+    "United States": [
+     45500,
+     51000
+    ],
+    "Australia": [
+     29000,
+     29000
+    ],
+    "Brazil": [
+     560,
+     2000
+    ],
+    "Burma": [
+     27000,
+     22000
+    ],
+    "China": [
+     270000,
+     270000
+    ],
+    "India": [
+     2900,
+     2900
+    ],
+    "Madagascar": [
+     1400,
+     2700
+    ],
+    "Malaysia": [
+     140,
+     110
+    ],
+    "Nigeria": [
+     1500,
+     1500
+    ],
+    "Russia": [
+     2600,
+     2600
+    ],
+    "Thailand": [
+     2100,
+     4800
+    ],
+    "Vietnam": [
+     300,
+     150
+    ],
+    "Other": [
+     1000,
+     550
+    ]
+   },
+   "world": [
+    380000,
+    390000
+   ],
+   "estimated_from_china_imports": [
+    "Burma",
+    "Madagascar",
+    "Malaysia",
+    "Thailand",
+    "Vietnam"
+   ],
+   "footnote_12": "Estimated based on reported import data for China. Source: Trade Data Monitor Inc.",
+   "us_2024_reported": true
+  },
+  "mcs2025": {
+   "years": [
+    "2023",
+    "2024"
+   ],
+   "rows": {
+    "United States": [
+     41600,
+     45000
+    ],
+    "Australia": [
+     16000,
+     13000
+    ],
+    "Brazil": [
+     140,
+     20
+    ],
+    "Burma": [
+     43000,
+     31000
+    ],
+    "China": [
+     255000,
+     270000
+    ],
+    "India": [
+     2900,
+     2900
+    ],
+    "Madagascar": [
+     2100,
+     2000
+    ],
+    "Malaysia": [
+     310,
+     130
+    ],
+    "Nigeria": [
+     7200,
+     13000
+    ],
+    "Russia": [
+     2500,
+     2500
+    ],
+    "Thailand": [
+     3600,
+     13000
+    ],
+    "Vietnam": [
+     300,
+     300
+    ],
+    "Other": [
+     1440,
+     1100
+    ]
+   },
+   "world": [
+    376000,
+    390000
+   ],
+   "china_footnote": "Production quota; does not include undocumented production.",
+   "footnote_12": "Estimated based on reported import data for China. Source: Zen Innovations, Global Trade Tracker."
+  },
+  "mcs2024_world_2022": 300000,
+  "burma_series": {
+   "myb2020": {
+    "2016": 3500,
+    "2017": 15000,
+    "2018": 23000,
+    "2019": 25000,
+    "2020": 31000
+   },
+   "myb2022": {
+    "2018": 23000,
+    "2019": 29000,
+    "2020": 35500,
+    "2021": 34700,
+    "2022": 12000
+   },
+   "mcs2024": {
+    "2023": 38000
+   },
+   "mcs2025": {
+    "2023": 43000,
+    "2024": 31000
+   },
+   "mcs2026": {
+    "2024": 27000,
+    "2025": 22000
+   }
+  },
+  "china_series_myb2022": {
+   "2018": 120000,
+   "2019": 132000,
+   "2020": 140000,
+   "2021": 168000,
+   "2022": 210000
+  },
+  "world_series_myb2022": {
+   "2018": 190000,
+   "2019": 223000,
+   "2020": 250000,
+   "2021": 290000,
+   "2022": 297000
+  },
+  "myb2022_china_footnote": "Official production quota. Illegal production could not be quantified.",
+  "china_quota_2023_quote": "China’s Ministry of Industry and Information Technology raised 2023 quotas for rare-earth mining and separation to 240,000 tons and 230,000 tons of REO equivalent, respectively. In 2023, mine production quotas were allocated to 220,850 tons of light rare earths and 19,150 tons of ion-adsorption clays.",
+  "china_quota_2023": {
+   "mining": 240000,
+   "separation": 230000,
+   "light": 220850,
+   "ion_adsorption": 19150
+  },
+  "china_quota_2025_quote": "China’s Ministry of Industry and Information Technology did not release public information on 2025 quotas for rare-earth mining and separation.",
+  "revision_quote": "Significant revisions were made to the 2024 production for Australia, Brazil, Burma, Madagascar, Nigeria, and Vietnam based on Government and industry reports."
+ },
+ "mine_production_bgs": {
+  "note": "Sum of the countries BGS lists; BGS prints no world total. BGS notes its China figure includes production from iron ore extraction, bastnasite concentrates and ion absorption clays; all 2024 rows are marked estimates.",
+  "2023": {
+   "China": 255000,
+   "Myanmar": 72000,
+   "United States": 24960,
+   "Australia": 16780,
+   "India": 4200,
+   "Madagascar": 2100,
+   "Russia": 1964,
+   "Vietnam": 300,
+   "Malaysia": 134,
+   "Burundi": 0
+  },
+  "2024": {
+   "China": 270000,
+   "Myanmar": 44400,
+   "United States": 27000,
+   "Australia": 10908,
+   "India": 4200,
+   "Madagascar": 2000,
+   "Russia": 1771,
+   "Vietnam": 300,
+   "Malaysia": 135,
+   "Burundi": 0
+  }
+ },
+ "china_imports_comtrade": {
+  "note": "Imports reported by China to UN Comtrade, net weight in tonnes (product weight, not rare-earth oxide) and CIF value in US dollars. Six-digit codes from the public API; 25309020 is China's own tariff line, from the tariff-line API, summed over the rows China reports. The Myanmar weights are reported, not estimated.",
+  "284690": {
+   "2023": {
+    "world_t": 106410,
+    "partners_t": {
+     "Myanmar": 72074,
+     "Malaysia": 16957,
+     "Laos": 11308,
+     "Vietnam": 3205
+    },
+    "myanmar_usd": 1441901598
+   },
+   "2024": {
+    "world_t": 74235,
+    "partners_t": {
+     "Myanmar": 44366,
+     "Malaysia": 14009,
+     "Laos": 10748,
+     "Vietnam": 3150
+    },
+    "myanmar_usd": 817835388
+   },
+   "2025": {
+    "world_t": 75889,
+    "partners_t": {
+     "Myanmar": 40130,
+     "Laos": 16629,
+     "Malaysia": 15281,
+     "Vietnam": 2127
+    },
+    "myanmar_usd": 790366457
+   }
+  },
+  "261220": {
+   "2023": {
+    "world_t": 47716,
+    "partners_t": {
+     "Madagascar": 26278,
+     "Nigeria": 11918,
+     "Thailand": 6126
+    }
+   },
+   "2024": {
+    "world_t": 48345,
+    "partners_t": {
+     "Nigeria": 26913,
+     "Madagascar": 15620,
+     "Thailand": 3630
+    }
+   },
+   "2025": {
+    "world_t": 70824,
+    "partners_t": {
+     "Nigeria": 34718,
+     "Madagascar": 25982,
+     "Thailand": 8451
+    }
+   }
+  },
+  "280530": {
+   "2023": {
+    "world_t": 256,
+    "partners_t": {
+     "Vietnam": 222,
+     "Japan": 32
+    }
+   },
+   "2024": {
+    "world_t": 347,
+    "partners_t": {
+     "Vietnam": 297,
+     "Thailand": 43
+    }
+   },
+   "2025": {
+    "world_t": 159,
+    "partners_t": {
+     "Vietnam": 133,
+     "South Korea": 24
+    }
+   }
+  },
+  "25309020": {
+   "2023": {
+    "total_t": 66364,
+    "united_states_t": 66249,
+    "united_states_usd": 289825914
+   },
+   "2024": {
+    "total_t": 55612,
+    "united_states_t": 55048,
+    "united_states_usd": 144533572
+   },
+   "2025": {
+    "total_t": 24333,
+    "united_states_t": 23380,
+    "united_states_usd": 62082935
+   }
+  }
+ },
+ "iea": {
+  "magnet_ree_2024": {
+   "mined_china": 0.6,
+   "refined_china": 0.91,
+   "refined_top3": 0.97,
+   "mined_top3": 0.86,
+   "sintered_magnets_china": 0.94,
+   "myanmar_dy_tb_mined_over": 0.4,
+   "myanmar_china_heavy_mined": 0.83,
+   "myanmar_china_light_mined": 0.76
+  },
+  "refining_top_supplier": {
+   "2023_over": 0.9,
+   "2025": 0.85,
+   "2035_projected": 0.7
+  },
+  "magnets_share_by_value": 0.96,
+  "magnets_share_by_volume": 0.5,
+  "magnets_share_by_value_exec_summary": 0.95,
+  "ex_china_refiners": [
+   "Lynas in Malaysia",
+   "MP Materials in the United States",
+   "Viet Nam Rare Earth JSC (VTRE) in Viet Nam",
+   "Solvay in France",
+   "Neo Performance Materials in Estonia (Silmet)"
+  ]
+ },
+ "ec2023": {
+  "period": "2016-2020",
+  "stage": "processing",
+  "global_china": {
+   "HREE": 1.0,
+   "LREE": 0.85
+  },
+  "hree": "Dysprosium, erbium, europium, gadolinium, holmium, lutetium, terbium, thulium, ytterbium, yttrium",
+  "lree": "Cerium, lanthanum, neodymium, praseodymium and samarium"
+ },
+ "united_states": {
+  "note": "US figures only, USGS 2026 edition; tonnes of rare-earth-oxide equivalent; 2025 estimated.",
+  "mine_concentrates": {
+   "2024": 45500,
+   "2025": 51000
+  },
+  "compounds_and_metals_production": {
+   "2024": 4300,
+   "2025": 8900
+  },
+  "imports_compounds": {
+   "2024": 8120,
+   "2025": 21000
+  },
+  "exports_ores_and_compounds": {
+   "2023": 20700,
+   "2024": 37500,
+   "2025": 14000
+  },
+  "net_import_reliance_compounds_metals": {
+   "2024": 0.53,
+   "2025": 0.67
+  },
+  "import_sources_2021_2024": {
+   "China": 0.71,
+   "Malaysia": 0.13,
+   "Japan": 0.05,
+   "Estonia": 0.05,
+   "Other": 0.06
+  },
+  "heavy_import_sources_2021_2024": {
+   "Terbium": "China 100%",
+   "Holmium": "China 100%",
+   "Erbium": "Germany 51%, China 40%, Netherlands 9%",
+   "Ytterbium": "China 86%, Germany 4%, Chile 4%, Republic of Korea 3%",
+   "Lutetium": "China 100%"
+  },
+  "yttrium_import_sources_2021_2024": {
+   "China": 0.7,
+   "Germany": 0.11,
+   "Austria": 0.08,
+   "Republic of Korea": 0.04,
+   "Other": 0.07
+  }
+ },
+ "controls": {
+  "no18": {
+   "title_zh": "公布对部分中重稀土相关物项实施出口管制的决定",
+   "title_en": "decision to impose export controls on certain medium and heavy rare-earth items",
+   "date": "2025-04-04",
+   "licence_zh": "出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。",
+   "licence_en": "Exporters of the above items shall apply to the commerce department of the State Council for a licence under the relevant provisions of the Export Control Law and the Regulations on the Export Control of Dual-use Items.",
+   "force_zh": "本公告自发布之日起正式实施。",
+   "force_en": "This announcement formally takes effect from the date of publication.",
+   "magnet_note_zh": "1C902.a.4、1C904.a.4、1C905.a.4项所管制的永磁材料包括磁体或磁粉。",
+   "magnet_note_en": "The permanent-magnet materials controlled under items 1C902.a.4, 1C904.a.4 and 1C905.a.4 include magnets and magnet powder.",
+   "items": [
+    {
+     "code": "1C902",
+     "zh": "钐",
+     "en": "Samarium",
+     "metal_ref": "2805301910",
+     "oxide_ref": "2846901940, 2846901993",
+     "magnet": "钐钴永磁材料 (samarium-cobalt permanent-magnet material)"
+    },
+    {
+     "code": "1C903",
+     "zh": "钆",
+     "en": "Gadolinium",
+     "metal_ref": "2805301910",
+     "oxide_ref": "2846901930, 2846901993",
+     "magnet": ""
+    },
+    {
+     "code": "1C904",
+     "zh": "铽",
+     "en": "Terbium",
+     "metal_ref": "2805301300",
+     "oxide_ref": "2846901600, 2846901993",
+     "magnet": "含铽的钕铁硼永磁材料 (NdFeB permanent-magnet material containing terbium)"
+    },
+    {
+     "code": "1C905",
+     "zh": "镝",
+     "en": "Dysprosium",
+     "metal_ref": "2805301200",
+     "oxide_ref": "2846901500, 2846901993",
+     "magnet": "含镝的钕铁硼永磁材料 (NdFeB permanent-magnet material containing dysprosium)"
+    },
+    {
+     "code": "1C906",
+     "zh": "镥",
+     "en": "Lutetium",
+     "metal_ref": "2805301910",
+     "oxide_ref": "2846901800, 2846901993",
+     "magnet": ""
+    },
+    {
+     "code": "1C907",
+     "zh": "钪",
+     "en": "Scandium",
+     "metal_ref": "2805301800",
+     "oxide_ref": "2846901980, 2846901993",
+     "magnet": ""
+    },
+    {
+     "code": "1C908",
+     "zh": "钇",
+     "en": "Yttrium",
+     "metal_ref": "2805301700",
+     "oxide_ref": "2846901100, 2846901993",
+     "magnet": ""
+    }
+   ]
+  },
+  "no57": {
+   "title_zh": "公布对部分中重稀土相关物项实施出口管制的决定",
+   "date": "2025-10-09",
+   "elements": [
+    {
+     "zh": "钬",
+     "en": "holmium"
+    },
+    {
+     "zh": "铒",
+     "en": "erbium"
+    },
+    {
+     "zh": "铥",
+     "en": "thulium"
+    },
+    {
+     "zh": "铕",
+     "en": "europium"
+    },
+    {
+     "zh": "镱",
+     "en": "ytterbium"
+    }
+   ],
+   "force_zh": "本公告自2025年11月8日起正式实施。",
+   "force_en": "This announcement formally takes effect from 8 November 2025."
+  },
+  "no55": {
+   "title_zh": "公布对超硬材料相关物项实施出口管制的决定",
+   "title_en": "superhard materials",
+   "force": "2025-11-08"
+  },
+  "no56": {
+   "title_zh": "公布对部分稀土设备和原辅料相关物项实施出口管制的决定",
+   "title_en": "certain rare-earth equipment and raw and auxiliary materials",
+   "ore_item_zh": "1C914.a．稀土矿（参考税则号列：25309020）",
+   "ore_kinds_zh": [
+    "氟碳铈矿",
+    "独居石",
+    "离子吸附型稀土矿"
+   ],
+   "ore_item_en": "1C914.a. Rare-earth ores (reference tariff line 25309020)",
+   "force": "2025-11-08"
+  },
+  "no58": {
+   "title_zh": "公布对锂电池和人造石墨负极材料相关物项实施出口管制的决定",
+   "title_en": "lithium batteries and artificial-graphite anode materials",
+   "force": "2025-11-08"
+  },
+  "no61": {
+   "title_zh": "公布对境外相关稀土物项实施出口管制的决定",
+   "title_en": "export controls on related rare-earth items abroad",
+   "threshold_zh": "且附件1第一部分所列物项占境外制造的附件1第二部分所列物项的价值比例达到0.1%及以上的",
+   "threshold_en": "where the Part 1 items account for 0.1% or more of the value of the Part 2 items made abroad",
+   "force_zh": "本公告“一（一）”和“一（二）”部分自2025年12月1日起实施。本公告“一（三）”部分自公布之日起实施。",
+   "force_en": "Parts 1(1) and 1(2) of this announcement take effect from 1 December 2025. Part 1(3) takes effect from the date of publication."
+  },
+  "no62": {
+   "title_zh": "公布对稀土相关技术实施出口管制的决定",
+   "scope_zh": "稀土开采、冶炼分离、金属冶炼、磁材制造、稀土二次资源回收利用相关技术及其载体",
+   "scope_en": "technologies, and their carriers, for rare-earth mining, smelting and separation, metal smelting, magnet-material manufacturing and recovery from secondary rare-earth resources"
+  },
+  "no70": {
+   "text_zh": "经批准，自即日起至2026年11月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号暂停实施。",
+   "text_en": "As approved, from today until 10 November 2026, Announcements 2025 Nos. 55, 56, 57 and 58 of the Ministry of Commerce and the General Administration of Customs, and Announcements 2025 Nos. 61 and 62 of the Ministry of Commerce, are suspended.",
+   "date": "2025-11-07",
+   "until": "2026-11-10"
+  },
+  "no2658": {
+   "text_zh": "经批准，自2026年11月11日起至2027年1月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号继续暂停实施。",
+   "text_en": "As approved, from 11 November 2026 to 10 January 2027, Announcements 2025 Nos. 55, 56, 57 and 58 of the Ministry of Commerce and the General Administration of Customs, and Announcements 2025 Nos. 61 and 62 of the Ministry of Commerce, remain suspended.",
+   "date": "2026-11-09",
+   "from": "2026-11-11",
+   "until": "2027-01-10"
+  }
+ },
+ "quotes": {
+  "iea_rare": "Though relatively plentiful in the Earth’s crust, this set of 17 elements have garnered the label “rare” because economically viable concentrations are uncommon and they are seldom found in pure form.",
+  "iea_separation": "Separation – the technical core of processing – converts mixed rare earth feeds into individual oxides.",
+  "iea_refined": "For refining, the level of concentration is more pronounced, as the country represented 91% of global refined output.",
+  "iea_hree_stages": "HREE separation requires significantly more specialised equipment and solvent-extraction stages – in some cases up to 40 times more stages than for light rare earth separation.",
+  "iea_myanmar": "Myanmar accounted for over 40% of total mined dysprosium and terbium production in 2024 although the sector remains largely informal and underreported within the country.",
+  "iea_kachin": "For decades, the country has been exporting raw materials from its Kachin State region across the border to China for processing and refining until local governance issues led to border closures at the end of 2024, followed by gradual reopening in 2025.",
+  "iea_83": "Together, Myanmar and China are responsible for around 83% of the global mined heavy magnet rare earth supply today, notably higher than 76% of the light magnet rare earth supply.",
+  "iea_news_refining": "In rare earth refining, new projects in the United States and production increases in Malaysia reduced the share of the top supplier from over 90% in 2023 to 85% in 2025, and if planned projects come online as scheduled, it is projected to fall to 70% by 2035.",
+  "iea_value": "the fastest-growing and most strategically important applications, accounting for around 96% of the rare earth consumption by value while representing 50% by volume",
+  "iea_classification": "Classification of Sc, Y and Gd varies across sources.",
+  "iea_uses": "Cerium is used for automotive catalytic converters and petroleum refining catalysts. Lanthanum enables nickel-metal hydride batteries, hydrogen storage systems and specialty optical glass.",
+  "iea_phosphors": "europium produces red emission in screens and fluorescent lamps, terbium enables green phosphors",
+  "usgs_enduse": "The estimated leading domestic end use of rare earths was catalysts, whereas the estimated leading global use was magnets.",
+  "usgs_other_uses": "Other end uses included batteries, ceramics and glass, metallurgical applications and alloys, and polishing.",
+  "usgs_embedded": "A significant amount of imported rare earths was embedded in finished goods.",
+  "usgs_abundance": "Rare earths are relatively abundant in the Earth’s crust, but minable concentrations are less common than for most other mineral commodities.",
+  "usgs_derived": "Compounds and metals imported from Estonia, Japan, and Malaysia were derived from mineral concentrates and chemical intermediates produced in Australia, China, and elsewhere.",
+  "usgs_controls": "In October, China expanded its rare-earths export controls to include europium, holmium, erbium, thulium, and ytterbium. In November, China suspended the October export controls for 1 year. The April export controls remained in effect, although China began to issue general export licenses to selected exporters.",
+  "usgs_heavy_controls": "In early October, China expanded its rare-earth export controls to include all heavy-rare-earth elements.",
+  "usgs_heavy_def": "Terbium, dysprosium, holmium, erbium, thulium, ytterbium, and lutetium are heavy rare-earth elements, in order of atomic number.",
+  "usgs_heavy_us": "several produced small-scale quantities of heavy-rare-earth compounds and metals in 2025, although none produced sustained commercial-scale quantities.",
+  "usgs_heavy_malaysia": "In October, an Australian producer announced its intent to construct a new facility in Malaysia to separate heavy rare earths, including terbium, dysprosium, and lutetium.",
+  "usgs_yttrium_burma": "Burma produced a significant percentage of the estimated world supply of yttrium in 2025.",
+  "iea_iac": "higher content of heavy rare earths (HREEs)",
+  "iea_informal": "largely informal and underreported within the country"
+ },
+ "trade_boundaries": {
+  "280530": "All rare-earth metals with scandium and yttrium, alloyed or not, light and heavy together. The code does not show where the ore was mined or separated.",
+  "284690": "Every rare-earth compound except cerium compounds, from mixed carbonates and oxides shipped as feed to separated single-element oxides. Myanmar's exports are recorded by China as importer."
+ }
+}

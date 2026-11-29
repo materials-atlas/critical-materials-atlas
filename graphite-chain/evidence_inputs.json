@@ -1,0 +1,532 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact; quotations in Chinese are given in the original with an English translation made for this note. Where a share is this note's own division of two published numbers it is computed by the builder, not typed here. Figures attributed by USGS or the IEA to consultancies (Benchmark Mineral Intelligence, Project Blue, Zen Innovations) are given as the agency reports them.",
+  "sources": {
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Graphite (Natural)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+      "vintage": "February 2026"
+    },
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Graphite (Natural)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-graphite.pdf",
+      "vintage": "January 2025"
+    },
+    "myb2022": {
+      "title": "USGS Minerals Yearbook 2022, Graphite (advance release, text and tables)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-graphite.pdf",
+      "vintage": "June 2025; tables with data to 21 August 2023"
+    },
+    "bgs": {
+      "title": "British Geological Survey, World Mineral Statistics, production of graphite",
+      "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?f=json&bgs_commodity_trans=graphite&limit=5000",
+      "vintage": "read 29 November 2026"
+    },
+    "iea_gcmo2025": {
+      "title": "IEA, Global Critical Minerals Outlook 2025 (full report)",
+      "url": "https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf",
+      "vintage": "May 2025"
+    },
+    "iea_gevo2026": {
+      "title": "IEA, Global EV Outlook 2026, Manufacturing and trade",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade",
+      "vintage": "2026"
+    },
+    "ec2023": {
+      "title": "European Commission (2023), Study on the Critical Raw Materials for the EU 2023, Final Report",
+      "url": "http://web.archive.org/web/20230316123633/https://single-market-economy.ec.europa.eu/system/files/2023-03/Study%202023%20CRM%20Assessment.pdf",
+      "vintage": "March 2023, archived copy"
+    },
+    "mofcom39": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2023 No. 39 on optimising the temporary export controls on graphite items (in Chinese; text as republished on the Ministry's export-control information site)",
+      "url": "http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202310/912.html",
+      "vintage": "20 October 2023"
+    },
+    "mofcom46": {
+      "title": "Ministry of Commerce of China, Announcement 2024 No. 46 on strengthening export controls on dual-use items to the United States (in Chinese)",
+      "url": "https://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html",
+      "vintage": "3 December 2024"
+    },
+    "mofcom72": {
+      "title": "Ministry of Commerce of China, Announcement 2025 No. 72, suspending clause 2 of Announcement 2024 No. 46 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html",
+      "vintage": "9 November 2025"
+    },
+    "mofcom59": {
+      "title": "Ministry of Commerce of China, Announcement 2026 No. 59, continuing the suspension of clause 2 of Announcement 2024 No. 46 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_fc4036b0e6b046e0a84c5579ce09e5b0.html",
+      "vintage": "dated 23 November 2026, published 24 November 2026"
+    },
+    "mofcom58": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 58 on export controls on lithium batteries and artificial-graphite anode materials (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_8ef8c6bf57e3437e826fcdf1c469aff8.html",
+      "vintage": "9 October 2025"
+    },
+    "mofcom70": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 70, suspending Announcements 2025 Nos. 55 to 58, 61 and 62 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_b1ec77dd3f0d4762952904df7cdaadec.html",
+      "vintage": "7 November 2025"
+    },
+    "mofcom2658": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2026 No. 58, continuing the suspension of Announcements 2025 Nos. 55 to 58, 61 and 62 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html",
+      "vintage": "9 November 2026"
+    },
+    "wco_ch25": {
+      "title": "WCO, Harmonized System 2017, Chapter 25",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0525_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch38": {
+      "title": "WCO, Harmonized System 2017, Chapter 38",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0638_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch85": {
+      "title": "WCO, Harmonized System 2017, Chapter 85",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1685_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "baci": {
+      "title": "CEPII BACI V202601, based on UN Comtrade",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026"
+    }
+  },
+  "mine_production": {
+    "source": "mcs2026",
+    "unit": "tonnes of natural graphite",
+    "years": [
+      "2024",
+      "2025"
+    ],
+    "estimated_note": "2025 figures are estimates; Russia, Tanzania and North Korea 2024 are marked as estimates",
+    "rows": {
+      "United States": [
+        0,
+        0
+      ],
+      "Austria": [
+        100,
+        200
+      ],
+      "Brazil": [
+        58000,
+        65000
+      ],
+      "Canada": [
+        11700,
+        8000
+      ],
+      "China": [
+        1270000,
+        1400000
+      ],
+      "Germany": [
+        140,
+        140
+      ],
+      "India": [
+        17600,
+        17000
+      ],
+      "North Korea": [
+        8100,
+        8000
+      ],
+      "South Korea": [
+        1000,
+        500
+      ],
+      "Madagascar": [
+        85000,
+        80000
+      ],
+      "Mexico": [
+        706,
+        740
+      ],
+      "Mozambique": [
+        39000,
+        60000
+      ],
+      "Norway": [
+        5340,
+        6600
+      ],
+      "Russia": [
+        20000,
+        25000
+      ],
+      "Sri Lanka": [
+        3000,
+        3200
+      ],
+      "Tanzania": [
+        27000,
+        75000
+      ],
+      "Turkey": [
+        2600,
+        2200
+      ],
+      "Ukraine": [
+        900,
+        800
+      ],
+      "Vietnam": [
+        500,
+        500
+      ]
+    },
+    "world": [
+      1550000,
+      1800000
+    ],
+    "world_note": "World total (rounded)",
+    "china_text_quote": "In 2025, China was the world’s leading natural graphite supplier, producing an estimated 82% of total world production.",
+    "flake_quote": "Most production of natural graphite in China was crystalline flake.",
+    "revision_quote": "Significant revisions were made to the 2024 production for Austria, Brazil, Canada, India, the Republic of Korea, Mexico, Mozambique, Norway, Tanzania, Ukraine, and Vietnam based on company and Government reports.",
+    "mozambique_quote": "In Mozambique, a Chinese company began production at a new graphite mine in Niassa and an Australian company restarted production at the Balama Mine in June after being suspended since late 2024."
+  },
+  "mine_production_mcs2025": {
+    "source": "mcs2025",
+    "years": [
+      "2023",
+      "2024"
+    ],
+    "rows": {
+      "United States": [
+        0,
+        0
+      ],
+      "Austria": [
+        500,
+        500
+      ],
+      "Brazil": [
+        66300,
+        68000
+      ],
+      "Canada": [
+        5470,
+        20000
+      ],
+      "China": [
+        1210000,
+        1270000
+      ],
+      "Germany": [
+        180,
+        170
+      ],
+      "India": [
+        25600,
+        27800
+      ],
+      "North Korea": [
+        8100,
+        8100
+      ],
+      "South Korea": [
+        9620,
+        9600
+      ],
+      "Madagascar": [
+        63000,
+        89000
+      ],
+      "Mexico": [
+        1300,
+        900
+      ],
+      "Mozambique": [
+        98000,
+        75000
+      ],
+      "Norway": [
+        6480,
+        7000
+      ],
+      "Russia": [
+        15000,
+        20000
+      ],
+      "Sri Lanka": [
+        3000,
+        3300
+      ],
+      "Tanzania": [
+        13200,
+        25000
+      ],
+      "Turkey": [
+        2800,
+        3100
+      ],
+      "Ukraine": [
+        1670,
+        1200
+      ],
+      "Vietnam": [
+        2500,
+        2000
+      ]
+    },
+    "world": [
+      1530000,
+      1600000
+    ],
+    "china_text_quote": "In 2024, China was the world’s leading graphite producer, producing an estimated 78% of total world production.",
+    "china_type_quote": "Approximately 15% of graphite produced in China was amorphous and about 85% was flake."
+  },
+  "mine_by_type_2022": {
+    "source": "myb2022",
+    "unit": "tonnes",
+    "china": {
+      "amorphous": 182000,
+      "flake": 1030000,
+      "total": 1212000
+    },
+    "world": {
+      "amorphous": 208000,
+      "flake": 1470000,
+      "vein_or_lump": 3300,
+      "total": 1680000
+    },
+    "mozambique_flake": 165932,
+    "madagascar_flake": 130000
+  },
+  "mine_production_bgs": {
+    "source": "bgs",
+    "unit": "tonnes; BGS mixes crude and marketable output by country",
+    "year": "2024",
+    "rows": {
+      "China": 1270000,
+      "Madagascar": 128900,
+      "India": 85329,
+      "Brazil": 64588,
+      "France": 39282,
+      "Mozambique": 34899,
+      "Turkey": 26369,
+      "Russia": 24000,
+      "Austria": 17000,
+      "North Korea": 8100,
+      "Canada": 8000,
+      "Norway": 5339,
+      "Sri Lanka": 3122,
+      "Mexico": 1800,
+      "Ukraine": 1200,
+      "South Korea": 1000,
+      "Germany": 163,
+      "Bosnia and Herzegovina": 5,
+      "Pakistan": 0,
+      "Namibia": 0
+    },
+    "notes": {
+      "India": "Crude. Years ended 31 March following that stated.",
+      "Austria": "Estimates. Crude. Sales.",
+      "Madagascar": "Estimates. Exports.",
+      "China": "Estimates. Including flake graphite."
+    },
+    "old_page_series_source": "The previous page's chart (China 74% in 2024) was drawn from the atlas store, which holds these BGS figures."
+  },
+  "processing": {
+    "spg_definition_quote": "Spherical purified graphite (SPG) is the specialized form of graphite used as battery anode material. SPG is produced from natural flake graphite concentrate, which has been rounded, micronized, purified to 99.95%, and coated.",
+    "spg_china_2022_quote": "In 2022, China increased production of SPG by an estimated 28% from that in 2021, accounting for nearly 100% of the global supply",
+    "spg_attribution": "Benchmark Mineral Intelligence, cited by USGS",
+    "synthetic_china_2022_quote": "In 2022, China also led global synthetic graphite production, accounting for an estimated 66%",
+    "coating_quote": "Most SPG produced in China was uncoated. Traditionally, Japan and the Republic of Korea have added coatings to the imported SPG and exported the material back to China",
+    "coating_attribution": "Roskill, 2020, cited by USGS",
+    "outside_china_2022_quote": "No major SPG facilities existed outside of China; however, 12 were in development in 2022, of which 4 were in the United States",
+    "electrode_quote": "Synthetic graphite electrodes used to conduct electricity to melt scrap iron and steel or direct-reduced iron in electric arc furnaces (EAFs) are made from petroleum coke mixed with coal tar pitch.",
+    "world_end_use_2022_quote": "In 2022, the main end uses for natural graphite, globally, were batteries (42%) and refractories (32%). The main end uses for synthetic graphite, globally, were electrodes (49%) and batteries (16%).",
+    "world_end_use_attribution": "Project Blue, cited by USGS",
+    "china_exports_2022_t": {
+      "spg": 62300,
+      "synthetic_anode_material": 84600
+    },
+    "china_exports_2022_attribution": "Zen Innovations, cited by USGS",
+    "iea_battery_grade_quote": "By both geography and ownership, China produces over 95% of battery-grade graphite and rare earths.",
+    "iea_spherodisation_quote": "Spherodisation is the supply chain step with the highest level of geographic concentration, dominated by China, thus creating risks both for downstream consumers and upstream mine projects.",
+    "iea_synthetic_control_quote": "In 2024, China continued to control nearly all synthetic graphite production.",
+    "iea_synthetic_total_quote": "Total synthetic graphite production grew to over 4.3 Mt, requiring about 5.2 Mt of petroleum coke, the key feedstock for graphite synthesis.",
+    "iea_synthetic_anode_quote": "Synthetic graphite supply for battery anodes could reach 4 000 kt by 2030, up from 1 550 kt today.",
+    "iea_natural_anode_quote": "In contrast, demand for natural anode materials remains stable at around 280 kt of refined materials, equivalent to about 700 kt of flake graphite.",
+    "iea_spherical_2024_quote": "As a result, refined (spherical) natural graphite production slightly declined to 310 kt in 2024.",
+    "iea_flake_quote": "China’s graphite sector, which accounted for about 80% of global natural flake supply, saw a 7% increase this year.",
+    "iea_consumption_quote": "Global graphite consumption grew by 8% in 2024, reaching 4.8 Mt, with most of the growth driven by batteries.",
+    "iea_aam_2025_quote": "In 2025, China accounted for 70% of electric car production and over 80% of battery cell production, as well as about 85% of global production of cathode active material (CAM) and more than 90% of production of anode active material (AAM) used in electric car batteries.",
+    "iea_numbers": {
+      "synthetic_total_mt_2024": 4.3,
+      "natural_spherical_kt_2024": 310,
+      "synthetic_anode_kt_2024": 1550,
+      "consumption_mt_2024": 4.8
+    },
+    "usgs_spg_2025_quote": "During the first 9 months of 2025, China exported 37,400 tons of spherical purified graphite (SPG), 29% more than the 29,100 tons exported during the same period in 2024.",
+    "usgs_spg_recipients_quote": "The leading recipients of SPG from China in the first 9 months of 2025 were the Republic of Korea (40%), Indonesia (33%), Japan (16%), and the United States (11%).",
+    "usgs_indonesia_quote": "The increase of exports to Indonesia were likely owing to a Chinese company’s new SPG facility that began production in Central Java, Indonesia.",
+    "usgs_elsewhere_quote": "Chinese companies were also developing or considering SPG facilities in Finland, Malaysia, Morocco, Oman, and Sweden.",
+    "usgs_us_spg_quote": "SPG was produced in the United States by two companies in Illinois and Louisiana.",
+    "usgs_substitute_quote": "Synthetic graphite powder and secondary synthetic graphite from machining graphite shapes compete for use in battery applications."
+  },
+  "china_exports_2024_usgs": {
+    "source": "mcs2025",
+    "flake_quote": "During the first 8 months of the year, China exported 38,200 tons of flake graphite concentrate, 25% less than the 50,700 tons exported in the same period in 2023.",
+    "early_quote": "Exports during the first 2 months of 2024 were 78% less compared with those in 2023, but 4% less from March to October.",
+    "licensing_quote": "The decrease early in the year was likely due to licensing delays related to the export restrictions that took effect in December 2023.",
+    "spherical_quote": "During the first 8 months of 2024, China exported 25,500 tons of spherical graphite, 28% less than the 35,600 tons exported in 2023."
+  },
+  "controls": {
+    "no39": {
+      "dated": "20 October 2023",
+      "in_force": "1 December 2023",
+      "preamble_quote": "决定对商务部、国家国防科工委、海关总署公告2006年第50号（《决定对石墨类相关制品实施临时出口管制措施》）中所列的物项范围进行优化调整，对部分物项实施出口管制。",
+      "preamble_en": "it is decided to optimise and adjust the scope of the items listed in Announcement 2006 No. 50 of the Ministry of Commerce, the Commission of Science, Technology and Industry for National Defence and the General Administration of Customs (decision to apply temporary export control measures to graphite-related products), and to apply export controls to certain items.",
+      "item1_quote": "（一）高纯度（纯度>99.9%)、高强度（抗折强度>30Mpa）、高密度（密度>1.73克/立方厘米）的人造石墨材料及其制品（参考海关商品编号：3801100030、3801909010、6815190020）。",
+      "item1_en": "(1) High-purity (purity above 99.9%), high-strength (flexural strength above 30 MPa), high-density (density above 1.73 g/cm3) artificial graphite materials and their products (reference customs codes: 3801100030, 3801909010, 6815190020).",
+      "item2_quote": "（二）天然鳞片石墨及其制品（包含球化石墨、膨胀石墨等）（参考海关商品编号：2504101000、2504109100、3801901000、3801909010、3824999940、6815190020）。",
+      "item2_en": "(2) Natural flake graphite and its products (including spheroidised graphite, expanded graphite and others) (reference customs codes: 2504101000, 2504109100, 3801901000, 3801909010, 3824999940, 6815190020).",
+      "clause2_quote": "二、除上述物项外，商务部、国家国防科工委、海关总署公告2006年第50号（《决定对石墨类相关制品实施临时出口管制措施》）中其他物项取消临时出口管制。",
+      "clause2_en": "2. Apart from the items above, the temporary export control on the other items in Announcement 2006 No. 50 is lifted.",
+      "in_force_quote": "九、本公告自2023年12月1日起正式实施，商务部、国家国防科工委、海关总署公告2006年第50号（《决定对石墨类相关制品实施临时出口管制措施》）同时废止。",
+      "in_force_en": "9. This announcement formally takes effect from 1 December 2023, and Announcement 2006 No. 50 is repealed at the same time."
+    },
+    "no46": {
+      "dated": "3 December 2024",
+      "clause2_graphite_quote": "对石墨两用物项对美国出口，实施更严格的最终用户和最终用途审查。",
+      "clause2_graphite_en": "for exports of graphite dual-use items to the United States, stricter end-user and end-use review is applied."
+    },
+    "no72": {
+      "dated": "9 November 2025",
+      "quote": "经批准，自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+      "en": "As approved, from today until 27 November 2026, clause 2 of Ministry of Commerce Announcement 2024 No. 46 is suspended."
+    },
+    "no59": {
+      "dated": "23 November 2026",
+      "published": "24 November 2026",
+      "quote": "经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+      "en": "As approved, from 28 November 2026 to 27 January 2027, clause 2 of Ministry of Commerce Announcement 2024 No. 46 is suspended."
+    },
+    "no58": {
+      "dated": "9 October 2025",
+      "items": [
+        {
+          "zh": "3C901.b.1．人造石墨负极材料。",
+          "en": "3C901.b.1. Artificial-graphite anode material."
+        },
+        {
+          "zh": "3C902.b.2．人造石墨和天然石墨混合的负极材料。",
+          "en": "3C902.b.2. Anode material mixing artificial and natural graphite."
+        },
+        {
+          "zh": "3B901.c.1．用于生产石墨负极材料的造粒工艺设备",
+          "en": "3B901.c.1. Granulation equipment for producing graphite anode material (vessels of 5 m3 or more)."
+        },
+        {
+          "zh": "3B901.c.2．用于生产石墨负极材料的石墨化设备",
+          "en": "3B901.c.2. Graphitisation furnaces for producing graphite anode material (box, Acheson, lengthwise and continuous furnaces)."
+        },
+        {
+          "zh": "3B901.c.3．用于生产石墨负极材料的包覆改性设备",
+          "en": "3B901.c.3. Coating and modification equipment for producing graphite anode material."
+        },
+        {
+          "zh": "3E901.b．用于生产石墨负极材料的工艺及技术",
+          "en": "3E901.b. Processes and technology for producing graphite anode material: granulation, continuous graphitisation, liquid-phase coating."
+        }
+      ],
+      "in_force_quote": "本公告自2025年11月8日起正式实施。",
+      "in_force_en": "This announcement formally takes effect from 8 November 2025."
+    },
+    "no70": {
+      "dated": "7 November 2025",
+      "quote": "经批准，自即日起至2026年11月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号暂停实施。",
+      "en": "As approved, from today until 10 November 2026, Announcements 2025 Nos. 55, 56, 57 and 58 of the Ministry of Commerce and the General Administration of Customs, and Ministry of Commerce Announcements 2025 Nos. 61 and 62, are suspended."
+    },
+    "no2658": {
+      "dated": "9 November 2026",
+      "quote": "经批准，自2026年11月11日起至2027年1月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号继续暂停实施。",
+      "en": "As approved, from 11 November 2026 to 10 January 2027, Announcements 2025 Nos. 55, 56, 57 and 58 of the Ministry of Commerce and the General Administration of Customs, and Ministry of Commerce Announcements 2025 Nos. 61 and 62, remain suspended."
+    },
+    "iea_permits_quote": "While export volumes keep flowing, some consumers are wary of risks related to vulnerabilities related to the short duration of permits, which need to be renewed every six months."
+  },
+  "united_states": {
+    "source": "mcs2026",
+    "imports_t": {
+      "2024": 73900,
+      "2025": 79000
+    },
+    "apparent_consumption_t": {
+      "2024": 65200,
+      "2025": 71000
+    },
+    "import_mix_2025": {
+      "flake and high-purity": 0.734,
+      "amorphous": 0.262,
+      "lump and chip": 0.004
+    },
+    "net_import_reliance": 1.0,
+    "import_sources_2021_2024": {
+      "China": 0.46,
+      "Canada": 0.13,
+      "Mozambique": 0.13,
+      "Mexico": 0.12,
+      "Other": 0.16
+    },
+    "import_sources_note": "China includes Hong Kong",
+    "anode_imports_quote": "Imports of graphite battery anode material, natural and synthetic, during the first 8 months of 2025 were 43,400 tons compared with 28,100 tons for the same period in 2024.",
+    "anode_sources_quote": "The leading sources in 2025 were China (55%), Indonesia (31%), and the Republic of Korea (14%).",
+    "duties_quote": "In 2025, the DOC released its preliminary results, which set antidumping duties at 93.50% and countervailing duties ranging from 11.58% to 721.03% depending on the company.",
+    "tariff_quote": "In May, the President announced an increase of the tariff rate on natural graphite sourced from China from 0% to 25% beginning in 2026.",
+    "tariff_source": "mcs2025",
+    "end_use_2022_quote": "The main uses of natural graphite during 2022 were batteries (28%), refractories (16%), powdered metals (7%), and lubricants (5%)",
+    "synthetic_use_2022_quote": "The leading application for synthetic graphite was as electrodes (33%) used in steel production",
+    "synthetic_production_2022_t": 319000,
+    "synthetic_imports_2022_t": 151000,
+    "electrode_imports_2022_t": 101000,
+    "electrode_sources_2022": {
+      "India": 0.34,
+      "Mexico": 0.2,
+      "China": 0.11,
+      "Russia": 0.1
+    },
+    "high_purity_quote": "China was the main source of high-purity graphite varieties, such as battery anode material."
+  },
+  "european_union": {
+    "source": "ec2023",
+    "period": "2016-2020",
+    "stage": "extraction",
+    "global_supply": {
+      "China": 0.67,
+      "Brazil": 0.08,
+      "Mozambique": 0.05,
+      "India": 0.05,
+      "North Korea": 0.05
+    },
+    "eu_sourcing": {
+      "China": 0.4,
+      "Brazil": 0.13,
+      "Mozambique": 0.12,
+      "Norway": 0.08,
+      "Ukraine": 0.07
+    },
+    "import_reliance": 0.99,
+    "eol_rir": 0.03,
+    "uses": "Batteries; refractories for steelmaking"
+  },
+  "hs_codes": {
+    "2504": "Natural graphite.",
+    "250410": "In powder or in flakes",
+    "250490": "Other",
+    "3801": "Artificial graphite; colloidal or semi-colloidal graphite; preparations based on graphite or other carbon in the form of pastes, blocks, plates or other semi-manufactures.",
+    "380110": "Artificial graphite",
+    "380190": "Other",
+    "854511": "Electrodes: of a kind used for furnaces (heading 85.45: carbon electrodes, carbon brushes, lamp carbons, battery carbons and other articles of graphite or other carbon, with or without metal, of a kind used for electrical purposes)"
+  },
+  "trade_boundaries": {
+    "250410": "Natural graphite in powder or flakes. The heading covers natural graphite in powder form whatever its processing, so it does not separate flake concentrate from spherical purified graphite.",
+    "250490": "Natural graphite, other (amorphous, lump and some flake). The recorded tonnage jumps from year to year ({t21} t in 2021 against {t22} t in 2022, in the HS 2017 tables), so shares in this line are unreliable.",
+    "380110": "Artificial (synthetic) graphite of every grade: anode powder, material for electrodes, refractories and other uses. Anode material is not separated."
+  }
+}
