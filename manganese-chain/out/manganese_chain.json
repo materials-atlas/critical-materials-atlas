@@ -1,300 +1,1449 @@
 {
-  "title": "Manganese chain",
+  "title": "Manganese",
+  "h1": "China produces little manganese ore but makes most of the alloy and nearly all the battery-grade sulphate",
+  "deck": "South Africa mined 40% of the manganese in 2024. It shipped 56% of the ore that crossed a border, and China bought 67% of it. China made 69% of manganese alloys in 2023 but exported almost none, and it supplied 68% of traded manganese metal and, on IEA figures, 95% of battery-grade sulphate.",
+  "published": true,
+  "version": "2026-11-29",
   "chokepoint": {
     "product": "Battery manganese",
     "stage": "Sulphate / EMM",
     "mechanism": "capability",
-    "physics": "High-purity manganese sulphate + electrolytic metal — ~95% China",
+    "physics": "High-purity manganese sulphate for battery cathodes: about 90 kt in 2024, with two refineries outside China, in Belgium and Japan (IEA). Electrolytic manganese metal is used mainly in steel and aluminium alloys and is also a feed for the sulphate",
     "holder": "China",
-    "share": "~95%",
+    "share": "95% of high-purity manganese sulphate output (2024, IEA); 68% of manganese metal exports by weight (2024, BACI)",
     "control": "—",
     "conf": "estimate"
   },
-  "published": true,
-  "related": [
-    {
-      "href": "../battery-chain/battery-chain",
-      "label": "Battery chain"
-    },
-    {
-      "href": "../steel-chain/steel-chain",
-      "label": "Primary / green-steel chain"
-    },
-    {
-      "href": "../nickel-chain/nickel-chain",
-      "label": "Nickel chain"
-    }
-  ],
-  "accent": "#7a4a4a",
-  "eyebrow": "Product-chain pilot · the metal steel can't do without",
-  "h1": "The manganese mine is spread across Africa — the battery-grade refining is China",
-  "deck": "Almost every tonne of steel contains manganese — there is no substitute for what it does in steelmaking, and it is quietly essential to civilisation's most-used metal. Its ore is mined across South Africa, Gabon and Australia, a genuinely diversified map. But the high-purity manganese that batteries need is refined overwhelmingly in China.",
-  "byline": "ore (South Africa, Gabon, Australia) ≠ ferro-manganese / EMM / sulphate (China) ≠ steel alloy or battery cathode",
-  "correction": "Manganese is two stories. As a steel additive — ~90% of demand, and irreplaceable for removing sulphur and adding hardness — its ore is reassuringly diversified: South Africa, Gabon and Australia lead the mine. But the refined forms that matter for batteries — electrolytic manganese metal (EMM) and high-purity manganese sulphate — are made overwhelmingly in China. So the same metal is low-risk for steel and a concentrated chokepoint for the battery chain.",
-  "stats": [
-    {
-      "v": "~90%",
-      "l": "of manganese goes into steel — with no substitute in steelmaking",
-      "conf": "measured"
-    },
-    {
-      "v": "ZA · GA · AU",
-      "l": "the mine is diversified: South Africa, Gabon, Australia lead",
-      "conf": "measured"
-    },
-    {
-      "v": "~95% China",
-      "l": "electrolytic manganese metal and battery-grade sulphate refining",
-      "conf": "estimate"
-    },
-    {
-      "v": "batteries",
-      "l": "high-purity manganese sulphate for NMC and rising LMFP cathodes",
-      "conf": "estimate"
-    }
-  ],
-  "history": {
-    "title": "The mine stayed diversified, 2000 → 2024",
-    "conf": "measured",
-    "note": "BGS/USGS mine production, from the atlas's own data. South Africa rose to lead (~37%), with Gabon and Australia strong and China's mine share falling — no single-country ore chokepoint. That is precisely why the battery risk is downstream: the refining of battery-grade manganese, not the mining of the ore, is where the concentration sits (in China), and no mine-share chart shows it.",
-    "series": [
-      {
-        "label": "South Africa",
-        "points": [
-          {
-            "y": 2000,
-            "v": 18
-          },
-          {
-            "y": 2005,
-            "v": 15
-          },
-          {
-            "y": 2010,
-            "v": 16
-          },
-          {
-            "y": 2015,
-            "v": 31
-          },
-          {
-            "y": 2020,
-            "v": 28
-          },
-          {
-            "y": 2021,
-            "v": 34
-          },
-          {
-            "y": 2022,
-            "v": 35
-          },
-          {
-            "y": 2023,
-            "v": 35
-          },
-          {
-            "y": 2024,
-            "v": 37
-          }
-        ]
-      },
-      {
-        "label": "Gabon",
-        "points": [
-          {
-            "y": 2000,
-            "v": 9
-          },
-          {
-            "y": 2005,
-            "v": 9
-          },
-          {
-            "y": 2010,
-            "v": 7
-          },
-          {
-            "y": 2015,
-            "v": 8
-          },
-          {
-            "y": 2020,
-            "v": 14
-          },
-          {
-            "y": 2021,
-            "v": 16
-          },
-          {
-            "y": 2022,
-            "v": 18
-          },
-          {
-            "y": 2023,
-            "v": 19
-          },
-          {
-            "y": 2024,
-            "v": 13
-          }
-        ]
-      },
-      {
-        "label": "China",
-        "points": [
-          {
-            "y": 2000,
-            "v": 18
-          },
-          {
-            "y": 2005,
-            "v": 24
-          },
-          {
-            "y": 2010,
-            "v": 29
-          },
-          {
-            "y": 2015,
-            "v": 25
-          },
-          {
-            "y": 2020,
-            "v": 22
-          },
-          {
-            "y": 2021,
-            "v": 14
-          },
-          {
-            "y": 2022,
-            "v": 12
-          },
-          {
-            "y": 2023,
-            "v": 9
-          },
-          {
-            "y": 2024,
-            "v": 9
-          }
-        ]
-      }
-    ]
-  },
-  "hops": [
-    {
-      "n": "1 · Mine",
-      "t": "manganese ore — South Africa, Gabon, Australia, Ghana (diversified)"
-    },
-    {
-      "n": "2 · Alloy or refine",
-      "t": "ferro-manganese/silico-manganese for steel; EMM and sulphate for batteries"
-    },
-    {
-      "n": "3 · Grade split",
-      "t": "steel-grade alloy (bulk) vs high-purity manganese sulphate (battery)"
-    },
-    {
-      "n": "4 · End use",
-      "t": "~90% steel; a growing slice into NMC and LMFP battery cathodes"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · For steel, the mine is genuinely diversified",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "No single-country ore chokepoint",
-          "conf": "measured",
-          "text": "South Africa holds the largest reserves and leads mining, with Gabon, Australia, Ghana and others supplying the rest. Manganese is essential and irreplaceable in steel — it removes sulphur and oxygen and adds strength — but because the ore is spread and abundant, the steel industry's manganese supply is one of the lower-risk links in this atlas.",
-          "note": "USGS MCS 2026.",
-          "flag": "diversified at the mine"
-        },
-        {
-          "kind": "text",
-          "h3": "Irreplaceable, but not scarce",
-          "text": "There is no substitute for manganese in mainstream steelmaking, so 'essential' it certainly is — but essential is not the same as scarce or concentrated. For its dominant use, manganese is a reminder that criticality has two axes: importance and supply risk. Here importance is high and mine-supply risk is low.",
-          "flag": "essential ≠ concentrated"
-        }
-      ]
-    },
-    {
-      "h2": "2 · For batteries, the refining is China",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "The battery-grade chokepoint",
-          "big": "~95% China",
-          "conf": "estimate",
-          "text": "Batteries do not use ore or steel-grade ferroalloy; they need high-purity manganese sulphate, and electrolytic manganese metal (EMM) is the usual route to it. Both are made overwhelmingly in China. So as manganese-rich cathodes (NMC, and cheaper high-manganese LMFP) grow, the battery world inherits a concentrated refining dependency that the diversified ore map completely hides.",
-          "note": "IEA; USGS: EMM and high-purity sulphate are China-dominated."
-        },
-        {
-          "kind": "text",
-          "h3": "The same mine-versus-refine split, once more",
-          "text": "Manganese joins lithium, cobalt, nickel and graphite in the atlas's recurring pattern: a reasonable mine map, a concentrated refining step. Securing battery manganese is not about the South African or Gabonese mine; it is about building high-purity sulphate capacity outside China — a processing problem, not a mining one.",
-          "flag": "the refinery, not the mine"
-        }
-      ]
-    },
-    {
-      "h2": "3 · A rising battery role",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Cheap, abundant, and increasingly wanted",
-          "text": "Manganese is attractive to battery makers precisely because it is cheap and abundant relative to cobalt and nickel — high-manganese and LMFP chemistries lean on it to cut cost. That makes the battery-grade refining chokepoint more important over time, even as the ore stays comfortable: a growing dependency hiding behind a reassuring mine map.",
-          "flag": "demand rising where the chokepoint is"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries manganese ores (260200) and ferro-manganese (720211), but not electrolytic manganese metal or battery-grade manganese sulphate cleanly, which is where China's concentration sits. Read the shares below as the ore and the steel-grade alloy — the diversified part — not the battery-grade refining, which trade data does not isolate.",
-  "method": [
-    {
-      "stage": "Mine",
-      "lens": "USGS/BGS mine share + history",
-      "why": "diversified (South Africa, Gabon, Australia) — low risk"
-    },
-    {
-      "stage": "Refine",
-      "lens": "EMM + high-purity sulphate",
-      "why": "~95% China — the battery-grade chokepoint"
-    },
-    {
-      "stage": "Use",
-      "lens": "steel vs battery grade",
-      "why": "~90% steel (irreplaceable); rising battery slice"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 260200 ore + 720211 ferro-manganese",
-      "why": "ore/alloy only; battery grade not separable — flagged"
-    }
-  ],
   "sources": {
-    "usgs_manganese": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Manganese",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf"
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Manganese",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+      "vintage": "February 2026"
     },
-    "iea_minerals_2025": {
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Manganese",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-manganese.pdf",
+      "vintage": "January 2025"
+    },
+    "myb2023": {
+      "title": "USGS Minerals Yearbook 2023, Manganese (advance release), text and tables 6 and 7",
+      "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-manganese.xlsx",
+      "vintage": "2023 edition, tables with data to 14 August 2024"
+    },
+    "myb2022": {
+      "title": "USGS Minerals Yearbook 2022, Manganese (advance release)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-manganese.pdf",
+      "vintage": "2022 edition"
+    },
+    "myb2018": {
+      "title": "USGS Minerals Yearbook 2018, Manganese, table 7",
+      "url": "https://pubs.usgs.gov/myb/vol1/2018/myb1-2018-manganese.xlsx",
+      "vintage": "2018 edition"
+    },
+    "myb2013": {
+      "title": "USGS Minerals Yearbook 2013, Manganese, table 9",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/manganese/myb1-2013-manga.xls",
+      "vintage": "2013 edition"
+    },
+    "myb2008": {
+      "title": "USGS Minerals Yearbook 2008, Manganese, table 8",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/manganese/myb1-2008-manga.xls",
+      "vintage": "2008 edition"
+    },
+    "myb2003": {
+      "title": "USGS Minerals Yearbook 2003, Manganese, table 7",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/manganese/mangamyb03.xls",
+      "vintage": "2003 edition"
+    },
+    "pp1802l": {
+      "title": "USGS Professional Paper 1802-L, Manganese (Cannon, Kimball and Corathers)",
+      "url": "https://doi.org/10.3133/pp1802L",
+      "vintage": "2017"
+    },
+    "iea": {
       "title": "IEA, Global Critical Minerals Outlook 2025",
-      "year": 2025,
-      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025",
+      "vintage": "2025, revised version June 2025 (PDF pages 34, 97, 182, 183, 213)"
     },
-    "bgs_wms": {
-      "title": "BGS, World Mineral Statistics — manganese mine production",
-      "year": 2024,
-      "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/"
+    "imni_steel": {
+      "title": "International Manganese Institute (industry association), Manganese and steel",
+      "url": "https://www.manganese.org/en/manganese-steel",
+      "vintage": "web page, read 29 November 2026"
+    },
+    "imni_batteries": {
+      "title": "International Manganese Institute (industry association), Manganese and batteries",
+      "url": "https://www.manganese.org/en/manganese-and-batteries",
+      "vintage": "web page, read 29 November 2026"
+    },
+    "imni_emm": {
+      "title": "International Manganese Institute (industry association), Electrolytic manganese metal",
+      "url": "https://www.manganese.org/en/electrolytic-manganese-metal-emm",
+      "vintage": "web page, read 29 November 2026"
+    },
+    "imni_committee": {
+      "title": "International Manganese Institute (industry association), Electrolytic Manganese Committee",
+      "url": "https://www.manganese.org/en/about-us/electrolytic-manganese-committee",
+      "vintage": "web page, read 29 November 2026"
+    },
+    "imni_mining": {
+      "title": "International Manganese Institute (industry association), Manganese mining and transport",
+      "url": "https://www.manganese.org/en/manganese-mining-and-transport",
+      "vintage": "web page, read 29 November 2026"
+    },
+    "wco_ch26": {
+      "title": "WCO, HS 2017, Chapter 26",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch28": {
+      "title": "WCO, HS 2017, Chapter 28",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch72": {
+      "title": "WCO, HS 2017, Chapter 72",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1572_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch81": {
+      "title": "WCO, HS 2017, Chapter 81",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1581_2017e.pdf",
+      "vintage": "HS 2017"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026 release, trade to 2024"
     }
+  },
+  "inputs": {
+    "ore_output": {
+      "unit": "thousand tonnes of manganese content",
+      "2024": {
+        "source": "mcs2026",
+        "world": 18700,
+        "rows": {
+          "South Africa": 7490,
+          "Gabon": 4640,
+          "Australia": 1600,
+          "Ghana": 1280,
+          "India": 731,
+          "Brazil": 705,
+          "China": 690,
+          "Côte d'Ivoire": 340,
+          "Other countries": 1240
+        }
+      },
+      "2025e": {
+        "source": "mcs2026",
+        "world": 20000,
+        "rows": {
+          "South Africa": 7600,
+          "Gabon": 5000,
+          "Ghana": 2000,
+          "Australia": 1600,
+          "Brazil": 800,
+          "India": 790,
+          "China": 700,
+          "Côte d'Ivoire": 350,
+          "Other countries": 1300
+        }
+      },
+      "2024_first_estimate": {
+        "source": "mcs2025",
+        "world": 20000,
+        "rows": {
+          "South Africa": 7400,
+          "Gabon": 4600,
+          "Australia": 2800,
+          "Ghana": 820,
+          "India": 800,
+          "China": 770,
+          "Brazil": 590,
+          "Malaysia": 410,
+          "Côte d'Ivoire": 360,
+          "Other countries": 1300
+        }
+      },
+      "revision_note": "Significant revisions were made to the 2024 production for Australia and Ghana based on company and Government reports.",
+      "australia_event": "A manganese mine in northern Australia that suspended its operation in 2024 owing to a tropical cyclone resumed operation in May 2025.",
+      "leading_2025_order": "The leading countries for manganese ore production were, in descending order on a manganese-content basis, South Africa, Gabon, Ghana, and Australia.",
+      "content_range": "Manganese content typically ranges from 35% to 54% for manganese ore and from 74% to 95% for ferromanganese."
+    },
+    "reserves_2025": {
+      "source": "mcs2026",
+      "unit": "thousand tonnes",
+      "world": 1800000,
+      "rows": {
+        "Australia": 580000,
+        "South Africa": 550000,
+        "Brazil": 300000,
+        "China": 260000,
+        "Gabon": 61000,
+        "India": 34000,
+        "Ghana": 13000
+      },
+      "australia_jorc": 110000,
+      "resources_note": "South Africa accounts for an estimated 70% of the world's manganese resources."
+    },
+    "history": {
+      "unit": "thousand tonnes of manganese content, each year from the latest of the yearbooks read that covers it",
+      "years": {
+        "2000": {
+          "source": "myb2003",
+          "table": "Table 7",
+          "world": 6960,
+          "rows": {
+            "South Africa": 1578.284,
+            "Gabon": 804.482,
+            "Australia": 787,
+            "China": 700
+          },
+          "china_grade": "20% to 30%"
+        },
+        "2004": {
+          "source": "myb2008",
+          "table": "Table 8",
+          "world": 9910,
+          "rows": {
+            "South Africa": 1905,
+            "Gabon": 1090,
+            "Australia": 1570,
+            "China": 1100
+          },
+          "china_grade": "20% to 30%"
+        },
+        "2008": {
+          "source": "myb2008",
+          "table": "Table 8",
+          "world": 13300,
+          "rows": {
+            "South Africa": 2900,
+            "Gabon": 1600,
+            "Australia": 2320,
+            "China": 2200
+          },
+          "china_grade": "20% to 30%"
+        },
+        "2013": {
+          "source": "myb2013",
+          "table": "Table 9",
+          "world": 16900,
+          "rows": {
+            "South Africa": 4300,
+            "Gabon": 1966.6,
+            "Australia": 2975,
+            "China": 3000
+          },
+          "china_grade": "20% to 30%"
+        },
+        "2018": {
+          "source": "myb2018",
+          "table": "Table 7",
+          "world": 18900,
+          "rows": {
+            "South Africa": 5800,
+            "Gabon": 2331,
+            "Australia": 3475,
+            "China": 1196
+          },
+          "china_grade": "15% to 20%"
+        },
+        "2023": {
+          "source": "myb2023",
+          "table": "Table 6",
+          "world": 19500,
+          "rows": {
+            "South Africa": 7300,
+            "Gabon": 4490,
+            "Australia": 2856,
+            "China": 767
+          },
+          "china_grade": "13% to 20%"
+        }
+      },
+      "gross_2013": {
+        "source": "myb2013",
+        "unit": "thousand tonnes, gross weight",
+        "world": 51300,
+        "rows": {
+          "China": 15000,
+          "South Africa": 10987.85,
+          "Australia": 7448,
+          "Gabon": 4297
+        }
+      },
+      "basis_check": {
+        "source": "myb2023 for 2020 and 2021; myb2003 for 2000",
+        "table": "Table 6",
+        "unit": "thousand tonnes",
+        "gross": {
+          "2000": {
+            "world": 19600,
+            "South Africa": 3635.427,
+            "Gabon": 1743,
+            "China": 3500
+          },
+          "2020": {
+            "world": 59100,
+            "South Africa": 16199,
+            "Gabon": 7916,
+            "China": 12856
+          },
+          "2021": {
+            "world": 59200,
+            "South Africa": 19063,
+            "Gabon": 9643,
+            "China": 8000
+          }
+        },
+        "content": {
+          "2000": {
+            "world": 6960,
+            "South Africa": 1578.284,
+            "Gabon": 804.482,
+            "China": 700
+          },
+          "2020": {
+            "world": 19500,
+            "South Africa": 6200,
+            "Gabon": 3572,
+            "China": 1670
+          },
+          "2021": {
+            "world": 20100,
+            "South Africa": 7300,
+            "Gabon": 4354,
+            "China": 880
+          }
+        },
+        "old_page_percent": {
+          "2000": {
+            "South Africa": 18,
+            "Gabon": 9,
+            "China": 18
+          },
+          "2020": {
+            "South Africa": 28,
+            "Gabon": 14,
+            "China": 22
+          },
+          "2021": {
+            "South Africa": 34,
+            "Gabon": 16,
+            "China": 14
+          }
+        }
+      }
+    },
+    "ore_2023_by_basis": {
+      "source": "myb2023",
+      "table": "Table 6",
+      "gross_world": 56100,
+      "content_world": 19500,
+      "gross": {
+        "South Africa": 19078,
+        "Gabon": 9968,
+        "Australia": 6926,
+        "China": 6710,
+        "Ghana": 3002,
+        "India": 2974
+      },
+      "content": {
+        "South Africa": 7300,
+        "Gabon": 4490,
+        "Australia": 2856,
+        "China": 767,
+        "Ghana": 818,
+        "India": 744
+      },
+      "yearbook_sentence": "On a manganese-content basis, the leading producing countries of manganese ore were South Africa (37%), Gabon (23%), and Australia (15%), together accounting for 75% of world production."
+    },
+    "ferroalloys_2023": {
+      "source": "myb2023",
+      "table": "Table 7",
+      "unit": "tonnes, gross weight, ferromanganese and silicomanganese, United States withheld",
+      "world": 19600000,
+      "rows": {
+        "China": 13461980,
+        "India": 1591890,
+        "Russia": 699000,
+        "Malaysia": 651000,
+        "Norway": 605000
+      },
+      "india": {
+        "ferromanganese": 1269000,
+        "silicomanganese": 322890
+      },
+      "china": {
+        "ferromanganese": 2161980,
+        "silicomanganese": 11300000
+      },
+      "yearbook_sentence": "China was the leading producer of manganese ferroalloys, accounting for 69% of world production (table 7)."
+    },
+    "uses": {
+      "myb2023_steel": "Globally, steel production accounted for more than 90% of manganese consumption.",
+      "myb2023_batteries": "Manganese consumption for battery materials has grown in recent years and accounted for almost 5% of global manganese consumption.",
+      "myb2023_batteries_source": "Project Blue Group Ltd., 2024",
+      "myb2022_split": "Globally, steel production accounted for more than 90% of manganese consumption, batteries accounted for about 2.5%, and nonferrous alloys accounted for 2%",
+      "imni_steel": "steelmaking makes up ~97% of manganese consumption",
+      "imni_batteries": "Batteries are the largest non-alloy market for manganese, accounting for 2% to 3% of world manganese consumption.",
+      "iea_energy_share": "This results in the share of demand from energy technologies increasing from 1% today to over 15% in 2050 in the STEPS and almost 25% in the APS.",
+      "mcs_follows_steel": "Consumption of manganese closely follows the steel industry.",
+      "pp_kg_per_tonne": "Although the amount of manganese consumed to make a ton of steel is small, ranging from 6 to 9 kilograms, it is an irreplaceable component in the production of this fundamental material.",
+      "pp_no_substitute": "Manganese has no known substitutes in the overall conversion of iron ore to steel, so steel cannot be produced without manganese.",
+      "mcs_substitute": "Manganese has no satisfactory substitute in its major applications.",
+      "mcs_recycling": "Manganese was recycled incidentally as a constituent of ferrous and nonferrous scrap; however, scrap recovery specifically for manganese was negligible."
+    },
+    "metal": {
+      "imni_emm_use": "Electrolytic Manganese Metal (EMM) is a significant alloy component in the production of stainless steel, high-strength low-alloy steel, aluminum-manganese alloy, and copper-manganese alloy.",
+      "imni_emm_sulphate": "It is also used as a primary ingredient for producing Manganese tetraoxide (Mn3O4) and sulfate (MnSO4).",
+      "imni_mostly_chinese": "Today, the production of EMM and EMD is mostly Chinese.",
+      "myb2023_china_emm": "China was also the world's leading producer of electrolytic manganese metal (EMM) and high-purity manganese sulfate monohydrate (HP MSM), which were used in the battery industry",
+      "myb2023_metal_price": "prices for manganese metal predominantly followed changes in demand by the aluminum industry"
+    },
+    "battery_grade": {
+      "iea_supply_2024_kt": 90,
+      "iea_china_share_2024": 0.95,
+      "iea_supply_quote": "Supply of high-purity manganese sulphate reached 90 kt in 2024 with 95% supplied by China",
+      "iea_two_refineries": "There are only two other refineries in Belgium and Japan producing high-purity manganese sulphate, together producing the remaining 5%.",
+      "iea_china_share_2030": 0.7,
+      "iea_2030_quote": "By 2030, China is set to supply 70% of battery-grade manganese sulphate",
+      "iea_2035_cover": "By 2035, anticipated supply would cover only 55% of demand in the STEPS",
+      "iea_ores": "While high-purity manganese sulphate can be produced from both carbonate and oxide ores, purity significantly affects refining costs.",
+      "iea_high_grade": "Higher-grade ores made up around a quarter of production in 2024.",
+      "iea_prices": "Battery-grade manganese sulphate prices outside of China are much higher due to higher capital and operating costs, limited economies of scale and more stringent sustainability requirements.",
+      "iea_us": "The United States is 100% dependent on imports to meet its demand for refined nickel products and battery-grade manganese sulphate.",
+      "iea_mining_text": "South Africa is the leading supplier, accounting for almost 40% of global supply in 2024, followed by Gabon with almost a quarter and Australia with 15%.",
+      "iea_chart_sources": "IEA analysis based on USGS (2025), Minerals Commodity Summaries 2025, and Benchmark Mineral Intelligence.",
+      "myb2022_car_batteries": "China produced more than 90% of the high-purity manganese used globally in car batteries.",
+      "myb2022_car_batteries_source": "press reports cited in the same passage (The Wall Street Journal, 2021; Global Newswire, 2022)",
+      "iea_lmfp": "For LMFP, some producers in China are also using manganese tetraoxide, manganese dioxide and other high-purity manganese sources instead of sulphate, which could mitigate some impacts on LMFP production, but manganese sulphate is required for nickel-based chemistries.",
+      "iea_pcam": "This battery-grade manganese sulphate is used to produce pCAM and then the various cathode materials.",
+      "iea_high_grade_where": "Higher-grade ores, predominantly found in Gabon, South Africa, Brazil and Australia, are most sought after as they contain less impurities thus requiring less additional processing."
+    },
+    "china_ore_use": {
+      "source": "imni_mining",
+      "quote": "China consumes 65% of the global output of manganese ore (including 16% produced domestically), so around half of global manganese ore production is imported by China from other countries"
+    },
+    "united_states": {
+      "source": "mcs2026",
+      "net_import_reliance_2025": 1.0,
+      "import_sources_2021_24": "Manganese ore: Gabon, 64%; South Africa, 24%; Mexico, 12%; and other, <1%.",
+      "import_sources_contained": "Manganese contained in principal manganese imports: Gabon, 23%; South Africa, 21%; Malaysia, 11%; Australia, 10%; and other, 35%."
+    },
+    "hs": {
+      "260200": "Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20 % or more, calculated on the dry weight.",
+      "720211": "Ferro-manganese, containing by weight more than 2 % of carbon",
+      "720219": "Ferro-manganese, other",
+      "720230": "Ferro-silico-manganese",
+      "811100": "Manganese and articles thereof, including waste and scrap.",
+      "283329": "Other sulphates (a basket; manganese sulphate has no subheading of its own)"
+    },
+    "trade_boundaries": {
+      "260200": "Manganese ore and concentrate, including ferruginous ore with 20% manganese or more on a dry basis. Recorded by gross weight; grades differ by origin, from under 30% to over 45%.",
+      "720211": "High-carbon ferromanganese only. Other ferromanganese (720219) and silicomanganese (720230), the larger alloy by tonnage, are separate codes and are in the weight tables above."
+    }
+  },
+  "results": {
+    "trade_year": 2024,
+    "base_year": 2019,
+    "ore_output": {
+      "2024": {
+        "world": 18700,
+        "ranked": [
+          "South Africa",
+          "Gabon",
+          "Australia",
+          "Ghana",
+          "India",
+          "Brazil",
+          "China",
+          "Côte d'Ivoire"
+        ],
+        "share": {
+          "South Africa": 0.40053475935828875,
+          "Gabon": 0.24812834224598931,
+          "Australia": 0.0855614973262032,
+          "Ghana": 0.06844919786096257,
+          "India": 0.03909090909090909,
+          "Brazil": 0.037700534759358285,
+          "China": 0.03689839572192513,
+          "Côte d'Ivoire": 0.01818181818181818,
+          "Other countries": 0.06631016042780749
+        }
+      },
+      "2025e": {
+        "world": 20000,
+        "ranked": [
+          "South Africa",
+          "Gabon",
+          "Ghana",
+          "Australia",
+          "Brazil",
+          "India",
+          "China",
+          "Côte d'Ivoire"
+        ],
+        "share": {
+          "South Africa": 0.38,
+          "Gabon": 0.25,
+          "Ghana": 0.1,
+          "Australia": 0.08,
+          "Brazil": 0.04,
+          "India": 0.0395,
+          "China": 0.035,
+          "Côte d'Ivoire": 0.0175,
+          "Other countries": 0.065
+        }
+      },
+      "first_estimate_2024": {
+        "world": 20000,
+        "ranked": [
+          "South Africa",
+          "Gabon",
+          "Australia",
+          "Ghana",
+          "India",
+          "China",
+          "Brazil",
+          "Malaysia",
+          "Côte d'Ivoire"
+        ],
+        "share": {
+          "South Africa": 0.37,
+          "Gabon": 0.23,
+          "Australia": 0.14,
+          "Ghana": 0.041,
+          "India": 0.04,
+          "China": 0.0385,
+          "Brazil": 0.0295,
+          "Malaysia": 0.0205,
+          "Côte d'Ivoire": 0.018,
+          "Other countries": 0.065
+        }
+      },
+      "top_two_2024": 0.6486631016042781,
+      "top_three_2024": 0.7342245989304813
+    },
+    "reserves_share": {
+      "Australia": 0.32222222222222224,
+      "South Africa": 0.3055555555555556,
+      "Brazil": 0.16666666666666666,
+      "China": 0.14444444444444443,
+      "Gabon": 0.03388888888888889,
+      "India": 0.01888888888888889,
+      "Ghana": 0.007222222222222222
+    },
+    "history": {
+      "2000": {
+        "South Africa": 0.22676494252873564,
+        "Gabon": 0.11558649425287355,
+        "Australia": 0.11307471264367816,
+        "China": 0.10057471264367816
+      },
+      "2004": {
+        "South Africa": 0.1922300706357215,
+        "Gabon": 0.1099899091826438,
+        "Australia": 0.1584258324924319,
+        "China": 0.11099899091826437
+      },
+      "2008": {
+        "South Africa": 0.21804511278195488,
+        "Gabon": 0.12030075187969924,
+        "Australia": 0.17443609022556392,
+        "China": 0.16541353383458646
+      },
+      "2013": {
+        "South Africa": 0.25443786982248523,
+        "Gabon": 0.11636686390532544,
+        "Australia": 0.1760355029585799,
+        "China": 0.17751479289940827
+      },
+      "2018": {
+        "South Africa": 0.30687830687830686,
+        "Gabon": 0.12333333333333334,
+        "Australia": 0.18386243386243387,
+        "China": 0.06328042328042328
+      },
+      "2023": {
+        "South Africa": 0.37435897435897436,
+        "Gabon": 0.23025641025641025,
+        "Australia": 0.14646153846153845,
+        "China": 0.03933333333333333
+      },
+      "2024": {
+        "South Africa": 0.40053475935828875,
+        "Gabon": 0.24812834224598931,
+        "Australia": 0.0855614973262032,
+        "China": 0.03689839572192513
+      }
+    },
+    "gross_2013": {
+      "China": 0.29239766081871343,
+      "South Africa": 0.21418810916179337,
+      "Australia": 0.1451851851851852,
+      "Gabon": 0.08376218323586744
+    },
+    "old_series_basis_check": {
+      "2000": {
+        "gap_to_gross_points": 0.7980969387755117,
+        "gap_to_content_points": 15.177672413793108
+      },
+      "2020": {
+        "gap_to_gross_points": 1.4433164128595593,
+        "gap_to_content_points": 21.54871794871795
+      },
+      "2021": {
+        "gap_to_gross_points": 2.574324324324321,
+        "gap_to_content_points": 17.601990049751244
+      }
+    },
+    "ore_2023_by_basis": {
+      "gross": {
+        "South Africa": 0.34007130124777185,
+        "Gabon": 0.17768270944741532,
+        "Australia": 0.12345811051693405,
+        "China": 0.11960784313725491,
+        "Ghana": 0.053511586452762924,
+        "India": 0.05301247771836007
+      },
+      "content": {
+        "South Africa": 0.37435897435897436,
+        "Gabon": 0.23025641025641025,
+        "Australia": 0.14646153846153845,
+        "China": 0.03933333333333333,
+        "Ghana": 0.04194871794871795,
+        "India": 0.038153846153846156
+      }
+    },
+    "south_africa_grade_2023": 0.38263968969493656,
+    "ferroalloys_2023": {
+      "China": 0.6868357142857143,
+      "India": 0.0812188775510204,
+      "Russia": 0.035663265306122446,
+      "Malaysia": 0.03321428571428572,
+      "Norway": 0.03086734693877551
+    },
+    "trade_by_weight": {
+      "ore": {
+        "label": "Manganese ores and concentrates",
+        "codes": [
+          "260200"
+        ],
+        "world_tonnes": 43347600,
+        "leader": "South Africa",
+        "leader_share": 0.5619,
+        "leader_base_year": "South Africa",
+        "leader_share_base_year": 0.4065,
+        "top_exporters": [
+          [
+            "South Africa",
+            0.5619
+          ],
+          [
+            "Gabon",
+            0.1824
+          ],
+          [
+            "Ghana",
+            0.11
+          ],
+          [
+            "Australia",
+            0.0585
+          ],
+          [
+            "Côte d'Ivoire",
+            0.019
+          ],
+          [
+            "Brazil",
+            0.0164
+          ]
+        ],
+        "top_importers": [
+          [
+            "China",
+            0.6724
+          ],
+          [
+            "India",
+            0.1454
+          ],
+          [
+            "Norway",
+            0.0271
+          ],
+          [
+            "Japan",
+            0.0207
+          ],
+          [
+            "Singapore",
+            0.0203
+          ],
+          [
+            "Malaysia",
+            0.019
+          ]
+        ],
+        "china_export_share": 0.003966286484142144,
+        "china_import_share": 0.6723987025809964,
+        "markets": {
+          "United States": {
+            "tonnes": 356293,
+            "share_of_world_trade": 0.008219440061272135,
+            "from_world_leader": 0.1867,
+            "from_china": 0.0,
+            "largest_supplier": "Gabon",
+            "largest_supplier_share": 0.5644,
+            "suppliers": [
+              [
+                "Gabon",
+                0.5644
+              ],
+              [
+                "South Africa",
+                0.1867
+              ],
+              [
+                "Ukraine",
+                0.1252
+              ],
+              [
+                "Mexico",
+                0.1185
+              ],
+              [
+                "United Kingdom",
+                0.0039
+              ]
+            ]
+          },
+          "European Union": {
+            "tonnes": 1119952,
+            "share_of_world_trade": 0.025836539969917596,
+            "from_world_leader": 0.6693,
+            "from_china": 0.0,
+            "largest_supplier": "South Africa",
+            "largest_supplier_share": 0.6693,
+            "suppliers": [
+              [
+                "South Africa",
+                0.6693
+              ],
+              [
+                "Gabon",
+                0.2847
+              ],
+              [
+                "Brazil",
+                0.0184
+              ],
+              [
+                "Mexico",
+                0.0103
+              ],
+              [
+                "Ghana",
+                0.0092
+              ]
+            ]
+          },
+          "Japan": {
+            "tonnes": 898641,
+            "share_of_world_trade": 0.020731043933228138,
+            "from_world_leader": 0.6678,
+            "from_china": 0.0015,
+            "largest_supplier": "South Africa",
+            "largest_supplier_share": 0.6678,
+            "suppliers": [
+              [
+                "South Africa",
+                0.6678
+              ],
+              [
+                "Gabon",
+                0.2565
+              ],
+              [
+                "Australia",
+                0.0712
+              ],
+              [
+                "Canada",
+                0.0023
+              ],
+              [
+                "China",
+                0.0015
+              ]
+            ]
+          },
+          "South Korea": {
+            "tonnes": 359043,
+            "share_of_world_trade": 0.008282880713119065,
+            "from_world_leader": 0.6437,
+            "from_china": 0.0005,
+            "largest_supplier": "South Africa",
+            "largest_supplier_share": 0.6437,
+            "suppliers": [
+              [
+                "South Africa",
+                0.6437
+              ],
+              [
+                "Gabon",
+                0.1995
+              ],
+              [
+                "Australia",
+                0.1501
+              ],
+              [
+                "United States",
+                0.0043
+              ],
+              [
+                "Zambia",
+                0.0014
+              ]
+            ]
+          },
+          "India": {
+            "tonnes": 6302168,
+            "share_of_world_trade": 0.14538678035231478,
+            "from_world_leader": 0.6095,
+            "from_china": 0.0,
+            "largest_supplier": "South Africa",
+            "largest_supplier_share": 0.6095,
+            "suppliers": [
+              [
+                "South Africa",
+                0.6095
+              ],
+              [
+                "Gabon",
+                0.3297
+              ],
+              [
+                "Côte d'Ivoire",
+                0.0319
+              ],
+              [
+                "Australia",
+                0.0181
+              ],
+              [
+                "Namibia",
+                0.0044
+              ]
+            ]
+          },
+          "China": {
+            "tonnes": 29146870,
+            "share_of_world_trade": 0.6723987025809964,
+            "from_world_leader": 0.5425,
+            "from_china": 0.0,
+            "largest_supplier": "South Africa",
+            "largest_supplier_share": 0.5425,
+            "suppliers": [
+              [
+                "South Africa",
+                0.5425
+              ],
+              [
+                "Ghana",
+                0.1594
+              ],
+              [
+                "Gabon",
+                0.1428
+              ],
+              [
+                "Australia",
+                0.0736
+              ],
+              [
+                "Myanmar",
+                0.0193
+              ]
+            ]
+          }
+        },
+        "markets_led_by_leader": 5,
+        "lowest_market_share": 0.1867,
+        "highest_market_share": 0.6693
+      },
+      "alloys": {
+        "label": "Ferromanganese and silicomanganese",
+        "codes": [
+          "720211",
+          "720219",
+          "720230"
+        ],
+        "world_tonnes": 5219529,
+        "leader": "India",
+        "leader_share": 0.3504,
+        "leader_base_year": "India",
+        "leader_share_base_year": 0.1502,
+        "top_exporters": [
+          [
+            "India",
+            0.3504
+          ],
+          [
+            "Norway",
+            0.1306
+          ],
+          [
+            "Malaysia",
+            0.1248
+          ],
+          [
+            "Georgia",
+            0.0542
+          ],
+          [
+            "South Africa",
+            0.0408
+          ],
+          [
+            "Ukraine",
+            0.0282
+          ]
+        ],
+        "top_importers": [
+          [
+            "United States",
+            0.1293
+          ],
+          [
+            "Turkey",
+            0.0656
+          ],
+          [
+            "Germany",
+            0.0636
+          ],
+          [
+            "Japan",
+            0.0564
+          ],
+          [
+            "Italy",
+            0.0563
+          ],
+          [
+            "United Arab Emirates",
+            0.0528
+          ]
+        ],
+        "china_export_share": 0.01165603256539048,
+        "china_import_share": 0.007229196350858478,
+        "markets": {
+          "United States": {
+            "tonnes": 674645,
+            "share_of_world_trade": 0.12925399973829058,
+            "from_world_leader": 0.091,
+            "from_china": 0.0,
+            "largest_supplier": "Malaysia",
+            "largest_supplier_share": 0.2484,
+            "suppliers": [
+              [
+                "Malaysia",
+                0.2484
+              ],
+              [
+                "Australia",
+                0.1748
+              ],
+              [
+                "South Africa",
+                0.1554
+              ],
+              [
+                "Norway",
+                0.1407
+              ],
+              [
+                "Georgia",
+                0.1086
+              ]
+            ]
+          },
+          "European Union": {
+            "tonnes": 1141856,
+            "share_of_world_trade": 0.21876609939325942,
+            "from_world_leader": 0.2675,
+            "from_china": 0.0013,
+            "largest_supplier": "Norway",
+            "largest_supplier_share": 0.3644,
+            "suppliers": [
+              [
+                "Norway",
+                0.3644
+              ],
+              [
+                "India",
+                0.2675
+              ],
+              [
+                "Ukraine",
+                0.0963
+              ],
+              [
+                "South Africa",
+                0.0743
+              ],
+              [
+                "Malaysia",
+                0.056
+              ]
+            ]
+          },
+          "Japan": {
+            "tonnes": 294214,
+            "share_of_world_trade": 0.056367921320103785,
+            "from_world_leader": 0.4505,
+            "from_china": 0.0009,
+            "largest_supplier": "India",
+            "largest_supplier_share": 0.4505,
+            "suppliers": [
+              [
+                "India",
+                0.4505
+              ],
+              [
+                "Malaysia",
+                0.2685
+              ],
+              [
+                "Vietnam",
+                0.1787
+              ],
+              [
+                "Kazakhstan",
+                0.0599
+              ],
+              [
+                "Australia",
+                0.0219
+              ]
+            ]
+          },
+          "South Korea": {
+            "tonnes": 252002,
+            "share_of_world_trade": 0.048280601563857585,
+            "from_world_leader": 0.3156,
+            "from_china": 0.0037,
+            "largest_supplier": "Malaysia",
+            "largest_supplier_share": 0.4743,
+            "suppliers": [
+              [
+                "Malaysia",
+                0.4743
+              ],
+              [
+                "India",
+                0.3156
+              ],
+              [
+                "Vietnam",
+                0.1484
+              ],
+              [
+                "Bhutan",
+                0.0411
+              ],
+              [
+                "Georgia",
+                0.0066
+              ]
+            ]
+          },
+          "India": {
+            "tonnes": 28621,
+            "share_of_world_trade": 0.005483444962179538,
+            "from_world_leader": null,
+            "from_china": 0.0,
+            "largest_supplier": "Bhutan",
+            "largest_supplier_share": 0.6226,
+            "suppliers": [
+              [
+                "Bhutan",
+                0.6226
+              ],
+              [
+                "Australia",
+                0.1504
+              ],
+              [
+                "Malaysia",
+                0.1269
+              ],
+              [
+                "Zambia",
+                0.0534
+              ],
+              [
+                "South Korea",
+                0.0284
+              ]
+            ]
+          },
+          "China": {
+            "tonnes": 37733,
+            "share_of_world_trade": 0.007229196350858478,
+            "from_world_leader": 0.1229,
+            "from_china": 0.0,
+            "largest_supplier": "Kazakhstan",
+            "largest_supplier_share": 0.3755,
+            "suppliers": [
+              [
+                "Kazakhstan",
+                0.3755
+              ],
+              [
+                "Zambia",
+                0.2078
+              ],
+              [
+                "Myanmar",
+                0.1295
+              ],
+              [
+                "India",
+                0.1229
+              ],
+              [
+                "Malaysia",
+                0.1004
+              ]
+            ]
+          }
+        },
+        "markets_led_by_leader": 1,
+        "lowest_market_share": 0.091,
+        "highest_market_share": 0.4505
+      },
+      "metal": {
+        "label": "Manganese metal and articles, including waste and scrap",
+        "codes": [
+          "811100"
+        ],
+        "world_tonnes": 712504,
+        "leader": "China",
+        "leader_share": 0.6838,
+        "leader_base_year": "China",
+        "leader_share_base_year": 0.7065,
+        "top_exporters": [
+          [
+            "China",
+            0.6838
+          ],
+          [
+            "Indonesia",
+            0.1169
+          ],
+          [
+            "Netherlands",
+            0.0487
+          ],
+          [
+            "South Korea",
+            0.0432
+          ],
+          [
+            "South Africa",
+            0.0382
+          ],
+          [
+            "Senegal",
+            0.019
+          ]
+        ],
+        "top_importers": [
+          [
+            "South Korea",
+            0.1447
+          ],
+          [
+            "Japan",
+            0.1102
+          ],
+          [
+            "India",
+            0.0873
+          ],
+          [
+            "United States",
+            0.0821
+          ],
+          [
+            "Netherlands",
+            0.0804
+          ],
+          [
+            "Russia",
+            0.0766
+          ]
+        ],
+        "china_export_share": 0.6837701963778449,
+        "china_import_share": 0.07097223313834028,
+        "markets": {
+          "United States": {
+            "tonnes": 58487,
+            "share_of_world_trade": 0.08208655670705006,
+            "from_world_leader": 0.7652,
+            "from_china": 0.7652,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7652,
+            "suppliers": [
+              [
+                "China",
+                0.7652
+              ],
+              [
+                "South Africa",
+                0.1623
+              ],
+              [
+                "Japan",
+                0.0346
+              ],
+              [
+                "Indonesia",
+                0.0234
+              ],
+              [
+                "Mexico",
+                0.0087
+              ]
+            ]
+          },
+          "European Union": {
+            "tonnes": 118834,
+            "share_of_world_trade": 0.16678362507438554,
+            "from_world_leader": 0.902,
+            "from_china": 0.902,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.902,
+            "suppliers": [
+              [
+                "China",
+                0.902
+              ],
+              [
+                "South Africa",
+                0.0495
+              ],
+              [
+                "Indonesia",
+                0.0372
+              ],
+              [
+                "India",
+                0.0023
+              ],
+              [
+                "Australia",
+                0.0021
+              ]
+            ]
+          },
+          "Japan": {
+            "tonnes": 78545,
+            "share_of_world_trade": 0.11023797761135376,
+            "from_world_leader": 0.6711,
+            "from_china": 0.6711,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.6711,
+            "suppliers": [
+              [
+                "China",
+                0.6711
+              ],
+              [
+                "Indonesia",
+                0.1905
+              ],
+              [
+                "South Africa",
+                0.1368
+              ],
+              [
+                "Senegal",
+                0.0006
+              ],
+              [
+                "United States",
+                0.0005
+              ]
+            ]
+          },
+          "South Korea": {
+            "tonnes": 103110,
+            "share_of_world_trade": 0.1447149770387254,
+            "from_world_leader": 0.8881,
+            "from_china": 0.8881,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.8881,
+            "suppliers": [
+              [
+                "China",
+                0.8881
+              ],
+              [
+                "Indonesia",
+                0.1078
+              ],
+              [
+                "Mexico",
+                0.0021
+              ],
+              [
+                "South Africa",
+                0.0014
+              ],
+              [
+                "India",
+                0.0004
+              ]
+            ]
+          },
+          "India": {
+            "tonnes": 62176,
+            "share_of_world_trade": 0.08726407149994947,
+            "from_world_leader": 0.8643,
+            "from_china": 0.8643,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.8643,
+            "suppliers": [
+              [
+                "China",
+                0.8643
+              ],
+              [
+                "Chile",
+                0.0439
+              ],
+              [
+                "Senegal",
+                0.0407
+              ],
+              [
+                "Indonesia",
+                0.0153
+              ],
+              [
+                "Finland",
+                0.0153
+              ]
+            ]
+          },
+          "China": {
+            "tonnes": 50568,
+            "share_of_world_trade": 0.07097223313834028,
+            "from_world_leader": null,
+            "from_china": 0.0,
+            "largest_supplier": "Indonesia",
+            "largest_supplier_share": 0.8384,
+            "suppliers": [
+              [
+                "Indonesia",
+                0.8384
+              ],
+              [
+                "Senegal",
+                0.1565
+              ],
+              [
+                "South Africa",
+                0.0024
+              ],
+              [
+                "United States",
+                0.0016
+              ],
+              [
+                "Netherlands",
+                0.0005
+              ]
+            ]
+          }
+        },
+        "markets_led_by_leader": 5,
+        "lowest_market_share": 0.6711,
+        "highest_market_share": 0.902
+      }
+    },
+    "alloys_2023": {
+      "china_exports_t": 68011,
+      "china_share_of_world_exports": 0.013614878174556146,
+      "china_exports_over_output": 0.0050520800060615155,
+      "india_exports_t": {
+        "720211": 421112,
+        "720219": 75410,
+        "720230": 1097140
+      },
+      "india_exports_total_t": 1593662,
+      "india_silicomanganese_exports_over_output": 3.3978754374554803,
+      "india_exports_over_output": 1.0011131422397277
+    },
+    "modelled_south_africa_ore": {
+      "south_africa_ore_exports_t": 24356985,
+      "assumed_grade": 0.38263968969493656,
+      "contained_t": 9319949.182304224,
+      "output_t": 7490000,
+      "ratio": 1.2443189829511647,
+      "assumptions": "South Africa's 2024 exports carry its 2023 average production grade (USGS yearbook table 6); no stock change"
+    },
+    "metal": {
+      "indonesia_share_of_world_exports": 0.1169,
+      "indonesia_share_of_china_imports": 0.8384,
+      "hubs": {
+        "Netherlands": 0.0487,
+        "South Korea": 0.0432
+      }
+    },
+    "china_by_stage": [
+      {
+        "stage": "Ore output, manganese content, 2024",
+        "share": 0.03689839572192513,
+        "source": "USGS"
+      },
+      {
+        "stage": "Ore output, gross weight, 2023",
+        "share": 0.11960784313725491,
+        "source": "USGS"
+      },
+      {
+        "stage": "Ore imports, by weight, 2024",
+        "share": 0.6723987025809964,
+        "source": "BACI"
+      },
+      {
+        "stage": "Ferromanganese and silicomanganese output, gross weight, 2023",
+        "share": 0.6868357142857143,
+        "source": "USGS"
+      },
+      {
+        "stage": "Ferromanganese and silicomanganese exports, by weight, 2023",
+        "share": 0.013614878174556146,
+        "source": "BACI"
+      },
+      {
+        "stage": "Manganese metal exports, by weight, 2024",
+        "share": 0.6837701963778449,
+        "source": "BACI"
+      },
+      {
+        "stage": "High-purity manganese sulphate output, 2024",
+        "share": 0.95,
+        "source": "IEA"
+      }
+    ]
   }
 }

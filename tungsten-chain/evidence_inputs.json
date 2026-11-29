@@ -1,0 +1,888 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures and quotations transcribed from the source documents, all opened and read on 29 November 2026. Quotations are exact; Chinese quotations are given in the original, and the English beside them is this note's translation. Mine figures are tonnes of tungsten content. Shares are computed by the builder from the published numbers, not typed here.",
+  "sources": {
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Tungsten",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf",
+      "vintage": "February 2026"
+    },
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Tungsten",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-tungsten.pdf",
+      "vintage": "January 2025"
+    },
+    "mcs2024": {
+      "title": "USGS Mineral Commodity Summaries 2024, Tungsten",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-tungsten.pdf",
+      "vintage": "January 2024"
+    },
+    "mcs2021": {
+      "title": "USGS Mineral Commodity Summaries 2021, Tungsten",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-tungsten.pdf",
+      "vintage": "January 2021"
+    },
+    "mcs2016": {
+      "title": "USGS Mineral Commodity Summaries 2016, Tungsten",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/tungsten/mcs-2016-tungs.pdf",
+      "vintage": "January 2016"
+    },
+    "mcs2011": {
+      "title": "USGS Mineral Commodity Summaries 2011, Tungsten",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/tungsten/mcs-2011-tungs.pdf",
+      "vintage": "January 2011"
+    },
+    "mcs2006": {
+      "title": "USGS Mineral Commodity Summaries 2006, Tungsten",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/tungsten/tungsmcs06.pdf",
+      "vintage": "January 2006"
+    },
+    "myb2021": {
+      "title": "USGS Minerals Yearbook 2021, Tungsten",
+      "url": "https://pubs.usgs.gov/myb/vol1/2021/myb1-2021-tungsten.pdf",
+      "vintage": "advance release, June 2025"
+    },
+    "bgs_wms": {
+      "title": "British Geological Survey, World Mineral Statistics, mine production of tungsten (OGC API)",
+      "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?f=json&bgs_commodity_code=976&limit=5000",
+      "vintage": "read 29 November 2026"
+    },
+    "mofcom_2025_10": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 10, export controls on tungsten-, tellurium-, bismuth-, molybdenum- and indium-related items (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_e623090907fc4e1092f0a4db72f57b95.html",
+      "vintage": "4 February 2025"
+    },
+    "mofcom_2024_46": {
+      "title": "Ministry of Commerce of China, Announcement 2024 No. 46, strengthening export controls on dual-use items to the United States (in Chinese)",
+      "url": "http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html",
+      "vintage": "3 December 2024"
+    },
+    "mofcom_2025_72": {
+      "title": "Ministry of Commerce of China, Announcement 2025 No. 72, suspending clause 2 of Announcement 2024 No. 46 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html",
+      "vintage": "9 November 2025"
+    },
+    "mofcom_2026_59": {
+      "title": "Ministry of Commerce of China, Announcement 2026 No. 59, continuing the adjusted implementation of Announcement 2024 No. 46 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_fc4036b0e6b046e0a84c5579ce09e5b0.html",
+      "vintage": "dated 23 November 2026, published 24 November 2026"
+    },
+    "mofcom_2025_70": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 70, suspending Announcements 2025 Nos. 55-58, 61 and 62 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_b1ec77dd3f0d4762952904df7cdaadec.html",
+      "vintage": "7 November 2025"
+    },
+    "mofcom_2026_58": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2026 No. 58, continuing the suspension of Announcements 2025 Nos. 55-58, 61 and 62 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_a07d112c0b994050900d5de039df828a.html",
+      "vintage": "9 November 2026"
+    },
+    "mofcom_2026_1": {
+      "title": "Ministry of Commerce of China, Announcement 2026 No. 1, strengthening export controls on dual-use items to Japan (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_5acdf51490094b39b7ffb381280b2a3b.html",
+      "vintage": "6 January 2026"
+    },
+    "mofcom_2025_68": {
+      "title": "Ministry of Commerce of China, Announcement 2025 No. 68, conditions and procedure for tungsten, antimony and silver export state-trading enterprises, 2026-2027 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_06e8c212f16f49dc84b7ed2ac5b483dd.html",
+      "vintage": "dated 26 October 2025, published 30 October 2025"
+    },
+    "mofcom_list_2025": {
+      "title": "Ministry of Commerce of China, list of 2025 announcements (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/index.html",
+      "vintage": "read 29 November 2026"
+    },
+    "mofcom_list_2026": {
+      "title": "Ministry of Commerce of China, list of 2026 announcements (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/index.html",
+      "vintage": "read 29 November 2026"
+    },
+    "itia_uses": {
+      "title": "International Tungsten Industry Association (an industry association), Applications and markets",
+      "url": "https://www.itia.info/applications-markets/",
+      "vintage": "undated web page, read 29 November 2026"
+    },
+    "itia_intermediates": {
+      "title": "International Tungsten Industry Association (an industry association), Properties and intermediates",
+      "url": "https://www.itia.info/properties-intermediates/",
+      "vintage": "undated web page, read 29 November 2026"
+    },
+    "itia_supply": {
+      "title": "International Tungsten Industry Association (an industry association), Supply and circularity",
+      "url": "https://www.itia.info/supply-circularity/",
+      "vintage": "undated web page, read 29 November 2026"
+    },
+    "wco_ch26": {
+      "title": "WCO, HS 2017, Chapter 26",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch28": {
+      "title": "WCO, HS 2017, Chapter 28",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch72": {
+      "title": "WCO, HS 2017, Chapter 72",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1572_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch81": {
+      "title": "WCO, HS 2017, Chapter 81",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1581_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch82": {
+      "title": "WCO, HS 2017, Chapter 82",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1582_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "baci": {
+      "title": "CEPII BACI V202601, based on UN Comtrade",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026 release, trade to 2024"
+    },
+    "comext": {
+      "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409), monthly imports of the EU27",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+      "vintage": "updated 13 November 2026, months to September 2026, read 29 November 2026"
+    },
+    "atlas_profile": {
+      "title": "Critical Materials Atlas, material profile: tungsten, unwrought",
+      "url": "../profile-tungsten",
+      "vintage": "atlas page, read 29 November 2026"
+    },
+    "atlas_export_controls": {
+      "title": "Critical Materials Atlas, Did China's export controls bite?",
+      "url": "../export-controls",
+      "vintage": "atlas study, read 29 November 2026"
+    }
+  },
+  "mine_production": {
+    "_unit": "tonnes of tungsten content; USGS world totals are rounded and printed by USGS; the builder checks the rows against them",
+    "mcs2026": {
+      "years": [
+        2024,
+        2025
+      ],
+      "estimated": [
+        2024,
+        2025
+      ],
+      "world": [
+        82000,
+        85000
+      ],
+      "rows": {
+        "United States": [
+          0,
+          0
+        ],
+        "Australia": [
+          920,
+          1000
+        ],
+        "Austria": [
+          840,
+          840
+        ],
+        "Bolivia": [
+          1700,
+          1700
+        ],
+        "China": [
+          67000,
+          67000
+        ],
+        "Kazakhstan": [
+          0,
+          2400
+        ],
+        "North Korea": [
+          1900,
+          2000
+        ],
+        "Portugal": [
+          650,
+          700
+        ],
+        "Russia": [
+          1500,
+          2000
+        ],
+        "Rwanda": [
+          1300,
+          1300
+        ],
+        "Spain": [
+          700,
+          800
+        ],
+        "Vietnam": [
+          3400,
+          3000
+        ],
+        "Other countries": [
+          1700,
+          2400
+        ]
+      }
+    },
+    "mcs2025": {
+      "years": [
+        2023,
+        2024
+      ],
+      "estimated": [
+        2023,
+        2024
+      ],
+      "world": [
+        79500,
+        81000
+      ],
+      "rows": {
+        "United States": [
+          0,
+          0
+        ],
+        "Australia": [
+          430,
+          1000
+        ],
+        "Austria": [
+          850,
+          800
+        ],
+        "Bolivia": [
+          1500,
+          1600
+        ],
+        "China": [
+          66000,
+          67000
+        ],
+        "North Korea": [
+          1600,
+          1700
+        ],
+        "Portugal": [
+          450,
+          500
+        ],
+        "Russia": [
+          2000,
+          2000
+        ],
+        "Rwanda": [
+          1200,
+          1200
+        ],
+        "Spain": [
+          650,
+          700
+        ],
+        "Vietnam": [
+          3500,
+          3400
+        ],
+        "Other countries": [
+          1320,
+          1500
+        ]
+      }
+    },
+    "mcs2024": {
+      "years": [
+        2022,
+        2023
+      ],
+      "estimated": [
+        2022,
+        2023
+      ],
+      "world": [
+        79800,
+        78000
+      ],
+      "rows": {
+        "United States": [
+          0,
+          0
+        ],
+        "Australia": [
+          200,
+          800
+        ],
+        "Austria": [
+          910,
+          910
+        ],
+        "Bolivia": [
+          1360,
+          1500
+        ],
+        "China": [
+          66000,
+          63000
+        ],
+        "North Korea": [
+          1520,
+          1700
+        ],
+        "Portugal": [
+          500,
+          500
+        ],
+        "Russia": [
+          2000,
+          2000
+        ],
+        "Rwanda": [
+          1400,
+          1400
+        ],
+        "Spain": [
+          800,
+          1500
+        ],
+        "Vietnam": [
+          4000,
+          3500
+        ],
+        "Other countries": [
+          1080,
+          1100
+        ]
+      }
+    },
+    "mcs2021": {
+      "years": [
+        2019,
+        2020
+      ],
+      "estimated": [
+        2020
+      ],
+      "world": [
+        83800,
+        84000
+      ],
+      "rows": {
+        "United States": [
+          0,
+          0
+        ],
+        "Austria": [
+          892,
+          890
+        ],
+        "Bolivia": [
+          1060,
+          1400
+        ],
+        "China": [
+          69000,
+          69000
+        ],
+        "North Korea": [
+          1130,
+          500
+        ],
+        "Mongolia": [
+          1900,
+          1900
+        ],
+        "Portugal": [
+          518,
+          680
+        ],
+        "Russia": [
+          2200,
+          2200
+        ],
+        "Rwanda": [
+          900,
+          1000
+        ],
+        "Spain": [
+          603,
+          800
+        ],
+        "Vietnam": [
+          4500,
+          4300
+        ],
+        "Other countries": [
+          1070,
+          1000
+        ]
+      }
+    },
+    "mcs2016": {
+      "years": [
+        2014,
+        2015
+      ],
+      "estimated": [
+        2015
+      ],
+      "world": [
+        86800,
+        87000
+      ],
+      "world_note": "does not include US mine production (footnote 3; US figures not available)",
+      "rows": {
+        "Austria": [
+          870,
+          870
+        ],
+        "Bolivia": [
+          1250,
+          1200
+        ],
+        "Canada": [
+          2340,
+          1700
+        ],
+        "China": [
+          71000,
+          71000
+        ],
+        "Portugal": [
+          671,
+          630
+        ],
+        "Russia": [
+          2800,
+          2500
+        ],
+        "Rwanda": [
+          1000,
+          1000
+        ],
+        "Spain": [
+          800,
+          730
+        ],
+        "United Kingdom": [
+          0,
+          600
+        ],
+        "Vietnam": [
+          4000,
+          5000
+        ],
+        "Other countries": [
+          2060,
+          2100
+        ]
+      }
+    },
+    "mcs2011": {
+      "years": [
+        2009,
+        2010
+      ],
+      "estimated": [
+        2010
+      ],
+      "world": [
+        61300,
+        61000
+      ],
+      "world_note": "excludes US production (footnote 2; US figures withheld)",
+      "rows": {
+        "Austria": [
+          900,
+          1000
+        ],
+        "Bolivia": [
+          1000,
+          1100
+        ],
+        "Canada": [
+          2000,
+          300
+        ],
+        "China": [
+          51000,
+          52000
+        ],
+        "Portugal": [
+          900,
+          950
+        ],
+        "Russia": [
+          2500,
+          2500
+        ],
+        "Other countries": [
+          3000,
+          3300
+        ]
+      }
+    },
+    "mcs2006": {
+      "years": [
+        2004,
+        2005
+      ],
+      "estimated": [
+        2005
+      ],
+      "world": [
+        73700,
+        76500
+      ],
+      "rows": {
+        "United States": [
+          0,
+          0
+        ],
+        "Austria": [
+          1400,
+          1400
+        ],
+        "Bolivia": [
+          440,
+          400
+        ],
+        "Canada": [
+          0,
+          750
+        ],
+        "China": [
+          67000,
+          69000
+        ],
+        "North Korea": [
+          600,
+          600
+        ],
+        "Portugal": [
+          750,
+          850
+        ],
+        "Russia": [
+          3000,
+          3000
+        ],
+        "Other countries": [
+          510,
+          510
+        ]
+      }
+    }
+  },
+  "reserves_mcs2026": {
+    "unit": "tonnes of tungsten content",
+    "world_text": ">4,700,000",
+    "world_floor": 4700000,
+    "rows": {
+      "Australia": 570000,
+      "Austria": 10000,
+      "China": 2500000,
+      "North Korea": 29000,
+      "Portugal": 3400,
+      "Russia": 400000,
+      "Spain": 66000,
+      "Vietnam": 170000,
+      "Other countries": 950000
+    },
+    "note": "USGS gives no figure (NA) for the United States, Bolivia, Kazakhstan and Rwanda. For Australia the JORC-compliant reserves were 220,000 t (footnote 11)."
+  },
+  "bgs_2024": {
+    "unit": "tonnes (metal content)",
+    "table": "Mine production of tungsten",
+    "rows": {
+      "Australia": 1016,
+      "Austria": 838,
+      "Bolivia": 2127,
+      "Brazil": 283,
+      "Burundi": 43,
+      "China": 59000,
+      "DR Congo": 174,
+      "Kyrgyzstan": 100,
+      "Malaysia": 323,
+      "Mexico": 50,
+      "Mongolia": 190,
+      "Myanmar": 30,
+      "Nigeria": 82,
+      "North Korea": 1800,
+      "Portugal": 469,
+      "Russia": 1400,
+      "Rwanda": 1587,
+      "South Korea": 17,
+      "Spain": 840,
+      "Thailand": 20,
+      "Uganda": 17,
+      "United Kingdom": 0,
+      "Uzbekistan": 16,
+      "Vietnam": 5394
+    },
+    "note": "BGS prints no world total; the builder sums the country rows."
+  },
+  "usgs_text": {
+    "us_no_mine": "Tungsten has not been mined commercially in the United States since 2015.",
+    "us_end_use": "An estimated 60% of the tungsten consumed in the United States was used in cemented carbide parts for cutting and wear-resistant applications, primarily in the construction, metalworking, mining, and oil- and gas-drilling industries.",
+    "china_2025": "China’s consumption and imports increased significantly in 2025.",
+    "controls_and_prices": "At the end of 2024, the United States, under section 301(b) of the Trade Act of 1974, increased tariffs to 50% on several tungsten products from China, and in February 2025 China implemented new export controls on selected tungsten items. As a result, prices rose sharply throughout 2025.",
+    "prices": "Rotterdam prices increased from $266 to $551 per metric ton unit for 65% concentrate and from $331 to $675 per metric ton unit for APT.",
+    "kazakhstan": "World mine production increased, especially from the start of production at the Boguty deposit in Kazakhstan.",
+    "russia_revision": "Production in 2024 for Russia was revised significantly based on a Government report.",
+    "outside_china_2024": "Tungsten concentrate production outside China was estimated to have increased in 2024 but remained around 20% of total world production, owing in part to the addition of two new operations in Australia.",
+    "substitutes_reduce": "Most of these options reduce rather than replace the amount of tungsten used.",
+    "substitutes_cost": "In some applications, substitution would result in increased cost or a loss in product performance.",
+    "substitutes_armour": "depleted uranium alloys or hardened steel for cemented tungsten carbides or tungsten alloys in armor-piercing projectiles",
+    "us_recycling": "The estimated quantity of secondary tungsten produced and the amount consumed from secondary sources by processors and end users in 2025 were withheld to avoid disclosing company proprietary data.",
+    "us_import_sources_2021_24": {
+      "China": 0.26,
+      "Germany": 0.14,
+      "Bolivia": 0.08,
+      "Vietnam": 0.08,
+      "Other": 0.44
+    },
+    "us_import_sources_note": "ores, concentrates and other forms, 2021-24; China includes Hong Kong",
+    "us_net_import_reliance": ">50",
+    "us_tariff_lines": {
+      "2611.00.3000": "Ores",
+      "2611.00.6000": "Concentrates",
+      "2825.90.3000": "Tungsten oxides",
+      "2841.80.0010": "Ammonium tungstates",
+      "2849.90.3000": "Tungsten carbides",
+      "7202.80.0000": "Ferrotungsten and ferrosilicon tungsten",
+      "8101.10.0000": "Tungsten powders",
+      "8101.97.0000": "Tungsten waste and scrap"
+    }
+  },
+  "myb2021": {
+    "china_2021_t": 71000,
+    "world_2021_t": 83800,
+    "china_share_text": "China continued to be the leading producer of tungsten concentrate, accounting for 85% of total world production in 2021.",
+    "china_imports_2021_t": 2980,
+    "china_imports_text": "In 2021, China imported approximately 2,980 t of tungsten in concentrate, 90% more than the 1,570 t imported in 2020.",
+    "china_consumption": "The International Tungsten Industry Association (2022, p. 12) estimated that China consumed 67% of world tungsten supply in 2021, including recycled material.",
+    "apt_to_carbide": "In 2021, China continued to increase its production of downstream products, and for the first time, China converted more than one-half of its APT production to cemented carbide parts.",
+    "export_licences": "China’s Ministry of Commerce regulated tungsten exports by issuing export licenses.",
+    "concentrate_conversion": {
+      "gross_t": 177000,
+      "grade_wo3": 0.65,
+      "tungsten_t": 91200,
+      "text": "177,000 t (65% WO3), equivalent to approximately 91,200 t of tungsten content"
+    },
+    "wo3_tungsten_fraction": 0.793,
+    "wo3_text": "WO3 is 79.3% tungsten by weight"
+  },
+  "controls": {
+    "no10": {
+      "date": "2025-02-04",
+      "effective": "本公告自发布之日起正式实施。",
+      "effective_en": "This announcement takes effect on the date of publication.",
+      "licence": "出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。",
+      "licence_en": "Exporters of the above items shall apply for a licence to the commerce department of the State Council under the Export Control Law and the Regulations on the Export Control of Dual-Use Items.",
+      "items": [
+        {
+          "entry": "1C117.d",
+          "zh_name": "仲钨酸铵",
+          "en": "ammonium paratungstate (APT)",
+          "cn_codes": [
+            "2841801000"
+          ],
+          "hs6": "284180"
+        },
+        {
+          "entry": "1C117.d",
+          "zh_name": "氧化钨",
+          "en": "tungsten oxides",
+          "cn_codes": [
+            "2825901200",
+            "2825901910",
+            "2825901920"
+          ],
+          "hs6": "282590"
+        },
+        {
+          "entry": "1C117.d",
+          "zh_name": "非1C226项下管制的碳化钨",
+          "en": "tungsten carbide not controlled under item 1C226",
+          "cn_codes": [
+            "2849902000"
+          ],
+          "hs6": "284990"
+        },
+        {
+          "entry": "1C117.c",
+          "zh_name": "非1C226、1C241项下管制的钨及钨含量大于等于97%（按重量）的钨合金",
+          "en": "tungsten, and tungsten alloys of 97% or more tungsten by weight, not controlled under items 1C226 and 1C241, in solid form (not particles or powder) that can be machined into a cylinder of at least 120 mm diameter and 50 mm length, a tube of at least 65 mm inner diameter, 25 mm wall and 50 mm length, or a block of at least 120 x 120 x 50 mm",
+          "cn_codes": [
+            "8101940001",
+            "8101991001",
+            "8101999001"
+          ],
+          "hs6": "810194, 810199"
+        },
+        {
+          "entry": "1C117.c",
+          "zh_name": "钨含量大于等于80%（按重量）的钨掺铜",
+          "en": "copper-infiltrated tungsten of 80% or more tungsten by weight, in the same solid forms and sizes",
+          "cn_codes": [
+            "8101940001",
+            "8101991001",
+            "8101999001"
+          ],
+          "hs6": "810194, 810199"
+        },
+        {
+          "entry": "1C117.c",
+          "zh_name": "钨含量大于等于80%（按重量）的钨掺银（银含量大于等于2%）",
+          "en": "silver-infiltrated tungsten of 80% or more tungsten (2% or more silver), in the same solid forms and sizes",
+          "cn_codes": [
+            "7106919001",
+            "7106929001"
+          ],
+          "hs6": "710691, 710692"
+        },
+        {
+          "entry": "1C004",
+          "zh_name": "钨镍铁合金或钨镍铜合金",
+          "en": "tungsten-nickel-iron or tungsten-nickel-copper alloys with a density above 17.5 g/cm3, an elastic limit above 800 MPa, an ultimate tensile strength above 1,270 MPa and an elongation above 8%",
+          "cn_codes": [
+            "8101940001",
+            "8101991001",
+            "8101999001"
+          ],
+          "hs6": "810194, 810199"
+        },
+        {
+          "entry": "1E004, 1E101.b",
+          "zh_name": "生产1C004、1C117.c、1C117.d项的技术及资料",
+          "en": "technology and data for producing the items above",
+          "cn_codes": [],
+          "hs6": ""
+        }
+      ],
+      "quote_1c117d": "（一）1C117.d．钨相关材料：1．仲钨酸铵(参考海关商品编号：2841801000)；2．氧化钨(参考海关商品编号：2825901200、2825901910、2825901920)；3．非1C226项下管制的碳化钨(参考海关商品编号：2849902000)。",
+      "quote_powder_excluded": "具有下述任一特性的固态钨（不含颗粒、粉末状）",
+      "quote_powder_excluded_en": "solid tungsten with any of the following characteristics (not including particles or powder)",
+      "not_listed": [
+        "261100 tungsten ores and concentrates",
+        "720280 ferrotungsten",
+        "810110 tungsten powders",
+        "810196 wire",
+        "810197 waste and scrap",
+        "820900 tool plates and tips of cermets"
+      ]
+    },
+    "no46": {
+      "date": "2024-12-03",
+      "clause1": "一、禁止两用物项对美国军事用户或军事用途出口。",
+      "clause1_en": "1. The export of dual-use items to US military users or for military uses is prohibited.",
+      "clause2": "二、原则上不予许可镓、锗、锑、超硬材料相关两用物项对美国出口；对石墨两用物项对美国出口，实施更严格的最终用户和最终用途审查。",
+      "clause2_en": "2. In principle, licences are not granted for the export to the United States of dual-use items related to gallium, germanium, antimony and superhard materials; exports of graphite dual-use items to the United States are subject to stricter end-user and end-use review."
+    },
+    "no72": {
+      "date": "2025-11-09",
+      "text": "经批准，自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+      "until": "2026-11-27"
+    },
+    "no59_2026": {
+      "dated": "2026-11-23",
+      "published": "2026-11-24",
+      "text": "经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+      "from": "2026-11-28",
+      "until": "2027-01-27"
+    },
+    "no70": {
+      "date": "2025-11-07",
+      "text": "经批准，自即日起至2026年11月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号暂停实施。",
+      "until": "2026-11-10"
+    },
+    "no58_2026": {
+      "date": "2026-11-09",
+      "text": "经批准，自2026年11月11日起至2027年1月10日，商务部、海关总署公告2025年第55号、56号、57号、58号，及商务部公告2025年第61号、62号继续暂停实施。",
+      "until": "2027-01-10"
+    },
+    "no1_2026": {
+      "date": "2026-01-06",
+      "text": "禁止所有两用物项对日本军事用户、军事用途，以及一切有助于提升日本军事实力的其他最终用户用途出口。",
+      "text_en": "The export of all dual-use items to Japanese military users, for military uses, and to any other end user or end use that helps raise Japan's military strength is prohibited."
+    },
+    "no68_2025": {
+      "dated": "2025-10-26",
+      "published": "2025-10-30",
+      "purpose": "为保护资源和环境，加强稀有金属出口管理",
+      "purpose_en": "to protect resources and the environment and strengthen the export management of rare metals",
+      "new_producer_threshold": "新申报企业近三年年均出口供货不低于2000吨（相当于仲钨酸铵APT）",
+      "new_producer_threshold_en": "new applicants must have supplied an average of at least 2,000 tonnes a year for export over the past three years (APT equivalent)"
+    },
+    "lists_checked": "The Ministry's lists of 2025 and 2026 announcements, read on 29 November 2026, carry two titles that name tungsten: 2025 No. 10 and 2025 No. 68. The Oct-2025 announcements suspended by No. 70 and 2026 No. 58 are Nos. 55-58, 61 and 62; No. 10 is not among them."
+  },
+  "itia": {
+    "first_use": {
+      "Tungsten carbide products": 0.65,
+      "Steels and superalloys": 0.14,
+      "Tungsten metal products": 0.12,
+      "Chemicals and others": 0.09
+    },
+    "carbide_quote": "Tungsten carbide products represent almost two-thirds (65%) of total global consumption.",
+    "ferrotungsten_quote": "Ferro tungsten (FeW) is the dominant intermediate used in the Steels and Super Alloys First-Use segment, accounting for 14% of global tungsten consumption.",
+    "heavy_alloys": "tungsten heavy alloys (with iron, nickel, cobalt and copper) for ammunition, counterweights, vibration damping and radiation shielding",
+    "apt_precursor": "Ammonium Paratungstate [(NH4)10[H2W12O42]·4H2O] is the most important precursor for the majority of tungsten products.",
+    "ferrotungsten_feed": "The raw materials for ferro-tungsten production are rich ore or concentrates of wolframite or scheelite.",
+    "ferrotungsten_content": "Commercial ferro-tungsten contains between 75 and 85% W.",
+    "recycling": "Tungsten has a recycling input rate of around 35%.",
+    "recycling_definition": "the fraction of secondary (scrap) metal in the total metal input to metal production",
+    "end_use_china": "A regional split based on End-Use reveals China as the biggest single region with 36% of global tungsten End-Use (not primary and intermediate production, where China is even bigger)."
+  },
+  "hs": {
+    "261100": "Tungsten ores and concentrates.",
+    "284180": "Tungstates (wolframates)",
+    "282590": "Other (heading 28.25: other inorganic bases; other metal oxides, hydroxides and peroxides)",
+    "284990": "Other (heading 28.49: carbides, whether or not chemically defined; 2849.10 is calcium and 2849.20 silicon)",
+    "720280": "Ferro-tungsten and ferro-silico-tungsten",
+    "810110": "Powders",
+    "810194": "Unwrought tungsten, including bars and rods obtained simply by sintering",
+    "810196": "Wire",
+    "810197": "Waste and scrap",
+    "810199": "Other",
+    "820900": "Plates, sticks, tips and the like for tools, unmounted, of cermets."
+  },
+  "eu_cn8": {
+    "28259040": "Tungsten oxides and hydroxides",
+    "28499030": "Carbides of tungsten, whether or not chemically defined",
+    "82090020": "Inserts, indexable, for tools, unmounted, of sintered metal carbide or cermets"
+  },
+  "atlas_pages": {
+    "profile": {
+      "mined_china_2024": 82,
+      "mined_source": "USGS MCS 2026, 2024 mine production",
+      "refined_china": 83,
+      "refined_source_note": "USGS MCS 2026 — Tungsten — China ~79% of world tungsten mine production",
+      "reserves_china": 52,
+      "reserves_source": "USGS 2024, reserves as of 2023",
+      "top_exporter_810194_value_2024": 62,
+      "eu_810194_2024": {
+        "china_value": 57.98,
+        "china_tonnes": 73.1,
+        "uk_value": 21.97
+      },
+      "recycling": 42,
+      "recycling_source": "EU CRM"
+    },
+    "export_controls": {
+      "row": "C6 Bismuth metal, with tungsten, tellurium, molybdenum and indium items, announced 4 Feb 2025, in force 4 Feb 2025; tested in the EU as bismuth unwrought, powder, waste and scrap, and articles",
+      "filing_row": "Bismuth metal (with tungsten, tellurium, molybdenum and indium compounds)",
+      "windows": "pre-period: the 24 months before announcement; read: months 7-12 after entry into force"
+    }
+  },
+  "conversion": {
+    "_note": "Modelled: tungsten in traded concentrate at the 65% WO3 reference grade USGS uses, 0.65 x 0.793 = 0.515 tonnes of tungsten per tonne of concentrate (USGS: 177,000 t at 65% WO3 = about 91,200 t W).",
+    "concentrate_wo3": 0.65
+  },
+  "trade_boundaries": {
+    "261100": "Concentrate, the mine product. Customs gross weight; at 65% WO3 a tonne carries about 0.52 t of tungsten. Not on China's 2025 control list.",
+    "284180": "Tungstates, including APT, the main chemical intermediate; the code also holds other tungstates. APT is on China's 2025 control list.",
+    "810194": "Unwrought tungsten and sintered bars. Powder is a separate code (810110), not this one. Part of this line is on China's 2025 control list."
+  }
+}

@@ -1,6 +1,6 @@
 {
  "note": "Observed, not declared. See ARCHITECTURE.md section 3.",
- "recorded_at": "2026-11-28",
+ "recorded_at": "2026-11-29",
  "builders": {
   "add_canonicals.py": {
    "reads": [
@@ -3855,14 +3855,21 @@
   },
   "antimony-chain/record_antimony.py": {
    "reads": [
-    "out/mined_years.json"
+    "antimony-chain/",
+    "antimony-chain/article.html.in",
+    "antimony-chain/evidence_inputs.json",
+    "antimony-chain/out/antimony_exposure.json",
+    "antimony-chain/out/antimony_trade.json",
+    "out/export_controls_origins.json"
    ],
    "writes": [
+    "antimony-chain/antimony-chain.html",
     "antimony-chain/out/antimony_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "c3165e630c32f325"
+   "code_sha": "61f9e250594b128a",
+   "restored": 2
   },
   "arsenic-chain/record_arsenic.py": {
    "reads": [
@@ -6995,13 +7002,20 @@
    "code_sha": "b41bad9cf8136486"
   },
   "gallium-chain/record_gallium.py": {
-   "reads": [],
+   "reads": [
+    "gallium-chain/",
+    "gallium-chain/article.html.in",
+    "gallium-chain/evidence_inputs.json",
+    "gallium-chain/out/gallium_trade.json"
+   ],
    "writes": [
+    "gallium-chain/gallium-chain.html",
     "gallium-chain/out/gallium_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "fd3503242c0eee16"
+   "code_sha": "b0ffe81669a57876",
+   "restored": 2
   },
   "germanium-chain/record_germanium.py": {
    "reads": [
@@ -7165,14 +7179,20 @@
   },
   "manganese-chain/record_manganese.py": {
    "reads": [
-    "out/mined_years.json"
+    "manganese-chain/",
+    "manganese-chain/article.html.in",
+    "manganese-chain/evidence_inputs.json",
+    "manganese-chain/out/manganese_exposure.json",
+    "manganese-chain/out/manganese_trade.json"
    ],
    "writes": [
+    "manganese-chain/manganese-chain.html",
     "manganese-chain/out/manganese_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "38f405001b040313"
+   "code_sha": "c3d05efef890c90a",
+   "restored": 2
   },
   "medical-isotopes-chain/record_medical_isotopes.py": {
    "reads": [],
@@ -7184,13 +7204,22 @@
    "code_sha": "ad4df0fd83bb521c"
   },
   "molybdenum-chain/record_molybdenum.py": {
-   "reads": [],
+   "reads": [
+    "molybdenum-chain/",
+    "molybdenum-chain/article.html.in",
+    "molybdenum-chain/evidence_inputs.json",
+    "molybdenum-chain/out/molybdenum_tonnage.json",
+    "molybdenum-chain/out/molybdenum_trade.json",
+    "steel-alloys-chain/out/steel_chain.json"
+   ],
    "writes": [
+    "molybdenum-chain/molybdenum-chain.html",
     "molybdenum-chain/out/molybdenum_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "7f5bb1ee723a5672"
+   "code_sha": "be66b5e14dc4393f",
+   "restored": 2
   },
   "neon-chain/record_neon.py": {
    "reads": [],
@@ -8213,14 +8242,21 @@
   },
   "tungsten-chain/record_tungsten.py": {
    "reads": [
-    "out/mined_years.json"
+    "tungsten-chain/",
+    "tungsten-chain/article.html.in",
+    "tungsten-chain/evidence_inputs.json",
+    "tungsten-chain/out/tungsten_eu_monthly.json",
+    "tungsten-chain/out/tungsten_tonnage.json",
+    "tungsten-chain/out/tungsten_trade.json"
    ],
    "writes": [
-    "tungsten-chain/out/tungsten_chain.json"
+    "tungsten-chain/out/tungsten_chain.json",
+    "tungsten-chain/tungsten-chain.html"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "898048a205d865d6"
+   "code_sha": "6557a7d809986edf",
+   "restored": 2
   },
   "vanadium-chain/record_vanadium.py": {
    "reads": [

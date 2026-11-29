@@ -93,6 +93,10 @@ REFS = [
      '2026 No. 58, continuing the suspension of Announcements 2025 Nos. 55-58, 61 and 62 from 11 November '
      '2026 to 10 January 2027 (in Chinese). Opened and read 23 Nov 2026.',
      'https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html'),
+    ('M2659', 'Ministry of Commerce of China (2026). Announcement 2026 No. 59, dated 23 November and published '
+     '24 November 2026, suspending the second paragraph of Announcement 2024 No. 46 from 28 November 2026 to '
+     '27 January 2027 (in Chinese). Opened and read 29 Nov 2026.',
+     'https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_fc4036b0e6b046e0a84c5579ce09e5b0.html'),
     ('M57', 'Ministry of Commerce and General Administration of Customs of China (2025). Announcement '
      '2025 No. 57 on export controls on certain further medium and heavy rare-earth items (in Chinese).',
      'https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_9510f263c3c246d8936fbfa684a58ca8.html'),
@@ -729,7 +733,7 @@ TEMPLATE = """<!doctype html>
   batteries and artificial-graphite anode material@@C_M58@@ &mdash; were suspended until 10 November
   2026@@C_M70@@; on 9 November 2026 the suspension was extended to <b>10 January 2027</b>@@C_M2658@@. The ban in
   principle on gallium, germanium and antimony to the United States is suspended until
-  <b>27 November 2026</b>@@C_M72@@; on 23 November 2026 the Ministry had published no extension of it. They cover goods this page does not follow: other rare earths, battery
+  <b>27 November 2026</b>@@C_M72@@; on 24 November 2026 the suspension was extended to <b>27 January 2027</b>@@C_M2659@@. They cover goods this page does not follow: other rare earths, battery
   anodes, and a ban on shipments to the United States that EU records do not see. What carries over is
   the method: in the customs lines those goods fall under, a fall in tonnes from China, a rise in the
   unit value of all imports, and new origins whose own records should be checked. Eurostat's monthly

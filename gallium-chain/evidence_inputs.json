@@ -1,0 +1,2038 @@
+{
+ "version": "2026-11-29",
+ "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact; Chinese texts are quoted in the original and the English renderings are this note's own translation. US Census and Eurostat figures are the annual sums of the monthly records returned by each agency's public interface (retrieval recipe under each source). Shares that the page states are computed by the builder, not typed here.",
+ "sources": {
+  "mcs2026_gallium": {
+   "title": "USGS Mineral Commodity Summaries 2026, Gallium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+   "vintage": "February 2026"
+  },
+  "mcs2025_gallium": {
+   "title": "USGS Mineral Commodity Summaries 2025, Gallium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-gallium.pdf",
+   "vintage": "January 2025"
+  },
+  "mcs2024_gallium": {
+   "title": "USGS Mineral Commodity Summaries 2024, Gallium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-gallium.pdf",
+   "vintage": "January 2024"
+  },
+  "myb2022_gallium": {
+   "title": "USGS Minerals Yearbook 2022, Gallium",
+   "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-gallium.pdf",
+   "vintage": "advance release, May 2025"
+  },
+  "myb2023_gallium": {
+   "title": "USGS Minerals Yearbook 2023, Gallium, annual tables",
+   "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2023-galli-ERT.xlsx",
+   "vintage": "advance data release, 2 June 2025"
+  },
+  "mcs2026_bauxite": {
+   "title": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+   "vintage": "February 2026"
+  },
+  "mcs2021_bauxite": {
+   "title": "USGS Mineral Commodity Summaries 2021, Bauxite and Alumina",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-bauxite-alumina.pdf",
+   "vintage": "January 2021"
+  },
+  "mofcom_2023_23": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2023 No. 23 on export controls on gallium- and germanium-related items (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html",
+   "vintage": "3 July 2023"
+  },
+  "mofcom_2024_46": {
+   "title": "Ministry of Commerce of China, Announcement 2024 No. 46 on strengthening export controls on dual-use items to the United States (in Chinese)",
+   "url": "http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html",
+   "vintage": "3 December 2024"
+  },
+  "mofcom_2025_72": {
+   "title": "Ministry of Commerce of China, Announcement 2025 No. 72 (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html",
+   "vintage": "9 November 2025"
+  },
+  "mofcom_2026_59": {
+   "title": "Ministry of Commerce of China, Announcement 2026 No. 59 (in Chinese)",
+   "url": "https://aqygzj.mofcom.gov.cn/qdml/art/2026/art_98ae61c2a60f43638304f2e6a43f952f.html",
+   "vintage": "dated 23 November 2026, published 24 November 2026"
+  },
+  "mofcom_2026_list": {
+   "title": "Ministry of Commerce of China, list of 2026 announcements (in Chinese)",
+   "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/index.html",
+   "vintage": "read 29 November 2026"
+  },
+  "census": {
+   "title": "US Census Bureau, international trade API, imports by ten-digit tariff line and country",
+   "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+   "vintage": "read 29 November 2026; January 2017 to September 2026. Recipe: COMM_LVL=HS10, I_COMMODITY=8112921000 (and 811292*, 3818000010), fields CON_VAL_MO and CON_QY1_MO, summed by year"
+  },
+  "comext": {
+   "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409)",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409",
+   "vintage": "updated 13 November 2026, read 29 November 2026. Recipe: freq=A, reporter=EU27_2020, flow=1, product=81129289 (and 811292), indicators VALUE_IN_EUROS and QUANTITY_IN_100KG; partner rows outside the EU summed, total from EXT_EU27_2020"
+  },
+  "wco_2017_ch81": {
+   "title": "WCO, HS 2017, Chapter 81",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1581_2017e.pdf",
+   "vintage": "HS 2017"
+  },
+  "wco_2022_ch81": {
+   "title": "WCO, HS 2022, Chapter 81",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1581_2022e.pdf",
+   "vintage": "HS 2022"
+  },
+  "baci": {
+   "title": "CEPII BACI V202601, based on UN Comtrade",
+   "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+   "vintage": "January 2026 release, trade to 2024"
+  }
+ },
+ "primary_production": {
+  "unit": "kilograms, gallium content (low-purity primary gallium)",
+  "note": "2019 to 2023 from the 2023 yearbook tables (table 7); 2024 and 2025 from the 2026 summary. 2025 is a USGS estimate, and USGS rounds its world total to 900,000 kg.",
+  "years": {
+   "2019": {
+    "source": "myb2023_gallium",
+    "rows": {
+     "China": 338000,
+     "Japan": 3000,
+     "Russia": 8000,
+     "Ukraine": 0
+    },
+    "world": 349000
+   },
+   "2020": {
+    "source": "myb2023_gallium",
+    "rows": {
+     "China": 336400,
+     "Japan": 3000,
+     "Russia": 5000,
+     "Ukraine": 0
+    },
+    "world": 344000
+   },
+   "2021": {
+    "source": "myb2023_gallium",
+    "rows": {
+     "China": 423000,
+     "Japan": 3000,
+     "Russia": 8000,
+     "Ukraine": 1000
+    },
+    "world": 435000
+   },
+   "2022": {
+    "source": "myb2023_gallium",
+    "rows": {
+     "China": 524000,
+     "Japan": 3000,
+     "Russia": 6000,
+     "Ukraine": 0
+    },
+    "world": 533000
+   },
+   "2023": {
+    "source": "myb2023_gallium",
+    "rows": {
+     "China": 621000,
+     "Japan": 3000,
+     "Russia": 6000,
+     "Ukraine": 0
+    },
+    "world": 630000
+   },
+   "2024": {
+    "source": "mcs2026_gallium",
+    "rows": {
+     "China": 839000,
+     "Japan": 3000,
+     "Russia": 6000
+    },
+    "world": 848000
+   },
+   "2025": {
+    "source": "mcs2026_gallium",
+    "rows": {
+     "China": 900000,
+     "Japan": 3000,
+     "Russia": 6000
+    },
+    "world": 900000,
+    "estimate": true
+   }
+  },
+  "earlier_estimates": {
+   "2022": {
+    "source": "myb2022_gallium",
+    "china": 600000,
+    "world": 610000,
+    "later": {
+     "source": "myb2023_gallium",
+     "china": 524000,
+     "world": 533000
+    }
+   },
+   "2023": {
+    "source": "mcs2024_gallium",
+    "china": 600000,
+    "world": 610000,
+    "later": {
+     "source": "mcs2025_gallium",
+     "china": 621000,
+     "world": 633000
+    }
+   },
+   "2024": {
+    "source": "mcs2025_gallium",
+    "china": 750000,
+    "world": 760000,
+    "later": {
+     "source": "mcs2026_gallium",
+     "china": 839000,
+     "world": 848000
+    }
+   }
+  }
+ },
+ "capacity": {
+  "unit": "kilograms a year, primary low-purity gallium",
+  "2023": {
+   "source": "myb2023_gallium",
+   "rows": {
+    "China": 1000000,
+    "Germany": 40000,
+    "Hungary": 8000,
+    "Japan": 10000,
+    "Kazakhstan": 25000,
+    "South Korea": 16000,
+    "Russia": 10000,
+    "Ukraine": 15000
+   },
+   "world": 1120000
+  },
+  "2025": {
+   "source": "mcs2026_gallium",
+   "rows": {
+    "China": 1600000,
+    "Japan": 10000,
+    "Russia": 10000,
+    "Other countries": 100000
+   },
+   "world": 1700000
+  }
+ },
+ "refined_and_consumption": {
+  "high_purity_refined_2024_kg": 320000,
+  "high_purity_refined_2022_kg": 310000,
+  "refining_capacity_primary_kg": 340000,
+  "refining_capacity_secondary_kg": 280000,
+  "recycled_new_scrap_2022_kg": 260000,
+  "world_consumption_2022_kg": 780000,
+  "china_consumption_2022_kg": 540000,
+  "japan_consumption_2022_kg": 160000,
+  "japan_import_share_from_china_2022": 0.58,
+  "china_use_2022": {
+   "Semiconductors, LEDs and laser diodes": 0.48,
+   "NdFeB magnets": 0.33,
+   "Solar cells": 0.1,
+   "Other": 0.09
+  }
+ },
+ "alumina": {
+  "unit": "thousand metric tons, calcined equivalent",
+  "china_2019": 72500,
+  "china_2019_source": "mcs2021_bauxite",
+  "china_2024": 85500,
+  "world_2024": 142000,
+  "china_2025": 93000,
+  "world_2025": 150000,
+  "source_2024": "mcs2026_bauxite",
+  "world_bauxite_2024_kt": 428000,
+  "gallium_in_bauxite_ppm": 50
+ },
+ "usgs_us": {
+  "source": "mcs2026_gallium",
+  "unit": "kilograms, gallium content",
+  "imports_metal": {
+   "2021": 8890,
+   "2022": 11400,
+   "2023": 11400,
+   "2024": 11000,
+   "2025": 25000
+  },
+  "imports_gaas_wafers_gross": {
+   "2021": 306000,
+   "2022": 424000,
+   "2023": 163000,
+   "2024": 152000,
+   "2025": 110000
+  },
+  "consumption": {
+   "2021": 17100,
+   "2022": 19700,
+   "2023": 17800,
+   "2024": 18700,
+   "2025": 19000
+  },
+  "unit_value_usd_per_kg": {
+   "2021": 277,
+   "2022": 432,
+   "2023": 365,
+   "2024": 439,
+   "2025": 580
+  },
+  "import_sources_2021_2024": {
+   "Canada": 0.28,
+   "Japan": 0.22,
+   "China": 0.18,
+   "Germany": 0.16,
+   "Other": 0.16
+  },
+  "end_use": {
+   "Integrated circuits": 0.73,
+   "Optoelectronic devices": 0.26
+  },
+  "import_value_2025_usd": {
+   "metal": 15000000,
+   "gaas_wafers": 120000000
+  }
+ },
+ "quotes": {
+  "byproduct": "Globally, primary gallium is recovered predominantly as a byproduct of processing bauxite ores. Gallium may also be recovered as a byproduct of processing zinc ores.",
+  "china_99": "China accounted for 99% of worldwide primary low-purity gallium production.",
+  "others": "The remaining primary low-purity gallium producers outside of China included Japan and Russia. Germany, Hungary, and Kazakhstan ceased primary production in 2016, 2015, and 2013, respectively. Ukraine most likely ceased primary production in 2022.",
+  "projects": "Several new gallium production projects were announced including those in Australia, Canada, Greece, Kazakhstan, and the Republic of Korea.",
+  "lifted": "In November 2025, China lifted its ban on gallium exports to the United States for 1 year.",
+  "us_none": "No domestic primary (low-purity, unrefined) gallium has been recovered since 1987.",
+  "end_use": "ICs accounted for 73% of domestic gallium consumption, and optoelectronic devices accounted for 26%.",
+  "substitutes": "In many defense-related applications, GaAs- and GaN-based ICs are used because of their unique properties, and no effective substitutes exist for GaAs and GaN in these applications.",
+  "bauxite_content": "The average gallium content of bauxite is 50 parts per million.",
+  "doe": "In September, the U.S. Department of Energy announced as much as $6 million in funding for domestic research and development projects to help establish a domestic supply chain for gallium.",
+  "dow": "In November, the U.S. Department of War, under the Defense Production Act, Title III, granted a $29.9 million award to a U.S. company to develop a demonstration facility in Louisiana that will recover gallium and scandium from industrial waste.",
+  "exports_recovered": "After a decrease in exports for the remainder of 2023, China’s gallium exports have recovered in 2024 as export licenses have been granted.",
+  "ban_2024": "In December 2024, China banned all exports of gallium to the United States.",
+  "recoverable": "However, less than 10% of the gallium in bauxite and zinc resources is potentially recoverable.",
+  "refined": "World high-purity refined gallium production in 2024 was estimated to be about 320,000 kilograms, unchanged from the estimate for 2023. Canada, China, Japan, Slovakia, and the United States were the known principal producers of high-purity refined gallium.",
+  "china_prices": "Primary low-purity (99.99%-pure) gallium prices in China averaged $380 per kilogram in June 2024, an increase of 17% from $325 per kilogram in January 2024, and an increase of 58% from $240 per kilogram in June 2023.",
+  "remaining_low_grade": "the remaining low-grade primary gallium produced in 2022 most likely was consumed for producing magnetic materials, liquid metals and alloys, petrochemicals, pharmaceuticals and radiopharmaceuticals, and other industrial applications. Some also may have been stockpiled.",
+  "china_sources": "Approximately 95% of China’s gallium was sourced as a byproduct from bauxite during alumina production. The remaining 5% was sourced from the refining of lead and zinc ores",
+  "china_consumer": "China was the world’s leading gallium consumer, accounting for approximately 70% of worldwide consumption according to USGS estimates.",
+  "japan": "For 2022, the USGS estimated that Japan consumed about 160 t of gallium, approximately 21% of worldwide consumption, and that 58% of Japan’s imported gallium came from China.",
+  "gan_wafers": "Production of GaN wafers was concentrated in Japan, with more than 85% of sales held by three Japan-based companies",
+  "census_purity": "Import data reported by the U.S. Census Bureau do not specify purity",
+  "purity_2022": "In 2022, 100% of gallium metal consumed was at a purity level of 99.99999% to 99.999999%"
+ },
+ "quote_sources": {
+  "byproduct": "mcs2026_gallium",
+  "china_99": "mcs2026_gallium",
+  "others": "mcs2026_gallium",
+  "projects": "mcs2026_gallium",
+  "lifted": "mcs2026_gallium",
+  "us_none": "mcs2026_gallium",
+  "end_use": "mcs2026_gallium",
+  "substitutes": "mcs2026_gallium",
+  "bauxite_content": "mcs2026_gallium",
+  "doe": "mcs2026_gallium",
+  "dow": "mcs2026_gallium",
+  "exports_recovered": "mcs2025_gallium",
+  "ban_2024": "mcs2025_gallium",
+  "recoverable": "mcs2025_gallium",
+  "refined": "mcs2025_gallium",
+  "china_prices": "mcs2025_gallium",
+  "remaining_low_grade": "myb2022_gallium",
+  "china_sources": "myb2022_gallium",
+  "china_consumer": "myb2022_gallium",
+  "japan": "myb2022_gallium",
+  "gan_wafers": "myb2022_gallium",
+  "census_purity": "myb2022_gallium",
+  "purity_2022": "myb2022_gallium"
+ },
+ "controls": {
+  "no23": {
+   "source": "mofcom_2023_23",
+   "announced": "2023-07-03",
+   "in_force": "2023-08-01",
+   "licence_clause": "满足以下特性的物项，未经许可，不得出口",
+   "licence_clause_en": "items with the following characteristics may not be exported without a licence",
+   "in_force_clause": "本公告自2023年8月1日起正式实施。",
+   "gallium_items": [
+    {
+     "zh": "金属镓（单质）",
+     "en": "gallium metal (elemental)",
+     "codes": [
+      "8112929010",
+      "8112929090",
+      "8112999000"
+     ]
+    },
+    {
+     "zh": "氮化镓（包括但不限于晶片、粉末、碎料等形态）",
+     "en": "gallium nitride, including wafers, powder and scrap",
+     "codes": [
+      "2850001901",
+      "3818009001",
+      "3825690001"
+     ]
+    },
+    {
+     "zh": "氧化镓（包括但不限于多晶、单晶、晶片、外延片、粉末、碎料等形态）",
+     "en": "gallium oxide, including polycrystals, single crystals, wafers, epitaxial wafers, powder and scrap",
+     "codes": [
+      "2825909001",
+      "3818009002",
+      "3825690002"
+     ]
+    },
+    {
+     "zh": "磷化镓（包括但不限于多晶、单晶、晶片、外延片等形态）",
+     "en": "gallium phosphide, including polycrystals, single crystals, wafers and epitaxial wafers",
+     "codes": [
+      "2853904030",
+      "3818009003",
+      "3825690003"
+     ]
+    },
+    {
+     "zh": "砷化镓（包括但不限于多晶、单晶、晶片、外延片、粉末、碎料等形态）",
+     "en": "gallium arsenide, including polycrystals, single crystals, wafers, epitaxial wafers, powder and scrap",
+     "codes": [
+      "2853909026",
+      "3818009004",
+      "3825690004"
+     ]
+    },
+    {
+     "zh": "铟镓砷",
+     "en": "indium gallium arsenide",
+     "codes": [
+      "2853909028",
+      "3818009005",
+      "3825690005"
+     ]
+    },
+    {
+     "zh": "硒化镓（包括但不限于多晶、单晶、晶片、外延片、粉末、碎料等形态）",
+     "en": "gallium selenide, in the same forms",
+     "codes": [
+      "2842909024",
+      "3818009006",
+      "3825690006"
+     ]
+    },
+    {
+     "zh": "锑化镓（包括但不限于多晶、单晶、晶片、外延片、粉末、碎料等形态）",
+     "en": "gallium antimonide, in the same forms",
+     "codes": [
+      "2853909029",
+      "3818009007",
+      "3825690007"
+     ]
+    }
+   ],
+   "germanium_items_count": 6
+  },
+  "no46": {
+   "source": "mofcom_2024_46",
+   "date": "2024-12-03",
+   "clause1": "禁止两用物项对美国军事用户或军事用途出口。",
+   "clause1_en": "The export of dual-use items to US military users or for military uses is prohibited.",
+   "clause2": "原则上不予许可镓、锗、锑、超硬材料相关两用物项对美国出口；",
+   "clause2_en": "In principle, licences will not be granted for exports to the United States of dual-use items related to gallium, germanium, antimony and superhard materials;",
+   "in_force": "本公告自公布之日起正式实施。"
+  },
+  "no72": {
+   "source": "mofcom_2025_72",
+   "date": "2025-11-09",
+   "text": "经批准，自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+   "text_en": "With approval, from today until 27 November 2026, the second clause of Ministry of Commerce Announcement 2024 No. 46 is suspended.",
+   "until": "2026-11-27"
+  },
+  "no59": {
+   "source": "mofcom_2026_59",
+   "signed": "2026-11-23",
+   "published": "2026-11-24",
+   "text": "经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+   "text_en": "With approval, from 28 November 2026 to 27 January 2027, the second clause of Ministry of Commerce Announcement 2024 No. 46 is suspended.",
+   "from": "2026-11-28",
+   "until": "2027-01-27"
+  }
+ },
+ "classification": {
+  "hs2017_8112": "Beryllium, chromium, germanium, vanadium, gallium, hafnium, indium, niobium (columbium), rhenium and thallium, and articles of these metals, including waste and scrap.",
+  "hs2017_811292": "Other: Unwrought; waste and scrap; powders",
+  "hs2017_own_subheadings": [
+   "beryllium",
+   "chromium",
+   "thallium"
+  ],
+  "hs2022_8112": "Beryllium, chromium, hafnium, rhenium, thallium, cadmium, germanium, vanadium, gallium, indium and niobium (columbium), and articles of these metals, including waste and scrap.",
+  "hs2022_own_subheadings": [
+   "beryllium",
+   "chromium",
+   "hafnium",
+   "rhenium",
+   "thallium",
+   "cadmium"
+  ],
+  "eu_cn_label": "Unwrought gallium; gallium powders",
+  "us_line_label": "UNWROUGHT GALLIUM INCL POWDERS"
+ },
+ "atlas_export_controls_page": {
+  "note": "Figures read from the atlas's published export-controls study on 29 November 2026, for comparison only.",
+  "eu_tested_as": "unwrought gallium and germanium, and their powders",
+  "from_china_t_month": [
+   4.8,
+   3.5
+  ],
+  "all_origins_t_month": [
+   5.3,
+   4.3
+  ],
+  "unit_value_multiple": 1.4,
+  "bgs_china_share_2021_2023": 0.96,
+  "wmd_china_share": 0.98,
+  "suspension_status_written": "23 November 2026"
+ },
+ "us_census": {
+  "unit_quantity": "kilograms",
+  "unit_value": "US dollars, customs value",
+  "flow": "imports for consumption",
+  "line": "8112.92.1000",
+  "years": {
+   "2017": {
+    "months": [
+     "2017-01",
+     "2017-12"
+    ],
+    "kg": 20230,
+    "usd": 4412167,
+    "by_country_kg": {
+     "United Kingdom": 6175,
+     "China": 4863,
+     "Hong Kong": 2000,
+     "France": 1979,
+     "Ukraine": 1600,
+     "Russia": 1356,
+     "South Korea": 1141,
+     "Japan": 540,
+     "Singapore": 525,
+     "Denmark": 28,
+     "South Africa": 23
+    },
+    "by_country_usd": {
+     "France": 1609139,
+     "United Kingdom": 809481,
+     "China": 685573,
+     "Hong Kong": 270000,
+     "Japan": 262596,
+     "Singapore": 222983,
+     "Ukraine": 196800,
+     "Russia": 186294,
+     "South Korea": 135260,
+     "South Africa": 22060,
+     "Denmark": 11981
+    }
+   },
+   "2018": {
+    "months": [
+     "2018-01",
+     "2018-12"
+    ],
+    "kg": 32027,
+    "usd": 6377440,
+    "by_country_kg": {
+     "China": 19338,
+     "Hong Kong": 5400,
+     "Ukraine": 2560,
+     "South Korea": 1279,
+     "Germany": 1240,
+     "Japan": 1073,
+     "Russia": 507,
+     "France": 417,
+     "Estonia": 140,
+     "United Kingdom": 50,
+     "South Africa": 23
+    },
+    "by_country_usd": {
+     "China": 3426466,
+     "Hong Kong": 1254000,
+     "Japan": 389509,
+     "France": 334258,
+     "Ukraine": 314880,
+     "Germany": 306233,
+     "South Korea": 176159,
+     "Russia": 111597,
+     "Estonia": 30800,
+     "South Africa": 22975,
+     "United Kingdom": 10563
+    }
+   },
+   "2019": {
+    "months": [
+     "2019-01",
+     "2019-12"
+    ],
+    "kg": 5743,
+    "usd": 1336151,
+    "by_country_kg": {
+     "Germany": 1751,
+     "Hong Kong": 1000,
+     "Russia": 1000,
+     "Taiwan": 500,
+     "China": 494,
+     "United Kingdom": 428,
+     "Japan": 400,
+     "France": 109,
+     "Belgium": 47,
+     "South Korea": 11,
+     "Czech Republic": 3
+    },
+    "by_country_usd": {
+     "United Kingdom": 293791,
+     "Germany": 289053,
+     "Japan": 219590,
+     "Russia": 148000,
+     "Hong Kong": 140217,
+     "France": 75061,
+     "Taiwan": 74800,
+     "China": 70189,
+     "Belgium": 20086,
+     "Czech Republic": 3014,
+     "South Korea": 2350
+    }
+   },
+   "2020": {
+    "months": [
+     "2020-01",
+     "2020-12"
+    ],
+    "kg": 4434,
+    "usd": 1013964,
+    "by_country_kg": {
+     "Germany": 2632,
+     "Taiwan": 1000,
+     "Japan": 512,
+     "France": 163,
+     "Canada": 84,
+     "China": 43
+    },
+    "by_country_usd": {
+     "Germany": 427823,
+     "Japan": 311875,
+     "Taiwan": 147000,
+     "France": 92385,
+     "China": 27531,
+     "Canada": 7350
+    }
+   },
+   "2021": {
+    "months": [
+     "2021-01",
+     "2021-12"
+    ],
+    "kg": 8885,
+    "usd": 2457035,
+    "by_country_kg": {
+     "Japan": 4513,
+     "Germany": 1142,
+     "Canada": 792,
+     "Singapore": 689,
+     "China": 648,
+     "Taiwan": 500,
+     "Russia": 500,
+     "Belgium": 86,
+     "United Kingdom": 15
+    },
+    "by_country_usd": {
+     "Japan": 1446238,
+     "Germany": 278799,
+     "China": 170403,
+     "Taiwan": 167750,
+     "Canada": 164382,
+     "Russia": 130000,
+     "Singapore": 48165,
+     "Belgium": 36716,
+     "United Kingdom": 14582
+    }
+   },
+   "2022": {
+    "months": [
+     "2022-01",
+     "2022-12"
+    ],
+    "kg": 11350,
+    "usd": 4908019,
+    "by_country_kg": {
+     "China": 4300,
+     "Japan": 2377,
+     "Canada": 1718,
+     "Slovakia": 992,
+     "Taiwan": 700,
+     "Luxembourg": 400,
+     "Estonia": 357,
+     "Russia": 300,
+     "Germany": 202,
+     "United Kingdom": 4
+    },
+    "by_country_usd": {
+     "China": 1870293,
+     "Japan": 1204864,
+     "Canada": 567392,
+     "Slovakia": 443566,
+     "Taiwan": 210048,
+     "Estonia": 195257,
+     "Luxembourg": 177455,
+     "Russia": 141685,
+     "Germany": 91796,
+     "United Kingdom": 5663
+    }
+   },
+   "2023": {
+    "months": [
+     "2023-01",
+     "2023-12"
+    ],
+    "kg": 11438,
+    "usd": 4169371,
+    "by_country_kg": {
+     "Canada": 3529,
+     "Germany": 2988,
+     "China": 2034,
+     "Japan": 1438,
+     "Slovakia": 650,
+     "Russia": 424,
+     "Taiwan": 300,
+     "Luxembourg": 65,
+     "United Kingdom": 10
+    },
+    "by_country_usd": {
+     "Canada": 1265894,
+     "Germany": 1045492,
+     "China": 689575,
+     "Japan": 672163,
+     "Slovakia": 239248,
+     "Russia": 129249,
+     "Taiwan": 96000,
+     "Luxembourg": 25500,
+     "United Kingdom": 6250
+    }
+   },
+   "2024": {
+    "months": [
+     "2024-01",
+     "2024-12"
+    ],
+    "kg": 10994,
+    "usd": 4823436,
+    "by_country_kg": {
+     "Canada": 5768,
+     "Germany": 2446,
+     "Japan": 984,
+     "China": 900,
+     "Slovakia": 502,
+     "Taiwan": 216,
+     "South Korea": 100,
+     "Sweden": 78
+    },
+    "by_country_usd": {
+     "Canada": 2819994,
+     "Japan": 561752,
+     "Germany": 528764,
+     "China": 449400,
+     "Slovakia": 285145,
+     "Taiwan": 106490,
+     "South Korea": 44851,
+     "Sweden": 27040
+    }
+   },
+   "2025": {
+    "months": [
+     "2025-01",
+     "2025-12"
+    ],
+    "kg": 24071,
+    "usd": 16561630,
+    "by_country_kg": {
+     "Canada": 9307,
+     "Japan": 4564,
+     "Germany": 4418,
+     "Taiwan": 2320,
+     "Slovakia": 1218,
+     "China": 1098,
+     "Ukraine": 544,
+     "Netherlands": 500,
+     "South Korea": 100,
+     "Italy": 2
+    },
+    "by_country_usd": {
+     "Canada": 5522835,
+     "Japan": 3696523,
+     "Germany": 3101466,
+     "Taiwan": 2032149,
+     "Slovakia": 701065,
+     "China": 662350,
+     "Netherlands": 435000,
+     "Ukraine": 292500,
+     "South Korea": 114850,
+     "Italy": 2892
+    }
+   },
+   "2026": {
+    "months": [
+     "2026-01",
+     "2026-09"
+    ],
+    "kg": 26676,
+    "usd": 26992591,
+    "by_country_kg": {
+     "Canada": 12182,
+     "South Korea": 3681,
+     "Japan": 2921,
+     "China": 2372,
+     "Singapore": 2263,
+     "Germany": 1053,
+     "Slovakia": 968,
+     "Taiwan": 885,
+     "India": 241,
+     "Luxembourg": 100,
+     "United Kingdom": 8,
+     "France": 1,
+     "Czech Republic": 1
+    },
+    "by_country_usd": {
+     "Canada": 14451927,
+     "China": 4308800,
+     "Japan": 2031793,
+     "Slovakia": 1805183,
+     "South Korea": 1474421,
+     "Germany": 1367569,
+     "Taiwan": 977625,
+     "India": 206845,
+     "Singapore": 201630,
+     "Luxembourg": 149237,
+     "United Kingdom": 11647,
+     "France": 3891,
+     "Czech Republic": 2023
+    }
+   }
+  },
+  "china_monthly_kg": {
+   "2023-03": 10,
+   "2023-04": 200,
+   "2023-05": 820,
+   "2023-06": 500,
+   "2023-07": 4,
+   "2023-08": 0,
+   "2023-09": 0,
+   "2023-10": 0,
+   "2023-11": 0,
+   "2023-12": 500,
+   "2024-01": 100,
+   "2024-02": 0,
+   "2024-03": 0,
+   "2024-04": 500,
+   "2024-05": 0,
+   "2024-06": 0,
+   "2024-07": 0,
+   "2024-08": 0,
+   "2024-09": 0,
+   "2024-10": 0,
+   "2024-11": 300,
+   "2024-12": 0,
+   "2025-02": 95,
+   "2025-03": 1000,
+   "2025-04": 0,
+   "2025-05": 0,
+   "2025-06": 0,
+   "2025-07": 3,
+   "2025-08": 0,
+   "2025-09": 0,
+   "2025-10": 0,
+   "2025-11": 0,
+   "2025-12": 0,
+   "2026-03": 1,
+   "2026-04": 260,
+   "2026-05": 210,
+   "2026-06": 466,
+   "2026-07": 1275,
+   "2026-08": 160,
+   "2026-09": 0
+  },
+  "basket_8112_92_by_line": {
+   "2017": {
+    "8112920600": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 2511741,
+     "kg": 46414
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 4412167,
+     "kg": 20230
+    },
+    "8112922000": {
+     "description": "UNWROUGHT HAFNIUM INCL POWDERS",
+     "usd": 42126353,
+     "kg": 113443
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 26882564,
+     "kg": 126898
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 65726933,
+     "kg": 1412931
+    },
+    "8112925000": {
+     "description": "UNWROUGHT RHENIUM INCL POWDERS",
+     "usd": 71111843,
+     "kg": 26715
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 7121256,
+     "kg": 7184
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 2197586,
+     "kg": 1928
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 2601452,
+     "kg": 78971
+    }
+   },
+   "2018": {
+    "8112920600": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 3619844,
+     "kg": 85766
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 6377440,
+     "kg": 32027
+    },
+    "8112922000": {
+     "description": "UNWROUGHT HAFNIUM INCL POWDERS",
+     "usd": 31359730,
+     "kg": 41826
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 39359769,
+     "kg": 125358
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 82054938,
+     "kg": 1801666
+    },
+    "8112925000": {
+     "description": "UNWROUGHT RHENIUM INCL POWDERS",
+     "usd": 66437558,
+     "kg": 32025
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 10683892,
+     "kg": 8847
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 2321130,
+     "kg": 1258
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 2205291,
+     "kg": 37429
+    }
+   },
+   "2019": {
+    "8112920600": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 4933474,
+     "kg": 112520
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 1336151,
+     "kg": 5743
+    },
+    "8112922000": {
+     "description": "UNWROUGHT HAFNIUM INCL POWDERS",
+     "usd": 21673500,
+     "kg": 32322
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 18363422,
+     "kg": 94838
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 79153744,
+     "kg": 1691455
+    },
+    "8112925000": {
+     "description": "UNWROUGHT RHENIUM INCL POWDERS",
+     "usd": 55899621,
+     "kg": 31521
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 13243777,
+     "kg": 10925
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 2797647,
+     "kg": 1683
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 4096609,
+     "kg": 57761
+    }
+   },
+   "2020": {
+    "8112920600": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 4264172,
+     "kg": 71546
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 1013964,
+     "kg": 4434
+    },
+    "8112922000": {
+     "description": "UNWROUGHT HAFNIUM INCL POWDERS",
+     "usd": 10314463,
+     "kg": 16227
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 18676886,
+     "kg": 115319
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 56772733,
+     "kg": 1219210
+    },
+    "8112925000": {
+     "description": "UNWROUGHT RHENIUM INCL POWDERS",
+     "usd": 29460710,
+     "kg": 15875
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 12337544,
+     "kg": 13296
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 3247502,
+     "kg": 2874
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 74810,
+     "kg": 315
+    }
+   },
+   "2021": {
+    "8112920600": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 3745782,
+     "kg": 78628
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 2457035,
+     "kg": 8885
+    },
+    "8112922000": {
+     "description": "UNWROUGHT HAFNIUM INCL POWDERS",
+     "usd": 14339097,
+     "kg": 23045
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 27086643,
+     "kg": 157951
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 56705612,
+     "kg": 1249594
+    },
+    "8112925000": {
+     "description": "UNWROUGHT RHENIUM INCL POWDERS",
+     "usd": 28171030,
+     "kg": 15887
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 13561539,
+     "kg": 38118
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 2457526,
+     "kg": 1223
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 248989,
+     "kg": 979
+    }
+   },
+   "2022": {
+    "8112920700": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 3652312,
+     "kg": 72471
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 4908019,
+     "kg": 11350
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 35374738,
+     "kg": 201610
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 94213166,
+     "kg": 1992462
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 18076559,
+     "kg": 15113
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 520565,
+     "kg": 339
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 1930636,
+     "kg": 33603
+    }
+   },
+   "2023": {
+    "8112920700": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 39614380,
+     "kg": 167470
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 4169371,
+     "kg": 11438
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 36715486,
+     "kg": 218830
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 118715110,
+     "kg": 2406786
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 19941655,
+     "kg": 14939
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 6138553,
+     "kg": 5728
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 1218185,
+     "kg": 20779
+    }
+   },
+   "2024": {
+    "8112920700": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 21700343,
+     "kg": 117002
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 4823436,
+     "kg": 10994
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 64764036,
+     "kg": 219618
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 140357672,
+     "kg": 2518542
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 23044875,
+     "kg": 11025
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 10115047,
+     "kg": 7850
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 1155732,
+     "kg": 10229
+    }
+   },
+   "2025": {
+    "8112920700": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 6297623,
+     "kg": 77181
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 16561630,
+     "kg": 24071
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 67741683,
+     "kg": 206504
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 93947449,
+     "kg": 1574563
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 17134887,
+     "kg": 6341
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 2275575,
+     "kg": 873
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 2007442,
+     "kg": 23532
+    }
+   },
+   "2026": {
+    "8112920700": {
+     "description": "BASE METALS, WASTE AND SCRAP, NESOI",
+     "usd": 3433407,
+     "kg": 34171
+    },
+    "8112921000": {
+     "description": "UNWROUGHT GALLIUM INCL POWDERS",
+     "usd": 26992591,
+     "kg": 26676
+    },
+    "8112923000": {
+     "description": "UNWROUGHT INDIUM INCL POWDERS",
+     "usd": 114203114,
+     "kg": 175782
+    },
+    "8112924000": {
+     "description": "UNWROUGHT NIOBIUM (COLUMBIUM) INCL POWDERS",
+     "usd": 49623304,
+     "kg": 738437
+    },
+    "8112926000": {
+     "description": "GERMANIUM UNWROUGHT",
+     "usd": 18605210,
+     "kg": 3866
+    },
+    "8112926500": {
+     "description": "GERMANIUM POWDER",
+     "usd": 4898401,
+     "kg": 964
+    },
+    "8112927000": {
+     "description": "VANADIUM AND ARTICLES THEREOF, UNWROUGHT, POWDERS, EXCEPT WASTE AND SCRAP",
+     "usd": 2406779,
+     "kg": 35899
+    }
+   }
+  }
+ },
+ "us_census_gaas_wafers_doped": {
+  "line": "3818.00.0010",
+  "description": "GALLIUM ARSENIDE WAFERS, DOPED",
+  "years": {
+   "2019": {
+    "months": [
+     "2019-01",
+     "2019-12"
+    ],
+    "kg": 271674,
+    "usd": 171762878,
+    "by_country_usd": {
+     "France": 64049212,
+     "Taiwan": 44563019,
+     "Japan": 22160334,
+     "Germany": 20090307,
+     "Finland": 8949523,
+     "China": 7036027,
+     "United Kingdom": 2076761,
+     "South Korea": 1444504,
+     "Singapore": 277175,
+     "Italy": 197729,
+     "Denmark": 194903,
+     "Canada": 125634,
+     "Poland": 121323,
+     "Malaysia": 91240,
+     "Norway": 72436,
+     "Israel": 64500,
+     "Belgium": 47955,
+     "Ireland": 42556,
+     "Austria": 41297,
+     "Russia": 36907,
+     "Indonesia": 32704,
+     "Faroe Islands": 16013,
+     "Netherlands": 12390,
+     "Switzerland": 6790,
+     "Spain": 6741,
+     "Thailand": 4898
+    },
+    "by_country_kg": {
+     "Germany": 125382,
+     "France": 52774,
+     "Taiwan": 41126,
+     "Indonesia": 21000,
+     "Japan": 12418,
+     "China": 6697,
+     "Finland": 5601,
+     "South Korea": 2411,
+     "Belgium": 1725,
+     "United Kingdom": 635,
+     "Italy": 485,
+     "Singapore": 441,
+     "Denmark": 402,
+     "Poland": 175,
+     "Spain": 145,
+     "Malaysia": 108,
+     "Austria": 39,
+     "Israel": 28,
+     "Canada": 20,
+     "Switzerland": 14,
+     "Faroe Islands": 13,
+     "Russia": 13,
+     "Ireland": 10,
+     "Netherlands": 5,
+     "Norway": 4,
+     "Thailand": 3
+    }
+   },
+   "2020": {
+    "months": [
+     "2020-01",
+     "2020-12"
+    ],
+    "kg": 178284,
+    "usd": 157482854,
+    "by_country_usd": {
+     "Taiwan": 71078078,
+     "Japan": 21609652,
+     "Germany": 18471795,
+     "France": 18078913,
+     "South Korea": 7961193,
+     "Italy": 6675779,
+     "China": 5206024,
+     "Finland": 4812474,
+     "United Kingdom": 2004616,
+     "Belgium": 429608,
+     "Poland": 293170,
+     "Austria": 249025,
+     "Denmark": 198366,
+     "Singapore": 164228,
+     "Netherlands": 100687,
+     "Malaysia": 65060,
+     "Switzerland": 45185,
+     "India": 9642,
+     "Russia": 7000,
+     "Canada": 6000,
+     "Ireland": 4002,
+     "Hungary": 3600,
+     "Barbados": 3550,
+     "Israel": 3000,
+     "Lithuania": 2207
+    },
+    "by_country_kg": {
+     "Germany": 55043,
+     "Taiwan": 50886,
+     "Italy": 20979,
+     "Japan": 16647,
+     "South Korea": 11715,
+     "France": 7746,
+     "China": 6550,
+     "Finland": 2931,
+     "Austria": 1480,
+     "United Kingdom": 1058,
+     "Netherlands": 1014,
+     "Belgium": 987,
+     "Malaysia": 512,
+     "Switzerland": 392,
+     "Singapore": 160,
+     "Poland": 117,
+     "Denmark": 33,
+     "Canada": 12,
+     "Barbados": 8,
+     "India": 5,
+     "Lithuania": 3,
+     "Israel": 3,
+     "Ireland": 1,
+     "Hungary": 1,
+     "Russia": 1
+    }
+   },
+   "2021": {
+    "months": [
+     "2021-01",
+     "2021-12"
+    ],
+    "kg": 305981,
+    "usd": 207433363,
+    "by_country_usd": {
+     "Taiwan": 93814463,
+     "France": 28373713,
+     "Japan": 27868965,
+     "Germany": 24990218,
+     "South Korea": 9218109,
+     "China": 8530016,
+     "Finland": 5756345,
+     "Italy": 4642247,
+     "United Kingdom": 2448072,
+     "Malaysia": 562562,
+     "Belgium": 334114,
+     "Singapore": 313947,
+     "Denmark": 259352,
+     "Switzerland": 83590,
+     "Netherlands": 67794,
+     "Canada": 39000,
+     "Ireland": 26775,
+     "Israel": 24146,
+     "Poland": 21417,
+     "Austria": 19952,
+     "Russia": 15720,
+     "Sweden": 9039,
+     "Ukraine": 8390,
+     "Mexico": 3192,
+     "Hungary": 2225
+    },
+    "by_country_kg": {
+     "Finland": 122507,
+     "Taiwan": 71232,
+     "Germany": 27075,
+     "Italy": 22255,
+     "China": 15894,
+     "France": 14348,
+     "Japan": 14189,
+     "South Korea": 14014,
+     "United Kingdom": 2838,
+     "Switzerland": 504,
+     "Singapore": 420,
+     "Malaysia": 200,
+     "Canada": 100,
+     "Belgium": 90,
+     "Mexico": 76,
+     "Netherlands": 73,
+     "Denmark": 56,
+     "Ukraine": 37,
+     "Israel": 31,
+     "Poland": 19,
+     "Austria": 9,
+     "Russia": 9,
+     "Sweden": 2,
+     "Ireland": 2,
+     "Hungary": 1
+    }
+   },
+   "2022": {
+    "months": [
+     "2022-01",
+     "2022-12"
+    ],
+    "kg": 421834,
+    "usd": 199659991,
+    "by_country_usd": {
+     "Taiwan": 103232396,
+     "Germany": 25022218,
+     "Japan": 22314662,
+     "France": 14749122,
+     "South Korea": 11836000,
+     "China": 11489379,
+     "Finland": 4393478,
+     "Italy": 2508436,
+     "United Kingdom": 2178442,
+     "Malaysia": 919320,
+     "Belgium": 337651,
+     "Denmark": 232226,
+     "Singapore": 138466,
+     "Sweden": 91736,
+     "Canada": 50832,
+     "Netherlands": 44081,
+     "Norway": 33362,
+     "Austria": 23123,
+     "Ireland": 13020,
+     "Switzerland": 13000,
+     "Czech Republic": 12591,
+     "Poland": 7685,
+     "Slovakia": 6805,
+     "Israel": 5125,
+     "Mexico": 3835,
+     "Philippines": 3000
+    },
+    "by_country_kg": {
+     "Finland": 239513,
+     "Taiwan": 68406,
+     "Germany": 45309,
+     "China": 24550,
+     "South Korea": 18708,
+     "Japan": 12255,
+     "France": 4497,
+     "Italy": 3916,
+     "United Kingdom": 1844,
+     "Malaysia": 1441,
+     "Singapore": 761,
+     "Belgium": 224,
+     "Netherlands": 184,
+     "Denmark": 126,
+     "Israel": 32,
+     "Canada": 21,
+     "Sweden": 9,
+     "Austria": 8,
+     "Poland": 8,
+     "Ireland": 5,
+     "Mexico": 5,
+     "Slovakia": 4,
+     "Norway": 3,
+     "Philippines": 2,
+     "Switzerland": 2,
+     "Czech Republic": 1
+    }
+   },
+   "2023": {
+    "months": [
+     "2023-01",
+     "2023-12"
+    ],
+    "kg": 142169,
+    "usd": 117698826,
+    "by_country_usd": {
+     "Taiwan": 53519144,
+     "Japan": 14874645,
+     "Germany": 14593215,
+     "South Korea": 8793810,
+     "Finland": 4990408,
+     "China": 4978905,
+     "Italy": 4622413,
+     "France": 4489693,
+     "United Kingdom": 3889987,
+     "Belgium": 1079704,
+     "Malaysia": 871723,
+     "Switzerland": 349533,
+     "Singapore": 274339,
+     "Romania": 75934,
+     "Norway": 70151,
+     "Sweden": 47400,
+     "Poland": 41158,
+     "Canada": 39267,
+     "Israel": 30800,
+     "Hong Kong": 23944,
+     "Vietnam": 18972,
+     "Austria": 17181,
+     "Cameroon": 3500,
+     "Denmark": 3000
+    },
+    "by_country_kg": {
+     "Taiwan": 49599,
+     "Germany": 18842,
+     "Italy": 16346,
+     "Vietnam": 15062,
+     "South Korea": 14627,
+     "China": 8939,
+     "Japan": 8397,
+     "Finland": 4330,
+     "Malaysia": 2575,
+     "France": 1272,
+     "United Kingdom": 812,
+     "Belgium": 587,
+     "Singapore": 490,
+     "Switzerland": 112,
+     "Romania": 99,
+     "Poland": 25,
+     "Sweden": 14,
+     "Canada": 11,
+     "Hong Kong": 8,
+     "Austria": 6,
+     "Cameroon": 6,
+     "Israel": 5,
+     "Norway": 3,
+     "Denmark": 2
+    }
+   },
+   "2024": {
+    "months": [
+     "2024-01",
+     "2024-12"
+    ],
+    "kg": 151080,
+    "usd": 131280956,
+    "by_country_usd": {
+     "Taiwan": 54080641,
+     "France": 24653578,
+     "Japan": 15378989,
+     "Germany": 14551530,
+     "South Korea": 7977815,
+     "Italy": 5382899,
+     "Finland": 4543782,
+     "United Kingdom": 2055701,
+     "Switzerland": 1017825,
+     "Malaysia": 541395,
+     "Singapore": 290553,
+     "Belgium": 225007,
+     "Austria": 157621,
+     "Canada": 131639,
+     "Norway": 81792,
+     "Netherlands": 46533,
+     "Denmark": 35550,
+     "Saudi Arabia": 34000,
+     "Israel": 29170,
+     "Poland": 28302,
+     "Sweden": 15000,
+     "Ukraine": 8393,
+     "Slovakia": 7200,
+     "Hungary": 3745,
+     "Bulgaria": 2296
+    },
+    "by_country_kg": {
+     "Taiwan": 61526,
+     "Finland": 33372,
+     "South Korea": 13307,
+     "Germany": 11299,
+     "Japan": 9418,
+     "Italy": 8525,
+     "France": 8384,
+     "United Kingdom": 1716,
+     "Austria": 873,
+     "Malaysia": 857,
+     "Singapore": 474,
+     "Belgium": 381,
+     "Netherlands": 245,
+     "Saudi Arabia": 242,
+     "Switzerland": 204,
+     "Canada": 141,
+     "Bulgaria": 30,
+     "Norway": 24,
+     "Israel": 23,
+     "Ukraine": 21,
+     "Hungary": 10,
+     "Denmark": 4,
+     "Slovakia": 2,
+     "Sweden": 1,
+     "Poland": 1
+    }
+   },
+   "2025": {
+    "months": [
+     "2025-01",
+     "2025-12"
+    ],
+    "kg": 103305,
+    "usd": 117557596,
+    "by_country_usd": {
+     "Taiwan": 69032734,
+     "Japan": 16679695,
+     "Germany": 13051411,
+     "France": 4219156,
+     "Italy": 3808092,
+     "United Kingdom": 3277168,
+     "Switzerland": 3141495,
+     "Finland": 2181832,
+     "South Korea": 777517,
+     "Vietnam": 432000,
+     "Singapore": 260630,
+     "Belgium": 180873,
+     "Ukraine": 132450,
+     "Poland": 100205,
+     "Slovakia": 87560,
+     "Israel": 55314,
+     "Malaysia": 43896,
+     "Bulgaria": 32999,
+     "Canada": 30973,
+     "Denmark": 16326,
+     "Philippines": 7800,
+     "Netherlands": 3000,
+     "Czech Republic": 2386,
+     "Hungary": 2084
+    },
+    "by_country_kg": {
+     "Taiwan": 52448,
+     "Japan": 17333,
+     "Germany": 9278,
+     "Vietnam": 8460,
+     "Italy": 5441,
+     "Belgium": 3525,
+     "United Kingdom": 1804,
+     "Finland": 1607,
+     "France": 1549,
+     "South Korea": 795,
+     "Switzerland": 559,
+     "Ukraine": 215,
+     "Slovakia": 70,
+     "Philippines": 49,
+     "Singapore": 33,
+     "Malaysia": 28,
+     "Poland": 26,
+     "Bulgaria": 26,
+     "Hungary": 20,
+     "Czech Republic": 14,
+     "Canada": 13,
+     "Denmark": 7,
+     "Israel": 3,
+     "Netherlands": 2
+    }
+   },
+   "2026": {
+    "months": [
+     "2026-01",
+     "2026-09"
+    ],
+    "kg": 70391,
+    "usd": 85457396,
+    "by_country_usd": {
+     "Taiwan": 54389892,
+     "Japan": 14196771,
+     "Germany": 8948213,
+     "Switzerland": 3486274,
+     "United Kingdom": 1804949,
+     "South Korea": 899426,
+     "Finland": 484694,
+     "Singapore": 288326,
+     "Italy": 208542,
+     "Ukraine": 173900,
+     "Slovakia": 148713,
+     "France": 124848,
+     "Malaysia": 117336,
+     "Canada": 65534,
+     "Poland": 30720,
+     "Sweden": 30195,
+     "Belgium": 23938,
+     "Netherlands": 20373,
+     "Mexico": 8500,
+     "Czech Republic": 4000,
+     "Austria": 2252
+    },
+    "by_country_kg": {
+     "Taiwan": 53030,
+     "Japan": 6649,
+     "Germany": 4358,
+     "South Korea": 1860,
+     "United Kingdom": 1636,
+     "Singapore": 887,
+     "Switzerland": 523,
+     "Italy": 342,
+     "Ukraine": 257,
+     "Finland": 212,
+     "Belgium": 136,
+     "Malaysia": 127,
+     "Slovakia": 105,
+     "Mexico": 95,
+     "France": 77,
+     "Netherlands": 53,
+     "Canada": 20,
+     "Austria": 9,
+     "Czech Republic": 8,
+     "Poland": 5,
+     "Sweden": 2
+    }
+   }
+  }
+ },
+ "us_census_gaas_wafers_undoped": {
+  "line": "2853.90.9010",
+  "description": "GALLIUM ARSENIDE WAFERS, UNDOPED",
+  "years": {
+   "2022": {
+    "kg": 1939,
+    "usd": 16275,
+    "by_country_kg": {
+     "China": 1539,
+     "Canada": 400
+    }
+   },
+   "2023": {
+    "kg": 21026,
+    "usd": 517531,
+    "by_country_kg": {
+     "Taiwan": 18552,
+     "China": 1255,
+     "Singapore": 1119
+    }
+   },
+   "2024": {
+    "kg": 194,
+    "usd": 60974,
+    "by_country_kg": {
+     "Taiwan": 187,
+     "Slovakia": 6,
+     "China": 1
+    }
+   },
+   "2025": {
+    "kg": 495351,
+    "usd": 208515,
+    "by_country_kg": {
+     "China": 483295,
+     "Taiwan": 12041,
+     "Slovakia": 8
+    }
+   },
+   "2026": {
+    "kg": 734709,
+    "usd": 225637,
+    "by_country_kg": {
+     "China": 707483,
+     "Slovakia": 27187,
+     "Japan": 36
+    }
+   }
+  }
+ },
+ "eu_comext": {
+  "line": "CN 8112 92 89, Unwrought gallium; gallium powders",
+  "unit_quantity": "kilograms",
+  "unit_value": "euros",
+  "flow": "imports of the EU from outside the EU (partner rows; EU members left out)",
+  "years": {
+   "2019": {
+    "by_partner_kg": {
+     "China": 20479.0,
+     "United States": 3116.0,
+     "Ukraine": 1243.0,
+     "Taiwan": 485.0,
+     "United Kingdom": 450.0,
+     "Singapore": 55.0,
+     "Russia": 25.0,
+     "Brazil": 3.0
+    },
+    "by_partner_eur": {
+     "Brazil": 1821,
+     "China": 3733925,
+     "United Kingdom": 95956,
+     "Russia": 3556,
+     "Singapore": 21338,
+     "Taiwan": 53639,
+     "Ukraine": 154021,
+     "United States": 435094
+    },
+    "extra_eu_kg": 25856.0,
+    "extra_eu_eur": 4499350
+   },
+   "2020": {
+    "by_partner_kg": {
+     "China": 35713.0,
+     "Taiwan": 1260.0,
+     "Ukraine": 1098.0,
+     "Russia": 910.0,
+     "United States": 486.0,
+     "South Korea": 247.0,
+     "Canada": 113.0,
+     "United Kingdom": 107.0,
+     "Singapore": 27.0,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 13.0,
+     "South Africa (incl. Namibia 'NA' -> 1989)": 5.0,
+     "Japan": 3.0
+    },
+    "by_partner_eur": {
+     "Canada": 24244,
+     "China": 5987006,
+     "United Kingdom": 30833,
+     "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)": 8648,
+     "India": 154,
+     "Japan": 5344,
+     "South Korea": 152358,
+     "Russia": 122744,
+     "Singapore": 2015,
+     "Taiwan": 140225,
+     "Ukraine": 115496,
+     "United States": 353878,
+     "South Africa (incl. Namibia 'NA' -> 1989)": 3161
+    },
+    "extra_eu_kg": 39982.0,
+    "extra_eu_eur": 6946106
+   },
+   "2021": {
+    "by_partner_kg": {
+     "China": 41950.0,
+     "Canada": 5008.0,
+     "Russia": 1435.0,
+     "Ukraine": 840.0,
+     "United States": 422.0,
+     "Taiwan": 170.0,
+     "Japan": 120.0,
+     "United Kingdom": 49.0,
+     "Hong Kong": 4.0
+    },
+    "by_partner_eur": {
+     "Canada": 792978,
+     "China": 7428984,
+     "United Kingdom": 35150,
+     "Hong Kong": 7000,
+     "Japan": 56231,
+     "Russia": 168314,
+     "Taiwan": 41992,
+     "Ukraine": 132387,
+     "United States": 130665
+    },
+    "extra_eu_kg": 49998.0,
+    "extra_eu_eur": 8793701
+   },
+   "2022": {
+    "by_partner_kg": {
+     "China": 48624.0,
+     "United States": 937.0,
+     "Canada": 659.0,
+     "Russia": 561.0,
+     "United Kingdom": 21.0,
+     "Japan": 6.0
+    },
+    "by_partner_eur": {
+     "Canada": 104656,
+     "China": 15013134,
+     "United Kingdom": 6254,
+     "Japan": 9069,
+     "Russia": 197879,
+     "United States": 172222
+    },
+    "extra_eu_kg": 50808.0,
+    "extra_eu_eur": 15503214
+   },
+   "2023": {
+    "by_partner_kg": {
+     "China": 17318.0,
+     "Russia": 2740.0,
+     "Canada": 1063.0,
+     "Japan": 382.0,
+     "United States": 187.0,
+     "Hong Kong": 150.0,
+     "United Kingdom": 16.0,
+     "Taiwan": 11.0,
+     "Ukraine": 2.0
+    },
+    "by_partner_eur": {
+     "Canada": 152681,
+     "China": 6176969,
+     "United Kingdom": 19892,
+     "Hong Kong": 40747,
+     "Japan": 184684,
+     "Russia": 541620,
+     "Taiwan": 5859,
+     "Ukraine": 818,
+     "United States": 143232
+    },
+    "extra_eu_kg": 21869.0,
+    "extra_eu_eur": 7266502
+   },
+   "2024": {
+    "by_partner_kg": {
+     "China": 24466.0,
+     "Canada": 3531.0,
+     "Russia": 2906.0,
+     "Japan": 295.0,
+     "United States": 214.0,
+     "Taiwan": 100.0,
+     "India": 45.0,
+     "United Kingdom": 6.0,
+     "Switzerland": 4.0,
+     "Algeria": 4.0
+    },
+    "by_partner_eur": {
+     "Canada": 1738796,
+     "Switzerland": 2207,
+     "China": 7646901,
+     "Algeria": 313,
+     "United Kingdom": 6353,
+     "India": 1698,
+     "Japan": 66698,
+     "Russia": 1483901,
+     "Türkiye": 92,
+     "Taiwan": 41118,
+     "United States": 267502
+    },
+    "extra_eu_kg": 31571.0,
+    "extra_eu_eur": 11255579
+   },
+   "2025": {
+    "by_partner_kg": {
+     "China": 17441.0,
+     "Canada": 2877.0,
+     "Russia": 1055.0,
+     "United Kingdom": 277.0,
+     "Taiwan": 274.0,
+     "South Korea": 182.0,
+     "United States": 167.0,
+     "Switzerland": 162.0,
+     "Japan": 107.0,
+     "Australia": 1.0,
+     "Malaysia": 1.0
+    },
+    "by_partner_eur": {
+     "Australia": 3300,
+     "Canada": 936385,
+     "Switzerland": 99236,
+     "China": 6284913,
+     "United Kingdom": 184022,
+     "Japan": 84854,
+     "South Korea": 90269,
+     "Malaysia": 3403,
+     "Russia": 128476,
+     "Taiwan": 167078,
+     "United States": 207109
+    },
+    "extra_eu_kg": 22544.0,
+    "extra_eu_eur": 8189045
+   }
+  },
+  "basket_811292_extra_eu": {
+   "2024": {
+    "kg": 2195691,
+    "eur": 147742784
+   },
+   "2025": {
+    "kg": 1400016,
+    "eur": 113123609
+   }
+  }
+ },
+ "trade_boundaries": {
+  "811292": "A basket. Under HS 2017, used here, it holds unwrought metal, powders, waste and scrap of germanium, vanadium, gallium, hafnium, indium, niobium and rhenium; HS 2022 moved hafnium and rhenium out. In US imports of 2024 gallium was under 2% of the value. Not a gallium series."
+ }
+}
