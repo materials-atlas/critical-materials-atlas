@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/fluorine-chain/fluorine-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Fluorine · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>USGS writes: “$q_fluorine” Fluorspar is calcium fluoride, sold in two main grades. “$q_grade” Fluorspar with 97% or less calcium fluoride is called metallurgical grade, and is used mostly as a flux in steelmaking. Hydrogen fluoride is then made into refrigerants, fluoropolymers, the fluorides used in aluminium smelting, the salts in lithium-ion battery electrolyte and the etching chemicals used to make semiconductors. A second source of fluorine is fluorosilicic acid, recovered at plants that make phosphoric acid from phosphate rock. This note keeps the two grades of fluorspar (customs codes 252922 and 252921), hydrogen fluoride (281111) and the chemicals made from it apart, and gives the code with every trade figure. Battery cells are covered by the atlas's <a href="../battery-chain/battery-chain">battery-chain study</a> and phosphate rock and phosphoric acid by the <a href="../phosphate-food-chain/phosphate-food-chain">phosphate study</a>; neither is repeated here. $s_myb2022</p>
+  <p><strong>Finding.</strong> China leads fluorspar output but not fluorspar trade. On USGS figures China produced $cn24 of world fluorspar output in 2024. It is a net importer of the mineral: in $trade_year it bought $cn_imp_t tonnes of fluorspar abroad (252921 and 252922) and sold $cn_exp_t, and it took $met_cn_imp of world imports of the metallurgical grade, $met_cn_mn of that from Mongolia. Of the acid grade traded in $trade_year, China sold $acid_cn by weight, down from $acid_cn19 in 2019; Mexico ($acid_mx) and South Africa ($acid_za) sold most of it. China's large share of trade is one step further on. It sold $hf_cn of the hydrogen fluoride traded by weight (281111), and that was $hf_jp of what Japan bought and $hf_kr of what South Korea bought, while the United States bought $hf_us_mx of its hydrogen fluoride from Mexico. In the customs code that holds lithium hexafluorophosphate, the battery electrolyte salt, with other complex fluorine salts (282690), China sold $cs_cn. No source read for this note gives hydrogen fluoride output by country, or a world figure for fluorine recovered from phosphate rock. $s_mcs2026 $s_baci</p>
+
+  <h2>China's share differs by stage and by measure</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share at each stage of the fluorine chain">
+    <table>
+      <caption>China's share by stage, with the year, what is counted and the source. The shares come from different sources and denominators and do not add up along the chain. Quotation marks show where a source gives words, not a number.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">Year</th><th scope="col">China's share</th><th scope="col">What is counted</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$stage_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Where fluorspar is produced</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Fluorspar production, 2024 and 2025">
+    <table>
+      <caption>Fluorspar output by country, thousand tonnes of all grades, and share of the published world total. USGS, 2026 edition: figures are estimates except Mexico for 2024, which is reported; world totals are rounded and the United States is not reported. The last column gives the 2025 edition's first figure for 2024.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share</th><th scope="col" class="n">2025</th><th scope="col" class="n">Share</th><th scope="col" class="n">2024, 2025 edition</th></tr></thead>
+      <tbody>
+$mine_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The 2026 USGS edition puts China at $cn24_t million tonnes of the $w24_t million tonnes of fluorspar produced in 2024, which is $cn24. For 2025 China's estimate is unchanged, against a world total rounded to $w25_t million tonnes; that is $cn25 of the rounded total, or $cn25_rows of the sum of the country rows ($w25_rows million tonnes). On the same edition's figures Mexico had $mx24 in 2024 ($mx24_t thousand tonnes) and Mongolia $mn24 ($mn24_t thousand tonnes); for 2025 both are given at $mx25_t thousand tonnes. $s_mcs2026</p>
+  <p>The figures for 2024 moved between editions. USGS writes: “$q_rev” The 2025 edition had given a world total of $rev_w_old million tonnes for 2024; the 2026 edition gives $rev_w_new. Mexico went from $rev_mx_old to $rev_mx_new thousand tonnes, Mongolia from $rev_mn_old to $rev_mn_new and China from $rev_cn_old to $rev_cn_new, so on the 2025 edition China's 2024 share was $rev_share_old. $s_mcs2025 $s_mcs2026</p>
+  <p>Grades matter here, and the world figures do not separate them. In the 2022 yearbook table, the latest that lists grades, $unspec22 of the $w22_t million tonnes produced worldwide was “other and unspecified”: China reports one figure with no split by grade. The grades that were reported came to $acid22_t million tonnes of acid grade and $met22_t million tonnes of metallurgical grade. Acid grade was $mx_acid22 of Mexico's output in 2022 and $za_acid22 of South Africa's, but $mn_acid22 of Mongolia's $mn22_t tonnes. The yearbook adds of the metallurgical grade's use as steel flux: “$q_metspar” So no source read gives China's share of world acid-grade output, the grade that feeds hydrogen fluoride. $s_myb2022</p>
+  <p>On China's own supply, USGS writes for 2025: “$q_cn_supply” It adds: “$q_xinjiang” and “$q_canada” $s_mcs2026</p>
+  <p>Reserves are less concentrated than output. The 2026 edition gives China $res_cn_t thousand tonnes of a world $res_w_t, or $res_cn, after a revision from $res_cn_old_t in the 2025 edition, and Mexico $res_mx. Fluorine also sits in phosphate rock: “$q_phos” and “$q_phos_res” $s_mcs2026</p>
+
+  <h2>China's share of output, year by year</h2>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_history</div>
+    <figcaption class="note">China's share of world fluorspar output, all grades. Each year is taken from the latest USGS edition read that covers it: Minerals Yearbook 2022 for 2018 to 2022, Mineral Commodity Summaries 2025 for 2023 and 2026 (teal) for 2024 and 2025. 2025 is an estimate against a rounded world total.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of world fluorspar output by year">
+    <table>
+      <caption>China's share of world fluorspar output by year, and the USGS edition each year is read from.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">China's share</th><th scope="col" class="n">Edition</th></tr></thead>
+      <tbody>
+$hist_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On USGS figures China's share was $yb18 in 2018, reached $yb22 in 2022 and was $cn23 in 2023 and $cn24 in 2024; China's tonnage stayed between $cn_min and $cn_max million tonnes from 2021 to 2025, while Mexico's estimate rose from $mx22_t thousand tonnes in 2022 to $mx24_t in 2024 and Mongolia's from $mn22_kt to $mn24_t. These are estimates read from three editions, and the 2024 world total alone was revised by $rev_w_pct between editions. $s_myb2022 $s_mcs2025 $s_mcs2026</p>
+  <p class="note">The previous version of this page charted a rise in China's share from 37% in 2000 to a peak of $old23 in 2023 and $old24 in 2024, taken from the British Geological Survey's statistics without naming them. Those figures for 2000 and 2010 added the agency's import and export rows to its production rows: counted that way China had $bgs_all00 of the total in 2000 and $bgs_all10 in 2010, and Japan, which has no production row in the agency's table, appeared with its imports of $bgs_jp00 tonnes. Counting production rows only, China's share of the countries the agency lists was $bgs00 in 2000, $bgs10 in 2010 and $bgs24 in 2024. The agency's 2024 figures add to $bgs_sum24 million tonnes and give Mongolia $bgs_mn24 tonnes, against $mn24_t thousand tonnes in the USGS table, which is the main reason its share for China is higher. $s_bgs</p>
+
+  <h2>China buys fluorspar and sells hydrogen fluoride</h2>
+  <p>The table sets the leading exporter of each form beside the share that each of six markets bought from it. Trade is by customs net weight of the product. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets. What each code holds matters. The two fluorspar codes divide at 97% calcium fluoride. Hydrogen fluoride (281111) is recorded by the weight of the product, anhydrous or in solution, and electronic grades are not separated. The residual code for complex fluorine salts (282690) holds lithium hexafluorophosphate with other salts; the US International Trade Commission also counts that salt under two codes for chemical preparations: “$q_lipf6”. So 282690 neither isolates the battery salt nor holds all of it. The fluoropolymer codes cover polytetrafluoroethylene (390461) and all other fluoropolymers, including the PVDF binder used in battery cathodes (390469). $s_wco_ch25 $s_wco_ch28 $s_wco_ch39 $s_usitc_lipf6 $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market and form">
+    <table>
+      <caption>World trade in $trade_year, tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. Markets that bought less than 500 tonnes get no share. CEPII BACI, customs net weight, six-digit codes in brackets.</caption>
+      <thead><tr><th scope="col">Form (code)</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_trade</div>
+    <figcaption class="note">China's share of world exports by weight, $base_year and $trade_year, by form, with the six-digit code. CEPII BACI.</figcaption>
+  </figure>
+  <p><strong>Acid-grade fluorspar (252922).</strong> Of the $acid_t tonnes traded in $trade_year, Mexico sold $acid_mx, South Africa $acid_za and China $acid_cn, against $acid_cn_base in $base_year and $acid_cn19 in 2019. China's recorded exports fell from $cn_acid_x19 tonnes in 2019 to $cn_acid_x, and went to $cn_acid_dest. The largest buyers were $acid_imp1, $acid_imp2 and $acid_imp3. Mexico sent $mx_to_us of its $mx_acid_t tonnes to the United States and $mx_to_it to Italy, and the United States bought $acid_us_mx of its acid grade from Mexico. The EU bought $acid_eu_za from South Africa and $acid_eu_mx from Mexico, and India $acid_in_za from South Africa. Japan bought only $acid_jp_t tonnes, $acid_jp_cn of it from China. $s_baci</p>
+  <p><strong>Metallurgical-grade fluorspar (252921).</strong> Mongolia sold $met_mn of the $met_t tonnes traded in $trade_year, and sent $mn_met_cn of its $mn_met_t tonnes to China; it exported $mn_acid_t tonnes of acid grade. China bought $met_cn_imp of all metallurgical-grade imports, $met_cn_imp_t tonnes, and sold $met_cn of exports. Italy, which the USGS table does not list separately, had $met_it of exports; world trade counts re-exports twice, and the record does not show where Italy's exports were produced. USGS describes the route from Mongolia: “$q_mn_route” Low-grade material sold to China under this code may be upgraded there; the trade record does not show its grade or use. $s_baci $s_myb2021</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's fluorspar imports and exports by year">
+    <table>
+      <caption>China's recorded imports and exports of fluorspar, both grades (252921 and 252922), tonnes, and its share of world imports of the metallurgical grade. CEPII BACI, customs net weight.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Imports</th><th scope="col" class="n">Exports</th><th scope="col" class="n">Share of world imports, 252921</th></tr></thead>
+      <tbody>
+$cn_spar_rows
+      </tbody>
+    </table>
+  </div>
+  <p>China's recorded fluorspar imports in $trade_year, $cn_imp_t tonnes, equal $cn_imp_out of the 6.0 million tonnes USGS gives for its 2024 output; the two are on different bases, customs weight of traded grades against estimated output of all grades. USGS reports the rise in its own words. For 2024: “$q_cn_imp24” and “$q_tax” For 2025: “$q_cn_imp” The record shows the imports; the reasons are those USGS gives. $s_mcs2025 $s_mcs2026 $s_baci</p>
+  <p><strong>Hydrogen fluoride (281111).</strong> China sold $hf_cn of the $hf_t tonnes traded in $trade_year by weight, against $hf_cn_base in $base_year, and $hf_cn_val by value; Mexico followed with $hf_mx by weight. The largest buyers were $hf_imp1, $hf_imp2 and $hf_imp3. Japan bought $hf_jp of its hydrogen fluoride from China and South Korea $hf_kr, with $hf_kr_jp from Japan. The United States bought $hf_us_mx from Mexico and $hf_us_cn from China. The EU bought only $hf_eu_t tonnes from outside its borders. Some of the hydrogen fluoride made in China is made by foreign firms: the 2022 yearbook reports that “$q_daikin”. USGS gives no table of hydrogen fluoride output by country; the 2021 yearbook ranks the United States by capacity: “$q_hf_cap” $s_baci $s_myb2022 $s_myb2021</p>
+  <p><strong>Fluorine salts and fluoropolymers.</strong> China sold $cs_cn of the $cs_t tonnes traded in the complex-fluorine-salt code (282690) in $trade_year, against $cs_cn_base in $base_year. The United States bought $cs_us of its imports in this code from China, the EU $cs_eu, Japan $cs_jp, South Korea $cs_kr and India $cs_in. How much of that is lithium hexafluorophosphate is not recorded. In fluoropolymers China led by weight, with $ptfe_cn of polytetrafluoroethylene (390461) and $fp_cn of other fluoropolymers (390469); by value Japan led the second code with $fp_jp_val against China's $fp_cn_val, so the grades traded differ. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of world exports by form and year">
+    <table>
+      <caption>China's share of world exports by weight, by form and year. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Form</th><th scope="col" class="n">2017</th><th scope="col" class="n">2019</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
+      <tbody>
+$china_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the hydrogen fluoride goes into</h2>
+  <p>The yearbook gives world fluorspar use for 2022 from estimates by the consultancy Roskill: “$q_hf_share” Steelmaking flux took $g_steel, the aluminium fluoride and cryolite used in aluminium smelting $g_alf3, and cement, ceramics, enamel, glass and welding rods the remaining $g_other. No source read splits the hydrogen fluoride share between refrigerants, fluoropolymers, battery materials and semiconductors. $s_myb2022</p>
+  <p>USGS describes the uses in the United States: “$q_feed” and “$q_semis” Semiconductor chemicals are covered in the atlas's <a href="../silicon-chip/silicon-chain">silicon-chip study</a>, refrigerants in the <a href="../heat-pump-chain/heat-pump-chain">heat-pump study</a> and aluminium smelting in the <a href="../aluminium-chain/aluminium-chain">aluminium study</a>. $s_mcs2026</p>
+  <p>For batteries, the yearbook reports an analyst's outlook: “$q_batt_out” “$q_batt_hf” (Witbooi, 2022). It reports PVDF capacity in China for the lithium-ion battery sector, “$q_pvdf”. The cells themselves are in the <a href="../battery-chain/battery-chain">battery-chain study</a>. Hydrogen fluoride is also used to purify graphite for battery anodes; the IEA writes: “$q_iea_gr” That stage is in the <a href="../graphite-chain/graphite-chain">graphite study</a>. $s_myb2022 $s_iea_gcmo2025</p>
+
+  <h2>Fluorine from phosphate rock: measured only in the United States</h2>
+  <p>Phosphoric acid plants can recover fluorosilicic acid (FSA) from phosphate rock. USGS reports for the United States: “$q_fsa_plant” and “$q_fsa_us” On substitution it writes: “$q_fsa_sub” and, in the 2025 edition, “$q_alf3” The 2022 yearbook adds: “$q_fsa_water” $s_mcs2026 $s_mcs2025 $s_myb2022</p>
+  <p>The fluorspar equivalent recovered in the United States in 2025 was $fsa_ratio of US apparent fluorspar consumption ($us_ac25 tonnes). The two are on different bases, 100% calcium fluoride equivalent against tonnes of commercial grades, and most of the acid went to water fluoridation, not to hydrogen fluoride. The US record does not show a steady rise. USGS gives $fsa18 tonnes of acid in 2018, $fsa20 in 2020 and $fsa25 in 2025, and the British Geological Survey, in a note to its tables, gives higher figures in fluorspar equivalent for earlier years than the $fsa_eq25 tonnes of 2025: “$q_bgs_fsa” $s_mcs2026 $s_myb2022 $s_bgs</p>
+  <p>Outside the United States the record is in words. The 2021 yearbook writes: “$q_fsa_unused” and “$q_fsa_cn” No source opened for this note gives world output of fluorosilicic acid, the share of hydrogen fluoride made from it, or a series showing that share rising. Phosphate rock itself is covered in the atlas's <a href="../phosphate-food-chain/phosphate-food-chain">phosphate study</a>. $s_myb2021</p>
+
+  <h2>The United States: imports and reliance</h2>
+  <p>These figures are for the United States only. USGS writes: “$q_us_mine” Net import reliance was 100% in every year from 2021 to 2025. In 2025, an estimate, the United States imported $us_acid25 tonnes of acid-grade and $us_met25 tonnes of metallurgical-grade fluorspar, $us_hf25 tonnes of hydrofluoric acid (against $us_hf21 in 2021), $us_alf3_25 tonnes of aluminium fluoride and $us_cry25 tonnes of cryolite. For 2021 to 2024 USGS gives the sources of fluorspar imports as $us_src and other $us_other, with Hong Kong counted with China. The 2022 yearbook adds: “$q_us_hf22” In the BACI record for $trade_year the United States bought $acid_us_t tonnes of acid grade, $acid_us_mx of it from Mexico. $s_mcs2026 $s_myb2022 $s_baci</p>
+
+  <h2>The European Union</h2>
+  <p>The European Commission's 2023 study gives figures for fluorspar at the extraction stage, averaged over 2016 to 2020 where possible: global supply $eu_gl; EU sourcing $eu_src; import reliance $eu_ir; and $eu_eol of demand met from end-of-life recycling. A footnote defines its sourcing column as “$eu_basis”; the column names no country outside the EU; the table does not say why. Its selected uses are $eu_uses. Fluorspar is on the 2023 list of critical raw materials. The Commission's 2020 factsheet records: “$q_crm” It also records: “$q_quota” No source read for this note shows a current Chinese export control on fluorspar or hydrogen fluoride; this was not checked against the Ministry of Commerce lists. The EU's own trade in $trade_year is in the tables above. $s_ec2023 $s_ec2020</p>
+
+  <h2>What remains open</h2>
+  <p>Fluorspar output and trade are measured, with the revisions and disagreements shown above. Several things are not. No source read gives fluorspar output by grade for China, so China's share of acid-grade output is unknown. No source read gives hydrogen fluoride output by country, or the output of refrigerants, fluoropolymers, electrolyte salts or electronic-grade acid by country; the shares on this page for those stages are trade shares, by weight, in codes that mix grades. Fluorine recovered from phosphate rock is measured only in the United States. Trade in aluminium fluoride (282612) is left out: the recorded tonnages are not consistent with smelter use, with Mozambique recorded as the destination of most world imports in several years. Stocks held by producers and buyers are not published, so this note says nothing about how long an interruption could be absorbed.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “One obscure mineral quietly gates chips, batteries and cooling at once”. It gave China about two-thirds of fluorspar output in the deck and about 60% in the figures, charted a built rise from 37% in 2000 taken from British Geological Survey rows that mixed trade with production, said China made most hydrogen fluoride, and said supply-risk lists rarely mention fluorine. This revision prints the USGS figures for 2018 to 2025 with their revisions, shows that the earlier chart's starting points counted imports and exports, adds trade by weight for each form and six importing markets, in which China is a net importer of fluorspar and the leading exporter of hydrogen fluoride, and states what is not measured, including the share of fluorine from phosphate rock. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>What the customs records cover</h2>
+  <p>The table below gives world trade by value for the three codes held in the atlas's value extract. The other codes are in the weight tables above. $s_baci</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/fluorine_chain.json">evidence and calculations</a>, the <a href="out/fluorine_exposure.json">trade by weight and by market</a> and the <a href="out/fluorine_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../battery-chain/battery-chain">Battery chain</a><br><a href="../phosphate-food-chain/phosphate-food-chain">Phosphate chain</a><br><a href="../silicon-chip/silicon-chain">Silicon-chip chain</a><br><a href="../heat-pump-chain/heat-pump-chain">Heat-pump chain</a></div><div><h4>Evidence</h4><a href="out/fluorine_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/fluorine_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

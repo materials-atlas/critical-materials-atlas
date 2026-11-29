@@ -1,24 +1,31 @@
 {
-  "title": "Fluorine (fluorspar → HF) chain",
+  "title": "Fluorine chain",
+  "h1": "Fluorine: China produced 58% of fluorspar in 2024 but sold 7% of the acid grade traded, and 55% of the hydrogen fluoride",
+  "deck": "On USGS figures China produced 58% of world fluorspar output in 2024, but it imported more fluorspar than it exported, and in 2024 it sold 7% of world exports of the acid grade (252922) by weight. Its trade share is higher one step on: 55% of traded hydrogen fluoride (281111), and 97% of what Japan bought. Mexico supplied most of the fluorspar and hydrogen fluoride the United States imported.",
+  "published": true,
+  "version": "2026-11-29",
   "chokepoint": {
     "product": "Chips · batteries · cooling",
-    "stage": "HF",
+    "stage": "Hydrogen fluoride and fluorochemicals",
     "mechanism": "capability",
-    "physics": "Fluorspar → HF → fluorochemicals; the gateway chemical, ~60% China",
-    "holder": "China",
-    "share": "~60%",
+    "physics": "Acid-grade fluorspar is reacted with sulphuric acid to make hydrogen fluoride, the feedstock for nearly all fluorochemicals: refrigerants, fluoropolymers, battery electrolyte salts and semiconductor etchants. China produces most fluorspar but is a net importer of it; its share of world trade is in hydrogen fluoride and complex fluorine salts, not in the mineral",
+    "holder": "China (fluorspar output, hydrogen fluoride and fluorine salts) · Mexico and South Africa (acid-grade fluorspar exports) · Mongolia (metallurgical grade, to China)",
+    "share": "58% of fluorspar output (2024, USGS); 55% of hydrogen fluoride (281111) and 61% of complex-fluorine-salt (282690) exports by weight, but 7% of acid-grade fluorspar (252922) exports (2024, BACI)",
     "control": "—",
-    "conf": "measured"
+    "conf": "estimate"
   },
-  "published": true,
   "related": [
-    {
-      "href": "../silicon-chip/silicon-chain",
-      "label": "Silicon-chip chain"
-    },
     {
       "href": "../battery-chain/battery-chain",
       "label": "Battery chain"
+    },
+    {
+      "href": "../phosphate-food-chain/phosphate-food-chain",
+      "label": "Phosphate chain"
+    },
+    {
+      "href": "../silicon-chip/silicon-chain",
+      "label": "Silicon-chip chain"
     },
     {
       "href": "../heat-pump-chain/heat-pump-chain",
@@ -29,286 +36,2239 @@
       "label": "Aluminium chain"
     }
   ],
-  "accent": "#3a7d6a",
-  "eyebrow": "Product-chain pilot · one mineral, three technologies",
-  "h1": "One obscure mineral quietly gates chips, batteries and cooling at once",
-  "deck": "Fluorspar is a mineral almost nobody names, yet its acid — hydrogen fluoride — is the gateway to three unrelated critical products: the etching gases that make semiconductors, the electrolyte and binder in every lithium-ion cell, and the refrigerants in every air conditioner and heat pump. China mines about two-thirds of it.",
-  "byline": "fluorspar (~60% CN) → hydrogen fluoride → { chip gases · LiPF6 electrolyte · refrigerants }",
-  "correction": "Supply-risk lists rarely mention fluorine, yet it is a hidden common node. Fluorspar → HF feeds semiconductor etchants, the LiPF6 electrolyte and PVDF binder in Li-ion cells, and HFC/HFO refrigerants — three chains that look independent but share one upstream mineral. China mines ~60% of fluorspar (up from ~37% in 2000) and makes most of the world's HF, so a single quiet chokepoint sits under chips, batteries and heat pumps together.",
-  "stats": [
-    {
-      "v": "~60%",
-      "l": "China's share of world fluorspar mine output (2024)",
-      "conf": "measured"
-    },
-    {
-      "v": "37 → 60%",
-      "l": "China's fluorspar share climbed steadily, 2000 → 2024",
-      "conf": "measured"
-    },
-    {
-      "v": "HF",
-      "l": "hydrogen fluoride — the one chemical gateway to all three end uses",
-      "conf": "measured"
-    },
-    {
-      "v": "3 chains",
-      "l": "chips, Li-ion cells and refrigerants all depend on this mineral",
-      "conf": "measured"
-    }
-  ],
-  "history": {
-    "title": "A chokepoint that was built: China's fluorspar share, 2000 → 2024",
-    "conf": "measured",
-    "note": "BGS/USGS mine production, from the atlas's own data. China's share roughly doubled from ~37% to a peak near 70% before easing to ~60%, while Mexico held second place. Unlike a geological monopoly, this concentration was built over two decades — which is exactly the atlas's distinction: a built chokepoint can, in principle, be rebuilt elsewhere.",
-    "series": [
-      {
-        "label": "China",
-        "points": [
-          {
-            "y": 2000,
-            "v": 37
-          },
-          {
-            "y": 2005,
-            "v": 44
-          },
-          {
-            "y": 2010,
-            "v": 59
-          },
-          {
-            "y": 2015,
-            "v": 56
-          },
-          {
-            "y": 2020,
-            "v": 70
-          },
-          {
-            "y": 2021,
-            "v": 68
-          },
-          {
-            "y": 2022,
-            "v": 70
-          },
-          {
-            "y": 2023,
-            "v": 71
-          },
-          {
-            "y": 2024,
-            "v": 65
-          }
-        ]
-      },
-      {
-        "label": "Mexico",
-        "points": [
-          {
-            "y": 2000,
-            "v": 12
-          },
-          {
-            "y": 2005,
-            "v": 14
-          },
-          {
-            "y": 2010,
-            "v": 13
-          },
-          {
-            "y": 2015,
-            "v": 9
-          },
-          {
-            "y": 2020,
-            "v": 12
-          },
-          {
-            "y": 2021,
-            "v": 12
-          },
-          {
-            "y": 2022,
-            "v": 12
-          },
-          {
-            "y": 2023,
-            "v": 12
-          },
-          {
-            "y": 2024,
-            "v": 17
-          }
-        ]
-      },
-      {
-        "label": "Mongolia",
-        "points": [
-          {
-            "y": 2000,
-            "v": 4
-          },
-          {
-            "y": 2005,
-            "v": 5
-          },
-          {
-            "y": 2010,
-            "v": 5
-          },
-          {
-            "y": 2015,
-            "v": 3
-          },
-          {
-            "y": 2020,
-            "v": 2
-          },
-          {
-            "y": 2021,
-            "v": 1
-          },
-          {
-            "y": 2022,
-            "v": 2
-          },
-          {
-            "y": 2023,
-            "v": 3
-          },
-          {
-            "y": 2024,
-            "v": 5
-          }
-        ]
-      }
-    ]
-  },
-  "hops": [
-    {
-      "n": "1 · Fluorspar",
-      "t": "calcium fluoride ore (CaF2), acid-grade — China ~60% of the mine"
-    },
-    {
-      "n": "2 · Hydrogen fluoride",
-      "t": "fluorspar + sulphuric acid → HF, the reactive gateway chemical"
-    },
-    {
-      "n": "3 · Fluorochemicals",
-      "t": "etch gases (NF3, WF6), LiPF6 electrolyte + PVDF binder, HFC/HFO refrigerants"
-    },
-    {
-      "n": "4 · The products",
-      "t": "semiconductors, lithium-ion cells, air conditioners and heat pumps"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · The mineral splits into three critical roads",
-      "panels": [
-        {
-          "kind": "cards",
-          "h3": "What HF turns into",
-          "cards": [
-            {
-              "t": "Semiconductor gases",
-              "d": "Fluorinated gases (NF3, WF6, etch chemistries) clean and pattern silicon wafers — no chip fab runs without them (see the silicon-chip chain)."
-            },
-            {
-              "t": "Battery electrolyte",
-              "d": "LiPF6 salt and the PVDF binder in every lithium-ion cell are fluorochemicals — fluorine is quietly inside the battery chain."
-            },
-            {
-              "t": "Refrigerants",
-              "d": "HFC and next-gen HFO refrigerants in air conditioners and heat pumps are fluorine-based — the cooling chain rests on it too."
-            }
-          ]
-        },
-        {
-          "kind": "text",
-          "h3": "Also the flux under aluminium and steel",
-          "text": "Beyond the three headline roads, fluorspar is the flux (as synthetic cryolite) in aluminium smelting and a flux in steelmaking. So the same mineral touches five chains in this atlas at once — a genuinely cross-cutting node hiding in plain sight.",
-          "flag": "a shared node under five chains"
-        }
-      ]
-    },
-    {
-      "h2": "2 · The concentration was built, not born",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "China's climb",
-          "big": "37 → 60%",
-          "conf": "measured",
-          "text": "China's share of fluorspar mining roughly doubled over two decades as other producers (South Africa, Mongolia, Mexico) held or shrank and Chinese output grew. It also dominates the HF and downstream fluorochemical steps. Because this was built with capital and policy rather than handed by geology, it is the kind of chokepoint that can be diversified — slowly.",
-          "note": "USGS / BGS mine-production history."
-        },
-        {
-          "kind": "text",
-          "h3": "The reserves picture is less lopsided",
-          "text": "Unlike a true geological monopoly, fluorspar reserves are spread — Mexico, South Africa, Mongolia and others hold sizeable deposits, and by-product fluorine can be recovered from phosphate processing. The bottleneck is where acid-grade fluorspar and HF are actually made, not where the calcium fluoride sits in the ground.",
-          "flag": "reserves spread; processing concentrated"
-        }
-      ]
-    },
-    {
-      "h2": "3 · Why it matters for resilience",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "A single point under three transitions",
-          "text": "The digital build-out (chips), electrification (batteries) and efficient heating (heat pumps) are usually analysed as separate supply stories. Fluorine is a reminder that they can share a hidden dependency: constrain one obscure mineral and its acid, and you touch all three at once. It is the clearest 'so-what' in this layer — diversify the node, not just the visible products.",
-          "flag": "one node, three transitions"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries fluorspar (acid- and metallurgical-grade) and hydrogen fluoride, but not the downstream fluorochemicals (LiPF6, electronic gases, refrigerants), which sit in broad chemical headings. Read the shares below as the raw mineral and its first acid; the three end-use branches are not separable in customs data.",
-  "method": [
-    {
-      "stage": "Fluorspar",
-      "lens": "USGS/BGS mine share + history",
-      "why": "~60% China, built from ~37% since 2000"
-    },
-    {
-      "stage": "HF",
-      "lens": "USGS/IEA HF production",
-      "why": "the single chemical gateway; most of it in China"
-    },
-    {
-      "stage": "End uses",
-      "lens": "chips / battery / refrigerant literature",
-      "why": "three chains share the node — qualitative"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 252921/252922 fluorspar + 281111 HF",
-      "why": "raw mineral + acid only; fluorochemicals not separable — flagged"
-    }
-  ],
   "sources": {
-    "usgs_fluorspar": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Fluorspar",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf"
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Fluorspar",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf",
+      "vintage": "February 2026"
     },
-    "iea_minerals_2025": {
-      "title": "IEA, Global Critical Minerals Outlook 2025",
-      "year": 2025,
-      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Fluorspar",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-fluorspar.pdf",
+      "vintage": "January 2025"
     },
-    "bgs_wms": {
-      "title": "BGS, World Mineral Statistics — fluorspar mine production",
-      "year": 2024,
-      "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/"
+    "myb2022": {
+      "title": "USGS Minerals Yearbook 2022, Fluorspar (advance release, text and tables)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-fluorspar.pdf",
+      "vintage": "August 2025; table 8 with data to 24 August 2023"
+    },
+    "myb2021": {
+      "title": "USGS Minerals Yearbook 2021, Fluorspar (advance release)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2021/myb1-2021-fluorspar.pdf",
+      "vintage": "2021 edition"
+    },
+    "bgs": {
+      "title": "British Geological Survey, World Mineral Statistics, fluorspar (production, imports and exports)",
+      "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?f=json&bgs_commodity_trans=fluorspar&limit=10000",
+      "vintage": "read 29 November 2026"
+    },
+    "ec2023": {
+      "title": "European Commission (2023), Study on the Critical Raw Materials for the EU 2023, Final Report",
+      "url": "http://web.archive.org/web/20230316123633/https://single-market-economy.ec.europa.eu/system/files/2023-03/Study%202023%20CRM%20Assessment.pdf",
+      "vintage": "March 2023, archived copy"
+    },
+    "ec2020": {
+      "title": "European Commission (2020), Study on the EU's list of Critical Raw Materials, Critical Raw Materials Factsheets (Final), chapter 9, Fluorspar",
+      "url": "http://web.archive.org/web/2022/https://ec.europa.eu/docsroom/documents/42883/attachments/2/translations/en/renditions/native",
+      "vintage": "2020, archived copy (the Commission's own address answered 'Server temporarily unavailable' on 29 November 2026)"
+    },
+    "iea_gcmo2025": {
+      "title": "IEA, Global Critical Minerals Outlook 2025 (full report)",
+      "url": "https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf",
+      "vintage": "May 2025"
+    },
+    "usitc_lipf6": {
+      "title": "US International Trade Commission, Lithium Hexafluorophosphate From China; Institution of Antidumping and Countervailing Duty Investigations, Federal Register notice 2026-04617",
+      "url": "https://www.federalregister.gov/documents/2026/03/10/2026-04617/lithium-hexafluorophosphate-from-china-institution-of-antidumping-and-countervailing-duty",
+      "vintage": "10 March 2026"
+    },
+    "wco_ch25": {
+      "title": "WCO, Harmonized System 2017, Chapter 25",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0525_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch28": {
+      "title": "WCO, Harmonized System 2017, Chapter 28",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch39": {
+      "title": "WCO, Harmonized System 2017, Chapter 39",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0739_2017e.pdf",
+      "vintage": "HS 2017"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026"
     }
+  },
+  "inputs": {
+    "mine_production": {
+      "source": "mcs2026",
+      "unit": "thousand tonnes of fluorspar, all grades",
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "estimated_note": "Mine production is headed as estimated; Mexico 2024 is marked as reported. The United States is NA.",
+      "rows": {
+        "Brazil": [
+          85,
+          100
+        ],
+        "China": [
+          6000,
+          6000
+        ],
+        "Germany": [
+          35,
+          35
+        ],
+        "Iran": [
+          53,
+          70
+        ],
+        "Mexico": [
+          1510,
+          1500
+        ],
+        "Mongolia": [
+          1430,
+          1500
+        ],
+        "Pakistan": [
+          60,
+          50
+        ],
+        "South Africa": [
+          447,
+          410
+        ],
+        "Spain": [
+          138,
+          140
+        ],
+        "Tajikistan": [
+          15,
+          15
+        ],
+        "Thailand": [
+          75,
+          55
+        ],
+        "Vietnam": [
+          146,
+          160
+        ],
+        "Other countries": [
+          316,
+          200
+        ]
+      },
+      "world": [
+        10300,
+        10000
+      ],
+      "world_note": "World total (rounded)",
+      "world_quote": "Global mine production of fluorspar was estimated to have decreased by 1% to 10 million tons in 2025.",
+      "revision_quote": "Significant revisions were made to the 2024 production for Germany, Iran, Mexico, Mongolia, South Africa, and Vietnam based on company and Government reports.",
+      "china_supply_quote": "The supply of fluorspar in China continued to be constrained by rectification measures on fluorspar mining, with some mines suspending production for safety inspections.",
+      "china_imports_quote": "As such, China's imports of fluorspar in the first half of 2025 increased by 48% to 856,000 tons compared with those in the same period in 2024, with 86% of imports sourced from Mongolia.",
+      "xinjiang_quote": "In China, a fluorspar mine in Xinjiang began operations in September, with a projected annual production of 300,000 tons of acid-grade fluorspar.",
+      "canada_quote": "In Canada, a fluorspar mine that was previously idled in 2022, restarted production and made its first shipment of acid-grade fluorspar at the end of August."
+    },
+    "mine_production_mcs2025": {
+      "source": "mcs2025",
+      "years": [
+        "2023",
+        "2024"
+      ],
+      "rows": {
+        "China": [
+          6000,
+          5900
+        ],
+        "Germany": [
+          100,
+          100
+        ],
+        "Iran": [
+          121,
+          120
+        ],
+        "Mexico": [
+          1160,
+          1200
+        ],
+        "Mongolia": [
+          1210,
+          1200
+        ],
+        "Pakistan": [
+          55,
+          52
+        ],
+        "South Africa": [
+          345,
+          380
+        ],
+        "Spain": [
+          165,
+          160
+        ],
+        "Thailand": [
+          48,
+          76
+        ],
+        "Vietnam": [
+          146,
+          110
+        ],
+        "Other countries": [
+          180,
+          170
+        ]
+      },
+      "world": [
+        9530,
+        9500
+      ],
+      "china_imports_2024_quote": "As a result, China's imports of fluorspar increased by 55% in the first half of 2024, mainly from Mongolia.",
+      "import_tax_quote": "This increase may also be attributed to the elimination of the 3% import tax on low-arsenic fluorspar by China's Ministry of Finance, which was used to produce HF and other downstream products used in lithium-ion batteries, such as binders, electrolyte salts, and separator coatings.",
+      "alf3_quote": "Because of differing physical properties, AlF3 produced from FSA is not readily substituted for AlF3 produced from fluorspar."
+    },
+    "yearbook_table8": {
+      "source": "myb2022",
+      "unit": "tonnes of fluorspar",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "china": [
+        4980000,
+        5447000,
+        5650800,
+        5900000,
+        6100000
+      ],
+      "world": [
+        7850000,
+        8590000,
+        8600000,
+        9100000,
+        8770000
+      ],
+      "by_grade_world": {
+        "acid": [
+          1390000,
+          1560000,
+          1290000,
+          1470000,
+          1430000
+        ],
+        "metallurgical": [
+          979000,
+          1020000,
+          1010000,
+          1060000,
+          753000
+        ],
+        "other_unspecified": [
+          5480000,
+          6010000,
+          6300000,
+          6580000,
+          6590000
+        ]
+      },
+      "by_grade_2022": {
+        "Mexico": {
+          "acid": 820000,
+          "metallurgical": 180000,
+          "total": 1000000
+        },
+        "Mongolia": {
+          "acid": 24690,
+          "metallurgical": 400000,
+          "total": 425000
+        },
+        "South Africa": {
+          "acid": 360000,
+          "metallurgical": 46000,
+          "total": 406000
+        },
+        "Spain": {
+          "acid": 140000,
+          "metallurgical": 13000,
+          "total": 153000
+        }
+      },
+      "china_grade_note": "China is given as one figure, with no split by grade.",
+      "grade_quote": "Acid-grade fluorspar (also called acidspar) is a flotation concentrate typically with a CaF2 content greater than 97% and is used primarily in the manufacturing of hydrogen fluoride (HF).",
+      "metspar_quote": "Metallurgical-grade fluorspar is used primarily in this application, although acidgrade material may also be used.",
+      "fluorine_quote": "Fluorspar is used for its fluorine content."
+    },
+    "reserves": {
+      "source": "mcs2026",
+      "unit": "thousand tonnes, measured as 100% CaF2",
+      "rows": {
+        "China": 110000,
+        "Mexico": 68000,
+        "South Africa": 41000,
+        "Mongolia": 34000,
+        "Vietnam": 16000,
+        "Spain": 15000
+      },
+      "world": 330000,
+      "china_mcs2025": 86000,
+      "world_mcs2025": 320000,
+      "phosphate_quote": "Large quantities of fluorine are present in phosphate rock.",
+      "phosphate_reserves_quote": "World reserves of phosphate rock are estimated to be 74 billion tons, containing about 5 billion tons of 100% fluorspar equivalent."
+    },
+    "bgs_production": {
+      "source": "bgs",
+      "unit": "tonnes, rows with statistic type 'Production'",
+      "rows": {
+        "2000": {
+          "China": 2240000,
+          "Mexico": 635230,
+          "Mongolia": 198541,
+          "sum": 4260597
+        },
+        "2010": {
+          "China": 4780000,
+          "Mexico": 1067386,
+          "Mongolia": 367000,
+          "sum": 7159216
+        },
+        "2024": {
+          "China": 5900000,
+          "Mexico": 1505071,
+          "Mongolia": 431700,
+          "South Africa": 380000,
+          "sum": 9033186
+        }
+      },
+      "all_types": {
+        "2000": {
+          "China": 3438478,
+          "sum": 9284249,
+          "japan_imports": 562021
+        },
+        "2010": {
+          "China": 4780000,
+          "sum": 8118648
+        }
+      },
+      "fsa_note_quote": "In addition, the USA produced the following amounts of fluorspar equivalent in fluorosilicic acid derived from processing phosphate rock ('000 t): 2013: 134; 2014: 131; 2015:114; 2016: 105; 2017: 72"
+    },
+    "previous_page_series": {
+      "note": "China's share as charted by the previous page (atlas store out/mined_years.json, from the BGS service).",
+      "China": {
+        "2000": 37,
+        "2005": 44,
+        "2010": 59,
+        "2015": 56,
+        "2020": 70,
+        "2021": 68,
+        "2022": 70,
+        "2023": 71,
+        "2024": 65
+      },
+      "Mexico": {
+        "2024": 17
+      },
+      "Mongolia": {
+        "2024": 5
+      }
+    },
+    "uses": {
+      "global_consumption_2022": {
+        "source": "myb2022",
+        "attributed_to": "Roskill Information Services Ltd., 2020",
+        "hf": 0.51,
+        "steel_flux": 0.23,
+        "alf3_cryolite": 0.19,
+        "other": 0.07
+      },
+      "hf_share_quote": "The first was in the manufacture of HF, which according to estimates, accounted for 51% of the global annual fluorspar consumption in 2022.",
+      "hf_feedstock_quote": "Aqueous HF is the primary feedstock for the manufacture of virtually all fluorine-bearing chemicals, particularly refrigerants and fluoropolymers, and chemicals used in the processing of primary aluminum and uranium.",
+      "semis_quote": "HF was also used as a catalyst in the petrochemical industry and essential in the cleaning and etching process during semiconductor manufacturing.",
+      "battery_outlook_quote": "Most of this growth is expected to be driven by the demand for acidspar to produce HF, for use mainly in the components of lithium-ion batteries.",
+      "battery_hf_quote": "The HF is used to produce cathode materials, electrolyte additives, electrolyte salts, and to recycle components of lithium-ion batteries",
+      "pvdf_quote": "in which PVDF is used as a cathode binder and separator coating",
+      "daikin_quote": "Daikin Industries owned processing facilities in China which produced hydrofluoric acid sold to chipmakers, but the company expected to build the facility in Japan for the imported fluorspar from Mexico",
+      "hf_capacity_quote": "The United States was a leading producer of HF in 2021, with a capacity of 220,000 t/yr, second only to China.",
+      "mongolia_route_quote": "The ore then was processed into both acid- and metallurgical-grade fluorspar and exported via rail to Inner Mongolia Autonomous Region (China) and Naushki (Russia).",
+      "iea_graphite_quote": "For graphite, over 80% of global coated spherical graphite is produced in China, primarily using hydrofluoric acid-based chemical purification techniques that involve environmental impacts."
+    },
+    "fsa": {
+      "us_2025_quote": "In 2025, an estimated 45,000 tons of FSA, equivalent to about 73,000 tons of fluorspar grading 100% CaF2, was recovered from three phosphoric acid plants that processed phosphate rock.",
+      "us_plant_quote": "One company in Aurora, NC, produced HF from fluorosilicic acid (FSA).",
+      "substitute_quote": "FSA has been used as an alternative to fluorspar in the production of AlF3 and HF.",
+      "water_quote": "In 2022, FSA was used primarily for water fluoridation.",
+      "unused_quote": "Consumption of FSA is low compared to production; the unused remainder is generally neutralized, discharged, ponded, or pumped to the sea.",
+      "china_ahf_quote": "Since 2008, technology to produce anhydrous hydrogen fluoride (AHF) from FSA has existed but has only been implemented commercially at a few plants in China.",
+      "us_fsa_production_t": {
+        "2018": 32500,
+        "2019": 29400,
+        "2020": 21900,
+        "2021": 39800,
+        "2022": 42800,
+        "2023": 43000,
+        "2024": 45000,
+        "2025": 45000
+      },
+      "us_fsa_sources": "2018 to 2022: USGS Minerals Yearbook 2022, table 1 (2022 estimated); 2023 to 2025: USGS Mineral Commodity Summaries 2026 (2025 estimated)",
+      "us_fsa_equivalent_2025_t": 73000,
+      "world_figure": null,
+      "world_figure_note": "No source opened for this note gives world output of fluorosilicic acid, or the share of hydrogen fluoride made from it."
+    },
+    "united_states": {
+      "source": "mcs2026",
+      "years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "acid_imports": [
+        391,
+        448,
+        378,
+        372,
+        360
+      ],
+      "met_imports": [
+        59,
+        84,
+        34,
+        31,
+        20
+      ],
+      "hf_imports": [
+        103,
+        99,
+        87,
+        69,
+        76
+      ],
+      "alf3_imports": [
+        28,
+        21,
+        25,
+        22,
+        20
+      ],
+      "cryolite_imports": [
+        42,
+        28,
+        32,
+        22,
+        21
+      ],
+      "exports": [
+        15,
+        24,
+        20,
+        14,
+        7
+      ],
+      "apparent_consumption": [
+        436,
+        508,
+        392,
+        390,
+        370
+      ],
+      "fsa_production": [
+        40,
+        43,
+        43,
+        45,
+        45
+      ],
+      "net_import_reliance": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "import_sources_2021_2024": {
+        "Mexico": 0.64,
+        "Vietnam": 0.12,
+        "China": 0.1,
+        "South Africa": 0.09,
+        "Other": 0.05
+      },
+      "import_sources_note": "China includes Hong Kong.",
+      "mine_quote": "Significant U.S. fluorspar (calcium fluoride, CaF2) mine production has not been reported since 1995.",
+      "hf_imports_mexico_2022": 0.88,
+      "hf_imports_quote_2022": "In 2022, imports of HF were 99,400 t, a 4% decrease from those in 2021; most HF imports were from Mexico (88%)."
+    },
+    "european_union": {
+      "source": "ec2023",
+      "stage": "extraction",
+      "period": "2016 to 2020",
+      "global_supply": {
+        "China": 0.56,
+        "Mexico": 0.21,
+        "Mongolia": 0.07
+      },
+      "eu_sourcing": {
+        "Spain": 0.62,
+        "Germany": 0.22,
+        "Italy": 0.14
+      },
+      "eu_sourcing_basis": "Based on Domestic production and Import (Export excluded)",
+      "import_reliance": 0.6,
+      "eol_rir": 0.01,
+      "uses": [
+        "Steel and iron making",
+        "Refrigeration and Air-conditioning",
+        "Aluminium making and other metallurgy"
+      ],
+      "crm_lists_quote": "Fluorspar was on the list of CRMs in 2011, 2014, 2017.",
+      "china_quota_quote": "Until 2010, China had an export quota on fluorspar (550 kt/y). China also imposed export taxes (15%) on acid grade fluorspar, which ended in 2013 (OECD, 2019)."
+    },
+    "lipf6_codes": {
+      "source": "usitc_lipf6",
+      "quote": "imports of lithium hexafluorophosphate from China, provided for in subheadings 2826.90.90, 3824.91.00, and 3824.99.93 of the Harmonized Tariff Schedule of the United States"
+    },
+    "hs_codes": {
+      "252921": "Fluorspar containing by weight 97% or less of calcium fluoride",
+      "252922": "Fluorspar containing by weight more than 97% of calcium fluoride",
+      "281111": "Hydrogen fluoride (hydrofluoric acid)",
+      "282690": "Fluorides; fluorosilicates, fluoroaluminates and other complex fluorine salts: other",
+      "390461": "Polytetrafluoroethylene",
+      "390469": "Fluoro-polymers, other"
+    },
+    "trade_boundaries": {
+      "252922": "Acid grade, the feed for hydrogen fluoride.",
+      "252921": "Metallurgical grade and lower grades; a steelmaking flux. Mongolia's exports to China are recorded here.",
+      "281111": "Hydrogen fluoride, anhydrous or in solution; electronic grades are not separated. Fluorochemicals made from it are in other codes."
+    }
+  },
+  "results": {
+    "trade_year": 2024,
+    "base_year": 2017,
+    "years": [
+      2017,
+      2019,
+      2022,
+      2023,
+      2024
+    ],
+    "mine": {
+      "2024": {
+        "world": 10300,
+        "row_sum": 10310,
+        "rows": {
+          "Brazil": 85,
+          "China": 6000,
+          "Germany": 35,
+          "Iran": 53,
+          "Mexico": 1510,
+          "Mongolia": 1430,
+          "Pakistan": 60,
+          "South Africa": 447,
+          "Spain": 138,
+          "Tajikistan": 15,
+          "Thailand": 75,
+          "Vietnam": 146,
+          "Other countries": 316
+        },
+        "ranked": [
+          "China",
+          "Mexico",
+          "Mongolia",
+          "South Africa",
+          "Vietnam",
+          "Spain",
+          "Brazil",
+          "Thailand",
+          "Pakistan",
+          "Iran",
+          "Germany",
+          "Tajikistan"
+        ],
+        "share": {
+          "China": 0.5825242718446602,
+          "Mexico": 0.14660194174757282,
+          "Mongolia": 0.13883495145631067,
+          "South Africa": 0.04339805825242719,
+          "Vietnam": 0.014174757281553398,
+          "Spain": 0.013398058252427184,
+          "Brazil": 0.00825242718446602,
+          "Thailand": 0.007281553398058253,
+          "Pakistan": 0.005825242718446602,
+          "Iran": 0.005145631067961165,
+          "Germany": 0.0033980582524271844,
+          "Tajikistan": 0.0014563106796116505
+        },
+        "china_share_of_row_sum": 0.5819592628516004
+      },
+      "2025": {
+        "world": 10000,
+        "row_sum": 10235,
+        "rows": {
+          "Brazil": 100,
+          "China": 6000,
+          "Germany": 35,
+          "Iran": 70,
+          "Mexico": 1500,
+          "Mongolia": 1500,
+          "Pakistan": 50,
+          "South Africa": 410,
+          "Spain": 140,
+          "Tajikistan": 15,
+          "Thailand": 55,
+          "Vietnam": 160,
+          "Other countries": 200
+        },
+        "ranked": [
+          "China",
+          "Mexico",
+          "Mongolia",
+          "South Africa",
+          "Vietnam",
+          "Spain",
+          "Brazil",
+          "Iran",
+          "Thailand",
+          "Pakistan",
+          "Germany",
+          "Tajikistan"
+        ],
+        "share": {
+          "China": 0.6,
+          "Mexico": 0.15,
+          "Mongolia": 0.15,
+          "South Africa": 0.041,
+          "Vietnam": 0.016,
+          "Spain": 0.014,
+          "Brazil": 0.01,
+          "Iran": 0.007,
+          "Thailand": 0.0055,
+          "Pakistan": 0.005,
+          "Germany": 0.0035,
+          "Tajikistan": 0.0015
+        },
+        "china_share_of_row_sum": 0.5862237420615535
+      }
+    },
+    "mine_mcs2025": {
+      "2023": {
+        "world": 9530,
+        "row_sum": 9530,
+        "rows": {
+          "China": 6000,
+          "Germany": 100,
+          "Iran": 121,
+          "Mexico": 1160,
+          "Mongolia": 1210,
+          "Pakistan": 55,
+          "South Africa": 345,
+          "Spain": 165,
+          "Thailand": 48,
+          "Vietnam": 146,
+          "Other countries": 180
+        },
+        "ranked": [
+          "China",
+          "Mongolia",
+          "Mexico",
+          "South Africa",
+          "Spain",
+          "Vietnam",
+          "Iran",
+          "Germany",
+          "Pakistan",
+          "Thailand"
+        ],
+        "share": {
+          "China": 0.6295907660020986,
+          "Mongolia": 0.12696747114375656,
+          "Mexico": 0.12172088142707241,
+          "South Africa": 0.03620146904512067,
+          "Spain": 0.017313746065057714,
+          "Vietnam": 0.015320041972717734,
+          "Iran": 0.012696747114375656,
+          "Germany": 0.01049317943336831,
+          "Pakistan": 0.005771248688352571,
+          "Thailand": 0.005036726128016789
+        },
+        "china_share_of_row_sum": 0.6295907660020986
+      },
+      "2024": {
+        "world": 9500,
+        "row_sum": 9468,
+        "rows": {
+          "China": 5900,
+          "Germany": 100,
+          "Iran": 120,
+          "Mexico": 1200,
+          "Mongolia": 1200,
+          "Pakistan": 52,
+          "South Africa": 380,
+          "Spain": 160,
+          "Thailand": 76,
+          "Vietnam": 110,
+          "Other countries": 170
+        },
+        "ranked": [
+          "China",
+          "Mexico",
+          "Mongolia",
+          "South Africa",
+          "Spain",
+          "Iran",
+          "Vietnam",
+          "Germany",
+          "Thailand",
+          "Pakistan"
+        ],
+        "share": {
+          "China": 0.6210526315789474,
+          "Mexico": 0.12631578947368421,
+          "Mongolia": 0.12631578947368421,
+          "South Africa": 0.04,
+          "Spain": 0.016842105263157894,
+          "Iran": 0.01263157894736842,
+          "Vietnam": 0.011578947368421053,
+          "Germany": 0.010526315789473684,
+          "Thailand": 0.008,
+          "Pakistan": 0.0054736842105263155
+        },
+        "china_share_of_row_sum": 0.6231516687790452
+      }
+    },
+    "revision": {
+      "China": [
+        5900,
+        6000
+      ],
+      "Mexico": [
+        1200,
+        1510
+      ],
+      "Mongolia": [
+        1200,
+        1430
+      ],
+      "South Africa": [
+        380,
+        447
+      ],
+      "World": [
+        9500,
+        10300
+      ],
+      "china_share_2024": [
+        0.6210526315789474,
+        0.5825242718446602
+      ]
+    },
+    "yearbook_share": {
+      "2018": 0.6343949044585987,
+      "2019": 0.6341094295692666,
+      "2020": 0.6570697674418605,
+      "2021": 0.6483516483516484,
+      "2022": 0.6955530216647663
+    },
+    "unspecified_grade_2022": 0.7514253135689852,
+    "acid_share_of_output_2022": {
+      "Mexico": 0.82,
+      "Mongolia": 0.058094117647058824,
+      "South Africa": 0.8866995073891626,
+      "Spain": 0.9150326797385621
+    },
+    "history": [
+      [
+        "2018",
+        0.6343949044585987,
+        "Minerals Yearbook 2022"
+      ],
+      [
+        "2019",
+        0.6341094295692666,
+        "Minerals Yearbook 2022"
+      ],
+      [
+        "2020",
+        0.6570697674418605,
+        "Minerals Yearbook 2022"
+      ],
+      [
+        "2021",
+        0.6483516483516484,
+        "Minerals Yearbook 2022"
+      ],
+      [
+        "2022",
+        0.6955530216647663,
+        "Minerals Yearbook 2022"
+      ],
+      [
+        "2023",
+        0.6295907660020986,
+        "Mineral Commodity Summaries 2025"
+      ],
+      [
+        "2024",
+        0.5825242718446602,
+        "Mineral Commodity Summaries 2026"
+      ],
+      [
+        "2025",
+        0.6,
+        "Mineral Commodity Summaries 2026"
+      ]
+    ],
+    "china_t_2021_2025": [
+      5900000,
+      6100000
+    ],
+    "bgs_production_share": {
+      "2000": 0.5257479174866808,
+      "2010": 0.6676708734587697,
+      "2024": 0.6531471841717861
+    },
+    "bgs_all_types_share": {
+      "2000": 0.37035607295754347,
+      "2010": 0.5887679820580963
+    },
+    "reserves": {
+      "china": 0.3333333333333333,
+      "mexico": 0.20606060606060606,
+      "china_2025ed": 0.26875
+    },
+    "trade_by_weight": {
+      "acidspar": {
+        "label": "Fluorspar, more than 97% calcium fluoride (acid grade)",
+        "codes": [
+          "252922"
+        ],
+        "world_tonnes": 1059912,
+        "world_usd": 518822271,
+        "leader": "Mexico",
+        "leader_share": 0.3736,
+        "top_exporters": [
+          [
+            "Mexico",
+            0.3736
+          ],
+          [
+            "South Africa",
+            0.3277
+          ],
+          [
+            "China",
+            0.0725
+          ],
+          [
+            "Spain",
+            0.0657
+          ],
+          [
+            "Vietnam",
+            0.0406
+          ],
+          [
+            "Mongolia",
+            0.0237
+          ]
+        ],
+        "top_importers": [
+          [
+            "United States",
+            0.2621
+          ],
+          [
+            "Italy",
+            0.2036
+          ],
+          [
+            "India",
+            0.1636
+          ],
+          [
+            "Germany",
+            0.0854
+          ],
+          [
+            "Luxembourg",
+            0.0563
+          ],
+          [
+            "United Arab Emirates",
+            0.0426
+          ],
+          [
+            "Tunisia",
+            0.0403
+          ],
+          [
+            "China",
+            0.0343
+          ]
+        ],
+        "by_value": [
+          [
+            "Mexico",
+            0.3775
+          ],
+          [
+            "South Africa",
+            0.3027
+          ],
+          [
+            "China",
+            0.0887
+          ],
+          [
+            "Spain",
+            0.0713
+          ]
+        ],
+        "china_share_by_year": {
+          "2017": 0.1627,
+          "2019": 0.1745,
+          "2022": 0.1733,
+          "2023": 0.1368,
+          "2024": 0.0725
+        },
+        "china_import_share_by_year": {
+          "2017": 0.0433,
+          "2019": 0.1029,
+          "2022": 0.0334,
+          "2023": 0.0413,
+          "2024": 0.0343
+        },
+        "china_exports_t": {
+          "2017": 208211,
+          "2019": 272165,
+          "2022": 245315,
+          "2023": 183779,
+          "2024": 76832
+        },
+        "china_imports_t": {
+          "2017": 55444,
+          "2019": 160590,
+          "2022": 47321,
+          "2023": 55454,
+          "2024": 36391
+        },
+        "china_suppliers": [
+          [
+            "Mongolia",
+            0.5881
+          ],
+          [
+            "Zambia",
+            0.3336
+          ],
+          [
+            "Mexico",
+            0.0318
+          ]
+        ],
+        "china_destinations": [
+          [
+            "India",
+            0.353
+          ],
+          [
+            "United States",
+            0.2832
+          ],
+          [
+            "Japan",
+            0.1414
+          ],
+          [
+            "Germany",
+            0.0921
+          ]
+        ],
+        "markets": {
+          "United States": {
+            "tonnes": 277842,
+            "from_world_leader": 0.7977,
+            "from_china": 0.0783,
+            "largest_supplier": "Mexico",
+            "largest_supplier_share": 0.7977,
+            "suppliers": {
+              "Mexico": 0.7977,
+              "South Africa": 0.0931,
+              "China": 0.0783,
+              "Spain": 0.0245
+            }
+          },
+          "European Union": {
+            "tonnes": 359524,
+            "from_world_leader": 0.3538,
+            "from_china": 0.0301,
+            "largest_supplier": "South Africa",
+            "largest_supplier_share": 0.4774,
+            "suppliers": {
+              "South Africa": 0.4774,
+              "Mexico": 0.3538,
+              "Vietnam": 0.0572,
+              "Morocco": 0.0415
+            }
+          },
+          "Japan": {
+            "tonnes": 15389,
+            "from_world_leader": 0.0,
+            "from_china": 0.7059,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7059,
+            "suppliers": {
+              "China": 0.7059,
+              "Vietnam": 0.2899,
+              "South Korea": 0.0016,
+              "Mongolia": 0.0014
+            }
+          },
+          "South Korea": {
+            "tonnes": 1421,
+            "from_world_leader": 0.0,
+            "from_china": 0.9285,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9285,
+            "suppliers": {
+              "China": 0.9285,
+              "United States": 0.0612,
+              "Sweden": 0.0102,
+              "Japan": 0.0001
+            }
+          },
+          "India": {
+            "tonnes": 173445,
+            "from_world_leader": 0.0,
+            "from_china": 0.1564,
+            "largest_supplier": "South Africa",
+            "largest_supplier_share": 0.5908,
+            "suppliers": {
+              "South Africa": 0.5908,
+              "China": 0.1564,
+              "Thailand": 0.1127,
+              "Vietnam": 0.1039
+            }
+          },
+          "China": {
+            "tonnes": 36391,
+            "from_world_leader": 0.0318,
+            "from_china": null,
+            "largest_supplier": "Mongolia",
+            "largest_supplier_share": 0.5881,
+            "suppliers": {
+              "Mongolia": 0.5881,
+              "Zambia": 0.3336,
+              "Mexico": 0.0318,
+              "South Africa": 0.0227
+            }
+          }
+        }
+      },
+      "metspar": {
+        "label": "Fluorspar, 97% or less calcium fluoride (metallurgical grade)",
+        "codes": [
+          "252921"
+        ],
+        "world_tonnes": 2064082,
+        "world_usd": 446616800,
+        "leader": "Mongolia",
+        "leader_share": 0.5766,
+        "top_exporters": [
+          [
+            "Mongolia",
+            0.5766
+          ],
+          [
+            "Italy",
+            0.1001
+          ],
+          [
+            "China",
+            0.078
+          ],
+          [
+            "Mexico",
+            0.0523
+          ],
+          [
+            "Pakistan",
+            0.0289
+          ],
+          [
+            "Thailand",
+            0.0288
+          ]
+        ],
+        "top_importers": [
+          [
+            "China",
+            0.6373
+          ],
+          [
+            "Turkey",
+            0.0508
+          ],
+          [
+            "Croatia",
+            0.0329
+          ],
+          [
+            "Indonesia",
+            0.0307
+          ],
+          [
+            "India",
+            0.021
+          ],
+          [
+            "South Korea",
+            0.0189
+          ],
+          [
+            "United States",
+            0.0157
+          ],
+          [
+            "Japan",
+            0.0157
+          ]
+        ],
+        "by_value": [
+          [
+            "Mongolia",
+            0.3825
+          ],
+          [
+            "China",
+            0.1981
+          ],
+          [
+            "Mexico",
+            0.0865
+          ],
+          [
+            "Thailand",
+            0.0409
+          ]
+        ],
+        "china_share_by_year": {
+          "2017": 0.1394,
+          "2019": 0.0969,
+          "2022": 0.1827,
+          "2023": 0.0991,
+          "2024": 0.078
+        },
+        "china_import_share_by_year": {
+          "2017": 0.1224,
+          "2019": 0.3728,
+          "2022": 0.2006,
+          "2023": 0.5428,
+          "2024": 0.6373
+        },
+        "china_exports_t": {
+          "2017": 151169,
+          "2019": 140219,
+          "2022": 217671,
+          "2023": 177522,
+          "2024": 161087
+        },
+        "china_imports_t": {
+          "2017": 132758,
+          "2019": 539394,
+          "2022": 239035,
+          "2023": 971908,
+          "2024": 1315338
+        },
+        "china_suppliers": [
+          [
+            "Mongolia",
+            0.8881
+          ],
+          [
+            "Thailand",
+            0.0249
+          ],
+          [
+            "Zambia",
+            0.0232
+          ]
+        ],
+        "china_destinations": [
+          [
+            "Indonesia",
+            0.202
+          ],
+          [
+            "Japan",
+            0.1369
+          ],
+          [
+            "Netherlands",
+            0.1107
+          ],
+          [
+            "United States",
+            0.0809
+          ]
+        ],
+        "markets": {
+          "United States": {
+            "tonnes": 32493,
+            "from_world_leader": 0.0115,
+            "from_china": 0.4013,
+            "largest_supplier": "Mexico",
+            "largest_supplier_share": 0.5472,
+            "suppliers": {
+              "Mexico": 0.5472,
+              "China": 0.4013,
+              "South Africa": 0.0355,
+              "Mongolia": 0.0115
+            }
+          },
+          "European Union": {
+            "tonnes": 84763,
+            "from_world_leader": 0.0,
+            "from_china": 0.5965,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.5965,
+            "suppliers": {
+              "China": 0.5965,
+              "Pakistan": 0.1069,
+              "Mexico": 0.0894,
+              "South Africa": 0.0753
+            }
+          },
+          "Japan": {
+            "tonnes": 32426,
+            "from_world_leader": 0.2055,
+            "from_china": 0.68,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.68,
+            "suppliers": {
+              "China": 0.68,
+              "Mongolia": 0.2055,
+              "Thailand": 0.1036,
+              "Pakistan": 0.0107
+            }
+          },
+          "South Korea": {
+            "tonnes": 39097,
+            "from_world_leader": 0.0,
+            "from_china": 0.2327,
+            "largest_supplier": "Mexico",
+            "largest_supplier_share": 0.582,
+            "suppliers": {
+              "Mexico": 0.582,
+              "China": 0.2327,
+              "Pakistan": 0.1415,
+              "Afghanistan": 0.0319
+            }
+          },
+          "India": {
+            "tonnes": 43285,
+            "from_world_leader": 0.0,
+            "from_china": 0.1387,
+            "largest_supplier": "Thailand",
+            "largest_supplier_share": 0.4841,
+            "suppliers": {
+              "Thailand": 0.4841,
+              "South Africa": 0.3343,
+              "China": 0.1387,
+              "United Arab Emirates": 0.0226
+            }
+          },
+          "China": {
+            "tonnes": 1315338,
+            "from_world_leader": 0.8881,
+            "from_china": null,
+            "largest_supplier": "Mongolia",
+            "largest_supplier_share": 0.8881,
+            "suppliers": {
+              "Mongolia": 0.8881,
+              "Thailand": 0.0249,
+              "Zambia": 0.0232,
+              "Nigeria": 0.0203
+            }
+          }
+        }
+      },
+      "hf": {
+        "label": "Hydrogen fluoride (hydrofluoric acid)",
+        "codes": [
+          "281111"
+        ],
+        "world_tonnes": 471129,
+        "world_usd": 951504529,
+        "leader": "China",
+        "leader_share": 0.5454,
+        "top_exporters": [
+          [
+            "China",
+            0.5454
+          ],
+          [
+            "Mexico",
+            0.1266
+          ],
+          [
+            "Germany",
+            0.0662
+          ],
+          [
+            "Spain",
+            0.0611
+          ],
+          [
+            "Taiwan",
+            0.0514
+          ],
+          [
+            "Japan",
+            0.0497
+          ]
+        ],
+        "top_importers": [
+          [
+            "South Korea",
+            0.24
+          ],
+          [
+            "Japan",
+            0.1448
+          ],
+          [
+            "United States",
+            0.1388
+          ],
+          [
+            "Taiwan",
+            0.1065
+          ],
+          [
+            "France",
+            0.0557
+          ],
+          [
+            "Thailand",
+            0.0304
+          ],
+          [
+            "China",
+            0.0246
+          ],
+          [
+            "Brazil",
+            0.021
+          ]
+        ],
+        "by_value": [
+          [
+            "China",
+            0.4395
+          ],
+          [
+            "Mexico",
+            0.1702
+          ],
+          [
+            "Germany",
+            0.0896
+          ],
+          [
+            "Spain",
+            0.0664
+          ]
+        ],
+        "china_share_by_year": {
+          "2017": 0.4866,
+          "2019": 0.4879,
+          "2022": 0.5335,
+          "2023": 0.548,
+          "2024": 0.5454
+        },
+        "china_import_share_by_year": {
+          "2017": 0.0,
+          "2019": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0246
+        },
+        "china_exports_t": {
+          "2017": 267256,
+          "2019": 270117,
+          "2022": 293456,
+          "2023": 272200,
+          "2024": 256941
+        },
+        "china_imports_t": {
+          "2017": 6734,
+          "2019": 8731,
+          "2022": 13219,
+          "2023": 10590,
+          "2024": 11597
+        },
+        "china_suppliers": [
+          [
+            "Taiwan",
+            0.4941
+          ],
+          [
+            "South Korea",
+            0.3551
+          ],
+          [
+            "Japan",
+            0.1264
+          ]
+        ],
+        "china_destinations": [
+          [
+            "South Korea",
+            0.3383
+          ],
+          [
+            "Japan",
+            0.2577
+          ],
+          [
+            "Taiwan",
+            0.1653
+          ],
+          [
+            "Thailand",
+            0.0528
+          ]
+        ],
+        "markets": {
+          "United States": {
+            "tonnes": 65376,
+            "from_world_leader": 0.0175,
+            "from_china": 0.0175,
+            "largest_supplier": "Mexico",
+            "largest_supplier_share": 0.7773,
+            "suppliers": {
+              "Mexico": 0.7773,
+              "Taiwan": 0.0525,
+              "Spain": 0.0507,
+              "Japan": 0.0363
+            }
+          },
+          "European Union": {
+            "tonnes": 3437,
+            "from_world_leader": 0.0005,
+            "from_china": 0.0005,
+            "largest_supplier": "Singapore",
+            "largest_supplier_share": 0.457,
+            "suppliers": {
+              "Singapore": 0.457,
+              "Taiwan": 0.2041,
+              "Japan": 0.1919,
+              "United States": 0.1088
+            }
+          },
+          "Japan": {
+            "tonnes": 68212,
+            "from_world_leader": 0.9708,
+            "from_china": 0.9708,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9708,
+            "suppliers": {
+              "China": 0.9708,
+              "Taiwan": 0.0138,
+              "Mexico": 0.0122,
+              "Germany": 0.003
+            }
+          },
+          "South Korea": {
+            "tonnes": 113051,
+            "from_world_leader": 0.7688,
+            "from_china": 0.7688,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7688,
+            "suppliers": {
+              "China": 0.7688,
+              "Japan": 0.1416,
+              "Taiwan": 0.0707,
+              "Germany": 0.0077
+            }
+          },
+          "India": {
+            "tonnes": 5315,
+            "from_world_leader": 0.0366,
+            "from_china": 0.0366,
+            "largest_supplier": "Taiwan",
+            "largest_supplier_share": 0.4228,
+            "suppliers": {
+              "Taiwan": 0.4228,
+              "Thailand": 0.2081,
+              "Vietnam": 0.1432,
+              "United Arab Emirates": 0.127
+            }
+          },
+          "China": {
+            "tonnes": 11597,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "Taiwan",
+            "largest_supplier_share": 0.4941,
+            "suppliers": {
+              "Taiwan": 0.4941,
+              "South Korea": 0.3551,
+              "Japan": 0.1264,
+              "United Arab Emirates": 0.0103
+            }
+          }
+        }
+      },
+      "complex_salts": {
+        "label": "Other complex fluorine salts, including lithium hexafluorophosphate",
+        "codes": [
+          "282690"
+        ],
+        "world_tonnes": 97376,
+        "world_usd": 484720800,
+        "leader": "China",
+        "leader_share": 0.6058,
+        "top_exporters": [
+          [
+            "China",
+            0.6058
+          ],
+          [
+            "Belgium",
+            0.0752
+          ],
+          [
+            "Spain",
+            0.0409
+          ],
+          [
+            "Vietnam",
+            0.0323
+          ],
+          [
+            "Russia",
+            0.0288
+          ],
+          [
+            "Germany",
+            0.027
+          ]
+        ],
+        "top_importers": [
+          [
+            "United States",
+            0.1374
+          ],
+          [
+            "Spain",
+            0.0689
+          ],
+          [
+            "India",
+            0.0687
+          ],
+          [
+            "Brazil",
+            0.0659
+          ],
+          [
+            "South Korea",
+            0.0586
+          ],
+          [
+            "Malaysia",
+            0.0513
+          ],
+          [
+            "Japan",
+            0.0484
+          ],
+          [
+            "Poland",
+            0.0472
+          ]
+        ],
+        "by_value": [
+          [
+            "China",
+            0.4474
+          ],
+          [
+            "Germany",
+            0.1429
+          ],
+          [
+            "South Korea",
+            0.1069
+          ],
+          [
+            "United States",
+            0.0823
+          ]
+        ],
+        "china_share_by_year": {
+          "2017": 0.3972,
+          "2019": 0.5081,
+          "2022": 0.5004,
+          "2023": 0.5267,
+          "2024": 0.6058
+        },
+        "china_import_share_by_year": {
+          "2017": 0.0662,
+          "2019": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "china_exports_t": {
+          "2017": 50046,
+          "2019": 55188,
+          "2022": 56854,
+          "2023": 50547,
+          "2024": 58991
+        },
+        "china_imports_t": {
+          "2017": 8339,
+          "2019": 2409,
+          "2022": 3026,
+          "2023": 1562,
+          "2024": 1013
+        },
+        "china_suppliers": [
+          [
+            "South Korea",
+            0.6318
+          ],
+          [
+            "Japan",
+            0.13
+          ],
+          [
+            "Nigeria",
+            0.1274
+          ]
+        ],
+        "china_destinations": [
+          [
+            "United States",
+            0.1754
+          ],
+          [
+            "Brazil",
+            0.0957
+          ],
+          [
+            "Spain",
+            0.0925
+          ],
+          [
+            "South Korea",
+            0.0875
+          ]
+        ],
+        "markets": {
+          "United States": {
+            "tonnes": 13376,
+            "from_world_leader": 0.7737,
+            "from_china": 0.7737,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7737,
+            "suppliers": {
+              "China": 0.7737,
+              "Belgium": 0.0975,
+              "South Korea": 0.023,
+              "India": 0.0223
+            }
+          },
+          "European Union": {
+            "tonnes": 16917,
+            "from_world_leader": 0.715,
+            "from_china": 0.715,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.715,
+            "suppliers": {
+              "China": 0.715,
+              "Brazil": 0.0944,
+              "United Kingdom": 0.0692,
+              "Russia": 0.0608
+            }
+          },
+          "Japan": {
+            "tonnes": 4715,
+            "from_world_leader": 0.7294,
+            "from_china": 0.7294,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7294,
+            "suppliers": {
+              "China": 0.7294,
+              "Germany": 0.0666,
+              "United States": 0.0566,
+              "South Korea": 0.0453
+            }
+          },
+          "South Korea": {
+            "tonnes": 5705,
+            "from_world_leader": 0.9046,
+            "from_china": 0.9046,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.9046,
+            "suppliers": {
+              "China": 0.9046,
+              "Japan": 0.0537,
+              "Taiwan": 0.0208,
+              "Vietnam": 0.0175
+            }
+          },
+          "India": {
+            "tonnes": 6694,
+            "from_world_leader": 0.4356,
+            "from_china": 0.4356,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.4356,
+            "suppliers": {
+              "China": 0.4356,
+              "Vietnam": 0.3073,
+              "Taiwan": 0.1211,
+              "Egypt": 0.0336
+            }
+          },
+          "China": {
+            "tonnes": 1013,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "South Korea",
+            "largest_supplier_share": 0.6318,
+            "suppliers": {
+              "South Korea": 0.6318,
+              "Japan": 0.13,
+              "Nigeria": 0.1274,
+              "Thailand": 0.0426
+            }
+          }
+        }
+      },
+      "ptfe": {
+        "label": "Polytetrafluoroethylene",
+        "codes": [
+          "390461"
+        ],
+        "world_tonnes": 95497,
+        "world_usd": 1127013769,
+        "leader": "China",
+        "leader_share": 0.3452,
+        "top_exporters": [
+          [
+            "China",
+            0.3452
+          ],
+          [
+            "India",
+            0.1364
+          ],
+          [
+            "Russia",
+            0.0925
+          ],
+          [
+            "Italy",
+            0.068
+          ],
+          [
+            "United States",
+            0.0671
+          ],
+          [
+            "Germany",
+            0.0631
+          ]
+        ],
+        "top_importers": [
+          [
+            "Italy",
+            0.142
+          ],
+          [
+            "United States",
+            0.1103
+          ],
+          [
+            "China",
+            0.091
+          ],
+          [
+            "Germany",
+            0.0889
+          ],
+          [
+            "South Korea",
+            0.0714
+          ],
+          [
+            "Turkey",
+            0.058
+          ],
+          [
+            "India",
+            0.0567
+          ],
+          [
+            "Japan",
+            0.0567
+          ]
+        ],
+        "by_value": [
+          [
+            "China",
+            0.2424
+          ],
+          [
+            "India",
+            0.1229
+          ],
+          [
+            "United States",
+            0.1216
+          ],
+          [
+            "Germany",
+            0.109
+          ]
+        ],
+        "china_share_by_year": {
+          "2017": 0.2618,
+          "2019": 0.2243,
+          "2022": 0.2907,
+          "2023": 0.3201,
+          "2024": 0.3452
+        },
+        "china_import_share_by_year": {
+          "2017": 0.0627,
+          "2019": 0.0618,
+          "2022": 0.0613,
+          "2023": 0.0871,
+          "2024": 0.091
+        },
+        "china_exports_t": {
+          "2017": 24819,
+          "2019": 21536,
+          "2022": 31902,
+          "2023": 28745,
+          "2024": 32966
+        },
+        "china_imports_t": {
+          "2017": 5945,
+          "2019": 5932,
+          "2022": 6723,
+          "2023": 7821,
+          "2024": 8690
+        },
+        "china_suppliers": [
+          [
+            "Russia",
+            0.3456
+          ],
+          [
+            "Japan",
+            0.176
+          ],
+          [
+            "Malaysia",
+            0.1596
+          ]
+        ],
+        "china_destinations": [
+          [
+            "Italy",
+            0.1858
+          ],
+          [
+            "South Korea",
+            0.1653
+          ],
+          [
+            "Japan",
+            0.1043
+          ],
+          [
+            "India",
+            0.0754
+          ]
+        ],
+        "markets": {
+          "United States": {
+            "tonnes": 10537,
+            "from_world_leader": 0.1794,
+            "from_china": 0.1794,
+            "largest_supplier": "India",
+            "largest_supplier_share": 0.3465,
+            "suppliers": {
+              "India": 0.3465,
+              "China": 0.1794,
+              "Japan": 0.0875,
+              "Netherlands": 0.0871
+            }
+          },
+          "European Union": {
+            "tonnes": 22109,
+            "from_world_leader": 0.3844,
+            "from_china": 0.3844,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.3844,
+            "suppliers": {
+              "China": 0.3844,
+              "India": 0.288,
+              "Turkey": 0.1261,
+              "United States": 0.1104
+            }
+          },
+          "Japan": {
+            "tonnes": 5419,
+            "from_world_leader": 0.6348,
+            "from_china": 0.6348,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.6348,
+            "suppliers": {
+              "China": 0.6348,
+              "United States": 0.1147,
+              "Netherlands": 0.0975,
+              "India": 0.0741
+            }
+          },
+          "South Korea": {
+            "tonnes": 6823,
+            "from_world_leader": 0.7985,
+            "from_china": 0.7985,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.7985,
+            "suppliers": {
+              "China": 0.7985,
+              "Japan": 0.0741,
+              "Italy": 0.0353,
+              "Germany": 0.0254
+            }
+          },
+          "India": {
+            "tonnes": 5419,
+            "from_world_leader": 0.4588,
+            "from_china": 0.4588,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.4588,
+            "suppliers": {
+              "China": 0.4588,
+              "Russia": 0.382,
+              "United States": 0.0367,
+              "Netherlands": 0.0295
+            }
+          },
+          "China": {
+            "tonnes": 8690,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "Russia",
+            "largest_supplier_share": 0.3456,
+            "suppliers": {
+              "Russia": 0.3456,
+              "Japan": 0.176,
+              "Malaysia": 0.1596,
+              "South Korea": 0.0747
+            }
+          }
+        }
+      },
+      "fluoropolymers": {
+        "label": "Other fluoropolymers, including PVDF",
+        "codes": [
+          "390469"
+        ],
+        "world_tonnes": 121504,
+        "world_usd": 3017203714,
+        "leader": "China",
+        "leader_share": 0.2695,
+        "top_exporters": [
+          [
+            "China",
+            0.2695
+          ],
+          [
+            "Japan",
+            0.1614
+          ],
+          [
+            "United States",
+            0.1382
+          ],
+          [
+            "France",
+            0.1195
+          ],
+          [
+            "Italy",
+            0.0472
+          ],
+          [
+            "Netherlands",
+            0.0446
+          ]
+        ],
+        "top_importers": [
+          [
+            "United States",
+            0.1385
+          ],
+          [
+            "China",
+            0.1179
+          ],
+          [
+            "Germany",
+            0.101
+          ],
+          [
+            "South Korea",
+            0.0824
+          ],
+          [
+            "Italy",
+            0.0564
+          ],
+          [
+            "Japan",
+            0.0439
+          ],
+          [
+            "Mexico",
+            0.0336
+          ],
+          [
+            "Taiwan",
+            0.032
+          ]
+        ],
+        "by_value": [
+          [
+            "Japan",
+            0.1925
+          ],
+          [
+            "United States",
+            0.1858
+          ],
+          [
+            "China",
+            0.1655
+          ],
+          [
+            "France",
+            0.1344
+          ]
+        ],
+        "china_share_by_year": {
+          "2017": 0.1704,
+          "2019": 0.17,
+          "2022": 0.1917,
+          "2023": 0.2363,
+          "2024": 0.2695
+        },
+        "china_import_share_by_year": {
+          "2017": 0.0944,
+          "2019": 0.1224,
+          "2022": 0.118,
+          "2023": 0.1059,
+          "2024": 0.1179
+        },
+        "china_exports_t": {
+          "2017": 21215,
+          "2019": 21183,
+          "2022": 29848,
+          "2023": 29944,
+          "2024": 32748
+        },
+        "china_imports_t": {
+          "2017": 11752,
+          "2019": 15247,
+          "2022": 18366,
+          "2023": 13419,
+          "2024": 14319
+        },
+        "china_suppliers": [
+          [
+            "Japan",
+            0.381
+          ],
+          [
+            "United States",
+            0.1595
+          ],
+          [
+            "France",
+            0.1147
+          ]
+        ],
+        "china_destinations": [
+          [
+            "United States",
+            0.176
+          ],
+          [
+            "South Korea",
+            0.1593
+          ],
+          [
+            "Italy",
+            0.1031
+          ],
+          [
+            "Japan",
+            0.0813
+          ]
+        ],
+        "markets": {
+          "United States": {
+            "tonnes": 16824,
+            "from_world_leader": 0.3427,
+            "from_china": 0.3427,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.3427,
+            "suppliers": {
+              "China": 0.3427,
+              "Japan": 0.2714,
+              "India": 0.0817,
+              "Italy": 0.0696
+            }
+          },
+          "European Union": {
+            "tonnes": 20041,
+            "from_world_leader": 0.3639,
+            "from_china": 0.3639,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.3639,
+            "suppliers": {
+              "China": 0.3639,
+              "United States": 0.2569,
+              "Japan": 0.2241,
+              "India": 0.089
+            }
+          },
+          "Japan": {
+            "tonnes": 5329,
+            "from_world_leader": 0.4996,
+            "from_china": 0.4996,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.4996,
+            "suppliers": {
+              "China": 0.4996,
+              "United States": 0.2008,
+              "India": 0.0938,
+              "France": 0.0888
+            }
+          },
+          "South Korea": {
+            "tonnes": 10018,
+            "from_world_leader": 0.5209,
+            "from_china": 0.5209,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.5209,
+            "suppliers": {
+              "China": 0.5209,
+              "Japan": 0.1809,
+              "United States": 0.1151,
+              "France": 0.1144
+            }
+          },
+          "India": {
+            "tonnes": 3641,
+            "from_world_leader": 0.4954,
+            "from_china": 0.4954,
+            "largest_supplier": "China",
+            "largest_supplier_share": 0.4954,
+            "suppliers": {
+              "China": 0.4954,
+              "United States": 0.1894,
+              "Japan": 0.109,
+              "Saudi Arabia": 0.0755
+            }
+          },
+          "China": {
+            "tonnes": 14319,
+            "from_world_leader": null,
+            "from_china": null,
+            "largest_supplier": "Japan",
+            "largest_supplier_share": 0.381,
+            "suppliers": {
+              "Japan": 0.381,
+              "United States": 0.1595,
+              "France": 0.1147,
+              "Italy": 0.0738
+            }
+          }
+        }
+      }
+    },
+    "china_fluorspar": {
+      "imports_t": {
+        "2017": 188202,
+        "2019": 699984,
+        "2022": 286356,
+        "2023": 1027362,
+        "2024": 1351729
+      },
+      "exports_t": {
+        "2017": 359380,
+        "2019": 412384,
+        "2022": 462986,
+        "2023": 361301,
+        "2024": 237919
+      },
+      "imports_over_output_2024": 0.22528816666666665,
+      "mongolia_met_t": 1190139,
+      "mongolia_met_to_china": 0.9815,
+      "mongolia_acid_t": 25140,
+      "mexico_acid_t": 396001,
+      "mexico_acid_top": [
+        [
+          "United States",
+          0.5597
+        ],
+        [
+          "Italy",
+          0.3168
+        ],
+        [
+          "Tunisia",
+          0.1003
+        ]
+      ],
+      "safrica_acid_top": [
+        [
+          "India",
+          0.295
+        ],
+        [
+          "Italy",
+          0.1717
+        ],
+        [
+          "Luxembourg",
+          0.1717
+        ]
+      ]
+    },
+    "us_fsa_over_consumption_2025": 0.1972972972972973,
+    "value_year": 2024
   }
 }

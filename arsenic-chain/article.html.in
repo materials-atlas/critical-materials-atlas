@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/arsenic-chain/arsenic-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Arsenic · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Arsenic reaches industry in three forms that are made in different places and recorded under different customs codes. Arsenic trioxide is recovered from smelter dust and roasted ore. USGS writes: “$q_hosts” Arsenic metal is made from the trioxide: “$q_reduction” A small part of the metal is refined further: “$q_high_purity” This note sets out where arsenic trioxide is produced and how the count of it changed, what is known about the metal, how each form is traded and where six large importing markets buy the metal, what is recorded for gallium arsenide, and which figures are for the United States only. $s_mcs2026 $s_myb2021</p>
+  <p><strong>Finding.</strong> USGS estimates that Peru produced $pe24 of the $w24 tonnes of arsenic trioxide made in 2024 and China $cn24, with Morocco third at $ma24; for 2025 it gives $pe25 and $cn25. China's figure is an estimate that has stayed at 24,000 or 25,000 tonnes in every USGS table read, back to 2015. The fall in China's share from $f19 in the first estimate for 2019 to about 40% in later editions came from adding Peru to the table, not from a recorded change in China's output: in the latest tables China's share has been between $l_lo and $l_hi in every year since 2019. No agency reports arsenic metal output by country. In trade, China shipped $x_cn_w of world exports of arsenic metal (HS 280480) by weight in $trade_year and $x_cn_v by value. The United States ($m_us), Japan ($m_jp), South Korea ($m_kr) and India ($m_in) bought nearly all of their arsenic metal by weight from China, while $m_jp_de_v of the value of Japan's imports came from Germany. Peru, the largest producer of the trioxide, records almost no exports under the customs code that holds it. $s_mcs2026 $s_myb2023 $s_myb2024 $s_baci</p>
+
+  <h2>Arsenic trioxide: Peru and China produce most of it, on estimates</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Arsenic trioxide production, 2024 and 2025">
+    <table>
+      <caption>Production of arsenic trioxide, tonnes, gross weight, and share of the published world total; refinery capacity at the end of 2025. USGS, 2026 edition; USGS marks all these figures as estimates. The last column is the 2025 edition's first estimate for 2024. The United States produced none. USGS's world totals are rounded and the rows do not add exactly to them.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share</th><th scope="col" class="n">2025</th><th scope="col" class="n">Share</th><th scope="col" class="n">Capacity, 2025</th><th scope="col" class="n">2024, first estimate</th></tr></thead>
+      <tbody>
+$prod_rows
+      </tbody>
+    </table>
+  </div>
+  <p>USGS writes: “$q_leaders” It gives Peru $pe24_t tonnes in 2024 and $pe25_t in 2025, China $cn_t in both years and Morocco $ma24_t and $ma25_t. The 2025 edition's first estimate for Peru in 2024 was $pe24_first tonnes, of a world total of $w24_first. USGS also lists $cap_w tonnes of refinery capacity, $cap_pe of it in Peru and $cap_cn in China, so that output in 2025 was $cap_use of capacity; Russia has $cap_ru tonnes of capacity and 500 tonnes of output. Two countries that may produce are not counted: “$q_chile_mexico” The yearbook adds: “$q_estimated” $s_mcs2026 $s_mcs2025 $s_myb2021</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Peru's and China's share of arsenic trioxide output by source">
+    <table>
+      <caption>Peru's and China's share of arsenic trioxide output, by source, as each source defines it. A source that lists fewer countries gives a higher share for those it lists.</caption>
+      <thead><tr><th scope="col">Source</th><th scope="col">Product or stage</th><th scope="col">Period</th><th scope="col">Peru</th><th scope="col">China</th><th scope="col">Basis</th></tr></thead>
+      <tbody>
+$stage_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The atlas's data page gives Peru $store_mined for 2024, taken from World Mining Data, and its refined column gives Peru $store_refined, taken from the British Geological Survey. This note leads with the USGS figure, $pe24 for 2024, because USGS names what it counts (arsenic trioxide, gross weight), covers 2025 and prints capacity beside output; the World Mining Data sheet does not state the product or the stage. Its 2024 figure for Peru, $bgs_pe24_t tonnes, is the figure the British Geological Survey lists as white arsenic, which is arsenic trioxide, so the three sources describe one product and differ by about two points. The European Commission's 2023 study gives older shares for 2016 to 2020. $s_wmd $s_bgs $s_ec2023</p>
+
+  <h2>China's share fell in the count, not in recorded output</h2>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_series</div>
+    <figcaption class="note">China's share of world arsenic trioxide output, as first printed in the USGS summaries published early in the following year, and in the latest USGS table for the same year. China's figure is 24,000 tonnes in every bar except 2021 and 2022 in the latest table (25,000); the world totals differ. USGS.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Peru, world and China's share, first and latest USGS figures">
+    <table>
+      <caption>Peru's output and the world total of arsenic trioxide, tonnes, gross weight, and China's share, as first published and in the latest USGS table. “Not listed” means the table had no row for Peru.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col">First published</th><th scope="col" class="n">Peru</th><th scope="col" class="n">World</th><th scope="col" class="n">China's share</th><th scope="col">Latest table</th><th scope="col" class="n">Peru</th><th scope="col" class="n">World</th><th scope="col" class="n">China's share</th></tr></thead>
+      <tbody>
+$series_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The first USGS estimates for 2019 and 2020 had no row for Peru. The 2020 edition explained: “$q_peru_absent” The 2022 edition added Peru, with 27,000 tonnes for 2020 and 2021, and wrote: “$q_leaders_2022” The 2021 yearbook then gave Peru 35,000 tonnes for 2019, which raised the 2019 world total from $f19_w tonnes to $l19_w in the latest table and lowered China's 2019 share from $f19 to $l19. China's own figure did not change. Peru's figures have since been revised in both directions: for 2020 from $pe20_mcs22 tonnes to $pe20_latest, for 2021 from $pe21_first to $pe21_myb23 and then $pe21_latest, and for 2024 from $pe24_first to $pe24_t. The British Geological Survey gives Peru $bgs_pe19 tonnes for 2019, and China $bgs_cn19 of the total it lists. None of the sources read reports a fall in China's output, or gives pollution rules as a reason for one. $s_mcs2020 $s_mcs2021 $s_mcs2022 $s_myb2019 $s_myb2021 $s_myb2023 $s_myb2024 $s_bgs</p>
+
+  <h2>Where arsenic comes from, and what is not counted</h2>
+  <p>USGS describes several sources. Of China it writes: “$q_china_ore” Of Morocco: “$q_morocco” The European Commission's 2023 study states: “$q_ec_byproduct”. No source read gives the arsenic content of the copper, gold, lead and cobalt ores that are processed, so the share that is recovered cannot be measured. Some may be set aside. The 2021 yearbook writes: “$q_residues” USGS also writes: “$q_reserves” $s_mcs2026 $s_ec2023 $s_myb2021</p>
+  <p>Arsenic metal is not counted by country. The 2021 yearbook states: “$q_metal_nodata” The 2024 summary wrote that “$q_metal_leader”, without a figure. Trade records are therefore the only record of where the metal is shipped from. $s_myb2021 $s_mcs2024</p>
+
+  <h2>Three products, three customs records</h2>
+  <p>The six-digit Harmonized System has a code for arsenic, the element, at any purity: 2804.80. Arsenic trioxide has no six-digit code of its own. It falls under 2811.29, “other” inorganic oxygen compounds of non-metals, with other compounds; the US tariff gives it its own line, 2811.29.1000, and the EU's Combined Nomenclature puts it in 2811 29 10 with sulphur trioxide. Gallium arsenide falls under 38.18 once doped and cut, or with other inorganic compounds when it is not: chapter 28's note 8 reads “$hs_note8” The US tariff separates doped wafers (3818.00.0010) from undoped ones (2853.90.9010). $s_wco_ch28 $s_wco_ch38 $s_mcs2026 $s_mcs2026_gallium</p>
+  <p>The six-digit basket cannot be read as arsenic trioxide. In $trade_year world exports under 2811.29 were $bk_w_t tonnes, about $bk_ratio times world arsenic trioxide output, and Peru recorded no more than a few tonnes a year under the code from 2019 to $trade_year. BACI gives US imports under 2811.29 from China of $bk_cn_us tonnes in $trade_year, while the US line for arsenic trioxide records $tri24_cn_t tonnes from China. This note therefore reads arsenic trioxide only in the US and EU tariff lines, and arsenic metal in HS 280480. $s_baci $s_census</p>
+
+  <h2>Arsenic metal: China ships most of the weight, not most of the value</h2>
+  <p>The table sets China, the leading exporter, beside the share that each of six markets bought from it. Trade is by customs net weight of the product. The EU is treated as one market and trade between member states is left out.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of arsenic imports from the leading world exporter, by market">
+    <table>
+      <caption>World trade in $trade_year, tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. CEPII BACI, customs net weight, HS 280480.</caption>
+      <thead><tr><th scope="col">Product (code)</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's arsenic imports (HS 280480) bought from China in $trade_year, by customs net weight and by value. The EU's imports are from outside the EU. CEPII BACI.</figcaption>
+  </figure>
+  <p>In $trade_year world exports of arsenic were $x_w_t tonnes, worth US$$$x_w_usd million. China shipped $x_cn_t tonnes, $x_cn_w of the weight, at an average customs value of US$$$uv_cn a kilogram. Japan shipped $jp_t tonnes at US$$$uv_jp a kilogram, $jp_v of the value; Germany $de_t tonnes at US$$$uv_de, $de_v of the value; and France $fr_v of the value at US$$$uv_fr. The code does not record purity, and commercial-grade and high-purity metal are recorded together. The United States bought $m_us of its $m_us_t tonnes from China by weight and $m_us_v by value. Japan bought $m_jp of its $m_jp_t tonnes from China by weight, but $m_jp_de_v of the value came from Germany. South Korea bought $m_kr from China and India $m_in; India was the largest importer, with $imp_in of world imports by weight, ahead of the United States ($imp_us). China's exports went to $cnx. $s_baci</p>
+  <p>The two records of EU imports disagree. BACI gives the EU $m_eu of its $m_eu_t tonnes from China and $m_eu_my from Malaysia. The EU's own customs records give $eu_t24 tonnes from outside the EU in $trade_year, $eu_cn_kg24 of it from China by weight and $eu_cn_eur24 by value, and no imports from Malaysia; the $eu_jp_kg kilograms from Japan averaged €$eu_uv_jp a kilogram, against €$eu_uv_cn for China's. The records read do not show which is right, and this note prints both. The atlas's data page uses the EU's own records for arsenic ($eu_cn_eur24_1 by value and $eu_cn_kg24_1 by weight from China), and this note finds the same shares. $s_baci $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="World trade and China's exports of arsenic, by year">
+    <table>
+      <caption>World exports and China's exports under HS 280480, tonnes by customs net weight, China's share of the tonnage, world exports by value in millions of nominal US dollars, and China's share of the value. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">World, tonnes</th><th scope="col" class="n">China, tonnes</th><th scope="col" class="n">China, by weight</th><th scope="col" class="n">World, USD million</th><th scope="col" class="n">China, by value</th></tr></thead>
+      <tbody>
+$tonnes_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">World trade counts re-exports twice. Malaysia ($my_x of the weight in $trade_year), the United States ($us_x, $us_x_t tonnes) and the Netherlands ($nl_x), none of which is in USGS's production tables, appear among exporters, as does Belgium ($be_x). Of the US figures USGS writes that “$q_us_exports” China's share by weight was $x_cn19 in 2019. In $trade_year, $nw_flows of the flows in the record had no weight; they carried $nw_value of the value and are left out of the shares by weight. $s_mcs2026 $s_baci</p>
+
+  <h2>Arsenic trioxide in the US and EU tariff lines</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="US imports of arsenic trioxide and arsenic metal">
+    <table>
+      <caption>US imports for consumption of arsenic trioxide (HTS 2811.29.1000) and arsenic metal (HTS 2804.80.0000), tonnes, gross weight of the product, and the share of each from the countries shown, by weight. US Census Bureau.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Trioxide, tonnes</th><th scope="col" class="n">China</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">Belgium</th><th scope="col" class="n">Morocco</th><th scope="col" class="n">Metal, tonnes</th><th scope="col" class="n">Metal from China</th></tr></thead>
+      <tbody>
+$us_rows
+      </tbody>
+    </table>
+  </div>
+  <p>In $trade_year the United States imported $tri24_t tonnes of arsenic trioxide: $tri24_cn from China, $tri24_kr ($tri24_kr_t tonnes) from South Korea, which is not in any production table read, and $tri24_be from Belgium. Morocco, which supplied $tri20_ma ($tri20_ma_t tonnes) in 2020, shipped $tri24_ma_t tonnes in $trade_year and none in 2025, when China supplied $tri25_cn. These records match the 2024 yearbook table. USGS writes: “$q_us_imports_2025” The records do not show why Morocco's shipments to the United States stopped. Of $met24_t tonnes of arsenic metal imported in $trade_year, $met24_cn_t tonnes ($met24_cn) came from China, at an average of US$$$uvus_cn a kilogram, against US$$$uvus_jp for Japan's and US$$$uvus_de for Germany's. $s_census $s_myb2024 $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports of arsenic metal and of the line holding arsenic trioxide">
+    <table>
+      <caption>EU imports from outside the EU, tonnes: arsenic metal (CN 2804 80 00) with China's share by weight and by value, and CN 2811 29 10, which holds sulphur trioxide and arsenic trioxide, with Morocco's tonnage and share by weight. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Metal, tonnes</th><th scope="col" class="n">China, by weight</th><th scope="col" class="n">China, by value</th><th scope="col" class="n">2811 29 10, tonnes</th><th scope="col" class="n">Morocco, tonnes</th><th scope="col" class="n">Morocco's share</th></tr></thead>
+      <tbody>
+$eu_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The EU line that holds arsenic trioxide also holds sulphur trioxide. In $trade_year it recorded $eut24 tonnes from outside the EU, $eut24_ma tonnes ($eut24_ma_s) from Morocco and $eut24_us from the United States, where USGS writes: “$q_us_none” In 2025 Morocco had $eut25_ma_s of the line, $eut25_ma tonnes. Peru appears in neither the US nor the EU record of arsenic trioxide. The records read do not show where Peru's output goes, or whether it is sold. $s_comext $s_mcs2026</p>
+
+  <h2>Gallium arsenide: where the high-purity metal goes</h2>
+  <p>USGS writes: “$q_gaas_uses” The 2021 yearbook adds: “$q_noise” Citing market reports, it writes that “$q_gaas_shares”. On substitutes USGS writes: “$q_no_subs” It also writes: “$q_gan” $s_mcs2026 $s_myb2021</p>
+  <p>The wafers are worth far more than the arsenic trade. For the United States in 2025, USGS writes: “$q_gaas_value” For arsenic it writes: “$q_import_value” In $trade_year US customs recorded US$$$wf24 million of doped gallium arsenide wafers, against US$$$as_lines24 million for arsenic metal, arsenic trioxide and arsenic acid together. USGS sets US arsenic consumption equal to imports of arsenic products, so the arsenic inside imported wafers is not in that figure. The <a href="../gallium-chain/gallium-chain">gallium study</a> reads the wafer imports by origin. $s_mcs2026_gallium $s_mcs2026 $s_census</p>
+  <p>In the announcements read, China's export controls name gallium arsenide but not arsenic. Announcement 2023 No. 23 states <span lang="zh">“$q23_lic”</span> ($q23_lic_en) and lists among its gallium-related items <span lang="zh">“$q23_gaas”</span> ($q23_gaas_en) and <span lang="zh">“$q23_ingaas”</span> ($q23_ingaas_en) Clause 2 of Announcement 2024 No. 46 reads <span lang="zh">“$q46_2”</span> ($q46_2_en). That clause was suspended by Announcement 2025 No. 72 until 27 November 2026, and Announcement 2026 No. 59 reads <span lang="zh">“$q59”</span> ($q59_en) Arsenic metal and arsenic trioxide are not named in these announcements or in Announcement 2025 No. 10. The translations were made for this note. $s_mofcom_2023_23 $s_mofcom_2024_46 $s_mofcom_2025_72 $s_mofcom_2026_59 $s_mofcom_2025_10</p>
+
+  <h2>The European Union's assessment</h2>
+  <p>The European Commission's 2023 study lists arsenic among six materials new to the EU list of critical raw materials. It writes: “$q_ec_critical”, while its annex table gives an economic importance of $ec_ei and a supply risk of $ec_sr. It assessed arsenic at the processing stage and gives the global shares for 2016 to 2020 as China $ec_cn, Peru $ec_pe and Morocco $ec_ma. For EU sourcing its annexes disagree: annex 1 gives Belgium $ec_a1_be and China $ec_a1_cn, annex 8 gives the United Kingdom $ec_a8_uk, Belgium $ec_a8_be, China $ec_a8_cn and Morocco $ec_a8_ma, and the summary reads “$q_ec_belgium”. It puts EU import reliance at $ec_ir and the end-of-life recycling input rate at $ec_eol. $s_ec2023</p>
+
+  <h2>The United States: imports, uses and reliance</h2>
+  <p>These figures are for the United States only. USGS writes: “$q_us_none” It puts net import reliance at $us_nir of estimated consumption. Imports were $us_tot24 tonnes of arsenic content in 2024, $us_met24 of them metal and $us_cmp24 compounds, and an estimated $us_tot25 in 2025; the 2024 yearbook tables give $us_tot24_myb tonnes for 2024. For 2021 to 2024 USGS gives the import sources of arsenic trioxide as $us_src_tri, of arsenic metal as $us_src_met, and of all forms as $us_src_all. Arsenic acid came from Malaysia: $acid24_t tonnes in 2024 by the customs record. The price of metal in US warehouses averaged US$$$us_p24 a pound in 2024 and an estimated US$$$us_p25 in 2025. $s_mcs2026 $s_myb2024 $s_census</p>
+  <p>USGS writes: “$q_us_use” And: “$q_cca” Of the metal: “$q_metal_uses” On recycling: “$q_no_recovery” $s_mcs2026</p>
+
+  <h2>What remains open</h2>
+  <p>Arsenic trioxide output is estimated for most countries, and China's figure has stayed at 24,000 or 25,000 tonnes in every table since 2015. Peru's reported figures are revised by thousands of tonnes between editions, and no record read shows where Peru's output goes. Arsenic metal output is not reported by country, and the one trade code for the metal does not separate purities. Gallium arsenide is recorded under codes that hold other products, except in national tariff lines. The arsenic content of the ores processed, and how much of it is recovered or stockpiled, is not published. World trade records for 2025 were not read. Stocks held by producers, traders and users are not published, so this note says nothing about how long an interruption could be absorbed.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “The poison that's also a semiconductor — and nobody wants to make it”. It said that China's share of production fell from about 72% to about 40% as pollution controls curbed output while Peru rose to the lead. That change is in the count: USGS's first estimates for 2019 and 2020 had no row for Peru, and China's estimate stayed at 24,000 tonnes. It also described arsenic as a by-product that producers would rather not make, said its use was moving out of wood and into electronics, and gave no figures for trade beyond a coarse code. This revision reads the USGS tables edition by edition, sets the USGS, British Geological Survey, World Mining Data and European Commission figures side by side, separates arsenic trioxide, arsenic metal and gallium arsenide in the customs records, adds trade by weight and value for six importing markets, and keeps US-only figures apart. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>What the customs records cover</h2>
+  <p>HS 280480 holds arsenic, the element, in both the 2017 and 2022 editions of the Harmonized System. The trade data used here are in the 2017 edition. The table below gives world trade by value for the code. $s_wco_ch28 $s_baci</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/arsenic_chain.json">evidence and calculations</a>, the <a href="out/arsenic_exposure.json">trade by weight and by market</a> and the <a href="out/arsenic_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../gallium-chain/gallium-chain">Gallium chain</a><br><a href="../copper-chain/copper-chain">Copper chain</a><br><a href="../cobalt-chain/cobalt-chain">Cobalt chain</a><br><a href="../silicon-chip/silicon-chain">Silicon → chips chain</a></div><div><h4>Evidence</h4><a href="out/arsenic_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/arsenic_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

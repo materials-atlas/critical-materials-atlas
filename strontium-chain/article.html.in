@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/strontium-chain/strontium-chain">
+<title>$title · Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Strontium · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Strontium is extracted as celestite, a strontium sulphate (SrSO4) mineral. Celestite is either ground and used as it is, mainly in drilling fluids, or converted into strontium carbonate, from which the other compounds are made. USGS writes: “$q_mcs_most_traded” It adds: “$q_mcs_ferrite” and “$q_mcs_nitrate” USGS reports world output of celestite in gross weight (“$q_mcs_gross”), not in strontium content. This note keeps three things apart: celestite output, which two world records measure differently; celestite trade, which has no customs line of its own and travels inside HS 253090, a basket of other mineral substances; and strontium carbonate trade, HS 283692, the one six-digit line that holds a strontium product alone. $s_mcs2026</p>
+  <p><strong>Finding.</strong> The two world records agree that Iran was the largest producer of celestite in 2024 but not on how much it produced or what its share was. BGS lists 300,000 tonnes for Iran, its own estimate, which is $b_ir of the $b_total tonnes it lists; this is the figure the atlas stores. USGS lists $u_ir_t tonnes, also an estimate, which is $u_ir of its rounded world total of $u_total24 tonnes. The two records also differ on Spain and Mexico, and USGS cut its own 2024 world total by $tot_gap tonnes between two editions. The ore cannot be followed in trade. Its main product can: in $trade_year Germany, which neither record lists as a producer for that year, shipped $c_de of world strontium carbonate exports by value (HS 283692), Mexico $c_mx, China $c_cn, Spain $c_es and Iran $c_ir. The United States, Japan, South Korea, India and China each bought between $mk_cn_de and $mk_us_de of their carbonate by value from Germany. $s_bgs $s_mcs2026 $s_baci</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_output</div>
+    <figcaption class="note">Celestite output by country in 2024, thousand tonnes, gross weight, in four records: BGS World Mineral Statistics (navy), the USGS summaries of 2026 (teal) and 2025 (grey), and the USGS yearbook chapter on Iran (amber). Every Iranian figure is labelled an estimate in its source text.</figcaption>
+  </figure>
+
+  <h2>Output in 2024: the atlas leads with BGS, Iran 58%; USGS gives 50%</h2>
+  <p>The atlas's country shares follow one rule: the USGS summary table where the atlas's store holds it, otherwise World Mining Data, otherwise BGS. The store does not hold the USGS strontium table and World Mining Data has no strontium row, so the atlas's figure is BGS's: on the countries BGS lists for 2024, Iran mined $b_ir of strontium minerals by weight, as the atlas records it. On the same list China has $b_cn, Spain $b_es, Mexico $b_mx and Turkey $b_tr. BGS marks its Iranian figure, $b_ir_t tonnes, as an estimate and gives it for the Iranian year: “$q_bgs_iran_year” Its Mexican figure, $b_mx_t tonnes, is also an estimate; its Spanish figure, $b_es_t tonnes, is reported. $s_bgs</p>
+  <p>USGS prints a different table. Its 2026 summary gives Iran $u_ir_t tonnes for 2024 and $u_ir25_t for 2025, Spain $u_es_t, China 80,000 and Mexico $u_mx_t (reported), all others estimates, and a rounded world total of $u_total24 tonnes for 2024 and $u_total25 for 2025. On that table the 2024 shares are Iran $u_ir, Spain $u_es, China $u_cn and Mexico $u_mx. It writes: “$q_mcs_world” and “$q_mcs_revisions” The 2025 summary had given Spain $m25_es24 tonnes for 2024 and a world total of $m25_total24 tonnes, on which Iran's share was $m25_ir_share. The yearbook tables add: “$q_myb24_others” $s_mcs2026 $s_mcs2025 $s_myb2024</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Celestite output by country, 2024">
+    <table>
+      <caption>Celestite and strontium mineral output by country, tonnes, gross weight. BGS: 2024, with the share of the tonnage BGS lists. USGS summary of 2026: 2024 and 2025, with the share of its 2024 rows. USGS summary of 2025: its figure for 2024. Reserves: USGS 2026, tonnes. e: estimate.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">BGS 2024</th><th scope="col" class="n">Share, BGS</th><th scope="col" class="n">USGS 2026, for 2024</th><th scope="col" class="n">Share, USGS</th><th scope="col" class="n">USGS 2025, for 2024</th><th scope="col" class="n">USGS 2026, for 2025</th><th scope="col" class="n">USGS reserves</th></tr></thead>
+      <tbody>
+$prod_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The gap is not a single year's. The table below gives each country in the two records from 2020 to 2024. BGS lists more Mexican output than USGS in every year, $mx_ratio times as much in 2024 ($b_mx_t tonnes, an estimate, against $u_mx_myb reported to USGS). BGS lists Turkey at $b_tr23_t tonnes in 2023 and $b_tr_t in 2024; USGS does not list Turkey. The record does not show why the two records differ for Mexico or Turkey. $s_bgs $s_myb2024</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Celestite output by country in BGS and USGS, 2020 to 2024">
+    <table>
+      <caption>Output by country in BGS World Mineral Statistics and in the USGS yearbook tables of 2024, tonnes, gross weight. e: estimate; r: revised.</caption>
+      <thead><tr><th scope="col">Country and record</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
+      <tbody>
+$rec_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Iran's figure is an estimate in every 2024 record, and ranges from 200,000 to 300,000 tonnes</h2>
+  <p>The USGS yearbook chapter on Iran, published in August 2026, states: “$q_iran_rank” and “$q_iran_estimate” Its production table prints $ic_ir24 tonnes for 2024 without an estimate mark, under the note “$q_iran_table_note” The USGS commodity tables of November 2025 and the summary of February 2026 print $u_ir_t tonnes for 2024, marked as estimates, and the summary prints $u_ir25_t tonnes for 2025. BGS prints $b_ir_t tonnes, an estimate. This note does not choose between them. $s_myb_iran2024 $s_myb2024 $s_mcs2026 $s_bgs</p>
+  <p>Earlier years moved more. The USGS yearbook for 2019, whose tables hold data to April 2020, printed Iran at $my19_ir19 tonnes a year from 2016 to 2019, all estimates, and a 2019 world total of $my19_total19 tonnes. The yearbook tables of 2023 print Iran's 2019 output as $my23_ir19 tonnes, the figure BGS also prints, and a 2019 world total of $my23_total19 tonnes. BGS records $b_ir21_t tonnes for 2021 and 2022, estimates, and $b_ir23_t tonnes for 2023 without an estimate mark. USGS cut its estimate of Iran's reserves from $res_ir_old tonnes in the 2025 summary to $res_ir tonnes in the 2026 summary, on company reports. The Iran chapter writes: “$q_iran_reserves” The record does not show the basis of the Iranian figures beyond these labels. $s_myb2019 $s_myb2023 $s_mcs2025 $s_myb_iran2024</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Iran's celestite output in each record">
+    <table>
+      <caption>Iran's celestite output in each record, tonnes, gross weight. BGS figures are for Iranian years ending 20 March of the following year. e: estimate; r: revised.</caption>
+      <thead><tr><th scope="col">Record</th><th scope="col" class="n">2016</th><th scope="col" class="n">2017</th><th scope="col" class="n">2018</th><th scope="col" class="n">2019</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
+      <tbody>
+$iran_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Spain is counted as concentrate by BGS and close to its strontium sulphate content by USGS</h2>
+  <p>Spain's output came from $sp_ops celestite operations in the province of Granada in 2019, according to the Spanish geological survey (IGME), which reprints Spain's official production statistics (Estadística Minera de España). Those statistics give each year's tonnage of celestite concentrate and its strontium sulphate grade. For 2019 to 2021, BGS's Spanish figures equal the concentrate tonnage, and the USGS yearbook figures match the strontium sulphate content after rounding: in 2019, $sp19_c tonnes of concentrate held $sp19_s tonnes of SrSO4, and USGS printed $sp19_u; in 2021, $sp21_c tonnes held $sp21_s, and USGS printed $sp21_u. Both USGS tables are headed gross weight. For 2023 USGS revised Spain to $u_es23 tonnes in its yearbook tables, from $m25_es23 in its 2025 summary. IGME's review gives exports of $sp_exp18, $sp_exp19 and $sp_exp20 tonnes of celestite in 2018, 2019 and 2020, taken from those statistics because customs records carry no line for strontium concentrates. The Spanish statistics for 2022 to 2024 were not opened for this note. $s_igme $s_myb2024 $s_myb2023 $s_bgs</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Spain's celestite output on two bases">
+    <table>
+      <caption>Spain: celestite concentrate and its strontium sulphate (SrSO4) content in the Estadística Minera de España as reprinted by IGME, against the BGS and USGS figures, tonnes.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Concentrate (IGME)</th><th scope="col" class="n">SrSO4 grade</th><th scope="col" class="n">SrSO4 content (IGME)</th><th scope="col" class="n">BGS</th><th scope="col" class="n">USGS yearbook</th></tr></thead>
+      <tbody>
+$spain_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>The leading producer has changed several times since 2000</h2>
+  <p>On BGS's lists, Spain had $h_es00 and Mexico $h_mx00 of reported output in 2000, China had $h_cn10 in 2010, and Iran $h_ir16 in 2016. Spain and Iran then alternated at the top until Iran led in 2023 and 2024. The shares are of the countries BGS lists in each year, which change; they inherit the differences of basis described above. $s_bgs</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Shares of BGS's listed strontium mineral tonnage, 2000 to 2024">
+    <table>
+      <caption>Share of the strontium mineral tonnage BGS lists, by year. Iranian figures are for Iranian years; several rows are BGS estimates.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2000</th><th scope="col" class="n">2005</th><th scope="col" class="n">2010</th><th scope="col" class="n">2015</th><th scope="col" class="n">2016</th><th scope="col" class="n">2017</th><th scope="col" class="n">2018</th><th scope="col" class="n">2019</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
+      <tbody>
+$hist_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On where the ore occurs, the 2019 yearbook writes that “$q_myb19_grade” and that many large deposits were uneconomic because of barium and calcium impurities. It also writes: “$q_myb19_deposits” The 2026 summary writes: “$q_mcs_resources” and lists reserves only for China, $res_cn tonnes, and Iran, $res_ir tonnes. $s_myb2019 $s_mcs2026</p>
+
+  <h2>Trade: celestite cannot be followed; strontium carbonate is led by Germany and Mexico</h2>
+  <p>Celestite has no six-digit customs line. It is classified in HS 253090, mineral substances not elsewhere specified, a basket worth US$$$bk_val billion and $bk_t million tonnes in $trade_year, led by $bk_lead with $bk_lead_s by value. Figures for that line are not figures for celestite. One comparison shows the scale: the US Census, which has a statistical suffix for celestite, recorded $us_cel_t tonnes of celestite imports in $trade_year, gross weight, $us_cel_mx of them from Mexico, while BACI records $bk_mx_us tonnes of the HS 253090 basket shipped from Mexico to the United States. Spain's exports of the basket, $bk_es_t thousand tonnes, went $bk_es_de to Germany by weight; the record does not show how much of that was celestite. $s_baci $s_myb2024</p>
+  <p>Iran's recorded exports in the HS 253090 basket were $bk_ir19 thousand tonnes in 2019 and $bk_ir22 thousand in 2022 ($bk_ir22_cn thousand of it to China), then $bk_ir23 thousand in 2023 and $bk_ir24 thousand in $trade_year, almost all to China. The record does not show which minerals these shipments were or why the recorded total fell. $s_baci</p>
+  <p>Strontium carbonate (HS 283692) is measured. In $trade_year world exports were worth US$$$c_val million and weighed $c_t thousand tonnes. Germany shipped $c_de by value and $c_de_w by weight, Mexico $c_mx and $c_mx_w, China $c_cn and $c_cn_w, Spain $c_es and $c_es_w, and Iran $c_ir by value and $c_ir_w by weight. In $base_year Germany shipped $c_de19 by value and Mexico $c_mx19. BGS's tables to 2021 carry the note “$q_bgs_germany”; neither record lists German output for 2022 to 2024. Average values per tonne in $trade_year were US$$$up_de for Germany, US$$$up_mx for Mexico, US$$$up_cn for China, US$$$up_es for Spain and US$$$up_ir for Iran. China took $ci_cn of world imports by value and $ci_cn_w by weight, South Korea $ci_kr, Japan $ci_jp, the United States $ci_us and Taiwan $ci_tw by value. Mexico's carbonate went $mx_to_cn to China by weight; Spain's went $es_to_kr to South Korea and $es_to_jp to Japan. World trade counts re-exports twice, and the record does not show how much of any country's shipments is re-export. $s_baci $s_bgs</p>
+  <p>Iran's own carbonate trade is small on every record. BACI records $ir_c_t tonnes of Iranian exports in $trade_year, $ir_c_cn to China and $ir_c_in to India by weight. The USGS Iran chapter, citing a commercial trade database, writes: “$q_iran_carbonate” and “$q_iran_destinations” $s_baci $s_myb_iran2024</p>
+  <p>A third line, HS 281640, holds the oxides, hydroxides and peroxides of strontium and of barium together, worth US$$$ox_val million in $trade_year. China shipped $ox_cn of it by value and $ox_cn_w by weight, and supplied $ox_jp of Japan's imports by value, $ox_kr of South Korea's, $ox_us of the United States' and $ox_eu of the EU's. The record does not show how much of the line is strontium. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="World trade in strontium lines, $trade_year">
+    <table>
+      <caption>World exports by line in $trade_year: value (US$$ million), weight (thousand tonnes), the two leading exporters by value and by weight, and the leading exporter's share by value in $base_year. CEPII BACI, HS 2017 edition. The HS 253090 basket holds celestite among many other minerals.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col" class="n">US$$ million</th><th scope="col" class="n">Thousand tonnes</th><th scope="col">Leading exporters, value</th><th scope="col">Leading exporters, weight</th><th scope="col">Leader, $base_year</th></tr></thead>
+      <tbody>
+$group_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Where each market buys strontium carbonate: from Germany first, except China, which splits with Mexico</h2>
+  <p>A world exporter's share is not an importer's exposure. The table gives, for six markets, strontium carbonate imports in $trade_year and the shares bought from each supplier. The EU is one market and trade between its members is left out; because it contains Germany, the leading exporter, it is marked “own exporter”. Its imports from outside the EU were US$$$mk_eu_val million, $mk_eu_jp of them from Japan. $s_baci</p>
+  <p>By value, the United States bought $mk_us_de of its strontium carbonate from Germany and $mk_us_mx from Mexico. Japan bought $mk_jp_de from Germany, $mk_jp_cn from China and $mk_jp_es from Spain. South Korea bought $mk_kr_de from Germany, $mk_kr_es from Spain and $mk_kr_cn from China. India bought $mk_in_de from Germany, $mk_in_cn from China and $mk_in_ir from Iran. China bought $mk_cn_de from Germany and $mk_cn_mx from Mexico by value, and $mk_cn_mx_w from Mexico by weight.</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports of strontium carbonate (HS 283692), by value, bought from Germany (navy) and from Mexico (teal) in $trade_year. The EU is one market; trade between its members is left out. CEPII BACI.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Strontium carbonate imports by market">
+    <table>
+      <caption>Imports of strontium carbonate (HS 283692) in $trade_year, US$$ million, the share bought from Germany by value and by weight, from Mexico, China and Spain by value, and the largest supplier by value. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, US$$ million</th><th scope="col" class="n">From Germany, value</th><th scope="col" class="n">From Germany, weight</th><th scope="col" class="n">From Mexico, value</th><th scope="col" class="n">From China, value</th><th scope="col" class="n">From Spain, value</th><th scope="col" class="n">Largest supplier, value</th></tr></thead>
+      <tbody>
+$carb_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Strontium or barium oxide imports by market">
+    <table>
+      <caption>Imports of oxides, hydroxides and peroxides of strontium or barium (HS 281640) in $trade_year, US$$ million, the share bought from China by value, and the largest supplier by value. Strontium and barium are not separated. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, US$$ million</th><th scope="col" class="n">From China, value</th><th scope="col" class="n">Largest supplier, value</th></tr></thead>
+      <tbody>
+$ox_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS salient statistics describe the United States, not the world. USGS writes that no strontium minerals have been mined in the United States since 1959, although deposits occur widely there, and that large-scale US production of strontium carbonate ended in 2006. Its end-use split is for the United States: “$q_mcs_end_use” Of celestite in drilling fluids it writes: “$q_mcs_ground” US celestite imports swing from year to year: $cel22 tonnes of strontium content in 2022, $cel24 in 2024 and $cel25 in 2025, at average unit values of US$$$uv24 and US$$$uv25 a tonne in the last two years. USGS gives import sources for strontium compounds in 2021 to 2024 as Germany $is_de and Mexico $is_mx, and net import reliance as 100% in every year. The US Census recorded $census_carb tonnes of strontium carbonate imports in $trade_year, gross weight, $census_carb_de from Germany and $census_carb_mx from Mexico; BACI records $baci_carb tonnes. $s_mcs2026 $s_myb2024 $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="US strontium statistics">
+    <table>
+      <caption>United States, salient statistics, USGS summary of 2026, tonnes of strontium content unless stated (2025 estimated). The United States recorded no output.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$us_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On lists of critical materials, USGS wrote in 2024: “$q_mcs24_us_list” and “$q_mcs24_eu_india” The European Commission's page lists strontium among the materials of the fifth list and states: “$q_ec_fifth_list” USGS wrote in 2026: “$q_mcs_lists” $s_mcs2024 $s_ec_crm $s_mcs2026</p>
+
+  <h2>Uses and substitutes</h2>
+  <p>No source read gives a world split of strontium use; the shares above are for the United States. The 2019 yearbook describes the main uses: “$q_myb19_magnets” “$q_myb19_pyro” “$q_myb19_aluminium” and “$q_myb19_zinc” On substitutes, the 2026 summary writes: “$q_mcs_sub_ferrite” “$q_mcs_sub_pyro” and “$q_mcs_sub_mud” The <a href="../magnet-chain/magnet-chain">magnet study</a> covers rare-earth magnets; no source read compares the two kinds of magnet. $s_myb2019 $s_mcs2026</p>
+
+  <h2>After the last trade year</h2>
+  <p>BACI's records end in 2024. USGS writes of 2025: “$q_mcs_disrupted” No customs record for 2025 was read for this note. $s_mcs2026</p>
+
+  <h2>What the customs records cover</h2>
+  <p>The table below shows trade by value for the two lines extracted earlier, strontium carbonate and the strontium-or-barium oxides. The basket that holds celestite is not in it; the figures above come from the separate extract by weight and value.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>World celestite output is not known to better than a range. The leading producer's figure is an estimate in every record, between 200,000 and 300,000 tonnes for 2024; the two world records count Spain on different bases and differ on Mexico and Turkey, and USGS's own 2024 total moved by $tot_gap tonnes between editions. No source read gives output in strontium content by country. Celestite trade cannot be measured because it shares a customs line with other minerals, so the link between the countries that produce the ore and the countries that make strontium carbonate is not visible in the records read. This note makes no estimate of stocks, of how quickly another producer could replace a supplier, or of what an interruption would do.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “The cheap magnet's metal — and the red in every firework”. It described strontium as the basis of ferrite magnets and the red in fireworks, said Iran mined 58% of world celestite in 2024, called the leverage low because the market is small and most uses have substitutes, and described ferrite as a strategic hedge against rare-earth magnets. This revision keeps the BGS figure the atlas stores and its history, and adds the USGS figure beside it, 50% for 2024, with the evidence that Iran's output is an estimate in every record and that the records count Spain on different bases. It adds that the largest US use is drilling fluids, a US-only figure; that strontium carbonate, the traded product, is shipped mainly from Germany and Mexico, not from the producers of the ore; and what each of six markets buys. The claims about leverage and about ferrite as a hedge for rare-earth magnets were not supported by the sources read and are not carried; the source the old page cited for them, an IEA executive summary, does not mention ferrite or strontium. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/strontium_chain.json">evidence and calculations</a>, the <a href="out/strontium_exposure.json">trade by weight and by market</a> and the <a href="out/strontium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../magnet-chain/magnet-chain">Rare-earth magnet chain</a><br><a href="../baryte-chain/baryte-chain">Baryte chain</a><br><a href="../boron-chain/boron-chain">Boron chain</a></div><div><h4>Evidence</h4><a href="out/strontium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/strontium_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

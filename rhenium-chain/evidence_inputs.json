@@ -1,0 +1,1964 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures and quotations transcribed on 29 November 2026 from the documents listed under sources, each opened and saved that day. Shares are computed by record_rhenium.py, not typed here. USGS rhenium figures are kilograms of rhenium content; 'e' in a USGS table means estimated. US customs quantities are kilograms as recorded (gross weight for ammonium perrhenate). UN Comtrade figures are net weight in kilograms as declared by each reporting country; some are flagged by Comtrade as estimated. The Molymet annual report is in Spanish; its sentences are kept in the original here and translated on the page.",
+  "sources": {
+    "mcs_rhenium": {
+      "title": "USGS Mineral Commodity Summaries 2026, Rhenium",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf",
+      "vintage": "February 2026"
+    },
+    "mcs2025_rhenium": {
+      "title": "USGS Mineral Commodity Summaries 2025, Rhenium",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-rhenium.pdf",
+      "vintage": "January 2025"
+    },
+    "myb2019": {
+      "title": "USGS Minerals Yearbook 2019, Rhenium (latest chapter with text)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2019/myb1-2019-rhenium.pdf",
+      "vintage": "advance release, May 2024"
+    },
+    "fs2014": {
+      "title": "USGS Fact Sheet 2014-3101, Rhenium: a rare metal critical to modern transportation",
+      "url": "https://pubs.usgs.gov/fs/2014/3101/pdf/fs2014-3101.pdf",
+      "vintage": "April 2015"
+    },
+    "molymet_ar": {
+      "title": "Molibdenos y Metales S.A. (Molymet), Memoria Anual 2025 (in Spanish)",
+      "url": "https://molymet.com/wp-content/uploads/2026/04/Memoria-Molymet-2025.pdf",
+      "vintage": "April 2026"
+    },
+    "kghm_rhenium": {
+      "title": "KGHM Polska Miedź, Rhenium (product page)",
+      "url": "https://kghm.com/en/our-business/products/rhenium",
+      "vintage": "read 29 November 2026"
+    },
+    "census": {
+      "title": "US Census Bureau, international trade API, imports and exports by HTS / Schedule B ten-digit code and country",
+      "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+      "vintage": "annual totals 2021 to 2025, read 29 November 2026"
+    },
+    "comtrade": {
+      "title": "UN Comtrade, annual trade by HS 2022 six-digit code as reported by each country (public preview)",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+      "vintage": "2022 to 2024, read 29 November 2026"
+    },
+    "comtrade_h6": {
+      "title": "UN Comtrade, HS 2022, HS 2017 and HS 2002 code lists",
+      "url": "https://comtradeapi.un.org/files/v1/app/reference/H6.json",
+      "vintage": "read 29 November 2026"
+    },
+    "baci": {
+      "title": "CEPII BACI V202601, based on UN Comtrade",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026 release, trade to 2024"
+    }
+  },
+  "primary_output": {
+    "unit": "kilograms of rhenium content",
+    "source": "mcs_rhenium",
+    "basis_footnote": "Estimated amount of rhenium recovered in association with copper and molybdenum production. Secondary rhenium production not included.",
+    "chile_footnote": "Estimated rhenium recovered from roaster residues from Belgium, Chile, Mexico, and Peru.",
+    "us_footnote": "Based on 80% recovery of estimated rhenium contained in molybdenum disulfide concentrates. Secondary rhenium production not included.",
+    "2024": {
+      "world": 79800,
+      "rows": {
+        "Chile": 29000,
+        "China": 20000,
+        "Poland": 9400,
+        "United States": 9310,
+        "Uzbekistan": 7400,
+        "South Korea": 3000,
+        "Kazakhstan": 1500,
+        "Armenia": 200
+      },
+      "not_available": [
+        "Russia"
+      ]
+    },
+    "2025": {
+      "world": 81000,
+      "estimate": true,
+      "rows": {
+        "Chile": 30000,
+        "China": 20000,
+        "Poland": 10000,
+        "United States": 9800,
+        "Uzbekistan": 7000,
+        "South Korea": 3000,
+        "Kazakhstan": 1000,
+        "Armenia": 200
+      },
+      "not_available": [
+        "Russia"
+      ]
+    },
+    "revision_note": "Significant revisions were made to the 2024 production for China, Kazakhstan, and Uzbekistan based on company and Government reports.",
+    "world_2025_quote": "Estimated world rhenium production in 2025 increased by 1% to 81,000 kilograms compared with 79,800 kilograms in 2024."
+  },
+  "first_estimate_of_2024": {
+    "source": "mcs2025_rhenium",
+    "world": 62000,
+    "rows": {
+      "Chile": 29000,
+      "China": 5300,
+      "Poland": 9400,
+      "United States": 9500,
+      "Uzbekistan": 5000,
+      "South Korea": 3000,
+      "Kazakhstan": 500,
+      "Armenia": 200
+    },
+    "quote": "Estimated world rhenium production in 2024 was 62,000 kilograms compared with 62,600 kilograms in 2023."
+  },
+  "recovery": {
+    "porphyry": "Most rhenium occurs with molybdenum in porphyry copper deposits.",
+    "byproduct_fs": "Nearly all primary (not recycled) rhenium is a byproduct of copper mining.",
+    "rarity_fs": "One of the rarest elements, rhenium has an average abundance of less than one part per billion in the continental crust.",
+    "roasting_myb": "During roasting of the molybdenite concentrates to produce molybdenum oxide, rhenium is oxidized to rhenium heptoxide (Re2O7) and passes up the flue stack with the sulfur gases.",
+    "us_2025": "During 2025, rhenium-containing products including ammonium perrhenate (APR), metal powder, and perrhenic acid were produced as byproducts from roasting molybdenum concentrates from porphyry copper-molybdenum deposits in Arizona and Montana.",
+    "sedimentary": "Rhenium also is associated with copper minerals in sedimentary deposits in Armenia, Kazakhstan, Poland, Russia, and Uzbekistan, where ore is processed for copper recovery and the rhenium-bearing residues are recovered at copper smelters.",
+    "smelter_route_countries_fs": [
+      "Kazakhstan",
+      "Poland"
+    ],
+    "smelter_route_fs": "Sediment-hosted stratabound copper deposits in Kazakhstan (sandstone-type) and Poland",
+    "mexico_peru_myb": "Substantial amounts of rhenium contained in unroasted molybdenum concentrates in Mexico and Peru were exported to Chile, the Netherlands, and the United States for processing.",
+    "china_myb": "Primary rhenium production and processing was concentrated in Hubei, Hunan, and Shaanxi Provinces.",
+    "china_basis_myb": "Estimates for China were based on data from China’s National Statistical Bureau.",
+    "molymet_capacity_myb": "largest rhenium recovery plant in the world, with an estimated capacity of 40,000 kg/yr of rhenium.",
+    "codelco_molyb_t_per_year": 8,
+    "molymet_share_capacity": "Molymet es el principal procesador de concentrados de molibdeno y renio en el mundo, con una participación en la capacidad de procesamiento mundial de aproximadamente 35% y 70%, respectivamente, al cierre de diciembre de 2025.",
+    "molymet_share_capacity_en": "Molymet is the leading processor of molybdenum and rhenium concentrates in the world, with a share of world processing capacity of about 35% and 70% respectively at the end of December 2025",
+    "molymet_rhenium_share_of_capacity": 0.7,
+    "molymet_belgium": "Molymet Belgium N.V. (Planta Ghent – Bélgica), las instalaciones de la planta de Ghent proveen de tostación al concentrado de molibdeno para producir óxido técnico de molibdeno, briquetas de óxido de molibdeno, ferromolibdeno, concentrado de renio y molibdato de sodio.",
+    "molymet_mexico": "Molymex S.A. de C.V. (Planta Cumpas – México), en la planta de Cumpas, se procesa concentrado de molibdeno principalmente de origen mexicano o estadounidense, para producir óxido de molibdeno, concentrado de renio y briquetas de óxido de molibdeno.",
+    "molymet_sales": "Al cierre de 2025, el volumen vendido de productos de renio fue de 123 mil libras, un aumento de 2,1% con respecto a 2024.",
+    "molymet_sales_thousand_lb_2025": 123,
+    "molymet_acquisition": "El 15 de octubre de 2025, Molymet Alloys suscribió un contrato para adquirir la totalidad de los derechos y/o acciones de Rhenium Alloys, Inc., incluyendo activos, negocios e inmuebles relacionados con molibdeno, tungsteno, renio y productos para semiconductores, por US$ 36,1 millones, sujeto a ajustes y condiciones precedentes de cierre, incluyendo autorizaciones regulatorias.",
+    "kghm_own": "KGHM is the only European producer of the metal from its own resources.",
+    "kghm_byproduct": "For KGHM rhenium is a by-product of the copper production process.",
+    "long_term_contracts_myb": "A large percentage of rhenium sales, especially for rhenium metal, was made under long-term contracts.",
+    "apr_form_fs": "a white powder that is the principal form in which rhenium is marketed."
+  },
+  "secondary": {
+    "global_2025_kg": [
+      20000,
+      25000
+    ],
+    "global_2025_quote": "Industry sources estimated global secondary production to be between 20,000 and 25,000 kilograms in 2025, excluding rhenium recovered from spent catalysts, which was retained in a closed-loop system and reused to manufacture new catalysts.",
+    "global_2024_kg": 25000,
+    "global_2024_quote": "Industry sources estimated that approximately 25,000 kilograms of secondary rhenium was produced worldwide in 2024.",
+    "global_2019_t": 18,
+    "global_2019_quote": "Roskill Information Services Ltd. estimated worldwide secondary rhenium production to be 18 t in 2019.",
+    "leaders_2025": "The United States and Germany remained the leading producers of secondary rhenium, with additional production in Canada, Estonia, France, Japan, Poland, and Russia.",
+    "us_capacity_kg_per_year_2024": [
+      18000,
+      20000
+    ],
+    "superalloy_recycling": "Nickel-base superalloy scrap and scrapped turbine blades and vanes continued to be recycled hydrometallurgically to produce rhenium metal for use in new superalloy melts.",
+    "catalyst_closed_loop": "The rhenium recycled from spent catalysts was either returned to the oil companies or to the catalyst producer for production of new catalysts in what is considered a closed-loop system.",
+    "recycler_price": "industry sources indicated that recyclers would require prices to remain consistently above $3,000 per kilogram to offset high processing costs",
+    "scrap_content_myb": "usually contained between 2% and 8% rhenium"
+  },
+  "uses": {
+    "us_end_uses": "The major uses of rhenium were in superalloys used in high-temperature turbine engine components and in petroleum-reforming catalysts, representing an estimated 80% and 15%, respectively, of end uses.",
+    "us_superalloys": 0.8,
+    "us_catalysts": 0.15,
+    "high_temperature": "Rhenium improves the high-temperature (>1,000 degrees Celsius) strength properties of some nickel-base superalloys.",
+    "blades_myb": "Rhenium was used in the turbine blades closest to the combustion zone in gas turbine engines.",
+    "superalloy_content_fs": "These nickel-base alloys contain either 3 or 6 percent rhenium",
+    "world_superalloys_fs": "Over 80 percent of the rhenium consumed worldwide is used in superalloy production.",
+    "world_2019_consumption_kg": 75000,
+    "world_2019_superalloys": 0.79,
+    "world_2019_quote": "Superalloys accounted for approximately 79% of total consumption in 2019 (Roskill Information Services Ltd., 2019).",
+    "catalyst_substitute": "Substitutes for rhenium in platinum-rhenium catalysts are continually being evaluated; one such application using iridium and tin has achieved commercial success.",
+    "critical_list": "The changes in the 2025 list from the prior list published in 2022 (87 FR 10381) were the addition of copper, lead, potash, rhenium, silicon, and silver"
+  },
+  "united_states": {
+    "source": "mcs_rhenium",
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "production": [
+      9290,
+      8870,
+      9410,
+      9310,
+      9800
+    ],
+    "imports_unwrought_and_powders": [
+      15900,
+      11000,
+      10200,
+      12600,
+      23000
+    ],
+    "imports_apr": [
+      6020,
+      8810,
+      4890,
+      7450,
+      7800
+    ],
+    "exports": [
+      0,
+      92,
+      689,
+      735,
+      2200
+    ],
+    "apparent_consumption": [
+      31200,
+      28600,
+      23800,
+      28700,
+      38000
+    ],
+    "price_metal_usd_per_kg": [
+      977,
+      1120,
+      1070,
+      1360,
+      2600
+    ],
+    "price_apr_usd_per_kg": [
+      866,
+      911,
+      920,
+      1290,
+      2300
+    ],
+    "net_import_reliance_pct": [
+      70,
+      69,
+      61,
+      68,
+      75
+    ],
+    "imports_footnote": "Includes data for the following Harmonized Tariff Schedule of the United States (HTS) codes: 8112.41.1000, 8112.92.5000 (2021) and 8112.41.5000 and 8112.49.0000 (2022–25). Does not include wrought forms.",
+    "apr_content": 0.6942,
+    "import_sources_2021_2024": {
+      "ammonium perrhenate": {
+        "Canada": 0.25,
+        "Kazakhstan": 0.24,
+        "Poland": 0.2,
+        "Chile": 0.17,
+        "other": 0.14
+      },
+      "rhenium metal": {
+        "Chile": 0.38,
+        "Canada": 0.28,
+        "Germany": 0.21,
+        "Poland": 0.11,
+        "other": 0.02
+      },
+      "total": {
+        "Chile": 0.31,
+        "Canada": 0.27,
+        "Germany": 0.16,
+        "Poland": 0.14,
+        "other": 0.12
+      }
+    },
+    "rely": "During 2025, the United States continued to rely on imports for much of its supply of rhenium.",
+    "unwrought_2025_quote": "Estimated imports of unwrought rhenium and rhenium powders increased by 83% in 2025 compared with those in 2024."
+  },
+  "us_customs": {
+    "source": "census",
+    "unit": "kilograms as recorded (gross weight for ammonium perrhenate); US dollars, customs value",
+    "basis": "imports for consumption; domestic exports and re-exports for exports",
+    "imports": {
+      "2841902000": {
+        "2021": {
+          "description": "AMMONIUM PERRHENATE",
+          "total_kg": 8676,
+          "total_usd": 5713256,
+          "by_country_kg": {
+            "Canada": 1973,
+            "Germany": 773,
+            "Poland": 645,
+            "Kazakhstan": 4335,
+            "South Korea": 950
+          },
+          "by_country_usd": {
+            "Canada": 994837,
+            "Germany": 924481,
+            "Poland": 565086,
+            "Kazakhstan": 2801395,
+            "South Korea": 427457
+          }
+        },
+        "2022": {
+          "description": "AMMONIUM PERRHENATE",
+          "total_kg": 12690,
+          "total_usd": 6628311,
+          "by_country_kg": {
+            "South Korea": 915,
+            "Chile": 2734,
+            "Germany": 542,
+            "Poland": 2670,
+            "Kazakhstan": 2663,
+            "Canada": 3166
+          },
+          "by_country_usd": {
+            "South Korea": 61290,
+            "Chile": 1329522,
+            "Germany": 488076,
+            "Poland": 1448343,
+            "Kazakhstan": 1624118,
+            "Canada": 1676962
+          }
+        },
+        "2023": {
+          "description": "AMMONIUM PERRHENATE",
+          "total_kg": 7046,
+          "total_usd": 3663238,
+          "by_country_kg": {
+            "Canada": 1811,
+            "Chile": 1206,
+            "Germany": 911,
+            "Poland": 1875,
+            "Kazakhstan": 793,
+            "South Korea": 450
+          },
+          "by_country_usd": {
+            "Canada": 1109859,
+            "Chile": 421306,
+            "Germany": 699381,
+            "Poland": 1028924,
+            "Kazakhstan": 353999,
+            "South Korea": 49769
+          }
+        },
+        "2024": {
+          "description": "AMMONIUM PERRHENATE",
+          "total_kg": 10725,
+          "total_usd": 8180631,
+          "by_country_kg": {
+            "China": 4,
+            "Chile": 2562,
+            "Germany": 1088,
+            "Poland": 2698,
+            "Kazakhstan": 1579,
+            "Croatia": 134,
+            "Canada": 2660
+          },
+          "by_country_usd": {
+            "China": 7200,
+            "Chile": 2343149,
+            "Germany": 1081962,
+            "Poland": 1694407,
+            "Kazakhstan": 830634,
+            "Croatia": 160320,
+            "Canada": 2062959
+          }
+        },
+        "2025": {
+          "description": "AMMONIUM PERRHENATE",
+          "total_kg": 13659,
+          "total_usd": 15852763,
+          "by_country_kg": {
+            "Thailand": 800,
+            "China": 4,
+            "South Korea": 650,
+            "Chile": 4662,
+            "Poland": 1220,
+            "Kazakhstan": 1690,
+            "Canada": 4633
+          },
+          "by_country_usd": {
+            "Thailand": 797949,
+            "China": 7200,
+            "South Korea": 850832,
+            "Chile": 5635562,
+            "Poland": 2082000,
+            "Kazakhstan": 1095097,
+            "Canada": 5384123
+          }
+        }
+      },
+      "8112411000": {
+        "2022": {
+          "description": "RHENIUM WASTE AND SCRAP",
+          "total_kg": 249,
+          "total_usd": 6422,
+          "by_country_kg": {
+            "China": 249
+          },
+          "by_country_usd": {
+            "China": 6422
+          }
+        },
+        "2025": {
+          "description": "RHENIUM WASTE AND SCRAP",
+          "total_kg": 30525,
+          "total_usd": 1081523,
+          "by_country_kg": {
+            "Singapore": 17915,
+            "Japan": 2604,
+            "United Kingdom": 10006
+          },
+          "by_country_usd": {
+            "Singapore": 788792,
+            "Japan": 31637,
+            "United Kingdom": 261094
+          }
+        }
+      },
+      "8112415000": {
+        "2022": {
+          "description": "UNWROUGHT RHENIUM INCL POWDERS",
+          "total_kg": 10222,
+          "total_usd": 12246155,
+          "by_country_kg": {
+            "China": 15,
+            "Chile": 4899,
+            "Germany": 3389,
+            "Poland": 662,
+            "Canada": 1257
+          },
+          "by_country_usd": {
+            "China": 20850,
+            "Chile": 7452500,
+            "Germany": 2846929,
+            "Poland": 688300,
+            "Canada": 1237576
+          }
+        },
+        "2023": {
+          "description": "UNWROUGHT RHENIUM INCL POWDERS",
+          "total_kg": 9133,
+          "total_usd": 7557073,
+          "by_country_kg": {
+            "China": 2,
+            "Chile": 1192,
+            "Germany": 3497,
+            "Poland": 1285,
+            "Canada": 3054,
+            "Panama": 103
+          },
+          "by_country_usd": {
+            "China": 2800,
+            "Chile": 1314500,
+            "Germany": 3281576,
+            "Poland": 1115271,
+            "Canada": 1739926,
+            "Panama": 103000
+          }
+        },
+        "2024": {
+          "description": "UNWROUGHT RHENIUM INCL POWDERS",
+          "total_kg": 12330,
+          "total_usd": 8833724,
+          "by_country_kg": {
+            "China": 20,
+            "Chile": 256,
+            "Germany": 2551,
+            "Poland": 1470,
+            "Canada": 8033
+          },
+          "by_country_usd": {
+            "China": 40450,
+            "Chile": 278751,
+            "Germany": 2683420,
+            "Poland": 1399747,
+            "Canada": 4431356
+          }
+        },
+        "2025": {
+          "description": "UNWROUGHT RHENIUM INCL POWDERS",
+          "total_kg": 13263,
+          "total_usd": 18329886,
+          "by_country_kg": {
+            "Chile": 1510,
+            "United Kingdom": 260,
+            "Germany": 2621,
+            "Poland": 79,
+            "Canada": 8793
+          },
+          "by_country_usd": {
+            "Chile": 2264533,
+            "United Kingdom": 203054,
+            "Germany": 3595633,
+            "Poland": 103873,
+            "Canada": 12162793
+          }
+        }
+      },
+      "8112490000": {
+        "2022": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 1721,
+          "total_usd": 1135323,
+          "by_country_kg": {
+            "China": 11,
+            "Ecuador": 551,
+            "United Kingdom": 2,
+            "Germany": 57,
+            "Poland": 1100
+          },
+          "by_country_usd": {
+            "China": 5256,
+            "Ecuador": 55640,
+            "United Kingdom": 2215,
+            "Germany": 44712,
+            "Poland": 1027500
+          }
+        },
+        "2023": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 1084,
+          "total_usd": 1359863,
+          "by_country_kg": {
+            "China": 130,
+            "Japan": 1,
+            "Australia": 1,
+            "United Kingdom": 252,
+            "Poland": 700
+          },
+          "by_country_usd": {
+            "China": 394229,
+            "Japan": 2588,
+            "Australia": 5202,
+            "United Kingdom": 252044,
+            "Poland": 705800
+          }
+        },
+        "2024": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 4602,
+          "total_usd": 432890,
+          "by_country_kg": {
+            "China": 82,
+            "Chile": 4516,
+            "United Kingdom": 1,
+            "Germany": 2,
+            "Austria": 1
+          },
+          "by_country_usd": {
+            "China": 138620,
+            "Chile": 279703,
+            "United Kingdom": 6483,
+            "Germany": 3781,
+            "Austria": 4303
+          }
+        },
+        "2025": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 34233,
+          "total_usd": 50033757,
+          "by_country_kg": {
+            "China": 3,
+            "Chile": 32685,
+            "Germany": 224,
+            "Poland": 1300,
+            "Canada": 21
+          },
+          "by_country_usd": {
+            "China": 8870,
+            "Chile": 47308258,
+            "Germany": 448063,
+            "Poland": 2232000,
+            "Canada": 36566
+          }
+        }
+      },
+      "8112925000": {
+        "2021": {
+          "description": "UNWROUGHT RHENIUM INCL POWDERS",
+          "total_kg": 15887,
+          "total_usd": 28171030,
+          "by_country_kg": {
+            "Canada": 1418,
+            "Chile": 12530,
+            "United Kingdom": 96,
+            "Germany": 808,
+            "Poland": 1035
+          },
+          "by_country_usd": {
+            "Canada": 1115906,
+            "Chile": 25310826,
+            "United Kingdom": 69238,
+            "Germany": 938661,
+            "Poland": 736399
+          }
+        }
+      }
+    },
+    "exports": {
+      "8112410000": {
+        "2022": {
+          "description": "RHENIUM, UNWROUGHT; WASTE AND SCRAP; POWDERS",
+          "total_kg": 305,
+          "total_usd": 81498,
+          "by_country_kg": {
+            "Japan": 3,
+            "Belgium": 38,
+            "Germany": 253,
+            "Canada": 11
+          },
+          "by_country_usd": {
+            "Japan": 7550,
+            "Belgium": 10136,
+            "Germany": 60377,
+            "Canada": 3435
+          }
+        },
+        "2023": {
+          "description": "RHENIUM, UNWROUGHT; WASTE AND SCRAP; POWDERS",
+          "total_kg": 2041,
+          "total_usd": 835038,
+          "by_country_kg": {
+            "China": 4,
+            "South Korea": 2,
+            "Japan": 4,
+            "United Kingdom": 39,
+            "France": 420,
+            "Germany": 870,
+            "Czech Republic": 1,
+            "Switzerland": 371,
+            "Italy": 295,
+            "Canada": 35
+          },
+          "by_country_usd": {
+            "China": 18914,
+            "South Korea": 4000,
+            "Japan": 15529,
+            "United Kingdom": 34998,
+            "France": 147946,
+            "Germany": 387287,
+            "Czech Republic": 3625,
+            "Switzerland": 119770,
+            "Italy": 89700,
+            "Canada": 13269
+          }
+        },
+        "2024": {
+          "description": "RHENIUM, UNWROUGHT; WASTE AND SCRAP; POWDERS",
+          "total_kg": 2190,
+          "total_usd": 1049485,
+          "by_country_kg": {
+            "China": 40,
+            "South Korea": 61,
+            "Taiwan": 26,
+            "Japan": 2,
+            "Sweden": 1,
+            "United Kingdom": 432,
+            "Netherlands": 1,
+            "France": 53,
+            "Germany": 1060,
+            "Czech Republic": 2,
+            "Switzerland": 211,
+            "Italy": 299,
+            "Canada": 1,
+            "South Africa": 1
+          },
+          "by_country_usd": {
+            "China": 41947,
+            "South Korea": 90277,
+            "Taiwan": 11434,
+            "Japan": 10848,
+            "Sweden": 4254,
+            "United Kingdom": 219089,
+            "Netherlands": 3141,
+            "France": 46930,
+            "Germany": 442112,
+            "Czech Republic": 8156,
+            "Switzerland": 69699,
+            "Italy": 90725,
+            "Canada": 3293,
+            "South Africa": 7580
+          }
+        },
+        "2025": {
+          "description": "RHENIUM, UNWROUGHT; WASTE AND SCRAP; POWDERS",
+          "total_kg": 6123,
+          "total_usd": 7103744,
+          "by_country_kg": {
+            "China": 387,
+            "South Korea": 137,
+            "Japan": 75,
+            "Chile": 2730,
+            "United Kingdom": 58,
+            "Netherlands": 1,
+            "Belgium": 133,
+            "France": 13,
+            "Germany": 1620,
+            "Austria": 49,
+            "Switzerland": 42,
+            "Italy": 361,
+            "Canada": 517
+          },
+          "by_country_usd": {
+            "China": 102321,
+            "South Korea": 326355,
+            "Japan": 30586,
+            "Chile": 3403285,
+            "United Kingdom": 94604,
+            "Netherlands": 9928,
+            "Belgium": 28701,
+            "France": 39217,
+            "Germany": 2707043,
+            "Austria": 27500,
+            "Switzerland": 20680,
+            "Italy": 295100,
+            "Canada": 18424
+          }
+        }
+      },
+      "8112490000": {
+        "2022": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 4021,
+          "total_usd": 278282,
+          "by_country_kg": {
+            "China": 33,
+            "Japan": 6,
+            "Brazil": 1,
+            "United Kingdom": 760,
+            "Netherlands": 2,
+            "France": 64,
+            "Germany": 3076,
+            "Czech Republic": 40,
+            "Italy": 39
+          },
+          "by_country_usd": {
+            "China": 31195,
+            "Japan": 29452,
+            "Brazil": 2690,
+            "United Kingdom": 54882,
+            "Netherlands": 3455,
+            "France": 14924,
+            "Germany": 91648,
+            "Czech Republic": 46984,
+            "Italy": 3052
+          }
+        },
+        "2023": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 3544,
+          "total_usd": 225042,
+          "by_country_kg": {
+            "China": 8,
+            "Japan": 937,
+            "United Kingdom": 596,
+            "France": 7,
+            "Germany": 1539,
+            "Switzerland": 455,
+            "Poland": 1,
+            "Mexico": 1
+          },
+          "by_country_usd": {
+            "China": 32076,
+            "Japan": 51878,
+            "United Kingdom": 34971,
+            "France": 18531,
+            "Germany": 41786,
+            "Switzerland": 34757,
+            "Poland": 4600,
+            "Mexico": 6443
+          }
+        },
+        "2024": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 265,
+          "total_usd": 299672,
+          "by_country_kg": {
+            "China": 255,
+            "Japan": 10
+          },
+          "by_country_usd": {
+            "China": 273156,
+            "Japan": 26516
+          }
+        },
+        "2025": {
+          "description": "RHENIUM AND ARTICLES THEREOF, NESOI",
+          "total_kg": 7,
+          "total_usd": 25277,
+          "by_country_kg": {
+            "China": 1,
+            "Japan": 4,
+            "New Zealand": 1,
+            "Czech Republic": 1
+          },
+          "by_country_usd": {
+            "China": 3860,
+            "Japan": 10793,
+            "New Zealand": 7570,
+            "Czech Republic": 3054
+          }
+        }
+      }
+    },
+    "monthly_2025_8112490000_chile_kg": {
+      "2025-01": 80,
+      "2025-02": 0,
+      "2025-03": 6026,
+      "2025-04": 7368,
+      "2025-05": 1643,
+      "2025-06": 3780,
+      "2025-07": 1158,
+      "2025-08": 2172,
+      "2025-09": 1416,
+      "2025-10": 240,
+      "2025-11": 4261,
+      "2025-12": 4541
+    }
+  },
+  "reported_trade": {
+    "source": "comtrade",
+    "unit": "kilograms, net weight as declared; US dollars",
+    "note": "Importer rows: each reporting country's imports by partner, all reporters that reported the code for 2024. A row flagged estimated has a net weight estimated by Comtrade.",
+    "importer_rows_2024": {
+      "811241": [
+        [
+          "Australia",
+          "United States",
+          1.0,
+          7919,
+          false
+        ],
+        [
+          "Austria",
+          "Chile",
+          499.0,
+          828706,
+          false
+        ],
+        [
+          "Austria",
+          "Germany",
+          31.0,
+          50139,
+          false
+        ],
+        [
+          "Austria",
+          "Japan",
+          1.0,
+          5278,
+          false
+        ],
+        [
+          "Austria",
+          "Russia",
+          0.028,
+          47,
+          true
+        ],
+        [
+          "Austria",
+          "United States",
+          0.013,
+          22,
+          true
+        ],
+        [
+          "Canada",
+          "China",
+          4.0,
+          6911,
+          false
+        ],
+        [
+          "Canada",
+          "Germany",
+          79.0,
+          35544,
+          false
+        ],
+        [
+          "Canada",
+          "United States",
+          1.0,
+          3268,
+          false
+        ],
+        [
+          "Chile",
+          "United States",
+          9.75,
+          5962,
+          false
+        ],
+        [
+          "China",
+          "Germany",
+          320.0,
+          313200,
+          false
+        ],
+        [
+          "China",
+          "Japan",
+          20.0,
+          25350,
+          false
+        ],
+        [
+          "China",
+          "United States",
+          250.0,
+          257500,
+          false
+        ],
+        [
+          "Cyprus",
+          "France",
+          1.0,
+          206,
+          false
+        ],
+        [
+          "Czechia",
+          "United States",
+          6.297,
+          5795,
+          true
+        ],
+        [
+          "Denmark",
+          "United States",
+          2.0,
+          3581,
+          false
+        ],
+        [
+          "Estonia",
+          "Germany",
+          0.06,
+          2585,
+          false
+        ],
+        [
+          "France",
+          "Belgium",
+          1.0,
+          103,
+          false
+        ],
+        [
+          "France",
+          "China",
+          3.0,
+          145,
+          false
+        ],
+        [
+          "France",
+          "Germany",
+          20.0,
+          12826,
+          false
+        ],
+        [
+          "France",
+          "United States",
+          42.218,
+          41878,
+          true
+        ],
+        [
+          "Germany",
+          "Canada",
+          500.0,
+          495733,
+          false
+        ],
+        [
+          "Germany",
+          "Chile",
+          203.176,
+          353277,
+          true
+        ],
+        [
+          "Germany",
+          "South Korea",
+          16.0,
+          10487,
+          false
+        ],
+        [
+          "Germany",
+          "Netherlands",
+          141.0,
+          278853,
+          false
+        ],
+        [
+          "Germany",
+          "Switzerland",
+          160.0,
+          225784,
+          false
+        ],
+        [
+          "Germany",
+          "United Kingdom",
+          2.698,
+          3040,
+          true
+        ],
+        [
+          "Germany",
+          "United States",
+          1606.981,
+          1596751,
+          true
+        ],
+        [
+          "Hong Kong",
+          "China",
+          31.0,
+          28531,
+          true
+        ],
+        [
+          "Italy",
+          "Germany",
+          null,
+          12382,
+          false
+        ],
+        [
+          "Italy",
+          "United Kingdom",
+          null,
+          1535,
+          false
+        ],
+        [
+          "Japan",
+          "Germany",
+          676.0,
+          1437381,
+          false
+        ],
+        [
+          "Japan",
+          "Poland",
+          800.0,
+          854616,
+          false
+        ],
+        [
+          "Japan",
+          "United States",
+          7.888,
+          20090,
+          true
+        ],
+        [
+          "South Korea",
+          "Chile",
+          204.6,
+          290464,
+          false
+        ],
+        [
+          "South Korea",
+          "China",
+          12.0,
+          30544,
+          false
+        ],
+        [
+          "South Korea",
+          "Germany",
+          10.16,
+          19010,
+          false
+        ],
+        [
+          "South Korea",
+          "United States",
+          60.23,
+          92024,
+          false
+        ],
+        [
+          "Other Asia, nes",
+          "China",
+          10.0,
+          14299,
+          false
+        ],
+        [
+          "Netherlands",
+          "Belgium",
+          0.001,
+          1,
+          true
+        ],
+        [
+          "Netherlands",
+          "Canada",
+          1.0,
+          1338,
+          false
+        ],
+        [
+          "Netherlands",
+          "France",
+          21.0,
+          18307,
+          false
+        ],
+        [
+          "Netherlands",
+          "Germany",
+          2.0,
+          1999,
+          false
+        ],
+        [
+          "Netherlands",
+          "Spain",
+          0.101,
+          91,
+          true
+        ],
+        [
+          "Singapore",
+          "Germany",
+          20.0,
+          29247,
+          false
+        ],
+        [
+          "Spain",
+          "United States",
+          1.0,
+          1468,
+          false
+        ],
+        [
+          "Sweden",
+          "Germany",
+          0.72,
+          662,
+          true
+        ],
+        [
+          "Switzerland",
+          "China",
+          1.007,
+          195,
+          true
+        ],
+        [
+          "Switzerland",
+          "Germany",
+          2.38,
+          12523,
+          true
+        ],
+        [
+          "Switzerland",
+          "United States",
+          6.0,
+          70001,
+          false
+        ],
+        [
+          "Thailand",
+          "United States",
+          3.363,
+          4638,
+          true
+        ],
+        [
+          "Turkey",
+          "Germany",
+          10.0,
+          17591,
+          false
+        ],
+        [
+          "Turkey",
+          "United States",
+          1.0,
+          384,
+          false
+        ],
+        [
+          "Ukraine",
+          "China",
+          122.0,
+          158711,
+          false
+        ],
+        [
+          "Ukraine",
+          "Poland",
+          20.0,
+          22758,
+          false
+        ],
+        [
+          "United Kingdom",
+          "Albania",
+          1.0,
+          7654,
+          false
+        ],
+        [
+          "United Kingdom",
+          "Austria",
+          252.0,
+          22827,
+          false
+        ],
+        [
+          "United Kingdom",
+          "Canada",
+          595.0,
+          385656,
+          false
+        ],
+        [
+          "United Kingdom",
+          "Germany",
+          563.0,
+          70096,
+          false
+        ],
+        [
+          "United Kingdom",
+          "United States",
+          80.351,
+          163849,
+          true
+        ],
+        [
+          "United States",
+          "Canada",
+          8033.0,
+          4433125,
+          false
+        ],
+        [
+          "United States",
+          "Chile",
+          4791.0,
+          564220,
+          false
+        ],
+        [
+          "United States",
+          "China",
+          20.0,
+          41350,
+          false
+        ],
+        [
+          "United States",
+          "Germany",
+          2551.0,
+          2706375,
+          false
+        ],
+        [
+          "United States",
+          "Poland",
+          1470.0,
+          1401247,
+          false
+        ]
+      ],
+      "811249": [
+        [
+          "Australia",
+          "Germany",
+          0.07,
+          1486,
+          false
+        ],
+        [
+          "Austria",
+          "Israel",
+          null,
+          43,
+          false
+        ],
+        [
+          "Austria",
+          "Slovenia",
+          null,
+          433,
+          false
+        ],
+        [
+          "Brazil",
+          "Germany",
+          3.0,
+          4474,
+          false
+        ],
+        [
+          "Canada",
+          "Poland",
+          250.0,
+          309950,
+          false
+        ],
+        [
+          "Chile",
+          "India",
+          2.0,
+          241,
+          false
+        ],
+        [
+          "Chile",
+          "United States",
+          1.0,
+          488,
+          false
+        ],
+        [
+          "China",
+          "Germany",
+          null,
+          928,
+          false
+        ],
+        [
+          "China",
+          "Japan",
+          null,
+          70757,
+          false
+        ],
+        [
+          "China",
+          "United Kingdom",
+          1.0,
+          2383,
+          false
+        ],
+        [
+          "China",
+          "United States",
+          102.79,
+          221040,
+          true
+        ],
+        [
+          "Czechia",
+          "United States",
+          null,
+          2790,
+          false
+        ],
+        [
+          "France",
+          "China",
+          75.0,
+          3440,
+          false
+        ],
+        [
+          "France",
+          "Germany",
+          43.0,
+          22601,
+          false
+        ],
+        [
+          "France",
+          "United States",
+          167.497,
+          20335,
+          true
+        ],
+        [
+          "Germany",
+          "Austria",
+          1.0,
+          3540,
+          false
+        ],
+        [
+          "Germany",
+          "China",
+          23.244,
+          39538,
+          true
+        ],
+        [
+          "Germany",
+          "Netherlands",
+          1.0,
+          128,
+          false
+        ],
+        [
+          "Germany",
+          "Spain",
+          256.0,
+          45334,
+          false
+        ],
+        [
+          "Germany",
+          "Switzerland",
+          247.78,
+          94395,
+          true
+        ],
+        [
+          "Germany",
+          "United Kingdom",
+          7.027,
+          7489,
+          true
+        ],
+        [
+          "Germany",
+          "United States",
+          230.596,
+          148685,
+          true
+        ],
+        [
+          "Indonesia",
+          "United Kingdom",
+          1.0,
+          560,
+          false
+        ],
+        [
+          "Israel",
+          "United Kingdom",
+          0.644,
+          1000,
+          true
+        ],
+        [
+          "Israel",
+          "United States",
+          2.578,
+          4000,
+          true
+        ],
+        [
+          "Japan",
+          "China",
+          7.506,
+          25052,
+          true
+        ],
+        [
+          "Japan",
+          "Poland",
+          1.0,
+          2946,
+          false
+        ],
+        [
+          "Japan",
+          "Switzerland",
+          7.514,
+          10597,
+          true
+        ],
+        [
+          "Japan",
+          "United Kingdom",
+          null,
+          22581,
+          false
+        ],
+        [
+          "Japan",
+          "United States",
+          30.651,
+          66620,
+          true
+        ],
+        [
+          "Kazakhstan",
+          "China",
+          0.03,
+          2384,
+          false
+        ],
+        [
+          "South Korea",
+          "China",
+          3.512,
+          24008,
+          true
+        ],
+        [
+          "South Korea",
+          "Japan",
+          9.376,
+          131156,
+          false
+        ],
+        [
+          "South Korea",
+          "Netherlands",
+          0.1,
+          786,
+          false
+        ],
+        [
+          "South Korea",
+          "United States",
+          19.029,
+          2837,
+          true
+        ],
+        [
+          "Lithuania",
+          "China",
+          0.1,
+          258,
+          false
+        ],
+        [
+          "Other Asia, nes",
+          "United States",
+          1.0,
+          7476,
+          false
+        ],
+        [
+          "Montenegro",
+          "United Kingdom",
+          0.3,
+          1568,
+          false
+        ],
+        [
+          "Netherlands",
+          "China",
+          46.0,
+          75360,
+          false
+        ],
+        [
+          "Netherlands",
+          "Germany",
+          49.0,
+          85568,
+          false
+        ],
+        [
+          "Netherlands",
+          "Switzerland",
+          102.0,
+          25606,
+          false
+        ],
+        [
+          "Netherlands",
+          "United Kingdom",
+          4.0,
+          1979,
+          false
+        ],
+        [
+          "Norway",
+          "United States",
+          1.0,
+          233,
+          false
+        ],
+        [
+          "Qatar",
+          "United Kingdom",
+          17.0,
+          7408,
+          false
+        ],
+        [
+          "India",
+          "China",
+          36.0,
+          58622,
+          false
+        ],
+        [
+          "India",
+          "Other Asia, nes",
+          3.0,
+          45,
+          false
+        ],
+        [
+          "India",
+          "Poland",
+          290.0,
+          383860,
+          false
+        ],
+        [
+          "India",
+          "South Africa",
+          5.0,
+          6242,
+          false
+        ],
+        [
+          "India",
+          "United Kingdom",
+          11.168,
+          14869,
+          true
+        ],
+        [
+          "India",
+          "United States",
+          4.0,
+          1254,
+          false
+        ],
+        [
+          "Singapore",
+          "China",
+          46.5,
+          80077,
+          false
+        ],
+        [
+          "Slovakia",
+          "China",
+          1.0,
+          1389,
+          false
+        ],
+        [
+          "South Africa",
+          "Japan",
+          0.04,
+          18,
+          false
+        ],
+        [
+          "Spain",
+          "Germany",
+          3.0,
+          2516,
+          false
+        ],
+        [
+          "Spain",
+          "Italy",
+          1.98,
+          163,
+          false
+        ],
+        [
+          "Sweden",
+          "United States",
+          null,
+          4921,
+          false
+        ],
+        [
+          "Turkey",
+          "Germany",
+          30.0,
+          59563,
+          false
+        ],
+        [
+          "Egypt",
+          "United Kingdom",
+          null,
+          793,
+          false
+        ],
+        [
+          "United Kingdom",
+          "Austria",
+          12.0,
+          2173,
+          false
+        ],
+        [
+          "United Kingdom",
+          "China",
+          1.0,
+          1195,
+          false
+        ],
+        [
+          "United Kingdom",
+          "Germany",
+          98.0,
+          37024,
+          false
+        ],
+        [
+          "United Kingdom",
+          "United States",
+          80.0,
+          101057,
+          false
+        ],
+        [
+          "United States",
+          "Austria",
+          1.0,
+          4753,
+          false
+        ],
+        [
+          "United States",
+          "China",
+          82.0,
+          140622,
+          false
+        ],
+        [
+          "United States",
+          "Germany",
+          2.0,
+          4231,
+          false
+        ],
+        [
+          "United States",
+          "United Kingdom",
+          1.0,
+          6933,
+          false
+        ]
+      ]
+    },
+    "declared_exports_to_world_2024": {
+      "811241": {
+        "Austria": [
+          2214.0,
+          222608
+        ],
+        "Canada": [
+          9647.0,
+          4819425
+        ],
+        "Chile": [
+          1081.032,
+          1449612
+        ],
+        "China": [
+          740.107,
+          1059603
+        ],
+        "France": [
+          31.0,
+          32226
+        ],
+        "Germany": [
+          3018.208,
+          4008816
+        ],
+        "Hong Kong": [
+          6.2,
+          6267
+        ],
+        "Japan": [
+          22.0,
+          40082
+        ],
+        "South Korea": [
+          16.401,
+          14878
+        ],
+        "Netherlands": [
+          275.0,
+          382521
+        ],
+        "Poland": [
+          330.0,
+          270861
+        ],
+        "Spain": [
+          168.35,
+          3795
+        ],
+        "United Kingdom": [
+          null,
+          4367
+        ],
+        "United States": [
+          2190.0,
+          1049485
+        ]
+      },
+      "811249": {
+        "Australia": [
+          6.0,
+          97090
+        ],
+        "Austria": [
+          4.0,
+          5457
+        ],
+        "Chile": [
+          21815.976,
+          40367048
+        ],
+        "China": [
+          34.921,
+          181991
+        ],
+        "Czechia": [
+          1.0,
+          16237
+        ],
+        "Germany": [
+          607.644,
+          622938
+        ],
+        "Ireland": [
+          null,
+          1
+        ],
+        "Japan": [
+          104.974,
+          120040
+        ],
+        "Kazakhstan": [
+          0.03,
+          2441
+        ],
+        "South Korea": [
+          0.1,
+          957
+        ],
+        "Malaysia": [
+          1.0,
+          9
+        ],
+        "Other Asia, nes": [
+          24.0,
+          1963
+        ],
+        "Netherlands": [
+          1365.0,
+          673918
+        ],
+        "Poland": [
+          2311.0,
+          2832907
+        ],
+        "Singapore": [
+          23.5,
+          39840
+        ],
+        "Switzerland": [
+          4.457,
+          5386
+        ],
+        "United Kingdom": [
+          192.762,
+          201173
+        ],
+        "United States": [
+          265.0,
+          299672
+        ]
+      }
+    },
+    "chile_declared_exports": {
+      "2023": {
+        "811241": {
+          "World": [
+            300.26,
+            390684
+          ],
+          "Germany": [
+            70.07,
+            105577
+          ],
+          "South Korea": [
+            130.09,
+            176861
+          ],
+          "United States": [
+            100.1,
+            108246
+          ]
+        },
+        "811249": {
+          "World": [
+            12336.415,
+            21483934
+          ],
+          "China": [
+            679.252,
+            1490326
+          ],
+          "United States": [
+            11657.163,
+            19993609
+          ]
+        }
+      },
+      "2024": {
+        "811241": {
+          "World": [
+            1081.032,
+            1449612
+          ],
+          "Austria": [
+            267.273,
+            426207
+          ],
+          "Germany": [
+            80.07,
+            135988
+          ],
+          "South Korea": [
+            301.255,
+            421341
+          ],
+          "United States": [
+            432.434,
+            466075
+          ]
+        },
+        "811249": {
+          "World": [
+            21815.976,
+            40367048
+          ],
+          "United States": [
+            21815.976,
+            40367048
+          ]
+        }
+      }
+    }
+  },
+  "hs_codes": {
+    "811241": "Rhenium and articles thereof; unwrought, powders, waste and scrap",
+    "811249": "Rhenium and articles thereof; wrought, other than powders, waste and scrap",
+    "811292_hs2017": "Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium; articles thereof, unwrought, including waste and scrap, powders",
+    "811299_hs2017": "Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium; articles thereof, other than unwrought including waste and scrap and powders",
+    "811292_hs2022": "Gallium, germanium, indium, niobium (columbium) and vanadium; articles thereof, unwrought, including waste and scrap, powders",
+    "284190": "Salts of oxometallic or peroxometallic acids; n.e.c. in heading no. 2841",
+    "us_lines": {
+      "2841902000": "Ammonium perrhenate",
+      "8112411000": "Rhenium waste and scrap",
+      "8112415000": "Unwrought rhenium incl powders",
+      "8112490000": "Rhenium and articles thereof, nesoi",
+      "8112925000": "Unwrought rhenium incl powders (HTS line within the HS 2017 basket, 2021)"
+    },
+    "811299_hs2002": "Other (articles of gallium, hafnium, indium, niobium and rhenium other than unwrought, waste and scrap, powders; germanium and vanadium had their own codes, 811230 and 811240)"
+  },
+  "trade_boundaries": {
+    "811299": "A basket: articles of gallium, germanium, hafnium, indium, niobium, rhenium and vanadium other than unwrought metal, powders and scrap (HS 2017; for years before 2017 the HS 2002 code of the same number held articles of gallium, hafnium, indium, niobium and rhenium). The rhenium part cannot be separated. The leading exporter in 2024, Brazil, has no rhenium output in the USGS table. Unwrought rhenium sat in another basket, 811292, which this extract does not hold."
+  }
+}

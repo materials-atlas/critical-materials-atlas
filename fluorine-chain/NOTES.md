@@ -1,0 +1,3 @@
+# Fluorine: interpretation notes
+
+Superseded on 29 November 2026 by the evidence review; see [PRODUCTION.md](PRODUCTION.md) for the audit of the earlier claims and [README.md](README.md) for the method. The earlier reading, that China's fluorspar share was "built" from 37% in 2000 and that one mineral "quietly gates" chips, batteries and cooling, is not carried forward: the page now reports output by USGS edition, trade by weight for each form and each importer's own suppliers, in which China is a net importer of fluorspar and the leading exporter of hydrogen fluoride, and states what is not measured.

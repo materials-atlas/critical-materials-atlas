@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/baryte-chain/baryte-chain">
+<title>$title · Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Baryte · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Baryte (USGS: barite) is natural barium sulphate. Its use is set by its weight: ground to a fine powder of controlled density, it is the weighting agent in the fluids pumped down oil and gas wells. The 2022 USGS yearbook writes: “$q_myb_role” USGS defines “primary barite” as the first marketable product and writes: “$q_myb_primary” This note keeps crude baryte (the upgraded lump that is shipped) apart from ground baryte (the powder sold to drillers and fillers) where the sources do, and gives the trade code, HS 251110 (natural barium sulphate), with every trade figure. That six-digit code holds crude and ground baryte together. $s_myb2022</p>
+  <p><strong>Finding.</strong> The share of the leading producer depends on the record, and India's figure is an estimate in all three records read. In the USGS table, which the atlas uses, India has $u_in of 2024 output outside the United States, China $u_cn and Morocco $u_ma. India's Bureau of Mines has not collected national output since baryte was declared a minor mineral in 2015, and USGS marks India's figure as estimated in every year of its 2019 to 2023 table. World Mining Data and BGS put China first, at $w_cn and $b_cn of 2024 output, with India at $w_in and $b_in and Laos at $w_la and $b_la. Trade is counted in one unit. In $trade_year India shipped $x_in_w of world exports of natural barium sulphate (HS 251110) by weight and $x_in_v by value, and the markets bought from different leaders: the United States $m_us_in of its imports by weight from India, the EU $m_eu_ma from Morocco, Japan $m_jp_cn and South Korea $m_kr_cn from China, and China $m_cn_la from Laos. $s_mcs2026 $s_wmd $s_bgs $s_ibm2022 $s_baci</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports of natural barium sulphate (HS 251110), by weight, bought from India (navy), China (teal) and Morocco (amber) in $trade_year. The EU is one market; trade between its members is left out. A market that is itself the exporter is marked “own exporter”. CEPII BACI.</figcaption>
+  </figure>
+
+  <h2>Output: India leads only in the USGS table, and on an estimate</h2>
+  <p>The 2026 USGS summary prints 2024 and 2025 output for ten countries and a world total of $u_tot thousand tonnes for 2024, rounded, with the footnote “$q_mcs_excludes” Every figure is an estimate unless marked reported; Mexico, Pakistan and Turkey are reported for 2024. US output is withheld: “$q_mcs_nevada” “$q_mcs_withheld” Dividing each country's figure by the printed total gives India $u_in of 2024 output, China $u_cn, Morocco $u_ma, Kazakhstan $u_kz and Laos $u_la. That is the figure the atlas stores. For 2025 USGS gives India $u_in25_t thousand tonnes, or $u_in25 of a total of $u_tot25 thousand. $s_mcs2026</p>
+  <p>World Mining Data, published by the Austrian Federal Ministry of Finance, includes the United States, at $w_us_t tonnes, and gives a total of $w_tot tonnes for 2024. Its India row, $w_in_t tonnes, is marked estimated; its Laos row, $w_la_t tonnes, is marked reported and is $la_ratio times the USGS figure; its China row is marked reported. BGS lists $b_in_t tonnes for India, marked as an estimate for the year ending 31 March 2025, $b_la_t tonnes for Laos, and an estimate of $b_us_t tonnes for the United States. BGS prints the same figures as World Mining Data for Laos and Morocco, so the two tables are not independent there. On both, China comes first, India second and Laos third; the three records agree on China's 2,100 thousand tonnes. The table gives each record's shares, each divided by its own total. $s_wmd $s_bgs</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Baryte output by country, 2024, in three records">
+    <table>
+      <caption>Baryte output by country. USGS columns: thousand tonnes, estimates unless marked reported (summary of 2026); share of the published 2024 world total, which excludes the United States. World Mining Data (WMD) and BGS columns: thousand tonnes as each lists them, and the share of each table's own 2024 total, which includes the United States.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">USGS 2024</th><th scope="col" class="n">USGS 2025</th><th scope="col" class="n">USGS share, 2024</th><th scope="col" class="n">WMD 2024</th><th scope="col" class="n">WMD share</th><th scope="col" class="n">BGS 2024</th><th scope="col" class="n">BGS share</th></tr></thead>
+      <tbody>
+$prod_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_output</div>
+    <figcaption class="note">Share of 2024 baryte output in three records: USGS summary of 2026 (navy; total excludes the United States), World Mining Data 2026 (teal) and BGS World Mineral Statistics (amber). Each share is the country's tonnage over that record's own total.</figcaption>
+  </figure>
+  <p>The Indian Bureau of Mines explains why no national series exists: “$q_ibm_minor” It adds: “$q_ibm_few” Its yearbooks print state figures for fiscal years. Andhra Pradesh, which holds most of India's resources, reported $ap1819 tonnes for 2018-19, $ap1920 tonnes for 2019-20 and $ap2021 tonnes for 2020-21, and the 2022 yearbook prints no figure for 2021-22. USGS estimates India at $yb_in19 tonnes for 2019 and $yb_in20 tonnes for 2020; the record does not show how USGS derives its estimate. The USGS yearbook records the break: “$q_myb_india_ibm” $s_ibm2022 $s_ibm2021 $s_myb2022</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="USGS yearbook output series, 2019 to 2023">
+    <table>
+      <caption>Baryte output, thousand tonnes, USGS Minerals Yearbook 2023 table 8. “e” marks a USGS estimate. The United States is withheld from 2020 and not included in the total.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2019</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th></tr></thead>
+      <tbody>
+$yb_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Between its 2025 and 2026 editions USGS revised several 2024 figures, in thousand tonnes, and left India's unchanged. $s_mcs2025 $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="USGS revisions to 2024 output">
+    <table>
+      <caption>2024 baryte output, thousand tonnes, as printed in the USGS summaries of 2025 and 2026 (rows that changed, and India).</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2025 edition</th><th scope="col" class="n">2026 edition</th></tr></thead>
+      <tbody>
+$rev_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The European Commission's 2023 criticality study, on its reference period of 2016 to 2020, gives global supply at the extraction stage as China $ec_cn, India $ec_in and Morocco $ec_ma in its annex; its summary table prints China at $ec_t5 for the same item. The two tables of one report disagree, and the report does not say why. $s_ec_study</p>
+  <p>Reserves are counted on a stated rule: “$q_mcs_reserves_rule” USGS lists 2026 reserves, in thousand tonnes, for China $res_cn, Iran $res_ir, Kazakhstan $res_kz, India $usgs_res_in, Turkey $res_tr and Russia $res_ru, and none for Morocco, Laos or Mexico. India's figure equals the Indian Bureau of Mines inventory as on 1 April 2015, $ibm_res tonnes of reserves within $ibm_resources tonnes of reserves and resources. $s_mcs2026 $s_ibm2022</p>
+
+  <h2>Trade: India ships the largest tonnage; India and China ship the same value</h2>
+  <p>In $trade_year world exports of natural barium sulphate (HS 251110) were worth US$$$x_val million and weighed $x_t million tonnes. India shipped $x_in_w by weight, Morocco $x_ma_w, Laos $x_la_w and China $x_cn_w. By value India and China shipped $x_in_v each, Morocco $x_ma_v and Laos $x_la_v. The two bases differ because prices differ: India's exports averaged US$$$uv_in a tonne, Morocco's US$$$uv_ma and China's US$$$uv_cn. In $base_year India shipped $x_in_w19 by weight and China $x_cn_w19, and by value China led with $x_cn_v19 against India's $x_in_v19. China's exports fell from $cn17 thousand tonnes in 2017 to $cn24 thousand in $trade_year, and Laos's rose from $la17 thousand to $la24 thousand over the same years. USGS writes of China: “$q_myb_china_policy” “$q_myb_china_grades” $s_baci $s_myb2022</p>
+  <p>Shares by weight leave out $sc_n priced below US$$$sc_floor a tonne. The larger, the United States to Canada, carries $sc_t tonnes for US$$$sc_usd million (US$$$sc_uv a tonne), against $us_exp24 thousand tonnes of all US exports in the USGS summary; with it, world trade weighs $x_t_all million tonnes and the flows left out are $sc_tshare of that tonnage. Shares by value use every flow. The Netherlands shipped $x_nl_v of world exports by value at US$$$uv_nl a tonne, and $d_nl_no of its tonnage went to Norway; it is not among the producers in any of the three output tables. World trade counts re-exports twice, and the record does not show how much of these shipments is re-export. $s_baci $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="World exporters of baryte, $base_year and $trade_year">
+    <table>
+      <caption>Share of world exports of natural barium sulphate (HS 251110), by customs net weight (flows below US$$$sc_floor a tonne left out) and by value, $base_year and $trade_year, and value per tonne in $trade_year (US$$). CEPII BACI, HS 2017 edition.</caption>
+      <thead><tr><th scope="col">Exporter</th><th scope="col" class="n">Weight, $base_year</th><th scope="col" class="n">Weight, $trade_year</th><th scope="col" class="n">Value, $base_year</th><th scope="col" class="n">Value, $trade_year</th><th scope="col" class="n">US$$ per tonne, $trade_year</th></tr></thead>
+      <tbody>
+$exp_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Exports can be set beside each record of output. India's exports, $in_x_t thousand tonnes in $trade_year, are $eo_in of the USGS output estimate and $eo_in_b of the BGS estimate. Morocco's exports are $eo_ma of the USGS figure, and China's $eo_cn. Laos's exports, $la_x_t thousand tonnes, are $eo_la times the USGS figure and $eo_la_w of the tonnage World Mining Data and BGS report. These are divisions of two published numbers, not estimates of stocks; the record does not show which output figure is right. USGS notes of Laos: “$q_myb_laos_route” and, of US imports from Southeast Asia, “$q_myb_laos_origin” By weight $d_la_sa of Laos's exports went to Saudi Arabia, $d_la_us to the United States and $d_la_th to Thailand. $s_baci $s_mcs2026 $s_wmd $s_myb2022</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Exports over output, $trade_year">
+    <table>
+      <caption>Exports of natural barium sulphate (HS 251110) in $trade_year, thousand tonnes (BACI, flows below US$$$sc_floor a tonne left out), as a share of 2024 output in each record.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">Exports, thousand tonnes</th><th scope="col" class="n">Over USGS output</th><th scope="col" class="n">Over WMD output</th><th scope="col" class="n">Over BGS output</th></tr></thead>
+      <tbody>
+$eo_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Two other barium lines are small. Witherite (HS 251120, natural barium carbonate) traded US$$$with_val million in $trade_year. Other sulphates of barium (HS 283327), mostly the precipitated form used in specialty applications, traded US$$$prec_val million. $s_baci</p>
+
+  <h2>Where each market buys: the United States from India, the EU from Morocco and China, Japan and South Korea from China</h2>
+  <p>A world exporter's share is not an importer's exposure. The table gives, for six markets, imports of natural barium sulphate (HS 251110) in $trade_year and the share bought from India, the leading world exporter by weight and by value. The EU is one market and trade between its members is left out. India is marked “own exporter” in its own row. The United States and Saudi Arabia took $i_us_w and $i_sa_w of world imports by weight. $s_baci</p>
+  <p>The United States bought $m_us_in of its imports by weight from India ($m_us_in_v by value), $m_us_ma from Morocco, $m_us_cn from China, $m_us_mx from Mexico and $m_us_vn from Vietnam. The EU bought $m_eu_ma by weight from Morocco, $m_eu_cn from China and $m_eu_tr from Turkey; by value China supplied $m_eu_cn_v and Morocco $m_eu_ma_v, so Chinese baryte reached the EU at a higher value per tonne than Moroccan. Japan bought $m_jp_cn from China and South Korea $m_kr_cn, with $m_kr_in from India. India imported $m_in_t thousand tonnes, $m_in_cn of it from China, and China imported $m_cn_t thousand tonnes, $m_cn_la of it from Laos.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Baryte imports by market">
+    <table>
+      <caption>Imports of natural barium sulphate (HS 251110) in $trade_year: thousand tonnes (flows below US$$$sc_floor a tonne left out), US$$ million, the share bought from India by weight and by value, and the two largest suppliers by weight. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Thousand tonnes</th><th scope="col" class="n">US$$ million</th><th scope="col" class="n">From India, weight</th><th scope="col" class="n">From India, value</th><th scope="col">Largest suppliers, weight</th></tr></thead>
+      <tbody>
+$mk_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The European Commission's 2023 study gives EU sourcing, over 2016 to 2020, as China $ec_eu_cn, Morocco $ec_eu_ma, Bulgaria $ec_eu_bg and Germany $ec_eu_de, with import reliance of $ec_ir; its summary table gives China $ec_t6. Its sourcing figure counts EU production with imports, so it is not the same measure as the import shares above. $s_ec_study</p>
+
+  <h2>Use: the 90% drilling share is a US figure</h2>
+  <p>USGS writes of the United States: “$q_mcs_us_use” World figures are rounder and come from other bases. The 2022 USGS yearbook writes: “$q_myb_use” The Indian Bureau of Mines writes: “$q_ibm_80” The European Commission's 2023 study, whose application shares feed its EU assessment, gives fillers in rubbers, plastics, paints and paper $ec_fill, the weighting agent in drilling fluids $ec_drill, the chemical industry $ec_chem and radiation absorbers $ec_rad. None of the three states how its world share was measured. $s_mcs2026 $s_myb2022 $s_ibm2022 $s_ec_study</p>
+  <p>The specification is set by the American Petroleum Institute, an industry association: “$q_mcs_api” The Indian Bureau of Mines writes: “$q_ibm_spec” On substitutes, USGS writes: “$q_mcs_substitutes” and “$q_mcs_alternatives” On other uses: “$q_mcs_other_uses” “$q_mcs_shielding” “$q_mcs_contrast” $s_mcs2026 $s_ibm2022</p>
+  <p>Demand follows drilling, though not one for one. USGS writes: “$q_mcs_rigs” Through October 2025 the average rig count outside the United States was $rig_w25 against $rig_w24 a year earlier, and in the United States $rig_us25 against $rig_us24. USGS adds: “$q_mcs_sales” $s_mcs2026</p>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS salient statistics describe the United States, not the world. Grinding mills in nine states sold an estimated $us_grd25 thousand tonnes in 2025, from domestic output and imports. Net import reliance has been over 75% in each year since 2021. USGS gives import sources for 2021 to 2024 as India $is_in, China $is_cn, Morocco $is_ma and Mexico $is_mx. The average unit value of ground baryte was US$$$us_uv24 a tonne in 2024, ex-works, and USGS warns that “$q_myb_prices” The yearbook adds: “$q_myb_oilservice” Recycling is none, and there is no government stockpile. $s_mcs2026 $s_myb2022</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="US baryte salient statistics">
+    <table>
+      <caption>United States, salient statistics, USGS summary of 2026 (2025 estimated). Mine output and apparent consumption are withheld. Trade covers HTS 2511.10.1000 (ground), 2511.10.5000 (crude) and 2833.27.0000 (precipitated barium sulphate).</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$us_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Crude and ground baryte are split in US records, and the split depends on the measure. Crude baryte (HTS 2511.10.5000) pays US$$$tariff a tonne; ground baryte (HTS 2511.10.1000) enters free. The yearbook explains: “$q_myb_ftz” In 2023 crude baryte was $cr_share of general imports, which record the form at entry, while ground baryte was $gr_share of imports for consumption. Crude baryte from India alone was $in_gen23 of 2023 general imports. Mills on the Gulf coast grind imported crude; USGS writes: “$q_mcs_transport” and “$q_myb_transport” $s_myb2023 $s_myb2022 $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="US imports by form, 2023">
+    <table>
+      <caption>US imports of baryte by form, 2023, thousand tonnes. USGS Minerals Yearbook 2023 table 6, from US Census Bureau records.</caption>
+      <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Crude</th><th scope="col" class="n">Ground</th><th scope="col" class="n">Other sulphates of barium</th><th scope="col" class="n">Total</th></tr></thead>
+      <tbody>
+$crude_rows
+      </tbody>
+    </table>
+  </div>
+  <p>One check against USGS. BACI records US imports of natural barium sulphate (HS 251110) of $m_us_t thousand tonnes in $trade_year; USGS records general imports of $us_gen24 thousand and imports for consumption of $us_con24 thousand, on lines that also include precipitated barium sulphate. BACI is $baci_us_ratio above the USGS general import figure, and the record does not show why. $s_baci $s_mcs2026</p>
+
+  <h2>Lists of critical raw materials</h2>
+  <p>Baryte is on the European Commission's 2023 list of critical raw materials. On the US side, the Federal Register notice of 7 November 2025 reads: “$q_us_list”. These lists record a policy designation; this note does not test them. $s_ec_crm $s_ec_study $s_us_list</p>
+
+  <h2>What the customs records cover</h2>
+  <p>The table below is the frozen extract by value for the two natural barium lines. The shares above come from the separate extract by weight and value.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>World output of baryte is not measured in a way the records agree on. India's figure is an estimate in each record, ranging in 2024 from 1.5 to 2.6 million tonnes, because India stopped collecting national output in 2015; Laos's figure differs about sixfold between USGS and the two other tables. Trade is measured in one unit, but one large flow carries a tonnage that cannot match its value, re-exports are counted twice, and the six-digit code does not separate crude from ground baryte or drilling from filler grades. The drilling share of use is measured only for the United States; the world shares quoted are rounded statements whose measurement is not stated. This note makes no estimate of stocks, of how quickly other producers could replace a supplier, or of what an interruption would do.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “You can't drill an oil or gas well without this invisible mineral”. It called baryte cheap, abundant and “diversified”, with “no single-country chokepoint and no export lever”, wrote “Most baryte on Earth goes into that mud”, and charted mine output for India, China and Morocco from the atlas's BGS series. This revision keeps the use in drilling fluids, which USGS supports, and keeps the reading that supply is spread over several countries. It replaces the chart: the atlas stores USGS's $u_in for India, an estimate, while the chart showed BGS shares with China first; the three records are now printed side by side. It states that the drilling share of over 90% is a US figure, and that world statements range from 70% to 80% while the European Commission gives 20%. It drops the claims that baryte is “invisible” and has “no export lever”, which no source read tests, and adds trade by weight and value, exports set beside output, crude and ground baryte in US records, and what each importing market buys. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/baryte_chain.json">evidence and calculations</a>, the <a href="out/baryte_exposure.json">baryte trade by weight and by market</a> and the <a href="out/baryte_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../strontium-chain/strontium-chain">Strontium chain</a><br><a href="../sulfur-chain/sulfur-chain">Sulfur / sulfuric-acid chain</a></div><div><h4>Evidence</h4><a href="out/baryte_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/baryte_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

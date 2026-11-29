@@ -1,0 +1,179 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact. USGS summary tables are in thousand metric tons of barite; USGS yearbook, World Mining Data, BGS and Indian Bureau of Mines rows are metric tonnes. USGS world totals exclude the United States, whose output is withheld. Shares that are this note's own division of two published numbers are computed by the builder, not typed here.",
+  "sources": {
+    "mcs2026": {"title": "USGS Mineral Commodity Summaries 2026, Barite", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-barite.pdf", "vintage": "February 2026"},
+    "mcs2025": {"title": "USGS Mineral Commodity Summaries 2025, Barite", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-barite.pdf", "vintage": "January 2025"},
+    "myb2022": {"title": "USGS Minerals Yearbook 2022, Barite (advance release)", "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-barite.pdf", "vintage": "June 2025"},
+    "myb2023": {"title": "USGS Minerals Yearbook 2023, Barite, advance data release of the annual tables (tables 1 to 8)", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2023-barit-ERT.xlsx", "vintage": "posted 7 January 2025"},
+    "wmd": {"title": "World Mining Data 2026, table 6.4, Production of mineral raw materials of individual countries, by minerals: Baryte (Austrian Federal Ministry of Finance)", "url": "https://www.world-mining-data.info/", "vintage": "edition 2026, data to 2024"},
+    "bgs": {"title": "British Geological Survey, World Mineral Statistics, barytes", "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/", "vintage": "data to 2024, held in the atlas store"},
+    "ibm2022": {"title": "Indian Bureau of Mines, Indian Minerals Yearbook 2022, Part III, Mineral reviews, 30.1 Barytes (advance release)", "url": "https://ibm.gov.in/writereaddata/files/1712755616661693a0d3e7dbaryte.pdf", "vintage": "March 2024"},
+    "ibm2021": {"title": "Indian Bureau of Mines, Indian Minerals Yearbook 2021, Part III, Mineral reviews, 30.1 Barytes (advance release)", "url": "https://ibm.gov.in/writereaddata/files/1683714920645b7368158f31_Barytes.pdf", "vintage": "2023"},
+    "ec_study": {"title": "European Commission, Study on the Critical Raw Materials for the EU 2023, Final Report", "url": "https://op.europa.eu/en/publication-detail/-/publication/57318397-fdd4-11ed-a05c-01aa75ed71a1", "vintage": "2023, reference period 2016 to 2020"},
+    "ec_crm": {"title": "European Commission, Critical raw materials (Internal Market, Industry, Entrepreneurship and SMEs web page)", "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en", "vintage": "retrieved 29 November 2026"},
+    "us_list": {"title": "US Department of the Interior, Final 2025 List of Critical Minerals, Federal Register 90 FR 50494, document 2025-19813", "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-07/html/2025-19813.htm", "vintage": "7 November 2025"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026 release, data to 2024"}
+  },
+  "usgs_world": {
+    "mcs2026": {
+      "years": [2024, 2025],
+      "unit": "thousand metric tons, mine production, estimated unless marked reported",
+      "rows": {
+        "United States": {"values": [null, null], "note": "withheld"},
+        "China": {"values": [2100, 2200]},
+        "India": {"values": [2600, 3000]},
+        "Iran": {"values": [300, 300]},
+        "Kazakhstan": {"values": [650, 700]},
+        "Laos": {"values": [250, 260]},
+        "Mexico": {"values": [244, 300], "reported_2024": true},
+        "Morocco": {"values": [930, 1000]},
+        "Pakistan": {"values": [94, 100], "reported_2024": true},
+        "Russia": {"values": [200, 230]},
+        "Turkey": {"values": [261, 260], "reported_2024": true},
+        "Other countries": {"values": [340, 350]}
+      },
+      "world_total_rounded": [8000, 8700],
+      "world_total_note": "Excludes U.S. production.",
+      "reserves": {"China": 120000, "India": 51000, "Iran": 100000, "Kazakhstan": 85000, "Russia": 12000, "Turkey": 34000}
+    },
+    "mcs2025": {
+      "years": [2023, 2024],
+      "rows": {"China": [2000, 2100], "India": [2600, 2600], "Iran": [300, 310], "Kazakhstan": [650, 650], "Laos": [300, 300], "Mexico": [320, 330],
+               "Morocco": [1000, 1000], "Pakistan": [130, 130], "Russia": [250, 250], "Turkey": [216, 220], "Other countries": [314, 320]},
+      "world_total_rounded": [8080, 8200]
+    }
+  },
+  "yearbook": {
+    "years": [2019, 2020, 2021, 2022, 2023],
+    "unit": "metric tons",
+    "rows": {
+      "India": {"values": [2100000, 1600000, 1600000, 2600000, 2600000], "estimated": [true, true, true, true, true]},
+      "China": {"values": [2300000, 1700000, 2100000, 1900000, 2000000], "estimated": [true, true, true, true, true]},
+      "Morocco": {"values": [1100000, 501939, 840486, 1200000, 1000000], "estimated": [true, false, false, true, true]},
+      "Kazakhstan": {"values": [530600, 445300, 600000, 650000, 650000], "estimated": [false, false, true, true, true]},
+      "Laos": {"values": [486009, 96278, 37403, 302709, 300000], "estimated": [false, false, false, false, true]},
+      "Mexico": {"values": [378295, 372262, 320642, 315736, 320000], "estimated": [false, false, false, false, true]},
+      "Iran": {"values": [224412, 288341, 290000, 300000, 300000], "estimated": [false, false, false, true, true]},
+      "Turkey": {"values": [299000, 283161, 256076, 343322, 215946], "estimated": [true, false, false, false, false]},
+      "United States": {"values": [414000, null, null, null, null], "note": "crude barite sold or used by producers; W from 2020"}
+    },
+    "world_total": [8500000, 5910000, 6660000, 8330000, 8080000],
+    "us_imports_2023": {
+      "unit": "metric tons",
+      "general": {"crude": {"India": 1060000, "Morocco": 319000, "China": 240000, "Laos": 200000, "Mexico": 64400, "total": 1930000},
+                  "ground": {"Mexico": 259000, "Turkey": 23700, "total": 286000}, "other_sulfates_total": 12100, "grand_total": 2220000},
+      "for_consumption": {"crude": {"India": 609000, "Morocco": 174000, "China": 152000, "Laos": 23800, "Mexico": 33400, "total": 999000},
+                          "ground": {"India": 561000, "Mexico": 332000, "Morocco": 184000, "China": 162000, "Laos": 132000, "total": 1410000},
+                          "other_sulfates_total": 12100, "grand_total": 2420000}
+    }
+  },
+  "wmd": {
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "unit": "metric tonnes",
+    "rows": {
+      "Algeria": [32940, 44662, 49184, 51173, 51000], "Argentina": [0, 0, 0, 0, 4830], "Australia": [0, 1127, 3922, 3754, 2072],
+      "Bolivia": [9611, 26780, 48952, 54509, 67788], "Brazil": [1849, 361, 4931, 1795, 256], "Bulgaria": [41000, 72000, 75000, 60000, 80000],
+      "Canada": [40000, 50000, 50000, 50000, 40000], "China": [2500000, 2200000, 2000000, 2000000, 2100000], "Colombia": [2046, 1164, 1034, 1376, 1499],
+      "Ecuador": [2000, 1000, 500, 1000, 1000], "Egypt": [4000, 4000, 4000, 4000, 4000], "Germany": [26656, 27921, 24128, 16434, 23859],
+      "Guatemala": [50, 100, 20, 0, 0], "India": [2500000, 2500000, 2000000, 2400000, 1800000], "Iran": [285756, 297469, 224626, 389429, 417952],
+      "Kazakhstan": [445300, 1016500, 1260900, 789100, 744400], "North Korea": [4000, 4000, 4000, 4000, 4000], "Laos": [96278, 37403, 302709, 725207, 1489508],
+      "Mexico": [480954, 320642, 498225, 482302, 692446], "Morocco": [501939, 840486, 925905, 931332, 758060], "Myanmar": [2642, 2220, 32089, 20000, 10000],
+      "Nigeria": [544, 1560, 1170, 30, 1000], "Pakistan": [55341, 51553, 127600, 140970, 139821], "Peru": [5242, 10361, 29293, 11824, 9129],
+      "Russia": [265000, 252000, 260000, 216900, 224700], "Thailand": [22394, 4988, 6509, 30685, 10000], "Tunisia": [10000, 11100, 10000, 10000, 10000],
+      "Turkey": [283161, 256076, 344322, 215946, 260595], "United Kingdom": [46000, 30000, 30000, 30000, 20000],
+      "United States": [125409, 257450, 361582, 294010, 384660], "Vietnam": [51500, 39600, 42000, 48500, 24500]
+    },
+    "data_source_2024": {"India": "e", "China": "r", "Laos": "r", "United States": "r", "Morocco": "r", "Mexico": "r", "Kazakhstan": "r"},
+    "total": [7841612, 8362523, 8722601, 8984276, 9377075]
+  },
+  "bgs": {
+    "unit": "tonnes (metric)",
+    "rows_2024": {"China": 2100000, "India": 1500000, "Laos": 1489508, "Morocco": 758060, "Kazakhstan": 650000, "Iran": 500000, "United States": 290000,
+                  "Turkey": 260595, "Russia": 250000, "Mexico": 244269, "Pakistan": 145500, "Brazil": 100000, "Bulgaria": 60000, "Bolivia": 55000,
+                  "Algeria": 52000, "Vietnam": 43000, "Canada": 40000, "Thailand": 30000, "United Kingdom": 30000, "Myanmar": 29300, "Germany": 23859,
+                  "Peru": 9129, "Egypt": 3500, "Italy": 3000, "Australia": 2072, "Colombia": 1400, "Afghanistan": 500, "Nigeria": 30, "Slovakia": 0, "Argentina": 0},
+    "estimates_2024": ["China", "India", "Kazakhstan", "Iran", "United States", "Russia"],
+    "india_note": "Estimates. Years ended 31 March following that stated."
+  },
+  "ibm": {
+    "unit": "tonnes",
+    "andhra_pradesh": {"2018-19": 2482736, "2019-20": 2735439, "2020-21": 1212038, "2021-22": null},
+    "rajasthan": {"2018-19": 5000, "2019-20": 3000, "2020-21": 3287, "2021-22": 6800},
+    "resources_2015_t": 86670650,
+    "reserves_2015_t": 51346825,
+    "oil_well_grade_resources_2015_t": 55176321
+  },
+  "ec": {
+    "reference_period": "2016-2020",
+    "global_supply_annex": {"China": 32, "India": 25, "Morocco": 9},
+    "global_supply_detail": {"China": 31.5, "India": 25.1, "Morocco": 8.9, "Iran": 6.6, "Kazakhstan": 6.5, "Mexico": 4.0, "Turkey": 4.0, "United States": 3.3},
+    "global_supply_table5_china": 44,
+    "eu_sourcing_annex": {"China": 44, "Morocco": 28, "Bulgaria": 11, "Germany": 7, "Slovakia": 2},
+    "eu_sourcing_table6_china": 45,
+    "import_reliance": 74,
+    "eol_rir": 0,
+    "applications": {"Filler in rubbers, plastics, paints and paper": 70, "Weighting agent in oil and gas well drilling fluids": 20, "Chemical industry": 5, "Radioactive radiation absorber": 5},
+    "supply_risk": 1.3,
+    "economic_importance": 3.5
+  },
+  "salient_us": {
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "unit": "thousand metric tons; 2025 estimated",
+    "ground_and_crushed": [1670, 2220, 2260, 2280, 2300],
+    "imports_for_consumption": [1660, 2330, 2420, 1880, 2300],
+    "imports_general": [1440, 1890, 2220, 1810, 1700],
+    "exports": [62, 87, 75, 65, 67],
+    "unit_value_ground_usd_t": [167, 145, 218, 210, 210],
+    "employment": [330, 380, 440, 400, 400],
+    "net_import_reliance": ">75",
+    "import_sources_2021_24": {"India": 0.39, "China": 0.21, "Morocco": 0.19, "Mexico": 0.14, "other": 0.07},
+    "import_sources_2020_23": {"India": 0.40, "China": 0.25, "Morocco": 0.17, "Mexico": 0.14, "other": 0.04},
+    "grinders_states": 9,
+    "nevada_companies": 3,
+    "nevada_operations": 4,
+    "sold_by_grinders_mt_2025": 2.3,
+    "tariff_crude_usd_t": 1.25,
+    "rig_count_world_ex_us": [1349, 1258],
+    "rig_count_us": [599, 564]
+  },
+  "trade_boundaries": {
+    "251110": "Crude and ground baryte together; the six-digit code does not separate them. Includes drilling and filler grades.",
+    "251120": "Witherite, a minor barium mineral; world trade under US$5 million a year."
+  },
+  "quotes": {
+    "mcs_us_use": {"source": "mcs2026", "text": "Typically, more than 90% of the barite sold in the United States is used as a weighting agent in fluids used in the drilling of oil and natural gas wells."},
+    "mcs_nevada": {"source": "mcs2026", "text": "In 2025, three companies mined barite at four operations in Nevada."},
+    "mcs_withheld": {"source": "mcs2026", "text": "Mine production increased, but data were withheld to avoid disclosing company proprietary data."},
+    "mcs_transport": {"source": "mcs2026", "text": "Because of the higher cost of rail and truck transportation compared with ocean freight, offshore and onshore drilling operations in other regions primarily used imported barite."},
+    "mcs_excludes": {"source": "mcs2026", "text": "Excludes U.S. production."},
+    "mcs_api": {"source": "mcs2026", "text": "In response to concerns about dwindling global reserves of 4.2-specific-gravity barite used by the oil- and gas-drilling industry, the American Petroleum Institute issued an alternate specification for 4.1-specific-gravity weighting agents in 2010."},
+    "mcs_substitutes": {"source": "mcs2026", "text": "Owing to technical and economic factors, there are no large-scale alternatives to barite in oil- and gas-drilling fluids."},
+    "mcs_alternatives": {"source": "mcs2026", "text": "Calcium carbonate, hematite, ilmenite, and manganese tetroxide are the most common alternatives used in specific circumstances."},
+    "mcs_rigs": {"source": "mcs2026", "text": "However, barite use per rig has been increasing owing to deeper oil and gas wells that require fewer rigs for oil and gas production."},
+    "mcs_sales": {"source": "mcs2026", "text": "Despite the decrease in global and domestic drill rig counts, barite sales were estimated to have increased."},
+    "mcs_other_uses": {"source": "mcs2026", "text": "Barite also is used as a filler, extender, or weighting agent in products such as paints, plastics, and rubber."},
+    "mcs_shielding": {"source": "mcs2026", "text": "Because barite significantly blocks X-ray and gamma-ray emissions, it is used as aggregate in high-density concrete for radiation shielding around X-ray units in hospitals, nuclear powerplants, and university nuclear research facilities."},
+    "mcs_contrast": {"source": "mcs2026", "text": "Ultrapure barite is used as a contrast medium in X-ray and computed tomography examinations of the gastrointestinal tract."},
+    "mcs_reserves_rule": {"source": "mcs2026", "text": "Estimated reserves data were included only if developed since the adoption of the 4.1-specific-gravity standard."},
+    "myb_use": {"source": "myb2022", "text": "This use typically accounted for more than 90% of domestic consumption according to reports from domestic barite crushers and grinders and approximately 70% of global consumption."},
+    "myb_role": {"source": "myb2022", "text": "To maintain formation pressure, deeper wells require more heavily weighted muds, and therefore a higher percentage of barite or an alternative higher specific gravity (SG) weighting agent in the mud mix."},
+    "myb_primary": {"source": "myb2022", "text": "Most barite ores require some upgrading to achieve minimum commercial purity or density levels."},
+    "myb_oilservice": {"source": "myb2022", "text": "In 2022, most of the leading companies that mined and ground barite in the United States were also major oil-service companies."},
+    "myb_prices": {"source": "myb2022", "text": "Value data for ground barite, as reported to the USGS, do not necessarily represent open market prices."},
+    "myb_transport": {"source": "myb2022", "text": "As a bulk commodity used primarily for its weight, transportation expenses are a substantial component of the final cost of barite used on a per ton basis, accounting for approximately 30% of final cost."},
+    "myb_ftz": {"source": "myb2022", "text": "Imports for consumption classify imported crude barite that was subsequently ground in an FTZ as ground, thereby avoiding the tariff."},
+    "myb_crude86": {"source": "myb2022", "text": "Crude barite accounted for 86% of general imports, and 89% of ground barite imports were from Mexico."},
+    "myb_importer": {"source": "myb2022", "text": "The United States historically has been the world’s leading barite importer."},
+    "myb_india_ibm": {"source": "myb2022", "text": "As of January 2015 (the last month that the Indian Bureau of Mines collected barite production and stock statistics), low-grade stocks were 4.9 Mt."},
+    "myb_china_policy": {"source": "myb2022", "text": "This decrease was attributed to China’s domestic policies, which since 2018 have sought to strengthen environmental protection and consolidate mining operations."},
+    "myb_china_grades": {"source": "myb2022", "text": "These actions reportedly led to the closure of approximately 80% of China’s smaller barite mines and have affected the availability of drilling-grade barite for export more than exports of industrial-grade barite used in chemical production, paint, rubber, and other fillers."},
+    "myb_laos_route": {"source": "myb2022", "text": "As a landlocked country, exports from Laos were shipped through neighboring countries such as China, Thailand, or Vietnam."},
+    "myb_laos_origin": {"source": "myb2022", "text": "Because of these relationships and trade logistics, it has been difficult to ascertain where domestic barite imports from these southeast Asian countries originated, although most are thought to originate in Laos."},
+    "ibm_minor": {"source": "ibm2022", "text": "As per Govt of India Notification S.O. 423(E), dated 10th February 2015, 'barytes' has been declared as 'Minor Mineral', hence the producers report the production data directly to the respective States and not to IBM."},
+    "ibm_few": {"source": "ibm2022", "text": "But data of only a few States could be collected."},
+    "ibm_80": {"source": "ibm2022", "text": "Approximately, 80% barytes produced worldwide is used for oil and gas drilling as a weighting agent in the drill mud, primarily to prevent the explosive release of gas and oil during drilling."},
+    "ibm_spec": {"source": "ibm2022", "text": "Barytes powder containing minimum 90% barium sulphate with 4.15 specific gravity is recommended for drilling."},
+    "us_list": {"source": "us_list", "text": "The final 2025 List of Critical Minerals, which revises the final List published by the Secretary in 2022, includes the following 60 minerals: aluminum, antimony, arsenic, barite, beryllium"}
+  }
+}

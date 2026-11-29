@@ -1,246 +1,3261 @@
 {
   "title": "Arsenic chain",
-  "chokepoint": {
-    "product": "GaAs chips · alloys",
-    "stage": "Recovery (by-product)",
-    "mechanism": "byproduct",
-    "physics": "A by-product of copper/gold smelting — recovered from toxic flue dust, not mined; supply bounded by the host and by nobody wanting to make it",
-    "holder": "Peru · China",
-    "share": "—",
-    "control": "—",
-    "conf": "measured"
-  },
+  "h1": "Arsenic: Peru produced 50% of arsenic trioxide in 2024, and China shipped 81% of traded arsenic metal by weight",
+  "deck": "USGS estimates put Peru at 50% and China at 38% of the 62,500 tonnes of arsenic trioxide produced in 2024. China's figure is an estimate that has stayed at 24,000 or 25,000 tonnes in every USGS table read, and the fall in its share from 73% came from adding Peru to the count. No agency reports arsenic metal output by country. In 2024 China supplied 81% of world exports of arsenic metal by weight and 33% by value; the United States and Japan bought 95% of their arsenic metal by weight from China, and South Korea and India over 99%.",
   "published": true,
-  "related": [
-    {
-      "href": "../gallium-chain/gallium-chain",
-      "label": "Gallium chain"
-    },
-    {
-      "href": "../copper-chain/copper-chain",
-      "label": "Copper chain"
-    },
-    {
-      "href": "../silicon-chip/silicon-chain",
-      "label": "Silicon → chips chain"
-    }
-  ],
-  "accent": "#5a6a4a",
-  "eyebrow": "Product-chain pilot · the poison in the chip",
-  "h1": "The poison that's also a semiconductor — and nobody wants to make it",
-  "deck": "Arsenic is notorious as a poison, yet high-purity arsenic is half of gallium arsenide, the compound semiconductor behind radar, satellite links, high-speed and RF chips and many LEDs. It is not mined for itself — it is a toxic by-product of copper and gold smelting that producers would rather not make at all, which is exactly what makes its supply awkward.",
-  "byline": "copper/gold ore ≠ by-product arsenic (toxic flue dust) ≠ high-purity As ≠ GaAs chips · alloys · (legacy wood preservative)",
-  "correction": "Arsenic is a reluctant by-product. It occurs with copper and gold and is captured, as arsenic trioxide, from smelter flue dust — producers minimise it because it is toxic and hard to dispose of, so supply is driven by base-metal output and pollution rules, not by arsenic demand. Yet the small high-purity fraction is essential: it makes gallium arsenide (GaAs) chips for radar, RF and communications (pairing with the gallium chain). China's share of production has fallen sharply as Peru's has risen.",
-  "stats": [
-    {
-      "v": "GaAs",
-      "l": "high-purity arsenic makes gallium-arsenide chips — radar, RF, satellites, LEDs",
-      "conf": "measured"
-    },
-    {
-      "v": "by-product",
-      "l": "recovered from copper and gold smelting flue dust — not mined",
-      "conf": "measured"
-    },
-    {
-      "v": "reluctant supply",
-      "l": "toxicity means producers minimise output — supply is unwanted, not scaled",
-      "conf": "measured"
-    },
-    {
-      "v": "China 72→40%",
-      "l": "China's share of production fell as Peru's rose to the lead",
-      "conf": "measured"
-    }
-  ],
-  "history": {
-    "title": "China fell, Peru rose, 2019 → 2023",
-    "conf": "measured",
-    "note": "BGS/USGS mine/production, from the atlas's own data (the reliable public series is short). China's share of arsenic production dropped from ~72% toward ~40% as tighter pollution controls curbed output, while Peru — where arsenic is a by-product of large copper smelters — rose to the lead. It is a rare case where a share fell because a country wanted to make less of a toxic material.",
-    "series": [
-      {
-        "label": "China",
-        "points": [
-          {
-            "y": 2019,
-            "v": 72
-          },
-          {
-            "y": 2020,
-            "v": 75
-          },
-          {
-            "y": 2021,
-            "v": 40
-          },
-          {
-            "y": 2022,
-            "v": 39
-          },
-          {
-            "y": 2023,
-            "v": 40
-          }
-        ]
-      },
-      {
-        "label": "Peru",
-        "points": [
-          {
-            "y": 2019,
-            "v": 0
-          },
-          {
-            "y": 2020,
-            "v": 0
-          },
-          {
-            "y": 2021,
-            "v": 46
-          },
-          {
-            "y": 2022,
-            "v": 46
-          },
-          {
-            "y": 2023,
-            "v": 45
-          }
-        ]
-      },
-      {
-        "label": "Morocco",
-        "points": [
-          {
-            "y": 2019,
-            "v": 18
-          },
-          {
-            "y": 2020,
-            "v": 17
-          },
-          {
-            "y": 2021,
-            "v": 12
-          },
-          {
-            "y": 2022,
-            "v": 11
-          },
-          {
-            "y": 2023,
-            "v": 13
-          }
-        ]
-      }
-    ]
+  "version": "2026-11-29",
+  "chokepoint": {
+    "product": "Gallium arsenide · alloys · wood preservatives",
+    "stage": "Arsenic trioxide recovery (by-product); arsenic metal",
+    "mechanism": "byproduct",
+    "physics": "Arsenic is recovered as arsenic trioxide from copper, gold and lead smelting and from cobalt-arsenide ore, and output is counted only as trioxide. China's figure is a USGS estimate that has stayed at 24,000 or 25,000 t since 2015; no agency reports arsenic metal output by country, and trade records show China as the main exporter of the metal",
+    "holder": "Peru · China (trioxide); China (metal exports)",
+    "share": "Peru 50%, China 38% of arsenic trioxide output (2024, USGS estimates); China 81% of HS 280480 arsenic exports by weight (2024, BACI)",
+    "control": "None found on arsenic itself; gallium arsenide needs a Chinese export licence (Announcement 2023 No. 23)",
+    "conf": "estimate"
   },
-  "hops": [
-    {
-      "n": "1 · Host ore",
-      "t": "copper and gold ores containing arsenic — Peru, China, Morocco"
-    },
-    {
-      "n": "2 · Capture",
-      "t": "arsenic trioxide recovered from smelter flue dust — a toxic by-product"
-    },
-    {
-      "n": "3 · High-purity As",
-      "t": "refined to semiconductor-grade arsenic for compound chips"
-    },
-    {
-      "n": "4 · End use",
-      "t": "gallium-arsenide chips, lead/copper alloys; legacy wood preservatives (declining)"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · A by-product no one is trying to grow",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "Why supply is awkward",
-          "big": "reluctant",
-          "conf": "measured",
-          "text": "Arsenic is captured as arsenic trioxide from the flue dust of copper and gold smelters, because letting it escape would be an environmental disaster. Producers therefore make arsenic they do not especially want, and tighter pollution rules — as in China — push them to make less. Supply is set by base-metal smelting and regulation, not by demand: a by-product coupling with a toxic twist.",
-          "note": "USGS Arsenic 2026."
-        },
-        {
-          "kind": "text",
-          "h3": "The map shifted for an unusual reason",
-          "text": "China long dominated arsenic, but its share fell from around 72% toward 40% as environmental controls tightened, while Peru rose to the lead on the back of its large copper smelters. It is one of the few chains where a country's production share dropped because it chose to handle less of a hazardous material — the opposite of a scramble for control.",
-          "flag": "share fell by choice, not loss"
-        }
-      ]
-    },
-    {
-      "h2": "2 · The semiconductor half",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Half of gallium arsenide",
-          "conf": "measured",
-          "text": "For all its toxicity, high-purity arsenic is essential: combined with gallium it forms gallium arsenide (GaAs), a compound semiconductor that handles high frequencies and power better than silicon. GaAs is in radar and electronic-warfare systems, satellite and 5G radio front-ends, and many LEDs and laser diodes — so arsenic pairs directly with the gallium chain as an input to the same strategic chips.",
-          "note": "USGS gallium/arsenic.",
-          "flag": "pairs with the gallium chain"
-        }
-      ]
-    },
-    {
-      "h2": "3 · The uses it is losing",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Out of wood, into electronics",
-          "text": "Historically most arsenic went into chromated-copper-arsenate wood preservative, now banned or phased out for residential use in many countries on health grounds. As that bulk use disappears, arsenic's remaining demand tilts toward the high-value electronic and alloy uses — a smaller, more strategic footprint for a material the world is otherwise trying to use less of.",
-          "flag": "a shrinking, more strategic use"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries arsenic (280480), but the strategically important part — semiconductor-grade high-purity arsenic and the GaAs it makes — is not separable from the bulk toxic material, and much arsenic trioxide is handled under hazardous-material rules that trade data reflects poorly. Read the shares below as the coarse arsenic trade only.",
-  "method": [
-    {
-      "stage": "Source",
-      "lens": "USGS/BGS production + history",
-      "why": "a copper/gold by-product; China 72->40%, Peru rose"
-    },
-    {
-      "stage": "Character",
-      "lens": "toxicity + regulation",
-      "why": "reluctant supply — made less by choice"
-    },
-    {
-      "stage": "Use",
-      "lens": "GaAs vs legacy wood preservative",
-      "why": "tilting from bulk toxic use to strategic chips"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 280480 arsenic",
-      "why": "high-purity/GaAs grade not separable — flagged context"
-    }
-  ],
   "sources": {
-    "usgs_arsenic": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Arsenic",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-arsenic.pdf"
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Arsenic",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-arsenic.pdf",
+      "vintage": "February 2026"
     },
-    "bgs_wms": {
-      "title": "BGS, World Mineral Statistics — arsenic",
-      "year": 2024,
-      "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/"
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Arsenic",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-arsenic.pdf",
+      "vintage": "January 2025"
     },
-    "usgs_gallium": {
-      "title": "USGS — gallium arsenide (GaAs) semiconductor context",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf"
+    "mcs2024": {
+      "title": "USGS Mineral Commodity Summaries 2024, Arsenic",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-arsenic.pdf",
+      "vintage": "January 2024"
+    },
+    "mcs2023": {
+      "title": "USGS Mineral Commodity Summaries 2023, Arsenic",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-arsenic.pdf",
+      "vintage": "January 2023"
+    },
+    "mcs2022": {
+      "title": "USGS Mineral Commodity Summaries 2022, Arsenic",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-arsenic.pdf",
+      "vintage": "January 2022"
+    },
+    "mcs2021": {
+      "title": "USGS Mineral Commodity Summaries 2021, Arsenic",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-arsenic.pdf",
+      "vintage": "January 2021"
+    },
+    "mcs2020": {
+      "title": "USGS Mineral Commodity Summaries 2020, Arsenic",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-arsenic.pdf",
+      "vintage": "January 2020"
+    },
+    "myb2019": {
+      "title": "USGS Minerals Yearbook 2019, Arsenic (tables)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2019/myb1-2019-arsenic.xlsx",
+      "vintage": "table 3 includes data to 4 May 2020"
+    },
+    "myb2021": {
+      "title": "USGS Minerals Yearbook 2021, Arsenic (text and tables)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2021/myb1-2021-arsenic.pdf",
+      "vintage": "advance release, April 2025; tables include data to 29 April 2022"
+    },
+    "myb2022": {
+      "title": "USGS Minerals Yearbook 2022, Arsenic, advance data tables",
+      "url": "https://d9-wret.s3-us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2022-arsen-ert.xlsx",
+      "vintage": "table 3 includes data to 28 April 2023"
+    },
+    "myb2023": {
+      "title": "USGS Minerals Yearbook 2023, Arsenic, advance data tables",
+      "url": "https://d9-wret.s3-us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2023-arsen-ert.xlsx",
+      "vintage": "table 3 includes data to 15 April 2024"
+    },
+    "myb2024": {
+      "title": "USGS Minerals Yearbook 2024, Arsenic, advance data tables",
+      "url": "https://d9-wret.s3-us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2024-arsen-ERT.xlsx",
+      "vintage": "posted 8 July 2025; table 3 includes data to 21 May 2025"
+    },
+    "mcs2026_gallium": {
+      "title": "USGS Mineral Commodity Summaries 2026, Gallium",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+      "vintage": "February 2026"
+    },
+    "bgs": {
+      "title": "British Geological Survey, World Mineral Statistics, production of white arsenic",
+      "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?f=json&limit=5000&erml_group=Arsenic",
+      "vintage": "read 29 November 2026; tonnes, to 2024"
+    },
+    "wmd": {
+      "title": "World Mining Data 2026, table 6.4, Production of Mineral Raw Materials of individual Countries, by Minerals (arsenic sheet); Austrian Federal Ministry of Finance",
+      "url": "https://www.world-mining-data.info/wmd/downloads/XLS/6.4.%20Production_of_Mineral_Raw_Materials_of_individual_Countries_by_Minerals.xlsx",
+      "vintage": "2026 edition, 2020 to 2024; read 29 November 2026"
+    },
+    "ec2023": {
+      "title": "European Commission (2023), Study on the Critical Raw Materials for the EU 2023, Final Report",
+      "url": "http://web.archive.org/web/20230316123633/https://single-market-economy.ec.europa.eu/system/files/2023-03/Study%202023%20CRM%20Assessment.pdf",
+      "vintage": "March 2023; reference period 2016 to 2020; archived copy of 16 March 2023, annexes 1, 2, 3, 7, 8 and 10"
+    },
+    "mofcom_2023_23": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2023 No. 23 on export controls on gallium- and germanium-related items (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html",
+      "vintage": "3 July 2023"
+    },
+    "mofcom_2024_46": {
+      "title": "Ministry of Commerce of China, Announcement 2024 No. 46 on strengthening export controls on dual-use items to the United States (in Chinese)",
+      "url": "http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html",
+      "vintage": "3 December 2024"
+    },
+    "mofcom_2025_72": {
+      "title": "Ministry of Commerce of China, Announcement 2025 No. 72 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html",
+      "vintage": "9 November 2025"
+    },
+    "mofcom_2026_59": {
+      "title": "Ministry of Commerce of China, Announcement 2026 No. 59 (in Chinese)",
+      "url": "https://aqygzj.mofcom.gov.cn/qdml/art/2026/art_98ae61c2a60f43638304f2e6a43f952f.html",
+      "vintage": "dated 23 November 2026, published 24 November 2026"
+    },
+    "mofcom_2025_10": {
+      "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 10 (in Chinese)",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_e623090907fc4e1092f0a4db72f57b95.html",
+      "vintage": "4 February 2025"
+    },
+    "wco_ch28": {
+      "title": "World Customs Organization, Harmonized System 2017, Chapter 28 (inorganic chemicals)",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf",
+      "vintage": "HS 2017; the 2022 edition was read for the same headings"
+    },
+    "wco_ch38": {
+      "title": "World Customs Organization, Harmonized System 2017, Chapter 38",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0638_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "census": {
+      "title": "US Census Bureau, international trade API, imports by ten-digit tariff line and country",
+      "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+      "vintage": "read 29 November 2026; January 2017 to September 2026. Recipe: COMM_LVL=HS10, I_COMMODITY=2804800000, 2811291000, 2811191000 and 3818000010, fields CON_VAL_MO and CON_QY1_MO (imports for consumption, kilograms), summed by year"
+    },
+    "comext": {
+      "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409)",
+      "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409",
+      "vintage": "updated 13 November 2026, read 29 November 2026. Recipe: freq=A, reporter=EU27_2020, flow=1 (imports), product=28048000 and 28112910, indicators VALUE_IN_EUROS and QUANTITY_IN_100KG, partners outside the EU"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026 release, trade to 2024"
+    }
+  },
+  "inputs": {
+    "production": {
+      "unit": "metric tons of arsenic trioxide, gross weight; USGS marks all Mineral Commodity Summaries figures as estimates",
+      "mcs2026": {
+        "years": [
+          "2024",
+          "2025"
+        ],
+        "rows": {
+          "United States": [
+            0,
+            0
+          ],
+          "Belgium": [
+            1000,
+            1000
+          ],
+          "China": [
+            24000,
+            24000
+          ],
+          "Japan": [
+            40,
+            0
+          ],
+          "Morocco": [
+            6000,
+            5000
+          ],
+          "Peru": [
+            31000,
+            30000
+          ],
+          "Russia": [
+            500,
+            500
+          ]
+        },
+        "world": [
+          62500,
+          61000
+        ],
+        "capacity_2025": {
+          "United States": 0,
+          "Belgium": 1500,
+          "China": 30000,
+          "Japan": 60,
+          "Morocco": 8000,
+          "Peru": 37000,
+          "Russia": 4000
+        },
+        "world_capacity_2025": 81000
+      },
+      "mcs2025": {
+        "years": [
+          "2023",
+          "2024"
+        ],
+        "rows": {
+          "United States": [
+            0,
+            0
+          ],
+          "Belgium": [
+            1000,
+            1000
+          ],
+          "China": [
+            24000,
+            24000
+          ],
+          "Japan": [
+            40,
+            40
+          ],
+          "Morocco": [
+            6000,
+            6000
+          ],
+          "Peru": [
+            30000,
+            27000
+          ],
+          "Russia": [
+            500,
+            200
+          ]
+        },
+        "world": [
+          61500,
+          58000
+        ]
+      },
+      "mcs2024": {
+        "years": [
+          "2022",
+          "2023"
+        ],
+        "rows": {
+          "United States": [
+            0,
+            0
+          ],
+          "Belgium": [
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            40,
+            0
+          ],
+          "China": [
+            24000,
+            24000
+          ],
+          "Japan": [
+            40,
+            40
+          ],
+          "Morocco": [
+            7500,
+            8000
+          ],
+          "Peru": [
+            27000,
+            27000
+          ],
+          "Russia": [
+            500,
+            200
+          ]
+        },
+        "world": [
+          60100,
+          60000
+        ]
+      },
+      "mcs2023": {
+        "years": [
+          "2021",
+          "2022"
+        ],
+        "rows": {
+          "United States": [
+            0,
+            0
+          ],
+          "Belgium": [
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            120,
+            140
+          ],
+          "China": [
+            24000,
+            24000
+          ],
+          "Japan": [
+            40,
+            45
+          ],
+          "Morocco": [
+            6880,
+            6900
+          ],
+          "Peru": [
+            27000,
+            28000
+          ],
+          "Russia": [
+            1000,
+            1000
+          ]
+        },
+        "world": [
+          60000,
+          61000
+        ],
+        "note": "Morocco 2021 marked as reported"
+      },
+      "mcs2022": {
+        "years": [
+          "2020",
+          "2021"
+        ],
+        "rows": {
+          "United States": [
+            0,
+            0
+          ],
+          "Belgium": [
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            100,
+            160
+          ],
+          "China": [
+            24000,
+            24000
+          ],
+          "Japan": [
+            40,
+            40
+          ],
+          "Morocco": [
+            7700,
+            7000
+          ],
+          "Peru": [
+            27000,
+            27000
+          ],
+          "Russia": [
+            120,
+            100
+          ]
+        },
+        "world": [
+          60000,
+          59000
+        ]
+      },
+      "mcs2021": {
+        "years": [
+          "2019",
+          "2020"
+        ],
+        "rows": {
+          "United States": [
+            0,
+            0
+          ],
+          "Belgium": [
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            120,
+            100
+          ],
+          "China": [
+            24000,
+            24000
+          ],
+          "Iran": [
+            110,
+            0
+          ],
+          "Japan": [
+            45,
+            40
+          ],
+          "Morocco": [
+            5500,
+            5500
+          ],
+          "Russia": [
+            1500,
+            1500
+          ]
+        },
+        "world": [
+          32300,
+          32000
+        ]
+      },
+      "mcs2020": {
+        "years": [
+          "2018",
+          "2019"
+        ],
+        "rows": {
+          "United States": [
+            0,
+            0
+          ],
+          "Belgium": [
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            40,
+            40
+          ],
+          "China": [
+            24000,
+            24000
+          ],
+          "Iran": [
+            110,
+            110
+          ],
+          "Japan": [
+            45,
+            40
+          ],
+          "Morocco": [
+            6000,
+            6000
+          ],
+          "Namibia": [
+            700,
+            700
+          ],
+          "Russia": [
+            1500,
+            1500
+          ]
+        },
+        "world": [
+          33400,
+          33000
+        ]
+      },
+      "myb2019": {
+        "years": [
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019"
+        ],
+        "rows": {
+          "Belgium": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            33,
+            38,
+            20,
+            238,
+            120
+          ],
+          "China": [
+            25000,
+            25000,
+            24000,
+            24000,
+            24000
+          ],
+          "Iran": [
+            110,
+            110,
+            110,
+            110,
+            110
+          ],
+          "Japan": [
+            45,
+            45,
+            45,
+            45,
+            45
+          ],
+          "Morocco": [
+            7566,
+            7600,
+            6879,
+            5578,
+            5500
+          ],
+          "Namibia": [
+            1960,
+            1900,
+            700,
+            0,
+            0
+          ],
+          "Russia": [
+            1500,
+            1500,
+            1500,
+            1500,
+            1500
+          ]
+        },
+        "world": [
+          37200,
+          37200,
+          34300,
+          32500,
+          32300
+        ]
+      },
+      "myb2021": {
+        "years": [
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021"
+        ],
+        "rows": {
+          "Belgium": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            20,
+            238,
+            120,
+            100,
+            120
+          ],
+          "China": [
+            24000,
+            24000,
+            24000,
+            24000,
+            24000
+          ],
+          "Iran": [
+            400,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Japan": [
+            45,
+            45,
+            40,
+            40,
+            40
+          ],
+          "Morocco": [
+            6879,
+            5578,
+            5055,
+            7694,
+            6883
+          ],
+          "Namibia": [
+            700,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Peru": [
+            32000,
+            29000,
+            35000,
+            27000,
+            27000
+          ],
+          "Russia": [
+            1500,
+            0,
+            2226,
+            500,
+            1000
+          ]
+        },
+        "world": [
+          66500,
+          59900,
+          67400,
+          60300,
+          60000
+        ]
+      },
+      "myb2022": {
+        "years": [
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022"
+        ],
+        "rows": {
+          "Belgium": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            238,
+            126,
+            50,
+            100,
+            40
+          ],
+          "China": [
+            24000,
+            24000,
+            24000,
+            24000,
+            24000
+          ],
+          "Japan": [
+            45,
+            45,
+            40,
+            40,
+            40
+          ],
+          "Morocco": [
+            5578,
+            5055,
+            7694,
+            6883,
+            7500
+          ],
+          "Peru": [
+            29000,
+            35000,
+            27000,
+            27000,
+            27000
+          ],
+          "Russia": [
+            0,
+            2226,
+            500,
+            800,
+            500
+          ]
+        },
+        "world": [
+          59900,
+          67500,
+          60300,
+          59800,
+          60100
+        ]
+      },
+      "myb2023": {
+        "years": [
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023"
+        ],
+        "rows": {
+          "Belgium": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            126,
+            50,
+            100,
+            35,
+            0
+          ],
+          "China": [
+            24000,
+            24000,
+            24000,
+            24000,
+            24000
+          ],
+          "Japan": [
+            45,
+            40,
+            40,
+            40,
+            40
+          ],
+          "Morocco": [
+            5055,
+            7694,
+            6883,
+            5450,
+            6000
+          ],
+          "Peru": [
+            35000,
+            27000,
+            30000,
+            30000,
+            30000
+          ],
+          "Russia": [
+            2226,
+            500,
+            800,
+            500,
+            500
+          ]
+        },
+        "world": [
+          67500,
+          60300,
+          62800,
+          61000,
+          61500
+        ]
+      },
+      "myb2024": {
+        "years": [
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024"
+        ],
+        "rows": {
+          "Belgium": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "Bolivia": [
+            50,
+            100,
+            35,
+            0,
+            0
+          ],
+          "China": [
+            24000,
+            25000,
+            25000,
+            24000,
+            24000
+          ],
+          "Japan": [
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "Morocco": [
+            7694,
+            6883,
+            5450,
+            6000,
+            6000
+          ],
+          "Peru": [
+            19014,
+            21872,
+            25379,
+            31162,
+            31000
+          ],
+          "Russia": [
+            500,
+            800,
+            500,
+            500,
+            500
+          ]
+        },
+        "world": [
+          52300,
+          55700,
+          57400,
+          62700,
+          62500
+        ],
+        "flags": {
+          "China": [
+            "e",
+            "r",
+            "r",
+            "",
+            "e"
+          ],
+          "Peru": [
+            "r",
+            "r",
+            "r",
+            "r",
+            "e"
+          ],
+          "Morocco": [
+            "",
+            "",
+            "",
+            "e",
+            "e"
+          ]
+        },
+        "note": "Belgium and Japan estimated; footnote 4 gives the British Geological Survey as source for several rows"
+      },
+      "first_published": {
+        "note": "the latest year of each Mineral Commodity Summaries edition, as first printed",
+        "2019": "mcs2020",
+        "2020": "mcs2021",
+        "2021": "mcs2022",
+        "2022": "mcs2023",
+        "2023": "mcs2024",
+        "2024": "mcs2025",
+        "2025": "mcs2026"
+      },
+      "latest": {
+        "2019": "myb2023",
+        "2020": "myb2024",
+        "2021": "myb2024",
+        "2022": "myb2024",
+        "2023": "myb2024",
+        "2024": "mcs2026",
+        "2025": "mcs2026"
+      }
+    },
+    "production_bgs": {
+      "unit": "tonnes (metric), production of white arsenic; 'This table includes calculated trioxide equivalent of arsenic metal produced except where this would involve double counting' (note on 2019-2021 rows)",
+      "rows": {
+        "2019": {
+          "Peru": 24915,
+          "China": 24000,
+          "Morocco": 5055,
+          "Russia": 2226,
+          "Belgium": 1000,
+          "Bolivia": 130,
+          "Japan": 45
+        },
+        "2020": {
+          "Peru": 19014,
+          "China": 24000,
+          "Morocco": 7694,
+          "Russia": 500,
+          "Belgium": 1000,
+          "Bolivia": 130,
+          "Japan": 40
+        },
+        "2021": {
+          "Peru": 21872,
+          "China": 25000,
+          "Morocco": 6883,
+          "Russia": 800,
+          "Belgium": 1000,
+          "Bolivia": 100,
+          "Japan": 40
+        },
+        "2022": {
+          "Peru": 25379,
+          "China": 25000,
+          "Morocco": 5450,
+          "Russia": 500,
+          "Belgium": 1000,
+          "Bolivia": 35,
+          "Japan": 40
+        },
+        "2023": {
+          "Peru": 31162,
+          "China": 24000,
+          "Morocco": 7700,
+          "Russia": 500,
+          "Belgium": 1000,
+          "Bolivia": 0,
+          "Japan": 40
+        },
+        "2024": {
+          "Peru": 32028,
+          "China": 24000,
+          "Morocco": 6000,
+          "Russia": 500,
+          "Belgium": 1000,
+          "Bolivia": 0,
+          "Japan": 40
+        }
+      },
+      "estimates": {
+        "China": "all years",
+        "Belgium": "all years",
+        "Japan": "all years",
+        "Morocco": "2024",
+        "Russia": "2021-2024",
+        "Bolivia": "2019, 2020, 2022-2024"
+      }
+    },
+    "production_wmd": {
+      "unit": "metric tonnes, stage and compound not stated",
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "rows": {
+        "Belgium": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ],
+        "Bolivia": [
+          50,
+          100,
+          35,
+          0,
+          0
+        ],
+        "China": [
+          24000,
+          25000,
+          25000,
+          24000,
+          24000
+        ],
+        "Japan": [
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "Morocco": [
+          7694,
+          6883,
+          5450,
+          7700,
+          5200
+        ],
+        "Peru": [
+          19014,
+          21877,
+          25379,
+          31162,
+          32028
+        ],
+        "Russia": [
+          500,
+          800,
+          500,
+          500,
+          500
+        ]
+      },
+      "world": [
+        52298,
+        55700,
+        57404,
+        64402,
+        62768
+      ],
+      "data_source": {
+        "Belgium": "e",
+        "Bolivia": "r",
+        "China": "e",
+        "Japan": "e",
+        "Morocco": "r",
+        "Peru": "r",
+        "Russia": "e"
+      }
+    },
+    "atlas_store": {
+      "note": "read only from ../out/data.json; checked by the builder",
+      "mined_label": "World Mining Data · 2024 mine production · Peru 51%",
+      "refined_label": "BGS World Mineral Statistics 2024, share of 6 reporting countries"
+    },
+    "ec2023": {
+      "annex1": {
+        "stage": "Processing",
+        "global": {
+          "China": 0.44,
+          "Peru": 0.4,
+          "Morocco": 0.11
+        },
+        "eu_sourcing": {
+          "Belgium": 0.6,
+          "China": 0.39
+        },
+        "import_reliance": 0.39,
+        "eol_rir": 0.0,
+        "uses": [
+          "Semiconductors",
+          "Alloys"
+        ],
+        "page": 47
+      },
+      "annex2": {
+        "supply_risk": 1.9,
+        "economic_importance": 2.9,
+        "stage": "Processing",
+        "page": 51
+      },
+      "annex7_global_processing": {
+        "China": 0.443,
+        "Peru": 0.4,
+        "Morocco": 0.114,
+        "Belgium": 0.018,
+        "Russia": 0.012,
+        "Namibia": 0.01,
+        "Bolivia": 0.002,
+        "Iran": 0.002,
+        "Japan": 0.001,
+        "pages": "79-80"
+      },
+      "annex8_eu_sourcing_processing": {
+        "United Kingdom": 0.44,
+        "Belgium": 0.24,
+        "China": 0.16,
+        "Morocco": 0.14,
+        "Hong Kong": 0.01,
+        "page": 107
+      },
+      "annex10_import_reliance_processing": 0.39,
+      "summary_figure_belgium": 0.59
+    },
+    "united_states": {
+      "unit": "metric tons, arsenic content, unless stated",
+      "years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "imports_metal_t": [
+        835,
+        896,
+        612,
+        533,
+        740
+      ],
+      "imports_compounds_t": [
+        4730,
+        9190,
+        5810,
+        9070,
+        5500
+      ],
+      "imports_total_t": [
+        5560,
+        10100,
+        6430,
+        9610,
+        6300
+      ],
+      "exports_metal_t": [
+        31,
+        82,
+        34,
+        138,
+        51
+      ],
+      "price_usd_lb": [
+        1.11,
+        1.82,
+        2.05,
+        1.97,
+        1.85
+      ],
+      "net_import_reliance": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "myb2024_compounds_2024_t": 9330,
+      "myb2024_total_2024_t": 9870,
+      "import_sources_2021_2024": {
+        "arsenic_metal": {
+          "China": 0.95,
+          "Japan": 0.03,
+          "other": 0.02
+        },
+        "arsenic_trioxide": {
+          "China": 0.61,
+          "Morocco": 0.27,
+          "Belgium": 0.06,
+          "other": 0.06
+        },
+        "arsenic_acid": {
+          "Malaysia": 0.99,
+          "other": 0.01
+        },
+        "all_forms": {
+          "China": 0.45,
+          "Malaysia": 0.3,
+          "Morocco": 0.16,
+          "other": 0.09
+        }
+      },
+      "trioxide_content": 0.7571
+    },
+    "us_census": {
+      "2804800000": {
+        "label": "Arsenic metal (HTS 2804.80.0000)",
+        "description": "ARSENIC",
+        "years": {
+          "2019": {
+            "months": [
+              "2019-01",
+              "2019-12"
+            ],
+            "kg": 390603,
+            "usd": 1668318,
+            "by_country_kg": {
+              "China": 338460,
+              "Japan": 41039,
+              "Taiwan": 8099,
+              "Germany": 3002,
+              "United Kingdom": 3
+            },
+            "by_country_usd": {
+              "China": 652899,
+              "Germany": 622227,
+              "Japan": 366767,
+              "Taiwan": 24297,
+              "United Kingdom": 2128
+            }
+          },
+          "2020": {
+            "months": [
+              "2020-01",
+              "2020-12"
+            ],
+            "kg": 521594,
+            "usd": 1889428,
+            "by_country_kg": {
+              "China": 465887,
+              "Hong Kong": 40000,
+              "Japan": 11310,
+              "Germany": 4397
+            },
+            "by_country_usd": {
+              "Germany": 814261,
+              "China": 705656,
+              "Japan": 325941,
+              "Hong Kong": 43570
+            }
+          },
+          "2021": {
+            "months": [
+              "2021-01",
+              "2021-12"
+            ],
+            "kg": 835440,
+            "usd": 2084919,
+            "by_country_kg": {
+              "China": 786177,
+              "Japan": 39871,
+              "Germany": 9322,
+              "South Korea": 70
+            },
+            "by_country_usd": {
+              "China": 1084226,
+              "Germany": 538191,
+              "Japan": 455292,
+              "South Korea": 7210
+            }
+          },
+          "2022": {
+            "months": [
+              "2022-01",
+              "2022-12"
+            ],
+            "kg": 895802,
+            "usd": 2412219,
+            "by_country_kg": {
+              "China": 844807,
+              "Japan": 34095,
+              "Germany": 9540,
+              "Chile": 7189,
+              "South Korea": 150,
+              "Russia": 20,
+              "India": 1
+            },
+            "by_country_usd": {
+              "China": 1328890,
+              "Germany": 578615,
+              "Japan": 378817,
+              "Chile": 105240,
+              "South Korea": 14100,
+              "Russia": 3800,
+              "India": 2757
+            }
+          },
+          "2023": {
+            "months": [
+              "2023-01",
+              "2023-12"
+            ],
+            "kg": 612436,
+            "usd": 1623014,
+            "by_country_kg": {
+              "China": 602804,
+              "Japan": 5463,
+              "Chile": 2500,
+              "Germany": 1394,
+              "South Korea": 275
+            },
+            "by_country_usd": {
+              "China": 1117478,
+              "Germany": 288482,
+              "Japan": 137954,
+              "Chile": 53250,
+              "South Korea": 25850
+            }
+          },
+          "2024": {
+            "months": [
+              "2024-01",
+              "2024-12"
+            ],
+            "kg": 532961,
+            "usd": 1357840,
+            "by_country_kg": {
+              "China": 498224,
+              "Japan": 19967,
+              "Chile": 13188,
+              "Germany": 1432,
+              "South Korea": 150
+            },
+            "by_country_usd": {
+              "China": 510257,
+              "Japan": 282262,
+              "Germany": 280321,
+              "Chile": 270900,
+              "South Korea": 14100
+            }
+          },
+          "2025": {
+            "months": [
+              "2025-01",
+              "2025-12"
+            ],
+            "kg": 665811,
+            "usd": 2353599,
+            "by_country_kg": {
+              "China": 639526,
+              "Hong Kong": 20000,
+              "Germany": 4296,
+              "Japan": 1989
+            },
+            "by_country_usd": {
+              "China": 1123528,
+              "Germany": 835553,
+              "Japan": 378418,
+              "Hong Kong": 16100
+            }
+          },
+          "2026": {
+            "months": [
+              "2026-01",
+              "2026-09"
+            ],
+            "kg": 185802,
+            "usd": 1046548,
+            "by_country_kg": {
+              "China": 181910,
+              "Germany": 2645,
+              "Japan": 1247
+            },
+            "by_country_usd": {
+              "Germany": 525235,
+              "China": 296209,
+              "Japan": 225104
+            }
+          }
+        }
+      },
+      "2811291000": {
+        "label": "Arsenic trioxide (HTS 2811.29.1000)",
+        "description": "ARSENIC TRIOXIDE",
+        "years": {
+          "2019": {
+            "months": [
+              "2019-01",
+              "2019-12"
+            ],
+            "kg": 9129714,
+            "usd": 5265319,
+            "by_country_kg": {
+              "China": 5595200,
+              "Morocco": 3180000,
+              "Belgium": 336000,
+              "Germany": 18514
+            },
+            "by_country_usd": {
+              "China": 2571119,
+              "Morocco": 2487500,
+              "Belgium": 139200,
+              "Germany": 67500
+            }
+          },
+          "2020": {
+            "months": [
+              "2020-01",
+              "2020-12"
+            ],
+            "kg": 10014418,
+            "usd": 5752165,
+            "by_country_kg": {
+              "China": 5819174,
+              "Morocco": 3460000,
+              "Belgium": 544000,
+              "Russia": 143998,
+              "Germany": 47246
+            },
+            "by_country_usd": {
+              "Morocco": 2863900,
+              "China": 2487560,
+              "Germany": 179150,
+              "Belgium": 121248,
+              "Russia": 100307
+            }
+          },
+          "2021": {
+            "months": [
+              "2021-01",
+              "2021-12"
+            ],
+            "kg": 6137367,
+            "usd": 4425617,
+            "by_country_kg": {
+              "Morocco": 3219000,
+              "China": 2383000,
+              "Belgium": 336000,
+              "Germany": 181367,
+              "Russia": 18000
+            },
+            "by_country_usd": {
+              "Morocco": 2658040,
+              "China": 1004940,
+              "Germany": 661233,
+              "Belgium": 87823,
+              "Russia": 13581
+            }
+          },
+          "2022": {
+            "months": [
+              "2022-01",
+              "2022-12"
+            ],
+            "kg": 10551749,
+            "usd": 5841397,
+            "by_country_kg": {
+              "China": 7415872,
+              "Morocco": 2771000,
+              "Belgium": 303751,
+              "Germany": 61126
+            },
+            "by_country_usd": {
+              "China": 3085202,
+              "Morocco": 2379135,
+              "Germany": 222855,
+              "Belgium": 154205
+            }
+          },
+          "2023": {
+            "months": [
+              "2023-01",
+              "2023-12"
+            ],
+            "kg": 3051224,
+            "usd": 1981610,
+            "by_country_kg": {
+              "China": 1588001,
+              "Morocco": 800000,
+              "Belgium": 324641,
+              "South Korea": 207849,
+              "Canada": 81640,
+              "Germany": 32200,
+              "India": 16893
+            },
+            "by_country_usd": {
+              "China": 669680,
+              "Morocco": 620800,
+              "Belgium": 501053,
+              "South Korea": 136800,
+              "Canada": 20020,
+              "India": 19028,
+              "Germany": 14229
+            }
+          },
+          "2024": {
+            "months": [
+              "2024-01",
+              "2024-12"
+            ],
+            "kg": 5551044,
+            "usd": 2494835,
+            "by_country_kg": {
+              "China": 3976220,
+              "South Korea": 995488,
+              "Belgium": 556737,
+              "Morocco": 16000,
+              "Hong Kong": 6576,
+              "Switzerland": 21,
+              "India": 2
+            },
+            "by_country_usd": {
+              "China": 1400161,
+              "South Korea": 655200,
+              "Belgium": 417642,
+              "Morocco": 7200,
+              "India": 5500,
+              "Switzerland": 4855,
+              "Hong Kong": 4277
+            }
+          },
+          "2025": {
+            "months": [
+              "2025-01",
+              "2025-12"
+            ],
+            "kg": 4227799,
+            "usd": 2187701,
+            "by_country_kg": {
+              "China": 3437060,
+              "Belgium": 733477,
+              "Germany": 41768,
+              "India": 11604,
+              "Taiwan": 3890
+            },
+            "by_country_usd": {
+              "China": 1193954,
+              "Belgium": 791974,
+              "Germany": 149107,
+              "India": 44634,
+              "Taiwan": 8032
+            }
+          },
+          "2026": {
+            "months": [
+              "2026-01",
+              "2026-09"
+            ],
+            "kg": 3215441,
+            "usd": 1197090,
+            "by_country_kg": {
+              "China": 2917809,
+              "Belgium": 256110,
+              "Morocco": 16000,
+              "India": 15947,
+              "Taiwan": 9575
+            },
+            "by_country_usd": {
+              "China": 919448,
+              "Belgium": 230279,
+              "Taiwan": 18804,
+              "Morocco": 14400,
+              "India": 14159
+            }
+          }
+        }
+      },
+      "2811191000": {
+        "label": "Arsenic acid (HTS 2811.19.1000)",
+        "description": "ARSENIC ACID",
+        "years": {
+          "2019": {
+            "months": [
+              "2019-02",
+              "2019-12"
+            ],
+            "kg": 227622,
+            "usd": 293075,
+            "by_country_kg": {
+              "Malaysia": 186222,
+              "China": 41400
+            },
+            "by_country_usd": {
+              "Malaysia": 247303,
+              "China": 45772
+            }
+          },
+          "2020": {
+            "months": [
+              "2020-05",
+              "2020-12"
+            ],
+            "kg": 210194,
+            "usd": 224306,
+            "by_country_kg": {
+              "Malaysia": 210194
+            },
+            "by_country_usd": {
+              "Malaysia": 224306
+            }
+          },
+          "2021": {
+            "months": [
+              "2021-02",
+              "2021-12"
+            ],
+            "kg": 149078,
+            "usd": 294866,
+            "by_country_kg": {
+              "Malaysia": 82800,
+              "Hungary": 66253,
+              "Japan": 25
+            },
+            "by_country_usd": {
+              "Hungary": 200834,
+              "Malaysia": 91544,
+              "Japan": 2488
+            }
+          },
+          "2022": {
+            "months": [
+              "2022-02",
+              "2022-12"
+            ],
+            "kg": 2254789,
+            "usd": 2601312,
+            "by_country_kg": {
+              "Malaysia": 2216880,
+              "Hungary": 37884,
+              "Japan": 25
+            },
+            "by_country_usd": {
+              "Malaysia": 2483873,
+              "Hungary": 114840,
+              "Japan": 2599
+            }
+          },
+          "2023": {
+            "months": [
+              "2023-01",
+              "2023-12"
+            ],
+            "kg": 6637080,
+            "usd": 6165893,
+            "by_country_kg": {
+              "Malaysia": 6637080
+            },
+            "by_country_usd": {
+              "Malaysia": 6165893
+            }
+          },
+          "2024": {
+            "months": [
+              "2024-01",
+              "2024-12"
+            ],
+            "kg": 9225320,
+            "usd": 8136141,
+            "by_country_kg": {
+              "Malaysia": 9225320
+            },
+            "by_country_usd": {
+              "Malaysia": 8136141
+            }
+          },
+          "2025": {
+            "months": [
+              "2025-01",
+              "2025-12"
+            ],
+            "kg": 6876560,
+            "usd": 6177302,
+            "by_country_kg": {
+              "Malaysia": 6876480,
+              "Germany": 80
+            },
+            "by_country_usd": {
+              "Malaysia": 6169876,
+              "Germany": 7426
+            }
+          },
+          "2026": {
+            "months": [
+              "2026-01",
+              "2026-09"
+            ],
+            "kg": 4971163,
+            "usd": 4777580,
+            "by_country_kg": {
+              "Malaysia": 4971163
+            },
+            "by_country_usd": {
+              "Malaysia": 4777580
+            }
+          }
+        }
+      },
+      "3818000010": {
+        "label": "Gallium arsenide wafers, doped (HTS 3818.00.0010)",
+        "description": "GALLIUM ARSENIDE WAFERS, DOPED",
+        "years": {
+          "2024": {
+            "months": [
+              "2024-01",
+              "2024-12"
+            ],
+            "kg": 151080,
+            "usd": 131280956,
+            "by_country_kg": {
+              "Taiwan": 61526,
+              "Finland": 33372,
+              "South Korea": 13307,
+              "Germany": 11299,
+              "Japan": 9418
+            },
+            "by_country_usd": {
+              "Taiwan": 54080641,
+              "France": 24653578,
+              "Japan": 15378989,
+              "Germany": 14551530,
+              "South Korea": 7977815
+            }
+          },
+          "2025": {
+            "months": [
+              "2025-01",
+              "2025-12"
+            ],
+            "kg": 103305,
+            "usd": 117557596,
+            "by_country_kg": {
+              "Taiwan": 52448,
+              "Japan": 17333,
+              "Germany": 9278,
+              "Vietnam": 8460,
+              "Italy": 5441
+            },
+            "by_country_usd": {
+              "Taiwan": 69032734,
+              "Japan": 16679695,
+              "Germany": 13051411,
+              "France": 4219156,
+              "Italy": 3808092
+            }
+          }
+        }
+      }
+    },
+    "eu_comext": {
+      "28048000": {
+        "label": "Arsenic",
+        "years": {
+          "2019": {
+            "extra_eu_kg": 644759.0,
+            "extra_eu_eur": 1782835,
+            "by_partner_kg": {
+              "China": 641064.0,
+              "Japan": 3636.0,
+              "United States": 47.0,
+              "United Kingdom": 11.0,
+              "Taiwan": 1.0
+            },
+            "by_partner_eur": {
+              "China": 1030881,
+              "Japan": 733626,
+              "United Kingdom": 9723,
+              "United States": 8015,
+              "Taiwan": 590
+            }
+          },
+          "2020": {
+            "extra_eu_kg": 179748.0,
+            "extra_eu_eur": 4016761,
+            "by_partner_kg": {
+              "China": 162581.0,
+              "Japan": 17121.0,
+              "United States": 44.0,
+              "Brazil": 1.0,
+              "United Kingdom": 1.0
+            },
+            "by_partner_eur": {
+              "China": 2539437,
+              "Japan": 1464636,
+              "United States": 11773,
+              "United Kingdom": 896,
+              "Brazil": 19
+            }
+          },
+          "2021": {
+            "extra_eu_kg": 195376.0,
+            "extra_eu_eur": 4412076,
+            "by_partner_kg": {
+              "China": 172278.0,
+              "Japan": 22786.0,
+              "United States": 206.0,
+              "Hong Kong": 96.0,
+              "United Kingdom": 9.0,
+              "India": 1.0
+            },
+            "by_partner_eur": {
+              "Japan": 2328811,
+              "China": 1962939,
+              "Hong Kong": 60702,
+              "United States": 51459,
+              "United Kingdom": 8135,
+              "India": 30
+            }
+          },
+          "2022": {
+            "extra_eu_kg": 414816.0,
+            "extra_eu_eur": 4459312,
+            "by_partner_kg": {
+              "China": 399072.0,
+              "Japan": 15582.0,
+              "United States": 104.0,
+              "India": 56.0,
+              "United Kingdom": 2.0
+            },
+            "by_partner_eur": {
+              "China": 2870816,
+              "Japan": 1540403,
+              "United States": 46900,
+              "India": 804,
+              "United Kingdom": 389
+            }
+          },
+          "2023": {
+            "extra_eu_kg": 390622.0,
+            "extra_eu_eur": 6338784,
+            "by_partner_kg": {
+              "China": 367946.0,
+              "Japan": 21986.0,
+              "United States": 670.0,
+              "United Kingdom": 17.0,
+              "United Arab Emirates": 3.0
+            },
+            "by_partner_eur": {
+              "China": 4422302,
+              "Japan": 1892550,
+              "United States": 23547,
+              "United Kingdom": 201,
+              "United Arab Emirates": 184
+            }
+          },
+          "2024": {
+            "extra_eu_kg": 320497.0,
+            "extra_eu_eur": 1709496,
+            "by_partner_kg": {
+              "China": 319853.0,
+              "Japan": 504.0,
+              "United States": 130.0,
+              "India": 6.0,
+              "United Kingdom": 3.0,
+              "United Arab Emirates": 1.0
+            },
+            "by_partner_eur": {
+              "China": 1468692,
+              "Japan": 210477,
+              "United States": 29620,
+              "United Kingdom": 537,
+              "India": 90,
+              "United Arab Emirates": 80
+            }
+          },
+          "2025": {
+            "extra_eu_kg": 317554.0,
+            "extra_eu_eur": 1391001,
+            "by_partner_kg": {
+              "China": 316487.0,
+              "Serbia": 500.0,
+              "Japan": 482.0,
+              "United States": 84.0,
+              "United Kingdom": 1.0
+            },
+            "by_partner_eur": {
+              "China": 1056203,
+              "Japan": 313340,
+              "United States": 19046,
+              "Serbia": 2384,
+              "United Kingdom": 28
+            }
+          }
+        }
+      },
+      "28112910": {
+        "label": "Sulphur trioxide \"sulphuric anhydride\"; diarsenic trioxide",
+        "years": {
+          "2019": {
+            "extra_eu_kg": 2215345.0,
+            "extra_eu_eur": 1506492,
+            "by_partner_kg": {
+              "United Kingdom": 1602121.0,
+              "Morocco": 562000.0,
+              "China": 50995.0,
+              "United States": 120.0,
+              "Switzerland": 56.0,
+              "Liechtenstein": 27.0
+            },
+            "by_partner_eur": {
+              "United Kingdom": 769407,
+              "Morocco": 568317,
+              "China": 115487,
+              "United States": 28961,
+              "Liechtenstein": 10455,
+              "Argentina": 6969
+            }
+          },
+          "2020": {
+            "extra_eu_kg": 1803282.0,
+            "extra_eu_eur": 2427500,
+            "by_partner_kg": {
+              "United Kingdom": 1180958.0,
+              "Morocco": 574000.0,
+              "China": 48071.0,
+              "United States": 210.0,
+              "Switzerland": 43.0,
+              "Argentina": 0.0
+            },
+            "by_partner_eur": {
+              "United Kingdom": 1401422,
+              "Morocco": 574250,
+              "United States": 242435,
+              "Argentina": 103288,
+              "China": 101514,
+              "Switzerland": 3660
+            }
+          },
+          "2021": {
+            "extra_eu_kg": 815340.0,
+            "extra_eu_eur": 1022039,
+            "by_partner_kg": {
+              "Morocco": 812000.0,
+              "Serbia": 1908.0,
+              "United States": 446.0,
+              "China": 427.0,
+              "Switzerland": 278.0,
+              "Canada": 135.0
+            },
+            "by_partner_eur": {
+              "Morocco": 704701,
+              "Argentina": 247660,
+              "United States": 26760,
+              "China": 14868,
+              "United Kingdom": 9374,
+              "Switzerland": 8319
+            }
+          },
+          "2022": {
+            "extra_eu_kg": 1059580.0,
+            "extra_eu_eur": 2303199,
+            "by_partner_kg": {
+              "Morocco": 674000.0,
+              "United States": 323731.0,
+              "China": 53659.0,
+              "Canada": 4285.0,
+              "Serbia": 3788.0,
+              "United Kingdom": 62.0
+            },
+            "by_partner_eur": {
+              "United States": 1072098,
+              "Morocco": 779007,
+              "China": 177719,
+              "Canada": 132697,
+              "Argentina": 124888,
+              "Switzerland": 8093
+            }
+          },
+          "2023": {
+            "extra_eu_kg": 407493.0,
+            "extra_eu_eur": 773012,
+            "by_partner_kg": {
+              "Morocco": 260000.0,
+              "United States": 105922.0,
+              "China": 40624.0,
+              "Switzerland": 939.0,
+              "United Kingdom": 4.0,
+              "Russia": 3.0
+            },
+            "by_partner_eur": {
+              "Morocco": 311227,
+              "United States": 205963,
+              "Argentina": 201542,
+              "China": 43311,
+              "Switzerland": 10280,
+              "United Kingdom": 433
+            }
+          },
+          "2024": {
+            "extra_eu_kg": 525887.0,
+            "extra_eu_eur": 1491215,
+            "by_partner_kg": {
+              "Morocco": 310017.0,
+              "United States": 214819.0,
+              "Switzerland": 520.0,
+              "China": 517.0,
+              "United Kingdom": 12.0,
+              "Canada": 2.0
+            },
+            "by_partner_eur": {
+              "United States": 866779,
+              "Morocco": 362394,
+              "Argentina": 200630,
+              "China": 49363,
+              "Switzerland": 11455,
+              "Canada": 408
+            }
+          },
+          "2025": {
+            "extra_eu_kg": 472720.0,
+            "extra_eu_eur": 821124,
+            "by_partner_kg": {
+              "Morocco": 450081.0,
+              "China": 19393.0,
+              "Switzerland": 1840.0,
+              "United States": 944.0,
+              "Serbia": 450.0,
+              "United Kingdom": 12.0
+            },
+            "by_partner_eur": {
+              "Morocco": 505171,
+              "Argentina": 222603,
+              "China": 69868,
+              "United States": 10516,
+              "Switzerland": 8228,
+              "United Kingdom": 2975
+            }
+          }
+        }
+      }
+    },
+    "quotes": {
+      "us_none": "Arsenic trioxide and primary arsenic metal have not been produced in the United States since 1985.",
+      "high_purity": "High-purity (99.9999%) arsenic metal was used to produce gallium-arsenide (GaAs) semiconductors for solar cells, space research, and telecommunications; germanium-arsenide-selenide specialty optical materials; and indium-gallium-arsenide (InGaAs) for use in shortwave infrared technology.",
+      "metal_uses": "Arsenic metal was used as an antifriction additive for bearings, to harden lead shot and clip-on wheel weights, and to strengthen the grids in lead-acid storage batteries.",
+      "import_value": "The estimated value of arsenic compounds and metal imported domestically in 2025 was $8.4 million.",
+      "us_exports": "it is likely that only a small portion of the material reported by the U.S. Census Bureau as arsenic exports was pure arsenic metal, and most of the material that was reported under this category reflects the gross weight of alloys, compounds, residues, scrap, and waste products containing arsenic.",
+      "us_use": "Domestically, the leading use of arsenic was for the production of herbicides, insecticides, and wood preservatives (more than 80%), followed by metallurgical and semiconductor applications.",
+      "cca": "CCA preservatives are used for the pressure treating of lumber for primarily nonresidential applications such as light poles, marine applications, and retaining walls.",
+      "leaders": "Peru, China, and Morocco, in descending order of production, continued to be the leading global producers of arsenic trioxide, accounting for more than 95% of estimated world production in 2025.",
+      "us_imports_2025": "China supplied more than 80% of United States imports of arsenic trioxide and more than 90% of arsenic metal imports through July 2025.",
+      "hosts": "Arsenic may be obtained from copper, gold, and lead smelter flue dust, as well as from roasting arsenopyrite, the most abundant ore mineral of arsenic.",
+      "china_ore": "Orpiment and realgar from gold mines in Sichuan Province, China, were stockpiled for later recovery of arsenic.",
+      "morocco": "Arsenic trioxide was produced at the hydrometallurgical complex of Guemassa, near Marrakech, Morocco, from cobalt-arsenide ore from the Bou Azzer Mine.",
+      "reserves": "World reserve data were unavailable but were estimated to be more than 20 times world production.",
+      "no_subs": "In many defense-related applications, GaAs-based integrated circuits are used because of their unique properties, and no effective substitutes exist for GaAs in these applications.",
+      "gan": "Many semiconductor manufacturers were moving away from GaAs- and silicon-based lateral diffused metal-oxide-semiconductor field-effect transistors to those using gallium nitride.",
+      "chile_mexico": "Chile and Mexico were estimated to be significant producers of commercial-grade arsenic trioxide but have reported no production in recent years.",
+      "no_recovery": "No arsenic was recovered domestically from arsenic-containing residues and dusts generated at nonferrous smelters in the United States.",
+      "gaas_uses": "High-purity arsenic metal was used to produce GaAs, indium-arsenide, and InGaAs semiconductors that were used in aerospace devices, biomedical devices, military applications, mobile devices, optoelectronic devices, photovoltaic applications, satellites, and wireless communications.",
+      "cca_acid": "Arsenic trioxide was predominantly used for the production of arsenic acid, which is a key ingredient in the production of chromated copper arsenate (CCA) preservatives.",
+      "peru_absent": "Chile, Mexico, and Peru were thought to be significant producers of commercial-grade arsenic trioxide but have reported no production in recent years.",
+      "leaders_2022": "Peru, China, and Morocco, in descending order, were the leading global producers of arsenic trioxide, accounting for about 98% of estimated world production.",
+      "metal_leader": "China was the leading world producer of arsenic metal",
+      "metal_nodata": "Production data for arsenic metal were not available.",
+      "reduction": "Reduction of As2O3 to arsenic metal was thought to have accounted for all world output of commercial-grade (99%-pure) arsenic metal.",
+      "estimated": "Production data for most countries were estimated.",
+      "residues": "Arsenic-containing residues and smelter dusts recovered from nonferrous metals plants in several countries may not have been processed to recover commercial-grade As2O3 in 2021 and may have been stockpiled for future treatment or disposal.",
+      "noise": "GaAs devices generate less signal noise than other semiconductor materials; as a result, GaAs semiconductors were useful in weak-signal amplification applications such as wireless communications.",
+      "gaas_shares": "China and Japan each accounted for about 30% of the production of GaAs, followed by Europe (20%), North America (15%), and rest of the world (5%)",
+      "gaas_value": "In 2025, the value of imports of gallium metal was an estimated $15 million, and the value of gallium arsenide (GaAs) wafer imports was an estimated $120 million.",
+      "ec_critical": "Arsenic, used in metallurgy and semi-conductors, became critical due to increased EI from 2.6 to 3.0",
+      "ec_byproduct": "Arsenic is a by-product, mainly of copper, zinc",
+      "ec_belgium": "Belgium appears as the major EU supplier of arsenic (59%)"
+    },
+    "quote_sources": {
+      "us_none": "mcs2026",
+      "high_purity": "mcs2026",
+      "metal_uses": "mcs2026",
+      "import_value": "mcs2026",
+      "us_exports": "mcs2026",
+      "us_use": "mcs2026",
+      "cca": "mcs2026",
+      "leaders": "mcs2026",
+      "us_imports_2025": "mcs2026",
+      "hosts": "mcs2026",
+      "china_ore": "mcs2026",
+      "morocco": "mcs2026",
+      "reserves": "mcs2026",
+      "no_subs": "mcs2026",
+      "gan": "mcs2026",
+      "chile_mexico": "mcs2026",
+      "no_recovery": "mcs2026",
+      "gaas_uses": "mcs2026",
+      "cca_acid": "mcs2026",
+      "peru_absent": "mcs2020",
+      "leaders_2022": "mcs2022",
+      "metal_leader": "mcs2024",
+      "metal_nodata": "myb2021",
+      "reduction": "myb2021",
+      "estimated": "myb2021",
+      "residues": "myb2021",
+      "noise": "myb2021",
+      "gaas_shares": "myb2021",
+      "gaas_value": "mcs2026_gallium",
+      "ec_critical": "ec2023",
+      "ec_byproduct": "ec2023",
+      "ec_belgium": "ec2023"
+    },
+    "controls": {
+      "no23_gaas_zh": "5.砷化镓（包括但不限于多晶、单晶、晶片、外延片、粉末、碎料等形态）（参考海关商品编号：2853909026、3818009004、3825690004）。",
+      "no23_gaas_en": "5. Gallium arsenide (including but not limited to polycrystalline, single-crystal, wafer, epitaxial wafer, powder and scrap forms) (reference customs codes: 2853909026, 3818009004, 3825690004).",
+      "no23_ingaas_zh": "6.铟镓砷（参考海关商品编号：2853909028、3818009005、3825690005）。",
+      "no23_ingaas_en": "6. Indium gallium arsenide (reference customs codes: 2853909028, 3818009005, 3825690005).",
+      "no23_licence_zh": "满足以下特性的物项，未经许可，不得出口",
+      "no23_licence_en": "Items with the following characteristics shall not be exported without a licence",
+      "no46_clause2_zh": "二、原则上不予许可镓、锗、锑、超硬材料相关两用物项对美国出口",
+      "no46_clause2_en": "2. In principle, exports to the United States of dual-use items related to gallium, germanium, antimony and superhard materials will not be licensed",
+      "no72_zh": "经批准，自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+      "no72_en": "As approved, clause 2 of Ministry of Commerce Announcement 2024 No. 46 (Announcement on strengthening export controls on related dual-use items to the United States) is suspended from today until 27 November 2026.",
+      "no59_zh": "经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。",
+      "no59_en": "As approved, clause 2 of Ministry of Commerce Announcement 2024 No. 46 (Announcement on strengthening export controls on related dual-use items to the United States) is suspended from 28 November 2026 to 27 January 2027.",
+      "arsenic_named": {
+        "mofcom_2023_23": "gallium arsenide and indium gallium arsenide only",
+        "mofcom_2024_46": "no",
+        "mofcom_2025_10": "no",
+        "mofcom_2025_72": "no",
+        "mofcom_2026_59": "no"
+      },
+      "translation": "translations made for this note"
+    },
+    "classification": {
+      "hs2804_80": "2804.80 Arsenic (heading 28.04: hydrogen, rare gases and other non-metals)",
+      "hs2811_29": "2811.29 Other (other inorganic oxygen compounds of non-metals, after 2811.21 carbon dioxide and 2811.22 silicon dioxide)",
+      "hs3818": "38.18 Chemical elements doped for use in electronics, in the form of discs, wafers or similar forms; chemical compounds doped for use in electronics.",
+      "ch28_note8": "Chemical elements (for example, silicon and selenium) doped for use in electronics are to be classified in this Chapter, provided that they are in forms unworked as drawn, or in the form of cylinders or rods. When cut in the form of discs, wafers or similar forms, they fall in heading 38.18.",
+      "us_lines": {
+        "2804.80.0000": "Arsenic metal",
+        "2811.19.1000": "Arsenic acid",
+        "2811.29.1000": "Arsenic trioxide",
+        "2812.19.0010": "Arsenic trichloride",
+        "2813.90.1000": "Arsenic sulfide",
+        "3818.00.0010": "Gallium arsenide wafers, doped",
+        "2853.90.9010": "Gallium arsenide wafers, undoped"
+      },
+      "eu_lines": {
+        "2804 80 00": "Arsenic",
+        "2811 29 10": "Sulphur trioxide \"sulphuric anhydride\"; diarsenic trioxide"
+      }
+    },
+    "trade_boundaries": {
+      "280480": "The element only: commercial-grade and high-purity arsenic share this code and are told apart only by price. Arsenic trioxide (HS 281129, a basket) and gallium arsenide (HS 3818 or 2853) are recorded elsewhere. World exports count re-exports, and the United States, which has produced no arsenic metal since 1985, appears with {us_t} tonnes in {last}."
+    }
+  },
+  "results": {
+    "trade_year": 2024,
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "mcs2026_2024": {
+      "rows": {
+        "United States": 0,
+        "Belgium": 1000,
+        "China": 24000,
+        "Japan": 40,
+        "Morocco": 6000,
+        "Peru": 31000,
+        "Russia": 500
+      },
+      "world": 62500,
+      "china": 24000,
+      "peru": 31000,
+      "china_share": 0.384,
+      "peru_share": 0.496
+    },
+    "mcs2026_2025": {
+      "rows": {
+        "United States": 0,
+        "Belgium": 1000,
+        "China": 24000,
+        "Japan": 0,
+        "Morocco": 5000,
+        "Peru": 30000,
+        "Russia": 500
+      },
+      "world": 61000,
+      "china": 24000,
+      "peru": 30000,
+      "china_share": 0.39344262295081966,
+      "peru_share": 0.4918032786885246
+    },
+    "mcs2025_2024": {
+      "rows": {
+        "United States": 0,
+        "Belgium": 1000,
+        "China": 24000,
+        "Japan": 40,
+        "Morocco": 6000,
+        "Peru": 27000,
+        "Russia": 200
+      },
+      "world": 58000,
+      "china": 24000,
+      "peru": 27000,
+      "china_share": 0.41379310344827586,
+      "peru_share": 0.46551724137931033
+    },
+    "capacity_2025": {
+      "United States": 0,
+      "Belgium": 1500,
+      "China": 30000,
+      "Japan": 60,
+      "Morocco": 8000,
+      "Peru": 37000,
+      "Russia": 4000
+    },
+    "world_capacity_2025": 81000,
+    "use_of_capacity_2025": 0.7530864197530864,
+    "series": [
+      {
+        "year": "2019",
+        "first_source": "mcs2020",
+        "first": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "Bolivia": 40,
+            "China": 24000,
+            "Iran": 110,
+            "Japan": 40,
+            "Morocco": 6000,
+            "Namibia": 700,
+            "Russia": 1500
+          },
+          "world": 33000,
+          "china": 24000,
+          "peru": null,
+          "china_share": 0.7272727272727273,
+          "peru_share": null
+        },
+        "latest_source": "myb2023",
+        "latest": {
+          "rows": {
+            "Belgium": 1000,
+            "Bolivia": 126,
+            "China": 24000,
+            "Japan": 45,
+            "Morocco": 5055,
+            "Peru": 35000,
+            "Russia": 2226
+          },
+          "world": 67500,
+          "china": 24000,
+          "peru": 35000,
+          "china_share": 0.35555555555555557,
+          "peru_share": 0.5185185185185185
+        }
+      },
+      {
+        "year": "2020",
+        "first_source": "mcs2021",
+        "first": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "Bolivia": 100,
+            "China": 24000,
+            "Iran": 0,
+            "Japan": 40,
+            "Morocco": 5500,
+            "Russia": 1500
+          },
+          "world": 32000,
+          "china": 24000,
+          "peru": null,
+          "china_share": 0.75,
+          "peru_share": null
+        },
+        "latest_source": "myb2024",
+        "latest": {
+          "rows": {
+            "Belgium": 1000,
+            "Bolivia": 50,
+            "China": 24000,
+            "Japan": 40,
+            "Morocco": 7694,
+            "Peru": 19014,
+            "Russia": 500
+          },
+          "world": 52300,
+          "china": 24000,
+          "peru": 19014,
+          "china_share": 0.4588910133843212,
+          "peru_share": 0.36355640535372846
+        }
+      },
+      {
+        "year": "2021",
+        "first_source": "mcs2022",
+        "first": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "Bolivia": 160,
+            "China": 24000,
+            "Japan": 40,
+            "Morocco": 7000,
+            "Peru": 27000,
+            "Russia": 100
+          },
+          "world": 59000,
+          "china": 24000,
+          "peru": 27000,
+          "china_share": 0.4067796610169492,
+          "peru_share": 0.4576271186440678
+        },
+        "latest_source": "myb2024",
+        "latest": {
+          "rows": {
+            "Belgium": 1000,
+            "Bolivia": 100,
+            "China": 25000,
+            "Japan": 40,
+            "Morocco": 6883,
+            "Peru": 21872,
+            "Russia": 800
+          },
+          "world": 55700,
+          "china": 25000,
+          "peru": 21872,
+          "china_share": 0.4488330341113106,
+          "peru_share": 0.3926750448833034
+        }
+      },
+      {
+        "year": "2022",
+        "first_source": "mcs2023",
+        "first": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "Bolivia": 140,
+            "China": 24000,
+            "Japan": 45,
+            "Morocco": 6900,
+            "Peru": 28000,
+            "Russia": 1000
+          },
+          "world": 61000,
+          "china": 24000,
+          "peru": 28000,
+          "china_share": 0.39344262295081966,
+          "peru_share": 0.45901639344262296
+        },
+        "latest_source": "myb2024",
+        "latest": {
+          "rows": {
+            "Belgium": 1000,
+            "Bolivia": 35,
+            "China": 25000,
+            "Japan": 40,
+            "Morocco": 5450,
+            "Peru": 25379,
+            "Russia": 500
+          },
+          "world": 57400,
+          "china": 25000,
+          "peru": 25379,
+          "china_share": 0.4355400696864111,
+          "peru_share": 0.4421428571428571
+        }
+      },
+      {
+        "year": "2023",
+        "first_source": "mcs2024",
+        "first": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "Bolivia": 0,
+            "China": 24000,
+            "Japan": 40,
+            "Morocco": 8000,
+            "Peru": 27000,
+            "Russia": 200
+          },
+          "world": 60000,
+          "china": 24000,
+          "peru": 27000,
+          "china_share": 0.4,
+          "peru_share": 0.45
+        },
+        "latest_source": "myb2024",
+        "latest": {
+          "rows": {
+            "Belgium": 1000,
+            "Bolivia": 0,
+            "China": 24000,
+            "Japan": 40,
+            "Morocco": 6000,
+            "Peru": 31162,
+            "Russia": 500
+          },
+          "world": 62700,
+          "china": 24000,
+          "peru": 31162,
+          "china_share": 0.3827751196172249,
+          "peru_share": 0.4970015948963317
+        }
+      },
+      {
+        "year": "2024",
+        "first_source": "mcs2025",
+        "first": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "China": 24000,
+            "Japan": 40,
+            "Morocco": 6000,
+            "Peru": 27000,
+            "Russia": 200
+          },
+          "world": 58000,
+          "china": 24000,
+          "peru": 27000,
+          "china_share": 0.41379310344827586,
+          "peru_share": 0.46551724137931033
+        },
+        "latest_source": "mcs2026",
+        "latest": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "China": 24000,
+            "Japan": 40,
+            "Morocco": 6000,
+            "Peru": 31000,
+            "Russia": 500
+          },
+          "world": 62500,
+          "china": 24000,
+          "peru": 31000,
+          "china_share": 0.384,
+          "peru_share": 0.496
+        }
+      },
+      {
+        "year": "2025",
+        "first_source": "mcs2026",
+        "first": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "China": 24000,
+            "Japan": 0,
+            "Morocco": 5000,
+            "Peru": 30000,
+            "Russia": 500
+          },
+          "world": 61000,
+          "china": 24000,
+          "peru": 30000,
+          "china_share": 0.39344262295081966,
+          "peru_share": 0.4918032786885246
+        },
+        "latest_source": "mcs2026",
+        "latest": {
+          "rows": {
+            "United States": 0,
+            "Belgium": 1000,
+            "China": 24000,
+            "Japan": 0,
+            "Morocco": 5000,
+            "Peru": 30000,
+            "Russia": 500
+          },
+          "world": 61000,
+          "china": 24000,
+          "peru": 30000,
+          "china_share": 0.39344262295081966,
+          "peru_share": 0.4918032786885246
+        }
+      }
+    ],
+    "china_values_all_tables": [
+      24000,
+      25000
+    ],
+    "bgs": {
+      "2019": {
+        "total": 57371,
+        "peru": 24915,
+        "china": 24000,
+        "peru_share": 0.43427864251973997,
+        "china_share": 0.41832981820083315
+      },
+      "2020": {
+        "total": 52378,
+        "peru": 19014,
+        "china": 24000,
+        "peru_share": 0.3630150063003551,
+        "china_share": 0.4582076444308679
+      },
+      "2021": {
+        "total": 55695,
+        "peru": 21872,
+        "china": 25000,
+        "peru_share": 0.3927102971541431,
+        "china_share": 0.4488733279468534
+      },
+      "2022": {
+        "total": 57404,
+        "peru": 25379,
+        "china": 25000,
+        "peru_share": 0.44211204794091,
+        "china_share": 0.4355097205769633
+      },
+      "2023": {
+        "total": 64402,
+        "peru": 31162,
+        "china": 24000,
+        "peru_share": 0.48386696065339585,
+        "china_share": 0.37265923418527375
+      },
+      "2024": {
+        "total": 63568,
+        "peru": 32028,
+        "china": 24000,
+        "peru_share": 0.503838409262522,
+        "china_share": 0.3775484520513466
+      }
+    },
+    "wmd_2024": {
+      "peru": 32028,
+      "china": 24000,
+      "world": 62768,
+      "peru_share": 0.5102600050981392,
+      "china_share": 0.3823604384399694
+    },
+    "atlas_store": {
+      "mined_top": {
+        "c": "PE",
+        "v": 51
+      },
+      "refined_top": {
+        "c": "PE",
+        "v": 50
+      },
+      "eu_china_value": 85.91,
+      "eu_china_qty": 99.8,
+      "year": 2024
+    },
+    "trade_by_year": {
+      "2019": {
+        "world_t": 3594.9,
+        "world_usd": 17247348,
+        "china_t": 1894.8,
+        "china_share": 0.5271,
+        "china_value_share": 0.2497
+      },
+      "2020": {
+        "world_t": 2856.7,
+        "world_usd": 19038179,
+        "china_t": 1816.4,
+        "china_share": 0.6358,
+        "china_value_share": 0.2708
+      },
+      "2021": {
+        "world_t": 4524.0,
+        "world_usd": 28241540,
+        "china_t": 2852.6,
+        "china_share": 0.6305,
+        "china_value_share": 0.2732
+      },
+      "2022": {
+        "world_t": 4207.8,
+        "world_usd": 23179095,
+        "china_t": 3366.6,
+        "china_share": 0.8001,
+        "china_value_share": 0.2945
+      },
+      "2023": {
+        "world_t": 3200.1,
+        "world_usd": 19728795,
+        "china_t": 2569.7,
+        "china_share": 0.803,
+        "china_value_share": 0.3933
+      },
+      "2024": {
+        "world_t": 3469.0,
+        "world_usd": 11181669,
+        "china_t": 2812.4,
+        "china_share": 0.8107,
+        "china_value_share": 0.333
+      }
+    },
+    "markets": {
+      "United States": {
+        "tonnes": 539.2,
+        "usd": 1592336,
+        "from_world_leader": 0.9461,
+        "from_china": 0.9461,
+        "from_china_value": 0.3853,
+        "largest_supplier": "China",
+        "largest_supplier_share": 0.9461,
+        "suppliers": {
+          "China": 0.9461,
+          "Japan": 0.0264,
+          "Chile": 0.0245,
+          "Germany": 0.0026,
+          "South Korea": 0.0003
+        },
+        "suppliers_by_value": {
+          "China": 0.3853,
+          "Germany": 0.18,
+          "Japan": 0.1798,
+          "Chile": 0.1786
+        }
+      },
+      "European Union": {
+        "tonnes": 417.5,
+        "usd": 1878977,
+        "from_world_leader": 0.6658,
+        "from_china": 0.6658,
+        "from_china_value": 0.3257,
+        "largest_supplier": "China",
+        "largest_supplier_share": 0.6658,
+        "suppliers": {
+          "China": 0.6658,
+          "Malaysia": 0.3138,
+          "Japan": 0.0143,
+          "United States": 0.0055,
+          "India": 0.0006
+        },
+        "suppliers_by_value": {
+          "Japan": 0.405,
+          "China": 0.3257,
+          "Malaysia": 0.2524,
+          "United States": 0.0155
+        }
+      },
+      "Japan": {
+        "tonnes": 21.0,
+        "usd": 236417,
+        "from_world_leader": 0.9543,
+        "from_china": 0.9543,
+        "from_china_value": 0.1838,
+        "largest_supplier": "China",
+        "largest_supplier_share": 0.9543,
+        "suppliers": {
+          "China": 0.9543,
+          "Germany": 0.0457
+        },
+        "suppliers_by_value": {
+          "Germany": 0.8162,
+          "China": 0.1838
+        }
+      },
+      "South Korea": {
+        "tonnes": 110.7,
+        "usd": 506202,
+        "from_world_leader": 0.9985,
+        "from_china": 0.9985,
+        "from_china_value": 0.9023,
+        "largest_supplier": "China",
+        "largest_supplier_share": 0.9985,
+        "suppliers": {
+          "China": 0.9985,
+          "Germany": 0.0011,
+          "United States": 0.0002,
+          "Japan": 0.0002,
+          "Belgium": 0.0
+        },
+        "suppliers_by_value": {
+          "China": 0.9023,
+          "Germany": 0.0754,
+          "United States": 0.0195,
+          "Japan": 0.0025
+        }
+      },
+      "India": {
+        "tonnes": 874.1,
+        "usd": 725386,
+        "from_world_leader": 0.9975,
+        "from_china": 0.9975,
+        "from_china_value": 0.9593,
+        "largest_supplier": "China",
+        "largest_supplier_share": 0.9975,
+        "suppliers": {
+          "China": 0.9975,
+          "United States": 0.0025,
+          "Belgium": 0.0
+        },
+        "suppliers_by_value": {
+          "China": 0.9593,
+          "United States": 0.0407,
+          "Belgium": 0.0
+        }
+      },
+      "China": {
+        "tonnes": 1.5,
+        "usd": 852648,
+        "from_world_leader": null,
+        "from_china": null,
+        "from_china_value": null,
+        "largest_supplier": "Germany",
+        "largest_supplier_share": 0.5221,
+        "suppliers": {
+          "Germany": 0.5221,
+          "Japan": 0.2931,
+          "United States": 0.1848
+        },
+        "suppliers_by_value": {
+          "Japan": 0.8433,
+          "Germany": 0.1535,
+          "United States": 0.0032
+        }
+      }
+    },
+    "importers": {
+      "India": 0.252,
+      "United States": 0.1554,
+      "Indonesia": 0.0862,
+      "Turkey": 0.0605,
+      "Netherlands": 0.0488,
+      "Spain": 0.0467,
+      "South Korea": 0.0319,
+      "United Arab Emirates": 0.0291,
+      "Australia": 0.0286,
+      "Sweden": 0.0284
+    },
+    "china_exports": {
+      "tonnes": 2812.4,
+      "top": [
+        {
+          "name": "India",
+          "share": 0.31,
+          "tonnes": 872.0
+        },
+        {
+          "name": "United States",
+          "share": 0.1814,
+          "tonnes": 510.1
+        },
+        {
+          "name": "Indonesia",
+          "share": 0.1063,
+          "tonnes": 299.1
+        },
+        {
+          "name": "Turkey",
+          "share": 0.0674,
+          "tonnes": 189.6
+        },
+        {
+          "name": "Spain",
+          "share": 0.0576,
+          "tonnes": 161.9
+        },
+        {
+          "name": "South Korea",
+          "share": 0.0393,
+          "tonnes": 110.5
+        },
+        {
+          "name": "United Arab Emirates",
+          "share": 0.0359,
+          "tonnes": 101.0
+        },
+        {
+          "name": "Australia",
+          "share": 0.0353,
+          "tonnes": 99.4
+        }
+      ],
+      "usd": 3724022
+    },
+    "eu27_exports_outside_eu_t": 22.4,
+    "flows_without_weight": 0.1295,
+    "value_without_weight": 0.0026,
+    "exporters": {
+      "China": {
+        "share": 0.8107,
+        "tonnes": 2812.4,
+        "value_share": 0.333,
+        "usd_per_kg": 1.32
+      },
+      "Malaysia": {
+        "share": 0.0513,
+        "tonnes": 177.8,
+        "value_share": 0.0491,
+        "usd_per_kg": 3.09
+      },
+      "Belgium": {
+        "share": 0.0336,
+        "tonnes": 116.7,
+        "value_share": 0.0556,
+        "usd_per_kg": 5.32
+      },
+      "United States": {
+        "share": 0.0322,
+        "tonnes": 111.8,
+        "value_share": 0.0396,
+        "usd_per_kg": 3.96
+      },
+      "Netherlands": {
+        "share": 0.0235,
+        "tonnes": 81.5,
+        "value_share": 0.0543,
+        "usd_per_kg": 7.45
+      },
+      "India": {
+        "share": 0.0113,
+        "tonnes": 39.2,
+        "value_share": 0.0057,
+        "usd_per_kg": 1.64
+      },
+      "Spain": {
+        "share": 0.0077,
+        "tonnes": 26.5,
+        "value_share": 0.0079,
+        "usd_per_kg": 3.32
+      },
+      "Japan": {
+        "share": 0.0064,
+        "tonnes": 22.2,
+        "value_share": 0.184,
+        "usd_per_kg": 92.7
+      },
+      "Poland": {
+        "share": 0.005,
+        "tonnes": 17.4,
+        "value_share": 0.0042,
+        "usd_per_kg": 2.68
+      },
+      "Chile": {
+        "share": 0.0038,
+        "tonnes": 13.2,
+        "value_share": 0.0254,
+        "usd_per_kg": 21.55
+      }
+    },
+    "exporters_by_value": {
+      "China": {
+        "value_share": 0.333,
+        "tonnes": 2812.4,
+        "usd_per_kg": 1.32
+      },
+      "Japan": {
+        "value_share": 0.184,
+        "tonnes": 22.2,
+        "usd_per_kg": 92.75
+      },
+      "Germany": {
+        "value_share": 0.1297,
+        "tonnes": 9.5,
+        "usd_per_kg": 152.46
+      },
+      "France": {
+        "value_share": 0.095,
+        "tonnes": 7.8,
+        "usd_per_kg": 136.17
+      },
+      "Belgium": {
+        "value_share": 0.0556,
+        "tonnes": 116.7,
+        "usd_per_kg": 5.33
+      },
+      "Netherlands": {
+        "value_share": 0.0543,
+        "tonnes": 81.5,
+        "usd_per_kg": 7.45
+      },
+      "Malaysia": {
+        "value_share": 0.0491,
+        "tonnes": 177.8,
+        "usd_per_kg": 3.09
+      },
+      "United States": {
+        "value_share": 0.0396,
+        "tonnes": 111.8,
+        "usd_per_kg": 3.96
+      }
+    },
+    "basket": {
+      "2019": {
+        "world_t": 273213.9,
+        "world_usd": 490984406,
+        "top": [
+          {
+            "name": "Germany",
+            "share": 0.1621,
+            "tonnes": 44296.1
+          },
+          {
+            "name": "China",
+            "share": 0.1092,
+            "tonnes": 29844.4
+          },
+          {
+            "name": "Sweden",
+            "share": 0.0969,
+            "tonnes": 26486.1
+          },
+          {
+            "name": "Czechia",
+            "share": 0.0788,
+            "tonnes": 21524.5
+          },
+          {
+            "name": "Finland",
+            "share": 0.0732,
+            "tonnes": 20008.5
+          },
+          {
+            "name": "Canada",
+            "share": 0.0608,
+            "tonnes": 16616.0
+          }
+        ],
+        "producers_exports_t": {
+          "Peru": 0.3,
+          "China": 29844.4,
+          "Morocco": 4634.9,
+          "Belgium": 10303.1,
+          "Russia": 683.6,
+          "Japan": 836.3
+        },
+        "us_imports_t": 62760.2,
+        "us_imports_from_china_t": 6343.1
+      },
+      "2020": {
+        "world_t": 238660.1,
+        "world_usd": 497008193,
+        "top": [
+          {
+            "name": "Germany",
+            "share": 0.1672,
+            "tonnes": 39904.3
+          },
+          {
+            "name": "China",
+            "share": 0.1417,
+            "tonnes": 33818.8
+          },
+          {
+            "name": "Sweden",
+            "share": 0.1002,
+            "tonnes": 23922.5
+          },
+          {
+            "name": "Finland",
+            "share": 0.0799,
+            "tonnes": 19065.5
+          },
+          {
+            "name": "France",
+            "share": 0.0701,
+            "tonnes": 16732.0
+          },
+          {
+            "name": "Belgium",
+            "share": 0.0497,
+            "tonnes": 11869.7
+          }
+        ],
+        "producers_exports_t": {
+          "Peru": 0.0,
+          "China": 33818.8,
+          "Morocco": 6717.7,
+          "Belgium": 11869.7,
+          "Russia": 3160.0,
+          "Japan": 894.6
+        },
+        "us_imports_t": 34043.2,
+        "us_imports_from_china_t": 7169.6
+      },
+      "2021": {
+        "world_t": 292386.6,
+        "world_usd": 665463730,
+        "top": [
+          {
+            "name": "Germany",
+            "share": 0.149,
+            "tonnes": 43564.1
+          },
+          {
+            "name": "China",
+            "share": 0.1379,
+            "tonnes": 40314.5
+          },
+          {
+            "name": "Sweden",
+            "share": 0.1149,
+            "tonnes": 33598.8
+          },
+          {
+            "name": "France",
+            "share": 0.1007,
+            "tonnes": 29439.9
+          },
+          {
+            "name": "Finland",
+            "share": 0.0627,
+            "tonnes": 18341.9
+          },
+          {
+            "name": "Belgium",
+            "share": 0.0534,
+            "tonnes": 15623.1
+          }
+        ],
+        "producers_exports_t": {
+          "Peru": 0.0,
+          "China": 40314.5,
+          "Morocco": 7507.3,
+          "Belgium": 15623.1,
+          "Russia": 3339.3,
+          "Japan": 1133.3
+        },
+        "us_imports_t": 35289.7,
+        "us_imports_from_china_t": 6324.6
+      },
+      "2022": {
+        "world_t": 275421.1,
+        "world_usd": 739890171,
+        "top": [
+          {
+            "name": "China",
+            "share": 0.2198,
+            "tonnes": 60529.8
+          },
+          {
+            "name": "Germany",
+            "share": 0.1621,
+            "tonnes": 44634.3
+          },
+          {
+            "name": "Sweden",
+            "share": 0.0852,
+            "tonnes": 23455.6
+          },
+          {
+            "name": "Belgium",
+            "share": 0.0541,
+            "tonnes": 14903.5
+          },
+          {
+            "name": "Poland",
+            "share": 0.0529,
+            "tonnes": 14570.7
+          },
+          {
+            "name": "Canada",
+            "share": 0.045,
+            "tonnes": 12381.7
+          }
+        ],
+        "producers_exports_t": {
+          "Peru": 0.2,
+          "China": 60529.8,
+          "Morocco": 5755.2,
+          "Belgium": 14903.5,
+          "Russia": 2857.6,
+          "Japan": 1323.1
+        },
+        "us_imports_t": 37906.8,
+        "us_imports_from_china_t": 9912.2
+      },
+      "2023": {
+        "world_t": 257915.5,
+        "world_usd": 746501316,
+        "top": [
+          {
+            "name": "China",
+            "share": 0.271,
+            "tonnes": 69903.9
+          },
+          {
+            "name": "Germany",
+            "share": 0.1621,
+            "tonnes": 41813.5
+          },
+          {
+            "name": "Poland",
+            "share": 0.0829,
+            "tonnes": 21382.9
+          },
+          {
+            "name": "Sweden",
+            "share": 0.0472,
+            "tonnes": 12170.9
+          },
+          {
+            "name": "Belgium",
+            "share": 0.0468,
+            "tonnes": 12062.1
+          },
+          {
+            "name": "France",
+            "share": 0.0364,
+            "tonnes": 9379.2
+          }
+        ],
+        "producers_exports_t": {
+          "Peru": 3.3,
+          "China": 69903.9,
+          "Morocco": 2592.4,
+          "Belgium": 12062.1,
+          "Russia": 258.3,
+          "Japan": 807.2
+        },
+        "us_imports_t": 23954.0,
+        "us_imports_from_china_t": 6108.4
+      },
+      "2024": {
+        "world_t": 305162.4,
+        "world_usd": 686604153,
+        "top": [
+          {
+            "name": "China",
+            "share": 0.318,
+            "tonnes": 97053.6
+          },
+          {
+            "name": "Germany",
+            "share": 0.1382,
+            "tonnes": 42161.3
+          },
+          {
+            "name": "Sweden",
+            "share": 0.0813,
+            "tonnes": 24818.3
+          },
+          {
+            "name": "Poland",
+            "share": 0.0656,
+            "tonnes": 20005.8
+          },
+          {
+            "name": "Belgium",
+            "share": 0.0353,
+            "tonnes": 10764.8
+          },
+          {
+            "name": "United States",
+            "share": 0.0315,
+            "tonnes": 9607.8
+          }
+        ],
+        "producers_exports_t": {
+          "Peru": 0.0,
+          "China": 97053.6,
+          "Morocco": 3300.6,
+          "Belgium": 10764.8,
+          "Russia": 400.3,
+          "Japan": 935.0
+        },
+        "us_imports_t": 33399.2,
+        "us_imports_from_china_t": 18431.4
+      }
+    },
+    "us_census": {
+      "metal_china_share": {
+        "2019": 0.8665064016405404,
+        "2020": 0.8931985413942645,
+        "2021": 0.9410334673944268,
+        "2022": 0.9430733577286052,
+        "2023": 0.9842726423658962,
+        "2024": 0.9348226230437124,
+        "2025": 0.9605218297685079,
+        "2026": 0.9790529703663039
+      },
+      "trioxide_shares": {
+        "2019": {
+          "China": 0.6128559996512487,
+          "South Korea": 0.0,
+          "Belgium": 0.03680290532649763,
+          "Morocco": 0.3483132111257812
+        },
+        "2020": {
+          "China": 0.5810795994335367,
+          "South Korea": 0.0,
+          "Belgium": 0.05432167900321317,
+          "Morocco": 0.34550185542484846
+        },
+        "2021": {
+          "China": 0.3882772530956679,
+          "South Korea": 0.0,
+          "Belgium": 0.05474660387752598,
+          "Morocco": 0.5244920175052266
+        },
+        "2022": {
+          "China": 0.7028097427260637,
+          "South Korea": 0.0,
+          "Belgium": 0.02878679164942229,
+          "Morocco": 0.2626104923458661
+        },
+        "2023": {
+          "China": 0.5204472041384048,
+          "South Korea": 0.06811987582688128,
+          "Belgium": 0.10639697380461087,
+          "Morocco": 0.26218986216678947
+        },
+        "2024": {
+          "China": 0.7163012939547948,
+          "South Korea": 0.17933347312685685,
+          "Belgium": 0.10029410683828123,
+          "Morocco": 0.002882340691228533
+        },
+        "2025": {
+          "China": 0.8129667470000348,
+          "South Korea": 0.0,
+          "Belgium": 0.17348908971311078,
+          "Morocco": 0.0
+        },
+        "2026": {
+          "China": 0.907436647103772,
+          "South Korea": 0.0,
+          "Belgium": 0.07965003867276682,
+          "Morocco": 0.004975989296647023
+        }
+      },
+      "metal_unit_values_last": {
+        "China": 1.0241517871479495,
+        "Japan": 14.13642510141734,
+        "Germany": 195.75488826815644
+      },
+      "arsenic_lines_usd_last": 11988816,
+      "wafers_usd": {
+        "2024": 131280956,
+        "2025": 117557596
+      }
+    },
+    "eu_metal": {
+      "2019": {
+        "t": 644.759,
+        "eur": 1782835,
+        "china_kg_share": 0.9942691765450347,
+        "china_eur_share": 0.5782256911043366
+      },
+      "2020": {
+        "t": 179.748,
+        "eur": 4016761,
+        "china_kg_share": 0.9044940694750429,
+        "china_eur_share": 0.6322101314964969
+      },
+      "2021": {
+        "t": 195.376,
+        "eur": 4412076,
+        "china_kg_share": 0.8817766767668496,
+        "china_eur_share": 0.4449014477538465
+      },
+      "2022": {
+        "t": 414.816,
+        "eur": 4459312,
+        "china_kg_share": 0.9620458227262207,
+        "china_eur_share": 0.6437800270535007
+      },
+      "2023": {
+        "t": 390.622,
+        "eur": 6338784,
+        "china_kg_share": 0.9419489941682753,
+        "china_eur_share": 0.6976577842059297
+      },
+      "2024": {
+        "t": 320.497,
+        "eur": 1709496,
+        "china_kg_share": 0.9979906208170435,
+        "china_eur_share": 0.8591374299793624
+      },
+      "2025": {
+        "t": 317.554,
+        "eur": 1391001,
+        "china_kg_share": 0.9966399415532476,
+        "china_eur_share": 0.7593114598767362
+      }
+    },
+    "eu_metal_unit_values_last": {
+      "Japan": 417.61309523809524,
+      "China": 4.591771845191385
+    },
+    "eu_trioxide_line": {
+      "2019": {
+        "t": 2215.345,
+        "morocco_t": 562.0,
+        "morocco_share": 0.253685091938276,
+        "us_t": 0.12
+      },
+      "2020": {
+        "t": 1803.282,
+        "morocco_t": 574.0,
+        "morocco_share": 0.31830850637892466,
+        "us_t": 0.21
+      },
+      "2021": {
+        "t": 815.34,
+        "morocco_t": 812.0,
+        "morocco_share": 0.9959035494394977,
+        "us_t": 0.446
+      },
+      "2022": {
+        "t": 1059.58,
+        "morocco_t": 674.0,
+        "morocco_share": 0.6361010966609412,
+        "us_t": 323.731
+      },
+      "2023": {
+        "t": 407.493,
+        "morocco_t": 260.0,
+        "morocco_share": 0.6380477701457449,
+        "us_t": 105.922
+      },
+      "2024": {
+        "t": 525.887,
+        "morocco_t": 310.017,
+        "morocco_share": 0.5895125758955821,
+        "us_t": 214.819
+      },
+      "2025": {
+        "t": 472.72,
+        "morocco_t": 450.081,
+        "morocco_share": 0.9521090709087832,
+        "us_t": 0.944
+      }
     }
   }
 }

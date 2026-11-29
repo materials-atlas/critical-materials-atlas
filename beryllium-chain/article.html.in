@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/beryllium-chain/beryllium-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Beryllium · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Beryllium passes through four stages that are measured, and located, differently. The ore is bertrandite, worked in Utah, or beryl, recovered elsewhere. The ore is converted to beryllium hydroxide, and the hydroxide to beryllium metal, beryllium oxide and beryllium-copper master alloy. The master alloy goes into copper alloys that hold a small fraction of beryllium. USGS describes the US chain: “$q_us_prod” This note reports where each stage is, how trade differs from ore output, which suppliers six large importing markets rely on, and which figures describe the United States alone. The equipment that uses beryllium is covered in the <a href="../defence-chain/defence-chain">defence chain note</a> and the <a href="../aerospace-chain/aerospace-chain">aerospace chain note</a>, and copper in the <a href="../copper-chain/copper-chain">copper chain note</a>; they are not repeated here. $s_mcs2026</p>
+  <p><strong>Finding.</strong> On the sources read, the United States leads ore output and processing, and Kazakhstan leads trade in unwrought beryllium. On USGS figures the United States produced $o_us of the beryllium content of world ore output in 2024, $o_us_t of $o_world tonnes, all from one company in Utah. World Mining Data, the source of the ore shares used elsewhere in this atlas, gives $w_us of the gross weight of concentrate, and BGS gives $b_us. This note leads with the USGS figure because it is stated in beryllium content and its 2024 estimate was revised from company and government reports; the three sources differ mainly in their figures for Brazil, Nigeria and Mozambique. For processing in 2016 to 2020, the European Commission puts the United States at $ec_p_us and Kazakhstan at $ec_p_kz. In $trade_year Kazakhstan shipped $uv_kz of unwrought beryllium by value and China bought $uv_cn_imp of it. The United States shipped $av_us of other beryllium articles. $s_mcs2026 $s_wmd $s_bgs $s_ec_crm_2023 $s_baci</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_stages</div>
+    <figcaption class="note">The leading country and its share at each stage. The bases differ and are stated on each bar: ore output in beryllium content or in gross weight of concentrate, processing as a five-year average, and trade by value. Trade shares are of world exports, except the fifth bar, which is China's share of world imports. Teal bars are from USGS and BACI; amber bars are from World Mining Data and from the European Commission's 2023 study.</figcaption>
+  </figure>
+
+  <h2>Ore output: the United States leads on every source read, with 53% to 59% in 2024</h2>
+  <p>USGS reports world output in tonnes of beryllium content and notes: “$q_4pct” In its 2026 edition the United States produced $o_us_t of $o_world tonnes in 2024, or $o_us. Brazil had $o_br, China $o_cn and Nigeria $o_ng; the figures for those three are USGS estimates. For 2025 USGS estimates $o_world25 tonnes, with the United States at $o_us25. It adds: “$q_kz_pt” $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Beryllium ore output by country, 2024, three sources">
+    <table>
+      <caption>Beryllium ore output by country. USGS (2026 edition): tonnes of beryllium content, 2024 and 2025 (e: USGS estimate). World Mining Data and BGS: tonnes of gross weight of concentrate, 2024, with the US row converted from bertrandite. Shares are of each source's world figure; the BGS world figure is the sum of its rows.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">USGS 2024</th><th scope="col" class="n">USGS 2025</th><th scope="col" class="n">Share</th><th scope="col" class="n">World Mining Data 2024</th><th scope="col" class="n">Share</th><th scope="col" class="n">BGS 2024</th><th scope="col" class="n">Share</th></tr></thead>
+      <tbody>
+$ore_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The three sources count the same output differently. World Mining Data and BGS record gross weight, and for the United States the yearbook's table notes: “$q_bert_eq” Dividing the USGS content figure by the World Mining Data weight gives $i_us for the United States and $i_cn for China, close to the 4% USGS assumes. For Brazil it gives $i_br and for Nigeria $i_ng, although the yearbook writes: “$q_beryl5”. For Mozambique it gives $i_mz. World Mining Data records $w_br_t tonnes for Brazil and $w_ng_t for Nigeria, and BGS $b_ng_t for Nigeria. Both record $w_mz_t tonnes for Mozambique (World Mining Data puts that at $w_mz of its total), where USGS records $o_mz_t tonnes of content. USGS writes: “$q_revisions” Its 2025 edition had put 2024 at $o_first_us_t of $o_first_world tonnes for the United States, or $o_first_us, and Mozambique at $o_first_mz tonnes. The yearbook adds: “$q_uncertain” $s_wmd $s_bgs $s_myb2022 $s_mcs2025 $s_mcs2026</p>
+  <p>The US figure rests on one company. Materion's annual report for 2025, a company statement, puts the beryllium in the domestic ore it processed in 2024 at $c_ore_lb thousand pounds, which is $c_ore_t tonnes, the figure USGS prints, and the beryllium it produced at $c_prod_lb thousand pounds ($c_prod_t tonnes) after a yield of $c_yield. Its mill ran at $c_cap24 of capacity in 2024, $c_cap25 in 2025 and $c_cap23 in 2023. It writes: “$q_mt_largest” and “$q_mt_hydroxide” Its production table shows no ore from outside the United States in 2023, 2024 or 2025, and the USGS yearbook writes: “$q_bert100”. US customs records show no imports of beryllium ores in 2022 to 2025 (see below). The USGS summary for 2025 still says the company converted bertrandite “along with imported beryl”, and the company still mentions purchased beryl; the records read do not show when beryl was last used. $s_materion_10k $s_myb2022 $s_mcs2026</p>
+  <p>The previous version of this page compared 83% for 2000 with 53% for 2024. The first is a BGS share by gross weight and the second a USGS share by content. Read on one basis at a time, the US share fell from $lr_us00 in 2000 to $o_us in 2024 on USGS figures, and from $lr_bus00 to $b_us on BGS figures; of the years shown, the USGS share was highest in 2015, at $lr_us15. China's share went from $lr_cn00 to $lr_cn24 on USGS figures and from $lr_bcn00 to $lr_bcn24 on BGS figures, so whether it rose depends on the source. $s_mcs2002 $s_mcs2012 $s_mcs2017 $s_mcs2022 $s_bgs</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="United States and China shares of beryllium ore output, 2000 to 2024, two sources">
+    <table>
+      <caption>Shares of world beryllium ore output, as printed by USGS (beryllium content; each year from the edition two years later, 2024 from the 2026 edition) and by BGS (gross weight of beryl; world figure is the sum of country rows).</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">USGS, United States</th><th scope="col" class="n">USGS, China</th><th scope="col">USGS edition</th><th scope="col" class="n">BGS, United States</th><th scope="col" class="n">BGS, China</th></tr></thead>
+      <tbody>
+$lr_rows
+      </tbody>
+    </table>
+  </div>
+  <p>USGS writes on reserves: “$q_reserves” The company reports proven and probable reserves of $c_res_lb million pounds of beryllium at the end of 2025, about $c_res_t tonnes, and writes: “$q_mt_75” $s_mcs2026 $s_materion_10k</p>
+
+  <h2>Processing: three countries turn ore into beryllium products</h2>
+  <p>The yearbook writes: “$q_three” A USGS paper of 2017 says the same: “$q_pp_three” It adds, in text prepared in 2013: “$q_pp_single” $s_myb2022 $s_pp1802e</p>
+  <p>The European Commission's 2023 study gives shares for 2016 to 2020 at two stages. For extraction it puts the United States at $ec_e_us and China at $ec_e_cn. For processing it puts the United States at $ec_p_us, Kazakhstan at $ec_p_kz, Japan at $ec_p_jp and China at $ec_p_cn; Japan appears here although USGS names only three countries that process ore, and the study does not say what form Japan's share counts. For EU sourcing of processed beryllium it gives the United States $ec_s_us, Kazakhstan $ec_s_kz, Japan $ec_s_jp and China $ec_s_cn. It writes: “$q_ec_ir” and “$q_ec_trade” $s_ec_crm_2023</p>
+  <p>Neither Kazakhstan nor China processes only its own ore. On Kazakhstan's plant, the yearbook writes: “$q_kz_stock” and “$q_kz94”. The 2017 paper adds: “$q_ulba15” On China the yearbook writes: “$q_cn_plants”; “$q_cn70”; and, citing a Chinese industry survey of 2016: “$q_cn_half”. The 2017 paper gave an earlier estimate: “$q_cn15” The paper also writes: “$q_ultra” In its annual report the US producer names its competitors: “$q_mt_comp” $s_myb2022 $s_pp1802e $s_materion_10k</p>
+
+  <h2>Uses: mostly copper alloys, measured for the world only from a 2014 source</h2>
+  <p>The yearbook, citing a handbook of 2014, writes: “$q_cu75” and “$q_metal20” Oxide ceramics took the remaining $wu_ox. It lists, among the metal's properties, its “$q_props”. USGS adds for the United States: “$q_forms” $s_myb2022 $s_mcs2026</p>
+  <p>USGS gives the US split by end use “$q_sales”, and it moved sharply between editions. For 2025 USGS gives consumer electronics $u25_ce, aerospace and defence $u25_ad, industrial components $u25_ic, automotive electronics $u25_au, energy $u25_en, semiconductors $u25_se and other uses $u25_ot. For 2024 it gave consumer electronics $u24_ce, aerospace and defence $u24_ad, industrial components $u24_ic and other uses $u24_ot. The European Commission's 2023 study assigns industrial components $ecu_ic, aerospace and defence $ecu_ad, automotive $ecu_au, consumer electronics $ecu_ce and telecommunication infrastructure $ecu_te. None of these is a measured world split. $s_mcs2026 $s_mcs2025 $s_ec_crm_2023</p>
+  <p>On substitutes USGS writes: “$q_subs_metal” and “$q_subs_cu” On health it writes: “$q_toxic” The US occupational safety agency writes: “$q_osha” and “$q_osha_w”. The producer's report, a company statement, writes: “$q_mt_cbd” No source read measures whether the hazard limits the number of producers, and this note makes no such claim. $s_mcs2026 $s_osha $s_materion_10k</p>
+
+  <h2>Unwrought beryllium: Kazakhstan ships most of it and China buys most of it</h2>
+  <p>In $trade_year customs records under code 8112.12 show USD $uv_world million of exports of unwrought beryllium and powders, against USD $uv_world_base million in $base_year. By value Kazakhstan shipped $uv_kz, France $uv_fr and the United States $uv_us. In $base_year Kazakhstan had $uv_kz_base and the United States $uv_us_base. China took $uv_cn_imp of world imports by value, against $uv_cn_imp_base in $base_year; the United States took $uv_us_imp and Germany $uv_de_imp. The largest single flow was Kazakhstan to China, $kzcn_t tonnes worth USD $kzcn_m million, about USD $kzcn_uv million a tonne. $s_baci</p>
+  <p>The tonnage under this code is not a guide to beryllium. Of the $uw_world tonnes recorded, $uw_low were in flows priced below USD $low_price a tonne, which carried $uw_low_v of the value. USD $low_price a tonne, or USD 50 a kilogram, is below the USD $bcma_gross a kilogram of gross weight implied for beryllium-copper master alloy by the USGS unit value for 2024 (USD $bcma_uv24 per kilogram of contained beryllium, at the 4% content USGS uses; this conversion is a calculation here, not a USGS figure). The largest such flows were Luxembourg to Spain, $lues_t tonnes at USD $lues_uv a tonne, and Madagascar to China, $mgcn_t tonnes at USD $mgcn_uv a tonne; neither price is that of metal. This note therefore uses value. Kazakhstan's exports averaged about USD $uvu_kz a kilogram. Weights are missing for $nowt_u of the recorded flows. $s_baci $s_mcs2026</p>
+  <p>Each market's purchases are small, and the leading exporter is not every market's supplier. China bought $um_cn_kz of its $um_cn_size from Kazakhstan. In BACI the United States bought $um_us_kz of its $um_us_size from Kazakhstan; US records for the same year show no imports under this line, and record Kazakh beryllium under 8112.19 and the master-alloy line instead (see below). The EU bought $um_eu_us of its $um_eu_size from the United States. $s_baci</p>
+
+  <h2>Other beryllium articles: the United States ships half</h2>
+  <p>Code 8112.19 covers wrought beryllium and articles. In $trade_year world exports were USD $av_world million. By value the United States shipped $av_us, Kazakhstan $av_kz, China $av_cn, the United Kingdom $av_gb and Latvia $av_lv. In $base_year the United States had $av_us_base and Kazakhstan $av_kz_base. Russia took $av_ru_imp of world imports by value, Germany $av_de_imp and Japan $av_jp_imp; Kazakhstan shipped USD $kzru_m million to Russia. US exports averaged about USD $uva_us a kilogram. As with unwrought beryllium, flows priced below USD $low_price a tonne carry $aw_low of the recorded tonnage and $aw_low_v of the value, and weights are missing for $nowt_a of the flows. $s_baci</p>
+  <p>The EU bought $am_eu_us of its imports from the United States, Japan $am_jp_us, South Korea $am_kr_us and China $am_cn_us of its $am_cn_size. India bought $am_in_de of its $am_in_size from Germany. The United States bought $am_us_lv of its $am_us_size from Latvia. $s_baci</p>
+  <p>Taken together, the two metal codes show the leader changing. Kazakhstan shipped $kz_comb of their combined value in $trade_year and the United States $us_comb; in $base_year the United States had $us_comb_base and Kazakhstan $kz_comb_base. Waste and scrap (8112.13) was USD $sv_world million in $trade_year, $sv_us of it from the United States, and Canada took $sv_ca_imp of imports. Master alloy and copper-beryllium strip are not in these codes. $s_baci</p>
+
+  <h2>Where each market buys</h2>
+  <p>The table sets the leading exporter's share of world trade beside the share that each of six markets bought from that exporter, by value. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets. The markets' purchases are small, from under USD 0.1 million to USD 23 million, so a single shipment can move a share.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
+    <table>
+      <caption>World trade in $trade_year, the leading exporter and its share, and the share of each market's imports that came from that exporter, with the market's imports in USD. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. BACI, customs value.</caption>
+      <thead><tr><th scope="col">Product and basis</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports, by value, that came from the leading world exporter of each product in $trade_year. CEPII BACI.</figcaption>
+  </figure>
+  <p>The two codes have different leaders, so a market's exposure depends on which form it buys. China bought most of its unwrought beryllium from Kazakhstan and most of its other articles from the United States. World trade counts re-exports twice. Latvia, Germany, France and the United Kingdom appear among exporters; none of them is among the three countries USGS names as processing ore. $s_baci</p>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS reports US imports of $us_imp24 tonnes and exports of $us_exp24 tonnes of beryllium content in 2024, and $us_imp25 and $us_exp25 tonnes in 2025, against $us_prod24 tonnes of ore output; it marks the United States a net exporter from 2023, after net imports of $us_nir22 of apparent use in 2022. It gives import sources for 2021 to 2024 as Kazakhstan $imp21_kz, Latvia $imp21_lv, Japan $imp21_jp and Germany $imp21_de, by beryllium content, against Kazakhstan $imp20_kz and Latvia $imp20_lv for 2020 to 2023. For 2025 it writes: “$q_trend” The unit value of beryllium in imported master alloy was USD $bcma_uv24 a kilogram of contained beryllium in 2024 and USD $bcma_uv25 in 2025, against USD $bcma_uv21 in 2021. $s_mcs2026 $s_mcs2025</p>
+  <p>US customs records give the detail by line, in gross weight. Imports of beryllium-copper master alloy (7405.00.6030) were $c_bcma_t24 tonnes in 2024, $c_bcma_kz24 from Kazakhstan, and $c_bcma_t25 tonnes in 2025, $c_bcma_kz25 from Kazakhstan. Imports of beryllium-copper plate, sheet and strip (three 7409.90 lines) were $c_strip_t22 tonnes in 2022, $c_strip_jp22 from Japan; $c_strip_t24 tonnes in 2024, $c_strip_jp24 from Japan and $c_strip_de24 from Germany; and $c_strip_t25 tonnes in 2025, $c_strip_jp25 from Japan. Imports of other beryllium (8112.19) were worth USD $c_oth_imp million in 2024, $c_oth_kz from Kazakhstan and $c_oth_lv from Latvia. No imports of beryllium ores (2617.90.0030) were recorded in 2022 to 2025, and none of unwrought beryllium (8112.12) in 2024. Exports of other beryllium were worth USD $c_exp24 million in 2024 and USD $c_exp25 million in 2025; in 2024 Japan took $c_exp_jp and Germany $c_exp_de. The yearbook notes: “$q_schedb” and, from a company statement of 2013: “$q_bcma85”. If that still holds, US exports under the beryllium lines leave out most of the beryllium shipped abroad. In 2024 US records show USD $c_oth_kz_m million of Kazakh imports under 8112.19 and USD $c_bcma_kz_m million under the master-alloy line, where BACI records Kazakhstan's shipments to the United States under 8112.12. $s_census $s_myb2022</p>
+  <p>USGS adds: “$q_dpa” The government stockpile plan for fiscal 2025 allowed disposals of $stock_disp tonnes of beryllium metal, and the yearbook notes: “$q_ndsale” On recycling USGS writes: “$q_recycling” These figures describe the United States, not other markets. $s_mcs2026 $s_myb2022</p>
+
+  <h2>What the customs records cover</h2>
+  <p>Beryllium metal has three subheadings, the same in the 2017 and 2022 classifications: $hs_8112. The ore has no subheading of its own and falls in $hs_2617. Beryllium oxide and hydroxide fall in $hs_2825. Beryllium-copper master alloy falls in $hs_7405, with every other copper master alloy, and beryllium-copper strip in copper-alloy headings. Only the United States, of the records read, separates these forms, in its national ten-digit lines. World trade here therefore covers the metal and leaves out the ore, the oxide and the alloys that carry most beryllium. Net weight is the weight of the goods, not of beryllium. The table below shows trade by value for two of the codes, as extracted earlier. $s_wco_ch81_2017 $s_wco_ch81_2022 $s_wco_ch26 $s_wco_ch28 $s_wco_ch74 $s_mcs2026</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Ore output is estimated by three bodies that disagree on Brazil, Nigeria and Mozambique, and USGS itself calls the US share highly uncertain. The US figure is a single company's output. No source read gives output of beryllium hydroxide, metal or master alloy by country for a recent year; the European Commission's processing shares are averages for 2016 to 2020, and the Kazakh and Chinese figures are USGS estimates. No measured world split of use was found after 2014. World trade in the ore, the oxide and the master alloy cannot be separated from other goods, and the metal codes carry flows priced like ore. Kazakhstan's and the United States' records of their trade with each other do not agree. Stocks held by producers, users and governments are not published in full, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “The one critical metal the West controls — for now”. It gave the United States about 53% of world output and set it against 83% for 2000, which is a figure on another basis; it described China's share as rising, which holds on BGS figures but not on USGS figures; it named Kazakhstan as an ore producer, where USGS does not list it and says information is inadequate; it said beryllium had no substitute in its uses, where USGS lists substitutes; it attributed the concentration of the industry to toxicity without evidence; and it described traded beryllium as US-led, where Kazakhstan shipped most unwrought beryllium. This revision reports ore output on three sources and why they differ, the three processing countries, trade by value with the suppliers of six markets, and the US records that separate master alloy and strip. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/beryllium_chain.json">evidence and calculations</a>, the <a href="out/beryllium_exposure.json">trade by value, weight and market</a> and the <a href="out/beryllium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../defence-chain/defence-chain">Defence chain</a><br><a href="../aerospace-chain/aerospace-chain">Aerospace chain</a><br><a href="../copper-chain/copper-chain">Copper chain</a></div><div><h4>Evidence</h4><a href="out/beryllium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/beryllium_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

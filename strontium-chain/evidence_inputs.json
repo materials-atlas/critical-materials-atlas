@@ -1,0 +1,150 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact. USGS and BGS output figures are metric tonnes of celestite or strontium minerals, gross weight as each source states; USGS US salient statistics are tonnes of strontium content unless marked gross weight. A flag \"e\" marks a figure the source labels as an estimate and \"r\" a revision. Shares that are this note's own division of two published numbers are computed by the builder, not typed here.",
+  "sources": {
+    "mcs2026": {"title": "USGS Mineral Commodity Summaries 2026, Strontium", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-strontium.pdf", "vintage": "February 2026"},
+    "mcs2025": {"title": "USGS Mineral Commodity Summaries 2025, Strontium", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-strontium.pdf", "vintage": "January 2025"},
+    "mcs2024": {"title": "USGS Mineral Commodity Summaries 2024, Strontium", "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-strontium.pdf", "vintage": "January 2024"},
+    "mcs2023": {"title": "USGS Mineral Commodity Summaries 2023, Strontium", "url": "https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-strontium.pdf", "vintage": "January 2023"},
+    "myb2024": {"title": "USGS Minerals Yearbook 2024, Strontium, advance data release of the annual tables (tables 1 to 4)", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2024-stron-ERT.xlsx", "vintage": "posted 18 November 2025"},
+    "myb2023": {"title": "USGS Minerals Yearbook 2023, Strontium, advance data release of the annual tables (tables 1 to 4)", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2023-stron-ert.xlsx", "vintage": "posted 5 September 2024"},
+    "myb2019": {"title": "USGS Minerals Yearbook 2019, Strontium (advance release)", "url": "https://pubs.usgs.gov/myb/vol1/2019/myb1-2019-strontium.pdf", "vintage": "September 2024; tables hold data to 16 April 2020"},
+    "myb_iran2024": {"title": "USGS Minerals Yearbook 2024, volume III, The Mineral Industry of Iran", "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-iran.pdf", "vintage": "August 2026; table holds data to 3 February 2026"},
+    "bgs": {"title": "British Geological Survey, World Mineral Statistics, production of strontium minerals", "url": "https://ogcapi.bgs.ac.uk/collections/world-mineral-statistics/items?bgs_commodity_trans=strontium%20minerals&limit=1000&f=json", "vintage": "data to 2024, retrieved 29 November 2026; the same rows as the atlas store"},
+    "igme": {"title": "Instituto Geológico y Minero de España (IGME-CSIC), Panorama Minero, Estroncio 2021", "url": "https://aguas.igme.es/PanoramaMinero/actual/ESTRONCIO%202021.pdf", "vintage": "dated 2 February 2024; data to 2021 from the Estadística Minera de España"},
+    "ec_crm": {"title": "European Commission, Critical raw materials (Internal Market, Industry, Entrepreneurship and SMEs web page)", "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en", "vintage": "page modified 30 May 2024, retrieved 29 November 2026"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026 release, data to 2024"}
+  },
+  "bgs": {
+    "source": "bgs",
+    "unit": "metric tonnes of strontium minerals",
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "rows": {
+      "Iran": [198779, 200000, 200000, 293120, 300000],
+      "Spain": [121920, 281535, 246706, 72585, 78550],
+      "China": [83500, 80000, 80000, 80000, 80000],
+      "Mexico": [59079, 30283, 50100, 66532, 50000],
+      "Turkey": [4869, 0, 2046, 49541, 6050],
+      "Argentina": [700, 700, 700, 700, 700]
+    },
+    "flags": {
+      "Iran": ["", "e", "e", "", "e"],
+      "Spain": ["", "", "", "", ""],
+      "China": ["", "e", "e", "e", "e"],
+      "Mexico": ["", "", "", "", "e"],
+      "Turkey": ["", "", "", "", ""],
+      "Argentina": ["e", "e", "e", "e", "e"]
+    },
+    "iran_note": "Years ended 20 March following that stated.",
+    "estimate_note": "Estimates.",
+    "argentina_note": "May contain unbeneficiated material.",
+    "germany_note": "In addition to the countries listed, Germany is believed to produce strontium minerals",
+    "germany_note_years": "attached to the table for 2021 and earlier years, not for 2022 to 2024",
+    "history": {
+      "2000": {"Spain": 158590, "Mexico": 157420, "China": 50000, "Turkey": 24150, "Morocco": 7539, "Argentina": 4656, "Pakistan": 1079},
+      "2005": {"Spain": 336630, "China": 180000, "Mexico": 110833, "Turkey": 18000, "Argentina": 7233, "Morocco": 2700, "Pakistan": 1855, "Iran": 672},
+      "2010": {"China": 200000, "Spain": 83035, "Mexico": 31429, "Argentina": 8512, "Morocco": 2500, "Pakistan": 160},
+      "2015": {"Spain": 116765, "Mexico": 79022, "China": 53200, "Iran": 36760, "Argentina": 5000},
+      "2016": {"Iran": 196689, "Spain": 85599, "China": 65300, "Mexico": 33230, "Argentina": 5000},
+      "2017": {"Spain": 99663, "Iran": 94610, "China": 53700, "Mexico": 40699, "Argentina": 5000},
+      "2018": {"Iran": 94200, "Spain": 90506, "China": 61600, "Mexico": 35489, "Turkey": 1100, "Argentina": 700},
+      "2019": {"Spain": 162327, "Iran": 129040, "China": 83600, "Mexico": 39215, "Turkey": 9516, "Argentina": 700}
+    }
+  },
+  "usgs": {
+    "mcs2026": {
+      "years": [2024, 2025],
+      "unit": "metric tons, gross weight of celestite, estimated unless marked reported",
+      "rows": {"United States": [0, 0], "Argentina": [700, 700], "China": [80000, 80000], "Iran": [200000, 250000], "Mexico": [19000, 20000], "Spain": [100000, 100000]},
+      "reported": {"Mexico": [true, false]},
+      "world_total": [400000, 450000],
+      "reserves": {"China": 12000000, "Iran": 2000000},
+      "reserves_other": "NA for Argentina, Mexico, Spain and the United States; world \"Large\""
+    },
+    "mcs2025": {"years": [2023, 2024], "rows": {"Argentina": [700, 700], "China": [80000, 80000], "Iran": [200000, 200000], "Mexico": [28000, 25000], "Spain": [200000, 200000]}, "world_total": [509000, 510000], "reserves_iran": 7100000},
+    "mcs2024": {"years": [2022, 2023], "rows": {"Iran": [200000, 200000], "Spain": [200000, 200000], "Mexico": [33800, 35000], "China": [80000, 80000]}, "world_total": [514000, 520000]},
+    "mcs2023": {"years": [2021, 2022], "rows": {"Iran": [110000, 110000], "Spain": [130000, 130000], "Mexico": [21400, 22000], "China": [80000, 80000]}, "world_total": [340000, 340000]},
+    "myb2024": {
+      "source": "myb2024",
+      "years": [2020, 2021, 2022, 2023, 2024],
+      "rows": {"Argentina": [700, 700, 700, 700, 700], "China": [83500, 80000, 80000, 80000, 80000], "Iran": [198779, 200000, 200000, 200000, 200000],
+               "Mexico": [38304, 21351, 33787, 28008, 18862], "Spain": [107000, 234000, 207000, 64000, 100000]},
+      "flags": {"Argentina": ["e", "e", "e", "e", "e"], "China": ["", "e", "e", "e", "e"], "Iran": ["", "e", "e", "e", "e"], "Mexico": ["", "", "", "", ""], "Spain": ["", "", "", "r", "e"]},
+      "total": [428000, 536000, 521000, 373000, 400000]
+    },
+    "myb2023": {"source": "myb2023", "years": [2019, 2020, 2021, 2022, 2023], "rows": {"Iran": [129040, 198779, 200000, 200000, 200000], "Spain": [141000, 107000, 234000, 207000, 200000], "Mexico": [39215, 38304, 21351, 33787, 28008], "China": [83600, 83500, 80000, 80000, 80000]}, "total": [394000, 428000, 536000, 521000, 509000]},
+    "myb2019": {"source": "myb2019", "years": [2015, 2016, 2017, 2018, 2019], "rows": {"Iran": [36760, 37000, 37000, 37000, 37000], "Spain": [116765, 85599, 90000, 90000, 90000], "Mexico": [79022, 33230, 40699, 40000, 40000], "China": [53200, 65300, 53700, 50000, 50000]}, "flags_iran": ["", "e", "e", "e", "e"], "total": [286000, 222000, 222000, 218000, 218000]},
+    "iran_chapter": {"source": "myb_iran2024", "years": [2020, 2021, 2022, 2023, 2024], "celestite": [198779, 200000, 200000, 200000, 250000], "flags": ["", "e", "e", "e", ""], "table_note": "Table includes data available through February 3, 2026. All data are reported unless otherwise noted."}
+  },
+  "igme_spain": {
+    "source": "igme",
+    "years": [2017, 2018, 2019, 2020, 2021],
+    "celestine_t": [99663, 90506, 162327, 121920, 281535],
+    "srso4_percent": [91, 91, 87, 88, 83],
+    "srso4_content_t": [90693, 82405, 141396, 106920, 233588],
+    "exports_t": {"2018": 87437, "2019": 150868, "2020": 103221},
+    "exports_note": "export figures for celestine taken from the Estadística Minera de España, because customs records carry no line for strontium concentrates",
+    "operations": 2,
+    "province": "Granada"
+  },
+  "salient_us": {
+    "source": "mcs2026",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "unit": "metric tons, strontium content",
+    "imports_celestite": [106, 9160, 2060, 29, 8100],
+    "imports_compounds": [5020, 5740, 3330, 3690, 4200],
+    "exports_compounds": [6, 15, 53, 61, 18],
+    "apparent_consumption": [5120, 14900, 5330, 3650, 12000],
+    "celestite_unit_value_usd_t": [210, 143, 82, 807, 160],
+    "net_import_reliance_percent": [100, 100, 100, 100, 100],
+    "import_sources_2021_24": {"celestite": {"Mexico": ">99%"}, "compounds": {"Germany": 0.51, "Mexico": 0.41, "China": 0.03, "other": 0.05}, "total": {"Mexico": 0.64, "Germany": 0.31, "other": 0.05}},
+    "end_use": {"drilling fluids": 0.65, "ceramic ferrite magnets": 0.14, "pyrotechnics and signals": 0.14, "other": 0.07},
+    "celestite_sr_content": 0.4388,
+    "carbonate_sr_content": 0.5935
+  },
+  "us_imports_2024_kg": {
+    "source": "myb2024",
+    "carbonate": {"Germany": 3350000, "Mexico": 1730000, "China": 51500, "Italy": 4000, "Spain": 6000, "total": 5140000},
+    "celestite": {"Mexico": 46000, "Brazil": 15000, "Madagascar": 3970, "France": 1880, "total": 66900}
+  },
+  "quotes": {
+    "mcs_most_traded": {"source": "mcs2026", "text": "Strontium carbonate is the most traded strontium compound and is used as the raw material from which other strontium compounds are derived."},
+    "mcs_ferrite": {"source": "mcs2026", "text": "Strontium carbonate is sintered with iron oxide to produce permanent ceramic ferrite magnets."},
+    "mcs_nitrate": {"source": "mcs2026", "text": "Strontium nitrate, the second most traded strontium compound, contributes a brilliant red color to fireworks and signal flares."},
+    "mcs_end_use": {"source": "mcs2026", "text": "Based on import data, the estimated end-use distribution in the United States for strontium, including celestite and strontium compounds, was drilling fluids, 65%; ceramic ferrite magnets and pyrotechnics and signals, 14% each; and other uses, including electrolytic production of zinc, glass, master alloys, and pigments and fillers, 7%."},
+    "mcs_none_since": {"source": "mcs2026", "text": "Although deposits of strontium minerals occur widely throughout the United States, none have been mined since 1959."},
+    "mcs_carbonate_ceased": {"source": "mcs2026", "text": "Large-scale domestic production of strontium carbonate, the principal strontium compound, ceased in 2006."},
+    "mcs_ground": {"source": "mcs2026", "text": "For these applications, celestite is ground but undergoes no chemical processing."},
+    "mcs_world": {"source": "mcs2026", "text": "World celestite production was estimated to be 450,000 tons in 2025 compared with 400,000 tons in 2024."},
+    "mcs_disrupted": {"source": "mcs2026", "text": "In contrast, global strontium carbonate supply was disrupted in 2025 owing to reduced output from China, a major explosion at a port in Iran, and fire damage to a plant in Mexico."},
+    "mcs_revisions": {"source": "mcs2026", "text": "Production in 2024 for Spain was revised significantly based on a Government report. Reserves for Iran were revised based on company reports."},
+    "mcs_gross": {"source": "mcs2026", "text": "Gross weight of celestite in tons."},
+    "mcs_resources": {"source": "mcs2026", "text": "World resources of strontium may exceed 1 billion tons."},
+    "mcs_sub_ferrite": {"source": "mcs2026", "text": "Barium can be substituted for strontium in ceramic ferrite magnets; however, the resulting barium composite will have a reduced maximum operating temperature when compared with that of strontium composites."},
+    "mcs_sub_pyro": {"source": "mcs2026", "text": "Substituting for strontium in pyrotechnics is hindered by difficulty in obtaining the desired brilliance and visibility imparted by strontium and its compounds."},
+    "mcs_sub_mud": {"source": "mcs2026", "text": "In drilling mud, barite is the preferred material, but celestite may substitute for some barite, especially when barite prices are high."},
+    "mcs_lists": {"source": "mcs2026", "text": "Strontium was variously included or not included on critical minerals lists developed by several countries and regions."},
+    "mcs24_us_list": {"source": "mcs2024", "text": "The final 2022 U.S critical minerals list published in the Federal Register (87 FR 10381) did not include strontium as a critical mineral."},
+    "mcs24_eu_india": {"source": "mcs2024", "text": "In 2023, strontium was identified as a critical raw material by the European Union, and strontium was also included on the first critical minerals list released by India."},
+    "myb24_others": {"source": "myb2024", "text": "In addition to the countries and (or) localities listed, Tajikistan and Turkey may have produced celestite, but available information was inadequate to make reliable estimates of output."},
+    "myb19_deposits": {"source": "myb2019", "text": "Large deposits of high-grade celestite have been discovered throughout the world, but active mines were primarily in China, Iran, Mexico, and Spain."},
+    "myb19_grade": {"source": "myb2019", "text": "Most strontium producers required a minimum of 90% strontium sulfate content to achieve profitability."},
+    "myb19_magnets": {"source": "myb2019", "text": "Strontium carbonate was used to produce permanent ceramic ferrite magnets, which were used extensively in small direct-current motors for automobile windshield wipers, loudspeakers, magnetically attached decorative items, toys, and other electronic equipment."},
+    "myb19_pyro": {"source": "myb2019", "text": "Strontium pyrotechnic applications included civilian and military flares, fireworks, and tracer ammunition."},
+    "myb19_aluminium": {"source": "myb2019", "text": "In metallurgical applications, strontium metal was added to aluminum alloys to improve the strength and ductility of castings used in aerospace and automotive applications."},
+    "myb19_zinc": {"source": "myb2019", "text": "Strontium carbonate was used to remove lead impurities during the electrolytic production of zinc."},
+    "iran_rank": {"source": "myb_iran2024", "text": "In 2024, Iran was the world's 1st-ranked producer of strontium, accounting for 50% (estimated) of the world's production"},
+    "iran_estimate": {"source": "myb_iran2024", "text": "In 2024, the country's production of celestite (the most common strontium ore) was estimated to be 250,000 t."},
+    "iran_carbonate": {"source": "myb_iran2024", "text": "In 2024, Iran's exports of strontium carbonate increased by 67% to about 1,000 t in 2024 compared with that in 2023."},
+    "iran_destinations": {"source": "myb_iran2024", "text": "The destinations were China (60% of total exports by weight), India (30%), and the Republic of Korea (10%)."},
+    "iran_reserves": {"source": "myb_iran2024", "text": "Iran's reserves of celestite were estimated to be 2 Mt with an average grade of 85% SrSO4 in 2024"},
+    "iran_table_note": {"source": "myb_iran2024", "text": "All data are reported unless otherwise noted."},
+    "bgs_iran_year": {"source": "bgs", "text": "Years ended 20 March following that stated."},
+    "bgs_germany": {"source": "bgs", "text": "In addition to the countries listed, Germany is believed to produce strontium minerals"},
+    "ec_fifth_list": {"source": "ec_crm", "text": "In 2023, a fifth list of 34 CRMs was published in the Annex II of the Regulation proposal COM(2023)"}
+  },
+  "trade_boundaries": {
+    "283692": "Strontium carbonate (HS 2836.92): the main traded strontium compound and the only six-digit line that holds a strontium product alone. The exporter is the maker of the carbonate, which is not the producer of the ore.",
+    "281640": "Oxides, hydroxides and peroxides of strontium or barium (HS 2816.40): strontium and barium together; the record does not separate them."
+  }
+}
