@@ -1,0 +1,1109 @@
+{
+ "version": "2026-11-29",
+ "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact (German ones in the original). Neon volumes are litres of gas as USGS prints them unless a block says otherwise; Census quantities are thousand cubic metres (KM3), one of which is one million litres. Where a share is this note's own division of two published numbers it is computed by the builder, not typed here.",
+ "sources": {
+  "mcs2026": {
+   "title": "USGS Mineral Commodity Summaries 2026, Helium and rare gases",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf",
+   "vintage": "February 2026"
+  },
+  "usitc2022": {
+   "title": "US International Trade Commission, Executive Briefings on Trade: Ukraine, Neon, and Semiconductors (Office of Industries staff)",
+   "url": "https://www.usitc.gov/publications/332/executive_briefings/ebot_decarlo_goodman_ukraine_neon_and_semiconductors.pdf",
+   "vintage": "April 2022 (read from the Internet Archive copy; the site refused direct download)"
+  },
+  "usitc_wp2022": {
+   "title": "US International Trade Commission, Economics Working Paper 2022-07-C, A PE Model of Neon Exports from Ukraine (staff)",
+   "url": "https://www.usitc.gov/publications/332/working_papers/ecwp_2022-07-c_as_pdf.pdf",
+   "vintage": "July 2022 (read from the Internet Archive copy)"
+  },
+  "jrc2022": {
+   "title": "European Commission Joint Research Centre, Raw Materials and the war in Ukraine: Rare Gases (Krypton, Neon, Xenon), impact assessment for supply security, JRC130349",
+   "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC130349/JRC130349_01.pdf",
+   "vintage": "2022"
+  },
+  "dera2018": {
+   "title": "German Mineral Resources Agency (DERA) at BGR, Edelgase: Versorgung wirklich kritisch? DERA Rohstoffinformationen 39",
+   "url": "https://opac.geologie.ac.at/ais312/dokumente/rohstoffinformationen-39.pdf",
+   "vintage": "data as of October 2018 (library copy of the Geological Survey of Austria; the DERA site refused download)"
+  },
+  "census": {
+   "title": "US Census Bureau, international trade API, HTS 2804.29.0020 (neon, from 2025), 2804.29.0050 (other rare gases, to 2024), 2804.29.0030 and 0055, general imports and exports by country",
+   "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+   "vintage": "retrieved 29 November 2026; 2026 to September"
+  },
+  "comext": {
+   "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409), CN 2804 29 90 (neon, krypton and xenon), EU27 trade with countries outside the EU",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+   "vintage": "retrieved 29 November 2026"
+  },
+  "japan_tariff": {
+   "title": "Japan Customs, Japan's tariff schedule, chapter 28 (statistical codes 2804.29-100 and -200)",
+   "url": "https://www.customs.go.jp/english/tariff/2026_10_31/data/e_28.htm",
+   "vintage": "schedule of 31 October 2026"
+  },
+  "micron": {
+   "title": "Micron Technology, Statement on noble gas supply (company statement)",
+   "url": "https://www.micron.com/about/blog/company/insights/statement-on-noble-gas-supply",
+   "vintage": "dated 02/01/2022 on the company site"
+  },
+  "gigaphoton": {
+   "title": "Gigaphoton, Gigaphoton Develops Gas Recycling System for ArF Excimer Lasers (company statement)",
+   "url": "https://www.gigaphoton.com/en/news/10052",
+   "vintage": "30 September 2026"
+  },
+  "posco": {
+   "title": "POSCO Group Newsroom, POSCO Zhongtai Air Solution launched, signaling the start of high purity rare gas business (company statement)",
+   "url": "https://newsroom.posco.com/en/posco-zhongtai-air-solution-launched-signaling-the-start-of-high-purity-rare-gas-business/",
+   "vintage": "4 September 2024"
+  },
+  "ingas": {
+   "title": "Ingas LLC, company website, neon product page (company statement)",
+   "url": "https://ingas.ua/en/production/neon/",
+   "vintage": "retrieved 29 November 2026"
+  },
+  "baci": {
+   "title": "CEPII BACI V202601, based on UN Comtrade",
+   "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+   "vintage": "January 2026 release, data to 2024"
+  }
+ },
+ "usgs_rare_gases": {
+  "source": "mcs2026",
+  "unit": "million litres",
+  "production_table_footnote": "Source: Intelligas Consulting LLC and TECHCET CA LLC.",
+  "production_estimated": true,
+  "neon": {
+   "United States": {
+    "2024": 112,
+    "2025": 110
+   },
+   "Other countries": {
+    "2024": 688,
+    "2025": 700
+   },
+   "World": {
+    "2024": 800,
+    "2025": 800
+   }
+  },
+  "krypton": {
+   "United States": {
+    "2024": 1.5,
+    "2025": 1.5
+   },
+   "Other countries": {
+    "2024": 110,
+    "2025": 110
+   },
+   "World": {
+    "2024": 112,
+    "2025": 110
+   }
+  },
+  "xenon": {
+   "United States": {
+    "2024": 0.1,
+    "2025": 0.1
+   },
+   "Other countries": {
+    "2024": 12,
+    "2025": 12
+   },
+   "World": {
+    "2024": 12,
+    "2025": 12
+   }
+  },
+  "us_neon": {
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "sold_or_used": [
+    120,
+    120,
+    120,
+    112,
+    110
+   ],
+   "imports": [
+    60,
+    75,
+    95,
+    113,
+    120
+   ],
+   "exports_neon_krypton_xenon": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "apparent_consumption": [
+    180,
+    190,
+    210,
+    225,
+    230
+   ],
+   "net_import_reliance_pct": [
+    33,
+    39,
+    45,
+    50,
+    52
+   ],
+   "estimated": "2021 to 2023 sales, all import and export figures, and 2025 are USGS estimates; 2024 sales, imports and consumption carry the consultancy footnote",
+   "exports_note": "printed as a dash, which the USGS key defines as zero, in every year"
+  },
+  "us_neon_end_use_2025": {
+   "lamps": 0.53,
+   "semiconductors": 0.32,
+   "plasma displays": 0.12,
+   "other": 0.03
+  },
+  "us_krypton_imports": [
+   17,
+   18,
+   19,
+   19,
+   19
+  ],
+  "us_xenon_imports": [
+   3.8,
+   3.8,
+   3.9,
+   4,
+   4
+  ],
+  "us_rare_gas_operations": "Other rare gases were produced from a small number of operations in seven States.",
+  "history_note": "The 2023, 2024 and 2025 editions (helium chapter) print no neon figure; the 2026 edition is the first read that does."
+ },
+ "helium_price": {
+  "source": "mcs2026",
+  "usd_per_m3_2025": 12,
+  "m3_per_1000_ft3": 27.737,
+  "tonnes_per_1000_ft3": 0.0047
+ },
+ "usitc": {
+  "source": "usitc2022",
+  "ukraine_share_world_neon_2022": 0.5,
+  "ukraine_share_chipmakers_2014": 0.7,
+  "ukraine_share_us_imports_up_to": 0.9,
+  "semiconductor_share_of_laser_demand_up_to": 0.9,
+  "qualification_months": [
+   3,
+   18
+  ],
+  "ukraine_share_lost_since_2014": 0.2,
+  "basis": "staff briefing; its sources are press and trade reports listed on page 2; the figure on Ukrainian exports uses Ukraine's HS 2804.29 records"
+ },
+ "usitc_wp": {
+  "source": "usitc_wp2022",
+  "ukraine_exports_m3": {
+   "2014": 251324,
+   "2015": 162116,
+   "2021": 203144
+  },
+  "ukraine_auv_usd_m3": {
+   "2014": 50.86,
+   "2015": 173.97,
+   "2021": 228.17
+  },
+  "ukraine_share": {
+   "2014": 0.7,
+   "2021": 0.5
+  },
+  "modelled_price_rise_2022": 0.84,
+  "code": "HS 2804.29, Ukraine's own export records"
+ },
+ "jrc": {
+  "source": "jrc2022",
+  "eu_imports_from_russia_ukraine_2021": 0.47,
+  "eu_share_range_2016_2021": [
+   0.39,
+   0.54
+  ],
+  "korea_neon_from_ukraine_russia_2019_2021": 0.34,
+  "us_rare_gases_from_ukraine_2018_2021": 0.27,
+  "us_rare_gases_from_russia_2018_2021": 0.19,
+  "estimate_range_ukraine_neon": [
+   0.4,
+   0.7
+  ],
+  "crude_rare_gases_ukraine_russia_betzendahl": [
+   0.1,
+   0.15
+  ],
+  "laser_savings_range": [
+   0.25,
+   0.7
+  ],
+  "korea_first_plant_nm3": 22000
+ },
+ "dera": {
+  "source": "dera2018",
+  "crude_neon_2017_ml": 720,
+  "pure_neon_2017_ml": 360,
+  "crude_capacity_2017_ml": 853,
+  "crude_neon_2015_ml": 415,
+  "demand_2015_ml": 477,
+  "ukraine_share_crude_supply_2015": [
+   0.7,
+   0.75
+  ],
+  "iceblick_neon_share": {
+   "2007": 0.7,
+   "2010": 0.65,
+   "2012": 0.65,
+   "2015": 0.5
+  },
+  "ex_soviet_share_2007": 0.7,
+  "crude_neon_neon_content": 0.5,
+  "laser_share_of_demand": [
+   0.8,
+   0.9
+  ],
+  "semiconductor_laser_share_of_demand": [
+   0.7,
+   0.75
+  ],
+  "korea_neon_imports_kg": {
+   "2015": 51404,
+   "2016": 63599,
+   "2017": 95528
+  },
+  "korea_neon_origins_2017": {
+   "United States": 0.466,
+   "Ukraine": 0.297,
+   "China": 0.236,
+   "Taiwan": 0.001
+  },
+  "cymer_reduction": 0.7,
+  "gigaphoton_recycling_up_to": 0.5,
+  "software_saving": [
+   0.2,
+   0.25
+  ],
+  "lines_that_split_neon": [
+   "Bahrain",
+   "Qatar",
+   "Panama",
+   "South Korea"
+  ]
+ },
+ "companies": {
+  "gigaphoton_kl_per_unit_year": 470,
+  "gigaphoton_lasers_per_unit": 5,
+  "gigaphoton_recycling_rate": 0.5
+ },
+ "census": {
+  "neon_line_imports": {
+   "2025": {
+    "total_usd": 901563,
+    "total_km3": 29,
+    "China": [
+     13,
+     210744
+    ],
+    "Taiwan": [
+     1,
+     6177
+    ],
+    "Germany": [
+     2,
+     320915
+    ],
+    "Ukraine": [
+     13,
+     363727
+    ]
+   },
+   "2026_jan_sep": {
+    "total_usd": 245763,
+    "total_km3": 20,
+    "China": [
+     14,
+     140864
+    ],
+    "Ukraine": [
+     3,
+     93978
+    ],
+    "Canada": [
+     3,
+     10921
+    ]
+   }
+  },
+  "other_line_imports": {
+   "2019": {
+    "total_usd": 26480435,
+    "total_km3": 12159,
+    "China": [
+     234,
+     368703
+    ],
+    "South Korea": [
+     220,
+     365990
+    ],
+    "Taiwan": [
+     10,
+     7030
+    ],
+    "France": [
+     982,
+     5776415
+    ],
+    "Germany": [
+     5354,
+     6864823
+    ],
+    "Russia": [
+     1947,
+     6381563
+    ],
+    "Ukraine": [
+     2798,
+     5880235
+    ]
+   },
+   "2021": {
+    "total_usd": 28556538,
+    "total_km3": 18731,
+    "China": [
+     9296,
+     6556526
+    ],
+    "South Korea": [
+     1,
+     198410
+    ],
+    "Taiwan": [
+     107,
+     268580
+    ],
+    "Japan": [
+     1,
+     33000
+    ],
+    "France": [
+     855,
+     2630473
+    ],
+    "Germany": [
+     1458,
+     4553781
+    ],
+    "Russia": [
+     5026,
+     5732427
+    ],
+    "Ukraine": [
+     1563,
+     7486898
+    ],
+    "Canada": [
+     35,
+     157260
+    ]
+   },
+   "2022": {
+    "total_usd": 78166414,
+    "total_km3": 29616,
+    "China": [
+     14557,
+     30788239
+    ],
+    "South Korea": [
+     469,
+     2880040
+    ],
+    "Taiwan": [
+     3219,
+     3862968
+    ],
+    "Japan": [
+     1,
+     20150
+    ],
+    "France": [
+     152,
+     1763608
+    ],
+    "Germany": [
+     5701,
+     16962783
+    ],
+    "Switzerland": [
+     594,
+     1800500
+    ],
+    "Ukraine": [
+     4516,
+     17581680
+    ],
+    "Canada": [
+     116,
+     305994
+    ]
+   },
+   "2023": {
+    "total_usd": 55235362,
+    "total_km3": 20557,
+    "United Arab Emirates": [
+     1851,
+     7707738
+    ],
+    "China": [
+     8296,
+     15291752
+    ],
+    "South Korea": [
+     946,
+     4847951
+    ],
+    "Taiwan": [
+     96,
+     369936
+    ],
+    "Japan": [
+     1,
+     818934
+    ],
+    "France": [
+     1013,
+     6036810
+    ],
+    "Germany": [
+     7685,
+     12597890
+    ],
+    "Switzerland": [
+     233,
+     1509500
+    ],
+    "Russia": [
+     7,
+     134763
+    ],
+    "Ukraine": [
+     366,
+     4255878
+    ],
+    "Canada": [
+     6,
+     65675
+    ]
+   },
+   "2024": {
+    "total_usd": 19998804,
+    "total_km3": 2261,
+    "China": [
+     607,
+     3346327
+    ],
+    "South Korea": [
+     812,
+     4700845
+    ],
+    "Taiwan": [
+     25,
+     539675
+    ],
+    "France": [
+     302,
+     1997549
+    ],
+    "Germany": [
+     50,
+     3757543
+    ],
+    "Switzerland": [
+     190,
+     2485805
+    ],
+    "Russia": [
+     21,
+     233668
+    ],
+    "Ukraine": [
+     185,
+     2708327
+    ],
+    "Canada": [
+     25,
+     38185
+    ]
+   }
+  },
+  "split_2025_imports": {
+   "2804290030": {
+    "total_usd": 1127444,
+    "total_km3": 42,
+    "China": [
+     2,
+     17520
+    ],
+    "Germany": [
+     39,
+     1102368
+    ]
+   },
+   "2804290055": {
+    "total_usd": 9559517,
+    "total_km3": 1777,
+    "China": [
+     380,
+     2344718
+    ],
+    "South Korea": [
+     716,
+     683404
+    ],
+    "Taiwan": [
+     9,
+     1043880
+    ],
+    "Japan": [
+     1,
+     5000
+    ],
+    "France": [
+     377,
+     1503306
+    ],
+    "Switzerland": [
+     18,
+     1565173
+    ],
+    "Russia": [
+     6,
+     116545
+    ],
+    "Ukraine": [
+     93,
+     1118987
+    ],
+    "Canada": [
+     7,
+     27738
+    ]
+   }
+  },
+  "other_line_exports": {
+   "2021": {
+    "total_usd": 46199618,
+    "total_km3": 368441,
+    "United Arab Emirates": [
+     33,
+     49360
+    ],
+    "China": [
+     186,
+     1699508
+    ],
+    "South Korea": [
+     192488,
+     26873053
+    ],
+    "Taiwan": [
+     103,
+     1505599
+    ],
+    "Japan": [
+     13360,
+     3719078
+    ],
+    "France": [
+     65,
+     7126
+    ],
+    "Germany": [
+     3,
+     134114
+    ],
+    "Switzerland": [
+     1,
+     12035
+    ],
+    "Canada": [
+     1192,
+     1410863
+    ]
+   },
+   "2024": {
+    "total_usd": 61463187,
+    "total_km3": 440201,
+    "United Arab Emirates": [
+     36,
+     113783
+    ],
+    "China": [
+     3218,
+     1532104
+    ],
+    "South Korea": [
+     1961,
+     28323454
+    ],
+    "Taiwan": [
+     129,
+     1631429
+    ],
+    "Japan": [
+     3493,
+     7576622
+    ],
+    "France": [
+     2,
+     122722
+    ],
+    "Germany": [
+     18,
+     75540
+    ],
+    "Canada": [
+     31103,
+     13386364
+    ]
+   },
+   "2025": {
+    "total_usd": 26423163,
+    "total_km3": 73162,
+    "United Arab Emirates": [
+     101,
+     93852
+    ],
+    "China": [
+     108,
+     425356
+    ],
+    "South Korea": [
+     2313,
+     7427418
+    ],
+    "Taiwan": [
+     143,
+     1191061
+    ],
+    "Japan": [
+     1862,
+     3457295
+    ],
+    "France": [
+     123,
+     41279
+    ],
+    "Germany": [
+     21,
+     22772
+    ],
+    "Canada": [
+     16922,
+     4039690
+    ]
+   }
+  },
+  "source": "census",
+  "unit": "US dollars (general imports, customs value; total exports, free alongside ship); quantity in thousand cubic metres (KM3)",
+  "lines": {
+   "2804290010": "Helium",
+   "2804290050": "Other rare gases (to December 2024)",
+   "2804290020": "Other rare gases, neon (from January 2025)",
+   "2804290030": "Other rare gases, isotopically pure rare gases having a purity of 99 percent or more by volume (from January 2025)",
+   "2804290055": "Other rare gases, nesoi (from January 2025)"
+  },
+  "neon_line_first_month": "2025-01",
+  "exports_neon_line": "none: exports still use 2804.29.0050 in 2025 and 2026",
+  "absent_means": "a country not returned by the API for a year had no recorded trade on that line"
+ },
+ "comext": {
+  "imports": {
+   "2019": {
+    "total_eur": 13651299,
+    "total_100kg": 4832.46,
+    "Ukraine": 3733945,
+    "Russia": 1552011,
+    "China": 2592242,
+    "United States": 1690747,
+    "Switzerland": 254931,
+    "United Kingdom": 2639127,
+    "South Korea": 282233,
+    "Japan": 203825,
+    "Norway": 40940,
+    "Hong Kong": 13092
+   },
+   "2021": {
+    "total_eur": 18018523,
+    "total_100kg": 8644.93,
+    "Ukraine": 4707233,
+    "Russia": 4092432,
+    "China": 5225538,
+    "United States": 1203973,
+    "Switzerland": 688959,
+    "United Kingdom": 389574,
+    "South Korea": 99167,
+    "Japan": 16161,
+    "Norway": 51852,
+    "Hong Kong": 509831
+   },
+   "2022": {
+    "total_eur": 26924809,
+    "total_100kg": 13705.98,
+    "Ukraine": 4807841,
+    "Russia": 223018,
+    "China": 7341266,
+    "United States": 4969274,
+    "Switzerland": 1836284,
+    "United Kingdom": 355725,
+    "South Korea": 245821,
+    "Japan": 1874,
+    "Norway": 446798,
+    "Hong Kong": 3852984
+   },
+   "2023": {
+    "total_eur": 26358368,
+    "total_100kg": 10196.19,
+    "Ukraine": 4327162,
+    "Russia": 0,
+    "China": 12475372,
+    "United States": 3652903,
+    "Switzerland": 3208808,
+    "United Kingdom": 520533,
+    "South Korea": 414573,
+    "Japan": 2218,
+    "Norway": 143351,
+    "Hong Kong": 67571
+   },
+   "2024": {
+    "total_eur": 15019170,
+    "total_100kg": 27137.87,
+    "Ukraine": 569777,
+    "Russia": 0,
+    "China": 6251431,
+    "United States": 1370373,
+    "Switzerland": 4422562,
+    "United Kingdom": 284660,
+    "South Korea": 229820,
+    "Japan": 23165,
+    "Norway": 322346,
+    "Hong Kong": 16186
+   },
+   "2025": {
+    "total_eur": 9651503,
+    "total_100kg": 3105.8,
+    "Ukraine": 86701,
+    "Russia": 0,
+    "China": 1010241,
+    "United States": 4841431,
+    "Switzerland": 1779295,
+    "United Kingdom": 454183,
+    "South Korea": 337642,
+    "Japan": 4380,
+    "Norway": 963466,
+    "Hong Kong": 10151
+   }
+  },
+  "exports": {
+   "2019": {
+    "total_eur": 31598367,
+    "total_100kg": 5647.93,
+    "Ukraine": 91749,
+    "Russia": 229715,
+    "China": 1083921,
+    "United States": 10831253,
+    "Switzerland": 1248578,
+    "United Kingdom": 1593004,
+    "South Korea": 6094269,
+    "Japan": 3274809,
+    "Norway": 471443,
+    "Hong Kong": 1659
+   },
+   "2021": {
+    "total_eur": 47273162,
+    "total_100kg": 4781.35,
+    "Ukraine": 214425,
+    "Russia": 1700800,
+    "China": 973596,
+    "United States": 9833949,
+    "Switzerland": 3372931,
+    "United Kingdom": 1621812,
+    "South Korea": 14554438,
+    "Japan": 5672008,
+    "Norway": 222157,
+    "Hong Kong": 296378
+   },
+   "2022": {
+    "total_eur": 72668144,
+    "total_100kg": 5050.8,
+    "Ukraine": 2252369,
+    "Russia": 24205,
+    "China": 255322,
+    "United States": 15878592,
+    "Switzerland": 2302171,
+    "United Kingdom": 3969020,
+    "South Korea": 14355184,
+    "Japan": 13098498,
+    "Norway": 233643,
+    "Hong Kong": 7912183
+   },
+   "2023": {
+    "total_eur": 50588002,
+    "total_100kg": 3887.26,
+    "Ukraine": 881368,
+    "Russia": 0,
+    "China": 128425,
+    "United States": 13497206,
+    "Switzerland": 1568108,
+    "United Kingdom": 2196752,
+    "South Korea": 15466061,
+    "Japan": 7994872,
+    "Norway": 255153,
+    "Hong Kong": 21213
+   },
+   "2024": {
+    "total_eur": 37093118,
+    "total_100kg": 3811.26,
+    "Ukraine": 0,
+    "Russia": 0,
+    "China": 4837,
+    "United States": 7894328,
+    "Switzerland": 845469,
+    "United Kingdom": 926555,
+    "South Korea": 12226135,
+    "Japan": 11539313,
+    "Norway": 184719,
+    "Hong Kong": 18873
+   },
+   "2025": {
+    "total_eur": 43168471,
+    "total_100kg": 3909.93,
+    "Ukraine": 0,
+    "Russia": 0,
+    "China": 14294,
+    "United States": 1914507,
+    "Switzerland": 1079550,
+    "United Kingdom": 1361421,
+    "South Korea": 20457598,
+    "Japan": 14532330,
+    "Norway": 218926,
+    "Hong Kong": 3820
+   }
+  },
+  "source": "comext",
+  "unit": "euros; customs net weight in 100 kg",
+  "code": "28042990",
+  "label": "Neon, krypton and xenon"
+ },
+ "japan": {
+  "source": "japan_tariff",
+  "lines": {
+   "2804.29-100": "Helium",
+   "2804.29-200": "Other"
+  }
+ },
+ "quotes": {
+  "mcs_fractional": {
+   "source": "mcs2026",
+   "text": "Rare gases are produced through fractional distillation in air separation units."
+  },
+  "mcs_air": {
+   "source": "mcs2026",
+   "text": "Rare gases are extracted from the atmospheric air."
+  },
+  "mcs_depletion": {
+   "source": "mcs2026",
+   "text": "No depletion allowances for rare gases as they are extracted from the air."
+  },
+  "mcs_end_use": {
+   "source": "mcs2026",
+   "text": "Neon was used for, in decreasing quantity of use, lamps (53%), semiconductors (32%), plasma displays (12%), and other (3%)."
+  },
+  "mcs_import_sources": {
+   "source": "mcs2026",
+   "text": "Import sources data for other rare gases were not available."
+  },
+  "mcs_prices": {
+   "source": "mcs2026",
+   "text": "Price data for rare gases were unavailable."
+  },
+  "mcs_new_asu": {
+   "source": "mcs2026",
+   "text": "Several new air separation units capable of producing rare gases began operations or entered development globally, with most of these projects concentrated in Asia."
+  },
+  "mcs_limited": {
+   "source": "mcs2026",
+   "text": "Rare gas supply from Russia and Ukraine continued to be limited owing to the conflict between Russia and Ukraine."
+  },
+  "mcs_recovery": {
+   "source": "mcs2026",
+   "text": "Some air separation units processed industrial gas streams to increase rare gas recovery."
+  },
+  "mcs_lighting": {
+   "source": "mcs2026",
+   "text": "Rare gases can be substituted for each other in lighting uses."
+  },
+  "mcs_footnote": {
+   "source": "mcs2026",
+   "text": "Source: Intelligas Consulting LLC and TECHCET CA LLC."
+  },
+  "usitc_half": {
+   "source": "usitc2022",
+   "text": "As of 2022, Ukraine supplies an estimated 50 percent of neon worldwide, which is largely attributable to the legacy of the Soviet steel industry."
+  },
+  "usitc_us90": {
+   "source": "usitc2022",
+   "text": "Over the past decade, it has been estimated that Ukraine has supplied up to 90 percent of U.S. imports of neon."
+  },
+  "usitc_2014": {
+   "source": "usitc2022",
+   "text": "Ukraine supplied about 70 percent of neon to chipmakers globally in 2014."
+  },
+  "usitc_lost": {
+   "source": "usitc2022",
+   "text": "After 2014, some chip manufacturers diversified their neon sources, and Ukraine has since lost about 20 percent of global market share."
+  },
+  "usitc_views": {
+   "source": "usitc2022",
+   "text": "The views expressed solely represent the opinions and professional research of the author."
+  },
+  "usitc_stopped": {
+   "source": "usitc2022",
+   "text": "As of March 11, 2022, Cryoin and Ingas, have been unable to continue production."
+  },
+  "usitc_laser": {
+   "source": "usitc2022",
+   "text": "The semiconductor industry accounts for up to 90 percent of neon gas laser demand."
+  },
+  "usitc_buffer": {
+   "source": "usitc2022",
+   "text": "Within the gas mixture, neon is typically a buffer and carrier gas that helps minimize defects during the photolithography process, increasing the overall yield of usable chips."
+  },
+  "usitc_qualify": {
+   "source": "usitc2022",
+   "text": "Qualification of a gas source can take 3 to 18 months, and if a customer were to switch sources, the process would have to be redone."
+  },
+  "usitc_asu": {
+   "source": "usitc2022",
+   "text": "Large ASUs have historically been co-located with steel manufacturing, as the basic oxygen steelmaking process requires a high volume of pure oxygen obtained through this type of gas separation."
+  },
+  "usitc_overstated": {
+   "source": "usitc2022",
+   "text": "Data may be overstated as HS heading 2804.29 contains trade other rare gases isolated via air separation (i.e., krypton and xenon)."
+  },
+  "wp_data": {
+   "source": "usitc_wp2022",
+   "text": "All of the data used in the model are from DeCarlo and Goodman (2022)."
+  },
+  "wp_share": {
+   "source": "usitc_wp2022",
+   "text": "There was also a significant reduction in the Ukraine’s global market share between 2014 and 2021, from 70% to 50%, which indicates supply chain diversification over this period."
+  },
+  "wp_views": {
+   "source": "usitc_wp2022",
+   "text": "These papers are not meant to represent in any way the views of the U.S. International Trade Commission or any of its individual Commissioners."
+  },
+  "jrc_transparent": {
+   "source": "jrc2022",
+   "text": "Transparent data on the global supply of each rare gas are unavailable."
+  },
+  "jrc_not_published": {
+   "source": "jrc2022",
+   "text": "Production data for rare gases are not published, and available information is minimal"
+  },
+  "jrc_range": {
+   "source": "jrc2022",
+   "text": "Other sources suggest that Ukraine represents between 40% and 70% of the world’s neon production and accounts for almost 70% of the world’s neon gas capacity."
+  },
+  "jrc_crude": {
+   "source": "jrc2022",
+   "text": "Other estimates suggest that at present Ukraine accounts for 10% and Russia for 15% of total global production of all crude rare gases (Betzendahl, 2022)."
+  },
+  "jrc_russian_feed": {
+   "source": "jrc2022",
+   "text": "Also, Russian crude neon is purified in Ukraine and is reportedly being released into the atmosphere due to a lack of storage capacity (Betzendahl, 2022)."
+  },
+  "jrc_eu47": {
+   "source": "jrc2022",
+   "text": "The EU sourced 47% of its rare gases imports from Russia and Ukraine in 2021 (Figure 9)."
+  },
+  "jrc_net_exporter": {
+   "source": "jrc2022",
+   "text": "Finally, it is noted that the EU is a net exporter of rare gases in value terms."
+  },
+  "jrc_korea_only": {
+   "source": "jrc2022",
+   "text": "South Korea is the only country among the major importers of rare gases which provide trade statistics separately for each of the rare gases."
+  },
+  "jrc_three_quarters": {
+   "source": "jrc2022",
+   "text": "The laser lithography process of chip-making is by far the most significant use of neon (Figure 2) accounting for about three quarters of global demand."
+  },
+  "jrc_helium_no": {
+   "source": "jrc2022",
+   "text": "On the other hand, replacing neon with helium in excimer lasers is not feasible as performance is considerably deteriorated (Ozin, 2022)."
+  },
+  "jrc_prices": {
+   "source": "jrc2022",
+   "text": "Since Russia started the invasion, Ne prices in China soared tenfold in March 2022"
+  },
+  "jrc_disclaimer": {
+   "source": "jrc2022",
+   "text": "The contents of this publication do not necessarily reflect the position or opinion of the European Commission."
+  },
+  "dera_opaque": {
+   "source": "dera2018",
+   "text": "Da der Weltneonmarkt jedoch sehr klein und intransparent ist, ist eine Überprüfung und damit Bewertung der wenigen publizierten Daten zum Angebot von und zur Nachfrage nach Neon nicht möglich."
+  },
+  "dera_basis": {
+   "source": "dera2018",
+   "text": "Die folgende Kurzbeschreibung der Angebotsentwicklung von Neon beruht praktisch ausschließlich auf den Beiträgen von Richard Betzendahl"
+  },
+  "dera_ukraine_2015": {
+   "source": "dera2018",
+   "text": "70 – 75 % des Rohneonangebots stammte aus der Ukraine."
+  },
+  "dera_xenon_price": {
+   "source": "dera2018",
+   "text": "Xenon ist mit weitem Abstand das teuerste Edelgas und gegenwärtig einhundertmal so teuer wie Krypton und Neon"
+  },
+  "dera_crude50": {
+   "source": "dera2018",
+   "text": "Rohneon enthält durchschnittlich 50 % Neon."
+  },
+  "micron": {
+   "source": "micron",
+   "text": "Micron has diversified sourcing for all of our noble gases, and our supply of neon is primarily sourced and originates from various suppliers across the European Union, United States and Asia."
+  },
+  "gigaphoton_volatile": {
+   "source": "gigaphoton",
+   "text": "In recent years, the supply-demand balance of neon gas has become increasingly volatile due to geopolitical risks and global supply chain disruptions."
+  },
+  "gigaphoton_unit": {
+   "source": "gigaphoton",
+   "text": "A single hTGM for ArF unit is capable of reducing gas consumption by up to 470 kiloliters per year and can be connected to up to five ArF lasers."
+  },
+  "posco_imports": {
+   "source": "posco",
+   "text": "Until now, high purity rare gases have mainly been imported from overseas such as from the United States, China, and Ukraine."
+  },
+  "posco_asu": {
+   "source": "posco",
+   "text": "These rare gases exist in extremely small amounts, and can be produced only when there is a large air separation unit in a steel mill."
+  },
+  "ingas": {
+   "source": "ingas",
+   "text": "Ingas LLC gets Neon brand 5.0 HP, 6.0 UHP by the method of low-temperature distillation."
+  }
+ },
+ "trade_boundaries": {
+  "280429": "Rare gases other than argon (HS 2804.29): helium, neon, krypton and xenon in one six-digit line, mostly helium by value, so the figure is not a neon series. Ukraine's exports of the line were {ua} of world exports by value in {year}."
+ }
+}

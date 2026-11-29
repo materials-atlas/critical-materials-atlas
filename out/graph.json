@@ -6885,13 +6885,20 @@
    "restored": 1
   },
   "displays-indium-chain/record_indium.py": {
-   "reads": [],
+   "reads": [
+    "displays-indium-chain/",
+    "displays-indium-chain/article.html.in",
+    "displays-indium-chain/evidence_inputs.json",
+    "displays-indium-chain/out/indium_trade.json"
+   ],
    "writes": [
+    "displays-indium-chain/displays-indium-chain.html",
     "displays-indium-chain/out/indium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.3,
-   "code_sha": "7911fa630d8e2e91"
+   "secs": 0.1,
+   "code_sha": "f622921b3c9fa134",
+   "restored": 2
   },
   "electrolyser-chain/record_electrolyser.py": {
    "reads": [
@@ -7312,13 +7319,21 @@
    "restored": 2
   },
   "neon-chain/record_neon.py": {
-   "reads": [],
+   "reads": [
+    "neon-chain/",
+    "neon-chain/article.html.in",
+    "neon-chain/evidence_inputs.json",
+    "neon-chain/out/neon_exposure.json",
+    "neon-chain/out/neon_trade.json"
+   ],
    "writes": [
+    "neon-chain/neon-chain.html",
     "neon-chain/out/neon_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "ae0890384cba934f"
+   "code_sha": "99670f702bcdb564",
+   "restored": 2
   },
   "nickel-chain/record_nickel.py": {
    "reads": [
@@ -8313,13 +8328,21 @@
    "restored": 2
   },
   "sulfur-chain/record_sulfur.py": {
-   "reads": [],
+   "reads": [
+    "sulfur-chain/",
+    "sulfur-chain/article.html.in",
+    "sulfur-chain/evidence_inputs.json",
+    "sulfur-chain/out/sulfur_exposure.json",
+    "sulfur-chain/out/sulfur_trade.json"
+   ],
    "writes": [
-    "sulfur-chain/out/sulfur_chain.json"
+    "sulfur-chain/out/sulfur_chain.json",
+    "sulfur-chain/sulfur-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "7fa6d76ed98ac622"
+   "secs": 0.2,
+   "code_sha": "39971cee9a2c652e",
+   "restored": 2
   },
   "tantalum-chain/record_tantalum.py": {
    "reads": [

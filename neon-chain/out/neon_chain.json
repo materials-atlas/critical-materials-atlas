@@ -1,160 +1,3166 @@
 {
-  "title": "Neon / specialty-gas chain",
+  "title": "Neon chain",
+  "h1": "Neon output is not published by country; Ukraine's share of EU imports of neon, krypton and xenon fell from 27% in 2019 to 0.9% in 2025",
+  "deck": "USGS estimates world neon output at 800 million litres in 2024 and names only the United States, at 112 million. The figure that Ukraine supplied about half of all neon is an estimate in a staff briefing of the US International Trade Commission, not a statistic. Neon shares its six-digit customs line with helium. The EU line for neon, krypton and xenon shows Ukraine's share falling from 2022, while the US neon line that opened in 2025 shows Ukraine at 40% of its value.",
+  "published": true,
+  "version": "2026-11-29",
   "chokepoint": {
     "product": "Chip lithography",
-    "stage": "Air separation",
+    "stage": "Air separation and purification",
     "mechanism": "byproduct",
-    "physics": "By-product of steel-plant air separation — captured, not made",
-    "holder": "(was Ukraine)",
-    "share": "~half",
+    "research": true,
+    "physics": "Neon is separated from air by fractional distillation in large air-separation units, many of them built to supply oxygen to steel plants, as a crude mixture with helium that DERA puts at about 50% neon, and is then purified. USGS estimates world output at 800 million litres in 2024",
+    "holder": "Not measured by country (USGS names only the United States); Ukraine before 2022, by estimate",
+    "share": "United States 14% of world neon output in 2024 (USGS, from consultancy data; no other country is named); Ukraine an estimated 50% of neon worldwide in 2022 (USITC staff briefing) and 70% to 75% of crude neon supply in 2015 (DERA, from trade-press estimates). Ukraine 27% of EU imports of neon, krypton and xenon from outside the EU by value in 2019 and 0.9% in 2025 (Eurostat)",
     "control": "—",
     "conf": "estimate"
   },
-  "published": true,
   "related": [
-    {
-      "href": "../silicon-chip/silicon-chain",
-      "label": "Silicon-chip chain"
-    },
     {
       "href": "../helium-chain/helium-chain",
       "label": "Helium chain"
-    }
-  ],
-  "accent": "#7a4a7a",
-  "eyebrow": "Product-chain pilot · the gas inside the lithography laser",
-  "h1": "Chip lithography runs on a gas that Ukraine once supplied half the world's supply of",
-  "deck": "Deep-ultraviolet lithography — the step that patterns most of the world's chips — uses excimer lasers whose light comes from neon gas. Neon is a by-product of the air-separation units at large steel plants, and a strikingly large share of the semiconductor-grade supply came from Ukraine. The 2022 invasion showed how thin that link was.",
-  "byline": "air-separation (steel plant) ≠ crude neon ≠ semiconductor-grade neon (Ukraine-heavy) ≠ the lithography laser",
-  "correction": "Neon looks trivial — it is 'just' a noble gas in the air — yet purified, semiconductor-grade neon is a genuine chokepoint under chipmaking. It is captured as a by-product of the air-separation plants attached to steelworks, and before 2022 roughly half of it came from Ukraine (with Russian feedstock links). The war spiked prices many-fold and forced a scramble to diversify — a thin, invisible dependency the customs data cannot even see.",
-  "stats": [
-    {
-      "v": "~half",
-      "l": "Ukraine's estimated pre-2022 share of semiconductor-grade neon",
-      "conf": "measured"
     },
     {
-      "v": "lithography",
-      "l": "neon is the medium in DUV excimer lasers that pattern chips",
-      "conf": "measured"
+      "href": "../semiconductor-inputs-chain/semiconductor-inputs-chain",
+      "label": "Semiconductor inputs"
     },
     {
-      "v": "steel by-product",
-      "l": "captured at air-separation units, historically ex-Soviet steelworks",
-      "conf": "measured"
-    },
-    {
-      "v": "2022 shock",
-      "l": "the invasion spiked neon prices many-fold and forced diversification",
-      "conf": "estimate"
-    }
-  ],
-  "hops": [
-    {
-      "n": "1 · Air separation",
-      "t": "neon captured as a trace by-product when steel plants separate air for oxygen"
-    },
-    {
-      "n": "2 · Crude neon",
-      "t": "collected and shipped; historically concentrated in Ukraine and Russia"
-    },
-    {
-      "n": "3 · Semiconductor grade",
-      "t": "purified to ultra-high purity for laser use — few qualified suppliers"
-    },
-    {
-      "n": "4 · Lithography",
-      "t": "the working gas in ArF/KrF excimer lasers that expose chip wafers"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · A trace gas that gates chipmaking",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "The Ukraine concentration",
-          "big": "~half",
-          "conf": "measured",
-          "text": "Before 2022, roughly half of the world's semiconductor-grade neon was estimated to come from Ukraine, where companies purified the crude neon captured at steelworks (some feedstock linked to Russian plants). A material almost no one lists as critical turned out to sit under the most advanced step in electronics — and in an active war zone.",
-          "note": "CSIS; industry estimates."
-        },
-        {
-          "kind": "text",
-          "h3": "Why neon, specifically",
-          "text": "Deep-ultraviolet lithography uses excimer lasers — argon-fluoride (193 nm) and krypton-fluoride (248 nm) — in which neon is the bulk buffer gas. The volumes per fab are small, but the purity and reliability requirements are extreme and the qualified supplier list is short, which is exactly what makes a cheap, abundant-in-air gas into a chokepoint.",
-          "flag": "abundant in air, scarce at grade"
-        }
-      ]
-    },
-    {
-      "h2": "2 · The shock, and the response",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "2022: prices spiked, buyers scrambled",
-          "conf": "estimate",
-          "text": "When Russia invaded Ukraine, neon output was disrupted and prices rose many-fold. Chipmakers had stockpiled and quickly moved to diversify — US, Korean and Chinese air-separation and purification capacity expanded, and steelmakers added neon recovery. The chokepoint is being rebuilt away from one region, but it revealed how invisible such a dependency can be until it breaks.",
-          "note": "CSIS; industry reporting.",
-          "flag": "diversifying after the break"
-        }
-      ]
-    },
-    {
-      "h2": "3 · The wider specialty-gas basket",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Neon is one of several thin links",
-          "text": "The same story applies to other electronic specialty gases and rare gases — krypton and xenon (also air-separation by-products), and fluorinated process gases (tied to the fluorine chain). Each is small in volume, high in purity, and concentrated among few suppliers. Together they are a quiet, distributed set of chokepoints under semiconductor manufacturing that rarely appear on critical-materials lists.",
-          "flag": "small volumes, outsized leverage"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries neon only inside the shared 'rare gases' line (280429), together with helium, krypton and xenon, so semiconductor-grade neon cannot be isolated in customs data — the dependency that matters is literally invisible in trade statistics. Read the shares below as the whole rare-gas basket, not a neon series.",
-  "method": [
-    {
-      "stage": "Source",
-      "lens": "air-separation by-product",
-      "why": "captured at steelworks; historically Ukraine-heavy"
-    },
-    {
-      "stage": "Grade",
-      "lens": "semiconductor-purity supply",
-      "why": "few qualified suppliers — the real chokepoint"
-    },
-    {
-      "stage": "Shock",
-      "lens": "2022 price spike & diversification",
-      "why": "revealed and then loosened the dependency"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 280429 rare gases",
-      "why": "neon not separable from helium/krypton/xenon — flagged"
+      "href": "../silicon-chip/silicon-chain",
+      "label": "From silicon to chips"
     }
   ],
   "sources": {
-    "usgs_helium": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Helium (rare-gas context)",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf"
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Helium and rare gases",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf",
+      "vintage": "February 2026"
     },
-    "csis_neon": {
-      "title": "CSIS, Semiconductors and the Ukraine war — neon supply",
-      "year": 2022,
-      "url": "https://www.csis.org/analysis/semiconductor-supply-chain-and-russias-invasion-ukraine"
+    "usitc2022": {
+      "title": "US International Trade Commission, Executive Briefings on Trade: Ukraine, Neon, and Semiconductors (Office of Industries staff)",
+      "url": "https://www.usitc.gov/publications/332/executive_briefings/ebot_decarlo_goodman_ukraine_neon_and_semiconductors.pdf",
+      "vintage": "April 2022 (read from the Internet Archive copy; the site refused direct download)"
     },
-    "iea_semi": {
-      "title": "IEA / industry analyses of semiconductor specialty gases",
-      "year": 2023,
-      "url": "https://www.iea.org/reports/the-state-of-clean-technology-manufacturing"
+    "usitc_wp2022": {
+      "title": "US International Trade Commission, Economics Working Paper 2022-07-C, A PE Model of Neon Exports from Ukraine (staff)",
+      "url": "https://www.usitc.gov/publications/332/working_papers/ecwp_2022-07-c_as_pdf.pdf",
+      "vintage": "July 2022 (read from the Internet Archive copy)"
+    },
+    "jrc2022": {
+      "title": "European Commission Joint Research Centre, Raw Materials and the war in Ukraine: Rare Gases (Krypton, Neon, Xenon), impact assessment for supply security, JRC130349",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC130349/JRC130349_01.pdf",
+      "vintage": "2022"
+    },
+    "dera2018": {
+      "title": "German Mineral Resources Agency (DERA) at BGR, Edelgase: Versorgung wirklich kritisch? DERA Rohstoffinformationen 39",
+      "url": "https://opac.geologie.ac.at/ais312/dokumente/rohstoffinformationen-39.pdf",
+      "vintage": "data as of October 2018 (library copy of the Geological Survey of Austria; the DERA site refused download)"
+    },
+    "census": {
+      "title": "US Census Bureau, international trade API, HTS 2804.29.0020 (neon, from 2025), 2804.29.0050 (other rare gases, to 2024), 2804.29.0030 and 0055, general imports and exports by country",
+      "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+      "vintage": "retrieved 29 November 2026; 2026 to September"
+    },
+    "comext": {
+      "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409), CN 2804 29 90 (neon, krypton and xenon), EU27 trade with countries outside the EU",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+      "vintage": "retrieved 29 November 2026"
+    },
+    "japan_tariff": {
+      "title": "Japan Customs, Japan's tariff schedule, chapter 28 (statistical codes 2804.29-100 and -200)",
+      "url": "https://www.customs.go.jp/english/tariff/2026_10_31/data/e_28.htm",
+      "vintage": "schedule of 31 October 2026"
+    },
+    "micron": {
+      "title": "Micron Technology, Statement on noble gas supply (company statement)",
+      "url": "https://www.micron.com/about/blog/company/insights/statement-on-noble-gas-supply",
+      "vintage": "dated 02/01/2022 on the company site"
+    },
+    "gigaphoton": {
+      "title": "Gigaphoton, Gigaphoton Develops Gas Recycling System for ArF Excimer Lasers (company statement)",
+      "url": "https://www.gigaphoton.com/en/news/10052",
+      "vintage": "30 September 2026"
+    },
+    "posco": {
+      "title": "POSCO Group Newsroom, POSCO Zhongtai Air Solution launched, signaling the start of high purity rare gas business (company statement)",
+      "url": "https://newsroom.posco.com/en/posco-zhongtai-air-solution-launched-signaling-the-start-of-high-purity-rare-gas-business/",
+      "vintage": "4 September 2024"
+    },
+    "ingas": {
+      "title": "Ingas LLC, company website, neon product page (company statement)",
+      "url": "https://ingas.ua/en/production/neon/",
+      "vintage": "retrieved 29 November 2026"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026 release, data to 2024"
+    }
+  },
+  "inputs": {
+    "usgs_rare_gases": {
+      "source": "mcs2026",
+      "unit": "million litres",
+      "production_table_footnote": "Source: Intelligas Consulting LLC and TECHCET CA LLC.",
+      "production_estimated": true,
+      "neon": {
+        "United States": {
+          "2024": 112,
+          "2025": 110
+        },
+        "Other countries": {
+          "2024": 688,
+          "2025": 700
+        },
+        "World": {
+          "2024": 800,
+          "2025": 800
+        }
+      },
+      "krypton": {
+        "United States": {
+          "2024": 1.5,
+          "2025": 1.5
+        },
+        "Other countries": {
+          "2024": 110,
+          "2025": 110
+        },
+        "World": {
+          "2024": 112,
+          "2025": 110
+        }
+      },
+      "xenon": {
+        "United States": {
+          "2024": 0.1,
+          "2025": 0.1
+        },
+        "Other countries": {
+          "2024": 12,
+          "2025": 12
+        },
+        "World": {
+          "2024": 12,
+          "2025": 12
+        }
+      },
+      "us_neon": {
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "sold_or_used": [
+          120,
+          120,
+          120,
+          112,
+          110
+        ],
+        "imports": [
+          60,
+          75,
+          95,
+          113,
+          120
+        ],
+        "exports_neon_krypton_xenon": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "apparent_consumption": [
+          180,
+          190,
+          210,
+          225,
+          230
+        ],
+        "net_import_reliance_pct": [
+          33,
+          39,
+          45,
+          50,
+          52
+        ],
+        "estimated": "2021 to 2023 sales, all import and export figures, and 2025 are USGS estimates; 2024 sales, imports and consumption carry the consultancy footnote",
+        "exports_note": "printed as a dash, which the USGS key defines as zero, in every year"
+      },
+      "us_neon_end_use_2025": {
+        "lamps": 0.53,
+        "semiconductors": 0.32,
+        "plasma displays": 0.12,
+        "other": 0.03
+      },
+      "us_krypton_imports": [
+        17,
+        18,
+        19,
+        19,
+        19
+      ],
+      "us_xenon_imports": [
+        3.8,
+        3.8,
+        3.9,
+        4,
+        4
+      ],
+      "us_rare_gas_operations": "Other rare gases were produced from a small number of operations in seven States.",
+      "history_note": "The 2023, 2024 and 2025 editions (helium chapter) print no neon figure; the 2026 edition is the first read that does."
+    },
+    "helium_price": {
+      "source": "mcs2026",
+      "usd_per_m3_2025": 12,
+      "m3_per_1000_ft3": 27.737,
+      "tonnes_per_1000_ft3": 0.0047
+    },
+    "usitc": {
+      "source": "usitc2022",
+      "ukraine_share_world_neon_2022": 0.5,
+      "ukraine_share_chipmakers_2014": 0.7,
+      "ukraine_share_us_imports_up_to": 0.9,
+      "semiconductor_share_of_laser_demand_up_to": 0.9,
+      "qualification_months": [
+        3,
+        18
+      ],
+      "ukraine_share_lost_since_2014": 0.2,
+      "basis": "staff briefing; its sources are press and trade reports listed on page 2; the figure on Ukrainian exports uses Ukraine's HS 2804.29 records"
+    },
+    "usitc_wp": {
+      "source": "usitc_wp2022",
+      "ukraine_exports_m3": {
+        "2014": 251324,
+        "2015": 162116,
+        "2021": 203144
+      },
+      "ukraine_auv_usd_m3": {
+        "2014": 50.86,
+        "2015": 173.97,
+        "2021": 228.17
+      },
+      "ukraine_share": {
+        "2014": 0.7,
+        "2021": 0.5
+      },
+      "modelled_price_rise_2022": 0.84,
+      "code": "HS 2804.29, Ukraine's own export records"
+    },
+    "jrc": {
+      "source": "jrc2022",
+      "eu_imports_from_russia_ukraine_2021": 0.47,
+      "eu_share_range_2016_2021": [
+        0.39,
+        0.54
+      ],
+      "korea_neon_from_ukraine_russia_2019_2021": 0.34,
+      "us_rare_gases_from_ukraine_2018_2021": 0.27,
+      "us_rare_gases_from_russia_2018_2021": 0.19,
+      "estimate_range_ukraine_neon": [
+        0.4,
+        0.7
+      ],
+      "crude_rare_gases_ukraine_russia_betzendahl": [
+        0.1,
+        0.15
+      ],
+      "laser_savings_range": [
+        0.25,
+        0.7
+      ],
+      "korea_first_plant_nm3": 22000
+    },
+    "dera": {
+      "source": "dera2018",
+      "crude_neon_2017_ml": 720,
+      "pure_neon_2017_ml": 360,
+      "crude_capacity_2017_ml": 853,
+      "crude_neon_2015_ml": 415,
+      "demand_2015_ml": 477,
+      "ukraine_share_crude_supply_2015": [
+        0.7,
+        0.75
+      ],
+      "iceblick_neon_share": {
+        "2007": 0.7,
+        "2010": 0.65,
+        "2012": 0.65,
+        "2015": 0.5
+      },
+      "ex_soviet_share_2007": 0.7,
+      "crude_neon_neon_content": 0.5,
+      "laser_share_of_demand": [
+        0.8,
+        0.9
+      ],
+      "semiconductor_laser_share_of_demand": [
+        0.7,
+        0.75
+      ],
+      "korea_neon_imports_kg": {
+        "2015": 51404,
+        "2016": 63599,
+        "2017": 95528
+      },
+      "korea_neon_origins_2017": {
+        "United States": 0.466,
+        "Ukraine": 0.297,
+        "China": 0.236,
+        "Taiwan": 0.001
+      },
+      "cymer_reduction": 0.7,
+      "gigaphoton_recycling_up_to": 0.5,
+      "software_saving": [
+        0.2,
+        0.25
+      ],
+      "lines_that_split_neon": [
+        "Bahrain",
+        "Qatar",
+        "Panama",
+        "South Korea"
+      ]
+    },
+    "companies": {
+      "gigaphoton_kl_per_unit_year": 470,
+      "gigaphoton_lasers_per_unit": 5,
+      "gigaphoton_recycling_rate": 0.5
+    },
+    "census": {
+      "neon_line_imports": {
+        "2025": {
+          "total_usd": 901563,
+          "total_km3": 29,
+          "China": [
+            13,
+            210744
+          ],
+          "Taiwan": [
+            1,
+            6177
+          ],
+          "Germany": [
+            2,
+            320915
+          ],
+          "Ukraine": [
+            13,
+            363727
+          ]
+        },
+        "2026_jan_sep": {
+          "total_usd": 245763,
+          "total_km3": 20,
+          "China": [
+            14,
+            140864
+          ],
+          "Ukraine": [
+            3,
+            93978
+          ],
+          "Canada": [
+            3,
+            10921
+          ]
+        }
+      },
+      "other_line_imports": {
+        "2019": {
+          "total_usd": 26480435,
+          "total_km3": 12159,
+          "China": [
+            234,
+            368703
+          ],
+          "South Korea": [
+            220,
+            365990
+          ],
+          "Taiwan": [
+            10,
+            7030
+          ],
+          "France": [
+            982,
+            5776415
+          ],
+          "Germany": [
+            5354,
+            6864823
+          ],
+          "Russia": [
+            1947,
+            6381563
+          ],
+          "Ukraine": [
+            2798,
+            5880235
+          ]
+        },
+        "2021": {
+          "total_usd": 28556538,
+          "total_km3": 18731,
+          "China": [
+            9296,
+            6556526
+          ],
+          "South Korea": [
+            1,
+            198410
+          ],
+          "Taiwan": [
+            107,
+            268580
+          ],
+          "Japan": [
+            1,
+            33000
+          ],
+          "France": [
+            855,
+            2630473
+          ],
+          "Germany": [
+            1458,
+            4553781
+          ],
+          "Russia": [
+            5026,
+            5732427
+          ],
+          "Ukraine": [
+            1563,
+            7486898
+          ],
+          "Canada": [
+            35,
+            157260
+          ]
+        },
+        "2022": {
+          "total_usd": 78166414,
+          "total_km3": 29616,
+          "China": [
+            14557,
+            30788239
+          ],
+          "South Korea": [
+            469,
+            2880040
+          ],
+          "Taiwan": [
+            3219,
+            3862968
+          ],
+          "Japan": [
+            1,
+            20150
+          ],
+          "France": [
+            152,
+            1763608
+          ],
+          "Germany": [
+            5701,
+            16962783
+          ],
+          "Switzerland": [
+            594,
+            1800500
+          ],
+          "Ukraine": [
+            4516,
+            17581680
+          ],
+          "Canada": [
+            116,
+            305994
+          ]
+        },
+        "2023": {
+          "total_usd": 55235362,
+          "total_km3": 20557,
+          "United Arab Emirates": [
+            1851,
+            7707738
+          ],
+          "China": [
+            8296,
+            15291752
+          ],
+          "South Korea": [
+            946,
+            4847951
+          ],
+          "Taiwan": [
+            96,
+            369936
+          ],
+          "Japan": [
+            1,
+            818934
+          ],
+          "France": [
+            1013,
+            6036810
+          ],
+          "Germany": [
+            7685,
+            12597890
+          ],
+          "Switzerland": [
+            233,
+            1509500
+          ],
+          "Russia": [
+            7,
+            134763
+          ],
+          "Ukraine": [
+            366,
+            4255878
+          ],
+          "Canada": [
+            6,
+            65675
+          ]
+        },
+        "2024": {
+          "total_usd": 19998804,
+          "total_km3": 2261,
+          "China": [
+            607,
+            3346327
+          ],
+          "South Korea": [
+            812,
+            4700845
+          ],
+          "Taiwan": [
+            25,
+            539675
+          ],
+          "France": [
+            302,
+            1997549
+          ],
+          "Germany": [
+            50,
+            3757543
+          ],
+          "Switzerland": [
+            190,
+            2485805
+          ],
+          "Russia": [
+            21,
+            233668
+          ],
+          "Ukraine": [
+            185,
+            2708327
+          ],
+          "Canada": [
+            25,
+            38185
+          ]
+        }
+      },
+      "split_2025_imports": {
+        "2804290030": {
+          "total_usd": 1127444,
+          "total_km3": 42,
+          "China": [
+            2,
+            17520
+          ],
+          "Germany": [
+            39,
+            1102368
+          ]
+        },
+        "2804290055": {
+          "total_usd": 9559517,
+          "total_km3": 1777,
+          "China": [
+            380,
+            2344718
+          ],
+          "South Korea": [
+            716,
+            683404
+          ],
+          "Taiwan": [
+            9,
+            1043880
+          ],
+          "Japan": [
+            1,
+            5000
+          ],
+          "France": [
+            377,
+            1503306
+          ],
+          "Switzerland": [
+            18,
+            1565173
+          ],
+          "Russia": [
+            6,
+            116545
+          ],
+          "Ukraine": [
+            93,
+            1118987
+          ],
+          "Canada": [
+            7,
+            27738
+          ]
+        }
+      },
+      "other_line_exports": {
+        "2021": {
+          "total_usd": 46199618,
+          "total_km3": 368441,
+          "United Arab Emirates": [
+            33,
+            49360
+          ],
+          "China": [
+            186,
+            1699508
+          ],
+          "South Korea": [
+            192488,
+            26873053
+          ],
+          "Taiwan": [
+            103,
+            1505599
+          ],
+          "Japan": [
+            13360,
+            3719078
+          ],
+          "France": [
+            65,
+            7126
+          ],
+          "Germany": [
+            3,
+            134114
+          ],
+          "Switzerland": [
+            1,
+            12035
+          ],
+          "Canada": [
+            1192,
+            1410863
+          ]
+        },
+        "2024": {
+          "total_usd": 61463187,
+          "total_km3": 440201,
+          "United Arab Emirates": [
+            36,
+            113783
+          ],
+          "China": [
+            3218,
+            1532104
+          ],
+          "South Korea": [
+            1961,
+            28323454
+          ],
+          "Taiwan": [
+            129,
+            1631429
+          ],
+          "Japan": [
+            3493,
+            7576622
+          ],
+          "France": [
+            2,
+            122722
+          ],
+          "Germany": [
+            18,
+            75540
+          ],
+          "Canada": [
+            31103,
+            13386364
+          ]
+        },
+        "2025": {
+          "total_usd": 26423163,
+          "total_km3": 73162,
+          "United Arab Emirates": [
+            101,
+            93852
+          ],
+          "China": [
+            108,
+            425356
+          ],
+          "South Korea": [
+            2313,
+            7427418
+          ],
+          "Taiwan": [
+            143,
+            1191061
+          ],
+          "Japan": [
+            1862,
+            3457295
+          ],
+          "France": [
+            123,
+            41279
+          ],
+          "Germany": [
+            21,
+            22772
+          ],
+          "Canada": [
+            16922,
+            4039690
+          ]
+        }
+      },
+      "source": "census",
+      "unit": "US dollars (general imports, customs value; total exports, free alongside ship); quantity in thousand cubic metres (KM3)",
+      "lines": {
+        "2804290010": "Helium",
+        "2804290050": "Other rare gases (to December 2024)",
+        "2804290020": "Other rare gases, neon (from January 2025)",
+        "2804290030": "Other rare gases, isotopically pure rare gases having a purity of 99 percent or more by volume (from January 2025)",
+        "2804290055": "Other rare gases, nesoi (from January 2025)"
+      },
+      "neon_line_first_month": "2025-01",
+      "exports_neon_line": "none: exports still use 2804.29.0050 in 2025 and 2026",
+      "absent_means": "a country not returned by the API for a year had no recorded trade on that line"
+    },
+    "comext": {
+      "imports": {
+        "2019": {
+          "total_eur": 13651299,
+          "total_100kg": 4832.46,
+          "Ukraine": 3733945,
+          "Russia": 1552011,
+          "China": 2592242,
+          "United States": 1690747,
+          "Switzerland": 254931,
+          "United Kingdom": 2639127,
+          "South Korea": 282233,
+          "Japan": 203825,
+          "Norway": 40940,
+          "Hong Kong": 13092
+        },
+        "2021": {
+          "total_eur": 18018523,
+          "total_100kg": 8644.93,
+          "Ukraine": 4707233,
+          "Russia": 4092432,
+          "China": 5225538,
+          "United States": 1203973,
+          "Switzerland": 688959,
+          "United Kingdom": 389574,
+          "South Korea": 99167,
+          "Japan": 16161,
+          "Norway": 51852,
+          "Hong Kong": 509831
+        },
+        "2022": {
+          "total_eur": 26924809,
+          "total_100kg": 13705.98,
+          "Ukraine": 4807841,
+          "Russia": 223018,
+          "China": 7341266,
+          "United States": 4969274,
+          "Switzerland": 1836284,
+          "United Kingdom": 355725,
+          "South Korea": 245821,
+          "Japan": 1874,
+          "Norway": 446798,
+          "Hong Kong": 3852984
+        },
+        "2023": {
+          "total_eur": 26358368,
+          "total_100kg": 10196.19,
+          "Ukraine": 4327162,
+          "Russia": 0,
+          "China": 12475372,
+          "United States": 3652903,
+          "Switzerland": 3208808,
+          "United Kingdom": 520533,
+          "South Korea": 414573,
+          "Japan": 2218,
+          "Norway": 143351,
+          "Hong Kong": 67571
+        },
+        "2024": {
+          "total_eur": 15019170,
+          "total_100kg": 27137.87,
+          "Ukraine": 569777,
+          "Russia": 0,
+          "China": 6251431,
+          "United States": 1370373,
+          "Switzerland": 4422562,
+          "United Kingdom": 284660,
+          "South Korea": 229820,
+          "Japan": 23165,
+          "Norway": 322346,
+          "Hong Kong": 16186
+        },
+        "2025": {
+          "total_eur": 9651503,
+          "total_100kg": 3105.8,
+          "Ukraine": 86701,
+          "Russia": 0,
+          "China": 1010241,
+          "United States": 4841431,
+          "Switzerland": 1779295,
+          "United Kingdom": 454183,
+          "South Korea": 337642,
+          "Japan": 4380,
+          "Norway": 963466,
+          "Hong Kong": 10151
+        }
+      },
+      "exports": {
+        "2019": {
+          "total_eur": 31598367,
+          "total_100kg": 5647.93,
+          "Ukraine": 91749,
+          "Russia": 229715,
+          "China": 1083921,
+          "United States": 10831253,
+          "Switzerland": 1248578,
+          "United Kingdom": 1593004,
+          "South Korea": 6094269,
+          "Japan": 3274809,
+          "Norway": 471443,
+          "Hong Kong": 1659
+        },
+        "2021": {
+          "total_eur": 47273162,
+          "total_100kg": 4781.35,
+          "Ukraine": 214425,
+          "Russia": 1700800,
+          "China": 973596,
+          "United States": 9833949,
+          "Switzerland": 3372931,
+          "United Kingdom": 1621812,
+          "South Korea": 14554438,
+          "Japan": 5672008,
+          "Norway": 222157,
+          "Hong Kong": 296378
+        },
+        "2022": {
+          "total_eur": 72668144,
+          "total_100kg": 5050.8,
+          "Ukraine": 2252369,
+          "Russia": 24205,
+          "China": 255322,
+          "United States": 15878592,
+          "Switzerland": 2302171,
+          "United Kingdom": 3969020,
+          "South Korea": 14355184,
+          "Japan": 13098498,
+          "Norway": 233643,
+          "Hong Kong": 7912183
+        },
+        "2023": {
+          "total_eur": 50588002,
+          "total_100kg": 3887.26,
+          "Ukraine": 881368,
+          "Russia": 0,
+          "China": 128425,
+          "United States": 13497206,
+          "Switzerland": 1568108,
+          "United Kingdom": 2196752,
+          "South Korea": 15466061,
+          "Japan": 7994872,
+          "Norway": 255153,
+          "Hong Kong": 21213
+        },
+        "2024": {
+          "total_eur": 37093118,
+          "total_100kg": 3811.26,
+          "Ukraine": 0,
+          "Russia": 0,
+          "China": 4837,
+          "United States": 7894328,
+          "Switzerland": 845469,
+          "United Kingdom": 926555,
+          "South Korea": 12226135,
+          "Japan": 11539313,
+          "Norway": 184719,
+          "Hong Kong": 18873
+        },
+        "2025": {
+          "total_eur": 43168471,
+          "total_100kg": 3909.93,
+          "Ukraine": 0,
+          "Russia": 0,
+          "China": 14294,
+          "United States": 1914507,
+          "Switzerland": 1079550,
+          "United Kingdom": 1361421,
+          "South Korea": 20457598,
+          "Japan": 14532330,
+          "Norway": 218926,
+          "Hong Kong": 3820
+        }
+      },
+      "source": "comext",
+      "unit": "euros; customs net weight in 100 kg",
+      "code": "28042990",
+      "label": "Neon, krypton and xenon"
+    },
+    "japan": {
+      "source": "japan_tariff",
+      "lines": {
+        "2804.29-100": "Helium",
+        "2804.29-200": "Other"
+      }
+    },
+    "quotes": {
+      "mcs_fractional": {
+        "source": "mcs2026",
+        "text": "Rare gases are produced through fractional distillation in air separation units."
+      },
+      "mcs_air": {
+        "source": "mcs2026",
+        "text": "Rare gases are extracted from the atmospheric air."
+      },
+      "mcs_depletion": {
+        "source": "mcs2026",
+        "text": "No depletion allowances for rare gases as they are extracted from the air."
+      },
+      "mcs_end_use": {
+        "source": "mcs2026",
+        "text": "Neon was used for, in decreasing quantity of use, lamps (53%), semiconductors (32%), plasma displays (12%), and other (3%)."
+      },
+      "mcs_import_sources": {
+        "source": "mcs2026",
+        "text": "Import sources data for other rare gases were not available."
+      },
+      "mcs_prices": {
+        "source": "mcs2026",
+        "text": "Price data for rare gases were unavailable."
+      },
+      "mcs_new_asu": {
+        "source": "mcs2026",
+        "text": "Several new air separation units capable of producing rare gases began operations or entered development globally, with most of these projects concentrated in Asia."
+      },
+      "mcs_limited": {
+        "source": "mcs2026",
+        "text": "Rare gas supply from Russia and Ukraine continued to be limited owing to the conflict between Russia and Ukraine."
+      },
+      "mcs_recovery": {
+        "source": "mcs2026",
+        "text": "Some air separation units processed industrial gas streams to increase rare gas recovery."
+      },
+      "mcs_lighting": {
+        "source": "mcs2026",
+        "text": "Rare gases can be substituted for each other in lighting uses."
+      },
+      "mcs_footnote": {
+        "source": "mcs2026",
+        "text": "Source: Intelligas Consulting LLC and TECHCET CA LLC."
+      },
+      "usitc_half": {
+        "source": "usitc2022",
+        "text": "As of 2022, Ukraine supplies an estimated 50 percent of neon worldwide, which is largely attributable to the legacy of the Soviet steel industry."
+      },
+      "usitc_us90": {
+        "source": "usitc2022",
+        "text": "Over the past decade, it has been estimated that Ukraine has supplied up to 90 percent of U.S. imports of neon."
+      },
+      "usitc_2014": {
+        "source": "usitc2022",
+        "text": "Ukraine supplied about 70 percent of neon to chipmakers globally in 2014."
+      },
+      "usitc_lost": {
+        "source": "usitc2022",
+        "text": "After 2014, some chip manufacturers diversified their neon sources, and Ukraine has since lost about 20 percent of global market share."
+      },
+      "usitc_views": {
+        "source": "usitc2022",
+        "text": "The views expressed solely represent the opinions and professional research of the author."
+      },
+      "usitc_stopped": {
+        "source": "usitc2022",
+        "text": "As of March 11, 2022, Cryoin and Ingas, have been unable to continue production."
+      },
+      "usitc_laser": {
+        "source": "usitc2022",
+        "text": "The semiconductor industry accounts for up to 90 percent of neon gas laser demand."
+      },
+      "usitc_buffer": {
+        "source": "usitc2022",
+        "text": "Within the gas mixture, neon is typically a buffer and carrier gas that helps minimize defects during the photolithography process, increasing the overall yield of usable chips."
+      },
+      "usitc_qualify": {
+        "source": "usitc2022",
+        "text": "Qualification of a gas source can take 3 to 18 months, and if a customer were to switch sources, the process would have to be redone."
+      },
+      "usitc_asu": {
+        "source": "usitc2022",
+        "text": "Large ASUs have historically been co-located with steel manufacturing, as the basic oxygen steelmaking process requires a high volume of pure oxygen obtained through this type of gas separation."
+      },
+      "usitc_overstated": {
+        "source": "usitc2022",
+        "text": "Data may be overstated as HS heading 2804.29 contains trade other rare gases isolated via air separation (i.e., krypton and xenon)."
+      },
+      "wp_data": {
+        "source": "usitc_wp2022",
+        "text": "All of the data used in the model are from DeCarlo and Goodman (2022)."
+      },
+      "wp_share": {
+        "source": "usitc_wp2022",
+        "text": "There was also a significant reduction in the Ukraine’s global market share between 2014 and 2021, from 70% to 50%, which indicates supply chain diversification over this period."
+      },
+      "wp_views": {
+        "source": "usitc_wp2022",
+        "text": "These papers are not meant to represent in any way the views of the U.S. International Trade Commission or any of its individual Commissioners."
+      },
+      "jrc_transparent": {
+        "source": "jrc2022",
+        "text": "Transparent data on the global supply of each rare gas are unavailable."
+      },
+      "jrc_not_published": {
+        "source": "jrc2022",
+        "text": "Production data for rare gases are not published, and available information is minimal"
+      },
+      "jrc_range": {
+        "source": "jrc2022",
+        "text": "Other sources suggest that Ukraine represents between 40% and 70% of the world’s neon production and accounts for almost 70% of the world’s neon gas capacity."
+      },
+      "jrc_crude": {
+        "source": "jrc2022",
+        "text": "Other estimates suggest that at present Ukraine accounts for 10% and Russia for 15% of total global production of all crude rare gases (Betzendahl, 2022)."
+      },
+      "jrc_russian_feed": {
+        "source": "jrc2022",
+        "text": "Also, Russian crude neon is purified in Ukraine and is reportedly being released into the atmosphere due to a lack of storage capacity (Betzendahl, 2022)."
+      },
+      "jrc_eu47": {
+        "source": "jrc2022",
+        "text": "The EU sourced 47% of its rare gases imports from Russia and Ukraine in 2021 (Figure 9)."
+      },
+      "jrc_net_exporter": {
+        "source": "jrc2022",
+        "text": "Finally, it is noted that the EU is a net exporter of rare gases in value terms."
+      },
+      "jrc_korea_only": {
+        "source": "jrc2022",
+        "text": "South Korea is the only country among the major importers of rare gases which provide trade statistics separately for each of the rare gases."
+      },
+      "jrc_three_quarters": {
+        "source": "jrc2022",
+        "text": "The laser lithography process of chip-making is by far the most significant use of neon (Figure 2) accounting for about three quarters of global demand."
+      },
+      "jrc_helium_no": {
+        "source": "jrc2022",
+        "text": "On the other hand, replacing neon with helium in excimer lasers is not feasible as performance is considerably deteriorated (Ozin, 2022)."
+      },
+      "jrc_prices": {
+        "source": "jrc2022",
+        "text": "Since Russia started the invasion, Ne prices in China soared tenfold in March 2022"
+      },
+      "jrc_disclaimer": {
+        "source": "jrc2022",
+        "text": "The contents of this publication do not necessarily reflect the position or opinion of the European Commission."
+      },
+      "dera_opaque": {
+        "source": "dera2018",
+        "text": "Da der Weltneonmarkt jedoch sehr klein und intransparent ist, ist eine Überprüfung und damit Bewertung der wenigen publizierten Daten zum Angebot von und zur Nachfrage nach Neon nicht möglich."
+      },
+      "dera_basis": {
+        "source": "dera2018",
+        "text": "Die folgende Kurzbeschreibung der Angebotsentwicklung von Neon beruht praktisch ausschließlich auf den Beiträgen von Richard Betzendahl"
+      },
+      "dera_ukraine_2015": {
+        "source": "dera2018",
+        "text": "70 – 75 % des Rohneonangebots stammte aus der Ukraine."
+      },
+      "dera_xenon_price": {
+        "source": "dera2018",
+        "text": "Xenon ist mit weitem Abstand das teuerste Edelgas und gegenwärtig einhundertmal so teuer wie Krypton und Neon"
+      },
+      "dera_crude50": {
+        "source": "dera2018",
+        "text": "Rohneon enthält durchschnittlich 50 % Neon."
+      },
+      "micron": {
+        "source": "micron",
+        "text": "Micron has diversified sourcing for all of our noble gases, and our supply of neon is primarily sourced and originates from various suppliers across the European Union, United States and Asia."
+      },
+      "gigaphoton_volatile": {
+        "source": "gigaphoton",
+        "text": "In recent years, the supply-demand balance of neon gas has become increasingly volatile due to geopolitical risks and global supply chain disruptions."
+      },
+      "gigaphoton_unit": {
+        "source": "gigaphoton",
+        "text": "A single hTGM for ArF unit is capable of reducing gas consumption by up to 470 kiloliters per year and can be connected to up to five ArF lasers."
+      },
+      "posco_imports": {
+        "source": "posco",
+        "text": "Until now, high purity rare gases have mainly been imported from overseas such as from the United States, China, and Ukraine."
+      },
+      "posco_asu": {
+        "source": "posco",
+        "text": "These rare gases exist in extremely small amounts, and can be produced only when there is a large air separation unit in a steel mill."
+      },
+      "ingas": {
+        "source": "ingas",
+        "text": "Ingas LLC gets Neon brand 5.0 HP, 6.0 UHP by the method of low-temperature distillation."
+      }
+    },
+    "trade_boundaries": {
+      "280429": "Rare gases other than argon (HS 2804.29): helium, neon, krypton and xenon in one six-digit line, mostly helium by value, so the figure is not a neon series. Ukraine's exports of the line were {ua} of world exports by value in {year}."
+    }
+  },
+  "results": {
+    "usgs_us_share_of_world": {
+      "2024": 0.14,
+      "2025": 0.1375
+    },
+    "usgs_net_import_reliance": [
+      0.3333333333333333,
+      0.39473684210526316,
+      0.4523809523809524,
+      0.5022222222222222,
+      0.5217391304347826
+    ],
+    "us_neon_line": {
+      "2025": {
+        "Ukraine": {
+          "value": 0.40344046949575346,
+          "volume": 0.4482758620689655
+        },
+        "Germany": {
+          "value": 0.3559540486909955,
+          "volume": 0.06896551724137931
+        },
+        "China": {
+          "value": 0.23375404713813677,
+          "volume": 0.4482758620689655
+        },
+        "Taiwan": {
+          "value": 0.006851434675114218,
+          "volume": 0.034482758620689655
+        }
+      },
+      "2026_jan_sep": {
+        "China": {
+          "value": 0.5731700866281743,
+          "volume": 0.7
+        },
+        "Ukraine": {
+          "value": 0.38239279305672536,
+          "volume": 0.15
+        },
+        "Canada": {
+          "value": 0.04443712031510032,
+          "volume": 0.15
+        }
+      }
+    },
+    "us_neon_line_over_usgs_imports_2025": 0.24166666666666667,
+    "us_other_rare_gases_import_shares": {
+      "2019": {
+        "Ukraine": 0.2220596074044856,
+        "Russia": 0.24099162268293553,
+        "China": 0.013923600575292664,
+        "Germany": 0.2592413228861233,
+        "France": 0.2181389769465645,
+        "South Korea": 0.013821147575559087,
+        "United Arab Emirates": 0.0
+      },
+      "2021": {
+        "Ukraine": 0.26217806934440024,
+        "Russia": 0.20073956443879856,
+        "China": 0.22959806962594695,
+        "Germany": 0.15946544360524376,
+        "France": 0.09211456234645811,
+        "South Korea": 0.006947971074084681,
+        "United Arab Emirates": 0.0
+      },
+      "2022": {
+        "Ukraine": 0.2249262707638091,
+        "Russia": 0.0,
+        "China": 0.3938806633754492,
+        "Germany": 0.21700858632199757,
+        "France": 0.022562222184070002,
+        "South Korea": 0.03684498050531012,
+        "United Arab Emirates": 0.0
+      },
+      "2023": {
+        "Ukraine": 0.07704987974913607,
+        "Russia": 0.002439795723616331,
+        "China": 0.27684714006219424,
+        "Germany": 0.22807653546291595,
+        "France": 0.10929248549145021,
+        "South Korea": 0.08776897307199688,
+        "United Arab Emirates": 0.1395435409656589
+      },
+      "2024": {
+        "Ukraine": 0.13542444838201326,
+        "Russia": 0.011684098709102805,
+        "China": 0.16732635611609575,
+        "Germany": 0.18788838572546637,
+        "France": 0.09988342302869711,
+        "South Korea": 0.23505630636712074,
+        "United Arab Emirates": 0.0
+      },
+      "2025": {
+        "Ukraine": 0.12794675145859818,
+        "Russia": 0.010056932185669202,
+        "China": 0.22202844814404318,
+        "Germany": 0.12281831577515825,
+        "France": 0.12972368180796795,
+        "South Korea": 0.05897248001557403,
+        "United Arab Emirates": 0.0
+      }
+    },
+    "us_other_rare_gases_import_total_usd": {
+      "2019": 26480435,
+      "2021": 28556538,
+      "2022": 78166414,
+      "2023": 55235362,
+      "2024": 19998804,
+      "2025": 11588524
+    },
+    "census_quantity_over_usgs_2021": 231.81930693069307,
+    "us_other_rare_gases_exports": {
+      "2021": {
+        "total_usd": 46199618,
+        "South Korea": 0.5816726233537256,
+        "Japan": 0.08050018941715059
+      },
+      "2024": {
+        "total_usd": 61463187,
+        "South Korea": 0.46081980747272344,
+        "Japan": 0.12327089384414772
+      },
+      "2025": {
+        "total_usd": 26423163,
+        "South Korea": 0.2810949620225255,
+        "Japan": 0.13084334377379422
+      }
+    },
+    "eu_import_shares": {
+      "2019": {
+        "Ukraine": 0.2735230544726916,
+        "Russia": 0.11368962030646314,
+        "China": 0.1898897679993677,
+        "United States": 0.1238524626850529,
+        "Switzerland": 0.01867448658182639,
+        "United Kingdom": 0.1933242396932336,
+        "South Korea": 0.02067444277647131,
+        "Japan": 0.014930813543824657,
+        "Norway": 0.0029989820016395508,
+        "Hong Kong": 0.0009590296132258182
+      },
+      "2021": {
+        "Ukraine": 0.26124410974195833,
+        "Russia": 0.22712361052012975,
+        "China": 0.2900092310562858,
+        "United States": 0.06681862880769972,
+        "Switzerland": 0.038236152874461464,
+        "United Kingdom": 0.02162075104602081,
+        "South Korea": 0.00550361425295514,
+        "Japan": 0.0008969103627417186,
+        "Norway": 0.0028777053479910647,
+        "Hong Kong": 0.02829482749501721
+      },
+      "2022": {
+        "Ukraine": 0.17856546354702088,
+        "Russia": 0.008282992833858171,
+        "China": 0.2726580530246287,
+        "United States": 0.18456116067527165,
+        "Switzerland": 0.0682004466586931,
+        "United Kingdom": 0.01321179288588454,
+        "South Korea": 0.00912990691967397,
+        "Japan": 6.960123653987666e-05,
+        "Norway": 0.01659428670413224,
+        "Hong Kong": 0.1431016279446959
+      },
+      "2023": {
+        "Ukraine": 0.1641665371695243,
+        "Russia": 0.0,
+        "China": 0.47329834684757416,
+        "United States": 0.13858608393357283,
+        "Switzerland": 0.12173773429371651,
+        "United Kingdom": 0.019748301564042205,
+        "South Korea": 0.015728325820475682,
+        "Japan": 8.414785012486358e-05,
+        "Norway": 0.005438538531672371,
+        "Hong Kong": 0.002563550216766076
+      },
+      "2024": {
+        "Ukraine": 0.037936650294257274,
+        "Russia": 0.0,
+        "China": 0.41623012456746944,
+        "United States": 0.09124159324383438,
+        "Switzerland": 0.29446114532294393,
+        "United Kingdom": 0.0189531112571467,
+        "South Korea": 0.015301777661481959,
+        "Japan": 0.0015423621944488277,
+        "Norway": 0.021462304508171888,
+        "Hong Kong": 0.0010776893796394873
+      },
+      "2025": {
+        "Ukraine": 0.00898316044661645,
+        "Russia": 0.0,
+        "China": 0.10467188374701847,
+        "United States": 0.5016245656246493,
+        "Switzerland": 0.1843541881507989,
+        "United Kingdom": 0.04705826646896343,
+        "South Korea": 0.0349833595865846,
+        "Japan": 0.00045381532803750877,
+        "Norway": 0.09982548832031654,
+        "Hong Kong": 0.0010517532865088474
+      }
+    },
+    "eu_import_total_eur": {
+      "2019": 13651299,
+      "2021": 18018523,
+      "2022": 26924809,
+      "2023": 26358368,
+      "2024": 15019170,
+      "2025": 9651503
+    },
+    "eu_exports": {
+      "2019": {
+        "total_eur": 31598367,
+        "South Korea": 0.19286658073184604,
+        "Japan": 0.10363855195428295,
+        "United States": 0.34277888474426543
+      },
+      "2021": {
+        "total_eur": 47273162,
+        "South Korea": 0.30787951100034305,
+        "Japan": 0.11998368122699303,
+        "United States": 0.20802393121069412
+      },
+      "2022": {
+        "total_eur": 72668144,
+        "South Korea": 0.1975443875379561,
+        "Japan": 0.18025089508272016,
+        "United States": 0.21850829161124577
+      },
+      "2023": {
+        "total_eur": 50588002,
+        "South Korea": 0.305725871521868,
+        "Japan": 0.15803889625844483,
+        "United States": 0.26680646529586205
+      },
+      "2024": {
+        "total_eur": 37093118,
+        "South Korea": 0.32960655936230543,
+        "Japan": 0.3110904022681512,
+        "United States": 0.21282459997026942
+      },
+      "2025": {
+        "total_eur": 43168471,
+        "South Korea": 0.47390138047743224,
+        "Japan": 0.33664222205136707,
+        "United States": 0.04434965973198356
+      }
+    },
+    "eu_ukraine_russia_2021": 0.4883677202620881,
+    "basket": {
+      "ukraine": {
+        "2017": {
+          "kusd": 26324,
+          "tonnes": 363.2,
+          "destinations_value": [
+            {
+              "name": "United States",
+              "share": 0.4053
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.1818
+            },
+            {
+              "name": "Japan",
+              "share": 0.1207
+            },
+            {
+              "name": "Germany",
+              "share": 0.1144
+            },
+            {
+              "name": "South Korea",
+              "share": 0.1059
+            },
+            {
+              "name": "Poland",
+              "share": 0.0193
+            }
+          ]
+        },
+        "2018": {
+          "kusd": 21342,
+          "tonnes": 278.6,
+          "destinations_value": [
+            {
+              "name": "United States",
+              "share": 0.3639
+            },
+            {
+              "name": "South Korea",
+              "share": 0.1801
+            },
+            {
+              "name": "Germany",
+              "share": 0.115
+            },
+            {
+              "name": "Japan",
+              "share": 0.0841
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0737
+            },
+            {
+              "name": "France",
+              "share": 0.0603
+            }
+          ]
+        },
+        "2019": {
+          "kusd": 20024,
+          "tonnes": 237.5,
+          "destinations_value": [
+            {
+              "name": "United States",
+              "share": 0.2989
+            },
+            {
+              "name": "South Korea",
+              "share": 0.191
+            },
+            {
+              "name": "China",
+              "share": 0.1029
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0956
+            },
+            {
+              "name": "Austria",
+              "share": 0.0704
+            },
+            {
+              "name": "France",
+              "share": 0.0608
+            }
+          ]
+        },
+        "2020": {
+          "kusd": 29754,
+          "tonnes": 238.3,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.444
+            },
+            {
+              "name": "United States",
+              "share": 0.2966
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0766
+            },
+            {
+              "name": "China",
+              "share": 0.0687
+            },
+            {
+              "name": "Germany",
+              "share": 0.0468
+            },
+            {
+              "name": "Austria",
+              "share": 0.0319
+            }
+          ]
+        },
+        "2021": {
+          "kusd": 47784,
+          "tonnes": 205.4,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.4861
+            },
+            {
+              "name": "United States",
+              "share": 0.1769
+            },
+            {
+              "name": "China",
+              "share": 0.1097
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0675
+            },
+            {
+              "name": "Austria",
+              "share": 0.0439
+            },
+            {
+              "name": "Singapore",
+              "share": 0.0288
+            }
+          ]
+        },
+        "2022": {
+          "kusd": 58381,
+          "tonnes": 101.0,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.4299
+            },
+            {
+              "name": "United States",
+              "share": 0.2458
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0803
+            },
+            {
+              "name": "Japan",
+              "share": 0.0764
+            },
+            {
+              "name": "Germany",
+              "share": 0.0754
+            },
+            {
+              "name": "China",
+              "share": 0.0622
+            }
+          ]
+        },
+        "2023": {
+          "kusd": 19848,
+          "tonnes": 70.9,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.4999
+            },
+            {
+              "name": "Austria",
+              "share": 0.1109
+            },
+            {
+              "name": "United States",
+              "share": 0.0879
+            },
+            {
+              "name": "China",
+              "share": 0.0689
+            },
+            {
+              "name": "Japan",
+              "share": 0.055
+            },
+            {
+              "name": "Germany",
+              "share": 0.0485
+            }
+          ]
+        },
+        "2024": {
+          "kusd": 2151,
+          "tonnes": 27.8,
+          "destinations_value": [
+            {
+              "name": "United States",
+              "share": 0.3233
+            },
+            {
+              "name": "Belgium",
+              "share": 0.1869
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.1661
+            },
+            {
+              "name": "South Korea",
+              "share": 0.1226
+            },
+            {
+              "name": "Moldova",
+              "share": 0.0714
+            },
+            {
+              "name": "United Kingdom",
+              "share": 0.0297
+            }
+          ]
+        }
+      },
+      "china": {
+        "2017": {
+          "kusd": 20121,
+          "tonnes": 1197.1,
+          "destinations_value": [
+            {
+              "name": "United States",
+              "share": 0.3455
+            },
+            {
+              "name": "South Korea",
+              "share": 0.0895
+            },
+            {
+              "name": "Philippines",
+              "share": 0.0515
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0498
+            },
+            {
+              "name": "Australia",
+              "share": 0.0372
+            },
+            {
+              "name": "Japan",
+              "share": 0.0361
+            }
+          ]
+        },
+        "2018": {
+          "kusd": 28248,
+          "tonnes": 1499.3,
+          "destinations_value": [
+            {
+              "name": "Japan",
+              "share": 0.2381
+            },
+            {
+              "name": "South Korea",
+              "share": 0.1179
+            },
+            {
+              "name": "United States",
+              "share": 0.0739
+            },
+            {
+              "name": "Germany",
+              "share": 0.0563
+            },
+            {
+              "name": "Philippines",
+              "share": 0.0498
+            },
+            {
+              "name": "Australia",
+              "share": 0.0489
+            }
+          ]
+        },
+        "2019": {
+          "kusd": 27635,
+          "tonnes": 1142.9,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.2488
+            },
+            {
+              "name": "Japan",
+              "share": 0.2452
+            },
+            {
+              "name": "France",
+              "share": 0.0682
+            },
+            {
+              "name": "Australia",
+              "share": 0.0506
+            },
+            {
+              "name": "Russia",
+              "share": 0.0494
+            },
+            {
+              "name": "Austria",
+              "share": 0.0333
+            }
+          ]
+        },
+        "2020": {
+          "kusd": 44203,
+          "tonnes": 1134.6,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.2743
+            },
+            {
+              "name": "Japan",
+              "share": 0.2211
+            },
+            {
+              "name": "United States",
+              "share": 0.0783
+            },
+            {
+              "name": "Russia",
+              "share": 0.0633
+            },
+            {
+              "name": "Germany",
+              "share": 0.0633
+            },
+            {
+              "name": "Ukraine",
+              "share": 0.0383
+            }
+          ]
+        },
+        "2021": {
+          "kusd": 78603,
+          "tonnes": 1690.2,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.2805
+            },
+            {
+              "name": "Japan",
+              "share": 0.1817
+            },
+            {
+              "name": "United States",
+              "share": 0.0889
+            },
+            {
+              "name": "Russia",
+              "share": 0.0736
+            },
+            {
+              "name": "Philippines",
+              "share": 0.0684
+            },
+            {
+              "name": "Singapore",
+              "share": 0.0462
+            }
+          ]
+        },
+        "2022": {
+          "kusd": 717025,
+          "tonnes": 1711.0,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.6876
+            },
+            {
+              "name": "Japan",
+              "share": 0.1052
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0606
+            },
+            {
+              "name": "Singapore",
+              "share": 0.0561
+            },
+            {
+              "name": "United States",
+              "share": 0.0416
+            },
+            {
+              "name": "Philippines",
+              "share": 0.0144
+            }
+          ]
+        },
+        "2023": {
+          "kusd": 232491,
+          "tonnes": 3890.6,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.407
+            },
+            {
+              "name": "Japan",
+              "share": 0.1736
+            },
+            {
+              "name": "France",
+              "share": 0.1061
+            },
+            {
+              "name": "United States",
+              "share": 0.0661
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.049
+            },
+            {
+              "name": "Netherlands",
+              "share": 0.0349
+            }
+          ]
+        },
+        "2024": {
+          "kusd": 101284,
+          "tonnes": 5015.6,
+          "destinations_value": [
+            {
+              "name": "Japan",
+              "share": 0.2506
+            },
+            {
+              "name": "France",
+              "share": 0.1207
+            },
+            {
+              "name": "South Korea",
+              "share": 0.1138
+            },
+            {
+              "name": "United States",
+              "share": 0.0944
+            },
+            {
+              "name": "Netherlands",
+              "share": 0.0755
+            },
+            {
+              "name": "United Kingdom",
+              "share": 0.0477
+            }
+          ]
+        }
+      },
+      "russia": {
+        "2017": {
+          "kusd": 24834,
+          "tonnes": 960.4,
+          "destinations_value": [
+            {
+              "name": "Ukraine",
+              "share": 0.2164
+            },
+            {
+              "name": "France",
+              "share": 0.1857
+            },
+            {
+              "name": "Italy",
+              "share": 0.1042
+            },
+            {
+              "name": "Germany",
+              "share": 0.1018
+            },
+            {
+              "name": "Kazakhstan",
+              "share": 0.0979
+            },
+            {
+              "name": "United States",
+              "share": 0.078
+            }
+          ]
+        },
+        "2018": {
+          "kusd": 32861,
+          "tonnes": 1298.0,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.171
+            },
+            {
+              "name": "France",
+              "share": 0.1573
+            },
+            {
+              "name": "United States",
+              "share": 0.1259
+            },
+            {
+              "name": "Kazakhstan",
+              "share": 0.1154
+            },
+            {
+              "name": "Ukraine",
+              "share": 0.1056
+            },
+            {
+              "name": "Germany",
+              "share": 0.0704
+            }
+          ]
+        },
+        "2019": {
+          "kusd": 39384,
+          "tonnes": 925.6,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.1637
+            },
+            {
+              "name": "Ukraine",
+              "share": 0.1577
+            },
+            {
+              "name": "France",
+              "share": 0.1272
+            },
+            {
+              "name": "Kazakhstan",
+              "share": 0.1111
+            },
+            {
+              "name": "United States",
+              "share": 0.0926
+            },
+            {
+              "name": "Germany",
+              "share": 0.0793
+            }
+          ]
+        },
+        "2020": {
+          "kusd": 44095,
+          "tonnes": 720.6,
+          "destinations_value": [
+            {
+              "name": "Ukraine",
+              "share": 0.2328
+            },
+            {
+              "name": "South Korea",
+              "share": 0.2055
+            },
+            {
+              "name": "Kazakhstan",
+              "share": 0.1122
+            },
+            {
+              "name": "France",
+              "share": 0.1059
+            },
+            {
+              "name": "United States",
+              "share": 0.0529
+            },
+            {
+              "name": "Belarus",
+              "share": 0.0421
+            }
+          ]
+        },
+        "2021": {
+          "kusd": 60932,
+          "tonnes": 1511.2,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.2866
+            },
+            {
+              "name": "Kazakhstan",
+              "share": 0.1191
+            },
+            {
+              "name": "Ukraine",
+              "share": 0.1011
+            },
+            {
+              "name": "United States",
+              "share": 0.0782
+            },
+            {
+              "name": "France",
+              "share": 0.0744
+            },
+            {
+              "name": "Singapore",
+              "share": 0.0726
+            }
+          ]
+        },
+        "2022": {
+          "kusd": 160358,
+          "tonnes": 614.7,
+          "destinations_value": [
+            {
+              "name": "South Korea",
+              "share": 0.5285
+            },
+            {
+              "name": "China",
+              "share": 0.2747
+            },
+            {
+              "name": "Turkey",
+              "share": 0.0402
+            },
+            {
+              "name": "Kazakhstan",
+              "share": 0.04
+            },
+            {
+              "name": "Singapore",
+              "share": 0.0309
+            },
+            {
+              "name": "Hong Kong",
+              "share": 0.0244
+            }
+          ]
+        },
+        "2023": {
+          "kusd": 71371,
+          "tonnes": 1713.9,
+          "destinations_value": [
+            {
+              "name": "China",
+              "share": 0.4306
+            },
+            {
+              "name": "South Korea",
+              "share": 0.1184
+            },
+            {
+              "name": "Kazakhstan",
+              "share": 0.0863
+            },
+            {
+              "name": "Germany",
+              "share": 0.0715
+            },
+            {
+              "name": "Malaysia",
+              "share": 0.0568
+            },
+            {
+              "name": "Austria",
+              "share": 0.0518
+            }
+          ]
+        },
+        "2024": {
+          "kusd": 183956,
+          "tonnes": 3052.9,
+          "destinations_value": [
+            {
+              "name": "China",
+              "share": 0.6059
+            },
+            {
+              "name": "South Korea",
+              "share": 0.0824
+            },
+            {
+              "name": "Germany",
+              "share": 0.0813
+            },
+            {
+              "name": "India",
+              "share": 0.0688
+            },
+            {
+              "name": "Taiwan",
+              "share": 0.0392
+            },
+            {
+              "name": "Turkey",
+              "share": 0.0303
+            }
+          ]
+        }
+      },
+      "usd_per_kg": {
+        "Ukraine": {
+          "2017": 72.47797356828194,
+          "2018": 76.60445082555636,
+          "2019": 84.31157894736842,
+          "2020": 124.8594208980277,
+          "2021": 232.6387536514119,
+          "2022": 578.0297029702971,
+          "2023": 279.94358251057827,
+          "2024": 77.37410071942446
+        },
+        "Russia": {
+          "2017": 25.857975843398584,
+          "2018": 25.316640986132512,
+          "2019": 42.54969749351772,
+          "2020": 61.19206217041354,
+          "2021": 40.32027527792483,
+          "2022": 260.8719700666992,
+          "2023": 41.64245288523251,
+          "2024": 60.25614989026827
+        },
+        "China": {
+          "2017": 16.80811962242085,
+          "2018": 18.84079236977256,
+          "2019": 24.179718260565227,
+          "2020": 38.95910453023092,
+          "2021": 46.50514731984381,
+          "2022": 419.06779661016947,
+          "2023": 59.75710687297589,
+          "2024": 20.193795358481538
+        }
+      },
+      "helium_usd_per_kg_2025": 70.81787234042552,
+      "south_korea": {
+        "2017": {
+          "kusd": 120077,
+          "share_value": {
+            "Ukraine": 0.0232,
+            "Russia": 0.0045,
+            "China": 0.015,
+            "United States": 0.703,
+            "Qatar": 0.1848,
+            "Algeria": 0.0,
+            "Germany": 0.0014,
+            "France": 0.0282,
+            "South Korea": 0.0,
+            "Japan": 0.0063,
+            "Taiwan": 0.0002
+          },
+          "largest": [
+            {
+              "name": "United States",
+              "share": 0.703
+            },
+            {
+              "name": "Qatar",
+              "share": 0.1848
+            },
+            {
+              "name": "Australia",
+              "share": 0.0326
+            }
+          ]
+        },
+        "2018": {
+          "kusd": 142657,
+          "share_value": {
+            "Ukraine": 0.0269,
+            "Russia": 0.0394,
+            "China": 0.0233,
+            "United States": 0.628,
+            "Qatar": 0.1821,
+            "Algeria": 0.0,
+            "Germany": 0.0012,
+            "France": 0.0507,
+            "South Korea": 0.0,
+            "Japan": 0.0067,
+            "Taiwan": 0.0001
+          },
+          "largest": [
+            {
+              "name": "United States",
+              "share": 0.628
+            },
+            {
+              "name": "Qatar",
+              "share": 0.1821
+            },
+            {
+              "name": "France",
+              "share": 0.0507
+            }
+          ]
+        },
+        "2019": {
+          "kusd": 165197,
+          "share_value": {
+            "Ukraine": 0.0231,
+            "Russia": 0.039,
+            "China": 0.0416,
+            "United States": 0.6013,
+            "Qatar": 0.2274,
+            "Algeria": 0.0001,
+            "Germany": 0.0,
+            "France": 0.041,
+            "South Korea": 0.0,
+            "Japan": 0.0001,
+            "Taiwan": 0.0008
+          },
+          "largest": [
+            {
+              "name": "United States",
+              "share": 0.6013
+            },
+            {
+              "name": "Qatar",
+              "share": 0.2274
+            },
+            {
+              "name": "China",
+              "share": 0.0416
+            }
+          ]
+        },
+        "2020": {
+          "kusd": 242339,
+          "share_value": {
+            "Ukraine": 0.0545,
+            "Russia": 0.0374,
+            "China": 0.05,
+            "United States": 0.4894,
+            "Qatar": 0.2818,
+            "Algeria": 0.0,
+            "Germany": 0.0009,
+            "France": 0.0409,
+            "South Korea": 0.0,
+            "Japan": 0.0007,
+            "Taiwan": 0.0082
+          },
+          "largest": [
+            {
+              "name": "United States",
+              "share": 0.4894
+            },
+            {
+              "name": "Qatar",
+              "share": 0.2818
+            },
+            {
+              "name": "Ukraine",
+              "share": 0.0545
+            }
+          ]
+        },
+        "2021": {
+          "kusd": 289339,
+          "share_value": {
+            "Ukraine": 0.0803,
+            "Russia": 0.0603,
+            "China": 0.0762,
+            "United States": 0.3181,
+            "Qatar": 0.3697,
+            "Algeria": 0.0,
+            "Germany": 0.007,
+            "France": 0.0575,
+            "South Korea": 0.0,
+            "Japan": 0.0,
+            "Taiwan": 0.0092
+          },
+          "largest": [
+            {
+              "name": "Qatar",
+              "share": 0.3697
+            },
+            {
+              "name": "United States",
+              "share": 0.3181
+            },
+            {
+              "name": "Ukraine",
+              "share": 0.0803
+            }
+          ]
+        },
+        "2022": {
+          "kusd": 883301,
+          "share_value": {
+            "Ukraine": 0.0284,
+            "Russia": 0.096,
+            "China": 0.5582,
+            "United States": 0.1241,
+            "Qatar": 0.1521,
+            "Algeria": 0.0,
+            "Germany": 0.0066,
+            "France": 0.0191,
+            "South Korea": 0.0,
+            "Japan": 0.0001,
+            "Taiwan": 0.0006
+          },
+          "largest": [
+            {
+              "name": "China",
+              "share": 0.5582
+            },
+            {
+              "name": "Qatar",
+              "share": 0.1521
+            },
+            {
+              "name": "United States",
+              "share": 0.1241
+            }
+          ]
+        },
+        "2023": {
+          "kusd": 385792,
+          "share_value": {
+            "Ukraine": 0.0257,
+            "Russia": 0.0219,
+            "China": 0.2453,
+            "United States": 0.2501,
+            "Qatar": 0.3851,
+            "Algeria": 0.0,
+            "Germany": 0.0006,
+            "France": 0.0572,
+            "South Korea": 0.0,
+            "Japan": 0.0002,
+            "Taiwan": 0.0008
+          },
+          "largest": [
+            {
+              "name": "Qatar",
+              "share": 0.3851
+            },
+            {
+              "name": "United States",
+              "share": 0.2501
+            },
+            {
+              "name": "China",
+              "share": 0.2453
+            }
+          ]
+        },
+        "2024": {
+          "kusd": 312775,
+          "share_value": {
+            "Ukraine": 0.0008,
+            "Russia": 0.0485,
+            "China": 0.0369,
+            "United States": 0.3433,
+            "Qatar": 0.4873,
+            "Algeria": 0.0,
+            "Germany": 0.0022,
+            "France": 0.0709,
+            "South Korea": 0.0,
+            "Japan": 0.0002,
+            "Taiwan": 0.0028
+          },
+          "largest": [
+            {
+              "name": "Qatar",
+              "share": 0.4873
+            },
+            {
+              "name": "United States",
+              "share": 0.3433
+            },
+            {
+              "name": "France",
+              "share": 0.0709
+            }
+          ]
+        }
+      },
+      "markets": {
+        "United States": {
+          "2019": {
+            "kusd": 81159,
+            "share_value": {
+              "Ukraine": 0.0738,
+              "Russia": 0.045,
+              "China": 0.006,
+              "United States": 0.0,
+              "Qatar": 0.4281,
+              "Algeria": 0.1178,
+              "Germany": 0.0843,
+              "France": 0.1108,
+              "South Korea": 0.0273,
+              "Japan": 0.001,
+              "Taiwan": 0.0001
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.4281
+              },
+              {
+                "name": "Algeria",
+                "share": 0.1178
+              },
+              {
+                "name": "France",
+                "share": 0.1108
+              }
+            ]
+          },
+          "2021": {
+            "kusd": 105402,
+            "share_value": {
+              "Ukraine": 0.0802,
+              "Russia": 0.0452,
+              "China": 0.0663,
+              "United States": 0.0,
+              "Qatar": 0.3078,
+              "Algeria": 0.0439,
+              "Germany": 0.0813,
+              "France": 0.0255,
+              "South Korea": 0.0138,
+              "Japan": 0.0014,
+              "Taiwan": 0.0019
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.3078
+              },
+              {
+                "name": "Canada",
+                "share": 0.2022
+              },
+              {
+                "name": "Germany",
+                "share": 0.0813
+              }
+            ]
+          },
+          "2024": {
+            "kusd": 168384,
+            "share_value": {
+              "Ukraine": 0.0041,
+              "Russia": 0.0015,
+              "China": 0.0568,
+              "United States": 0.0,
+              "Qatar": 0.0848,
+              "Algeria": 0.1291,
+              "Germany": 0.0408,
+              "France": 0.0141,
+              "South Korea": 0.039,
+              "Japan": 0.0009,
+              "Taiwan": 0.0035
+            },
+            "largest": [
+              {
+                "name": "Canada",
+                "share": 0.5824
+              },
+              {
+                "name": "Algeria",
+                "share": 0.1291
+              },
+              {
+                "name": "Qatar",
+                "share": 0.0848
+              }
+            ]
+          }
+        },
+        "European Union": {
+          "2019": {
+            "kusd": 294390,
+            "share_value": {
+              "Ukraine": 0.0142,
+              "Russia": 0.0405,
+              "China": 0.0161,
+              "United States": 0.179,
+              "Qatar": 0.2707,
+              "Algeria": 0.4185,
+              "Germany": 0.0,
+              "France": 0.0,
+              "South Korea": 0.0012,
+              "Japan": 0.0001,
+              "Taiwan": 0.0
+            },
+            "largest": [
+              {
+                "name": "Algeria",
+                "share": 0.4185
+              },
+              {
+                "name": "Qatar",
+                "share": 0.2707
+              },
+              {
+                "name": "United States",
+                "share": 0.179
+              }
+            ]
+          },
+          "2021": {
+            "kusd": 285522,
+            "share_value": {
+              "Ukraine": 0.0136,
+              "Russia": 0.033,
+              "China": 0.0239,
+              "United States": 0.2411,
+              "Qatar": 0.1638,
+              "Algeria": 0.463,
+              "Germany": 0.0,
+              "France": 0.0,
+              "South Korea": 0.001,
+              "Japan": 0.0001,
+              "Taiwan": 0.0
+            },
+            "largest": [
+              {
+                "name": "Algeria",
+                "share": 0.463
+              },
+              {
+                "name": "United States",
+                "share": 0.2411
+              },
+              {
+                "name": "Qatar",
+                "share": 0.1638
+              }
+            ]
+          },
+          "2024": {
+            "kusd": 769767,
+            "share_value": {
+              "Ukraine": 0.0008,
+              "Russia": 0.0299,
+              "China": 0.0373,
+              "United States": 0.0856,
+              "Qatar": 0.1945,
+              "Algeria": 0.5942,
+              "Germany": 0.0,
+              "France": 0.0,
+              "South Korea": 0.0005,
+              "Japan": 0.0,
+              "Taiwan": 0.0
+            },
+            "largest": [
+              {
+                "name": "Algeria",
+                "share": 0.5942
+              },
+              {
+                "name": "Qatar",
+                "share": 0.1945
+              },
+              {
+                "name": "United States",
+                "share": 0.0856
+              }
+            ]
+          }
+        },
+        "Japan": {
+          "2019": {
+            "kusd": 116865,
+            "share_value": {
+              "Ukraine": 0.0036,
+              "Russia": 0.0171,
+              "China": 0.058,
+              "United States": 0.5447,
+              "Qatar": 0.3285,
+              "Algeria": 0.0,
+              "Germany": 0.0031,
+              "France": 0.0294,
+              "South Korea": 0.0003,
+              "Japan": 0.0,
+              "Taiwan": 0.002
+            },
+            "largest": [
+              {
+                "name": "United States",
+                "share": 0.5447
+              },
+              {
+                "name": "Qatar",
+                "share": 0.3285
+              },
+              {
+                "name": "China",
+                "share": 0.058
+              }
+            ]
+          },
+          "2021": {
+            "kusd": 127543,
+            "share_value": {
+              "Ukraine": 0.0083,
+              "Russia": 0.0062,
+              "China": 0.112,
+              "United States": 0.4547,
+              "Qatar": 0.314,
+              "Algeria": 0.0,
+              "Germany": 0.0028,
+              "France": 0.0456,
+              "South Korea": 0.0482,
+              "Japan": 0.0,
+              "Taiwan": 0.0001
+            },
+            "largest": [
+              {
+                "name": "United States",
+                "share": 0.4547
+              },
+              {
+                "name": "Qatar",
+                "share": 0.314
+              },
+              {
+                "name": "China",
+                "share": 0.112
+              }
+            ]
+          },
+          "2024": {
+            "kusd": 199942,
+            "share_value": {
+              "Ukraine": 0.0,
+              "Russia": 0.0008,
+              "China": 0.127,
+              "United States": 0.4529,
+              "Qatar": 0.3042,
+              "Algeria": 0.0,
+              "Germany": 0.0006,
+              "France": 0.0602,
+              "South Korea": 0.0427,
+              "Japan": 0.0,
+              "Taiwan": 0.0078
+            },
+            "largest": [
+              {
+                "name": "United States",
+                "share": 0.4529
+              },
+              {
+                "name": "Qatar",
+                "share": 0.3042
+              },
+              {
+                "name": "China",
+                "share": 0.127
+              }
+            ]
+          }
+        },
+        "South Korea": {
+          "2019": {
+            "kusd": 165197,
+            "share_value": {
+              "Ukraine": 0.0231,
+              "Russia": 0.039,
+              "China": 0.0416,
+              "United States": 0.6013,
+              "Qatar": 0.2274,
+              "Algeria": 0.0001,
+              "Germany": 0.0,
+              "France": 0.041,
+              "South Korea": 0.0,
+              "Japan": 0.0001,
+              "Taiwan": 0.0008
+            },
+            "largest": [
+              {
+                "name": "United States",
+                "share": 0.6013
+              },
+              {
+                "name": "Qatar",
+                "share": 0.2274
+              },
+              {
+                "name": "China",
+                "share": 0.0416
+              }
+            ]
+          },
+          "2021": {
+            "kusd": 289339,
+            "share_value": {
+              "Ukraine": 0.0803,
+              "Russia": 0.0603,
+              "China": 0.0762,
+              "United States": 0.3181,
+              "Qatar": 0.3697,
+              "Algeria": 0.0,
+              "Germany": 0.007,
+              "France": 0.0575,
+              "South Korea": 0.0,
+              "Japan": 0.0,
+              "Taiwan": 0.0092
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.3697
+              },
+              {
+                "name": "United States",
+                "share": 0.3181
+              },
+              {
+                "name": "Ukraine",
+                "share": 0.0803
+              }
+            ]
+          },
+          "2024": {
+            "kusd": 312775,
+            "share_value": {
+              "Ukraine": 0.0008,
+              "Russia": 0.0485,
+              "China": 0.0369,
+              "United States": 0.3433,
+              "Qatar": 0.4873,
+              "Algeria": 0.0,
+              "Germany": 0.0022,
+              "France": 0.0709,
+              "South Korea": 0.0,
+              "Japan": 0.0002,
+              "Taiwan": 0.0028
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.4873
+              },
+              {
+                "name": "United States",
+                "share": 0.3433
+              },
+              {
+                "name": "France",
+                "share": 0.0709
+              }
+            ]
+          }
+        },
+        "India": {
+          "2019": {
+            "kusd": 32788,
+            "share_value": {
+              "Ukraine": 0.0018,
+              "Russia": 0.0022,
+              "China": 0.0008,
+              "United States": 0.0222,
+              "Qatar": 0.8951,
+              "Algeria": 0.0,
+              "Germany": 0.0024,
+              "France": 0.0001,
+              "South Korea": 0.0045,
+              "Japan": 0.0,
+              "Taiwan": 0.0004
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.8951
+              },
+              {
+                "name": "Singapore",
+                "share": 0.0533
+              },
+              {
+                "name": "United States",
+                "share": 0.0222
+              }
+            ]
+          },
+          "2021": {
+            "kusd": 47015,
+            "share_value": {
+              "Ukraine": 0.0,
+              "Russia": 0.0,
+              "China": 0.0025,
+              "United States": 0.0365,
+              "Qatar": 0.8241,
+              "Algeria": 0.0,
+              "Germany": 0.0104,
+              "France": 0.0002,
+              "South Korea": 0.0053,
+              "Japan": 0.0,
+              "Taiwan": 0.0
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.8241
+              },
+              {
+                "name": "Singapore",
+                "share": 0.1078
+              },
+              {
+                "name": "United States",
+                "share": 0.0365
+              }
+            ]
+          },
+          "2024": {
+            "kusd": 57904,
+            "share_value": {
+              "Ukraine": 0.0,
+              "Russia": 0.2186,
+              "China": 0.0171,
+              "United States": 0.0137,
+              "Qatar": 0.7057,
+              "Algeria": 0.0,
+              "Germany": 0.0034,
+              "France": 0.0,
+              "South Korea": 0.0005,
+              "Japan": 0.0,
+              "Taiwan": 0.0004
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.7057
+              },
+              {
+                "name": "Russia",
+                "share": 0.2186
+              },
+              {
+                "name": "China",
+                "share": 0.0171
+              }
+            ]
+          }
+        },
+        "China": {
+          "2019": {
+            "kusd": 268897,
+            "share_value": {
+              "Ukraine": 0.0077,
+              "Russia": 0.0006,
+              "China": 0.0,
+              "United States": 0.1556,
+              "Qatar": 0.5988,
+              "Algeria": 0.0,
+              "Germany": 0.002,
+              "France": 0.0026,
+              "South Korea": 0.0884,
+              "Japan": 0.0002,
+              "Taiwan": 0.0052
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.5988
+              },
+              {
+                "name": "United States",
+                "share": 0.1556
+              },
+              {
+                "name": "South Korea",
+                "share": 0.0884
+              }
+            ]
+          },
+          "2021": {
+            "kusd": 329415,
+            "share_value": {
+              "Ukraine": 0.0159,
+              "Russia": 0.0048,
+              "China": 0.0,
+              "United States": 0.0777,
+              "Qatar": 0.6664,
+              "Algeria": 0.0,
+              "Germany": 0.0005,
+              "France": 0.0034,
+              "South Korea": 0.1545,
+              "Japan": 0.0014,
+              "Taiwan": 0.0103
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.6664
+              },
+              {
+                "name": "South Korea",
+                "share": 0.1545
+              },
+              {
+                "name": "United States",
+                "share": 0.0777
+              }
+            ]
+          },
+          "2024": {
+            "kusd": 460555,
+            "share_value": {
+              "Ukraine": 0.0,
+              "Russia": 0.242,
+              "China": 0.0,
+              "United States": 0.0697,
+              "Qatar": 0.5885,
+              "Algeria": 0.0,
+              "Germany": 0.0002,
+              "France": 0.0002,
+              "South Korea": 0.0929,
+              "Japan": 0.0001,
+              "Taiwan": 0.0041
+            },
+            "largest": [
+              {
+                "name": "Qatar",
+                "share": 0.5885
+              },
+              {
+                "name": "Russia",
+                "share": 0.242
+              },
+              {
+                "name": "South Korea",
+                "share": 0.0929
+              }
+            ]
+          }
+        }
+      },
+      "ukraine_destinations": {
+        "2017": {
+          "United States": 0.4053,
+          "Taiwan": 0.1818,
+          "Japan": 0.1207,
+          "Germany": 0.1144,
+          "South Korea": 0.1059,
+          "Poland": 0.0193
+        },
+        "2018": {
+          "United States": 0.3639,
+          "South Korea": 0.1801,
+          "Germany": 0.115,
+          "Japan": 0.0841,
+          "Taiwan": 0.0737,
+          "France": 0.0603
+        },
+        "2019": {
+          "United States": 0.2989,
+          "South Korea": 0.191,
+          "China": 0.1029,
+          "Taiwan": 0.0956,
+          "Austria": 0.0704,
+          "France": 0.0608
+        },
+        "2020": {
+          "South Korea": 0.444,
+          "United States": 0.2966,
+          "Taiwan": 0.0766,
+          "China": 0.0687,
+          "Germany": 0.0468,
+          "Austria": 0.0319
+        },
+        "2021": {
+          "South Korea": 0.4861,
+          "United States": 0.1769,
+          "China": 0.1097,
+          "Taiwan": 0.0675,
+          "Austria": 0.0439,
+          "Singapore": 0.0288
+        },
+        "2022": {
+          "South Korea": 0.4299,
+          "United States": 0.2458,
+          "Taiwan": 0.0803,
+          "Japan": 0.0764,
+          "Germany": 0.0754,
+          "China": 0.0622
+        },
+        "2023": {
+          "South Korea": 0.4999,
+          "Austria": 0.1109,
+          "United States": 0.0879,
+          "China": 0.0689,
+          "Japan": 0.055,
+          "Germany": 0.0485
+        },
+        "2024": {
+          "United States": 0.3233,
+          "Belgium": 0.1869,
+          "Taiwan": 0.1661,
+          "South Korea": 0.1226,
+          "Moldova": 0.0714,
+          "United Kingdom": 0.0297
+        }
+      },
+      "china_destinations": {
+        "2017": {
+          "United States": 0.3455,
+          "South Korea": 0.0895,
+          "Philippines": 0.0515,
+          "Taiwan": 0.0498,
+          "Australia": 0.0372,
+          "Japan": 0.0361
+        },
+        "2018": {
+          "Japan": 0.2381,
+          "South Korea": 0.1179,
+          "United States": 0.0739,
+          "Germany": 0.0563,
+          "Philippines": 0.0498,
+          "Australia": 0.0489
+        },
+        "2019": {
+          "South Korea": 0.2488,
+          "Japan": 0.2452,
+          "France": 0.0682,
+          "Australia": 0.0506,
+          "Russia": 0.0494,
+          "Austria": 0.0333
+        },
+        "2020": {
+          "South Korea": 0.2743,
+          "Japan": 0.2211,
+          "United States": 0.0783,
+          "Russia": 0.0633,
+          "Germany": 0.0633,
+          "Ukraine": 0.0383
+        },
+        "2021": {
+          "South Korea": 0.2805,
+          "Japan": 0.1817,
+          "United States": 0.0889,
+          "Russia": 0.0736,
+          "Philippines": 0.0684,
+          "Singapore": 0.0462
+        },
+        "2022": {
+          "South Korea": 0.6876,
+          "Japan": 0.1052,
+          "Taiwan": 0.0606,
+          "Singapore": 0.0561,
+          "United States": 0.0416,
+          "Philippines": 0.0144
+        },
+        "2023": {
+          "South Korea": 0.407,
+          "Japan": 0.1736,
+          "France": 0.1061,
+          "United States": 0.0661,
+          "Taiwan": 0.049,
+          "Netherlands": 0.0349
+        },
+        "2024": {
+          "Japan": 0.2506,
+          "France": 0.1207,
+          "South Korea": 0.1138,
+          "United States": 0.0944,
+          "Netherlands": 0.0755,
+          "United Kingdom": 0.0477
+        }
+      },
+      "usitc_wp_ukraine_usd_2021": 46351366.48,
+      "russia_destinations": {
+        "2017": {
+          "Ukraine": 0.2164,
+          "France": 0.1857,
+          "Italy": 0.1042,
+          "Germany": 0.1018,
+          "Kazakhstan": 0.0979,
+          "United States": 0.078
+        },
+        "2018": {
+          "South Korea": 0.171,
+          "France": 0.1573,
+          "United States": 0.1259,
+          "Kazakhstan": 0.1154,
+          "Ukraine": 0.1056,
+          "Germany": 0.0704
+        },
+        "2019": {
+          "South Korea": 0.1637,
+          "Ukraine": 0.1577,
+          "France": 0.1272,
+          "Kazakhstan": 0.1111,
+          "United States": 0.0926,
+          "Germany": 0.0793
+        },
+        "2020": {
+          "Ukraine": 0.2328,
+          "South Korea": 0.2055,
+          "Kazakhstan": 0.1122,
+          "France": 0.1059,
+          "United States": 0.0529,
+          "Belarus": 0.0421
+        },
+        "2021": {
+          "South Korea": 0.2866,
+          "Kazakhstan": 0.1191,
+          "Ukraine": 0.1011,
+          "United States": 0.0782,
+          "France": 0.0744,
+          "Singapore": 0.0726
+        },
+        "2022": {
+          "South Korea": 0.5285,
+          "China": 0.2747,
+          "Turkey": 0.0402,
+          "Kazakhstan": 0.04,
+          "Singapore": 0.0309,
+          "Hong Kong": 0.0244
+        },
+        "2023": {
+          "China": 0.4306,
+          "South Korea": 0.1184,
+          "Kazakhstan": 0.0863,
+          "Germany": 0.0715,
+          "Malaysia": 0.0568,
+          "Austria": 0.0518
+        },
+        "2024": {
+          "China": 0.6059,
+          "South Korea": 0.0824,
+          "Germany": 0.0813,
+          "India": 0.0688,
+          "Taiwan": 0.0392,
+          "Turkey": 0.0303
+        }
+      },
+      "ukraine_share_world": {
+        "2017": 0.0201,
+        "2018": 0.0138,
+        "2019": 0.0113,
+        "2020": 0.0141,
+        "2021": 0.0214,
+        "2022": 0.0168,
+        "2023": 0.0057,
+        "2024": 0.0006
+      },
+      "years": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
     }
   }
 }

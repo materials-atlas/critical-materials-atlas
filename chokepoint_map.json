@@ -245,14 +245,18 @@
     {
       "chain": "displays-indium",
       "href": "displays-indium-chain/displays-indium-chain.html",
-      "product": "Displays (ITO)",
-      "stage": "Refining",
+      "product": "Refined indium (indium tin oxide for flat-panel displays, indium phosphide, solders and alloys)",
+      "stage": "Refining: recovery from zinc-smelting residues",
       "mechanism": "byproduct",
-      "physics": "Refined electrolytically at MODEST temp — concentrated because it rides on zinc, not by heat",
+      "physics": "Recovered from the residues of zinc smelting, at plants with an indium circuit; USGS writes that most zinc producers have none, so much of the indium in zinc ores is not recovered. Primary refinery output 1,100 t in 2025 against 1,700 t of capacity (USGS estimates). Indium recovered from ITO scrap, mostly in Japan and South Korea, is not measured",
       "holder": "China",
-      "share": "~70%",
-      "control": "Feb 2025",
-      "conf": "measured"
+      "share": "70% of primary refinery output (2024, USGS, 760 of 1,090 t); 86% (2025, IEA); 50% (2016-20, European Commission); 62% of EU and 24% of US unwrought indium imports by weight (2024), 1% of US imports in 2025",
+      "control": "Licence required since 4 Feb 2025 for indium phosphide, trimethylindium and triethylindium; indium metal not listed",
+      "conf": "estimate",
+      "basis": {
+        "kind": "reported",
+        "text": "USGS Mineral Commodity Summaries 2026: China 760 of 1,090 tonnes of primary refined indium in 2024 (70%); the IEA gives 86% (2025), the European Commission 50% (2016-2020) and BGS 74% of its rows. Importer shares from national lines, by weight: China 62% of EU imports (CN 8112 92 81, 2024), 24% of US imports (HTS 8112.92.3000) in 2024 and 1% in 2025. Limit: USGS says output data are limited or unavailable for most countries and raised China's 2019 figure from 300 to 534 t; indium recovered from ITO scrap is not measured; HS 811292 is a seven-metal basket; China's 2025 control lists indium phosphide and two compounds, not the metal."
+      }
     },
     {
       "chain": "electrolyser",
@@ -537,17 +541,17 @@
       "chain": "neon",
       "href": "neon-chain/neon-chain.html",
       "product": "Chip lithography",
-      "stage": "Air separation",
+      "stage": "Air separation and purification",
       "mechanism": "byproduct",
-      "physics": "By-product of steel-plant air separation — captured, not made",
-      "holder": "(was Ukraine)",
-      "share": "~half",
+      "physics": "Neon is separated from air by fractional distillation in large air-separation units, many of them built to supply oxygen to steel plants, as a crude mixture with helium that DERA puts at about 50% neon, and is then purified. USGS estimates world output at 800 million litres in 2024",
+      "holder": "Not measured by country (USGS names only the United States); Ukraine before 2022, by estimate",
+      "share": "United States 14% of world neon output in 2024 (USGS, from consultancy data; no other country is named); Ukraine an estimated 50% of neon worldwide in 2022 (USITC staff briefing) and 70% to 75% of crude neon supply in 2015 (DERA, from trade-press estimates). Ukraine 27% of EU imports of neon, krypton and xenon from outside the EU by value in 2019 and 0.9% in 2025 (Eurostat)",
       "control": "—",
       "conf": "estimate",
+      "research": true,
       "basis": {
         "kind": "reported",
-        "text": "Industry and press reporting: Ukraine supplied roughly half of the world's semiconductor-grade neon before 2022. Limit: neon is not in USGS statistics; the figure is industry-reported and was heavily disrupted by the 2022 war — a moving target, not a stable share.",
-        "human_check": true
+        "text": "USGS Mineral Commodity Summaries 2026 prints world neon output of 800 million litres for 2024 and names only the United States (112 million, 14%), citing two consultancies. Ukraine's pre-2022 share exists only as estimates: 50% in a US International Trade Commission staff briefing (April 2022), 40-70% reported by the European Commission's Joint Research Centre, 70-75% of crude neon in 2015 from the German Mineral Resources Agency. Measured trade on lines that exclude helium: Ukraine 27% of EU imports of CN 2804 29 90 by value in 2019, 0.9% in 2025. Limit: no output or purification capacity by country; the US Census neon volume is a quarter of the USGS import estimate."
       }
     },
     {
@@ -754,14 +758,18 @@
     {
       "chain": "sulfur",
       "href": "sulfur-chain/sulfur-chain.html",
-      "product": "Fertilizer · battery metals",
-      "stage": "Recovery",
+      "product": "Fertiliser · metal leaching",
+      "stage": "Recovery at refineries, gas plants and smelters",
       "mechanism": "byproduct",
-      "physics": "A by-product of oil/gas desulfurization + smelting; bounded by fossil-fuel processing, so decarbonization shrinks it",
-      "holder": "oil/gas refiners",
-      "share": "—",
+      "physics": "Sulphur is recovered when oil and gas are desulphurised and when sulphide ores are smelted, so output follows those industries, not demand for sulphur; in 2023 USGS attributed 64% of world output to oil and gas, 18% to metallurgy and 7% to Frasch, native sulphur and pyrites",
+      "holder": "China (output in all forms) · five Gulf states (exports of elemental sulphur)",
+      "share": "China 23% of world output in all forms, 2024 (USGS, sulphur content); Iran, Kuwait, Qatar, Saudi Arabia and the United Arab Emirates 24% of output and 52% of world exports of elemental sulphur by weight (HS 2503, 2024, BACI)",
       "control": "—",
-      "conf": "measured"
+      "conf": "estimate",
+      "basis": {
+        "kind": "computed",
+        "text": "USGS Minerals Yearbook 2023 (table 11): by-product sources gave 82% of 2023 world sulphur output (oil and gas 64%, metallurgy 18%); pyrites, Frasch and native sulphur 7%; 10% no stated source. USGS Mineral Commodity Summaries 2026: China 19.0 of 83.9 million tonnes in 2024 (23%); Iran, Kuwait, Qatar, Saudi Arabia and the United Arab Emirates 24%. CEPII BACI, 2024: the same five shipped 52% of elemental sulphur exports (HS 2503) by weight. Limit: output is sulphur content in all forms and trade is product weight; HS 2807 acid is at mixed strengths and is not added to HS 2503."
+      }
     },
     {
       "chain": "tantalum",

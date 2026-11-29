@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/displays-indium-chain/displays-indium-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Indium and displays · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Indium is recovered from the residues of zinc smelting. USGS writes: “$q_residues” and “$q_none_mined” It also writes: “$q_ppm” The refined metal goes into indium tin oxide (ITO), which is made into sputtering targets and deposited as a transparent, conductive film on flat-panel displays and touchscreens; into indium phosphide for optical communications; and into solders and alloys. Indium in spent ITO targets is reclaimed and made into new targets. This note keeps four things apart: primary refined indium, which USGS estimates by country; secondary indium recovered from ITO scrap, which no source read measures; ITO targets, for which no source read gives output by country; and displays, whose indium content no source read measures. It sets out what USGS and other agencies estimate for refined output and how those estimates changed, how indium recovery relates to zinc smelting, what indium is used for, where the United States and the EU buy it, and what China's export control of February 2025 says in its own text. $s_myb2023 $s_mcs2026</p>
+  <p><strong>Finding.</strong> The concentrated stage is refining. USGS estimates that China made $cn24_t of the $w24 tonnes of primary refined indium in 2024 ($cn24) and writes: “$q_china_70” Other estimates differ: the IEA gives China $iea25 of refining in 2025, the British Geological Survey $bgs24 of the rows it records for 2024, and a European Commission study $ec_cn of processing in 2016 to 2020. Importers' customs records give another picture. The United States, which recovers no primary indium, imported $us_t24 tonnes of unwrought indium in 2024: $us_jp24 from Japan, $us_cn24 from China, $us_kr24 from South Korea and $us_tw24 from Taiwan. In 2025 China's share was $us_cn25, and South Korea and Taiwan supplied $kr_tw25. The EU imported $eu_t24 tonnes from outside the EU in 2024, $eu_cn24 of it from China. $s_mcs2026 $s_iea2026 $s_bgs_wms $s_ec_crm_2023 $s_census $s_comext</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_shares</div>
+    <figcaption class="note">China's share, by measure. Navy: estimates of refined output or processing (USGS, BGS, IEA, European Commission), each on its own basis and period. Amber: China's share of refinery capacity, which is not output. Teal: share of each market's indium that came from China (EU and US customs records by weight; EU sourcing from the European Commission study, which counts the EU's own output). Grey: world exports of the customs basket that holds indium with six other metals, by value, which is not an indium figure. The bars measure different things and are shown together only to set them side by side.</figcaption>
+  </figure>
+
+  <h2>Refinery output is estimated, and China's figures were raised</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Refined indium by country, 2024 and 2025">
+    <table>
+      <caption>Primary refined indium by country, tonnes. USGS 2026 summary: refinery production in 2024 and 2025 (2025 estimated) and refinery capacity in 2025 (estimated). The share divides each row by the rounded world total. British Geological Survey figures for 2024 for comparison; its total includes rows for Italy, Brazil and Peru that USGS does not have.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share, 2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">Capacity, 2025</th><th scope="col" class="n">BGS, 2024</th></tr></thead>
+      <tbody>
+$prod_rows
+      </tbody>
+    </table>
+  </div>
+  <p>USGS gives the basis in a footnote: “$q_limited” “$q_estimates_basis” The yearbook adds: “$q_estimates_mostly” and “$q_may_have_produced” China also holds $cap_cn_t of the $cap_w tonnes of refinery capacity USGS estimates for 2025 ($cap_cn). Estimated world output in 2025, $w25 tonnes, was $util of that capacity; South Korea produced $kr25_t tonnes against $cap_kr_t tonnes of capacity. $s_mcs2026 $s_myb2023 $s_myb2024</p>
+  <p>Other estimates differ. The IEA gives China $iea25 of indium refining in 2025, in its table of export controls, without a tonnage. The European Commission's 2023 study, for 2016 to 2020, gives China $ec_cn of processing, South Korea $ec_kr, Japan $ec_jp and Canada $ec_ca, with France at $ec_fr, Belgium at $ec_be and Germany at $ec_de inside the EU. The British Geological Survey has the same figure as USGS for China in 2024 but $bgs_kr tonnes for South Korea, against USGS's $kr24_t, and so a higher share for China ($bgs24 of the $bgs_rows tonnes it records). Its figure for China is not independent of USGS's. $s_iea2026 $s_ec_crm_2023 $s_bgs_wms</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="First and latest USGS estimates of China's indium output">
+    <table>
+      <caption>China's refined indium output and the world total, tonnes, as USGS first published them (the summary of the following year) and as they now stand (the 2023 yearbook for 2019, the 2024 yearbook tables for 2020 to 2024). The share divides China by the rounded world total.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col">First published: China of world</th><th scope="col" class="n">China share</th><th scope="col">Latest: China of world</th><th scope="col" class="n">China share</th></tr></thead>
+      <tbody>
+$rev_rows
+      </tbody>
+    </table>
+  </div>
+  <p>For 2019 USGS first put China at $f19 tonnes of $f19_w ($f19_s); its 2021 summary raised the figure to $m21_19 tonnes of $m21_19_w, and its 2023 yearbook gives $l19 of $l19_w ($l19_s). Later editions raised China again: for 2022 from $f22 to $l22 tonnes. For 2023 the yearbook text, published in January 2026 with tables dated August 2024, reads: “$q_china_690” The 2024 yearbook tables, posted in July 2025, give $l23_cn tonnes of $l23_w ($l23_s). By first estimates China's share rose from $f19_s for 2019 to $cn24 for 2024; on the revised series it was already $l19_s in 2019 and $l20_s in 2020. The sources read do not say what the revisions were based on. $s_mcs2020 $s_mcs2021 $s_myb2023 $s_myb2024</p>
+  <p>Stocks have been large against output, and they are not published as a series. USGS reported in its 2021 summary: “$q_fanya” and “$q_fanya_years” No source read gives the stocks held now by refiners, traders, target makers or governments. $s_mcs2021</p>
+
+  <h2>Recovered at zinc smelters that have an indium circuit</h2>
+  <p>USGS writes: “$q_byproduct_zinc”, and “$q_circuits” It adds: “$q_zinc_not_indicator” The European Commission writes: “$q_ec_byproduct” USGS's capacity table lists, outside China: $cap_text; it names two more Japanese plants without a figure. For China it has $cap_cn_rows rows and notes that the list is incomplete. The atlas's <a href="../zinc-chain/zinc-chain">zinc study</a> sets out where zinc is mined and smelted. $s_myb2023 $s_myb2024 $s_ec_crm_2023</p>
+  <p>USGS reports events at zinc smelters as events for indium. For 2022 it wrote: “$q_auby” and “$q_sichuan” Ore can cross borders before indium is recovered from it: “$q_bolivia” The country that refines indium need not be the one that mined the zinc. In the United States: “$q_not_recovered” $s_mcs2023 $s_mcs2024 $s_mcs2026</p>
+
+  <h2>What indium is used for, and the stages that are not measured</h2>
+  <p>USGS writes: “$q_ito_most” and “$q_ito_displays”. The yearbook adds: “$q_ito_film” For world shares it cites a market research firm, Data Bridge Market Research, and gives no estimate of its own: “$q_applications” The European Commission writes: “$q_ec_ito_60” For the EU it records “$q_ec_ito_0” and puts EU use in alloys and compounds, alkaline batteries, semiconductors and LEDs, solders, solar cells and thermal interface materials. Semiconductor materials, 10% on those shares, include indium phosphide: “$q_inp_main” USGS's 2026 summary links recent demand to 5G networks and data centres: “$q_inp_5g”, and “$q_ito_datacentre” In its section on the United States it writes: “$q_no_data” $s_mcs2026 $s_myb2023 $s_ec_crm_2023</p>
+  <p>Indium recovered from scrap is a separate stream and is not in the refinery table, which the USGS yearbook describes as primary production. USGS writes: “$q_recycling” and “$q_targets” “$q_internal” “$q_no_quantity” In the United States, “$q_scrap_us” The European Commission's end-of-life recycling input rate of $ec_eol for 2016 to 2020 counts indium recovered from discarded products, not scrap from target making, so it does not measure this stream. No source read gives the output of ITO targets by country or the indium contained in displays. $s_mcs2026 $s_myb2023 $s_ec_crm_2023</p>
+  <p>On substitutes USGS writes: “$q_substitutes_ato”, and lists carbon nanotube coatings, PEDOT, copper or silver nanowires, graphene and a zinc oxide nanopowder as developed or explored for flexible displays, touch screens, solar cells and LCDs. It gives no measure of how far any of them is used. $s_mcs2026</p>
+
+  <h2>Where the United States and the EU buy indium</h2>
+  <p>The United States and the EU record unwrought indium on lines of its own, HTS 8112.92.3000 and CN 8112 92 81, inside the six-digit basket HS 8112.92, which also holds gallium, germanium, niobium, vanadium, hafnium and rhenium. USGS notes the limit for world statistics: “$q_no_hs6”. Japan, South Korea and India were not read on national lines, and China is the leading producer and exporter. A customs line does not separate primary indium from indium recovered from scrap, so imports from South Korea and Japan, where USGS places most recovery from ITO scrap, may be either. The lines cover the metal and its powders; ITO, ITO targets and indium compounds are not on them. $s_census $s_comext $s_myb2023</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of indium imports from China, by market">
+    <table>
+      <caption>Unwrought indium and indium powders. Share of each market's imports that came from China, the leading producer, and the next largest suppliers, by weight. EU: imports from outside the EU. The European Commission row counts the EU's own output as well as imports. “Own producer” marks the market that is the leading producer and exporter.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col">Basis</th><th scope="col" class="n">Year</th><th scope="col" class="n">Imports</th><th scope="col" class="n">From China</th><th scope="col">Other leading suppliers</th></tr></thead>
+      <tbody>
+$market_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The US record changed in 2025. The United States imported $us_t24 tonnes in 2024, $us_krjptw24 of it from South Korea, Japan and Taiwan together and $us_cn24 from China, against $us_cn23 in 2023 and $us_cn19 in 2019. In 2025 it imported $us_t25 tonnes: South Korea $us_kr25, Taiwan $us_tw25, Japan $us_jp25, Malaysia $us_my25 and China $us_cn25. USGS, writing before the year's records were complete, estimated $usgs_imp25 tonnes. Imports were $us_t26 tonnes in the first nine months of 2026. The average customs value rose from US$$$uv24 a kilogram in 2024 to US$$$uv25 in 2025 and US$$$uv26 in 2026 so far. USGS's US warehouse price was US$$$p24 a kilogram in 2024 and US$$$p25 in 2025 in its table; its text gives US$$$p25_text for 2025. A customs value moves with the purity and form shipped as well as with the price, and the record does not show which. $s_census $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU and US indium imports, 2019 to 2026">
+    <table>
+      <caption>Imports of unwrought indium and powders, tonnes, and the share from China, by weight. EU: CN 8112 92 81, imports from outside the EU. US: HTS 8112.92.3000, imports for consumption, with the three largest origins and the average customs value. US price: USGS annual average, free on board US warehouse, 2025 estimated. Eurostat, US Census Bureau and USGS.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">EU imports</th><th scope="col" class="n">From China</th><th scope="col" class="n">US imports</th><th scope="col" class="n">From China</th><th scope="col" class="n">Largest US origins</th><th scope="col" class="n">US value, US$$/kg</th><th scope="col" class="n">US price, US$$/kg</th></tr></thead>
+      <tbody>
+$series_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The Census records reproduce USGS's import sources for 2021 to 2024: South Korea $rep_kr, Japan $rep_jp, China with Hong Kong $rep_cn and Canada $rep_ca, against USGS's $usgs_kr, $usgs_jp, $usgs_cn and $usgs_ca. USGS counts every entry. Some were declared at less than half the USGS price of their year: $low_text. The record does not show what these shipments were. USGS's production table describes Belgium's output as crude indium hydroxide; the customs record does not show whether the shipment from Belgium was such material. This note leaves the entries in. $s_census $s_mcs2026 $s_myb2024</p>
+  <p>EU imports are small. The EU imported $eu_t24 tonnes of unwrought indium from outside the EU in 2024, worth €$eu_m24 million: China $eu_cn24, the United States $eu_us24 and the United Kingdom $eu_uk24. China was the largest supplier in every year from 2019 to 2025 ($eu_cn19 in 2019). The EU also produces indium. The European Commission gives the EU's sourcing for 2016 to 2020 as France $ec_src_fr, Belgium $ec_src_be, China $ec_src_cn and Taiwan $ec_src_tw, puts the EU's import reliance at the processing stage at $ec_ir, and notes: “$q_ec_net_exporter”. On the customs line, the EU's exports to outside the EU were worth more than its imports in $eu_x_more and less in $eu_x_less (€$eu_xm24 million against €$eu_m24 million in 2024); export weights on the line are erratic and are not used. The Commission did not list indium as critical in 2023. It writes: “$q_ec_dropped” and “$q_ec_eu_covers” Its supply-risk score for indium fell from $ec_sr20 in 2020 to $ec_sr23, which it attributes to counting EU sourcing as well as world supply. $s_comext $s_ec_crm_2023</p>
+  <p>China's trade, as USGS reports it from a commercial trade database, does not match its estimated output. USGS wrote of 2021: “$q_net_exporter_2021” For 2023 it writes: “$q_china_exports_2023” “$q_china_dest_2023” and “$q_hk_zero”. On imports: “$q_china_imports_2023” “$q_singapore” “$q_exchange”. Reported exports of $ex23 tonnes in 2023 exceed USGS's estimate of China's output that year, $m23_cn tonnes in the yearbook text and $l23_cn in the later tables. Part of the metal may have crossed borders more than once, stocks may have been drawn, or output may be larger than estimated; the record does not show which. For the first nine months of 2024 USGS reports: “$q_china_exports_2024” “$q_dest_2024” $s_myb2021 $s_myb2023 $s_mcs2025</p>
+
+  <h2>China's export control of February 2025, as written</h2>
+  <p>On 4 February 2025 China's Ministry of Commerce and General Administration of Customs announced export controls on items related to tungsten, tellurium, bismuth, molybdenum and indium, giving as the purpose “<span lang="zh">$no10_purpose</span>” ($no10_purpose_en). Under the heading “<span lang="zh">$no10_section</span>” (indium-related items) it lists three compounds and the technology to produce them:</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Indium items in Announcement 2025 No. 10">
+    <table>
+      <caption>Indium items in Announcement 2025 No. 10, with the Chinese customs codes it gives for reference. English renderings are this note's translation.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">As written</th><th scope="col">Translation</th><th scope="col">Reference customs codes</th></tr></thead>
+      <tbody>
+$item_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The announcement states “<span lang="zh">$no10_clause</span>” ($no10_clause_en) and “<span lang="zh">$no10_force</span>” ($no10_force_en). It is a licence requirement, not a ban. It does not list indium metal, unwrought or wrought, ITO or ITO targets, and none of its indium reference codes falls under heading 81.12, where the metal is classified. USGS describes the measure more broadly: “$q_controls_usgs” and reports a fall in exports of the metal: “$q_asian_metal” The IEA's table of export controls records export licensing in February 2025 for indium. Since 3 December 2024 a separate announcement has also applied to every dual-use item, which from February 2025 includes these indium compounds: “<span lang="zh">$no46_c1</span>” ($no46_c1_en). A list of the Ministry's 2026 announcements, read on 29 November 2026, shows no notice naming indium. $s_mofcom_2025_10 $s_mofcom_2024_46 $s_mofcom_2026_list $s_mcs2026 $s_iea2026</p>
+  <p>US imports of Chinese origin fell from $cn_kg24 kilograms in 2024 ($cn_jas24 of them from January to September) to $cn_kg25 kilograms in 2025, of which $cn_mar25 entered in March and $cn_rest25 from April to December; $cn_kg26 kilograms entered in the first nine months of 2026. EU imports from China fell from $eu_cn_t24 tonnes in 2024 to $eu_cn_t25 in 2025, while China kept $eu_cn25 of the EU's imports and the average customs value of EU imports from China rose from €$eu_cnuv24 to €$eu_cnuv25 a kilogram. These changes followed the announcement; the record does not show why. Unwrought indium is not among the listed items, and a customs record does not show whether a licence was sought or granted. US imports from China were also subject to a tariff announced in September 2024, which USGS reports: “$q_tariff_301” The IEA writes that “$q_iea_prices”. The atlas's <a href="../export-controls">export-controls study</a> lists this announcement under its bismuth case and dropped indium as a comparison good because the announcement covers indium compounds; it tests nothing on indium. $s_census $s_comext $s_mcs2025 $s_iea2026</p>
+
+  <h2>What the customs codes cover</h2>
+  <p>World trade statistics do not show indium. At six digits unwrought indium, its waste and scrap and its powders fall under HS 8112.92, which under the 2017 edition used here holds the same forms of germanium, vanadium, gallium, hafnium, indium, niobium and rhenium; the 2022 edition gave hafnium and rhenium subheadings of their own. In US imports in 2024 the indium line was $us_basket of the basket's value and $us_basket_w of its weight; niobium was $us_nb of the value. In EU imports from outside the EU the indium line was $eu_basket of the value and $eu_basket_w of the weight. The basket's only US line for waste and scrap is one for base metals not elsewhere specified, and the EU line covers unwrought indium and powders only, so indium scrap is not separated in either. A market's suppliers of the basket say little about its indium, and this note does not show them. The atlas's <a href="../gallium-chain/gallium-chain">gallium study</a> reads the same basket for gallium. $s_wco_2017_ch81 $s_wco_2022_ch81 $s_census $s_comext</p>
+  <p>The second code in the table below, HS 9013.80, is the residual subheading of heading 90.13, which covers liquid crystal devices not provided for more specifically in other headings, lasers other than laser diodes, and other optical appliances. It is a device heading, holds no measure of indium and is not a series for screens. World trade counts re-exports twice. $re_export The table gives both codes by value for reference only. $s_wco_2017_ch90 $s_baci $s_myb2023</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars. A basket of seven metals and a device heading, not indium series.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Refinery output is estimated, not reported, for most countries, and USGS raised its figure for China's 2019 output by $rev19 between editions. No source read measures how much indium recovered from ITO scrap returns to supply, how many ITO targets each country makes, or how much indium displays contain. The national customs lines of Japan, South Korea and India and China's own export statistics were not opened; China's trade is known here only as USGS reports it from a commercial database, and its reported exports in 2023 exceed its estimated output. Indium contained in imported targets, panels and devices is not counted in the metal lines. Stocks held by refiners, traders, target makers and governments are not published, so this note makes no estimate of the effect of an interruption. Licences granted under the 2025 announcement are not observed, and no source read explains the fall in China's exports of unwrought indium that USGS reports.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “Every screen you touch runs on a metal no one mines on purpose”. Its figure of about 70% for China's share of refined indium is supported by USGS for 2024 and 2025, but it gave no source year, did not show the IEA's 86% or the European Commission's 50%, and did not say that USGS raised its figures for China between editions. It said China placed indium under export control in 2025; the announcement lists indium phosphide, trimethylindium and triethylindium, not indium metal. It reported a 72% fall in China's exports of unwrought indium after the controls, tagged as measured; USGS attributes the figure to Asian Metal, and unwrought indium is not on the list. It said indium supply cannot be scaled independently of zinc; USGS writes that most zinc producers have no indium circuit. It said indium's trade cannot be isolated; the United States and the EU record it on lines of its own. It described a refining process at modest temperature that no source read describes. This revision sets out the production estimates and their revisions, keeps primary, secondary, target and display stages apart, reads the US and EU indium lines, and quotes the Chinese announcement. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables and customs records</a>, the <a href="out/indium_chain.json">evidence and calculations</a> and the <a href="out/indium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../zinc-chain/zinc-chain">Zinc chain</a><br><a href="../gallium-chain/gallium-chain">Gallium chain</a><br><a href="../export-controls">Export-controls study</a></div><div><h4>Evidence</h4><a href="out/indium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/indium_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>
