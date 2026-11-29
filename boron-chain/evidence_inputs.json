@@ -1,0 +1,138 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact. USGS tables are in thousand metric tons of the product each country reports (the basis is printed beside each row); World Mining Data and BGS rows are metric tonnes of product; Rio Tinto reports borates as B2O3 content. Shares that are this note's own division of two published numbers are computed by the builder, not typed here.",
+  "sources": {
+    "mcs2026": {"title": "USGS Mineral Commodity Summaries 2026, Boron", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-boron.pdf", "vintage": "February 2026"},
+    "mcs2025": {"title": "USGS Mineral Commodity Summaries 2025, Boron", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-boron.pdf", "vintage": "January 2025"},
+    "mcs2024": {"title": "USGS Mineral Commodity Summaries 2024, Boron", "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-boron.pdf", "vintage": "January 2024"},
+    "mcs2023": {"title": "USGS Mineral Commodity Summaries 2023, Boron", "url": "https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-boron.pdf", "vintage": "January 2023"},
+    "myb2023": {"title": "USGS Minerals Yearbook 2023, Boron, advance data release of the annual tables (tables 1 to 5)", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2023-boron-ERT.xlsx", "vintage": "posted 21 January 2025"},
+    "myb2019": {"title": "USGS Minerals Yearbook 2019, Boron (advance release)", "url": "https://pubs.usgs.gov/myb/vol1/2019/myb1-2019-boron.pdf", "vintage": "March 2024"},
+    "wmd": {"title": "World Mining Data 2026, table 6.4, Production of mineral raw materials of individual countries, by minerals: Boron Minerals (Austrian Federal Ministry of Finance)", "url": "https://www.world-mining-data.info/", "vintage": "edition 2026, data to 2024"},
+    "bgs": {"title": "British Geological Survey, World Mineral Statistics, borates", "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/world-mineral-statistics-data-download/", "vintage": "data to 2024, held in the atlas store"},
+    "eti_world": {"title": "Eti Maden, Boron in the world (company web page)", "url": "https://www.etimaden.gov.tr/en/boron-in-the-world", "vintage": "page marked updated 25 February 2019, retrieved 29 November 2026"},
+    "eti_turkey": {"title": "Eti Maden, Boron in Turkey (company web page)", "url": "https://www.etimaden.gov.tr/en/boron-in-turkey", "vintage": "page marked updated 25 February 2019, retrieved 29 November 2026"},
+    "eti_sr2024": {"title": "Eti Maden, 2024 Sustainability Report", "url": "https://www.etimaden.gov.tr/storage/2025/Eti%20Maden%202024%20Sustainability%20Report.pdf", "vintage": "2025"},
+    "rio_ar2024": {"title": "Rio Tinto, Annual Report 2024", "url": "https://cdn-rio.dataweavers.io/-/media/content/documents/invest/reports/annual-reports/2024-annual-report.pdf", "vintage": "February 2025"},
+    "rio_borates": {"title": "Rio Tinto, Borates (company web page)", "url": "https://www.riotinto.com/en/products/borates", "vintage": "undated, retrieved 29 November 2026"},
+    "ec_crm": {"title": "European Commission, Critical raw materials (Internal Market, Industry, Entrepreneurship and SMEs web page)", "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en", "vintage": "page modified 30 May 2024, retrieved 29 November 2026"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026 release, data to 2024"}
+  },
+  "usgs_world": {
+    "mcs2026": {
+      "years": [2024, 2025],
+      "unit": "thousand metric tons, all forms, estimated",
+      "rows": {
+        "United States": {"basis": "withheld", "values": [null, null]},
+        "Argentina": {"basis": "crude ore", "values": [160, 170]},
+        "Bolivia": {"basis": "ulexite", "values": [230, 380]},
+        "Chile": {"basis": "ulexite", "values": [470, 300]},
+        "China": {"basis": "boric oxide equivalent", "values": [210, 230]},
+        "Germany": {"basis": "compounds", "values": [45, 40]},
+        "Peru": {"basis": "crude borates", "values": [190, 220]},
+        "Russia": {"basis": "datolite ore", "values": [90, 80]},
+        "Turkey": {"basis": "refined borates", "values": [1800, 1500]}
+      },
+      "world_total": "XX (not applicable)",
+      "reserves": {"United States": 48000, "Chile": 35000, "China": 9100, "Peru": 4000, "Russia": 40000, "Turkey": 950000}
+    },
+    "mcs2025": {"years": [2023, 2024], "Turkey": [2500, 3000], "China": [300, 340], "Peru": [300, 300], "Chile": [420, 420], "Bolivia": [140, 230], "reserves_turkey": 950000},
+    "mcs2024": {"years": [2022, 2023], "Turkey": [2200, 2200], "reserves_turkey": 950000},
+    "mcs2023": {"years": [2021, 2022], "Turkey": [1700, 1700], "reserves_turkey": 1200000}
+  },
+  "yearbook": {
+    "source": "myb2023",
+    "unit": "thousand metric tons",
+    "years": [2019, 2020, 2021, 2022, 2023],
+    "turkey": {"refined borates": [2040, 1680, 2540, 2590, 2500], "concentrate": [1890, 1560, 2540, 2000, 2000], "crude ore": [10595, 6556, 9436, 5703, 6000]},
+    "turkey_2023_estimated": true,
+    "russia_note": "Blended Russian datolite ore that reportedly grades 8.6% B2O3.",
+    "us_note": "Minerals and compounds sold or used by producers, including both actual mine production and marketable products.",
+    "b2o3_percent": {"colemanite": 50.8, "kernite": 51.0, "tincal": 36.5, "ulexite": 43.0, "datolite": 24.9}
+  },
+  "wmd": {
+    "source": "wmd",
+    "sheet": "Boron Minerals",
+    "unit": "metric tonnes",
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "rows": {
+      "Argentina": [134604, 188868, 164124, 258661, 190371],
+      "Bolivia": [258143, 312906, 295515, 327253, 384901],
+      "Chile": [288103, 363032, 421935, 450239, 252317],
+      "China": [250000, 250000, 300000, 360300, 276000],
+      "Iran": [1495, 2000, 2735, 13250, 2400],
+      "Kazakhstan": [30000, 30000, 30000, 0, 0],
+      "Peru": [43645, 246362, 292986, 259424, 386070],
+      "Russia": [85500, 89600, 88800, 91700, 96250],
+      "Turkey": [1680000, 2540000, 2590000, 1920000, 2350000],
+      "United States": [830000, 900000, 1160000, 1200000, 1300000]
+    },
+    "total": [3601490, 4922768, 5346095, 4880827, 5238309],
+    "flag": {"United States": "e (estimated)", "Kazakhstan": "e (estimated)", "others": "r (reported)"}
+  },
+  "bgs": {
+    "source": "bgs",
+    "unit": "metric tonnes",
+    "rows_2023": {"Turkey": 1793746, "United States": 1300000},
+    "rows_2024": {"Peru": 386070, "China": 340000, "Iran": 2700, "Turkey": 2560100, "Kazakhstan": 500000, "United States": 1300000, "Russia": 80000, "Argentina": 130000, "Bolivia": 330000, "Chile": 252317},
+    "us_note": "Estimates. Sold or used by producers.",
+    "china_note": "B2O3 equivalent."
+  },
+  "eti_maden": {
+    "reserves_table": {"source": "eti_world", "unit_label": "Total Reserve (Thousand ton B203)", "rows": {"Turkey": 950000, "USA": 48000, "Russia": 40000, "Chile": 35000, "China": 9100, "Peru": 4000, "Others": 208900}, "total": 1295000, "shares_printed": {"Turkey": 73, "USA": 4, "Russia": 3, "Chile": 3, "China": 1, "Peru": 0, "Others": 16}},
+    "sr2024": {"source": "eti_sr2024", "refined_products_produced_mt": 2.345, "sales_mt": 2.5, "sales_usd_bn": 1.322, "market_share": 0.61, "capacity_share": 0.48, "reserves_share": 0.73}
+  },
+  "rio_tinto": {"source": "rio_ar2024", "borates_kt_b2o3": {"2022": 532, "2023": 495, "2024": 504}, "refinery_capacity_t_b2o3": 576000, "ore_reserves_mt_b2o3": 13, "us_reserves_usgs_kt": 48000},
+  "salient_us": {
+    "source": "mcs2026",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "imports": {"refined borax": [232, 168, 156, 150, 120], "boric acid": [54, 48, 38, 43, 45], "colemanite": [3, 1, 2, 1, 2], "ulexite": [49, 38, 20, 28, 38]},
+    "exports": {"boric acid": [280, 239, 253, 246, 260], "refined borax": [607, 651, 604, 655, 600]},
+    "import_unit_value_usd_t": [394, 485, 606, 574, 540],
+    "employment": [1330, 1400, 1430, 1500, 1500],
+    "import_sources_2021_24": {"Turkey": 0.90, "Bolivia": 0.06, "other": 0.04}
+  },
+  "uses_2019": {"source": "myb2019", "basis": "share of world consumption, 2019, figures of Eti Mine Works (Eti Maden) quoted by USGS", "glass": 0.48, "agriculture": 0.15, "ceramics": 0.15, "detergents and soaps": 0.03},
+  "projects": {"source": "mcs2026", "jadar_boric_acid_t_per_year": 286000, "nevada_boric_acid_t_per_year": 170000, "turkey_granular_capacity_t": 35000},
+  "quotes": {
+    "mcs_b2o3": {"source": "mcs2026", "text": "boron products are priced and sold based on their boric oxide (B₂O₃) content, varying by ore and compound and by the absence or presence of calcium and sodium."},
+    "mcs_four_minerals": {"source": "mcs2026", "text": "Four borate minerals—colemanite, kernite, tincal, and ulexite—account for 90% of the borate minerals used by industry worldwide."},
+    "mcs_withheld": {"source": "mcs2026", "text": "U.S. boron production and consumption data were withheld to avoid disclosing company proprietary data."},
+    "mcs_three_companies": {"source": "mcs2026", "text": "Three companies in southern California produced borates in 2025, and most of the boron products consumed in the United States were manufactured domestically."},
+    "mcs_world_totals": {"source": "mcs2026", "text": "World totals cannot be calculated because production and reserves are not reported in a consistent manner by all countries."},
+    "mcs_revisions": {"source": "mcs2026", "text": "Significant revisions were made to the 2024 production for China, Peru, and Turkey based on company and Government reports."},
+    "mcs25_turkey_rise": {"source": "mcs2025", "text": "By the end of August 2024, borate production in Turkey had increased by 36% compared with that in the same period in 2023."},
+    "mcs_deposits": {"source": "mcs2026", "text": "Deposits of borates are associated with volcanic activity and arid climates, with the largest economically viable deposits in the Mojave Desert of the United States, the Alpide belt along the southern margin of Eurasia, and the Andean belt of South America."},
+    "mcs_colemanite": {"source": "mcs2026", "text": "About 70% of all deposits in Turkey are colemanite, primarily used in the production of heat-resistant glass."},
+    "mcs_china": {"source": "mcs2026", "text": "Because China has low-grade boron reserves and demand for boron is anticipated to rise in that country, imports from the United States were expected to remain steady during the next several years."},
+    "mcs_uses": {"source": "mcs2026", "text": "Although borates were used in more than 300 applications, more than three-quarters of world consumption was used in ceramics, detergents, fertilizers, and glass."},
+    "mcs_substitutes": {"source": "mcs2026", "text": "The substitution of other materials for boron is possible in detergents, enamels, insulation, and soaps."},
+    "mcs_percarbonate": {"source": "mcs2026", "text": "Sodium percarbonate can replace borates in detergents and requires lower temperatures to undergo hydrolysis, which is an environmental consideration."},
+    "mcs_critical_list": {"source": "mcs2026", "text": "Based on that input, boron, metallurgical coal, phosphate, and uranium were also added."},
+    "mcs_us_destinations": {"source": "mcs2026", "text": "China, India, Malaysia, Indonesia, the Netherlands, and Canada, in decreasing order of tonnage, were the countries that imported the largest quantities of refined borates from the United States in 2025."},
+    "myb_russia": {"source": "myb2023", "text": "Blended Russian datolite ore that reportedly grades 8.6% B2O3."},
+    "myb_us": {"source": "myb2023", "text": "Minerals and compounds sold or used by producers, including both actual mine production and marketable products."},
+    "myb19_leading": {"source": "myb2019", "text": "Turkey and the United States were the world’s leading producers of boron minerals (table 5)."},
+    "myb19_usborax": {"source": "myb2019", "text": "U.S. Borax supplied approximately 25% of the world’s refined borates."},
+    "myb19_reserves": {"source": "myb2019", "text": "Approximately 73% of the world’s boron reserves are in Turkey"},
+    "myb19_eti": {"source": "myb2019", "text": "The main borate-producing areas of Turkey, all controlled by the state-owned mining company Eti Maden AS, were Bigadic (colemanite and ulexite), Emet (colemanite), Kestelek (colemanite, probertite, and ulexite), and Kirka (tincal)."},
+    "myb19_china_grade": {"source": "myb2019", "text": "China’s boron resources average about 8% B₂O₃, in comparison with reserves from Turkey and the United States, which average from 26% to 31% B₂O₃ and from 25% to 32% B₂O₃, respectively"},
+    "myb19_glass": {"source": "myb2019", "text": "The principal market for borates in 2019 was glass, representing approximately 48% of global borate consumption"},
+    "myb19_magnets": {"source": "myb2019", "text": "Ferroboron was used in the manufacture of neodymium magnets"},
+    "myb19_micronutrient": {"source": "myb2019", "text": "Boron was an important micronutrient used in fertilizers, primarily to promote fruit and seed production."},
+    "eti_highest": {"source": "eti_world", "text": "Turkey, which has the highest boron reserves in the world is followed by Russia, South America and the United States."},
+    "eti_law": {"source": "eti_turkey", "text": "With the Law No. 2840, the task of producing, operating and marketing boron and boron products in Turkey is carried out by Eti Maden."},
+    "eti_sr_production": {"source": "eti_sr2024", "text": "We produced 2.345 million tons of refined boron products and increased our sales volume by 40% compared to the same period last year, reaching 2.5 million tons."},
+    "eti_sr_share": {"source": "eti_sr2024", "text": "we also maintained our global market share at 61%."},
+    "eti_sr_state": {"source": "eti_sr2024", "text": "As a 100% state-owned company"},
+    "rio_share": {"source": "rio_borates", "text": "Today our Boron operations in California, supply approximately 30% of global demand for refined borates, from one of the world’s 2 largest borate deposits."},
+    "rio_fibreglass": {"source": "rio_borates", "text": "This is the largest single use for the mineral worldwide."},
+    "rio_b2o3": {"source": "rio_ar2024", "text": "Borate quantities are expressed as B2O3."},
+    "rio_pricing": {"source": "rio_ar2024", "text": "Weakness in pricing resulted from stronger supply availability after supply chain disruptions were cleared."},
+    "ec_turkey": {"source": "ec_crm", "text": "Turkey provides 99% of the EU’s supply of boron"}
+  },
+  "trade_boundaries": {
+    "252800": "Natural borates and concentrates (HS 2528): crude and ground ore such as colemanite and ulexite. Refined borax (HS 2840.11 and 2840.19), the largest borate line by value, is not in this extract; the note gives it from the weight-and-value extract.",
+    "281000": "Boron oxides and boric acids (HS 2810): a refined chemical. The United States leads by value, so this line and the natural-borate line have different leaders."
+  }
+}

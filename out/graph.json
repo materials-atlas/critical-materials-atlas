@@ -3935,22 +3935,41 @@
    "code_sha": "aab5cf2443ab2a60"
   },
   "bismuth-chain/record_bismuth.py": {
-   "reads": [],
+   "reads": [
+    "bismuth-chain/",
+    "bismuth-chain/article.html.in",
+    "bismuth-chain/evidence_inputs.json",
+    "bismuth-chain/out/bismuth_exposure.json",
+    "bismuth-chain/out/bismuth_trade.json",
+    "out/export_controls.json",
+    "out/export_controls_origins.json"
+   ],
    "writes": [
+    "bismuth-chain/bismuth-chain.html",
     "bismuth-chain/out/bismuth_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "fd7369e78ee8c95d"
+   "code_sha": "00134533ed4a8d91",
+   "restored": 2
   },
   "boron-chain/record_boron.py": {
-   "reads": [],
+   "reads": [
+    "boron-chain/",
+    "boron-chain/article.html.in",
+    "boron-chain/evidence_inputs.json",
+    "boron-chain/out/boron_exposure.json",
+    "boron-chain/out/boron_trade.json",
+    "out/mined_shares.json"
+   ],
    "writes": [
+    "boron-chain/boron-chain.html",
     "boron-chain/out/boron_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "1ca24d16610b16c5"
+   "code_sha": "065fb64024d3a7f3",
+   "restored": 2
   },
   "build_ac_reconcile.py": {
    "reads": [
@@ -7130,13 +7149,21 @@
    "restored": 2
   },
   "lead-chain/record_lead.py": {
-   "reads": [],
+   "reads": [
+    "lead-chain/",
+    "lead-chain/article.html.in",
+    "lead-chain/evidence_inputs.json",
+    "lead-chain/out/lead_exposure.json",
+    "lead-chain/out/lead_trade.json"
+   ],
    "writes": [
+    "lead-chain/lead-chain.html",
     "lead-chain/out/lead_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "611ba9d2e52d2e91"
+   "code_sha": "1b626725f880bb6b",
+   "restored": 2
   },
   "licences.py": {
    "reads": [],
@@ -7165,14 +7192,20 @@
   },
   "magnesium-chain/record_magnesium.py": {
    "reads": [
-    "out/mined_years.json"
+    "magnesium-chain/",
+    "magnesium-chain/article.html.in",
+    "magnesium-chain/evidence_inputs.json",
+    "magnesium-chain/out/magnesium_exposure.json",
+    "magnesium-chain/out/magnesium_trade.json"
    ],
    "writes": [
+    "magnesium-chain/magnesium-chain.html",
     "magnesium-chain/out/magnesium_chain.json"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "3914f0d714f62500"
+   "code_sha": "0c7db2d379b82d84",
+   "restored": 2
   },
   "magnet-chain/record_magnet.py": {
    "reads": [
@@ -8267,13 +8300,21 @@
    "restored": 2
   },
   "tellurium-chain/record_tellurium.py": {
-   "reads": [],
+   "reads": [
+    "tellurium-chain/",
+    "tellurium-chain/article.html.in",
+    "tellurium-chain/evidence_inputs.json",
+    "tellurium-chain/out/tellurium_exposure.json",
+    "tellurium-chain/out/tellurium_trade.json"
+   ],
    "writes": [
-    "tellurium-chain/out/tellurium_chain.json"
+    "tellurium-chain/out/tellurium_chain.json",
+    "tellurium-chain/tellurium-chain.html"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "a96fd71bafd8abec"
+   "code_sha": "a1bc615253b58fae",
+   "restored": 2
   },
   "tin-chain/record_tin.py": {
    "reads": [
@@ -8371,13 +8412,21 @@
    "restored": 2
   },
   "zirconium-chain/record_zirconium.py": {
-   "reads": [],
+   "reads": [
+    "zirconium-chain/",
+    "zirconium-chain/article.html.in",
+    "zirconium-chain/evidence_inputs.json",
+    "zirconium-chain/out/zirconium_exposure.json",
+    "zirconium-chain/out/zirconium_trade.json"
+   ],
    "writes": [
-    "zirconium-chain/out/zirconium_chain.json"
+    "zirconium-chain/out/zirconium_chain.json",
+    "zirconium-chain/zirconium-chain.html"
    ],
    "exit": 0,
    "secs": 0.1,
-   "code_sha": "c88ef0c31c4b2a02"
+   "code_sha": "cd04ec9648cc5e85",
+   "restored": 2
   },
   "add_head.py": {
    "reads": [

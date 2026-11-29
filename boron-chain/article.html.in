@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/boron-chain/boron-chain">
+<title>$title · Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Boron · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Boron does not occur as an element in nature. It is extracted as borate minerals and sold as refined borates (borax), boric acid and other compounds. USGS writes: “$q_mcs_four_minerals” It adds that “$q_mcs_b2o3” A tonne of each mineral holds a different amount of boric oxide (B2O3): colemanite $b2_col%, kernite $b2_ker%, ulexite $b2_ulx% and tincal $b2_tin% by weight, on the USGS yearbook's table of mineral compositions. This note keeps three traded forms apart, natural borates (HS 2528), boric acid and boron oxides (HS 2810) and refined borates (HS 2840), and states the unit of every output figure, because each country reports a different product. $s_mcs2026 $s_myb2023</p>
+  <p><strong>Finding.</strong> Two countries ship most refined borax, the largest traded borate line by value and by weight, but no source totals world output in one unit. In $trade_year Turkey shipped $bx_tr of world refined borax exports by value and the United States $bx_us, together $bx_trus. By weight the two shipped $bx_trus_w. USGS withholds US output and prints no world total, and its figure for Turkey's 2024 output fell from $tr24_mcs25 thousand tonnes of refined borates in its 2025 edition to $tr24_usgs thousand in its 2026 edition. Each importing market buys from its own mix: the EU took $mb_eu of its refined borax imports by value from Turkey, Japan $mb_jp_us from the United States, and China, which took $cn_bx of world refined borax imports by value, $mb_cn from Turkey and $mb_cn_us from the United States. $s_baci $s_mcs2026 $s_mcs2025</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports of refined borax (HS 2840.11 and 2840.19), by value, bought from Turkey (navy) and from the United States (teal) in $trade_year. The EU is one market; trade between its members is left out. CEPII BACI.</figcaption>
+  </figure>
+
+  <h2>Output: each country is reported as a different product</h2>
+  <p>The 2026 USGS summary prints 2024 and 2025 output for eight countries, each as the product that country reports, and marks every figure as an estimate (table). Turkey's row is $tr24_usgs thousand tonnes of refined borates for 2024 and $tr25_usgs thousand for 2025. The US row is withheld: “$q_mcs_withheld” USGS also writes that “$q_mcs_three_companies” Its footnote to the table reads: “$q_mcs_world_totals” $s_mcs2026</p>
+  <p>The atlas's mine shares follow one rule: the USGS table where the atlas's store holds it, otherwise World Mining Data, otherwise BGS. The store does not hold the USGS boron table, and that table has no world total, so this note leads with World Mining Data, the next source in the rule and one that prints a total. On that table Türkiye mined $w_tr of boron minerals by weight in 2024, as the atlas records it. The United States follows at $w_us, then Bolivia and Peru at $w_bo each. These shares divide tonnes of different products. The Turkish row, $w_tr_t tonnes, matches after rounding the $eti_prod million tonnes of refined boron products that Eti Maden, Turkey's state producer, reports producing in 2024 (company statement); the US row, $w_us_t tonnes, is marked as an estimate; the Chinese row is $w_cn_t tonnes, where USGS prints $usgs_cn24 thousand tonnes of boric oxide equivalent. BGS prints the same US estimate, described as sold or used by producers, and $b_tr_t tonnes for Turkey. On the rows BGS lists for 2024, Turkey has $b_tr of the tonnage. $s_wmd $s_bgs $s_eti_sr2024</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Borate output by country, 2024">
+    <table>
+      <caption>Borate output by country. USGS columns: thousand tonnes of the product named in the basis column, estimates (summary of 2026). World Mining Data (WMD) and BGS columns: thousand tonnes as each lists them, with the share of the tonnage WMD lists. Reserves: thousand tonnes, USGS 2026, not reported on one basis.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col">USGS basis</th><th scope="col" class="n">USGS 2024</th><th scope="col" class="n">USGS 2025</th><th scope="col" class="n">WMD 2024</th><th scope="col" class="n">BGS 2024</th><th scope="col" class="n">Share of listed tonnage</th><th scope="col" class="n">USGS reserves</th></tr></thead>
+      <tbody>
+$prod_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The yearbook's notes show why the rows cannot be added. Its note to the US row reads: “$q_myb_us” In the same table USGS prints Turkey three times for each year, as refined borates, concentrate and crude ore, which are stages of one flow and are not added. Its note to Russia's row reads: “$q_myb_russia” $s_myb2023</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Shares of World Mining Data's listed boron mineral tonnage, 2020 to 2024">
+    <table>
+      <caption>Share of the boron mineral tonnage listed in World Mining Data's table, by year. The rows are tonnes of different products; the US row is an estimate in every year.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
+      <tbody>
+$history_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Turkey's 2024 output ranges from 1,800 to 3,000 thousand tonnes across the records</h2>
+  <p>USGS revised its 2024 figure for Turkey from $tr24_mcs25 thousand tonnes of refined borates in its 2025 edition to $tr24_usgs thousand in its 2026 edition, which states: “$q_mcs_revisions” The 2025 edition had written: “$q_mcs25_turkey_rise” For 2023 the 2024 edition gave $tr23_mcs24 thousand tonnes and the 2025 edition $tr23_mcs25 thousand. For 2024, World Mining Data, BGS and Eti Maden's own report give figures between the two USGS editions. Eti Maden also reports selling $eti_sales million tonnes in 2024 for US$$$eti_usd billion (company statement). The record does not show which product definition each source applies to Turkey beyond the labels printed. $s_mcs2026 $s_mcs2025 $s_mcs2024 $s_eti_sr2024</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_turkey</div>
+    <figcaption class="note">Turkey's 2024 output in five records, thousand tonnes of product. USGS summaries of 2025 and 2026 (refined borates, estimates), World Mining Data (WMD, boron minerals), BGS (borates), and Eti Maden's 2024 report (refined boron products produced; company statement, amber).</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Turkey's borate output in each record">
+    <table>
+      <caption>Turkey's borate output in each record, thousand tonnes of the product named. USGS figures for these years are estimates.</caption>
+      <thead><tr><th scope="col">Record</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
+      <tbody>
+$records_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the two producing companies say about themselves</h2>
+  <p>Eti Maden describes itself as state-owned (“$q_eti_sr_state”). Its website states: “$q_eti_law” Its 2024 report states: “$q_eti_sr_production” and that “$q_eti_sr_share” The same report gives Eti Maden $eti_cap of global boron production capacity. These are company statements; the report does not say whether the shares are by weight, by B2O3 content or by value. $s_eti_turkey $s_eti_sr2024</p>
+  <p>In the United States, Rio Tinto reports borates output at its Boron operation in California of $rio24 thousand tonnes in 2024 and $rio23 thousand in 2023, with the note “$q_rio_b2o3” Its refinery there has a capacity of $rio_cap tonnes of boric oxide a year. Its web page states: “$q_rio_share” USGS wrote in its 2019 yearbook: “$q_myb19_usborax” These are company statements and a USGS estimate on different bases and dates; this note does not add them to Eti Maden's figures. The 2019 yearbook also wrote: “$q_myb19_leading” $s_rio_ar2024 $s_rio_borates $s_myb2019</p>
+
+  <h2>Reserves: the 73% for Turkey is Eti Maden's division</h2>
+  <p>USGS lists 2026 reserves for six countries, in thousand tonnes: Turkey $res_tr, the United States $res_us, Russia $res_ru, Chile $res_cl, China $res_cn and Peru $res_pe. It prints no world total, for the reason quoted above. USGS cut Turkey's figure from $res_tr23 thousand tonnes in its 2023 edition to $res_tr thousand in its 2024 edition. $s_mcs2026 $s_mcs2023 $s_mcs2024</p>
+  <p>Eti Maden's page “Boron in the world” prints the same six figures under the heading “Total Reserve (Thousand ton B203)”, adds $eti_others for “Others”, which USGS does not print, and gives Turkey $eti_res of a total of $eti_total. It states: “$q_eti_highest” Its 2024 report repeats the 73% as Eti Maden's share of global reserves. USGS's 2019 yearbook carries the figure, citing Eti Maden's page among its sources: “$q_myb19_reserves” The 73% is therefore one company's division of a total that USGS says cannot be calculated. Rio Tinto reports ore reserves at Boron of $rio_res million tonnes of B2O3 as marketable product (company statement); USGS's US reserve figure is on a basis it does not state, so the two are not compared here. $s_eti_world $s_eti_sr2024 $s_myb2019 $s_rio_ar2024</p>
+  <p>Grade differs as much as size. The 2019 yearbook writes: “$q_myb19_china_grade” The 2026 summary adds: “$q_mcs_china” On where deposits form, it writes: “$q_mcs_deposits” and “$q_mcs_colemanite” $s_myb2019 $s_mcs2026</p>
+
+  <h2>Trade: refined borax is the largest borate line, and the three lines have different leaders</h2>
+  <p>In $trade_year world exports of refined borax were worth US$$$bx_val million, of boric acid US$$$bor_val million and of natural borates US$$$nat_val million. Turkey shipped $bx_tr of refined borax by value and the United States $bx_us; in $base_year the shares were $bx_tr19 and $bx_us19. By weight Turkey shipped $bx_tr_w of the $bx_t thousand tonnes and the United States $bx_us_w. Natural borates are led by Turkey with $nat_tr by value and Bolivia with $nat_bo, then Argentina with $nat_ar. Boric acid is led by the United States with $bor_us by value, then Turkey $bor_tr, Chile $bor_cl and Russia $bor_ru. China is the largest buyer of each line: by value it took $cn_bx of refined borax imports, $cn_bor of boric acid and $cn_nat of natural borates. Austria and Luxembourg shipped $hub_at and $hub_lu of natural borates by value, and the Netherlands $hub_nl of refined borax. None of the three appears in the USGS, World Mining Data or BGS output tables. World trade counts re-exports twice, and the record does not show how much of these shipments is re-export. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="World borate trade by line, $trade_year">
+    <table>
+      <caption>World exports by line in $trade_year: value (US$$ million), weight (thousand tonnes), the two leading exporters by value and by weight, and the leading exporter's share by value in $base_year. CEPII BACI, HS 2017 edition.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col" class="n">US$$ million</th><th scope="col" class="n">Thousand tonnes</th><th scope="col">Leading exporters, value</th><th scope="col">Leading exporters, weight</th><th scope="col">Leader, $base_year</th></tr></thead>
+      <tbody>
+$group_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Two checks against USGS. BACI records US exports of boric acid of $baci_us_bor thousand tonnes in $trade_year, and USGS $usgs_us_bor24 thousand. For refined borax BACI records $baci_us_bx thousand tonnes and USGS $usgs_us_bx24 thousand; the record does not show why the two differ. Turkey's refined borax averaged US$$$uv_bx_tr a tonne in BACI's records and the United States' US$$$uv_bx_us. $s_baci $s_mcs2026</p>
+
+  <h2>Where each market buys: the EU, the United States and China from Turkey, Japan from the United States</h2>
+  <p>A world exporter's share is not an importer's exposure. The tables give, for six markets, the value of imports in $trade_year and the shares bought from the leading exporters. The EU is one market and trade between its members is left out. No market is, or contains, Turkey; the United States is the second exporter of refined borax and the leading exporter of boric acid, and is marked “own exporter” where it would be buying from itself. $s_baci</p>
+  <p>Refined borax. The United States bought $mb_us of its imports by value from Turkey and the EU $mb_eu, with $mb_eu_us from the United States. China bought $mb_cn from Turkey and $mb_cn_us from the United States, India $mb_in and $mb_in_us, South Korea $mb_kr and $mb_kr_us. Japan is the exception: it bought $mb_jp_us from the United States and $mb_jp from Turkey.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Refined borax imports by market">
+    <table>
+      <caption>Imports of refined borax (HS 2840.11 and 2840.19) in $trade_year, US$$ million, the share bought from Turkey by value and by weight, the share bought from the United States by value, and the largest supplier by value. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, US$$ million</th><th scope="col" class="n">From Turkey, value</th><th scope="col" class="n">From Turkey, weight</th><th scope="col" class="n">From the United States, value</th><th scope="col" class="n">Largest supplier, value</th></tr></thead>
+      <tbody>
+$borax_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Natural borates. Turkey supplied $mn_eu of the EU's imports by value, $mn_jp of Japan's, $mn_cn of China's, $mn_in of India's, $mn_kr of South Korea's and $mn_us of the United States'. The European Commission writes that “$q_ec_turkey”; its page does not give the year or the measure, and on BACI's records the EU figure is close for natural borates and lower for refined borax. $s_baci $s_ec_crm</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Natural borate imports by market">
+    <table>
+      <caption>Imports of natural borates (HS 2528) in $trade_year, US$$ million, the share bought from Turkey by value, and the largest supplier by value. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, US$$ million</th><th scope="col" class="n">From Turkey, value</th><th scope="col" class="n">Largest supplier, value</th></tr></thead>
+      <tbody>
+$natural_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Boric acid. The United States supplied $mo_kr of South Korea's imports by value, $mo_jp of Japan's, $mo_eu of the EU's (Turkey $mo_eu_tr), $mo_cn of China's and $mo_in of India's. China's other suppliers were Russia with $mo_cn_ru and Chile with $mo_cn_cl; Turkey supplied $mo_cn_tr. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Boric acid imports by market">
+    <table>
+      <caption>Imports of boron oxides and boric acids (HS 2810) in $trade_year, US$$ million, the share bought from the United States and from Turkey by value, and the largest supplier by value. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, US$$ million</th><th scope="col" class="n">From the United States, value</th><th scope="col" class="n">From Turkey, value</th><th scope="col" class="n">Largest supplier, value</th></tr></thead>
+      <tbody>
+$boric_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS salient statistics describe the United States, not the world. The United States is a net exporter. In 2024 it exported $us_exp_bx24 thousand tonnes of refined borax and imported $us_imp_bx24 thousand; it exported $us_exp_bor24 thousand tonnes of boric acid and imported $us_imp_bor24 thousand. USGS gives US import sources for 2021 to 2024, all forms, as Turkey $is_tr and Bolivia $is_bo. The average unit value of US imports rose from US$$$uv21 a tonne in 2021 to US$$$uv23 in 2023, a rise of $uv_rise, and was US$$$uv25 in 2025, $uv_fall below 2023. Rio Tinto wrote of 2024: “$q_rio_pricing” Employment was an estimated $emp25 people in 2025. USGS lists the government stockpile as none and recycling as insignificant. It writes: “$q_mcs_us_destinations” On 7 November 2025 the US Final 2025 List of Critical Minerals was published; USGS writes: “$q_mcs_critical_list” $s_mcs2026 $s_rio_ar2024</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="US borate trade">
+    <table>
+      <caption>United States, salient statistics, USGS summary of 2026 (2025 estimated). Production and consumption are withheld.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$us_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Uses and substitutes</h2>
+  <p>USGS writes: “$q_mcs_uses” For 2019 the USGS yearbook gives world shares taken from Eti Maden's annual report: glass about $u_glass, agriculture about $u_agri, ceramics about $u_cer and detergents and soaps about $u_det. It writes: “$q_myb19_glass” Rio Tinto writes of insulation fibreglass: “$q_rio_fibreglass” On farming, the yearbook writes: “$q_myb19_micronutrient” On magnets it writes: “$q_myb19_magnets”; the <a href="../magnet-chain/magnet-chain">magnet study</a> covers that chain. On substitutes, USGS writes: “$q_mcs_substitutes” and “$q_mcs_percarbonate” $s_mcs2026 $s_myb2019 $s_rio_borates</p>
+
+  <h2>New supply named by USGS</h2>
+  <p>USGS records that in June 2025 the European Commission designated the Jadar project in western Serbia, which is to extract boron and lithium, as a strategic project under the Critical Raw Materials Act, with expected output of $jadar tonnes a year of boric acid at full production. A project in Nevada was expected to produce about $nevada tonnes of boric acid a year as a by-product of lithium; its construction was delayed to March 2026. In Turkey a granular boron facility with a capacity of $granular tonnes a year opened in September 2024. The European Commission's fifth list of critical raw materials, of 2023, includes “Boron/Borate”. $s_mcs2026 $s_mcs2025 $s_ec_crm</p>
+
+  <h2>What the customs records cover</h2>
+  <p>The table below shows trade by value for the two lines extracted earlier, natural borates and boric acid. Refined borax, the largest line, is not in it; the figures above come from the separate extract by weight and value.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>World output of boron is not measured in one unit. USGS withholds US output, and the other records give Turkey's 2024 output between 1,800 and 3,000 thousand tonnes of product, so the share of the leading producer depends on the source and the product counted. No source read converts each country's output to B2O3 content. The market shares that Eti Maden and Rio Tinto state for themselves are company figures without a stated basis. Trade is measured in one unit for each line, but BACI and USGS disagree on US refined borax exports, and re-exports through European hubs are counted twice. This note makes no estimate of stocks, of how quickly other producers or new projects could replace a supplier, or of what an interruption would do.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “Two countries hold the world's boron — and one of them holds most of it”. It called boron “a chokepoint written into the geology” and a “duopoly” of Turkey and “a single large mine in California”. It led with Eti Maden's estimate that Turkey holds about 73% of world reserves, and described the market as price-stable and not used as a lever. This revision keeps the geological reading for where economic deposits form and keeps the two leading producers. It corrects the lead figure. The 73% is a company's division of a total USGS says cannot be calculated. The atlas's own figure gives Türkiye $w_tr of 2024 boron mineral tonnage, a sum of different products. It adds that the United States has three producers, not one mine; that Turkey's output figure moves by more than a third between USGS editions; that refined borax, missing from the old trade table, is the largest borate line; and that each importing market buys from its own mix. The price-stability and no-lever statements were not supported by the sources read and are not carried; US import unit values rose by $uv_rise from 2021 to 2023. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/boron_chain.json">evidence and calculations</a>, the <a href="out/boron_exposure.json">borate trade by weight and by market</a> and the <a href="out/boron_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../magnet-chain/magnet-chain">Rare-earth magnet chain</a><br><a href="../phosphate-food-chain/phosphate-food-chain">Phosphate / food chain</a><br><a href="../lithium-chain/lithium-chain">Lithium chain</a></div><div><h4>Evidence</h4><a href="out/boron_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/boron_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

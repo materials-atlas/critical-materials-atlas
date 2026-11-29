@@ -49,8 +49,8 @@
     "text": "IEA estimate of lithium chemical output: China 170 of 242 kt of lithium content in 2024 (70%); for 2025 the IEA gives 71%, 74% and 75% in three places. These are not official statistics. USGS Mineral Commodity Summaries 2026: Australia 82,700 of 222,000 tonnes of lithium content mined in 2024 (37%). CEPII BACI, 2024, by weight: China 66% of lithium hydroxide exports; Chile 74% of carbonate exports. Limit: spodumene concentrate trade sits in the basket code HS 2530.90 and is not lithium-specific; no official statistic of lithium refining by country was found."
   },
   "magnesium": {
-    "kind": "computed",
-    "text": "Computed from the atlas's own BGS/USGS production series: China sat around 85-88% of primary magnesium across 2019-2023, so ~87%. Limit: the reliable public series is short; this point figure is our read of that series, pending a single clean primary quote."
+    "kind": "reported",
+    "text": "USGS Mineral Commodity Summaries 2026: China 953 of 1,084 thousand tonnes of primary magnesium metal in 2024 (88%, of the sum of the country rows, because USGS rounds its world total) and 84% of smelter capacity in 2025. CEPII BACI, 2024, by weight: China 76% of exports of unwrought magnesium of at least 99.8% (HS 810411); the EU bought 88% of its imports from China, the United States 2%. Limit: this entry is the metal, not the atlas's magnesium mine share, which is magnesite (World Mining Data, China 67%); USGS revises the country figures heavily between editions."
   },
   "magnet": {
     "kind": "reported",
@@ -102,12 +102,12 @@
     "text": "USGS Minerals Yearbook (table 17): China 6,358 of 12,900 thousand tonnes of smelter output in 2022 (49%, gross weight); the International Lead and Zinc Study Group gives China 49% of 2023 refined output. USGS Mineral Commodity Summaries 2026: China 4,000 of 11,900 thousand tonnes mined in 2024 (34%). CEPII BACI, 2024: China 36% of zinc ore and concentrate imports by gross weight (HS 2608) and 0.3% of unwrought zinc exports (HS 7901.11, 7901.12). Limit: USGS smelter output by country stops at 2022, and its 2022 country rows add to 13.4 Mt, not 12.9; concentrate trade is gross weight; flows priced under 1,000 USD a tonne are left out as misrecorded."
   },
   "zirconium": {
-    "kind": "assessment",
-    "text": "Our assessment. Nuclear-grade (hafnium-free) zirconium sponge and cladding is a qualified capability held by a few producers (France, US, Russia, China). Limit: this is a capability count, not a market share — there is no clean public tonnage split."
+    "kind": "reported",
+    "text": "USGS Mineral Commodity Summaries 2026: Australia 400 and South Africa 290 of 1,300 thousand tonnes of zirconium mineral concentrates in 2024 (53%, gross weight); China took 68% of the concentrate traded by weight (CEPII BACI, HS 2615.10). USGS publishes no metal output by country; the only country shares found for the zirconium-hafnium separation are the European Commission's hafnium output shares, France 49.3% and the United States 43.7% (2016-2020). Limit: BACI's HS 2017 lines do not separate hafnium-free metal, and concentrate exports exceed estimated world output (1.18 times)."
   },
   "boron": {
     "kind": "reported",
-    "text": "Eti Maden (Turkey's state boron company) figure: Turkey holds the majority of world borate reserves and production, ~73%. USGS MCS 2026 confirms Turkey is the leading producer (and 90% of US boron imports) but states outright that 'World totals cannot be calculated because production and reserves are not reported in a consistent manner by all countries' — so it prints no world denominator. Limit: a ~73% 'of world' figure cannot come from USGS; it rests on the state company's own number, not an independent primary source."
+    "text": "World Mining Data gives Türkiye 45% and the United States 25% of 2024 boron mineral tonnage, but the rows are tonnes of different products: Turkey's is refined borate products and the US row is an estimate, because USGS withholds US output and says world totals cannot be calculated. CEPII BACI, 2024, refined borax (HS 2840.11, 2840.19): Turkey 61% and the United States 30% of exports by value. Limit: no world output series in one unit (B2O3 content) exists; Turkey's 2024 figure is 3,000 kt in one USGS edition and 1,800 kt in the next."
   },
   "electrolyser": {
     "kind": "assessment",
@@ -156,5 +156,17 @@
   "tantalum": {
     "kind": "reported",
     "text": "USGS Mineral Commodity Summaries 2026: the DR Congo 1,270 and Rwanda 374 of 2,500 tonnes of tantalum content in 2024 (66% together; 68% in the 2025 estimate). Both figures are built from reported exports at grades USGS assumes, and the 2024 Congolese figure was raised 44% between editions; World Mining Data gives 61%. CEPII BACI, 2024: China 51% of world imports of HS 2615.90 by value, a code that also holds niobium and vanadium ores. Limit: the two countries' coltan exports as USGS gives them do not match the trade record, and no source explains the gap."
+  },
+  "lead": {
+    "kind": "computed",
+    "text": "USGS Minerals Yearbook 2022, table 14: secondary (recycled) refining made 7.43 of 11.9 Mt of refined lead (62%); China had 33% of secondary and 66% of primary refined output. USGS Mineral Commodity Summaries 2026: China 1,940 of 4,600 thousand tonnes mined in 2024 (42%). CEPII BACI, 2024, by gross weight: China 50% of lead ore and concentrate imports (45% without one low-priced flow); the United States 49% of spent-battery exports, which cover every chemistry. Limit: no world figure for the battery share of scrap or for informal recycling; trade is not converted to lead content; refinery splits by country end in 2022."
+  },
+  "tellurium": {
+    "kind": "computed",
+    "text": "USGS Mineral Commodity Summaries 2026: China 750 of the 981 tonnes summed from the 2024 refinery rows (76%); USGS states 80% for 2025 and the IEA gives 73% of refining. The total leaves out the United States (withheld) and producers USGS cannot estimate. Importer exposure from national lines, 2024: China 36% of EU imports by weight (CN 2804 50 90) and 1% of US imports (HTS 2804.50.0020). Limit: USGS bases its estimates on copper-refining trends and raised China's 2020-23 figures by 69-99% between editions; HS 280450 also holds boron."
+  },
+  "bismuth": {
+    "kind": "reported",
+    "text": "USGS Mineral Commodity Summaries 2026: China 14,000 of 16,300 tonnes of refinery output in 2024 (86%) and 88% in 2025, all estimates. CEPII BACI, 2024: China 52% of HS 810600 exports by weight. Limit: USGS revises its estimates between editions (China's 2023 figure went from 16,000 to 13,300 t); World Mining Data (82%) and BGS (54%) measure other or unstated stages; ores and chemicals have no trade code of their own."
   }
 }

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/bismuth-chain/bismuth-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Bismuth · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Bismuth goes into medicines, cosmetics and pigments as compounds, and into low-melting alloys, solders and free-machining metals as metal. USGS writes: “$q_pharma” It describes the metal's use “$q_repl”, and its use in fusible alloys “$q_fusible”. Bismuth is almost always recovered as a by-product. USGS writes: “$q_no_mine_total” This note sets out what the sources say about where bismuth is refined, why figures for earlier stages disagree, which metals carry it, how it is traded and where six large importing markets buy it, and what China's export controls cover, read from the official text. $s_mcs2026 $s_myb2022</p>
+  <p><strong>Finding.</strong> USGS estimates that China produced $cn24 of refined bismuth in 2024 and $cn25 in 2025. Those are estimates, revised by up to a sixth between editions, and no source measures output at the mine on one basis: World Mining Data gives China $wmd24 and the British Geological Survey $bgs24 for 2024, each on its own definition. In trade the record shows a change that came before the export controls. China's recorded exports of bismuth (HS 810600) fell from $x22 tonnes in 2022 to $x23 in 2023, by weight, and were $x24 in $trade_year. In $trade_year the EU bought $m_eu of its bismuth imports from China, India $m_in, South Korea $m_kr and Japan $m_jp; the United States bought $m_us from China and the same share from South Korea. $s_mcs2026 $s_wmd $s_bgs $s_baci</p>
+
+  <h2>Output is counted at the refinery, and China has most of it</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Bismuth refinery production, 2024 and 2025">
+    <table>
+      <caption>Refinery production, tonnes of bismuth, and share of the published world total. USGS, 2026 edition; all figures are estimates except Laos in 2024, which USGS marks as reported. The last column is the 2025 edition's first estimate for 2024. USGS's world totals are rounded and the rows do not add exactly to them.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share</th><th scope="col" class="n">2025</th><th scope="col" class="n">Share</th><th scope="col" class="n">2024, first estimate</th></tr></thead>
+      <tbody>
+$refinery_rows
+      </tbody>
+    </table>
+  </div>
+  <p>USGS gives China $cn24_t of the $w24 tonnes refined in 2024, followed by South Korea ($kr24_t tonnes), Laos ($la24_t) and Japan ($jp24_t). For 2025 it writes: “$q_stated” The United States has refined no primary bismuth since 1997. The 2022 yearbook noted what its world table left out: “$q_not_covered” $s_mcs2026 $s_myb2022</p>
+  <p>The estimates move between editions. The 2024 edition put China's 2023 output at $rev_cn23_old tonnes of a world total of $rev_w23_old, and wrote: “$q_mcs2024_unavail” The 2025 edition cut those figures to $rev_cn23_new and $rev_w23_new, a cut of $rev_cut for China. For 2024 the 2025 edition gave China $rev_cn24_old tonnes and Laos $rev_la24_old; the 2026 edition gives $rev_cn24_new and $rev_la24_new, and writes: “$q_rev26” $s_mcs2024 $s_mcs2025 $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China and world refinery output of bismuth in USGS editions">
+    <table>
+      <caption>China's refinery production and the world total, tonnes of bismuth, as printed in three USGS publications. China's figures from 2020 on are estimates. Rows from different editions are not one consistent series: later editions revise earlier years.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">China</th><th scope="col" class="n">World</th><th scope="col" class="n">China's share</th><th scope="col" class="n">Edition</th></tr></thead>
+      <tbody>
+$series_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On these figures China's share has been between $myb_lo and $cn25 since 2018, while world output has fallen: USGS put it at $myb_w18 tonnes in 2018 and $myb_w22 in 2022, against $w25 in 2025. Part of that fall is the 2025 edition's revision of 2023. Two editions of the European Commission's assessment give lower shares for China, on older periods: $ec20_cn of refined metal of at least 99.8% purity in 2012 to 2016, and $ec23_a1 or $ec23_a7 of processing in 2016 to 2020, depending on which annex of the 2023 study is read. The 2023 study's two annexes also differ on who comes next: Vietnam $ec23_a1_vn in one, Laos $ec23_a7_la, Vietnam $ec23_a7_vn and Belgium $ec23_a7_be in the other. $s_myb2022 $s_ec2020 $s_ec2023</p>
+
+  <h2>Figures for the mine stage disagree with each other</h2>
+  <p>Two other agencies publish bismuth production by country, and neither matches USGS. World Mining Data gives China $wmd_cn24_t of $wmd_w24_t tonnes in 2024, $wmd24, in a sheet that does not state the stage. The British Geological Survey, in a table headed as mine production in metal content, gives China a flat 1,800 tonnes a year from 2022 to 2024, marked as an estimate, and $bgs24 of the $bgs_w24_t tonnes it lists for 2024. Its table carries the note that its figures “are in some instances derived from reported bismuth content of refined and impure metal plus recoverable in ores and concentrates exported”. The European Commission's 2020 factsheet distinguishes refined bismuth from mine production of bismuth concentrates, warns that “$q_ec_confusion”, and says of World Mining Data: “$q_ec_wmd” On World Mining Data's figures for 2012 to 2016 it put China at $ec20_mined_cn and Vietnam at $ec20_mined_vn of $ec20_mined_w tonnes of mined bismuth a year. $s_wmd $s_bgs $s_ec2020</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of bismuth output by source and stage">
+    <table>
+      <caption>China's share of bismuth output, by source, stage and period, as each source defines them. The shares are not comparable with each other: the stages differ, and a source that lists fewer countries gives a higher share for those it lists.</caption>
+      <thead><tr><th scope="col">Source</th><th scope="col">Stage</th><th scope="col">Period</th><th scope="col">China</th><th scope="col">Basis</th></tr></thead>
+      <tbody>
+$stage_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The same tonnages also appear under different countries. For 2021 and 2022 USGS lists Laos at $lv21 and $lv22 tonnes of refinery output; World Mining Data and the British Geological Survey list exactly those figures for Vietnam. For 2023 USGS has $lv23_la tonnes for Laos and the other two $lv23_vn for Vietnam. For 2024 they part: USGS has $lv24_la for Laos, after the revision it attributes to company and government reports, and the others $lv24_vn for Vietnam. The records read here do not show which country these tonnages belong to. $s_myb2022 $s_mcs2025 $s_mcs2026 $s_wmd $s_bgs</p>
+  <p class="note">The atlas's <a href="../export-controls">export-controls study</a> compares China's share of world output across sources: $st_bgs on the British Geological Survey's figures for 2021 to 2023, which it flags as a flat figure that looks like a placeholder, $st_wmd on World Mining Data for the same years, and $st_usgs on the 2025 USGS edition's refinery figures for 2023. This note finds the same three shares from the same sources ($bgs2123, $wmd2123 and $st_usgs). It leads with the refinery figure for 2024 from the 2026 edition, $cn24, because the export controls cover refined metal and USGS is the only source read that gives refinery output by country for recent years; the 2023 figure that study uses was itself cut from $rev_cn23_old to $rev_cn23_new tonnes between editions.</p>
+
+  <h2>Lead, tungsten and zinc carry the bismuth</h2>
+  <p>USGS writes: “$q_other_hosts” Of China it writes: “$q_china_hosts”. The European Commission writes: “$q_ec_lead” USGS adds that bismuth in Japan and South Korea comes from zinc ore processing, and that only two mines have produced bismuth as their main product, one of them inactive since 1996. No source read publishes how much bismuth the lead, tungsten and zinc ores that are processed contain, so the share of contained bismuth that is recovered cannot be measured. $s_myb2022 $s_mcs2026 $s_ec2020</p>
+  <p>Refining continues outside China. The Commission's 2020 factsheet writes: “$q_ec_chain” For 2012 to 2016 it put EU consumption at $ec20_eu_cons tonnes a year, $ec20_be of them produced in Belgium and $ec20_eu_imp imported, $ec20_eu_cn of the imports from China. USGS reports that $belgium_note In Vietnam the Nui Phao mine recovers bismuth with tungsten, fluorspar and copper. Its owner, Masan High-Tech Materials, lists bismuth concentrate and bismuth cement among its products and reported for 2024: “$q_masan_rev” (company statement). $s_ec2020 $s_myb2022 $s_masan</p>
+
+  <h2>Trade: China's exports fell in 2023, and each market buys differently</h2>
+  <p>Bismuth metal, alloys, articles, waste and scrap are traded under one six-digit code in the HS 2017 edition used here, 810600. Bismuth is not named in the chapters for ores or chemicals: its ores fall under other ores and concentrates (2617.90), and the compounds named in China's controls under the residual subheadings 2841.90 and 2931.90. This code is therefore the only trade record that shows bismuth. $s_wco2017 $s_wco_ch26 $s_wco_ch28 $s_wco_ch29 The table sets the leading exporter beside the share that each of six markets bought from it. Trade is by customs net weight of the product. The EU is treated as one market and trade between member states is left out.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of bismuth imports from the leading world exporter, by market">
+    <table>
+      <caption>World trade in $trade_year, tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. CEPII BACI, customs net weight, HS 810600.</caption>
+      <thead><tr><th scope="col">Product (code)</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_china</div>
+    <figcaption class="note">Share of each market's bismuth imports (HS 810600), by weight, bought from China in $base_year and $trade_year. The EU's imports are from outside the EU. CEPII BACI.</figcaption>
+  </figure>
+  <p>The EU bought $m_eu of the $m_eu_t tonnes it imported in $trade_year from China, up from $m_eu_base in $base_year, and India $m_in of $m_in_t tonnes. Japan bought $m_jp from China and $m_jp_kr from South Korea. The United States bought $m_us from China, down from $m_us_base in $base_year, and $m_us_kr from South Korea; it was the largest importer, with $imp_us of world imports, followed by Germany ($imp_de). South Korea, which refines bismuth from zinc ores, exported $kr_x_t tonnes in $trade_year, $kr_x_us of it to the United States, while buying $m_kr of its own small imports ($kr_m_t tonnes) from China. In $trade_year China's exports went to $cnx_last, and China itself imported $cnm_t tonnes, mainly from $cnm. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="World trade and China's exports of bismuth, by year">
+    <table>
+      <caption>World exports and China's exports under HS 810600, tonnes by customs net weight, China's share of the tonnage, and world exports by value in millions of nominal US dollars. CEPII BACI.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">World, tonnes</th><th scope="col" class="n">China, tonnes</th><th scope="col" class="n">China's share</th><th scope="col" class="n">World, USD million</th></tr></thead>
+      <tbody>
+$tonnes_rows
+      </tbody>
+    </table>
+  </div>
+  <p>China's recorded exports fell each year from $x21 tonnes in 2021 to $x24 in $trade_year, and by $x_fall between 2022 and 2023 alone. China's share of world trade rose over the same years, from $cn_sh19 in 2019 to $cn_sh_last in $trade_year, as world trade fell faster, from $w21 tonnes in 2021 to $w_last. By value China had $cn_val_last in $trade_year. The trade record matches USGS's figure for 2022: “$q_myb_cnx” USGS reported the fall at the time: “$q_mcs24_cnx” Its next edition wrote: “$q_mcs25_feed” The record does not show why exports fell. One producer outside China gives a different reading for 2024: Masan High-Tech Materials wrote that “$q_masan_x” (company statement, without a stated source), while the trade record shows China's exports $x_chg24 lower in 2024 than in 2023 by weight. $s_myb2022 $s_mcs2024 $s_mcs2025 $s_masan $s_baci</p>
+  <p class="note">World trade counts re-exports twice. In $trade_year the United States, which has refined no primary bismuth since 1997, appears as an exporter of $us_x_t tonnes ($us_x_sh), and Belgium ($be_x), the Netherlands ($nl_x) and Germany ($de_x) follow; the EU's exports to countries outside it were $eu_x_t tonnes. Laos, which USGS lists as the third refiner, appears with $la_x19 tonnes of exports in 2019 and $la_x_last in $trade_year; Vietnam with $vn_x22 tonnes in 2022 and none recorded in $trade_year. The weights are of the product, and the code holds alloys, articles and scrap as well as metal.</p>
+
+  <h2>China's export controls, as written</h2>
+  <p>On 4 February 2025 China's Ministry of Commerce and General Administration of Customs issued Announcement 2025 No. 10, covering tungsten, tellurium, bismuth, molybdenum and indium items. It gives its purpose as <span lang="zh">“$q10_purpose”</span> ($q10_purpose_en). The bismuth items are these:</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Bismuth items in Announcement 2025 No. 10">
+    <table>
+      <caption>Bismuth items in Announcement 2025 No. 10, in the original, with a translation made for this note and the Chinese customs codes the announcement gives for reference.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">As written</th><th scope="col">Translation</th><th scope="col">Reference codes</th></tr></thead>
+      <tbody>
+$item_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The announcement states: <span lang="zh">“$q10_licence”</span> ($q10_licence_en) And: <span lang="zh">“$q10_effect”</span> ($q10_effect_en) The control is a licence requirement. The metal item's reference codes all fall under heading 81.06, in both of its HS 2022 subheadings, so the metal item reaches into both subheadings of the trade code used on this page, and that code cannot show which shipments needed a licence. Bismuth metal already controlled under another item of China's list, 1C229, is excluded from this item; the text of that item was not read for this note. The compounds named are bismuth germanate and two organic bismuth compounds. The chemicals USGS names among bismuth's main uses, such as bismuth subsalicylate, oxychloride, nitrate and vanadate, are not among the items. $s_mofcom10 $s_mcs2026</p>
+  <p>The items join China's list of dual-use items, and two other announcements apply to every item on that list. Clause 1 of Announcement 2024 No. 46 reads <span lang="zh">“$q46_1”</span> ($q46_1_en) Its clause 2, which was later suspended, names $q46_2_metals, not bismuth. Announcement 2026 No. 1, of 6 January 2026, reads <span lang="zh">“$q_jp”</span> ($q_jp_en) The Ministry's lists of announcements for 2025 and 2026, read on 29 November 2026, show no later notice on bismuth. $s_mofcom46 $s_mofcom2026_1 $s_mofcom_lists</p>
+  <p>Prices and US imports changed over the same months. USGS writes: “$q_price” and “$q_price_annual” The annual average had been $$$p23 a pound in 2023 and $$$p24 in 2024. These are prices for metal of 99.99% purity in Rotterdam. On US imports it writes: “$q_us_cn26” The 2025 edition had given $us_cn24_old tonnes for 2024; the trade record gives $us_cn_baci. $s_mcs2026 $s_mcs2025 $s_baci</p>
+  <p class="note">The atlas's <a href="../export-controls">export-controls study</a> treats bismuth as exploratory. It follows EU imports under the four CN lines of heading 8106 from outside the EU. China supplied $st_eu_cn of EU tonnes in the two years before the announcement, close to the $m_eu this note finds for $trade_year in a different database. Imports from China averaged $st_cn0 tonnes a month in those two years and $st_cn1 in months 7 to 12 after the control, total imports fell from $st_tot0 to $st_tot1 tonnes a month, and the unit value of all EU bismuth imports rose $st_uv-fold, from €$st_uv0 to €$st_uv1 a kilogram. As filed, the study reads bismuth as untestable at a 30% fall; under a reading order corrected after the data it reads as a bite, which the study reports as exploratory. That study also found that South Korea's shipments to the United States fell from $st_kus0 to $st_kus1 tonnes a month while those to the EU rose from $st_keu0 to $st_keu1 in February to December 2025. The fall in China's exports in 2023 shown above came before the control, and is not part of that study's comparison window.</p>
+
+  <h2>The United States: imports, uses and reliance</h2>
+  <p>These figures are for the United States only. USGS writes: “$q_us_prod” It puts net import reliance at $us_nir24 of apparent consumption in 2024 and $us_nir25 in 2025, an estimate. Imports of bismuth metal, alloys and scrap (HTS 8106.10 and 8106.90) were $us_imp24 tonnes in 2024 and an estimated $us_imp25 in 2025, and exports $us_x24 tonnes in 2024. Apparent consumption was $us_ac24 tonnes in 2024 and reported consumption $us_rep24. For 2021 to 2024 USGS gives the import sources as $us_src; for 2020 to 2023 the previous edition gave $us_src_old. The trade record for $trade_year alone gives China $m_us and South Korea $m_us_kr, by weight. $s_mcs2026 $s_mcs2025 $s_baci</p>
+  <p>USGS writes: “$q_us_use” For 2022 the yearbook's table gives bismuth alloys $us_alloys22 of reported US consumption, while its text says $us_alloys22_text; the figures for chemicals and metallurgical additives were withheld. On recycling: “$q_us_rec” USGS also reports that the use of bismuth in brass for pipe fittings, fixtures and water meters “$q_lead_free”, when the Safe Drinking Water Act definition of lead-free lowered the permitted lead content from 8% to 0.25%. $s_mcs2026 $s_myb2022</p>
+
+  <h2>Uses and substitutes</h2>
+  <p>No world figure for bismuth's end uses was found. The Commission's 2020 factsheet, in its section on EU demand, puts the pharmaceutical and animal-feed industries at $ec20_pharma and fusible alloys at $ec20_fusible, for 2012 to 2016. Its 2023 study lists $ec23_uses as selected uses, with no shares. USGS writes: “$q_compounds” It also writes: “$q_sub_lead” The Commission writes that “$q_ec_tox” $s_ec2020 $s_ec2023 $s_mcs2026</p>
+  <p>Bismuth can itself be replaced in several uses. USGS writes: “$q_subs” and that “$q_sprinkler”. Its outlook reads: “$q_outlook” Little is recycled. The Commission writes: “$q_ec_recycle” Its 2023 study gives an end-of-life recycling input rate of $ec23_eol. Its figures for the EU's reliance also differ between annexes: import reliance of $ec23_ir_a1 in one and $ec23_ir_a10 in another, and China at $ec23_eu_a1 or $ec23_eu_a8 of EU sourcing, with Belgium at $ec23_eu_be in the second. $s_mcs2026 $s_myb2022 $s_ec2020 $s_ec2023</p>
+
+  <h2>What remains open</h2>
+  <p>Refinery output is estimated by USGS for most countries, and the estimates are revised. Output at the mine is not measured on any one basis, and three agencies disagree on it, on its stage and, for one tonnage, on the country. No source read publishes the bismuth content of the lead, tungsten and zinc ores processed, or how much of it is recovered. Ores and bismuth chemicals have no customs code of their own, so trade shows only the metal, alloys and scrap. Licences granted under the 2025 announcement are not observed, and world trade records for 2025 were not read. Stocks held by refiners, traders and users are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of the controls.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “The non-toxic heavy metal that replaces lead — and China makes most of it”. It gave China about 88% of “production and refining”, a figure that is USGS's estimate for refinery output in 2025, and its page description gave about 80%. It described bismuth as a by-product of lead and tungsten smelting, said bismuth demand rises as lead is phased out, and called the supply unsafe, without sources for those readings. This revision separates refinery output from the disagreeing mine-stage figures, adds the zinc, fluorspar, tin and copper hosts USGS reports, adds trade by weight for six importing markets and the fall in China's exports in 2023, reads the export-control announcement in the original, and keeps US-only figures apart. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>What the customs records cover</h2>
+  <p>In the 2017 edition of the Harmonized System, heading 81.06 had one subheading, 8106.00, for bismuth and articles thereof, including waste and scrap. The 2022 edition splits it into 8106.10, containing more than 99.99% of bismuth by weight, and 8106.90, other. The trade data used here are in the 2017 edition, so the two cannot be separated; USGS reports that about 95% of China's exports in 2022 were under 8106.10. The table below gives world trade by value for the code. $s_wco2017 $s_wco2022 $s_myb2022 $s_baci</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/bismuth_chain.json">evidence and calculations</a>, the <a href="out/bismuth_exposure.json">trade by weight and by market</a> and the <a href="out/bismuth_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../export-controls">Export-controls study</a><br><a href="../lead-chain/lead-chain">Lead chain</a><br><a href="../tungsten-chain/tungsten-chain">Tungsten chain</a><br><a href="../zinc-chain/zinc-chain">Zinc chain</a><br><a href="../tin-chain/tin-chain">Tin / solder chain</a></div><div><h4>Evidence</h4><a href="out/bismuth_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/bismuth_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

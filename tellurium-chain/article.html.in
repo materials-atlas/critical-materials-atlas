@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/tellurium-chain/tellurium-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Tellurium · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Tellurium is recovered at copper refineries. USGS writes: “$q_recovered” and “$q_anode_slimes_90” It also reports: “$q_principal_product” The recovered tellurium is refined into metal and compounds: cadmium telluride for thin-film solar cells, bismuth telluride for thermoelectric devices, and small additions to steel and other alloys. This note sets out what USGS and other agencies estimate for refined output and how those estimates have changed, how tellurium output relates to copper refining, what tellurium is used for, where the EU and the United States buy it, and what China's export control of February 2025 says in its own text. $s_mcs2026 $s_myb2022</p>
+  <p><strong>Finding.</strong> The stage that matters is recovery at copper refineries, and on USGS's figures it is more concentrated than copper refining itself. China made $cn24 of the refined tellurium USGS estimates for 2024 ($cn24_t of $w24 tonnes, with the United States withheld) and $cu_cn of refined copper. USGS states 80% for 2025; the IEA gives $iea25. The share is not a trend that can be read across editions: USGS first gave China $f22_s for 2022 and $f23_s for 2023, then raised its figures for China's output in 2020 to 2023 by $rev_lo to $rev_hi, which puts China between $lat_lo and $lat_hi in every year from 2020 to 2024. Importers' customs records give another picture. By weight, China supplied $eu_cn24 of the tellurium the EU imported from outside the EU in 2024 ($eu_cnv24 by value), the Philippines $eu_ph24 and Canada $eu_ca24. The United States imported $us_t24 tonnes, $us_ca24 of it from Canada and $us_cn24 from China. $s_mcs2026 $s_mcs2026_copper $s_iea2026 $s_myb2023 $s_comext $s_census</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_shares</div>
+    <figcaption class="note">China's share, by measure. Navy: estimates of refined output or processing (USGS, IEA, European Commission), each on its own basis and period. Amber: China's share of refined copper in 2024, for comparison. Teal: share of each market's tellurium imports that came from China (Eurostat and US Census, tellurium lines). Grey: world exports of the customs line that holds boron and tellurium together, by value, which is not a tellurium figure. The bars measure different things and are shown together only to set them side by side.</figcaption>
+  </figure>
+
+  <h2>Refinery output is estimated, and the estimates for China were raised</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Refined tellurium by country, 2024 and 2025">
+    <table>
+      <caption>Refined tellurium by country, tonnes of tellurium content. USGS 2026 summary: refinery production in 2024 and 2025 (both estimated) and refinery capacity; Sweden's row is tellurium concentrate. The share divides each row by the sum of the rows. British Geological Survey figures for 2024 for comparison. USGS names $excluded as countries that may have produced refined tellurium but whose output it could not estimate.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share, 2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">Capacity</th><th scope="col" class="n">BGS, 2024</th></tr></thead>
+      <tbody>
+$prod_rows
+      </tbody>
+    </table>
+  </div>
+  <p>USGS writes: “$q_china_80” China's $cn25_t tonnes are 80% of the rounded world total of $w25 and $cn25 of the country rows. China also holds $cap_cn_t of the $cap_w tonnes of refinery capacity USGS estimates ($cap_cn). The yearbook explains how the figures are made: “$q_estimates_basis” $s_mcs2026 $s_myb2022</p>
+  <p>Other estimates differ. The IEA gives China $iea25 of tellurium refining in 2025. The European Commission's 2023 study, for 2016 to 2020, gives China $ec_cn of processing and South Korea $ec_kr, followed by Japan $ec_jp, Sweden $ec_se, Belgium $ec_be and Germany $ec_de. USGS has no estimate for South Korea, Belgium or Germany: it lists them among the countries that may have produced refined tellurium. The British Geological Survey's figures for China in 2020 to 2024 are the same as USGS's, so the two are not independent; it also gives the United States $bgs_us tonnes a year in 2023 and 2024, where USGS withholds the figure, and China $bgs_cn of its rows in 2024. $s_iea2026 $s_ec_crm_2023 $s_bgs_wms</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_revisions</div>
+    <figcaption class="note">China's refined tellurium output, tonnes, as USGS first published it (the summary of the following January) and as it now stands (the 2023 yearbook tables for 2019 to 2023, the 2026 summary for 2024).</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="First and latest USGS estimates of China's tellurium output">
+    <table>
+      <caption>China's refined tellurium output and the total of the country rows, tonnes, as first published and as now revised. Totals exclude the United States. USGS Mineral Commodity Summaries 2020 to 2026 and Minerals Yearbook 2023 tables.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col">First published: China of total</th><th scope="col" class="n">China share</th><th scope="col">Latest: China of total</th><th scope="col" class="n">China share</th></tr></thead>
+      <tbody>
+$rev_rows
+      </tbody>
+    </table>
+  </div>
+  <p>For 2022, USGS first put China at $f22_cn tonnes of $f22_w and its share at 53%. The 2022 yearbook, with data to August 2023, still had $myb22_cn of $myb22_w. The 2023 yearbook tables, posted in March 2025, gave $l22_cn of $l22_w and raised China's figures for every year back to 2019. The 2022 yearbook also reports, citing Beijing Antaike Information, a Chinese industry source: “$q_china_consumption” That is more than the whole of the world output USGS then estimated for 2022. The sources read do not say what the revision was based on. By first estimates China's share rose from $f19_s for 2019 to $cn24 for 2024; on the revised series it was already $l20_s in 2020. $s_mcs2023 $s_myb2022 $s_myb2023 $s_mcs2026</p>
+
+  <h2>Tellurium follows copper refining, but not in proportion</h2>
+  <p>USGS writes: “$q_byproduct_supply” Of China it writes: “$q_china_growth” and “$q_anode_capacity” Countries' shares of the two metals differ. In 2024 China had $cn24 of refined tellurium and $cu_cn of refined copper, Japan $jp24 and $cu_jp, Russia $ru24 and $cu_ru, and Canada $ca24 and $cu_ca. Chile and the DR Congo, with $cu_cl and $cu_cd of refined copper, have no tellurium row. USGS's refined copper includes copper made by solvent extraction and electrowinning, which passes through no copper anode, and copper made from scrap, which is not primary copper: in 2022 electrowon copper was $ew_cd of the DR Congo's refinery output, $ew_cl of Chile's and $ew_w of the world's, and scrap gave $sec_w of the world's. No source read measures how much of the tellurium in each country's anodes is recovered. The atlas's <a href="../copper-chain/copper-chain">copper study</a> sets out the copper stages. $s_mcs2026 $s_mcs2026_copper $s_myb2022_copper</p>
+  <p>USGS's 2025 summary gave world reserves of $reserves tonnes, mostly as the tellurium content of copper reserves; an earlier edition stated: “$q_reserves_assumption” The 2026 summary drops the figure: “$q_resources” It adds: “$q_other_sources” $s_mcs2025 $s_mcs2023 $s_mcs2026</p>
+  <p>In the United States, “$q_us_refineries” and “$q_us_not_refined” USGS withholds the quantity: “$q_us_withheld” The yearbook reports that a tellurium circuit opened at the Utah refinery in 2022 with an expected $kenn tonnes a year, and of that output: “$q_kennecott” (company plan reported by USGS). For 2025 USGS writes: “$q_us_2025_lower” $s_mcs2026 $s_myb2022</p>
+
+  <h2>What tellurium is used for</h2>
+  <p>USGS writes: “$q_cdte” “$q_bite” “$q_metallurgy” The yearbook adds: “$q_thermal_imaging” Its estimates of world end use changed from one edition to the next:</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="USGS estimates of tellurium end use">
+    <table>
+      <caption>Estimated end uses of tellurium in world consumption, USGS. Other includes rubber applications in the 2024 edition.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Solar cells</th><th scope="col" class="n">Thermoelectric</th><th scope="col" class="n">Metallurgy</th><th scope="col" class="n">Other</th><th scope="col">Edition</th></tr></thead>
+      <tbody>
+$use_rows
+      </tbody>
+    </table>
+  </div>
+  <p>USGS does not say how much of each change is new demand and how much a new estimate. Cadmium telluride is a small part of solar. Fraunhofer ISE, an applied research institute, puts 2025 module production at $fr_tot GWp, of which $fr_tf GWp was thin film ($thin), and notes that “$q_fraunhofer_fs” It writes: “$q_fraunhofer_share” First Solar states: “$q_fs_produced” (company statement); USGS reported its output at $fs22 GW in 2022. The USGS yearbook, citing an earlier Fraunhofer report, wrote: “$q_thin_film_5” That share counted three thin-film technologies and the current one counts First Solar alone, so the two do not measure a trend. Solar cells took 70% of tellurium on USGS's estimate for 2025, while thin film made 2 to 3% of modules on Fraunhofer's. On substitutes USGS writes: “$q_substitutes” and “$q_substitutes_pv” The atlas's <a href="../solar-chain/solar-chain">solar study</a> covers the crystalline-silicon route. $s_mcs2026 $s_myb2022 $s_fraunhofer $s_first_solar_10k</p>
+  <p>First Solar describes its supply in its annual report for 2025 (company statements): “$q_fs_byproduct” “$q_fs_sourcing” “$q_fs_china” “$q_fs_footprint” $s_first_solar_10k</p>
+  <p>Little tellurium is recycled. USGS writes: “$q_recycling” An earlier edition adds: “$q_dissipative” The European Commission gives an end-of-life recycling input rate of $ec_eol for 2016 to 2020. $s_mcs2026 $s_mcs2025 $s_ec_crm_2023</p>
+
+  <h2>Where the EU and the United States buy tellurium</h2>
+  <p>The EU and the United States record tellurium on lines of its own, CN 2804 50 90 and HTS 2804.50.0020, inside the six-digit line HS 2804.50 that also holds boron. Japan, South Korea and India were not read on national lines; for them the table gives the six-digit line from BACI, by value, which mixes the two elements. China is the leading producer and the leading exporter of the six-digit line by value.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of tellurium imports from China, by market">
+    <table>
+      <caption>Imports of each market and the share from China, the leading exporter of HS 2804.50 by value in 2024, with the next largest suppliers. EU: imports from outside the EU. Rows on the BACI basket mix boron and tellurium. “Own exporter” marks the market that is the leading exporter.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col">Basis</th><th scope="col" class="n">Year</th><th scope="col" class="n">Imports</th><th scope="col" class="n">From China</th><th scope="col">Other leading suppliers</th></tr></thead>
+      <tbody>
+$market_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The EU imported $eu_t24 tonnes of tellurium from outside the EU in 2024, worth €$eu_m24 million, and $eu_de of it entered Germany. China supplied $eu_cn24 by weight and $eu_cnv24 by value, the Philippines $eu_ph24 and $eu_phv24, and Canada $eu_ca24 and $eu_cav24. Shipments from the Philippines averaged €$eu_uv_ph a kilogram, against €$eu_uv_cn from China and €$eu_uv_ca from Canada and a European price of US$$$p_eu24 a kilogram that USGS reports for 2024, so they are not refined tellurium at that price; the record does not show what they are. EU exports of the line are smaller and cheaper: $eu_x24 tonnes worth €$eu_xm24 million in 2024, mostly to $eu_x_dest. On the six-digit line tellurium was $eu_te_share of the value of EU imports from outside the EU in 2024. $s_comext $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports of tellurium, 2019 to 2025">
+    <table>
+      <caption>EU imports of tellurium (CN 2804 50 90) from outside the EU, and exports to outside the EU. Tonnes by customs weight, values in million euros. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Imports, t</th><th scope="col" class="n">€ million</th><th scope="col" class="n">From China, t</th><th scope="col" class="n">China, weight</th><th scope="col" class="n">China, value</th><th scope="col" class="n">From Canada, t</th><th scope="col" class="n">From the Philippines, t</th><th scope="col" class="n">Philippines, €/kg</th><th scope="col" class="n">Exports, t</th><th scope="col" class="n">Exports, € million</th></tr></thead>
+      <tbody>
+$eu_rows
+      </tbody>
+    </table>
+  </div>
+  <p>These tonnages cannot all be refined tellurium made in the year. In 2022 the EU recorded $eu_t22 tonnes of imports, of which $eu_priced22 tonnes came from partners whose shipments averaged more than €$priced a kilogram, near the European price of US$$$p_eu22 that USGS reports for that year. USGS's revised world estimate for 2022 is $l22_w tonnes. Part of the metal may have crossed a border more than once, output may be larger than estimated, or declared weights may be wrong; the record does not show which. The European Commission's 2023 study gives the EU an import reliance of 0% for tellurium in 2016 to 2020 and writes: “$q_ec_self” It puts the EU's sourcing, own output and imports together, at $ec_src. Eurostat records EU imports of the tellurium line from outside the EU worth €$eu1720_lo million to €$eu1720_hi million a year in 2017 to 2020, against exports of €$eux1720_lo million to €$eux1720_hi million. The two sources measure different things, and this note does not reconcile them. The study gave tellurium a supply-risk score of $ec_sr, below its threshold of $ec_sr_t, and did not list it as critical. $s_comext $s_myb2023 $s_ec_crm_2023</p>
+  <p>US imports are much smaller. The United States imported $us_t24 tonnes of tellurium in 2024: $us_ca24 from Canada, $us_be24 from Belgium and $us_cn24 ($us_cn24_kg kilograms) from China. Over 2021 to 2024 the Census records give Canada $rep_ca, the Philippines $rep_ph, Japan $rep_jp and Germany $rep_de, the shares USGS publishes ($usgs_ca, $usgs_ph, $usgs_jp and $usgs_de). Imports rose to $us_t25 tonnes in 2025, when USGS's early estimate was $usgs_imp25, and to $us_t26 tonnes in the first nine months of 2026, $us_ca26 of it from Canada. Cadmium telluride has no US line of its own: it falls under HTS 2842.90.9000, salts of inorganic acids not elsewhere specified, or among doped compounds for electronics, so the record does not show imports of the compound. $s_census $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="US imports of tellurium, 2019 to 2026">
+    <table>
+      <caption>US imports for consumption of tellurium (HTS 2804.50.0020), tonnes, the shares from Canada and China by weight, the three largest origins, the average customs value and the USGS US warehouse price (2025 estimated). US Census Bureau and USGS.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Imports, t</th><th scope="col" class="n">Canada</th><th scope="col" class="n">China</th><th scope="col">Largest origins</th><th scope="col" class="n">Customs value, US$$/kg</th><th scope="col" class="n">USGS price, US$$/kg</th></tr></thead>
+      <tbody>
+$us_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Canada's trade is many times its output. USGS estimates Canada's refinery output at $ca24_t tonnes in 2024. On the six-digit line that holds boron and tellurium, BACI records Canada exporting $can_x tonnes in 2024, $can_de of them to Germany, and importing $can_m tonnes, $can_cn of them from China. These tonnages include boron and are not reconciled with output. Together with the plan USGS reports for the Utah refinery's copper telluride, quoted above, they show that tellurium recorded as Canadian in an importer's records need not have been recovered from Canadian copper. The six-digit line also misleads for the United States: in BACI the United States bought $bk_us_de of its imports of the line by value from Germany in 2024, while the tellurium line records nothing from Germany that year; Germany supplied $us_b_de of US imports of boron by weight, and tellurium was $us_te_share of the value of the two US lines. $s_mcs2026 $s_baci $s_census</p>
+
+  <h2>China's export control of February 2025, as written</h2>
+  <p>On 4 February 2025 China's Ministry of Commerce and General Administration of Customs announced export controls on items related to tungsten, tellurium, bismuth, molybdenum and indium, giving as the purpose “<span lang="zh">$no10_purpose</span>” ($no10_purpose_en). The tellurium items are tellurium metal and “<span lang="zh">$no10_b</span>” (single-crystal or polycrystalline products of any of the following tellurium compounds, including substrates or epitaxial wafers), with the technology to produce them:</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Tellurium items in Announcement 2025 No. 10">
+    <table>
+      <caption>Tellurium items in Announcement 2025 No. 10, with the Chinese customs codes it gives for reference. English renderings are this note's translation.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">As written</th><th scope="col">Translation</th><th scope="col">Reference customs codes</th></tr></thead>
+      <tbody>
+$item_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The announcement states “<span lang="zh">$no10_clause</span>” ($no10_clause_en) and “<span lang="zh">$no10_force</span>” ($no10_force_en). It is a licence requirement, not a ban. Cadmium zinc telluride and mercury cadmium telluride are the infrared-detector materials of the USGS passage quoted above. A list of the Ministry's 2026 announcements, read on 29 November 2026, shows no later notice on tellurium. USGS describes the procedure: “$q_licence_usgs” It reports the prices that followed: “$q_europe_price” and “$q_us_price” $s_mofcom_2025_10 $s_mofcom_2026_list $s_mcs2026</p>
+  <p>EU imports from outside the EU fell by $eu_fall in 2025, to $eu_t25 tonnes: from China by $eu_fall_cn, from Canada by $eu_fall_ca and from the Philippines by $eu_fall_ph, so China's share by weight was $eu_cn25. The average customs value of imports from China rose from €$eu_uv_cn to €$eu_uv_cn25 a kilogram and of imports from Canada from €$eu_uv_ca to €$eu_uv_ca25, less than the 84% rise USGS reports for the European price. US imports of Chinese origin rose, from $us_cn24_kg kilograms in 2024 to $us_cn25_kg in 2025 ($us_cn25 of the total), with entries of about a tonne in $cn_m25 2025 and in $cn_m26 2026. These changes followed the control; the record does not show why, and a customs record does not show whether a licence was granted. First Solar writes (company statement): “$q_fs_licences” The atlas's <a href="../export-controls">export-controls study</a> lists this announcement and tested bismuth metal under it, not tellurium. $s_comext $s_census $s_first_solar_10k</p>
+
+  <h2>What the customs codes cover</h2>
+  <p>World trade statistics at six digits do not separate tellurium from boron. The BACI line was worth US$$$bk_usd million in 2024; China led exports by value with $bk_cn, Canada had $bk_ca and Singapore $bk_sg. Of its $bk_wt tonnes, $bk_low were in flows priced under US$$5 a kilogram, far below the unit values the US and EU lines record for either element, so this note uses the line's value, not its weight. World trade counts re-exports twice. Singapore, the third exporter by value, is named as a producer in none of the sources read; it sent its $sg_x tonnes to Hong Kong, which imported $hk_m tonnes. China's announcement cites ten-digit codes of its own for tellurium metal and the controlled compounds. The table below gives the six-digit line by value for reference only. $s_baci $s_mofcom_2025_10</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars. Boron and tellurium together, not a tellurium series.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Refined output is estimated, not reported, for most countries. USGS withholds the United States, cannot estimate several countries that may produce, bases its estimates on trends in copper refining and has revised China's figures by up to nearly double. No source read measures how much of the tellurium reaching copper refineries is recovered, so this note says nothing about how far output could rise. The customs lines of Japan, South Korea and India and China's own export statistics were not opened. The EU's import tonnages exceed what the production estimates allow, and the sources read do not explain the gap. Cadmium telluride is not separated in US customs records, and tellurium contained in imported solar modules and detectors is not counted. Stocks held by refiners and users are not published, so this note makes no estimate of the effect of an interruption. Licences granted under the 2025 announcement are not observed.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “One of the rarest metals you rely on — hiding in copper-refinery sludge”. It gave no production figure beyond “a few hundred tonnes”, no share for China and no source year. It said supply cannot be scaled whatever the demand and that there is no option of opening a mine, while USGS reports mines in China and Sweden that produce tellurium as a principal product and has not measured how much tellurium in copper anodes goes unrecovered. It called cadmium telluride the largest solar technology after silicon and a growing part of the solar mix; Fraunhofer ISE puts thin film at 2 to 3% of module production. It said tellurium was nearly invisible in trade, while the EU and US tariff lines record it separately. This revision sets out the production estimates and their revisions, compares them with copper refining, reads the EU and US tellurium lines, and quotes the Chinese announcement. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables and customs records</a>, the <a href="out/tellurium_chain.json">evidence and calculations</a>, the <a href="out/tellurium_exposure.json">trade extract by value and weight</a> and the <a href="out/tellurium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../copper-chain/copper-chain">Copper chain</a><br><a href="../solar-chain/solar-chain">Solar-PV chain</a><br><a href="../export-controls">Export-controls study</a></div><div><h4>Evidence</h4><a href="out/tellurium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/tellurium_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

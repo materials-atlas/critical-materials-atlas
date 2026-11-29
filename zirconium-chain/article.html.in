@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/zirconium-chain/zirconium-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Zirconium · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Zirconium reaches its users in three forms that are made and traded in different places. Zircon, the mineral, is recovered from heavy-mineral sands and sold as a concentrate. Zirconium chemicals, among them zirconium dioxide (zirconia), are made from zircon. Zirconium metal is made from those chemicals in two grades: commercial grade, which keeps the hafnium that zircon carries, and nuclear grade, from which the hafnium is removed. This note reports where each form is produced and traded, and which suppliers six large importing markets rely on. The same sands yield the titanium minerals ilmenite and rutile, covered in the <a href="../titanium-chain/titanium-chain">titanium chain note</a>; the nuclear fuel cycle that uses the metal is covered in the <a href="../nuclear-chain/nuclear-chain">nuclear fuel chain note</a>. Neither is repeated here. $s_myb2021 $s_mcs2026</p>
+  <p><strong>Finding.</strong> On the sources read, the leading country is not the same at each stage. On USGS estimates Australia produced $o_au of zirconium mineral concentrates in 2024 and South Africa $o_za, by gross weight. South Africa shipped $cv_za of the concentrate exported in $trade_year by value, and China took $cw_cn_imp of world imports by weight. China shipped $ow_cn of the zirconium dioxide and germanium oxides traded by weight, and $uv_cn of unwrought zirconium by value. France shipped $av_fr and the United States $av_us of other zirconium articles by value. No agency publishes zirconium metal output by country. For hafnium, which is separated out in making nuclear-grade zirconium, the European Commission puts France at $hf_fr and the United States at $hf_us of output in 2016 to 2020, from commercial data. $s_mcs2026 $s_baci $s_ec_crm_2023</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_stages</div>
+    <figcaption class="note">The leading country and its share at each stage. The bases differ and are stated on each bar: concentrate output by gross weight, trade by value or by customs net weight, and hafnium output as a five-year average. Trade shares are of world exports, except the third bar, which is China's share of world imports. Teal bars are from USGS and BACI; the amber bar is from the European Commission's 2023 study, which used commercial data.</figcaption>
+  </figure>
+
+  <h2>Zircon concentrate: Australia and South Africa produce half</h2>
+  <p>The yearbook writes: “$coproduct” A USGS paper of 2017 adds: “$byproduct” $s_myb2021 $s_pp1802v</p>
+  <p>On USGS estimates, world output of zirconium mineral concentrates was $o_world million tonnes in 2024, by gross weight. Australia had $o_au, South Africa $o_za, Mozambique $o_mz and China $o_cn; the first two together had $o_auza. For 2025 USGS estimates $o_world25 million tonnes, with Australia at $o_au25. The United States row is rounded: “$o_us_round” $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Zirconium mineral concentrate output by country, 2024 and 2025">
+    <table>
+      <caption>Zirconium mineral concentrates, thousand tonnes, gross weight, 2024 and 2025 (both USGS estimates, except where USGS marks a figure as reported), and each country's share of the 2024 world total. USGS, 2026 edition. Rows may not add to the rounded world total.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">Share, 2024</th></tr></thead>
+      <tbody>
+$out_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The figures are revised between editions and do not all agree. The 2025 edition put Australia's 2024 output at $o_first_au thousand tonnes and the world at $o_first_world million, a share of $o_first_au_share; the 2026 edition puts Australia at $o_now_au thousand and notes: “$o_rev” In its text the 2026 edition writes: “$o_txt25” Its own table shows the world total falling by $o_chg_world, from 1.3 to 1.2 million tonnes, and the sum of the country rows by $o_chg_rows. In the 2020 edition Australia had $o_19_au of 2019 output and South Africa $o_19_za. The European Commission's 2023 study, for 2016 to 2020, gives Australia $ec_au, South Africa $ec_za, Mozambique $ec_mz and China $ec_cn. The IAEA, in 2024, lists the main producers differently: « $iaea_prod » (“$iaea_prod_en”, translated here). $s_mcs2025 $s_mcs2026 $s_mcs2020 $s_ec_crm_2023 $s_iaea</p>
+
+  <h2>Concentrate trade: South Africa leads exports and China buys two-thirds by weight</h2>
+  <p>USGS writes: “$exporters_q” In $trade_year customs records under code 2615.10 show USD $cv_world billion of exports. By value South Africa shipped $cv_za, Australia $cv_au and Indonesia $cv_id. By weight the order differs: South Africa $cw_za, Mozambique $cw_mz, Australia $cw_au and Nigeria $cw_ng, of $cw_world million tonnes. China took $cw_cn_imp of world imports by weight, against $cw_cn_imp_base in $base_year, and $cv_cn_imp by value. $s_mcs2026 $s_baci</p>
+  <p>The tonnage under this code is not a measure of zircon. Recorded exports were $trade_over_out times the world output USGS estimates for the same year. South Africa's exports were $za_x_t thousand tonnes, nearly twice the $za_out thousand tonnes USGS estimates it produced, and Australia's $au_x_t thousand, about a third of its $au_out thousand. Prices differ widely: Australia's exports averaged USD $uv_au a tonne, South Africa's USD $uv_za, Mozambique's USD $uv_mz and Nigeria's USD $uv_ng, against a USGS price for premium zircon delivered to China of USD $zircon_price24 a tonne in 2024. The 2025 USGS edition writes: “$mixed” The code therefore mixes separated zircon with lower-priced concentrates, and the sources read do not show where the rest of Australia's output was recorded. $s_baci $s_mcs2026 $s_mcs2025</p>
+  <p>Two sources disagree on China's imports. The USGS yearbook, citing a commercial trade database, writes: “$myb_cn_imp” and “$myb_cn_src” BACI, for the same year, records $cn21_t million tonnes of Chinese imports under the code, $cn21_za from South Africa and $cn21_au from Australia. The record does not show why the two differ. $s_myb2021 $s_baci</p>
+  <p>Each market buys from a different mix. By value, China bought $cv_cn_za of its imports from South Africa, the United States $cv_us_za from South Africa and $cv_us_au from Australia, and the EU $cv_eu_za from South Africa and $cv_eu_au from Australia. South Korea bought $cv_kr_za from South Africa. Japan bought $cv_jp_au from Australia, and India $cv_in_au from Australia and $cv_in_id from Indonesia. For the United States, USGS gives the import sources for 2021 to 2024 as: “$us_conc_src” $s_baci $s_mcs2026</p>
+
+  <h2>Most zirconium is used as zircon and chemicals, not as metal</h2>
+  <p>The USGS paper of 2017 writes: “$pp95” Both sources it cites are from 2012 or earlier. The yearbook writes: “$glob_uses” The European Commission's 2023 study assigns EU use as ceramics $eu_cer, foundry $eu_fdy, refractories $eu_ref, chemicals $eu_chem, pigments $eu_pig and superalloys and nuclear uses $eu_nuc; these are EU shares. For the United States USGS writes: “$us_uses” $s_pp1802v $s_myb2021 $s_ec_crm_2023 $s_mcs2026</p>
+  <p>An IAEA article of 2024 gives a figure that reads differently: « $iaea90 » (“$iaea90_en”, translated here). It does not say whether it counts zirconium metal or all zirconium. It agrees with the USGS and European Commission figures above only if it refers to the metal. No source read measures the metal's share of world zirconium use. $s_iaea</p>
+
+  <h2>Zirconium chemicals: China ships most of the traded zirconia by weight</h2>
+  <p>Zirconia is traded under code 2825.60, “$hs_2825”. In $trade_year China shipped $ow_cn of the $ow_world thousand tonnes exported under it, by weight, against $ow_cn_base in $base_year; by value its share was $ov_cn. Prices under the code range widely: China's exports averaged USD $uv_ox_cn a tonne and Canada's USD $uv_ox_ca. The code does not separate germanium oxides from zirconia, so value shares are not zirconia shares; weight is the better guide here, but it is not zirconia alone either. China was the largest supplier by weight of every one of the other five markets: the EU bought $ow_eu of its imports from China, Japan $ow_jp, South Korea $ow_kr, India $ow_in and the United States $ow_us. Other zirconium chemicals fall under several other codes and are not covered. $s_wco_ch28 $s_baci</p>
+
+  <h2>Zirconium metal: two grades, and no output figures by country</h2>
+  <p>The two elements behave alike. The USGS paper writes: “$twins” On the metal it writes: “$pp_comm” and “$pp_sep” It describes the route: “$pp_proc” The yearbook explains the two uses: “$cladding” “$rods” “$commercial” $s_pp1802v $s_myb2021</p>
+  <p>USGS gives the ratio of the two elements in zircon in three ways. The yearbook writes: “$ratio_myb” The paper it cites says that zircon “$ratio50”, and on page V5: “$ratio336” The 2022 customs classification sets its own line for hafnium-free zirconium: “$hs_hf_free”. $s_myb2021 $s_pp1802v $s_wco_ch81_2022</p>
+  <p>The metal stage is not measured by country. The yearbook writes: “$producers” For the United States it adds: “$no_metal” The 2017 paper, citing a source of 2012, writes: “$us_fr_ru” The yearbook also calls France “a major producer of nuclear-grade zirconium”. No source read gives output, capacity or a share for any country, and this note gives none. USGS publishes concentrate output by country and no world table for the metal. $s_myb2021 $s_pp1802v $s_mcs2026</p>
+  <p>Hafnium is a by-product of the separation. The European Commission writes: “$hf_byp” For 2016 to 2020 it puts hafnium output at France $hf_fr, the United States $hf_us, Russia $hf_ru, China $hf_cn and Ukraine $hf_ua, and notes: “$hf_data” USGS writes: “$hf_na” and “$hf_exporters” Because hafnium comes from making hafnium-free zirconium, the Commission's shares indicate where that separation was done in 2016 to 2020; they are not a measure of zirconium metal output. The Commission puts the EU's import reliance for hafnium at $hf_ir and France at $hf_eu_fr of EU sourcing, and assigns EU hafnium use as superalloys $hf_sup, plasma cutting tips $hf_plasma, nuclear control rods $hf_rods and semiconductors $hf_semi. $s_ec_crm_2023 $s_mcs2026</p>
+  <p>Prices differ widely between the forms. On USGS figures from industry price reporters, premium zircon delivered to China averaged USD $p_zircon a tonne in 2025, Chinese zirconium sponge USD $p_sponge a kilogram, $p_ratio_sz times the zircon price by weight, and unwrought hafnium USD $p_hf a kilogram, $p_ratio times the sponge price. Hafnium averaged USD $p_hf21 a kilogram in 2021 and USD $p_hf23 in 2023. On substitutes USGS writes: “$subs_nuc”, and “$subs_hf” $s_mcs2026</p>
+
+  <h2>Metal trade: China ships unwrought zirconium, France and the United States ship the articles</h2>
+  <p>The 2017 classification has three codes for zirconium metal, 8109.20 (unwrought zirconium and powders), 8109.30 (waste and scrap) and 8109.90 (other articles), none of which separates the two grades. For the two main codes this note uses value, because a few large flows are priced like mineral sand. Under 8109.20, Mozambique appears as the largest exporter by weight, with $uw_mz of the tonnes, from one flow of $mz_t tonnes to China at USD $mz_uv a tonne; flows priced below USD $low_price a tonne, under a quarter of the USGS price of Chinese sponge, carry $uw_low of the tonnage and $uw_low_v of the value. Under 8109.90, South Africa appears with $aw_za of the tonnes, from $za_t tonnes to China at USD $za_uv a tonne; such flows carry $aw_low of the tonnage and $aw_low_v of the value. No source read records zirconium metal output in Mozambique or South Africa. $s_wco_ch81_2017 $s_baci $s_myb2021</p>
+  <p>By value, China shipped $uv_cn of the USD $uv_world million of unwrought zirconium exported in $trade_year, the United States $uv_us, Germany $uv_de and France $uv_fr. In $base_year the United States had $uv_us_base and China $uv_cn_base. The United States bought $uv_m_us_cn of its imports from China, the EU bought $uv_m_eu_us from the United States, Japan $uv_m_jp_fr from France and China $uv_m_cn_de from Germany. Russia took $uv_ru_imp of world imports by value; China shipped it $ru_t tonnes worth USD $ru_musd million. The record does not show what grade these shipments were. $s_baci</p>
+  <p>Other zirconium articles, which include what the US schedule calls wrought zirconium, are where France and the United States lead. In $trade_year France shipped $av_fr of the USD $av_world million exported, the United States $av_us and China $av_cn; France and the United States together had $av_frus, against $av_frus_base in $base_year, when the United States had $av_us_base and France $av_fr_base. The United States bought $av_m_us_fr of its imports from France, Japan $av_m_jp_fr and China $av_m_cn_fr. The EU bought $av_m_eu_us from the United States and South Korea $av_m_kr_us. India bought $av_m_in_cn from China, of imports worth USD $av_in_size million. The United States took $av_imp_us of world imports by value, Canada $av_imp_ca and South Korea $av_imp_kr. Weights are missing for $nowt_a of the recorded flows under 8109.90 and $nowt_u under 8109.20. $s_baci</p>
+
+  <h2>Where each market buys</h2>
+  <p>The table sets the leading exporter's share of world trade beside the share that each of six markets bought from that exporter. The basis is stated in each row: value for concentrates and metal, weight for concentrates and zirconia. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
+    <table>
+      <caption>World trade in $trade_year, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. BACI, customs value or net weight as stated.</caption>
+      <thead><tr><th scope="col">Product and basis</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports that came from the leading world exporter of each product in $trade_year, by value for concentrates and metal and by weight for zirconia. CEPII BACI.</figcaption>
+  </figure>
+  <p>The four products have three different leaders, so a market's exposure depends on which form it buys. In $trade_year the United States bought $cv_us_za of its concentrates from South Africa by value, $ow_us of its zirconia from China by weight, $uv_m_us_cn of its unwrought zirconium from China and $av_m_us_fr of its other zirconium articles from France, by value. World trade counts re-exports twice, and some of these flows may be re-exports. $s_baci</p>
+
+  <h2>Figures for the United States only</h2>
+  <p>US customs records follow the 2022 classification and so separate hafnium-free zirconium. Imports of hafnium-free unwrought zirconium and powders (8109.21) from China rose from $c21_cn22 tonnes of $c21_tot22 in 2022, or $c21_sh22, to $c21_cn25 tonnes of $c21_tot25 in 2025, or $c21_sh25. Of hafnium-free articles (8109.91), the United States imported $c91_fr25 tonnes of $c91_tot25 from France in 2025, or $c91_sh25. It exported $x91_tot25 tonnes of hafnium-free articles in 2025, $x91_kr to South Korea and $x91_ca to Canada, and $x21_tot25 tonnes of hafnium-free unwrought zirconium, $x21_fr to France. The records show trade in both directions with France; they do not show the processing route. $s_census $s_wco_ch81_2022</p>
+  <p>USGS describes the industry: “$us_zircon” “$us_metal” The yearbook names them: “$us_prod” USGS adds: “$us_net” In 2025 it estimates imports of $us_imp_un25 tonnes and exports of $us_exp_un25 tonnes of unwrought zirconium, powder and scrap, and imports of $us_imp_wr25 tonnes and exports of $us_exp_wr25 tonnes of wrought zirconium. Import sources for 2021 to 2024 were, for unwrought zirconium: “$us_unw_src” and for wrought zirconium: “$us_wr_src” The 2025 edition notes, under the government stockpile: “$stockpile” These figures do not describe other markets. $s_mcs2026 $s_myb2021 $s_mcs2025</p>
+
+  <h2>What the customs records cover</h2>
+  <p>Zircon is traded under 2615.10, “$hs_2615”, by gross weight and with no record of ZrO2 content. Zirconia shares 2825.60 with germanium oxides. In the 2017 classification zirconium metal is 8109.20 (“$hs_8109”), 8109.30 (waste and scrap) and 8109.90 (other), with no split by grade. The 2022 classification divides each of these into hafnium-free and other lines (8109.21 and 8109.29, 8109.31 and 8109.39, 8109.91 and 8109.99) and gives hafnium its own lines (8112.31 and 8112.39). The world trade figures here come from an extract in the 2017 classification; only the US figures use the 2022 lines. $hs_hf17 Ferrozirconium, used in steelmaking, is not covered. Net weight is the weight of the goods, not of zirconium. The table below shows trade by value for two of the codes, as extracted earlier. $s_wco_ch26 $s_wco_ch28 $s_wco_ch81_2017 $s_wco_ch81_2022</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Concentrate output is estimated by USGS and revised between editions; trade is recorded in customs data. Much else is not measured. No source read gives zirconium metal output, nuclear-grade capacity or zirconium chemical output by country; the hafnium shares are from commercial data for 2016 to 2020 and describe hafnium, not zirconium. No measured world split of zirconium use between zircon, chemicals and metal was found; the 95% figure rests on sources from 2012 or earlier, the EU shares are EU figures, and the IAEA figure does not state its basis. The tonnage of concentrate trade mixes grades and exceeds estimated output, and the sources read do not reconcile it with production or explain the gap with the yearbook's figures for China. World trade in the 2022 lines that separate hafnium-free zirconium was not read. Stocks held by producers and users are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “The metal that clads nuclear fuel — and its twin that must not be there”. It named France, the United States, Russia and China as the holders of nuclear-grade zirconium, without figures, where the USGS yearbook also names India; it described zircon as a by-product of titanium and tin output in Australia and South Africa without shares; it gave no trade figures in its text; and it cited a USGS address that no longer opens. This revision reports concentrate output and its revisions, concentrate trade by value and weight and why the two differ, zirconia and metal trade with the suppliers of six markets, the European Commission's hafnium shares as the only country figures found for the separation stage, and the US records that separate hafnium-free zirconium. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/zirconium_chain.json">evidence and calculations</a>, the <a href="out/zirconium_exposure.json">trade by weight, value and market</a> and the <a href="out/zirconium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../nuclear-chain/nuclear-chain">Nuclear fuel chain</a><br><a href="../titanium-chain/titanium-chain">Titanium chain</a></div><div><h4>Evidence</h4><a href="out/zirconium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/zirconium_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

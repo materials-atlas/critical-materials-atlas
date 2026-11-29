@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/lead-chain/lead-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Lead · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Lead leaves the mine as ore and concentrate (customs code 2607), often from mines that also produce zinc or silver. A primary smelter and refinery turns concentrate into refined lead (7801.10) or lead alloys such as antimonial lead (7801.91). Most refined lead goes into lead-acid batteries. Spent batteries (8548.10) and other lead scrap (7802) go to secondary smelters, which refine them back into lead. This note keeps lead mined, primary refining, secondary refining and each traded form apart, reports which suppliers six large importing markets rely on, and sets out what official bodies say about the health record of recycling. Production figures are tonnes of lead; trade figures are customs weight, which for ore and concentrate and for spent batteries is the weight of the shipment, not of the lead in it. $s_myb2022 $s_wco_ch26 $s_wco_ch78 $s_wco_ch85</p>
+  <p><strong>Finding.</strong> Two stages of the same metal look different. Secondary refining, from scrap, made $sec_sh of refined lead in 2022, and it is spread: China made $cn_sec of it, the United States $us_sec and India $in_sec, and in $n_major of the $n_split countries for which USGS splits output, most refined lead was secondary. Primary refining, from ore, is concentrated: China made $cn_prim of it in 2022, up from $h00_p in 2000. China also had $cn of 2024 mine output and, in $trade_year, took $cn_c of the ore and concentrate traded by gross weight ($cn_c_wo without one flow whose price is not plausible). Little of its metal is exported: in $trade_year China shipped $cn_ux of the unwrought lead traded by weight. The recycling loop is not purely local, as the previous version of this page said: the United States, which has had no primary lead refinery since 2013, shipped $us_b of spent cells and batteries traded by weight in $trade_year, mostly to Mexico and South Korea. $s_myb2022 $s_mcs2026 $s_baci</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_stages</div>
+    <figcaption class="note">China's share at each stage. Navy bars are output (USGS in tonnes of lead; ILZSG refined output); teal bars are China's share of world imports or exports by customs weight (BACI; spent batteries of every chemistry); the amber bar is China's share of refined lead use (ILZSG); the grey bar is China's share of bismuth, which is recovered mainly in processing lead ores (USGS). USGS publishes refinery output by country only to 2022.</figcaption>
+  </figure>
+
+  <h2>In 2024 China had 42% of lead mine output, and the five largest producers 71%</h2>
+  <p>USGS puts 2024 world output at $world_24 million tonnes of lead in concentrate. In the 2024 table Australia had $au, the United States $us_m, Peru $pe and Russia $ru; Mexico had $mx and India $in_m. For 2025 USGS estimates a world total of $world_25 million tonnes, with China at $cn25, Australia $au25 and Peru $pe25. The International Lead and Zinc Study Group, an intergovernmental body set up by the United Nations in 1959, counts $il_countries countries that mined lead in 2025 and writes: “$q_ilzsg_byproduct” USGS writes of the United States: “$q_mcs_domestic” The <a href="../zinc-chain/zinc-chain">zinc study</a> and the <a href="../silver-chain/silver-chain">silver study</a> treat the two metals mined with lead. $s_mcs2026 $s_ilzsg_factbook</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Lead mine output by country, 2024 and 2025">
+    <table>
+      <caption>Output of lead in concentrate by country, thousand tonnes of lead content: 2024 and 2025 (estimate) from the 2026 edition of the USGS summary, each country's share of the 2024 world total, and the first estimate for 2024 from the 2025 edition. Rows may not add to the rounded world total.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025 (estimate)</th><th scope="col" class="n">Share, 2024</th><th scope="col" class="n">2024, first estimate</th></tr></thead>
+      <tbody>
+$mine_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Between the 2025 and 2026 editions the 2024 world total moved from $world_first to $world_24 million tonnes. USGS writes: “$q_mcs_revisions” Mexico moved from $mx_first to $mx_now thousand tonnes, Bolivia from $bo_first to $bo_now and Australia from $au_first to $au_now; China's figure changed little, so its share of the first estimate was $cn_first, and of 2023 output $cn_23. The atlas's <a href="../revisions">revisions study</a> measures how far such first estimates move. $s_mcs2025 $s_mcs2026</p>
+
+  <h2>Recycled lead: 62% of refined output in 2022, spread across many countries</h2>
+  <p>The split between primary and secondary lead comes from two sources. The USGS yearbook's world refinery table gives each country's output from ore (primary) and from scrap (secondary); its definition: “$q_myb_definition” For 2022 it puts world refined output at $rf_world million tonnes: $rf_prim million primary, $rf_sec million secondary and $rf_und thousand tonnes not split. Secondary output was thus $sec_sh of the total, and $sec_sh_split of the output whose source is known. The Study Group's factbook, on its own figures, writes: “$q_ilzsg_secondary_range” (2005 to 2025) and “$q_ilzsg_secondary_2016” For 2025 it gives the secondary share by region: $il_am in the Americas, $il_eu in Europe and $il_as in Asia. Its definition of secondary output: “$q_ilzsg_secondary_def” $s_myb2022 $s_myb2017 $s_ilzsg_factbook</p>
+  <p>Secondary output is spread. In 2022 China made $cn_sec of it, the United States $us_sec and India $in_sec. Of the $n_split countries for which USGS gives the source, $n_major made more refined lead from scrap than from ore, and $n_only made it only from scrap; the six that made more from ore are Australia, Bulgaria, China, Kazakhstan, North Korea and South Korea. China's own output was $cn_sec_own secondary. In the United States all refined lead is secondary: “$q_myb_us_100” and secondary output was $us_sec_t million tonnes in 2022. USGS describes the scrap only for the United States: “$q_mcs_recycling” and, in 2019, “$q_myb_us_98” No world figure for the share of batteries in secondary feed was found. The Study Group writes: “$q_ilzsg_95” The previous version of this page called lead “the most-recycled metal”; no source read compares recycling across metals in those terms. $s_myb2022 $s_myb2019 $s_mcs2026 $s_ilzsg_factbook</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_refiners</div>
+    <figcaption class="note">Refined lead output of the twelve largest producers in 2022, thousand tonnes, split into primary (from ore) and secondary (from scrap) as USGS reports it; Russia reports the two together. USGS Minerals Yearbook 2022, table 14.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Refined lead output by country, 2022 and 2025">
+    <table>
+      <caption>Refined lead output by country, thousand tonnes: 2022 from the USGS yearbook (table 14), primary and secondary, the secondary share of each country's own output, and each country's share of world primary and world secondary output; and 2025 refined output from the Study Group's factbook where it names the country. The twelve largest of 2022 are shown.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">Primary, 2022</th><th scope="col" class="n">Secondary, 2022</th><th scope="col" class="n">Total, 2022</th><th scope="col" class="n">Secondary share of own output</th><th scope="col" class="n">Share of world primary</th><th scope="col" class="n">Share of world secondary</th><th scope="col" class="n">2025 (ILZSG)</th></tr></thead>
+      <tbody>
+$ref_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Primary refining: China's share rose from 31% in 2000 to 66% in 2022</h2>
+  <p>In 2022 China's primary refineries made $cn_prim_t million tonnes, $cn_prim of world primary output; South Korea, next, made $kr_prim. China's secondary refineries made another $cn_sec_t million tonnes. On the yearbook's figures China's primary output was $cn_ratio times the $cn_mine22 million tonnes of lead mined in China that year; the difference would have to come from imported concentrate, bullion or stocks, which the tables do not separate. The 2019 yearbook gives the same pattern: “$q_myb_china_2019” $s_myb2022 $s_myb2019</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of lead output, 2000 to 2024">
+    <table>
+      <caption>China's share of world lead mine output, primary refined output, secondary refined output and all refined output, and the secondary share of world refined output. Each year is taken from the latest USGS yearbook read that covers it, so later revisions are not carried back. The 2003 yearbook labels its tables gross weight; the others give lead content or metric tons.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">China, mine</th><th scope="col" class="n">China, primary refined</th><th scope="col" class="n">China, secondary refined</th><th scope="col" class="n">China, all refined</th><th scope="col" class="n">World, secondary share</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$history_rows
+      </tbody>
+    </table>
+  </div>
+  <p>In 2000 China had $h00_m of lead in concentrate, $h00_p of primary refined output and $h00_s of secondary output, and secondary lead was $h00_w of world refined output. By 2010 China's primary share was $h10_p; it was $h15_p in 2015 and $cn_prim in 2022. The secondary share of world output, on the yearbooks' figures, rose from $h00_w in 2000 to $h10_w in 2010, $h15_w in 2015 and $sec_sh in 2022. The Study Group's own series puts the secondary share at 55% or more from 2005, so the two series differ; both show it above 60% in recent years. $s_myb2003 $s_myb2012 $s_myb2017 $s_myb2022 $s_ilzsg_factbook</p>
+  <p>For 2025 the Study Group puts China's refined output at $il_cn million tonnes, India's at $il_in million, the United States' at $il_us million and South Korea's at $il_kr thousand tonnes, and writes: “$q_ilzsg_concentrated” China also uses most of what it makes: “$q_ilzsg_china_use” The United States used $il_use_us million tonnes ($il_use_us_sh) and India $il_use_in million. $s_ilzsg_factbook</p>
+
+  <h2>Concentrate: China takes about half of the tonnage traded</h2>
+  <p>In $trade_year, $c_world million tonnes of lead ore and concentrate (HS 2607) crossed a border, by gross weight. The United States shipped $us_c, Peru $pe_c, Russia $ru_c, Australia $au_c, Mexico $mx_c and Bolivia $bo_c. China took $cn_c of imports, against $cn_c_base in $base_year; South Korea took $kr_c, Germany $de_c and Canada $ca_c. Of Russia's shipments $ru_to_cn went to China; of the United States' $us_to_ca went to Canada and $us_to_cn to China; of Australia's $au_to_kr went to South Korea and $au_to_cn to China. By value the order differs: $val_lead led with $val_lead_sh in $value_year. The value of a concentrate also reflects the silver and other metals in it, which customs does not record. The Herfindahl index of exporter shares by weight was $c_hhi. $s_baci</p>
+  <p>Each importing market has its own mix. By gross weight in $trade_year, China bought $cn_ru of its concentrate from Russia, $cn_pe from Peru, $cn_us from the United States and $cn_au from Australia. South Korea bought $kr_au from Australia, $kr_mx from Mexico and $kr_pe from Peru; Japan $jp_us from the United States and $jp_au from Australia; the EU $eu_us from the United States, $eu_mk from $eu_mk_name and $eu_za from South Africa. India imported $in_c_t tonnes. $s_baci</p>
+  <p class="note">The largest flow priced below US$$$conc_low a tonne is Peru to China: $pe_cn_t thousand tonnes in $trade_year at about US$$$pe_cn_uv a tonne, against US$$$pe_other_uv on Peru's other shipments that year and US$$$pe_uv_lo to $pe_uv_hi on the same flow in 2017 to 2020; it was US$$$pe_uv_22 in 2022 and US$$$pe_uv_23 in 2023. Its tonnage is plausible: Peru exported $pe_x_t thousand tonnes in all, and without this flow its share of exports by gross weight would fall to $pe_wo. USGS puts Peru's 2024 output of lead in concentrate at $pe_mine thousand tonnes of lead content, and its yearbook lists only secondary refining in Peru. This note therefore keeps the flow in every share by weight and gives China's share both ways, $cn_c with it and $cn_c_wo without. In $trade_year $c_low of the recorded tonnage was priced below US$$$conc_low a tonne; heading 2607 includes ore of low grade, and those flows are kept. The value table below includes them. $s_baci $s_mcs2026 $s_myb2022</p>
+  <p>Two other records disagree with BACI. The Study Group, which counts concentrate trade in contained lead, writes: “$q_ilzsg_conc_import” Its chart labels the earlier ring 2016, not 2014. It also writes: “$q_ilzsg_conc_export” and gives Australia $il_c_au, Mexico $il_c_mx, the United States $il_c_us and Russia $il_c_ru of 2025 exports. On BACI's gross weight for $trade_year the United States and Russia rank higher; the two records differ in year and basis, and this note does not reconcile them. For the United States, BACI records $us_c_t tonnes of ore and concentrate imported in $trade_year, $us_c_ca of it from Canada, while USGS gives US imports of lead in concentrate as less than 500 tonnes of lead content and writes: “$q_mcs_no_primary” USGS gives US exports of $us_cx24 thousand tonnes of lead content in 2024; BACI records $us_c_gross million tonnes of gross weight. $s_ilzsg_factbook $s_baci $s_mcs2026</p>
+
+  <h2>Lead metal: exporters are spread, and China ships little</h2>
+  <p>In $trade_year, $u_world million tonnes of unwrought lead (HS 7801) were traded by weight, of which $f_world million tonnes were refined lead of at least 99.9% purity. India shipped $in_u of unwrought lead, South Korea $kr_u, Australia $au_u and Malaysia $my_u; the Herfindahl index was $u_hhi, against $c_hhi for ore and concentrate. Of refined lead India shipped $in_f and South Korea $kr_f. China shipped $cn_ux of the unwrought tonnage, after $cn_ux23 in 2023, and took $cn_u of imports; India took $in_um and the United States $us_u. The Study Group writes, for 2025: “$q_ilzsg_india_export” It puts India's exports at $il_exp_in thousand tonnes and the five largest exporters at $il_exp_top5 of the total, and the United States at $il_imp_us of refined lead imports, the largest share. Customs does not say whether traded refined lead was made from ore or from scrap. $s_baci $s_ilzsg_factbook</p>
+  <p>The markets buy from different refiners. By weight in $trade_year the United States bought $us_ca of its unwrought lead from Canada, $us_mx from Mexico, $us_kr from South Korea and $us_au from Australia; USGS gives, for 2021 to 2024, “$q_mcs_import_sources” South Korea bought $kr_in from India, and India bought $in_kr from South Korea and $in_my from Malaysia. The EU bought $eu_uk from the United Kingdom. China bought $cn_my from Malaysia and $cn_sg from Singapore; of its refined lead $cn_sg_f came from Singapore, which took $in_to_sg of India's refined lead exports. Singapore is a trading point, and world trade counts re-exported metal twice. Japan imported $jp_u_t tonnes, $jp_au_u of it from Australia and $jp_tw_u from Taiwan. $s_baci $s_mcs2026</p>
+  <p class="note">BACI records $cu_lo to $cu_hi thousand tonnes a year of unwrought lead (7801.99) shipped from Cuba to China in 2018 to 2022 at under US$$$metal_floor a tonne; the USGS refinery table lists no refined lead output in Cuba. This note leaves out every flow of unwrought lead recorded below US$$$metal_floor a tonne, under half the lowest annual average LME cash price of 2018 to 2022 (about US$$$lme_low a tonne in $lme_low_year): $left_u24 thousand tonnes in $trade_year. The trade-by-value table below still includes these flows. $s_baci $s_myb2022</p>
+
+  <h2>The recycling loop crosses borders</h2>
+  <p>Spent batteries are traded under 8548.10, which covers every chemistry; in the heading's note, spent ones are “$q_hs_spent” In $trade_year, $b_world million tonnes crossed a border by gross weight, against $b_world_base million in $base_year. The United States shipped $us_b ($us_b_base in $base_year): $us_b_mx of it went to Mexico, $us_b_kr to South Korea and $us_b_in to India. South Korea took $kr_b of world imports, Mexico $mx_b and India $in_b; South Korea bought $kr_b_us of its imports from the United States, India $in_b_us and the EU $eu_b_us. China imported $cn_b_t tonnes. Customs does not record the lead in these shipments, so this note does not compute what share of secondary lead is made from imported scrap. $s_wco_ch85 $s_baci</p>
+  <p>USGS describes the US loop. In 2019: “$q_myb_spent_mexico” The yearbook counts $sli_21 million spent starting batteries exported in 2021 and $sli_22 million in 2022, and the 2026 summary writes: “$q_mcs_spent” <strong>Modelled.</strong> At $sli_kg kg of lead per battery, the North American average for new automotive batteries that USGS cites from Battery Council International (an industry association) for 2019, the $sli_22 million batteries of 2022 would have held about $mo_t thousand tonnes of lead, about $mo_sh of US secondary output that year ($us_sec22 million tonnes). The figure assumes every spent battery held the average lead of a new one and ignores losses. $s_myb2022 $s_myb2019 $s_mcs2026</p>
+  <p>Lead waste and scrap (7802) is a smaller trade: $s_world thousand tonnes in $trade_year, led by France with $fr_s and the United States with $us_s; India took $in_s of imports, $in_s_us of them from the United States, and Spain $es_s. Under the Basel Convention, waste lead-acid batteries are listed in Annex VIII as “$q_basel_a1160”, and “$q_basel_annex”. $s_baci $s_basel</p>
+  <p class="note">BACI records lead scrap shipped to India from Mozambique ($moz_lo to $moz_hi thousand tonnes a year in 2020 to 2022, at about US$$100 a tonne) and from Papua New Guinea (up to $png_t thousand tonnes a year in 2022 and 2023, at up to US$$$png_uv a tonne). This note leaves out every flow of lead scrap or spent batteries recorded below US$$$scrap_floor a tonne, under a third of the lowest monthly price US smelters paid for whole spent batteries in 2019 (29.9 cents a pound, about US$$$spent_low a tonne). USGS, citing a market-data publication: “$q_myb_spent_price” $s_baci $s_myb2019</p>
+
+  <h2>Where each market buys</h2>
+  <p>The table sets the leading exporter's share of world trade beside the share that each of six markets bought from that exporter. Trade is by weight. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
+    <table>
+      <caption>World trade in $trade_year, thousand tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. BACI, customs weight; ore and concentrate and spent batteries are gross weight; unwrought lead below US$$$metal_floor a tonne and scrap and spent batteries below US$$$scrap_floor a tonne left out.</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports, by weight, that came from the leading world exporter of three products in $trade_year. CEPII BACI.</figcaption>
+  </figure>
+
+  <h2>Uses: batteries take most refined lead</h2>
+  <p>The Study Group writes: “$q_ilzsg_largest_use” and “$q_ilzsg_85” Its own estimate of use by sector, given without a year and “based on sporadic regional reports and modelled by weight in world total”, puts lead-acid batteries at $lab. The World Health Organization wrote in 2017: “$q_who_2017_85” The International Lead Association cited there is an industry association. By region the Study Group gives batteries' share of lead use as in the second table; it puts $lab_asia of battery makers in Asia, $lab_am in the Americas and $lab_eu in Europe. On new vehicles it writes: “$q_ilzsg_ev” USGS writes on substitution: “$q_mcs_substitutes” The <a href="../battery-chain/battery-chain">lithium-ion battery study</a> treats the newer chemistry. $s_ilzsg_factbook $s_who_ulab $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Use of refined lead by sector">
+    <table>
+      <caption>World use of refined lead by sector, ILZSG estimate, no year stated.</caption>
+      <thead><tr><th scope="col">Sector</th><th scope="col" class="n">Share</th></tr></thead>
+      <tbody>
+$use_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of lead use in batteries by region">
+    <table>
+      <caption>Share of lead use accounted for by lead-acid battery production, ILZSG estimate synthesising national and industry sources, no year stated.</caption>
+      <thead><tr><th scope="col">Region</th><th scope="col" class="n">Share</th></tr></thead>
+      <tbody>
+$lab_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The United States figure depends on the measure. The Study Group gives $il_lab_us. USGS wrote in its 2025 summary: “$q_mcs_lab_2024” and in its 2026 summary: “$q_mcs_lab_2025” The two USGS figures use different denominators, reported and apparent consumption, and this note does not reconcile them. “$q_mcs_lab_uses” $s_ilzsg_factbook $s_mcs2025 $s_mcs2026</p>
+
+  <h2>Health: official bodies tie lead poisoning to recycling, but no source measures how much recycling is informal</h2>
+  <p>The World Health Organization's fact sheet of 10 June 2026 states: “$q_who_no_safe” and “$q_who_recycling” It reports an estimate by the Institute for Health Metrics and Evaluation: “$q_who_deaths” It also writes: “$q_who_batteries” Its 2017 report on battery recycling writes: “$q_who_2017_informal” and adds: “$q_who_2017_formal” The previous version of this page said that formal recycling is clean and closed and that a large share of used batteries in lower-income countries is broken down informally. The 2017 report's statement on industrial-scale plants qualifies the first claim, and no source read gives the informal share. The Study Group writes: “$q_ilzsg_controls” $s_who_fact $s_who_ulab $s_ilzsg_factbook</p>
+
+  <h2>By-products: bismuth comes mainly from lead ores</h2>
+  <p>USGS writes that “$q_bismuth_lead” It estimates world bismuth output at $bi_w tonnes in 2025, with China at $bi_cn ($bi_cn24 in 2024 on its table). On the United States it writes: “$q_bismuth_us” The IEA writes: “$q_iea_hubs” Silver is the other metal recovered with lead; the <a href="../silver-chain/silver-chain">silver study</a> gives the share of silver that comes from lead-zinc mines. Antimonial lead (7801.91) links lead to the <a href="../antimony-chain/antimony-chain">antimony study</a>. $s_mcs2026_bismuth $s_iea2026</p>
+
+  <h2>Smelter fees are low, and the Study Group expects small surpluses</h2>
+  <p>The IEA writes that “$q_iea_fees”, and that “$q_iea_fees_cause”. It describes demand growth for lead as slow: energy minerals grew at close to 10% a year, “$q_iea_growth”. <strong>Forecast.</strong> The figures that follow are projections, not measurements. The Study Group writes that “$q_ilzsg_press_balance” and: “$q_ilzsg_press_china” USGS reported the Study Group's forecast for 2025, that “$q_mcs_ilzsg_2025”. $s_iea2026 $s_ilzsg_oct2026 $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Published lead forecasts">
+    <table>
+      <caption>Published forecasts, as stated by the Study Group. None is a measurement.</caption>
+      <thead><tr><th scope="col">Source</th><th scope="col">Measure</th><th scope="col" class="n">Years</th><th scope="col">Forecast</th></tr></thead>
+      <tbody>
+$forecast_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Figures for the United States and the European Union</h2>
+  <p>USGS gives several figures for the United States alone. Secondary output was $us_sec24 thousand tonnes in 2024 and apparent consumption $us_ac24 thousand tonnes; refined imports were $us_ri24 thousand tonnes in 2024 and an estimated $us_ri25 in 2025; net import reliance for refined lead was $us_nir24 of apparent consumption in 2024 and an estimated $us_nir25 in 2025. “$q_mcs_recycling_70” Lead in concentrate was $us_mine24 thousand tonnes in 2024, and exports of lead in concentrate $us_cx24 thousand tonnes. On the US final list of critical minerals, published on 7 November 2025, USGS writes: “$q_mcs_list” USGS adds: “$q_mcs_resources” These figures describe the United States and no other market. $s_mcs2026</p>
+  <p>The European Commission's 2023 assessment gave lead a supply risk of $ec_sr and an economic importance of $ec_ei, and notes: “$q_ec_recycled” It writes: “$q_ec_thresholds” Lead's supply risk of $ec_sr is below the supply-risk threshold of 1.0, so lead did not meet the EU criteria, while it is on the 2025 US list. $s_ec_crm_2023 $s_mcs2026</p>
+
+  <h2>What the customs records cover</h2>
+  <p>Customs records the lead chain under five headings used here. Ore and concentrate is 2607.00, “$q_hs_2607” Unwrought lead is 7801: refined lead (7801.10) is “$q_hs_refined”, with limits on other elements; 7801.91 is lead with antimony as the main other element; 7801.99 is other unwrought lead. Lead waste and scrap is 7802.00. Spent batteries are under 8548.10, with every other battery chemistry. New lead-acid accumulators (8507.10 and 8507.20), lead sheet and other lead articles, and lead oxides are not covered here. The table gives the tonnage of each code in $base_year and $trade_year. $s_wco_ch26 $s_wco_ch78 $s_wco_ch85 $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs codes used">
+    <table>
+      <caption>Customs codes used in this note, world trade in thousand tonnes by customs weight, and the leading exporter in $trade_year. BACI; unwrought lead below US$$$metal_floor a tonne and scrap and spent batteries below US$$$scrap_floor a tonne left out.</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col">Product</th><th scope="col" class="n">$base_year</th><th scope="col" class="n">$trade_year</th><th scope="col" class="n">Leading exporter</th><th scope="col">What it holds</th></tr></thead>
+      <tbody>
+$code_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The table below shows trade by value for three of these codes, as extracted earlier.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Mine output, refinery output by source and trade by weight are measured. Several things are not. USGS publishes refinery output by country only to 2022, and for Russia and four other countries without a split between primary and secondary. No source read gives, for the world, the share of batteries in the scrap that secondary smelters use, or the share of recycling done outside regulated plants. Customs records spent batteries by gross weight and with every chemistry together, so the lead that crosses borders as scrap is not measured; the US estimate above is modelled. Concentrate trade is gross weight and is not converted to lead content, and the record for one large flow, Peru to China, carries a price that cannot be right. Customs does not say whether traded refined lead was made from ore or scrap. Stocks held by producers, traders and governments are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “The most-recycled metal runs in a loop, not a chokepoint”. It held that about 60% of lead is recycled, almost entirely from spent batteries and close to where they are used; that about 85% of lead goes into batteries; that no country controls supply; and that the risk is toxicity from informal recycling, not supply. This revision tests that reading. The secondary share is supported with its stage and source: 62% of refined output in 2022 (USGS), 55% to 70% from 2005 to 2025 (ILZSG). The battery share is supported: 86.6% on the Study Group's estimate. The locality of the loop is corrected: the United States shipped 49% of spent batteries traded by weight in 2024, mostly to Mexico and South Korea. The reading that no country controls supply is qualified: secondary output is spread, but in 2022 China made 66% of primary refined lead, and in 2024 it had 42% of mine output and took about half of traded concentrate. “The most-recycled metal”, the battery in nearly every vehicle, including electric ones, and the clean, closed formal loop were not found in the sources read and are withdrawn; the health record is now quoted from the WHO. The page now adds trade by weight with each market's suppliers, two defects in the trade record, the US figures, the EU and US assessments, the forecasts and the bismuth link. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/lead_chain.json">evidence and calculations</a>, the <a href="out/lead_exposure.json">trade by weight and by market</a> and the <a href="out/lead_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../zinc-chain/zinc-chain">Zinc chain</a><br><a href="../silver-chain/silver-chain">Silver chain</a><br><a href="../battery-chain/battery-chain">Lithium-ion battery chain</a><br><a href="../antimony-chain/antimony-chain">Antimony chain</a></div><div><h4>Evidence</h4><a href="out/lead_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/lead_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>
