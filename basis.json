@@ -90,16 +90,16 @@
     "text": "worldsteel 2025 crude-steel production: China 960,810 of world 1,850,279 thousand tonnes = 51.9% -> ~52% (was ~54% on 2024 data; China's share has been declining). Limit: this is a crude-volume share from the authoritative industry body (not USGS) — the real chokepoint is coking coal and energy, and downstream alloy / specialty steel is far more diversified."
   },
   "tin": {
-    "kind": "reported",
-    "text": "USGS end-use + International Tin Association: about half of tin demand is solder, and supply is concentrated in China / Indonesia and conflict-linked (Myanmar's Wa State). Limit: '~half' is a use-share, not a concentration share; the governance chokepoint is the ore feed, which no single percentage captures."
+    "kind": "computed",
+    "text": "USGS Minerals Yearbook 2023 (table 10): China 177,000 of 358,000 tonnes of smelter output in 2023 (49%), 2.5 times the 70,000 t it mined. UN Comtrade with China as reporter: Myanmar supplied 76,459 of the 158,491 t of tin ores and concentrates China imported in 2024 (48% by gross weight; 99% in 2018). Limit: concentrate is gross weight, not tin content; Myanmar's output is itself an estimate built on that trade; USGS smelter data stop at 2023; CEPII BACI keeps Myanmar's own much smaller export report and leaves most of this flow out."
   },
   "wind": {
     "kind": "reported",
     "text": "GWEC: China-headquartered OEMs supplied about two-thirds of new turbines in 2025 (~67%). Limit: this is a supplier-unit share; most turbines are built and sold near where they operate, so it is corporate concentration, not a materials chokepoint."
   },
   "zinc": {
-    "kind": "computed",
-    "text": "From USGS smelter-production figures: China does roughly half of world zinc smelting — which matters because gallium, germanium, indium and cadmium are recovered there. Limit: '~half' rounds the USGS smelter series; what actually gates the minor metals is the by-product recovery share, which is not separately published."
+    "kind": "reported",
+    "text": "USGS Minerals Yearbook (table 17): China 6,358 of 12,900 thousand tonnes of smelter output in 2022 (49%, gross weight); the International Lead and Zinc Study Group gives China 49% of 2023 refined output. USGS Mineral Commodity Summaries 2026: China 4,000 of 11,900 thousand tonnes mined in 2024 (34%). CEPII BACI, 2024: China 36% of zinc ore and concentrate imports by gross weight (HS 2608) and 0.3% of unwrought zinc exports (HS 7901.11, 7901.12). Limit: USGS smelter output by country stops at 2022, and its 2022 country rows add to 13.4 Mt, not 12.9; concentrate trade is gross weight; flows priced under 1,000 USD a tonne are left out as misrecorded."
   },
   "zirconium": {
     "kind": "assessment",
@@ -140,5 +140,21 @@
   "copper": {
     "kind": "reported",
     "text": "USGS Mineral Commodity Summaries 2026: China 12,400 of 27,600 thousand tonnes of refined copper in 2024 (45%); Chile 5,510 of 23,000 thousand tonnes mined (24%). USGS Minerals Yearbook 2022: China 10.39 of 21.6 million tonnes of smelter output (48%), with primary refined output of 8.72 Mt against 1.94 Mt mined. CEPII BACI, 2024, by gross weight: China 66% of concentrate imports (HS 2603). Limit: USGS smelter output by country stops at 2022; the IEA's 2025 figure rests on consultancy data; concentrate trade is gross weight, not copper content."
+  },
+  "titanium": {
+    "kind": "reported",
+    "text": "USGS Mineral Commodity Summaries 2026 estimates China at 256 of 380 thousand tonnes of titanium sponge in 2024 (67%) and 260 of 370 in 2025 (70%); China holds 6.0 of 9.9 million tonnes of pigment capacity (61%). CEPII BACI, 2024, HS 810820 by weight: Japan 37%, Kazakhstan 18%, Saudi Arabia 16%, China 8%; titanium dioxide pigment exports, China 49%. Limit: the sponge world total excludes the withheld US figure, China's 2024 figure was raised from 220 kt between editions, and HS 810820 mixes sponge, ingot and powder with no grade recorded."
+  },
+  "helium": {
+    "kind": "reported",
+    "text": "USGS Mineral Commodity Summaries 2026: 183 million cubic metres extracted in 2024, United States 80 (44%), Qatar 64 (35%), Russia 17, Algeria 11. The US row is sales, including stored helium and helium extracted in Canada and purified in the United States. Qatar led world exports of HS 2804.29 by value (31%, CEPII BACI 2024), but that line also holds neon, krypton and xenon. Limit: there is no world trade series for helium alone; national lines (US HTS10, EU CN8) isolate it; stocks are unpublished; the IEA reports production at Ras Laffan halted in 2026."
+  },
+  "silver": {
+    "kind": "reported",
+    "text": "By-product share from Metals Focus for the Silver Institute, an industry association: 74% of 2025 mine output came from lead-zinc, copper and gold mines (72% in 2022, as quoted by USGS). USGS Mineral Commodity Summaries 2026: Mexico 6,300 of 26,000 tonnes mined in 2025 (24%, estimate); the Silver Institute gives Mexico 20%. CEPII BACI, 2024: China 94% of silver ore and concentrate imports (HS 2616.10) by gross weight (77% by value). Limit: that customs line holds only part of the silver traded in ore and its silver content is unknown; trade in unwrought silver includes investment metal."
+  },
+  "tantalum": {
+    "kind": "reported",
+    "text": "USGS Mineral Commodity Summaries 2026: the DR Congo 1,270 and Rwanda 374 of 2,500 tonnes of tantalum content in 2024 (66% together; 68% in the 2025 estimate). Both figures are built from reported exports at grades USGS assumes, and the 2024 Congolese figure was raised 44% between editions; World Mining Data gives 61%. CEPII BACI, 2024: China 51% of world imports of HS 2615.90 by value, a code that also holds niobium and vanadium ores. Limit: the two countries' coltan exports as USGS gives them do not match the trade record, and no source explains the gap."
   }
 }

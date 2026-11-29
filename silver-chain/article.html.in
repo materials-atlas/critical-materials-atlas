@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/silver-chain/silver-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Silver · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Silver comes from two kinds of mine: mines worked for silver, and lead-zinc, copper and gold mines that recover it alongside their main metal. It leaves the mine either as silver concentrate (customs code 2616.10) or inside copper, lead and zinc concentrates, which have customs headings of their own (2603, 2607 and 2608). Smelters and refineries recover the silver and cast it into bars and grain (unwrought silver, 7106.91); fabricators turn it into powder for conductive pastes (7106.10) and into alloys, sheet and wire (7106.92). Silver is also held as an investment, in coins, bars and the metal behind exchange-traded products. This note keeps mine output, refined metal, traded concentrate, traded metal and investment holdings apart. Production figures are tonnes of silver; trade figures are the customs weight of the goods, which for concentrate is the weight of the concentrate and not of the silver in it. $s_wco_ch26 $s_wco_ch71</p>
+  <p>Many of the figures come from the World Silver Survey, which Metals Focus, a consultancy, produces each year for the Silver Institute. The Institute is an industry association: “$q_si_about” The survey's figures are estimates built from published data and, in its words, “$q_wss_method” They are reported here as the association's figures, beside USGS where both exist. $s_si_about $s_wss2026</p>
+  <p><strong>Finding.</strong> Most mined silver comes from mines worked for other metals: $byp_25 in 2025 by the Silver Institute's count (lead-zinc mines $lz_25, copper mines $cu_25, gold mines $au_25), against $byp_22 in 2022. Of 2025 output, the USGS estimate gives Mexico $mx_25, Peru $pe_25 and China $cn_25. The stage with one large holder is the import of traded silver concentrate: in $trade_year China took $cn_c of the silver ores and concentrates traded across borders, by gross weight, against $cn_c_base in $base_year. China was also the largest exporter of unwrought silver, with $cn_u by weight, but $cn_u_hk of those shipments went to Hong Kong and $cn_u_uk to the United Kingdom, and none of the United States, the EU, Japan and India bought more than $max_cn_mkt of its unwrought silver from China. Trade in unwrought silver includes bars bought for investment and metal moved between vaults in London, Switzerland, Hong Kong, the United Arab Emirates and India; it is not a measure of industrial supply. $s_wss2026 $s_mcs2026 $s_baci</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_stages</div>
+    <figcaption class="note">China's share at each stage. Navy bars are output in tonnes of silver (USGS estimate; Silver Institute, an industry association, on its own count); teal bars are China's share of world imports or exports in the customs records (BACI), by gross weight or by value as labelled. Trade shares are of goods recorded at customs and include investment metal.</figcaption>
+  </figure>
+
+  <h2>Mining: Mexico had 24% of output in 2025, and three countries about half</h2>
+  <p>USGS puts world output at $w24 thousand tonnes of silver in 2024 and an estimated $w25 thousand in 2025. In the 2025 estimate Mexico had $mx_25, Peru $pe_25, China $cn_25, Bolivia $bo_25, Chile $cl_25, Poland $pl_25, Russia $ru_25 and the United States $us_25; the three largest producers had $top3_25. Silver was produced in $n_countries countries in 2022, by the USGS yearbook's count. $s_mcs2026 $s_myb2022</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Silver output by country, 2024 and 2025">
+    <table>
+      <caption>Output of silver by country, tonnes of silver content: 2024 and 2025 (estimate) from the 2026 edition of the USGS summary, each country's share of the 2025 world total, the first USGS estimate for 2024 from the 2025 edition, and the Silver Institute's figure for 2025 (Metals Focus, converted from ounces). Rows may not add to the rounded world totals.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025 (estimate)</th><th scope="col" class="n">Share, 2025</th><th scope="col" class="n">2024, first estimate</th><th scope="col" class="n">2025, Silver Institute</th></tr></thead>
+      <tbody>
+$mine_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">USGS revised its 2024 figures between editions. The 2025 edition put Mexico at $mx_first tonnes, Peru at $pe_first and China at $cn_first; the 2026 edition gives $mx_now, $pe_now and $cn_now, so that Peru, not China, ranks second for 2024. On the first estimate Mexico's share was $mx_first_sh. The atlas's <a href="../revisions">revisions study</a> measures how far such first estimates move. $s_mcs2025 $s_mcs2026</p>
+  <p>The two main sources disagree on Mexico. For 2025 the Silver Institute's survey gives Mexico $wss_mx tonnes, $wss_mx_sh of its world total of $wss_w25 thousand tonnes; USGS estimates $mx25_t tonnes. For Peru the survey gives $wss_pe tonnes against $pe25_t, and for China $wss_cn against $cn25_t. Both rank Mexico, Peru and China first, second and third. This note does not choose between them. $s_wss2026 $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Shares of world silver output, 2018 to 2025">
+    <table>
+      <caption>Shares of world output by silver content. Each year is taken from the latest USGS edition read that covers it, so later revisions are not carried back. World output in thousand tonnes.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Mexico</th><th scope="col" class="n">Peru</th><th scope="col" class="n">China</th><th scope="col" class="n">World</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$history_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Over these eight years Mexico's share of each year's output stayed between $mx_min and $mx_max. Peru's fell from $pe_18 in 2018 to $pe_20 in 2020 and was $pe_24 in 2024. $s_myb2022 $s_mcs2025 $s_mcs2026</p>
+
+  <h2>About three-quarters of mined silver comes from lead-zinc, copper and gold mines</h2>
+  <p>USGS writes: “$q_mcs_byproduct” The Silver Institute's survey gives the split. In 2025 lead-zinc mines produced $lz_t tonnes of silver ($lz_25 of mine output), copper mines $cu_t tonnes ($cu_25) and gold mines $au_t tonnes ($au_25); mines worked for silver produced $pr_25. The survey writes that “$q_wss_low” For 2022 the USGS yearbook, citing the same survey, writes: “$q_myb_split”. Between the two years copper mines' share rose from $cu_22 to $cu_25 and silver mines' share fell from $pr_22 to $pr_25. $s_wss2026 $s_myb2022 $s_mcs2026</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_source</div>
+    <figcaption class="note">Share of world mine output of silver by the main metal of the mine. 2022: USGS Minerals Yearbook 2022, citing the World Silver Survey 2023. 2025: World Silver Survey 2026. Both are Metals Focus estimates for the Silver Institute, an industry association.</figcaption>
+  </figure>
+  <p>The survey writes: “$q_wss_dependent” The IEA, writing on silver's supply in 2025, gives several reasons for slow growth: “$q_iea_byproduct” Single countries differ. In the United States, “$q_myb_us_split” in 2022, and for 2025 USGS writes: “$q_mcs_us_mines” For China in 2022 the yearbook writes: “$q_myb_china” These sources describe how silver is produced; none of those read measures how mine output of silver responds to its own price, and this note does not test it. The <a href="../copper-chain/copper-chain">copper study</a> reports where copper is mined and refined, and the <a href="../germanium-chain/germanium-chain">germanium study</a> another metal recovered at zinc refineries. $s_wss2026 $s_iea2026 $s_myb2022 $s_mcs2026</p>
+
+  <h2>China takes most traded silver concentrate and refines it into bullion</h2>
+  <p>In $trade_year, $c_world million tonnes of silver ores and concentrates crossed a border, by gross weight, against $c_world_base million in $base_year. Peru shipped $pe_c, Mexico $mx_c and Bolivia $bo_c of the tonnage; by value the order was Mexico ($mx_cv), Peru ($pe_cv) and Bolivia ($bo_cv). China took $cn_c of imports by weight and $cn_cv by value, against $cn_c_base and $cn_cv_base in $base_year: the concentrate it buys is worth less per tonne than the average. South Korea took $kr_c by weight and $kr_cv by value. Of Peru's shipments $pe_to_cn went to China, of Mexico's $mx_to_cn and of Bolivia's $bo_to_cn. The EU imported $eu_c_t tonnes, $eu_c_mx of it from Mexico, Japan $jp_c_t tonnes and South Korea $kr_c_t tonnes; the United States and India imported almost none. $s_baci</p>
+  <p class="note">The line's value gives a ceiling on the silver it holds. At the average 2024 silver price its whole value, US$$$c_usd_bn billion, would buy about $c_ub_t tonnes of silver, about a quarter of what was mined that year. The true content is lower, since the value also pays for the lead, zinc, copper and gold in the concentrate. This is this note's division of two published numbers. $s_baci $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of silver concentrate imports, 2018 to 2024">
+    <table>
+      <caption>World trade in silver ores and concentrates (2616.10), thousand tonnes by gross weight, and China's share of imports by weight and by value. BACI.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">World trade</th><th scope="col" class="n">China, by weight</th><th scope="col" class="n">China, by value</th></tr></thead>
+      <tbody>
+$conc_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The survey describes what China does with it. China, it writes, has long been a net exporter of silver: “$q_wss_china_source”. Of the concentrate it writes: “$q_wss_processing” It counts China's bullion exports at a record $cn_bx_t tonnes in 2025, and Hong Kong's imports at $hk_im_t tonnes, most of them from the mainland. These are the survey's figures; the customs records used here end in 2024. $s_wss2026</p>
+  <p class="note">The customs line for silver concentrate does not hold most of the silver traded in ore. Silver recovered at copper, lead and zinc mines travels inside their concentrates and is recorded under those metals' headings, with no silver content stated. Neither the USGS yearbook tables nor the sections of the survey read give refined silver output by country, so this note has no measure of refining by country other than trade. $s_wco_ch26 $s_myb2022</p>
+
+  <h2>Unwrought silver: the trade includes investment metal, and China's exports go to Hong Kong and London</h2>
+  <p>Customs does not separate silver held as money or investment. Chapter 71 states: “$q_hs_precious” Gold has a subheading of its own for monetary gold; silver has none, so investment bars, dore and metal for industry are all recorded as unwrought silver, 7106.91. The chapter also states: “$q_hs_alloy” $s_wco_ch71</p>
+  <p>In $trade_year the line recorded $u_raw thousand tonnes. Of these, $u_out tonnes were priced under a third of the average silver price, including $ru_am tonnes from Russia to Armenia at $$$ru_am_uv a kilogram, when silver averaged about $$$price_kg a kilogram. That tonnage cannot be fine silver; this note leaves it out of shares by weight and does not know what it was. The rest came to $u_world thousand tonnes, more than the $w24 thousand tonnes USGS records as mined that year. The same metal can cross several borders in a year, between refiners, vaults and dealers, and world trade counts re-exports twice. $s_baci $s_mcs2026</p>
+  <p>China shipped $cn_u of the tonnage ($cn_uv by value), Mexico $mx_u, the United Arab Emirates $ae_u, South Korea $kr_u, the United Kingdom $gb_u and Switzerland $ch_u. The United States took $us_ui of imports, Hong Kong $hk_ui, the United Kingdom $gb_ui and India $in_ui. Hong Kong, Switzerland and the United Arab Emirates have no row in the USGS yearbook's table of producing countries, and the United Kingdom about one tonne in 2022: they are trading and storage centres. Of China's shipments $cn_u_hk went to Hong Kong and $cn_u_uk to the United Kingdom. $s_baci $s_myb2022</p>
+  <p>Each market buys from its own suppliers. The United States bought $us_u_mx of its unwrought silver from Mexico and $us_u_ca from Canada; USGS gives, for 2021 to 2024 and by silver content of ores, bullion and dore, Mexico $us_src_mx and Canada $us_src_ca. The EU bought $eu_u_ch from Switzerland, Japan $jp_u_kr from South Korea and $jp_u_mx from Mexico, and India $in_u_ae from the United Arab Emirates and $in_u_gb from the United Kingdom. For 2025 the survey reports a change for India: “$q_wss_india” It counts India's imports at $in_25_t tonnes in 2025, $in_25_uk of them from the United Kingdom and $in_25_hk from Hong Kong. South Korea imported $kr_u_t tonnes and China $cn_u_t. $s_baci $s_mcs2026 $s_wss2026</p>
+  <p>Investment holdings are large beside the trade. The survey counts $etp_t tonnes held by exchange-traded products at the end of 2025, about $etp_ratio years of mine output, of which $etp_lon_t tonnes in London, and writes that “$q_wss_london”. It ties US imports of $us_q1_t tonnes in the first quarter of 2025 to tariffs: “$q_wss_tariffs” USGS reports stocks at the New York commodity exchange of $comex_24 tonnes at the end of 2024 and an estimated $comex_25 at the end of 2025. Such flows move metal between markets and holders. This note does not read them as industrial supply. $s_wss2026 $s_mcs2026</p>
+
+  <h2>Silver powder for pastes: Japan ships most of it and China buys most of it</h2>
+  <p>Silver powder (7106.10) is the form made into conductive pastes, including those printed on solar cells; the customs line does not say which powders go to solar pastes. In $trade_year, $p_world tonnes were traded. Japan shipped $jp_p by weight and $jp_pv by value, the United States $us_p and $us_pv, and China $cn_px by weight. China took $cn_p of imports, against $cn_p_base in $base_year, and bought $cn_p_jp of them from Japan; South Korea bought $kr_p_jp of its powder from Japan and the EU $eu_p_jp. For 2025 the survey writes: “$q_wss_japan” The customs records used here do not reach 2025. $s_baci $s_wss2026</p>
+
+  <h2>Where each market buys</h2>
+  <p>The table sets the leading exporter's share of world trade beside the share that each of six markets bought from that exporter, by weight. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets. Unwrought silver is shown without the low-priced tonnage described above.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
+    <table>
+      <caption>World trade in $trade_year, tonnes by customs weight, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. Concentrate is gross weight; the metal lines include investment metal. BACI.</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Uses: industry took 58% of demand in 2025, and solar cells 17%</h2>
+  <p>The Silver Institute's survey puts world demand at $td_t tonnes in 2025. Industrial uses took $ind_sh ($ind_t tonnes), of which solar cells $pv_sh of all demand ($pv_t tonnes); coins and bars took $cb_sh, jewellery $jw_sh and silverware $sw_sh. Industrial demand alone was $ind_mine of the $mine_t tonnes mined; it did not exceed mine output. Solar demand fell by $pv_chg in 2025, from $pv_24_t tonnes, and the survey forecasts a further fall of $pv_chg26 in 2026. Its totals and USGS's differ. USGS writes: “$q_mcs_consumption” The survey gives $td_t tonnes for 2025 and $wss_cons24 for 2024. For 2022 the USGS yearbook, citing the 2023 survey, gave solar cells $pv_22_myb tonnes and wrote that “$q_myb_industrial”; the 2026 survey gives $pv_22_t tonnes for solar and $ind22 for industry in that year, so the survey's own figures were revised between editions. $s_wss2026 $s_mcs2026 $s_myb2022</p>
+  <p>Silver use per cell is falling. The IEA writes that advances in printing and cell design “$q_iea_intensity” The survey writes that new pastes and copper plating “$q_wss_loadings”, and: “$q_wss_paste” The IEA writes: “$q_iea_copper” On cost the two sources differ. The IEA writes: “$q_iea_cost” The survey puts silver at $cost_start of the cost of solar cells at the start of 2025 and $cost_later later in the year. The two figures may not count the same costs, and this note does not reconcile them. The atlas's <a href="../solar-chain/solar-chain">solar study</a> reports where cells and wafers are made; its claim register finds that no comparison supports calling silver the only material constraint on solar manufacturing, and this note makes no such claim. $s_iea2026 $s_wss2026</p>
+  <p>On substitution USGS lists photographic, medical and household uses, and writes: “$q_mcs_substitutes” It names no substitute for silver in electrical contacts, and none of the sources read compares silver with other contact materials. $s_mcs2026</p>
+
+  <h2>The market balance is an estimate, and its size depends on how investment is counted</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Silver supply and demand, 2021 to 2026">
+    <table>
+      <caption>World supply and demand, tonnes, as estimated by Metals Focus for the Silver Institute (converted from ounces). Supply includes small hedging and official-sector sales not shown. The balance is supply less demand; exchange-traded products are counted after it. 2026 is a forecast.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Mine output</th><th scope="col" class="n">Recycling</th><th scope="col" class="n">Demand</th><th scope="col" class="n">of which solar</th><th scope="col" class="n">Balance</th><th scope="col" class="n">Exchange-traded products</th><th scope="col" class="n">Balance after them</th></tr></thead>
+      <tbody>
+$bal_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The survey shows demand above supply in each year from $first_def, by $def22_t tonnes in 2022, $def24_t in 2024 and $def25_t in 2025, and writes: “$q_wss_fifth” Counting the $etp25_t tonnes that went into exchange-traded products in 2025, the shortfall was $def_etp_t tonnes. The survey writes that “$q_wss_stocks” USGS writes: “$q_mcs_deficit” Recycling supplied $rec25_t tonnes in 2025 on the survey's count, and the IEA writes of about 200 million ounces, its highest in more than a decade. These balances are the estimates of a consultancy for an industry association. Above-ground stocks other than exchange and fund holdings are not published, so this note does not say how long stocks could cover a shortfall. $s_wss2026 $s_mcs2026 $s_iea2026</p>
+  <p><strong>Forecast.</strong> The IEA heads its silver section: “$q_iea_heading”. The survey forecasts a shortfall again in 2026. Both are projections, not measurements. $s_iea2026 $s_wss2026</p>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS gives several figures for the United States alone. Net import reliance was $us_nir24 of apparent consumption in 2024 and an estimated $us_nir25 in 2025, when imports rose from $us_imp24 to $us_imp25 tonnes and apparent consumption from $us_ac24 to $us_ac25 tonnes. USGS defines apparent consumption with the note: “$q_mcs_consumption_def” Its imports are “$q_mcs_imports_def” The estimated domestic uses in 2025 were electrical and electronics $us_ee, other industrial uses and photography $us_oth, net physical investment in bars $us_bar, solar cells $us_pvuse, coins and medals $us_coin, jewellery and silverware $us_jw, and brazing and solder $us_braz. US mines produced an estimated $us_mine25 tonnes, and $us_rec25 tonnes were recovered from scrap, about $us_rec_sh of apparent consumption. The average price was $$$us_price25 a troy ounce in 2025 against $$$us_price24 in 2024. On 7 November 2025 the US list of critical minerals was published; USGS writes that “$q_mcs_list”. These figures describe the United States and no other market. $s_mcs2026</p>
+
+  <h2>What the customs records cover</h2>
+  <p>Customs records the silver chain under four lines used here: ores and concentrates (2616.10, within heading 26.16, “precious metal ores and concentrates”), powder (7106.10), unwrought silver (7106.91) and semi-manufactured silver (7106.92). Silver waste and scrap has no six-digit line of its own. The table gives the tonnage of each in $base_year and $trade_year. $s_wco_ch26 $s_wco_ch71 $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs codes used">
+    <table>
+      <caption>Customs codes used in this note, world trade in tonnes by customs weight, and the leading exporter by weight and by value in $trade_year. Unwrought silver is shown without the low-priced tonnage described above. BACI.</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col">Product</th><th scope="col" class="n">$base_year</th><th scope="col" class="n">$trade_year</th><th scope="col" class="n">Leading exporter, weight</th><th scope="col" class="n">Leading exporter, value</th><th scope="col">What it holds</th></tr></thead>
+      <tbody>
+$code_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The table below shows trade by value for two of these codes, as extracted earlier. Trading and storage centres appear among the exporters, and world trade counts re-exports twice.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars and include investment metal.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Mine output by country and trade by customs weight are measured, although USGS and the Silver Institute's survey disagree on Mexico by several hundred tonnes. Several things are not measured. No source read gives refined silver output by country. The silver carried in copper, lead and zinc concentrates is not recorded, so the silver content of China's concentrate imports is unknown. Customs records do not separate investment bars from metal for industry, and the survey's figures on investment, stocks and the market balance are a consultancy's estimates for an industry association. What the $ru_am tonnes recorded from Russia to Armenia in 2024 were is not known from the sources read. Stocks outside exchanges and funds are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one. How mine output of silver responds to its own price was not tested.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “Most silver is a by-product, and solar is eating it”. It held that about 70% of mined silver is a by-product, so that supply cannot respond to its own demand; that solar paste is the swing consumer; that silver has no substitute in contacts or paste; and that industrial demand outrunning by-product supply makes a structural deficit. This revision keeps the by-product share, now sourced and dated ($byp_22 in 2022, $byp_25 in 2025), and withdraws the claim about supply response, which no source read measures. Industrial demand was $ind_mine of mine output in 2025, not more than it; the deficit compares all demand, including coins, bars and jewellery, with mine output and recycling, and is reported as an industry estimate. Solar demand fell in 2025, and copper is being substituted in pastes. The page adds mine output with its revisions and a second source, trade by weight for concentrate, powder and unwrought silver with each market's suppliers, the investment flows inside that trade, and figures for the United States only. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/silver_chain.json">evidence and calculations</a>, the <a href="out/silver_exposure.json">trade by weight and by market</a> and the <a href="out/silver_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../solar-chain/solar-chain">Solar-PV chain</a><br><a href="../copper-chain/copper-chain">Copper chain</a><br><a href="../germanium-chain/germanium-chain">Germanium chain</a></div><div><h4>Evidence</h4><a href="out/silver_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/silver_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

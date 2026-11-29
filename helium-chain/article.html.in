@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/helium-chain/helium-chain">
+<title>$title · Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Helium · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Helium is extracted from natural gas that contains it, separated at gas-processing plants and purified; in the United States it is shipped mostly as a liquid. The USGS national assessment writes: “$q_sir_nonrenewable” and “$q_sir_cutoff” The yearbook records that “$q_myb_cryogenic” This note follows the words USGS uses, production and extraction, and keeps every figure in million cubic metres of helium gas, the USGS unit, with the year it belongs to. One million cubic metres weighs about $t_per_mm3 tonnes on the USGS conversion factor. $s_sir2021 $s_myb2023 $s_mcs2026</p>
+  <p><strong>Finding.</strong> Output is held by two countries and is well below the capacity built. USGS puts world output at $w24 million cubic metres in 2024: the United States $us24 million ($us_s) and Qatar $qa24 million ($qa_s), together $usqa_s; Russia had $ru_s and Algeria $dz_s. In 2023 the plants USGS lists could make $cap_total million cubic metres a year and made $w23 million, $cap_use of capacity: Algeria used $use_dz of its capacity and Russia $use_ru, Qatar $use_qa. The US figure is a sales figure, not extraction alone, and the two USGS editions that cover 2024 count it differently. Trade cannot be read for helium from world customs data, because helium shares a six-digit line with neon, krypton and xenon; the national lines that do isolate it show each importer buying from a different supplier. $s_mcs2026 $s_myb2023 $s_census $s_comext</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_capacity</div>
+    <figcaption class="note">Helium output in 2023 (navy) beside capacity at the end of 2023 (grey), million cubic metres a year. Capacity includes plants on standby. USGS Minerals Yearbook 2023, tables 7 and 8.</figcaption>
+  </figure>
+
+  <h2>Production: the United States 44% and Qatar 35% in 2024</h2>
+  <p>The 2026 edition of the USGS summary gives 2024 output of $us24 million cubic metres in the United States, $qa24 million in Qatar, $ru24 million in Russia, $dz24 million in Algeria and $ca24 million in Canada, of a rounded world total of $w24 million. For 2025 it estimates $w25 million, with the United States at $us_s25, Qatar $qa_s25 and Russia $ru_s25. The IEA, using the same USGS data, writes: “$q_iea_qatar” The two agree on Qatar's share; the IEA's phrase joins an export ranking to a production share, and on USGS figures the United States produced more. $s_mcs2026 $s_iea2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Helium output by country">
+    <table>
+      <caption>Helium output by country, million cubic metres: 2023 from the USGS Minerals Yearbook 2023 (table 8), 2024 and 2025 (estimate) from the USGS summary of 2026, each country's share of the 2024 world total, and capacity at the end of 2023 (yearbook table 7). Rows may not add to the rounded totals.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025 (estimate)</th><th scope="col" class="n">Share, 2024</th><th scope="col" class="n">Capacity, 2023</th></tr></thead>
+      <tbody>
+$prod_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>The US figure.</strong> The 2026 edition notes of the US row: “$q_mcs_us_footnote” Its figure equals US sales of Grade-A and gaseous helium. The 2025 edition split 2024 into $us_ext24 million cubic metres extracted from natural gas and $us_cl24 million taken from storage at the Cliffside Field, of a world total of $w24_first million; on that basis US extraction from natural gas was $us_ext_s of world output and extraction plus storage $us_both_s. The yearbook shows the gap for 2023: $us_rec23 million cubic metres recovered from US natural gas against sales of $us_sales23 million, so recovery was $rec_over_sales of sales. Helium purified in the United States from Canadian gas may also appear in Canada's row; the record does not show how much. USGS headed its table “World Mine Production” in its 2023 edition and “World Production” from 2024. $s_mcs2026 $s_mcs2025 $s_myb2023 $s_mcs2023 $s_mcs2024</p>
+
+  <h2>From 2019 to 2025 the United States' share fell and Qatar's and Russia's rose</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Shares of world helium output, 2019 to 2025">
+    <table>
+      <caption>Share of world helium output. 2019 to 2023 from the USGS Minerals Yearbook 2023; 2024 and 2025 (estimate) from the USGS summary of 2026. The US row is sales throughout. World output in million cubic metres.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">United States</th><th scope="col" class="n">Qatar</th><th scope="col" class="n">Russia</th><th scope="col" class="n">Algeria</th><th scope="col" class="n">Canada</th><th scope="col" class="n">World</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$history_rows
+      </tbody>
+    </table>
+  </div>
+  <p>World output rose from $w19 million cubic metres in 2019 to $w24 million in 2024. The United States went from $h19_us to $us_s and Qatar from $h19_qa to $qa_s, as Qatar's output rose from $qa19 to $qa24 million. Algeria fell from $dz19 million ($h19_dz) to $dz23 million in 2023. The yearbook gives a reason: “$q_myb_algeria” Russia's output was $ru22 million in 2022 and $ru23 million in 2023, then $ru24 million in 2024. The yearbook records that Gazprom's Amur plant, of $amur million cubic metres a year in three trains of $amur_train million, started its first train in 2021, and: “$q_myb_amur_fire” “$q_myb_amur_restart” Australia's only plant closed: “$q_myb_darwin” $s_myb2023 $s_mcs2026</p>
+
+  <h2>In 2023 output was under half of capacity, and Algeria used under a fifth</h2>
+  <p>The yearbook puts world capacity at the end of 2023 at $cap_total million cubic metres a year, against output of $w23 million. The United States had $cap_us million of capacity, including plants on standby, and used $use_us; Qatar had $cap_qa million and used $use_qa; Algeria $cap_dz million and used $use_dz; Russia $cap_ru million and used $use_ru. The record gives a feed-gas reason for Algeria and a fire for Russia; it does not say how fast idle capacity could return. Capacity under construction is reported in words: “$q_myb_qatar4”, of $qa4 million cubic metres a year of liquid helium, and in 2025 “$q_mcs_new_ops” The 2026 summary adds that “$q_mcs_nonhydrocarbon” $s_myb2023 $s_mcs2026</p>
+
+  <h2>The Federal Helium Reserve was sold in 2024 with about 50 million cubic metres of helium</h2>
+  <p>Helium was stored by the US government in a partly depleted gas field at Cliffside, near Amarillo, Texas. On 31 December 2023 the storage system held $sys23 million cubic metres, of which $cons23 million was government conservation helium, against $sys19 million at the end of 2019 (yearbook table 4). The 2025 summary records the sale: “$q_mcs25_sale” Lot 1 held about $lot1 million cubic metres of government crude helium and lot 2 the Federal Helium System with about $lot2 million. “$q_mcs25_transfer” The Bureau of Land Management wrote on 7 March 2024: “$q_blm_bids” On 27 June 2024 it wrote that “$q_blm_sale”, with Messer as the new owner. The 2026 summary lists the US government stockpile as none. $s_myb2023 $s_mcs2025 $s_blm_bids $s_blm_sale $s_mcs2026</p>
+  <p>The previous version of this page said the sale “removed that shock absorber”. The record shows a change of owner. The field and its helium went to one private company, which operates it; when the lease of the purification unit lapsed in August 2024, “$q_mcs25_cheu” By size, the government helium at the end of 2023 was $cons_share of that year's world output, and net withdrawals from storage in 2023, $netw23 million cubic metres, were $netw_share of it; in 2024 the helium taken from Cliffside was $cl24_share of world output. The IEA writes in July 2026 that “$q_iea_buffers” $s_myb2023 $s_mcs2025 $s_iea2026</p>
+
+  <h2>Helium trade is recorded inside a basket of rare gases</h2>
+  <p>The six-digit customs line for helium, 2804.29, is “rare gases other than argon”: helium, neon, krypton and xenon together. Two national lines separate helium. In the EU's Combined Nomenclature it is 2804 29 10, and helium was $eu_bk24 of the EU's imports of the basket from outside the EU by value in 2024 ($eu_bk22 in 2022). In the US statistical tariff it is 2804.29.0010, and helium was $us_bk24 of US imports of the basket by value in 2024 but $us_bk22 in 2022, when the rest of the basket was larger; it was $us_bkx24 of US exports in 2024. So the basket is mostly helium by value in these two markets in most years, but not in every year or every market. The <a href="../neon-chain/neon-chain">neon study</a> and the note on <a href="../semiconductor-inputs-chain/semiconductor-inputs-chain">semiconductor inputs</a> treat the other gases in the line. $s_comext $s_census</p>
+  <p>World trade in the basket, from BACI, was US$$$bk_world billion in $trade_year. By value Qatar shipped $bk_qa, Algeria $bk_dz, the United States $bk_us, France $bk_fr, Russia $bk_ru and Germany $bk_de. France and Germany produce no helium in the USGS tables. World trade counts re-exports twice, and the record does not show whether their exports are imported helium sent on or other gases in the line. By weight the order differs: Qatar $bkw_qa, the United States $bkw_us and China $bkw_cn of $bk_t tonnes. China's recorded shipments average about US$$$kg_cn a kilogram, against US$$$kg_qa for Qatar, US$$$kg_us for the United States and US$$$kg_dz for Algeria, and South Korea's about US$$$kg_kr. The USGS base price of US$$$price24 a cubic metre in 2024 is about US$$$price24_kg a kilogram on the USGS factor, so China's average is well below a helium price, and the basket's weights mix goods of very different value. As a check, BACI records $us_bk_t tonnes of US exports of the whole basket in $trade_year; the US Census volume of helium alone, $us_ex24 million cubic metres, converts to about $us_conv_t tonnes on the USGS factor. This note therefore compares markets by value and prints weight beside it. $s_baci $s_census</p>
+
+  <h2>Where each market buys: Qatar supplied 59% of China's imports and 71% of India's</h2>
+  <p>The table gives, for six markets, the value of imports of the basket in $trade_year, the share bought from Qatar, the leading exporter by value, and the largest supplier. The EU is one market and trade between its members is left out. China took $m_cn of its imports from Qatar, India $m_in, South Korea $m_kr ($mw_kr by weight), Japan $m_jp, the EU $m_eu and the United States $m_us. The largest supplier was the United States for Japan ($m_jp_us), Algeria for the EU ($m_eu_dz) and Canada for the United States ($m_us_ca). The IEA, from other trade data for 2025, writes that “$q_iea_imports”. $s_baci $s_iea2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Rare-gas imports by market and share from Qatar">
+    <table>
+      <caption>Imports of HS 2804.29 (helium, neon, krypton, xenon) in $trade_year, US$$ million, the share bought from Qatar by value and by weight, and the largest supplier by value. CEPII BACI. No market is, or contains, Qatar.</caption>
+      <thead><tr><th scope="col">Market</th><th scope="col" class="n">Imports, US$$ million</th><th scope="col" class="n">From Qatar, value</th><th scope="col" class="n">From Qatar, weight</th><th scope="col" class="n">Largest supplier, value</th></tr></thead>
+      <tbody>
+$market_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports of HS 2804.29, by value, bought from Qatar in $trade_year. The line also holds neon, krypton and xenon. CEPII BACI.</figcaption>
+  </figure>
+  <p>Russia's place changed. China bought $cn_ru21 tonnes of the basket from Russia in 2021 and $cn_ru24 tonnes in $trade_year, $cn_ru24_s of its imports by weight and $m_cn_ru by value ($m_cn_ru_base in $base_year). India bought $m_in_ru from Russia by value. Russia's recorded exports rose from $ru_x21 to $ru_x24 tonnes, $ru_to_cn of them to China. The yearbook writes that “$q_myb_amur_asia” and that “$q_myb_china”. $s_baci $s_myb2023</p>
+
+  <h2>The national lines: Canada supplies the United States, Algeria and Qatar the EU</h2>
+  <p>US Census records for helium alone give US imports of $us_im24 million cubic metres in 2024 and $us_im25 million in 2025. Canada supplied $us_ca24v of the 2024 volume ($us_ca24 of the value), Algeria $us_dz24v, China $us_cn24v and Qatar $us_qa24v; in 2025 Canada supplied $us_ca25v of the volume. USGS gives, for 2021 to 2024, Canada $is_ca, Qatar $is_qa, Algeria $is_dz and China $is_cn of US imports; for 2020 to 2023 it gave Qatar $is20_qa and Canada $is20_ca. The United States is a net exporter. Census records US helium exports of $us_ex24 million cubic metres in 2024 and $us_ex25 million in 2025. USGS prints $mcs_ex24 million for 2024 in its 2026 edition and $mcs25_ex24 million in its 2025 edition, which states: “$q_mcs25_exports” $s_census $s_mcs2026 $s_mcs2025</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="US helium imports by origin">
+    <table>
+      <caption>US imports of helium (HTS 2804.29.0010) by origin: share of volume, with share of value in brackets. US Census Bureau, general imports.</caption>
+      <thead><tr><th scope="col">Origin</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$us_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Eurostat records for helium alone give EU imports from outside the EU of €$eu_tot24 million in 2024: Algeria $eu_dz24, Qatar $eu_qa24, the United States $eu_us24, China $eu_cn24 and Russia $eu_ru24 by value. In 2025 Qatar supplied $eu_qa25, Algeria $eu_dz25, the United States $eu_us25 and China $eu_cn25. Imports from Russia were €$eu_ru24_eur million in 2024 and none were recorded in 2025. The 2025 summary writes: “$q_mcs25_eu_ban” The 2026 summary adds: “$q_mcs_sanctions_2025” By weight the EU line reads differently: China is recorded with $eu_cnw24 of the 2024 tonnage, at about €$eu_kg_cn a kilogram against €$eu_kg_qa for Qatar, about an eighth of the value per kilogram recorded for Qatar. The record does not show what was declared. $s_comext $s_mcs2025 $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU helium imports by origin">
+    <table>
+      <caption>EU27 imports of helium (CN 2804 29 10) from outside the EU, share of value by origin. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Origin</th><th scope="col" class="n">2019</th><th scope="col" class="n">2021</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$eu_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>2026: production at Ras Laffan halted, as reported by the IEA</h2>
+  <p>The IEA's outlook of July 2026 dates the conflict in the Middle East from 28 February 2026 and writes: “$q_iea_ras_laffan” and “$q_iea_price” It writes: “$q_iea_responses” These are the IEA's statements. The trade records used in this note end in 2024 (BACI) and 2025 (Census and Eurostat), so they do not show 2026, and the sources read do not say whether production at Ras Laffan has restarted. For comparison, USGS put the US base price of Grade-A helium at about US$$$price24 a cubic metre in 2024 and US$$$price25 in 2025. $s_iea2026 $s_mcs2025 $s_mcs2026</p>
+
+  <h2>Why it is used, and what can replace it</h2>
+  <p>Helium cannot be liquid above its critical temperature of $tc K (NIST). USGS writes: “$q_mcs_substitutes” Minus 429 degrees Fahrenheit is about $kelvin K. It adds: “$q_mcs_mri” On reuse: “$q_mcs_recycling” Helium is also a process gas in chipmaking and fibre-optic manufacture; the <a href="../semiconductor-inputs-chain/semiconductor-inputs-chain">semiconductor inputs</a> note covers that use. $s_nist $s_mcs2026</p>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS end-use shares describe the United States, not the world. In 2025, of US use, analytical, laboratory and specialty gases took $eu_lab; controlled atmospheres, fibre optics and semiconductors $eu_semi; lifting gas $eu_lift; magnetic resonance imaging $eu_mri (in the 2025 edition, $eu_mri24 of 2024 use); aerospace $eu_aero; and welding $eu_weld. US sales were an estimated $us_sold25 million cubic metres in 2025, worth about US$$$us_val25 million; apparent consumption was $us_cons25 million, imports $us_imp25 million and exports $us_exp25 million. USGS estimates recoverable helium in known US gas reservoirs at $res_us billion cubic metres and identified resources elsewhere at $res_row billion, of which Qatar $res_qa, Algeria $res_dz and Russia $res_ru. $s_mcs2026</p>
+
+  <h2>What the customs records cover</h2>
+  <p>The table below shows trade by value for the six-digit line, as extracted earlier. It is the basket, not helium.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Output by country is measured, but the US row is a sales figure, and the two latest USGS editions count the United States differently. World trade in helium alone is not measured: the six-digit line is a basket, and its weights carry entries that cannot be helium. Only two markets, the United States and the EU, were read on lines that isolate helium. Capacity is reported for one year, and how fast idle capacity could return is not reported. Stocks held by producers and distributors, including those the IEA places in Germany and the United States, are not published, so this note makes no estimate of how long an interruption could be absorbed. The effect of the halt at Ras Laffan in 2026 is reported only in the IEA's words.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “The gas that cools MRI scanners cannot be manufactured, only captured”. It held that supply is tied to a few gas fields in the United States, Qatar and Russia, that the sale of the US reserve removed a buffer and caused repeated shortages, that MRI is a top use, and that released helium escapes to space. This revision keeps the gas-field reading, with output, capacity and the US basis measured. It corrects the reserve: the field was sold with its helium to a private operator and continued to supply the market in 2024, and by 2023 net withdrawals were about a tenth of world output. MRI is the fourth US use, at 15% in 2025, and the end-use shares are US figures. The shortages of 2019 and 2022 and the escape of helium to space were not found in the sources read and are not carried. The page adds world output by country from 2019, capacity, the national lines that isolate helium for the United States and the EU, each market's suppliers, and the IEA's account of 2026. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/helium_chain.json">evidence and calculations</a>, the <a href="out/helium_exposure.json">basket trade by market</a> and the <a href="out/helium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../neon-chain/neon-chain">Neon chain</a><br><a href="../semiconductor-inputs-chain/semiconductor-inputs-chain">Semiconductor inputs</a><br><a href="../aluminium-chain/aluminium-chain">Aluminium chain</a></div><div><h4>Evidence</h4><a href="out/helium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/helium_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact. Helium volumes are million cubic metres (USGS: measured at 101.325 kilopascals and 15 degrees Celsius) unless a block says otherwise. Where a share is this note's own division of two published numbers it is computed by the builder, not typed here.",
+  "sources": {
+    "mcs2026": {"title": "USGS Mineral Commodity Summaries 2026, Helium and rare gases", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf", "vintage": "February 2026"},
+    "mcs2025": {"title": "USGS Mineral Commodity Summaries 2025, Helium", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-helium.pdf", "vintage": "January 2025"},
+    "mcs2024": {"title": "USGS Mineral Commodity Summaries 2024, Helium", "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-helium.pdf", "vintage": "January 2024"},
+    "mcs2023": {"title": "USGS Mineral Commodity Summaries 2023, Helium", "url": "https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-helium.pdf", "vintage": "January 2023"},
+    "myb2023": {"title": "USGS Minerals Yearbook 2023, Helium (advance release), text and tables 1 to 8", "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-helium.xlsx", "vintage": "first posted 14 January 2026"},
+    "sir2021": {"title": "USGS Scientific Investigations Report 2021-5085, National assessment of helium resources within known natural gas reservoirs", "url": "https://doi.org/10.3133/sir20215085", "vintage": "2021"},
+    "blm_bids": {"title": "Bureau of Land Management, BLM accepts bids for the sale of Federal Helium System", "url": "https://www.blm.gov/announcement/blm-accepts-bids-sale-federal-helium-system", "vintage": "7 March 2024"},
+    "blm_sale": {"title": "Bureau of Land Management, BLM completes sale of Federal Helium System", "url": "https://www.blm.gov/press-release/blm-completes-sale-federal-helium-system", "vintage": "27 June 2024"},
+    "iea2026": {"title": "IEA, Global Critical Minerals Outlook 2026, pages 8, 49 and 56 to 57", "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026", "vintage": "16 July 2026"},
+    "census": {"title": "US Census Bureau, international trade API, HTS 2804.29.0010 (helium) and HS 2804.29, annual, by country", "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs", "vintage": "retrieved 29 November 2026"},
+    "comext": {"title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409), CN 2804 29 10 (helium), extra-EU imports of the EU27", "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table", "vintage": "dataset updated 13 November 2026, retrieved 29 November 2026"},
+    "nist": {"title": "NIST Chemistry WebBook, SRD 69, Helium, phase change data", "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440597&Mask=4", "vintage": "retrieved 29 November 2026"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026 release, data to 2024"}
+  },
+  "world_production": {
+    "source": "mcs2026",
+    "rows_2024": {"United States": 80, "Qatar": 64, "Russia": 17, "Algeria": 11, "Canada": 6, "China": 3, "Poland": 3, "South Africa": 0},
+    "rows_2025": {"United States": 81, "Qatar": 63, "Russia": 18, "Algeria": 11, "Canada": 6, "China": 3, "Poland": 3, "South Africa": 0},
+    "world_2024": 183, "world_2025": 190,
+    "estimated_2024": ["Algeria", "Qatar", "Russia", "World"],
+    "south_africa_2025_note": "printed as less than one-half unit; held as 0",
+    "us_footnote": "Includes helium extracted from Canada and purified to Grade-A helium in the United States.",
+    "reserves": {"United States": 8500, "Algeria": 1800, "Russia": 1700, "South Africa": 400, "Poland": 24, "Qatar": "Large"},
+    "resources_bcm": {"Qatar": 10.1, "Algeria": 8.2, "Russia": 6.8, "Canada": 2.0, "China": 1.1, "world_outside_us": 31.3, "united_states": 8.49}
+  },
+  "mcs2025_tables": {
+    "source": "mcs2025",
+    "us_extracted_2024": 68, "us_cliffside_2024": 13, "us_extracted_2023": 64, "us_cliffside_2023": 18,
+    "rows_2024": {"Qatar": 64, "Russia": 17, "Algeria": 11, "Canada": 6, "China": 3, "Poland": 3},
+    "world_2024": 180,
+    "us_sales_2024": 81, "us_imports_2024": 12, "us_exports_2024": 42, "us_consumption_2024": 56,
+    "base_price_2024_usd_m3": 14
+  },
+  "yearbook": {
+    "source": "myb2023",
+    "years": [2019, 2020, 2021, 2022, 2023],
+    "production": {"United States": [86, 82, 76, 78, 81], "Qatar": [45, 51, 61, 59, 66], "Algeria": [14, 14, 10, 8, 9], "Russia": [5, 5, 5, 5, 8],
+                   "Canada": [0, 1, 1, 3, 5], "Poland": [3, 3, 3, 3, 3], "Australia": [4, 4, 4, 3, 1]},
+    "world": [157, 159, 161, 159, 173],
+    "canada_2019_note": "printed as less than one-half unit",
+    "capacity_2023": {"United States": 194, "Qatar": 72, "Algeria": 50, "Russia": 31, "Canada": 9, "Poland": 3, "South Africa": 1, "Total": 360},
+    "capacity_note": "Includes capacity at operating plants and at plants on standby basis.",
+    "us_recovered_from_gas": [64.4, 71.9, 68.9, 65.3, 63.6],
+    "us_sales": [86.2, 81.5, 75.9, 77.5, 81.2],
+    "us_withdrawn_from_storage": [25.0, 14.7, 14.2, 21.3, 22.2],
+    "us_accepted_into_storage": [3.2, 5.1, 7.1, 9.1, 4.6],
+    "blm_conservation_helium_dec31": [77.5, 68.9, 60.7, 52.9, 51.8],
+    "storage_system_total_dec31": [142.7, 130.6, 121.7, 108.6, 90.0],
+    "us_imports_2023": {"total": 8.0, "Canada": 5, "Qatar": 2, "Algeria": 1, "value_kusd": 91800},
+    "us_exports_2023": {"total": 33.2, "value_kusd": 453000},
+    "amur_design_capacity": 60, "amur_train": 20, "qatar4_capacity": 38, "us_plants_2023": 22, "us_end_use_mri_2023": 0.17
+  },
+  "salient_us": {
+    "source": "mcs2026",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "sold_or_used": [76, 77, 81, 80, 81],
+    "imports": [8, 6, 8, 12, 8],
+    "exports": [33, 34, 34, 41, 38],
+    "apparent_consumption": [51, 50, 56, 51, 51],
+    "net_import_reliance": "net exporter in every year",
+    "import_sources_2021_24": {"Canada": 0.47, "Qatar": 0.28, "Algeria": 0.10, "China": 0.05, "other": 0.10},
+    "end_use_2025": {"analytical, engineering, lab, science and specialty gases": 0.22, "controlled atmospheres, fibre optics and semiconductors": 0.17,
+                     "lifting gas": 0.17, "magnetic resonance imaging": 0.15, "aerospace": 0.09, "welding": 0.08, "diving": 0.05, "leak detection": 0.05, "other": 0.02},
+    "end_use_2024": {"magnetic resonance imaging": 0.17, "lifting gas": 0.18, "controlled atmospheres, fibre optics and semiconductors": 0.15, "analytical, engineering, lab, science and specialty gases": 0.22},
+    "sales_value_2025_usd_m": 970, "base_price_2025_usd_m3": 12, "new_us_operations_2025": 6,
+    "import_sources_2020_23": {"Qatar": 0.40, "Canada": 0.36, "Algeria": 0.10, "Russia": 0.04}
+  },
+  "federal_reserve": {
+    "lot1_m3_million": 28, "lot2_m3_million": 22, "bid_usd": 423350000, "bid_opening": "25 January 2024", "accepted": "7 March 2024", "closed": "27 June 2024",
+    "transfer_to_gsa": "December 2022", "buyer": "Messer LLC"
+  },
+  "iea": {
+    "source": "iea2026",
+    "qatar_share_of_production": 0.35,
+    "price_feb_2026_usd_m3": 15, "price_apr_2026_usd_m3": 70,
+    "conflict_start": "28 February 2026"
+  },
+  "census": {
+    "source": "census",
+    "unit": "thousand cubic metres (KM3) for HTS 2804.29.0010; US dollars, general imports (customs value) and total exports (free alongside ship)",
+    "imports_helium": {
+      "2022": {"total_km3": 6375, "total_usd": 59976197, "Canada": [3010, 37214932], "Qatar": [2820, 20254870], "Algeria": [107, 714621], "Russia": [126, 636018]},
+      "2023": {"total_km3": 8033, "total_usd": 91006332},
+      "2024": {"total_km3": 11546, "total_usd": 145393610, "Canada": [6341, 100086966], "Algeria": [1779, 21594574], "Qatar": [1146, 13928941], "China": [1626, 6785207], "Germany": [252, 1453619]},
+      "2025": {"total_km3": 7267, "total_usd": 101084509, "Canada": [5634, 77062425], "Qatar": [836, 14163578], "China": [328, 3426181], "Algeria": [208, 2883456], "Germany": [121, 1847055]}
+    },
+    "imports_hs6_usd": {"2022": 138142611, "2024": 165392414, "2025": 112673033},
+    "exports_helium": {
+      "2024": {"total_km3": 47024, "total_usd": 485815245, "Belgium": [7231, 88854001], "Japan": [9270, 85759123], "South Korea": [6540, 79232126]},
+      "2025": {"total_km3": 36649, "total_usd": 427053096, "Japan": [5875, 88595643], "Belgium": [6827, 67872513], "South Korea": [3953, 55717965]}
+    },
+    "exports_hs6_usd": {"2022": 474015013, "2024": 547278432, "2025": 453476259},
+    "exports_helium_usd_2022": 358762859
+  },
+  "comext": {
+    "source": "comext",
+    "unit": "euros; customs net weight in 100 kg",
+    "extra_eu_helium": {
+      "2019": {"total_eur": 215140677, "total_100kg": 55969.44, "Algeria": 75109023, "Qatar": 83147040, "United States": 43029595, "China": 1339877, "Russia": 4428744},
+      "2021": {"total_eur": 189277502, "total_100kg": 41150.21, "Algeria": 79263511, "Qatar": 46479172, "United States": 54507193, "China": 583133, "Russia": 1902706},
+      "2022": {"total_eur": 269799563, "total_100kg": 42512.71, "Algeria": 108566627, "Qatar": 66331043, "United States": 85934532, "China": 523428, "Russia": 1914154},
+      "2023": {"total_eur": 420593891, "total_100kg": 60600.0, "Algeria": 195620310, "Qatar": 91496129, "United States": 97367347, "China": 16644362, "Russia": 10072693},
+      "2024": {"total_eur": 483370543, "total_100kg": 77450.93, "Algeria": 180789809, "Qatar": 148416137, "United States": 102996411, "China": 21082570, "Russia": 20889791},
+      "2025": {"total_eur": 472128469, "total_100kg": 138347.32, "Algeria": 138969453, "Qatar": 171623251, "United States": 109547505, "China": 35594048, "Russia": 0}
+    },
+    "weight_100kg_2024": {"Qatar": 21031.06, "Algeria": 16838.6, "United States": 9029.42, "China": 24619.13, "Russia": 2255.27},
+    "extra_eu_rare_gases_eur": {"2022": 296724554, "2024": 498389713, "2025": 481779990},
+    "extra_eu_neon_krypton_xenon_eur": {"2022": 26924809, "2024": 15019170, "2025": 9651503}
+  },
+  "physics": {"source": "nist", "critical_temperature_k": 5.2, "usgs_substitute_limit_f": -429},
+  "conversion": {"source": "mcs2026", "m3_per_1000_ft3": 27.737, "tonnes_per_1000_ft3": 0.0047},
+  "history_headings": {"mcs2023": "World Mine Production and Reserves", "mcs2024": "World Production and Reserves"},
+  "quotes": {
+    "mcs_substitutes": {"source": "mcs2026", "text": "Nothing substitutes for helium in cryogenic applications if temperatures below −429 degrees Fahrenheit are required."},
+    "mcs_mri": {"source": "mcs2026", "text": "Superconductors, including those in magnetic resonance imaging, are being developed to operate at higher temperatures using nitrogen instead of helium as a coolant."},
+    "mcs_recycling": {"source": "mcs2026", "text": "In the United States, helium and rare gases used in large-volume applications were seldom recycled. Some low-volume or liquid boil-off recovery systems were used. Closed-loop recycling systems were becoming more common."},
+    "mcs_nonhydrocarbon": {"source": "mcs2026", "text": "Some of these helium deposits are nonhydrocarbon sourced."},
+    "mcs_sanctions_2025": {"source": "mcs2026", "text": "The European Union and the United States sanctions that imposed an import ban on helium from Russia continued into 2025."},
+    "mcs_new_ops": {"source": "mcs2026", "text": "In 2025, six new helium operations (three in New Mexico and one each in Colorado, Kansas, and Montana) began producing helium in the United States."},
+    "mcs_us_footnote": {"source": "mcs2026", "text": "Includes helium extracted from Canada and purified to Grade-A helium in the United States."},
+    "mcs25_sale": {"source": "mcs2025", "text": "On January 25, 2024, the Federal Helium System assets were sold in two lots."},
+    "mcs25_transfer": {"source": "mcs2025", "text": "Both lots were sold to one company and were transferred on June 27, 2024."},
+    "mcs25_cheu": {"source": "mcs2025", "text": "The District Court of Amarillo, TX, allowed the new owner of the Cliffside Field to operate the equipment and keep the domestic supply available while negotiations continued."},
+    "mcs25_eu_ban": {"source": "mcs2025", "text": "On June 25, 2024, the European Union adopted a sanctions package, effective September 26, 2024, that imposed an import ban on helium from Russia."},
+    "mcs25_exports": {"source": "mcs2025", "text": "Consumption was estimated by the U.S. Geological Survey for 2024 because the export data reported by the U.S. Census Bureau were unusually high and may have contained misclassified items."},
+    "blm_bids": {"source": "blm_bids", "text": "Following a sealed bid opening conducted by the General Services Administration on January 25, the BLM has accepted two bids totaling $423,350,000 from Messer LLC."},
+    "blm_sale": {"source": "blm_sale", "text": "The Bureau of Land Management closed on the sale of the Federal Helium System"},
+    "sir_nonrenewable": {"source": "sir2021", "text": "Helium is a nonrenewable resource that is produced from the subsurface, typically in conjunction with other gases."},
+    "sir_cutoff": {"source": "sir2021", "text": "The commonly accepted cutoff for commercial viability of helium recovery and processing is a gas containing 0.3 mole percent helium (National Research Council, 2010)."},
+    "myb_cryogenic": {"source": "myb2023", "text": "All crude helium plants and Grade-A helium facilities used cryogenic extraction processes."},
+    "myb_algeria": {"source": "myb2023", "text": "Algeria continued to have less feedgas for helium production than in the past because it sent more natural gas to Europe via undersea pipelines."},
+    "myb_amur_fire": {"source": "myb2023", "text": "A fire and explosion at this first facility took place in January 2022, which stopped production of helium for the entirety of 2022."},
+    "myb_amur_restart": {"source": "myb2023", "text": "In September 2023, Gazprom restarted production of the first train."},
+    "myb_amur_asia": {"source": "myb2023", "text": "The majority of helium produced at Gazprom was sent to Asian countries such as China and India"},
+    "myb_qatar4": {"source": "myb2023", "text": "Qatargas Operating Co. Ltd. planned to start a fourth helium plant (Qatar 4) by 2027."},
+    "myb_darwin": {"source": "myb2023", "text": "The BOC Darwin Helium Plant in Australia stopped producing helium in late 2023 owing to the gas supply being exhausted"},
+    "myb_china": {"source": "myb2023", "text": "In late 2023, China began importing greater volumes of helium from Russia, with imports from Russia expected to continue to increase"},
+    "iea_qatar": {"source": "iea2026", "page": 56, "text": "Qatar is the world’s largest helium exporter, accounting for roughly 35% of global production."},
+    "iea_ras_laffan": {"source": "iea2026", "page": 56, "text": "Helium production at Ras Laffan, currently halted, accounts for most of Qatar’s helium supply."},
+    "iea_price": {"source": "iea2026", "page": 56, "text": "Helium prices spiked from around USD 15 per cubic metre in late February to almost USD 70 per cubic metre in April."},
+    "iea_imports": {"source": "iea2026", "page": 56, "text": "Qatar accounts for more than half of helium imports in China, India, Korea and Chinese Taipei"},
+    "iea_responses": {"source": "iea2026", "page": 57, "text": "Alternative sources have responded differently to the crisis, with the United States increasing its exports to some of the most exposed countries, while Russia introduced export controls in April 2026."},
+    "iea_buffers": {"source": "iea2026", "page": 57, "text": "Major helium producers hold strategic inventories in Germany and the United States, with refining capacity available globally to process them, and both China and Russia are expected to add new production in 2026."}
+  },
+  "trade_boundaries": {
+    "280429": "Rare gases other than argon (HS 2804.29): helium, neon, krypton and xenon in one six-digit line, so the figure is not a helium series. By value the EU's and the United States' own helium lines made up {eu} and {us} of this line's imports in 2024."
+  }
+}

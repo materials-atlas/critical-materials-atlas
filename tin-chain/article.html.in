@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/tin-chain/tin-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Tin · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+</div></section>
+<article>
+  <p>Tin ore, chiefly cassiterite, a tin oxide, leaves the mine as concentrate (customs code 2609). A smelter turns the concentrate into tin metal, recorded in trade as unwrought tin (8001.10, not alloyed, and 8001.20, alloys). The metal is made into solder, tin chemicals, tinplate for cans, alloys and other products. This note keeps three measures apart: mine output in tonnes of tin content, trade in concentrate by the gross weight of the concentrate, and trade in refined tin by customs weight. Production figures are from USGS. Trade figures are from CEPII's BACI and, for China's imports of concentrate, from China's own report to UN Comtrade, because BACI leaves most of that flow out. $s_mcs2026 $s_myb2023 $s_baci $s_comtrade</p>
+  <p><strong>Finding.</strong> The stage with one large holder is smelting. China mined $cn of tin in 2024, by USGS figures, but made $sm_cn of smelter output in 2023, $cn_ratio times its own mine output; Indonesia smelted $sm_id. China's feed came mostly from Myanmar: by China's own customs report, Myanmar supplied $cr_sh18 of the concentrate China imported by gross weight in $base_year and $cr_sh24 in $trade_year. That flow is almost absent from BACI, which records $baci_mm_24 tonnes for $trade_year, the figure Myanmar reported for its own exports, against the $cr_24 tonnes China reported importing. USGS figures for Myanmar's output follow industry estimates of the tin in those shipments; the USGS estimate fell from $mm_18 t in 2018 to $mm_24 t in 2024 and an estimated $mm_25e t in 2025, the Wa State mining suspension having begun in August 2023. Refined tin leaves mainly from Indonesia ($u_id of exports by weight in $trade_year, $u_id_base in $base_year), Peru and Bolivia, and each importing market has its own main supplier. $s_mcs2026 $s_myb2023 $s_comtrade $s_baci $s_myb2017</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_stages</div>
+    <figcaption class="note">China (navy) and Indonesia (teal) at each stage. Mine and smelter output are tonnes of tin (USGS). Trade shares are shares of world exports and imports of unwrought tin, not alloyed, by customs weight (BACI). USGS does not publish smelter output by country after 2023 in the editions read.</figcaption>
+  </figure>
+
+  <h2>Mining: China 24% in 2024, Indonesia 19%, and the five largest producers 72%</h2>
+  <p>USGS puts 2024 world output at $world_24 tonnes of tin. China had $cn, Indonesia $id, Peru $pe, Brazil $br, the DR Congo $cd, Bolivia $bo and Myanmar $mm; together the five largest had $top5_24. For 2025 USGS estimates $world_25 tonnes, with China at $cn_25, Indonesia at $id_25, Bolivia at $bo_25 and Myanmar at $mm_25; the five largest producers had $top5_25. Several 2024 figures are estimates, marked e in the table. The United States mines no tin. $s_mcs2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Tin output by country, 2024 and 2025">
+    <table>
+      <caption>Output of tin by country, tonnes of tin content: 2024 and 2025 (estimate) from the 2026 edition of the USGS summary, each country's share of the 2024 world total, and the first estimate for 2024 from the 2025 edition. "e" marks a 2024 figure that USGS gives as an estimate. Myanmar is the USGS row "Burma". Rows may not add to the rounded world total.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025 (estimate)</th><th scope="col" class="n">Share, 2024</th><th scope="col" class="n">2024, first estimate</th></tr></thead>
+      <tbody>
+$mine_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The 2024 figures were revised between editions. The 2025 edition put Myanmar at $mm_first tonnes, $mm_first_share of its world total; the 2026 edition gives $mm_now tonnes. Nigeria went from $ng_first to $ng_now tonnes. The atlas's <a href="../revisions">revisions study</a> measures how far such first estimates move. $s_mcs2025 $s_mcs2026</p>
+
+  <h2>Since 2000, China's share of mining has fallen while its share of smelting has risen</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Shares of tin output, 2000 to 2024">
+    <table>
+      <caption>Shares of world mine output by tin content, world mine output in thousand tonnes, and China's share of world smelter output. Each year is taken from the latest USGS edition read that covers it, so later revisions are not carried back. Smelter output for 2024 is not in the editions read.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">China</th><th scope="col" class="n">Indonesia</th><th scope="col" class="n">Peru</th><th scope="col" class="n">Myanmar</th><th scope="col" class="n">World, kt</th><th scope="col" class="n">China, smelter output</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$history_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Of the tin mined in 2000, China produced $h00_cn and Peru $h00_pe; of that mined in 2010, China produced $h10_cn. Myanmar's output was $mm_00 tonnes in 2000 and $mm_10 in 2010 by USGS figures, and $mm_18 in 2018. China's share of smelter output went the other way: $s00_cn in 2000, $s10_cn in 2010, $s19_cn in 2019 and $s23_cn in 2023. The tables do not say why. $s_myb2003 $s_myb2012 $s_myb2022 $s_myb2023 $s_mcs2026</p>
+
+  <h2>Smelting: China made 49% of tin metal in 2023, from more ore than it mines</h2>
+  <p>USGS puts world smelter output in 2023 at $sm_world tonnes of tin, of which $sec_23 was secondary metal recovered from scrap. China made $sm_cn, Indonesia $sm_id, Peru $sm_pe, Malaysia $sm_my, Brazil $sm_br, Bolivia $sm_bo and Thailand $sm_th. China's primary smelter output, $sm_cn_t tonnes, was $cn_ratio times the $mine_cn_23 tonnes USGS estimates China mined; the difference came from imported concentrate or from stocks, which the tables do not separate. Malaysia smelted $my_sm_23 tonnes against $my_mine_23 tonnes of its own mine output, $my_ratio times as much, and Thailand also smelts imported concentrate. Indonesia smelted about as much as it mined ($id_sm_23 against $id_mine_23 tonnes). $s_myb2023</p>
+  <p>The International Tin Association, an industry association of producers and users, publishes its own count. It puts world refined tin output in 2024 at $ita_ref_24 tonnes and mainland China's at $ita_cn_24 tonnes, $ita_cn_sh on that count, with ten smelters making $ita_top10. Of China's rise in 2024 it writes: “$q_ita25_secondary” It puts the fall in Indonesia's refined output in 2024 at $ita_id_fall. These are an industry body's figures on a different base from the USGS table. $s_ita_prod_2025</p>
+
+  <h2>Myanmar's output is estimated from China's imports</h2>
+  <p>Myanmar's tin ore comes mostly from the Wa region of northern Shan State, which USGS calls self-administered, close to the border with China. USGS marks its figure for Myanmar as an estimate. The yearbook for 2017 gives the basis: “$q_myb17_industry” The industry estimate is the International Tin Association's, calculated from China's customs statistics; for the same year the Association wrote: “$q_ita18_basis” USGS has printed both numbers. Its tin yearbook gives $mm_17 tonnes for 2017, and its 2019 chapter on Myanmar gives $mm_17_cc. For 2022 the USGS table gives $mm_22 tonnes, revised from a first $mm_22_first; the Association put tin in Chinese imports from Myanmar at $ita_22_cn tonnes, of which $ita_22_mine tonnes from that year's output (about $ita_22_wa of it from Wa State) and $ita_22_stock tonnes from Wa government stocks. Its estimate for 2023 is $ita_23_cn tonnes of tin in concentrate shipped to China, against $mm_23 in the USGS table. The USGS chapter on Myanmar for 2020 to 2021 makes the same link: “$q_burma20_imports”. $s_myb2017 $s_ita_2018_02 $s_burma2019 $s_myb2023 $s_ita_2023_04 $s_ita_2024_02 $s_burma2020</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_myanmar</div>
+    <figcaption class="note">USGS figures for Myanmar's tin output, tonnes of tin, from the latest edition read that covers each year: the tin yearbooks of 2017, 2022 and 2023 and the 2026 summary. Amber marks 2024 and the 2025 estimate, the first years after the Wa State suspension began in August 2023. All are estimates.</figcaption>
+  </figure>
+  <p>China's own customs report gives the tonnage. By gross weight, China reported importing $cr_18 tonnes of tin ores and concentrates from Myanmar in 2018, $cr_22 in 2022, $cr_23 in 2023 and $cr_24 in 2024, a fall of $cr_fall in the last year. Myanmar's share of China's imports went from $cr_sh18 to $cr_sh23 and then $cr_sh24. The Association, counting tin content, writes that Myanmar's share of Chinese ore imports “also fell from $ita_sh_before to $ita_sh_after” and puts Myanmar's 2024 output at $ita_24_out tonnes. The table sets the USGS tonnage of tin beside China's gross tonnage. Their ratio is a division of two published numbers, not a measured grade: the concentrate is gross weight and some of it came from stocks. $s_comtrade $s_ita_2025_03</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="China's reported imports of tin concentrate from Myanmar">
+    <table>
+      <caption>China's reported imports of HS 2609 from Myanmar, tonnes of gross weight (UN Comtrade, China as reporter; 2016 is left out because China reported no net weight for it), Myanmar's share of China's reported imports, the tonnage BACI records for the same flow, USGS's estimate of Myanmar's output in tonnes of tin, and that estimate over China's gross tonnage.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">China's report, t</th><th scope="col" class="n">Share of China's imports</th><th scope="col" class="n">BACI, t</th><th scope="col" class="n">USGS output, t of tin</th><th scope="col" class="n">USGS over China's tonnage</th></tr></thead>
+      <tbody>
+$myanmar_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>A gap in the world trade data.</strong> BACI, the reconciled dataset the atlas uses for trade, records $baci_mm_18 tonnes of concentrate from Myanmar to China in 2018, $baci_mm_22 in 2022 and $baci_mm_24 in $trade_year. Those are the figures Myanmar reported for its own exports; China reported imports more than a thousand times larger. BACI's world total of concentrate trade for $trade_year, $baci_w24 tonnes, is smaller than the $cr_w24 tonnes China alone reported importing. The record does not show why BACI kept Myanmar's figure. This note therefore does not use BACI's world shares of concentrate trade to describe where China's ore came from. $s_baci $s_comtrade</p>
+  <p>Outside that flow, BACI records $c_world thousand tonnes of concentrate traded in $trade_year, by gross weight. The DR Congo shipped $c_cd of it, Australia $c_au and Nigeria $c_ng. China took $c_cn_m, Malaysia $c_my_m and Thailand $c_th_m; in $base_year Malaysia took $c_my_m_base and China $c_cn_m_base. The other five markets of this note import almost no concentrate. $s_baci</p>
+
+  <h2>The Wa State suspension and the restart, as reported by USGS and the industry association</h2>
+  <p>USGS, in its summary of January 2024, wrote: “$q_mcs24_wa” and “$q_mcs24_ceased” Its chapter on Myanmar for 2024 gives a different year: “$q_burma24_suspension” It adds of the Man Maw mine, which it says accounted for a majority of the country's tin production, that “$q_burma24_inactive”. The two USGS documents disagree on the year the suspension began; both are printed here. The notice issued by the Wa authorities was not found in any source that could be opened. $s_mcs2024 $s_burma2024</p>
+  <p>The International Tin Association reports the notice and what followed. It quotes the document of 15 April 2023 by the Wa State Central Economic Planning Commission: “$q_ita23_document”. In August 2023 it wrote: “$q_ita23_effective” At the time it estimated that Wa State represented about $ita_wa_world of the supply of tin concentrate. On 3 January 2024 it reported that mining could resume in Wa State “$q_ita24_partial”. In February 2025 it reported a new licensing process, in March 2025 a draft decision to lift the ban, and in July 2025 it wrote: “$q_ita25_permits” In March 2026 it reported that the authorities had set a cost-sharing scheme for pumping water out of the deep Man Maw workings, and that “$q_ita26_recover”, with exports averaging about $ita_late25 tonnes of contained tin a month in November and December 2025 against about $ita_mid25 a month from May to October. These are an industry association's reports; no official text of the restart was opened. USGS's estimate for 2025, $mm_25e tonnes, is below its figure for 2024. $s_ita_2023_04 $s_ita_2023_08 $s_ita_2024_01 $s_ita_2025_02 $s_ita_2025_03 $s_ita_2025_07 $s_ita_2026_03 $s_mcs2026</p>
+
+  <h2>Indonesia: ore is smelted at home, and refined tin leaves under licence</h2>
+  <p>USGS describes the rule on ore: “$q_id22_law” Indonesia's list of goods restricted for export, issued by the Ministry of Finance on 12 March 2025 under the trade ministry's export regulation, lists tin ores and concentrates (2609.00.00, “$q_kmk_ore”) only under an export approval for samples of mining products “$q_kmk_research” (for research) into processing or refining technology. It lists unwrought tin not alloyed (8001.10.00, “$q_kmk_ingot”, pure tin ingot) with three requirements: registration as an exporter (“$q_kmk_et”), an export approval (“$q_kmk_pe”) and a surveyor's report (“$q_kmk_ls”). The list also covers solder and other tin products. Of 2022, USGS wrote: “$q_id22_unwrought” The 2025 list sets conditions for exporting unwrought tin rather than a prohibition. In January 2024 USGS reported: “$q_mcs24_indonesia”. $s_indonesia2022 $s_kmk2025 $s_mcs2024</p>
+  <p>On the work plans (RKAB) approved by the energy ministry, the International Tin Association, an industry association, writes: “$q_ita22_rkab” and, of 2024: “$q_ita25_rkab” It adds: “$q_ita25_licences” It reports that Indonesia exported $id_h1_24 tonnes of refined tin in the first half of 2024, citing trade ministry data that were not opened for this note. USGS writes: “$q_id24_crackdown”. In BACI, Indonesia's share of world exports of unwrought tin, not alloyed, was $idx_15 in 2015, $u_id_base in $base_year, $idx_20 in 2020, $idx_22 in 2022, $u_id_23 in 2023 and $u_id in $trade_year. The fall in $trade_year came at the same time as the licensing delays the Association describes; the trade record does not show the cause. $s_ita_id_2022 $s_ita_id_2025 $s_ita_id_2024 $s_indonesia2024 $s_baci</p>
+
+  <h2>Refined tin: Indonesia led exports with 26% in 2024, and each market has its own main supplier</h2>
+  <p>In $trade_year, $u_world thousand tonnes of unwrought tin, not alloyed, were traded by weight. Indonesia shipped $u_id, Peru $u_pe, Bolivia $u_bo, Malaysia $u_my and China $u_cn_x. The United States took $u_us_m of imports, China $u_cn_m, Japan $u_jp_m and the Netherlands $u_nl_m. Of Indonesia's shipments $id_cn went to China, $id_in to India, $id_sg to Singapore and $id_kr to South Korea. Singapore is a trading centre, and world trade counts re-exported metal twice. $s_baci</p>
+  <p>India bought $in_id of its refined tin from Indonesia and China $cn_id; South Korea bought $kr_id, against $kr_id_base in $base_year, and $kr_cn from China. Japan's share from Indonesia went from $jp_id_base in $base_year to $jp_id in $trade_year, when Peru supplied $jp_pe. The EU bought $eu_bo from Bolivia and $eu_id from Indonesia ($eu_id_base in $base_year). The United States bought $us_pe from Peru, $us_bo from Bolivia and $us_id from Indonesia, against $us_id_base in $base_year. USGS gives, for 2021 to 2024, US import sources of “$q_mcs26_sources” The two sources cover different years and do not agree on Peru; both are printed. $s_baci $s_mcs2026</p>
+  <p>Unwrought tin alloys (8001.20) are a smaller trade, $a_world thousand tonnes in $trade_year. Spain shipped $a_es and the United States $a_us; Malaysia took $a_my_m and Belgium $a_be_m. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
+    <table>
+      <caption>World trade in $trade_year, thousand tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. Markets importing under 2,000 t are shown as such. The EU is one market, without trade between member states. BACI, customs weight. Concentrate is left out: five of the six markets import almost none, and China's imports are given above from its own report.</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
+      <tbody>
+$exposure_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Share of each market's imports of unwrought tin, not alloyed, by weight, that came from Indonesia, in $base_year (grey) and $trade_year (teal). CEPII BACI.</figcaption>
+  </figure>
+
+  <h2>Uses: about half of tin is solder</h2>
+  <p>The International Tin Association surveys users each year; USGS reports the results. For 2022, “$q_myb22_solder”. Tinplate had $u22_tinplate, batteries $u22_batt, tin-copper alloys $u22_cu and other metal products $u22_other, with chemicals the rest. USGS notes: “$q_myb22_circuit” For 2023 the Association writes: “$q_ita24_solder” Its survey of $u23_n companies puts refined tin use in 2023 at $u23_ref tonnes and total use, refined and unrefined, at $u23_total tonnes, with a recycling input rate of $u23_rir. It puts lead-free solder at $u23_pbfree of solder in electronics and adds: “$q_ita24_solar”. These are survey estimates by an industry body. $s_myb2022 $s_ita_use_2024</p>
+  <p>China uses about as much refined tin as it smelts. USGS, citing an industry consultancy, writes that China consumed $cn_use_t tonnes of refined tin in 2022, against $cn_sm_22 tonnes of primary smelter output in the USGS table, $cn_use_solder of it in solders, and that China was the leading consumer, “$q_myb22_china_use”. On substitution, USGS writes: “$q_mcs26_substitutes”. The use shares for the United States are different and are given below. $s_myb2022 $s_mcs2026</p>
+
+  <h2>Conflict-mineral rules cover tin</h2>
+  <p>US disclosure rules under section 1502 of the Dodd-Frank Act cover tin. USGS writes: “$q_myb22_conflict” USGS calls cassiterite one of two principal minerals mined for tin. The rule concerns the DR Congo and adjoining countries; USGS adds: “$q_myb22_covered”. Of the tin mined in 2024, by the USGS rows, the DR Congo and Rwanda together produced $drc_rw. The EU's conflict minerals regulation covers tin, tantalum, tungsten and gold. The European Commission writes: “$q_ec_requires” and “$q_ec_from” Myanmar is not a covered country under the US rule; the EU regulation is framed around conflict-affected and high-risk areas, and the Commission page read names no list of countries. The text of the regulation on EUR-Lex could not be opened for this note, so its annexes are not quoted. $s_myb2022 $s_ec_cmr $s_mcs2026</p>
+
+  <h2>Figures for the United States only</h2>
+  <p>USGS gives several figures for the United States alone, which mines and smelts no tin. Net import reliance for refined tin was $us_nir24 of apparent consumption in 2024 and an estimated $us_nir25 in 2025, when refined imports rose from $us_ri24 to $us_ri25 tonnes and apparent consumption was $us_ac25 tonnes. US use in 2025 was $us_chem chemicals, $us_tinplate tinplate, $us_alloys alloys, $us_solder solder and $us_other other uses. Solder's share of US use is far below its share of world use. Tin recovered from old scrap equalled $us_scrap of apparent consumption. These figures describe the United States and no other market. $s_mcs2026</p>
+
+  <h2>What the customs records cover</h2>
+  <p>Customs records the tin chain under three headings used here: ores and concentrates (2609.00), unwrought tin not alloyed (8001.10) and unwrought tin alloys (8001.20). Solder, tin chemicals and tinplate carry tin under other headings and are not counted, nor is the tin inside finished electronics. The table gives the tonnage of each heading in $base_year and $trade_year. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs codes used">
+    <table>
+      <caption>Customs codes used in this note, world trade in thousand tonnes by customs weight, and the leading exporter in $trade_year. BACI.</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col">Product</th><th scope="col" class="n">$base_year</th><th scope="col" class="n">$trade_year</th><th scope="col" class="n">Leading exporter</th><th scope="col">What it holds</th></tr></thead>
+      <tbody>
+$code_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The table below shows trade by value for two of these codes, as extracted earlier.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>What remains open</h2>
+  <p>Mine output, smelter output and trade by weight are measured, though Myanmar's output is itself an estimate built on trade. Several things are not measured. USGS smelter output by country stops at 2023 in the editions read. The official notices of the Wa authorities, the Indonesian energy ministry's work-plan rules and its trade ministry's export data were not opened; their content is reported here through USGS and the industry association. Why BACI keeps Myanmar's export figure rather than China's import figure is not known from the sources read. Concentrate is gross weight and is not converted to tin content. Stocks held by smelters, traders, exchanges and governments are not published in the sources read, so this note says nothing about how long an interruption could be absorbed and makes no estimate of the effect of one.</p>
+
+  <h2>Revision note · 29 November 2026</h2>
+  <p>The previous overview was headed “Nothing electronic works without the metal almost no one thinks about”. It held that about half of tin becomes solder, that China and Indonesia led both mining and refining, that Myanmar's Wa State was a large swing feed to China that suspended mining in 2023, and that tin is a conflict mineral tied to the DR Congo. This revision tests each claim. The solder share is supported by the industry association's survey, 50% in 2022 and 51% in 2023; the claims that no electronic product works without tin and that a shock propagates widely are not carried forward. China and Indonesia led mining in 2024 with $cn and $id, but in smelting China's share is twice its mining share, and Indonesia's refined tin leads exports. The Wa suspension is dated from USGS and the industry association, with a USGS disagreement on its year and the restart reported by the association alone. The page adds that Myanmar's output is estimated from China's imports, that the world trade dataset leaves most of that flow out, each market's own suppliers of refined tin, Indonesia's export rules from an official list, and figures for the United States only. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul>
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/tin_chain.json">evidence and calculations</a>, the <a href="out/tin_exposure.json">trade by weight and by market</a> and the <a href="out/tin_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../tantalum-chain/tantalum-chain">Tantalum chain</a><br><a href="../silicon-chip/silicon-chain">Silicon-chip chain</a><br><a href="../copper-chain/copper-chain">Copper chain</a></div><div><h4>Evidence</h4><a href="out/tin_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/tin_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

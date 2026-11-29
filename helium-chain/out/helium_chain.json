@@ -1,161 +1,1782 @@
 {
   "title": "Helium chain",
+  "h1": "The United States and Qatar produced 79% of helium in 2024; plants ran at under half their capacity in 2023",
+  "deck": "USGS puts 2024 output at 183 million cubic metres: 80 million in the United States, a sales figure that includes helium drawn from storage and helium extracted in Canada and purified there, and 64 million in Qatar. Helium is traded inside a customs basket of rare gases; the national lines that isolate it show the United States buying 55% of its helium imports from Canada by volume in 2024 and the EU 37% from Algeria by value.",
+  "published": true,
+  "version": "2026-11-29",
   "chokepoint": {
     "product": "Cryogenics / MRI",
-    "stage": "Separation",
-    "mechanism": "byproduct", "secondary": "geological", "research": true,
-    "physics": "By-product of helium-rich natural gas; coupled to a few fields, non-renewable",
-    "holder": "US · QA · RU",
-    "share": "—",
+    "stage": "Extraction from natural gas",
+    "mechanism": "byproduct",
+    "secondary": "geological",
+    "research": true,
+    "physics": "Helium is extracted from natural gas that holds it in unusual concentration (about 0.3 mole percent is the usual cut-off) and separated cryogenically; nothing replaces it below about 17 K. World output was 183 million cubic metres in 2024, from a few plants; in 2023 they ran at 48% of capacity",
+    "holder": "United States and Qatar (production) · Qatar (exports)",
+    "share": "United States 44% and Qatar 35% of world output, 2024 (USGS, million cubic metres; the US figure is sales, including helium from storage and helium extracted in Canada and purified in the US); Qatar 31% of world exports by value of HS 2804.29, a basket of helium, neon, krypton and xenon (2024, BACI)",
     "control": "—",
-    "conf": "measured"
+    "conf": "estimate"
   },
-  "published": true,
   "related": [
     {
       "href": "../neon-chain/neon-chain",
-      "label": "Neon / specialty-gas chain"
+      "label": "Neon chain"
     },
     {
-      "href": "../silicon-chip/silicon-chain",
-      "label": "Silicon-chip chain"
-    }
-  ],
-  "accent": "#4a7a9c",
-  "eyebrow": "Product-chain pilot · the gas you can't make",
-  "h1": "The gas that cools MRI scanners cannot be manufactured — only captured",
-  "deck": "Helium has no substitute for the coldest jobs — cooling the superconducting magnets in MRI scanners and NMR labs, carrying semiconductor and fibre-optic processes, testing for leaks, lifting instruments. It cannot be synthesised: it is a by-product of a few helium-rich natural-gas fields, and once released it escapes to space.",
-  "byline": "helium-rich gas field ≠ cryogenic separation ≠ liquid helium ≠ MRI / chips / rockets (and it's gone once used)",
-  "correction": "Helium breaks the usual supply frame twice. It cannot be made — only extracted from natural gas that happens to contain it, so its supply is coupled to a handful of gas fields in the United States, Qatar and Russia, not to demand. And it is genuinely non-renewable at human scale: vented or released helium drifts up and off the planet. A recurring cycle of shortages follows from that coupling, not from any mine running out.",
-  "stats": [
-    {
-      "v": "by-product",
-      "l": "helium is extracted from helium-rich natural gas — it can't be made",
-      "conf": "measured"
-    },
-    {
-      "v": "US · QA · RU",
-      "l": "the United States, Qatar and Russia dominate world supply",
-      "conf": "measured"
-    },
-    {
-      "v": "MRI",
-      "l": "cooling superconducting magnets is a top use — plus semiconductors and fibre",
-      "conf": "measured"
-    },
-    {
-      "v": "escapes to space",
-      "l": "released helium leaves the atmosphere — truly non-renewable",
-      "conf": "measured"
-    }
-  ],
-  "hops": [
-    {
-      "n": "1 · Gas field",
-      "t": "natural gas with enough helium (roughly >0.3%) to be worth extracting"
-    },
-    {
-      "n": "2 · Cryogenic separation",
-      "t": "helium separated and purified during gas processing / liquefaction"
-    },
-    {
-      "n": "3 · Liquid helium",
-      "t": "liquefied to 4 K and shipped in specialised cryogenic containers"
-    },
-    {
-      "n": "4 · End uses",
-      "t": "MRI/NMR cooling, semiconductor & fibre processing, leak detection, rockets"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · Supply is welded to gas fields, not to need",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "A coupled by-product",
-          "big": "by-product",
-          "conf": "measured",
-          "text": "Helium is only economic to recover from natural gas that already contains it in unusual concentration. That ties world supply to specific fields — the US (notably the Hugoton area and the LaBarge field in Wyoming), Qatar's North Field, Russia's new Amur plant, and Algeria — and means supply cannot simply ramp with demand. When one large plant trips, the whole market feels it.",
-          "note": "USGS MCS 2026."
-        },
-        {
-          "kind": "text",
-          "h3": "The US reserve exit added instability",
-          "text": "For decades the US Federal Helium Reserve buffered the market; its wind-down and 2024 sale removed that shock absorber just as demand grew. Combined with the concentration in Qatar and Russia, that is why helium has run through repeated shortages (2019, 2022) — a structural fragility, not a one-off.",
-          "note": "US BLM / GAO.",
-          "flag": "the buffer was removed"
-        }
-      ]
-    },
-    {
-      "h2": "2 · Why nothing else will do",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "The lowest boiling point there is",
-          "conf": "measured",
-          "text": "Helium boils at about 4 kelvin — closer to absolute zero than any other element — so it is the only practical coolant for the superconducting magnets in MRI and NMR machines and in research magnets. It is also inert and tiny, which makes it ideal for semiconductor and fibre-optic atmospheres and for leak detection. For these roles there is simply no substitute.",
-          "note": "USGS: cryogenics and controlled atmospheres are leading uses.",
-          "flag": "no substitute for 4 K"
-        }
-      ]
-    },
-    {
-      "h2": "3 · The one real mitigation: don't waste it",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "Recovery and conservation, because it's finite",
-          "text": "Since helium cannot be remade, the genuine responses are capturing it from more gas streams (new plants in Qatar, Russia, the US, Tanzania and elsewhere) and recovering and recycling it on-site — modern MRI suites increasingly reclaim boil-off. Conservation is not an efficiency footnote here; for a non-renewable gas that escapes the planet, it is the supply strategy.",
-          "flag": "conservation is the supply strategy"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries helium only inside the shared 'rare gases' line (280429), which also contains neon, krypton and xenon, so helium cannot be isolated in customs data — the same limit that hides neon in the specialty-gas chain. Read the shares below as the whole rare-gas basket, not a helium series.",
-  "method": [
-    {
-      "stage": "Source",
-      "lens": "USGS helium by gas field",
-      "why": "a by-product coupled to specific gas fields"
-    },
-    {
-      "stage": "Supply",
-      "lens": "US/Qatar/Russia capacity + reserve exit",
-      "why": "concentrated and structurally shortage-prone"
-    },
-    {
-      "stage": "Use",
-      "lens": "USGS end-use (cryogenics)",
-      "why": "4 K coolant with no substitute"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 280429 rare gases",
-      "why": "helium not separable from neon/krypton/xenon — flagged context"
+      "href": "../semiconductor-inputs-chain/semiconductor-inputs-chain",
+      "label": "Semiconductor inputs"
     }
   ],
   "sources": {
-    "usgs_helium": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Helium",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf"
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Helium and rare gases",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf",
+      "vintage": "February 2026"
     },
-    "usgs_helium25": {
-      "title": "USGS Mineral Commodity Summaries 2025 — Helium",
-      "year": 2025,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-helium.pdf"
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Helium",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-helium.pdf",
+      "vintage": "January 2025"
     },
-    "blm": {
-      "title": "GAO, Federal Helium Program — BLM storage and sale of helium reserves (GAO-15-394)",
-      "year": 2015,
-      "url": "https://www.gao.gov/products/gao-15-394"
+    "mcs2024": {
+      "title": "USGS Mineral Commodity Summaries 2024, Helium",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-helium.pdf",
+      "vintage": "January 2024"
+    },
+    "mcs2023": {
+      "title": "USGS Mineral Commodity Summaries 2023, Helium",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-helium.pdf",
+      "vintage": "January 2023"
+    },
+    "myb2023": {
+      "title": "USGS Minerals Yearbook 2023, Helium (advance release), text and tables 1 to 8",
+      "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-helium.xlsx",
+      "vintage": "first posted 14 January 2026"
+    },
+    "sir2021": {
+      "title": "USGS Scientific Investigations Report 2021-5085, National assessment of helium resources within known natural gas reservoirs",
+      "url": "https://doi.org/10.3133/sir20215085",
+      "vintage": "2021"
+    },
+    "blm_bids": {
+      "title": "Bureau of Land Management, BLM accepts bids for the sale of Federal Helium System",
+      "url": "https://www.blm.gov/announcement/blm-accepts-bids-sale-federal-helium-system",
+      "vintage": "7 March 2024"
+    },
+    "blm_sale": {
+      "title": "Bureau of Land Management, BLM completes sale of Federal Helium System",
+      "url": "https://www.blm.gov/press-release/blm-completes-sale-federal-helium-system",
+      "vintage": "27 June 2024"
+    },
+    "iea2026": {
+      "title": "IEA, Global Critical Minerals Outlook 2026, pages 8, 49 and 56 to 57",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026",
+      "vintage": "16 July 2026"
+    },
+    "census": {
+      "title": "US Census Bureau, international trade API, HTS 2804.29.0010 (helium) and HS 2804.29, annual, by country",
+      "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+      "vintage": "retrieved 29 November 2026"
+    },
+    "comext": {
+      "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409), CN 2804 29 10 (helium), extra-EU imports of the EU27",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+      "vintage": "dataset updated 13 November 2026, retrieved 29 November 2026"
+    },
+    "nist": {
+      "title": "NIST Chemistry WebBook, SRD 69, Helium, phase change data",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7440597&Mask=4",
+      "vintage": "retrieved 29 November 2026"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026 release, data to 2024"
+    }
+  },
+  "inputs": {
+    "world_production": {
+      "source": "mcs2026",
+      "rows_2024": {
+        "United States": 80,
+        "Qatar": 64,
+        "Russia": 17,
+        "Algeria": 11,
+        "Canada": 6,
+        "China": 3,
+        "Poland": 3,
+        "South Africa": 0
+      },
+      "rows_2025": {
+        "United States": 81,
+        "Qatar": 63,
+        "Russia": 18,
+        "Algeria": 11,
+        "Canada": 6,
+        "China": 3,
+        "Poland": 3,
+        "South Africa": 0
+      },
+      "world_2024": 183,
+      "world_2025": 190,
+      "estimated_2024": [
+        "Algeria",
+        "Qatar",
+        "Russia",
+        "World"
+      ],
+      "south_africa_2025_note": "printed as less than one-half unit; held as 0",
+      "us_footnote": "Includes helium extracted from Canada and purified to Grade-A helium in the United States.",
+      "reserves": {
+        "United States": 8500,
+        "Algeria": 1800,
+        "Russia": 1700,
+        "South Africa": 400,
+        "Poland": 24,
+        "Qatar": "Large"
+      },
+      "resources_bcm": {
+        "Qatar": 10.1,
+        "Algeria": 8.2,
+        "Russia": 6.8,
+        "Canada": 2.0,
+        "China": 1.1,
+        "world_outside_us": 31.3,
+        "united_states": 8.49
+      }
+    },
+    "mcs2025_tables": {
+      "source": "mcs2025",
+      "us_extracted_2024": 68,
+      "us_cliffside_2024": 13,
+      "us_extracted_2023": 64,
+      "us_cliffside_2023": 18,
+      "rows_2024": {
+        "Qatar": 64,
+        "Russia": 17,
+        "Algeria": 11,
+        "Canada": 6,
+        "China": 3,
+        "Poland": 3
+      },
+      "world_2024": 180,
+      "us_sales_2024": 81,
+      "us_imports_2024": 12,
+      "us_exports_2024": 42,
+      "us_consumption_2024": 56,
+      "base_price_2024_usd_m3": 14
+    },
+    "yearbook": {
+      "source": "myb2023",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "production": {
+        "United States": [
+          86,
+          82,
+          76,
+          78,
+          81
+        ],
+        "Qatar": [
+          45,
+          51,
+          61,
+          59,
+          66
+        ],
+        "Algeria": [
+          14,
+          14,
+          10,
+          8,
+          9
+        ],
+        "Russia": [
+          5,
+          5,
+          5,
+          5,
+          8
+        ],
+        "Canada": [
+          0,
+          1,
+          1,
+          3,
+          5
+        ],
+        "Poland": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "Australia": [
+          4,
+          4,
+          4,
+          3,
+          1
+        ]
+      },
+      "world": [
+        157,
+        159,
+        161,
+        159,
+        173
+      ],
+      "canada_2019_note": "printed as less than one-half unit",
+      "capacity_2023": {
+        "United States": 194,
+        "Qatar": 72,
+        "Algeria": 50,
+        "Russia": 31,
+        "Canada": 9,
+        "Poland": 3,
+        "South Africa": 1,
+        "Total": 360
+      },
+      "capacity_note": "Includes capacity at operating plants and at plants on standby basis.",
+      "us_recovered_from_gas": [
+        64.4,
+        71.9,
+        68.9,
+        65.3,
+        63.6
+      ],
+      "us_sales": [
+        86.2,
+        81.5,
+        75.9,
+        77.5,
+        81.2
+      ],
+      "us_withdrawn_from_storage": [
+        25.0,
+        14.7,
+        14.2,
+        21.3,
+        22.2
+      ],
+      "us_accepted_into_storage": [
+        3.2,
+        5.1,
+        7.1,
+        9.1,
+        4.6
+      ],
+      "blm_conservation_helium_dec31": [
+        77.5,
+        68.9,
+        60.7,
+        52.9,
+        51.8
+      ],
+      "storage_system_total_dec31": [
+        142.7,
+        130.6,
+        121.7,
+        108.6,
+        90.0
+      ],
+      "us_imports_2023": {
+        "total": 8.0,
+        "Canada": 5,
+        "Qatar": 2,
+        "Algeria": 1,
+        "value_kusd": 91800
+      },
+      "us_exports_2023": {
+        "total": 33.2,
+        "value_kusd": 453000
+      },
+      "amur_design_capacity": 60,
+      "amur_train": 20,
+      "qatar4_capacity": 38,
+      "us_plants_2023": 22,
+      "us_end_use_mri_2023": 0.17
+    },
+    "salient_us": {
+      "source": "mcs2026",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "sold_or_used": [
+        76,
+        77,
+        81,
+        80,
+        81
+      ],
+      "imports": [
+        8,
+        6,
+        8,
+        12,
+        8
+      ],
+      "exports": [
+        33,
+        34,
+        34,
+        41,
+        38
+      ],
+      "apparent_consumption": [
+        51,
+        50,
+        56,
+        51,
+        51
+      ],
+      "net_import_reliance": "net exporter in every year",
+      "import_sources_2021_24": {
+        "Canada": 0.47,
+        "Qatar": 0.28,
+        "Algeria": 0.1,
+        "China": 0.05,
+        "other": 0.1
+      },
+      "end_use_2025": {
+        "analytical, engineering, lab, science and specialty gases": 0.22,
+        "controlled atmospheres, fibre optics and semiconductors": 0.17,
+        "lifting gas": 0.17,
+        "magnetic resonance imaging": 0.15,
+        "aerospace": 0.09,
+        "welding": 0.08,
+        "diving": 0.05,
+        "leak detection": 0.05,
+        "other": 0.02
+      },
+      "end_use_2024": {
+        "magnetic resonance imaging": 0.17,
+        "lifting gas": 0.18,
+        "controlled atmospheres, fibre optics and semiconductors": 0.15,
+        "analytical, engineering, lab, science and specialty gases": 0.22
+      },
+      "sales_value_2025_usd_m": 970,
+      "base_price_2025_usd_m3": 12,
+      "new_us_operations_2025": 6,
+      "import_sources_2020_23": {
+        "Qatar": 0.4,
+        "Canada": 0.36,
+        "Algeria": 0.1,
+        "Russia": 0.04
+      }
+    },
+    "federal_reserve": {
+      "lot1_m3_million": 28,
+      "lot2_m3_million": 22,
+      "bid_usd": 423350000,
+      "bid_opening": "25 January 2024",
+      "accepted": "7 March 2024",
+      "closed": "27 June 2024",
+      "transfer_to_gsa": "December 2022",
+      "buyer": "Messer LLC"
+    },
+    "iea": {
+      "source": "iea2026",
+      "qatar_share_of_production": 0.35,
+      "price_feb_2026_usd_m3": 15,
+      "price_apr_2026_usd_m3": 70,
+      "conflict_start": "28 February 2026"
+    },
+    "census": {
+      "source": "census",
+      "unit": "thousand cubic metres (KM3) for HTS 2804.29.0010; US dollars, general imports (customs value) and total exports (free alongside ship)",
+      "imports_helium": {
+        "2022": {
+          "total_km3": 6375,
+          "total_usd": 59976197,
+          "Canada": [
+            3010,
+            37214932
+          ],
+          "Qatar": [
+            2820,
+            20254870
+          ],
+          "Algeria": [
+            107,
+            714621
+          ],
+          "Russia": [
+            126,
+            636018
+          ]
+        },
+        "2023": {
+          "total_km3": 8033,
+          "total_usd": 91006332
+        },
+        "2024": {
+          "total_km3": 11546,
+          "total_usd": 145393610,
+          "Canada": [
+            6341,
+            100086966
+          ],
+          "Algeria": [
+            1779,
+            21594574
+          ],
+          "Qatar": [
+            1146,
+            13928941
+          ],
+          "China": [
+            1626,
+            6785207
+          ],
+          "Germany": [
+            252,
+            1453619
+          ]
+        },
+        "2025": {
+          "total_km3": 7267,
+          "total_usd": 101084509,
+          "Canada": [
+            5634,
+            77062425
+          ],
+          "Qatar": [
+            836,
+            14163578
+          ],
+          "China": [
+            328,
+            3426181
+          ],
+          "Algeria": [
+            208,
+            2883456
+          ],
+          "Germany": [
+            121,
+            1847055
+          ]
+        }
+      },
+      "imports_hs6_usd": {
+        "2022": 138142611,
+        "2024": 165392414,
+        "2025": 112673033
+      },
+      "exports_helium": {
+        "2024": {
+          "total_km3": 47024,
+          "total_usd": 485815245,
+          "Belgium": [
+            7231,
+            88854001
+          ],
+          "Japan": [
+            9270,
+            85759123
+          ],
+          "South Korea": [
+            6540,
+            79232126
+          ]
+        },
+        "2025": {
+          "total_km3": 36649,
+          "total_usd": 427053096,
+          "Japan": [
+            5875,
+            88595643
+          ],
+          "Belgium": [
+            6827,
+            67872513
+          ],
+          "South Korea": [
+            3953,
+            55717965
+          ]
+        }
+      },
+      "exports_hs6_usd": {
+        "2022": 474015013,
+        "2024": 547278432,
+        "2025": 453476259
+      },
+      "exports_helium_usd_2022": 358762859
+    },
+    "comext": {
+      "source": "comext",
+      "unit": "euros; customs net weight in 100 kg",
+      "extra_eu_helium": {
+        "2019": {
+          "total_eur": 215140677,
+          "total_100kg": 55969.44,
+          "Algeria": 75109023,
+          "Qatar": 83147040,
+          "United States": 43029595,
+          "China": 1339877,
+          "Russia": 4428744
+        },
+        "2021": {
+          "total_eur": 189277502,
+          "total_100kg": 41150.21,
+          "Algeria": 79263511,
+          "Qatar": 46479172,
+          "United States": 54507193,
+          "China": 583133,
+          "Russia": 1902706
+        },
+        "2022": {
+          "total_eur": 269799563,
+          "total_100kg": 42512.71,
+          "Algeria": 108566627,
+          "Qatar": 66331043,
+          "United States": 85934532,
+          "China": 523428,
+          "Russia": 1914154
+        },
+        "2023": {
+          "total_eur": 420593891,
+          "total_100kg": 60600.0,
+          "Algeria": 195620310,
+          "Qatar": 91496129,
+          "United States": 97367347,
+          "China": 16644362,
+          "Russia": 10072693
+        },
+        "2024": {
+          "total_eur": 483370543,
+          "total_100kg": 77450.93,
+          "Algeria": 180789809,
+          "Qatar": 148416137,
+          "United States": 102996411,
+          "China": 21082570,
+          "Russia": 20889791
+        },
+        "2025": {
+          "total_eur": 472128469,
+          "total_100kg": 138347.32,
+          "Algeria": 138969453,
+          "Qatar": 171623251,
+          "United States": 109547505,
+          "China": 35594048,
+          "Russia": 0
+        }
+      },
+      "weight_100kg_2024": {
+        "Qatar": 21031.06,
+        "Algeria": 16838.6,
+        "United States": 9029.42,
+        "China": 24619.13,
+        "Russia": 2255.27
+      },
+      "extra_eu_rare_gases_eur": {
+        "2022": 296724554,
+        "2024": 498389713,
+        "2025": 481779990
+      },
+      "extra_eu_neon_krypton_xenon_eur": {
+        "2022": 26924809,
+        "2024": 15019170,
+        "2025": 9651503
+      }
+    },
+    "physics": {
+      "source": "nist",
+      "critical_temperature_k": 5.2,
+      "usgs_substitute_limit_f": -429
+    },
+    "conversion": {
+      "source": "mcs2026",
+      "m3_per_1000_ft3": 27.737,
+      "tonnes_per_1000_ft3": 0.0047
+    },
+    "history_headings": {
+      "mcs2023": "World Mine Production and Reserves",
+      "mcs2024": "World Production and Reserves"
+    },
+    "quotes": {
+      "mcs_substitutes": {
+        "source": "mcs2026",
+        "text": "Nothing substitutes for helium in cryogenic applications if temperatures below −429 degrees Fahrenheit are required."
+      },
+      "mcs_mri": {
+        "source": "mcs2026",
+        "text": "Superconductors, including those in magnetic resonance imaging, are being developed to operate at higher temperatures using nitrogen instead of helium as a coolant."
+      },
+      "mcs_recycling": {
+        "source": "mcs2026",
+        "text": "In the United States, helium and rare gases used in large-volume applications were seldom recycled. Some low-volume or liquid boil-off recovery systems were used. Closed-loop recycling systems were becoming more common."
+      },
+      "mcs_nonhydrocarbon": {
+        "source": "mcs2026",
+        "text": "Some of these helium deposits are nonhydrocarbon sourced."
+      },
+      "mcs_sanctions_2025": {
+        "source": "mcs2026",
+        "text": "The European Union and the United States sanctions that imposed an import ban on helium from Russia continued into 2025."
+      },
+      "mcs_new_ops": {
+        "source": "mcs2026",
+        "text": "In 2025, six new helium operations (three in New Mexico and one each in Colorado, Kansas, and Montana) began producing helium in the United States."
+      },
+      "mcs_us_footnote": {
+        "source": "mcs2026",
+        "text": "Includes helium extracted from Canada and purified to Grade-A helium in the United States."
+      },
+      "mcs25_sale": {
+        "source": "mcs2025",
+        "text": "On January 25, 2024, the Federal Helium System assets were sold in two lots."
+      },
+      "mcs25_transfer": {
+        "source": "mcs2025",
+        "text": "Both lots were sold to one company and were transferred on June 27, 2024."
+      },
+      "mcs25_cheu": {
+        "source": "mcs2025",
+        "text": "The District Court of Amarillo, TX, allowed the new owner of the Cliffside Field to operate the equipment and keep the domestic supply available while negotiations continued."
+      },
+      "mcs25_eu_ban": {
+        "source": "mcs2025",
+        "text": "On June 25, 2024, the European Union adopted a sanctions package, effective September 26, 2024, that imposed an import ban on helium from Russia."
+      },
+      "mcs25_exports": {
+        "source": "mcs2025",
+        "text": "Consumption was estimated by the U.S. Geological Survey for 2024 because the export data reported by the U.S. Census Bureau were unusually high and may have contained misclassified items."
+      },
+      "blm_bids": {
+        "source": "blm_bids",
+        "text": "Following a sealed bid opening conducted by the General Services Administration on January 25, the BLM has accepted two bids totaling $423,350,000 from Messer LLC."
+      },
+      "blm_sale": {
+        "source": "blm_sale",
+        "text": "The Bureau of Land Management closed on the sale of the Federal Helium System"
+      },
+      "sir_nonrenewable": {
+        "source": "sir2021",
+        "text": "Helium is a nonrenewable resource that is produced from the subsurface, typically in conjunction with other gases."
+      },
+      "sir_cutoff": {
+        "source": "sir2021",
+        "text": "The commonly accepted cutoff for commercial viability of helium recovery and processing is a gas containing 0.3 mole percent helium (National Research Council, 2010)."
+      },
+      "myb_cryogenic": {
+        "source": "myb2023",
+        "text": "All crude helium plants and Grade-A helium facilities used cryogenic extraction processes."
+      },
+      "myb_algeria": {
+        "source": "myb2023",
+        "text": "Algeria continued to have less feedgas for helium production than in the past because it sent more natural gas to Europe via undersea pipelines."
+      },
+      "myb_amur_fire": {
+        "source": "myb2023",
+        "text": "A fire and explosion at this first facility took place in January 2022, which stopped production of helium for the entirety of 2022."
+      },
+      "myb_amur_restart": {
+        "source": "myb2023",
+        "text": "In September 2023, Gazprom restarted production of the first train."
+      },
+      "myb_amur_asia": {
+        "source": "myb2023",
+        "text": "The majority of helium produced at Gazprom was sent to Asian countries such as China and India"
+      },
+      "myb_qatar4": {
+        "source": "myb2023",
+        "text": "Qatargas Operating Co. Ltd. planned to start a fourth helium plant (Qatar 4) by 2027."
+      },
+      "myb_darwin": {
+        "source": "myb2023",
+        "text": "The BOC Darwin Helium Plant in Australia stopped producing helium in late 2023 owing to the gas supply being exhausted"
+      },
+      "myb_china": {
+        "source": "myb2023",
+        "text": "In late 2023, China began importing greater volumes of helium from Russia, with imports from Russia expected to continue to increase"
+      },
+      "iea_qatar": {
+        "source": "iea2026",
+        "page": 56,
+        "text": "Qatar is the world’s largest helium exporter, accounting for roughly 35% of global production."
+      },
+      "iea_ras_laffan": {
+        "source": "iea2026",
+        "page": 56,
+        "text": "Helium production at Ras Laffan, currently halted, accounts for most of Qatar’s helium supply."
+      },
+      "iea_price": {
+        "source": "iea2026",
+        "page": 56,
+        "text": "Helium prices spiked from around USD 15 per cubic metre in late February to almost USD 70 per cubic metre in April."
+      },
+      "iea_imports": {
+        "source": "iea2026",
+        "page": 56,
+        "text": "Qatar accounts for more than half of helium imports in China, India, Korea and Chinese Taipei"
+      },
+      "iea_responses": {
+        "source": "iea2026",
+        "page": 57,
+        "text": "Alternative sources have responded differently to the crisis, with the United States increasing its exports to some of the most exposed countries, while Russia introduced export controls in April 2026."
+      },
+      "iea_buffers": {
+        "source": "iea2026",
+        "page": 57,
+        "text": "Major helium producers hold strategic inventories in Germany and the United States, with refining capacity available globally to process them, and both China and Russia are expected to add new production in 2026."
+      }
+    },
+    "trade_boundaries": {
+      "280429": "Rare gases other than argon (HS 2804.29): helium, neon, krypton and xenon in one six-digit line, so the figure is not a helium series. By value the EU's and the United States' own helium lines made up {eu} and {us} of this line's imports in 2024."
+    }
+  },
+  "results": {
+    "production": {
+      "2024": {
+        "world": 183,
+        "ranked": [
+          "United States",
+          "Qatar",
+          "Russia",
+          "Algeria",
+          "Canada",
+          "China",
+          "Poland",
+          "South Africa"
+        ],
+        "share": {
+          "United States": 0.4371584699453552,
+          "Qatar": 0.34972677595628415,
+          "Russia": 0.09289617486338798,
+          "Algeria": 0.060109289617486336,
+          "Canada": 0.03278688524590164,
+          "China": 0.01639344262295082,
+          "Poland": 0.01639344262295082,
+          "South Africa": 0.0
+        }
+      },
+      "2025e": {
+        "world": 190,
+        "ranked": [
+          "United States",
+          "Qatar",
+          "Russia",
+          "Algeria",
+          "Canada",
+          "China",
+          "Poland",
+          "South Africa"
+        ],
+        "share": {
+          "United States": 0.4263157894736842,
+          "Qatar": 0.33157894736842103,
+          "Russia": 0.09473684210526316,
+          "Algeria": 0.05789473684210526,
+          "Canada": 0.031578947368421054,
+          "China": 0.015789473684210527,
+          "Poland": 0.015789473684210527,
+          "South Africa": 0.0
+        }
+      },
+      "2024_in_2025_edition": {
+        "world": 180,
+        "ranked": [
+          "United States (extracted from natural gas)",
+          "Qatar",
+          "Russia",
+          "United States (from the Cliffside Field)",
+          "Algeria",
+          "Canada",
+          "China",
+          "Poland"
+        ],
+        "share": {
+          "Qatar": 0.35555555555555557,
+          "Russia": 0.09444444444444444,
+          "Algeria": 0.06111111111111111,
+          "Canada": 0.03333333333333333,
+          "China": 0.016666666666666666,
+          "Poland": 0.016666666666666666,
+          "United States (extracted from natural gas)": 0.37777777777777777,
+          "United States (from the Cliffside Field)": 0.07222222222222222
+        }
+      }
+    },
+    "history": {
+      "2019": {
+        "United States": 0.5477707006369427,
+        "Qatar": 0.28662420382165604,
+        "Algeria": 0.08917197452229299,
+        "Russia": 0.03184713375796178,
+        "Canada": 0.0,
+        "Poland": 0.01910828025477707,
+        "Australia": 0.025477707006369428
+      },
+      "2020": {
+        "United States": 0.5157232704402516,
+        "Qatar": 0.32075471698113206,
+        "Algeria": 0.0880503144654088,
+        "Russia": 0.031446540880503145,
+        "Canada": 0.006289308176100629,
+        "Poland": 0.018867924528301886,
+        "Australia": 0.025157232704402517
+      },
+      "2021": {
+        "United States": 0.4720496894409938,
+        "Qatar": 0.37888198757763975,
+        "Algeria": 0.062111801242236024,
+        "Russia": 0.031055900621118012,
+        "Canada": 0.006211180124223602,
+        "Poland": 0.018633540372670808,
+        "Australia": 0.024844720496894408
+      },
+      "2022": {
+        "United States": 0.49056603773584906,
+        "Qatar": 0.3710691823899371,
+        "Algeria": 0.050314465408805034,
+        "Russia": 0.031446540880503145,
+        "Canada": 0.018867924528301886,
+        "Poland": 0.018867924528301886,
+        "Australia": 0.018867924528301886
+      },
+      "2023": {
+        "United States": 0.4682080924855491,
+        "Qatar": 0.3815028901734104,
+        "Algeria": 0.05202312138728324,
+        "Russia": 0.046242774566473986,
+        "Canada": 0.028901734104046242,
+        "Poland": 0.017341040462427744,
+        "Australia": 0.005780346820809248
+      },
+      "2024": {
+        "United States": 0.4371584699453552,
+        "Qatar": 0.34972677595628415,
+        "Russia": 0.09289617486338798,
+        "Algeria": 0.060109289617486336,
+        "Canada": 0.03278688524590164,
+        "China": 0.01639344262295082,
+        "Poland": 0.01639344262295082,
+        "South Africa": 0.0
+      },
+      "2025e": {
+        "United States": 0.4263157894736842,
+        "Qatar": 0.33157894736842103,
+        "Russia": 0.09473684210526316,
+        "Algeria": 0.05789473684210526,
+        "Canada": 0.031578947368421054,
+        "China": 0.015789473684210527,
+        "Poland": 0.015789473684210527,
+        "South Africa": 0.0
+      }
+    },
+    "history_world": {
+      "2019": 157,
+      "2020": 159,
+      "2021": 161,
+      "2022": 159,
+      "2023": 173,
+      "2024": 183,
+      "2025e": 190
+    },
+    "capacity_use_2023": {
+      "United States": 0.4175257731958763,
+      "Qatar": 0.9166666666666666,
+      "Algeria": 0.18,
+      "Russia": 0.25806451612903225,
+      "Canada": 0.5555555555555556,
+      "world": 0.48055555555555557
+    },
+    "storage": {
+      "conservation_end_2023": 51.8,
+      "conservation_over_world_2023": 0.29942196531791904,
+      "net_withdrawal_2023": 17.6,
+      "lots_total": 50,
+      "cliffside_over_world_2024": 0.07222222222222222,
+      "recovered_over_sales_2023": 0.7832512315270936,
+      "net_withdrawal_over_world_2023": 0.10173410404624278
+    },
+    "tonnes_per_million_m3": 169.4487507661247,
+    "usgs_substitute_limit_kelvin": 17.0388888888889,
+    "us_helium_line": {
+      "2024": {
+        "Canada": {
+          "volume": 0.5491945262428547,
+          "value": 0.6883862777738307
+        },
+        "Algeria": {
+          "volume": 0.15407933483457475,
+          "value": 0.1485249179795453
+        },
+        "Qatar": {
+          "volume": 0.0992551532998441,
+          "value": 0.09580160366057353
+        },
+        "China": {
+          "volume": 0.14082799237831284,
+          "value": 0.04666784874520964
+        },
+        "Germany": {
+          "volume": 0.021825740516196086,
+          "value": 0.009997819023820922
+        }
+      },
+      "2025": {
+        "Canada": {
+          "volume": 0.7752855373606715,
+          "value": 0.76235642594851
+        },
+        "Qatar": {
+          "volume": 0.11504059446814366,
+          "value": 0.1401162071232893
+        },
+        "China": {
+          "volume": 0.045135544241089856,
+          "value": 0.03389422408927168
+        },
+        "Algeria": {
+          "volume": 0.028622540250447227,
+          "value": 0.02852520162115048
+        },
+        "Germany": {
+          "volume": 0.01665061235723132,
+          "value": 0.018272384347239594
+        }
+      }
+    },
+    "us_helium_share_of_basket_imports": {
+      "2022": 0.43416145507775294,
+      "2024": 0.8790827008547079,
+      "2025": 0.897149089791521
+    },
+    "us_helium_share_of_basket_exports": {
+      "2022": 0.7568596967623893,
+      "2024": 0.8876930216756651
+    },
+    "eu_helium_line": {
+      "2019": {
+        "Algeria": 0.34911586245496473,
+        "Qatar": 0.3864775418550905,
+        "United States": 0.20000678439809874,
+        "China": 0.006227911051892804,
+        "Russia": 0.020585340074950123
+      },
+      "2021": {
+        "Algeria": 0.4187687927115606,
+        "Qatar": 0.2455609964675041,
+        "United States": 0.2879750230431507,
+        "China": 0.0030808363056270683,
+        "Russia": 0.01005246783106848
+      },
+      "2022": {
+        "Algeria": 0.4023973419111876,
+        "Qatar": 0.24585304091096694,
+        "United States": 0.31851249514440466,
+        "China": 0.0019400624455422116,
+        "Russia": 0.007094726094867693
+      },
+      "2023": {
+        "Algeria": 0.46510497224506764,
+        "Qatar": 0.21754031848265717,
+        "United States": 0.23149967007010094,
+        "China": 0.0395734754026658,
+        "Russia": 0.023948738237855195
+      },
+      "2024": {
+        "Algeria": 0.37401908663681227,
+        "Qatar": 0.3070442316961793,
+        "United States": 0.2130796187139604,
+        "China": 0.04361575256355661,
+        "Russia": 0.043216930163657075
+      },
+      "2025": {
+        "Algeria": 0.294346691895845,
+        "Qatar": 0.36350964254180573,
+        "United States": 0.23202901793240518,
+        "China": 0.07539059882449071,
+        "Russia": 0.0
+      }
+    },
+    "eu_helium_share_of_basket": {
+      "2022": 0.9092593092245409,
+      "2024": 0.9698646067359741,
+      "2025": 0.9799669533805254
+    },
+    "eu_weight_shares_2024": {
+      "Qatar": 0.27154044502758073,
+      "Algeria": 0.21740991360594378,
+      "United States": 0.11658246066251239,
+      "China": 0.3178674549162935,
+      "Russia": 0.029118694894948328
+    },
+    "eu_eur_per_kg_2024": {
+      "Qatar": 70.56997459947335,
+      "Algeria": 107.36629470383525,
+      "United States": 114.06758241393135,
+      "China": 8.563491073811301,
+      "Russia": 92.6265635600172
+    },
+    "basket_trade": {
+      "year": 2024,
+      "base_year": 2019,
+      "leader_by_value": "Qatar",
+      "world_kusd": 3334235.9,
+      "world_tonnes": 47624.5,
+      "exporters_value": {
+        "Qatar": 0.3094,
+        "United States": 0.1557,
+        "Algeria": 0.1664,
+        "Russia": 0.0552,
+        "Canada": 0.0297,
+        "Poland": 0.019,
+        "China": 0.0304,
+        "Ukraine": 0.0006,
+        "Germany": 0.0464,
+        "France": 0.0683,
+        "Netherlands": 0.0082,
+        "Belgium": 0.0146,
+        "United Kingdom": 0.0039,
+        "Japan": 0.0004,
+        "South Korea": 0.0197,
+        "Taiwan": 0.0024,
+        "India": 0.0009,
+        "Singapore": 0.0149,
+        "Hong Kong": 0.0015,
+        "Australia": 0.0004,
+        "Italy": 0.0047,
+        "Spain": 0.0027,
+        "United Arab Emirates": 0.0045,
+        "Thailand": 0.0004,
+        "Malaysia": 0.0026,
+        "Brazil": 0.0004,
+        "Mexico": 0.0002,
+        "Turkey": 0.0026,
+        "Vietnam": 0.0016
+      },
+      "exporters_weight": {
+        "Qatar": 0.2055,
+        "United States": 0.1061,
+        "Algeria": 0.102,
+        "Russia": 0.0641,
+        "Canada": 0.0172,
+        "Poland": 0.0177,
+        "China": 0.1053,
+        "Ukraine": 0.0006,
+        "Germany": 0.0535,
+        "France": 0.0573,
+        "Netherlands": 0.0301,
+        "Belgium": 0.0152,
+        "United Kingdom": 0.0098,
+        "Japan": 0.0001,
+        "South Korea": 0.0033,
+        "Taiwan": 0.0013,
+        "India": 0.0018,
+        "Singapore": 0.0221,
+        "Hong Kong": 0.0005,
+        "Australia": 0.003,
+        "Italy": 0.0104,
+        "Spain": 0.0097,
+        "United Arab Emirates": 0.0064,
+        "Thailand": 0.0009,
+        "Malaysia": 0.0179,
+        "Brazil": 0.0003,
+        "Mexico": 0.0011,
+        "Turkey": 0.0013,
+        "Vietnam": 0.0011
+      },
+      "leader_by_weight": "Qatar",
+      "usd_per_kg": {
+        "Algeria": 113.74,
+        "Australia": 10.32,
+        "Belgium": 66.85,
+        "Brazil": 86.56,
+        "Canada": 120.78,
+        "China": 20.19,
+        "France": 83.49,
+        "Germany": 60.73,
+        "Hong Kong": 191.29,
+        "India": 35.48,
+        "Italy": 31.55,
+        "Japan": 220.1,
+        "Malaysia": 10.21,
+        "Mexico": 12.71,
+        "Netherlands": 18.96,
+        "Poland": 75.0,
+        "Qatar": 105.12,
+        "Russia": 60.26,
+        "Singapore": 47.16,
+        "South Korea": 412.99,
+        "Spain": 19.21,
+        "Taiwan": 129.47,
+        "Thailand": 32.2,
+        "Turkey": 145.45,
+        "Ukraine": 77.25,
+        "United Arab Emirates": 48.81,
+        "United Kingdom": 28.18,
+        "United States": 102.77,
+        "Vietnam": 100.15
+      },
+      "usd_per_kg_all": 69.9,
+      "markets": {
+        "United States": {
+          "value_kusd": 168384.2,
+          "tonnes": 1746.0,
+          "from_leader_value": 0.0848,
+          "from_leader_weight": 0.071,
+          "largest_value": "Canada",
+          "largest_value_share": 0.5824,
+          "largest_weight": "Canada",
+          "largest_weight_share": 0.4609,
+          "named_value": {
+            "Qatar": 0.0848,
+            "United States": 0.0,
+            "Algeria": 0.1291,
+            "Russia": 0.0015,
+            "Canada": 0.5824,
+            "Poland": 0.0023,
+            "China": 0.0568,
+            "Ukraine": 0.0041,
+            "Germany": 0.0408,
+            "France": 0.0141,
+            "Netherlands": 0.0018,
+            "Belgium": 0.0014,
+            "United Kingdom": 0.0011,
+            "Japan": 0.0009,
+            "South Korea": 0.039,
+            "Taiwan": 0.0035,
+            "India": 0.0003,
+            "Singapore": 0.0014,
+            "Hong Kong": 0.0001,
+            "Australia": 0.0,
+            "Italy": 0.0011,
+            "Spain": 0.0007,
+            "United Arab Emirates": 0.001,
+            "Thailand": 0.0,
+            "Malaysia": 0.0005,
+            "Brazil": 0.0042,
+            "Mexico": 0.0025,
+            "Turkey": 0.0,
+            "Vietnam": 0.0003
+          },
+          "named_weight": {
+            "Qatar": 0.071,
+            "United States": 0.0,
+            "Algeria": 0.108,
+            "Russia": 0.0013,
+            "Canada": 0.4609,
+            "Poland": 0.0019,
+            "China": 0.0497,
+            "Ukraine": 0.0003,
+            "Germany": 0.0238,
+            "France": 0.0079,
+            "Netherlands": 0.0015,
+            "Belgium": 0.0168,
+            "United Kingdom": 0.0402,
+            "Japan": 0.0006,
+            "South Korea": 0.0316,
+            "Taiwan": 0.0042,
+            "India": 0.003,
+            "Singapore": 0.0109,
+            "Hong Kong": 0.0001,
+            "Australia": 0.0,
+            "Italy": 0.0023,
+            "Spain": 0.0709,
+            "United Arab Emirates": 0.0008,
+            "Thailand": 0.0,
+            "Malaysia": 0.0004,
+            "Brazil": 0.003,
+            "Mexico": 0.0022,
+            "Turkey": 0.0,
+            "Vietnam": 0.0002
+          },
+          "base_named_value": {
+            "Qatar": 0.4281,
+            "United States": 0.0,
+            "Algeria": 0.1178,
+            "Russia": 0.045,
+            "Canada": 0.014,
+            "Poland": 0.0002,
+            "China": 0.006,
+            "Ukraine": 0.0738,
+            "Germany": 0.0843,
+            "France": 0.1108,
+            "Netherlands": 0.0171,
+            "Belgium": 0.0023,
+            "United Kingdom": 0.0109,
+            "Japan": 0.001,
+            "South Korea": 0.0273,
+            "Taiwan": 0.0001,
+            "India": 0.0004,
+            "Singapore": 0.028,
+            "Hong Kong": 0.0046,
+            "Australia": 0.0001,
+            "Italy": 0.0006,
+            "Spain": 0.0008,
+            "United Arab Emirates": 0.0144,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0068,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          }
+        },
+        "European Union": {
+          "value_kusd": 769767.2,
+          "tonnes": 10404.0,
+          "from_leader_value": 0.1945,
+          "from_leader_weight": 0.1635,
+          "largest_value": "Algeria",
+          "largest_value_share": 0.5942,
+          "largest_weight": "Algeria",
+          "largest_weight_share": 0.385,
+          "named_value": {
+            "Qatar": 0.1945,
+            "United States": 0.0856,
+            "Algeria": 0.5942,
+            "Russia": 0.0299,
+            "Canada": 0.0001,
+            "Poland": 0.0,
+            "China": 0.0373,
+            "Ukraine": 0.0008,
+            "Germany": 0.0,
+            "France": 0.0,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0116,
+            "Japan": 0.0,
+            "South Korea": 0.0005,
+            "Taiwan": 0.0,
+            "India": 0.0002,
+            "Singapore": 0.0001,
+            "Hong Kong": 0.0009,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0042,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0002,
+            "Mexico": 0.0,
+            "Turkey": 0.0033,
+            "Vietnam": 0.0015
+          },
+          "named_weight": {
+            "Qatar": 0.1635,
+            "United States": 0.0849,
+            "Algeria": 0.385,
+            "Russia": 0.0224,
+            "Canada": 0.0008,
+            "Poland": 0.0,
+            "China": 0.235,
+            "Ukraine": 0.0009,
+            "Germany": 0.0,
+            "France": 0.0,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0172,
+            "Japan": 0.0,
+            "South Korea": 0.0,
+            "Taiwan": 0.0,
+            "India": 0.0002,
+            "Singapore": 0.0001,
+            "Hong Kong": 0.0005,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0053,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0001,
+            "Mexico": 0.0,
+            "Turkey": 0.0015,
+            "Vietnam": 0.0003
+          },
+          "base_named_value": {
+            "Qatar": 0.2707,
+            "United States": 0.179,
+            "Algeria": 0.4185,
+            "Russia": 0.0405,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0161,
+            "Ukraine": 0.0142,
+            "Germany": 0.0,
+            "France": 0.0,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0266,
+            "Japan": 0.0001,
+            "South Korea": 0.0012,
+            "Taiwan": 0.0,
+            "India": 0.0,
+            "Singapore": 0.0003,
+            "Hong Kong": 0.0007,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0105,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0001,
+            "Vietnam": 0.0
+          }
+        },
+        "Japan": {
+          "value_kusd": 199942.1,
+          "tonnes": 1274.1,
+          "from_leader_value": 0.3042,
+          "from_leader_weight": 0.4467,
+          "largest_value": "United States",
+          "largest_value_share": 0.4529,
+          "largest_weight": "United States",
+          "largest_weight_share": 0.4666,
+          "named_value": {
+            "Qatar": 0.3042,
+            "United States": 0.4529,
+            "Algeria": 0.0,
+            "Russia": 0.0008,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.127,
+            "Ukraine": 0.0,
+            "Germany": 0.0006,
+            "France": 0.0602,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0001,
+            "Japan": 0.0,
+            "South Korea": 0.0427,
+            "Taiwan": 0.0078,
+            "India": 0.0,
+            "Singapore": 0.0019,
+            "Hong Kong": 0.0003,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "named_weight": {
+            "Qatar": 0.4467,
+            "United States": 0.4666,
+            "Algeria": 0.0,
+            "Russia": 0.0001,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0723,
+            "Ukraine": 0.0,
+            "Germany": 0.0006,
+            "France": 0.0072,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0001,
+            "Japan": 0.0,
+            "South Korea": 0.003,
+            "Taiwan": 0.0001,
+            "India": 0.0,
+            "Singapore": 0.0014,
+            "Hong Kong": 0.0004,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "base_named_value": {
+            "Qatar": 0.3285,
+            "United States": 0.5447,
+            "Algeria": 0.0,
+            "Russia": 0.0171,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.058,
+            "Ukraine": 0.0036,
+            "Germany": 0.0031,
+            "France": 0.0294,
+            "Netherlands": 0.0001,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0005,
+            "Japan": 0.0,
+            "South Korea": 0.0003,
+            "Taiwan": 0.002,
+            "India": 0.0,
+            "Singapore": 0.0056,
+            "Hong Kong": 0.0,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0033,
+            "Thailand": 0.0022,
+            "Malaysia": 0.0004,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0008
+          }
+        },
+        "South Korea": {
+          "value_kusd": 312775.1,
+          "tonnes": 2381.6,
+          "from_leader_value": 0.4873,
+          "from_leader_weight": 0.5768,
+          "largest_value": "Qatar",
+          "largest_value_share": 0.4873,
+          "largest_weight": "Qatar",
+          "largest_weight_share": 0.5768,
+          "named_value": {
+            "Qatar": 0.4873,
+            "United States": 0.3433,
+            "Algeria": 0.0,
+            "Russia": 0.0485,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0369,
+            "Ukraine": 0.0008,
+            "Germany": 0.0022,
+            "France": 0.0709,
+            "Netherlands": 0.0001,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0,
+            "Japan": 0.0002,
+            "South Korea": 0.0,
+            "Taiwan": 0.0028,
+            "India": 0.0,
+            "Singapore": 0.0001,
+            "Hong Kong": 0.0066,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "named_weight": {
+            "Qatar": 0.5768,
+            "United States": 0.2477,
+            "Algeria": 0.0,
+            "Russia": 0.0738,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0828,
+            "Ukraine": 0.0023,
+            "Germany": 0.0022,
+            "France": 0.0091,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0,
+            "Japan": 0.0001,
+            "South Korea": 0.0,
+            "Taiwan": 0.0021,
+            "India": 0.0,
+            "Singapore": 0.0,
+            "Hong Kong": 0.001,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "base_named_value": {
+            "Qatar": 0.2274,
+            "United States": 0.6013,
+            "Algeria": 0.0001,
+            "Russia": 0.039,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0416,
+            "Ukraine": 0.0231,
+            "Germany": 0.0,
+            "France": 0.041,
+            "Netherlands": 0.0002,
+            "Belgium": 0.0001,
+            "United Kingdom": 0.0003,
+            "Japan": 0.0001,
+            "South Korea": 0.0,
+            "Taiwan": 0.0008,
+            "India": 0.0002,
+            "Singapore": 0.0004,
+            "Hong Kong": 0.0017,
+            "Australia": 0.0218,
+            "Italy": 0.0003,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0001,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0001,
+            "Vietnam": 0.0
+          }
+        },
+        "India": {
+          "value_kusd": 57904.4,
+          "tonnes": 571.4,
+          "from_leader_value": 0.7057,
+          "from_leader_weight": 0.6897,
+          "largest_value": "Qatar",
+          "largest_value_share": 0.7057,
+          "largest_weight": "Qatar",
+          "largest_weight_share": 0.6897,
+          "named_value": {
+            "Qatar": 0.7057,
+            "United States": 0.0137,
+            "Algeria": 0.0,
+            "Russia": 0.2186,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0171,
+            "Ukraine": 0.0,
+            "Germany": 0.0034,
+            "France": 0.0,
+            "Netherlands": 0.0005,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0004,
+            "Japan": 0.0,
+            "South Korea": 0.0005,
+            "Taiwan": 0.0004,
+            "India": 0.0,
+            "Singapore": 0.0024,
+            "Hong Kong": 0.0006,
+            "Australia": 0.0,
+            "Italy": 0.0097,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0151,
+            "Thailand": 0.0,
+            "Malaysia": 0.0115,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "named_weight": {
+            "Qatar": 0.6897,
+            "United States": 0.0106,
+            "Algeria": 0.0,
+            "Russia": 0.1794,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0562,
+            "Ukraine": 0.0,
+            "Germany": 0.0038,
+            "France": 0.0,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0001,
+            "Japan": 0.0,
+            "South Korea": 0.0008,
+            "Taiwan": 0.006,
+            "India": 0.0,
+            "Singapore": 0.0132,
+            "Hong Kong": 0.0016,
+            "Australia": 0.0,
+            "Italy": 0.0069,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0164,
+            "Thailand": 0.0,
+            "Malaysia": 0.0139,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "base_named_value": {
+            "Qatar": 0.8951,
+            "United States": 0.0222,
+            "Algeria": 0.0,
+            "Russia": 0.0022,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0008,
+            "Ukraine": 0.0018,
+            "Germany": 0.0024,
+            "France": 0.0001,
+            "Netherlands": 0.002,
+            "Belgium": 0.0013,
+            "United Kingdom": 0.001,
+            "Japan": 0.0,
+            "South Korea": 0.0045,
+            "Taiwan": 0.0004,
+            "India": 0.0,
+            "Singapore": 0.0533,
+            "Hong Kong": 0.0018,
+            "Australia": 0.0,
+            "Italy": 0.0006,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0104,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          }
+        },
+        "China": {
+          "value_kusd": 460555.3,
+          "tonnes": 4119.2,
+          "from_leader_value": 0.5885,
+          "from_leader_weight": 0.6085,
+          "largest_value": "Qatar",
+          "largest_value_share": 0.5885,
+          "largest_weight": "Qatar",
+          "largest_weight_share": 0.6085,
+          "named_value": {
+            "Qatar": 0.5885,
+            "United States": 0.0697,
+            "Algeria": 0.0,
+            "Russia": 0.242,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0,
+            "Ukraine": 0.0,
+            "Germany": 0.0002,
+            "France": 0.0002,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0,
+            "Japan": 0.0001,
+            "South Korea": 0.0929,
+            "Taiwan": 0.0041,
+            "India": 0.0002,
+            "Singapore": 0.0009,
+            "Hong Kong": 0.001,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "named_weight": {
+            "Qatar": 0.6085,
+            "United States": 0.0448,
+            "Algeria": 0.0,
+            "Russia": 0.3286,
+            "Canada": 0.0,
+            "Poland": 0.0,
+            "China": 0.0,
+            "Ukraine": 0.0,
+            "Germany": 0.0001,
+            "France": 0.0001,
+            "Netherlands": 0.0,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0,
+            "Japan": 0.0,
+            "South Korea": 0.015,
+            "Taiwan": 0.0007,
+            "India": 0.0001,
+            "Singapore": 0.0005,
+            "Hong Kong": 0.0012,
+            "Australia": 0.0,
+            "Italy": 0.0,
+            "Spain": 0.0,
+            "United Arab Emirates": 0.0,
+            "Thailand": 0.0,
+            "Malaysia": 0.0,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          },
+          "base_named_value": {
+            "Qatar": 0.5988,
+            "United States": 0.1556,
+            "Algeria": 0.0,
+            "Russia": 0.0006,
+            "Canada": 0.0004,
+            "Poland": 0.0,
+            "China": 0.0,
+            "Ukraine": 0.0077,
+            "Germany": 0.002,
+            "France": 0.0026,
+            "Netherlands": 0.0004,
+            "Belgium": 0.0,
+            "United Kingdom": 0.0001,
+            "Japan": 0.0002,
+            "South Korea": 0.0884,
+            "Taiwan": 0.0052,
+            "India": 0.0,
+            "Singapore": 0.0053,
+            "Hong Kong": 0.0395,
+            "Australia": 0.0869,
+            "Italy": 0.0001,
+            "Spain": 0.0004,
+            "United Arab Emirates": 0.0028,
+            "Thailand": 0.0,
+            "Malaysia": 0.0004,
+            "Brazil": 0.0,
+            "Mexico": 0.0,
+            "Turkey": 0.0,
+            "Vietnam": 0.0
+          }
+        }
+      },
+      "russia_exports_t": {
+        "2017": 960.4,
+        "2018": 1298.0,
+        "2019": 925.6,
+        "2020": 720.6,
+        "2021": 1511.2,
+        "2022": 614.7,
+        "2023": 1713.9,
+        "2024": 3052.9
+      },
+      "china_from_russia_t": {
+        "2017": 0.0,
+        "2018": 0.5,
+        "2019": 3.7,
+        "2020": 6.6,
+        "2021": 29.0,
+        "2022": 25.9,
+        "2023": 315.8,
+        "2024": 1353.4
+      },
+      "china_from_russia_share_t": {
+        "2017": 0.0,
+        "2018": 0.00011468415982384513,
+        "2019": 0.0008844057749306817,
+        "2020": 0.001761221113305225,
+        "2021": 0.007620749461291848,
+        "2022": 0.006100577081615828,
+        "2023": 0.07509928420251599,
+        "2024": 0.3285589434841717
+      },
+      "russia_dest_china_t": 0.4433,
+      "us_exports_basket_t": 5052.4,
+      "us_helium_exports_converted_t": 7968.158056026248
     }
   }
 }

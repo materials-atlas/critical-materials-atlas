@@ -1,0 +1,162 @@
+{
+  "version": "2026-11-29",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact. USGS tables are in metric tons of silver content unless a block says otherwise. World Silver Survey figures are in million troy ounces (Moz) as published; the builder converts them at 31.1035 tonnes per million ounces. Where a share is this note's own division of two published numbers it is computed by the builder, not typed here. Page numbers of the World Silver Survey are the printed page numbers.",
+  "sources": {
+    "mcs2026": {"title": "USGS Mineral Commodity Summaries 2026, Silver", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf", "vintage": "February 2026"},
+    "mcs2025": {"title": "USGS Mineral Commodity Summaries 2025, Silver", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-silver.pdf", "vintage": "January 2025"},
+    "myb2022": {"title": "USGS Minerals Yearbook 2022, Silver, text and tables 1 and 8", "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-silver.pdf", "vintage": "advance release, January 2026; tables with data to November 2023"},
+    "wss2026": {"title": "The Silver Institute (an industry association), World Silver Survey 2026, produced by Metals Focus", "url": "https://www.silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf", "vintage": "April 2026"},
+    "si_about": {"title": "The Silver Institute, About", "url": "https://www.silverinstitute.org/about/", "vintage": "web page, read 29 November 2026"},
+    "iea2026": {"title": "IEA, Global Critical Minerals Outlook 2026", "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026", "vintage": "16 July 2026"},
+    "wco_ch71": {"title": "World Customs Organization, HS Nomenclature 2017, Chapter 71", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1471_2017e.pdf", "vintage": "2017 edition"},
+    "wco_ch26": {"title": "World Customs Organization, HS Nomenclature 2017, Chapter 26", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf", "vintage": "2017 edition"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026 release, trade to 2024"}
+  },
+  "mine_production": {
+    "source": "mcs2026",
+    "note": "World Mine Production and Reserves table. 2025 is an estimate. Canada, Chile and Kazakhstan 2024 are estimates (e).",
+    "world_2024": 25300, "world_2025": 26000,
+    "rows_2024": {"United States": 1050, "Argentina": 774, "Australia": 1050, "Bolivia": 1490, "Canada": 366, "Chile": 1200, "China": 3430, "India": 700,
+                  "Kazakhstan": 850, "Mexico": 5780, "Peru": 3510, "Poland": 1320, "Russia": 1280, "Sweden": 432, "Other countries": 2110},
+    "rows_2025": {"United States": 1100, "Argentina": 800, "Australia": 1000, "Bolivia": 1500, "Canada": 400, "Chile": 1400, "China": 3400, "India": 800,
+                  "Kazakhstan": 630, "Mexico": 6300, "Peru": 3600, "Poland": 1300, "Russia": 1200, "Sweden": 400, "Other countries": 2100}
+  },
+  "mcs2025_tables": {
+    "source": "mcs2025",
+    "note": "2023 figures and the first estimates for 2024.",
+    "mine_world_2023": 25500, "mine_world_2024": 25000,
+    "mine_2023": {"United States": 1020, "Argentina": 808, "Australia": 1030, "Bolivia": 1350, "Canada": 306, "Chile": 1260, "China": 3400, "India": 813,
+                  "Kazakhstan": 985, "Mexico": 6290, "Peru": 3200, "Poland": 1320, "Russia": 1240, "Sweden": 404, "Other countries": 2050},
+    "mine_2024_first": {"United States": 1100, "Argentina": 800, "Australia": 1000, "Bolivia": 1300, "Canada": 300, "Chile": 1200, "China": 3300, "India": 800,
+                        "Kazakhstan": 1000, "Mexico": 6300, "Peru": 3100, "Poland": 1300, "Russia": 1200, "Sweden": 400, "Other countries": 2100},
+    "world_consumption_2024_t": 37000
+  },
+  "history": {
+    "source": "myb2022",
+    "note": "Table 8, world mine production by country, kilograms. Totals are rounded by USGS. Mexico 2018 to 2021 and Peru 2020 and 2021 are revised (r).",
+    "years": {
+      "2018": {"Mexico": 6049626, "Peru": 4160162, "China": 3422000, "world": 25800000},
+      "2019": {"Mexico": 5841233, "Peru": 3860306, "China": 3443000, "world": 26400000},
+      "2020": {"Mexico": 5604847, "Peru": 2723879, "China": 3405000, "world": 24300000},
+      "2021": {"Mexico": 6096281, "Peru": 3333632, "China": 3511000, "world": 25900000},
+      "2022": {"Mexico": 6195813, "Peru": 3079790, "China": 3480000, "world": 25600000}
+    },
+    "countries_2022": 60,
+    "price_usd_oz": {"2018": 15.73, "2019": 16.24, "2020": 20.58, "2021": 25.23, "2022": 21.88}
+  },
+  "source_metal": {
+    "wss2026_2025_moz": {"lead_zinc": 249.1, "copper": 237.3, "gold": 134.7, "non_primary": 625.5, "total": 846.6},
+    "wss2026_2025_percent_as_printed": {"lead_zinc": 29.4, "primary": 26.1, "copper": 28.0, "gold": 15.9, "other": 0.6},
+    "wss2026_page": "pp. 28 and 32 (Silver Mine Production by Source Metal; By-Product Analysis); figures are Metals Focus estimates using ICSG and ILZSG data",
+    "myb2022_2022_percent": {"lead_zinc": 30.2, "primary": 27.8, "copper": 25.8, "gold": 15.7, "other": 0.5},
+    "myb2022_note": "USGS Minerals Yearbook 2022, World Review, citing the World Silver Survey 2023 (Metals Focus for the Silver Institute), p. 27"
+  },
+  "wss_countries_moz": {
+    "source": "wss2026",
+    "page": "p. 28, Top 20 Silver Producing Countries (Metals Focus)",
+    "2024": {"Mexico": 181.1, "Peru": 121.6, "China": 109.7, "Russia": 45.5, "Bolivia": 47.8, "Chile": 39.4, "Poland": 42.5, "United States": 34.0, "Australia": 33.6, "total": 823.6},
+    "2025": {"Mexico": 172.9, "Peru": 130.6, "China": 112.8, "Russia": 56.0, "Bolivia": 49.9, "Chile": 42.7, "Poland": 42.6, "United States": 35.7, "Australia": 32.9, "total": 846.6},
+    "total_2025_tonnes_as_printed": 26331
+  },
+  "wss_balance_moz": {
+    "source": "wss2026",
+    "page": "p. 9, Silver Supply and Demand (Metals Focus). 2026 is a forecast.",
+    "rows": {
+      "mine":           {"2021": 825.4, "2022": 833.7, "2023": 810.7, "2024": 823.6, "2025": 846.6, "2026F": 844.1},
+      "recycling":      {"2021": 191.8, "2022": 194.6, "2023": 184.6, "2024": 194.5, "2025": 197.6, "2026F": 211.3},
+      "total_supply":   {"2021": 1018.7, "2022": 1030.1, "2023": 997.0, "2024": 1019.6, "2025": 1090.4, "2026F": 1066.4},
+      "industrial":     {"2021": 564.1, "2022": 592.3, "2023": 657.1, "2024": 679.0, "2025": 657.4, "2026F": 639.6},
+      "electrical":     {"2021": 350.7, "2022": 370.7, "2023": 444.4, "2024": 460.9, "2025": 449.5, "2026F": 422.9},
+      "photovoltaics":  {"2021": 88.9, "2022": 118.1, "2023": 192.7, "2024": 197.5, "2025": 186.6, "2026F": 151.0},
+      "brazing":        {"2021": 50.5, "2022": 49.2, "2023": 50.2, "2024": 49.7, "2025": 50.5, "2026F": 51.0},
+      "other_industrial": {"2021": 162.9, "2022": 172.4, "2023": 162.6, "2024": 168.4, "2025": 157.4, "2026F": 165.7},
+      "photography":    {"2021": 27.7, "2022": 27.7, "2023": 27.3, "2024": 25.5, "2025": 24.2, "2026F": 22.5},
+      "jewellery":      {"2021": 181.0, "2022": 233.2, "2023": 201.7, "2024": 205.1, "2025": 189.3, "2026F": 159.4},
+      "silverware":     {"2021": 40.7, "2022": 73.5, "2023": 55.1, "2024": 53.5, "2025": 42.1, "2026F": 33.5},
+      "coin_bar":       {"2021": 285.3, "2022": 339.5, "2023": 244.2, "2024": 190.9, "2025": 217.7, "2026F": 257.6},
+      "total_demand":   {"2021": 1102.4, "2022": 1284.1, "2023": 1197.0, "2024": 1157.4, "2025": 1130.6, "2026F": 1112.6},
+      "balance":        {"2021": -83.7, "2022": -254.0, "2023": -200.1, "2024": -137.9, "2025": -40.3, "2026F": -46.3},
+      "etp":            {"2021": 64.9, "2022": -117.4, "2023": -37.3, "2024": 67.5, "2025": 278.1, "2026F": 30.0},
+      "balance_less_etp": {"2021": -148.7, "2022": -136.6, "2023": -162.7, "2024": -205.4, "2025": -318.4, "2026F": -76.3}
+    },
+    "balance_2017_to_2020": {"2017": 53.3, "2018": 15.0, "2019": 11.1, "2020": 52.5},
+    "price_usd_oz_london": {"2024": 28.27, "2025": 40.03}
+  },
+  "wss_other": {
+    "source": "wss2026",
+    "pv_cell_cost_share_start_2025": "8 to 10%", "pv_cell_cost_share_later_2025": "over 20%", "cost_page": "p. 54",
+    "etp_holdings_end_2025_moz": 1317.6, "etp_holdings_end_2025_t": 40982, "etp_london_moz": 695, "etp_london_t": 21604,
+    "etp_page": "p. 22",
+    "india_imports_2025_moz": 232.2, "india_imports_2025_t": 7222, "india_from_uk": 0.40, "india_from_hong_kong": 0.30, "india_page": "p. 44",
+    "china_bullion_exports_2025_moz": 162, "china_bullion_exports_2025_t": 5041, "china_page": "p. 45",
+    "hong_kong_imports_2025_moz": 184, "hong_kong_imports_2025_t": 5732,
+    "us_imports_q1_2025_moz": 91.1, "us_imports_q1_2025_t": 2834, "us_page": "p. 42",
+    "uk_exports_2025_moz": 227, "uk_exports_2025_t": 7060
+  },
+  "iea": {
+    "source": "iea2026",
+    "pv_intensity_mg_per_w": {"2020": 16, "2024": 10},
+    "pv_weight_share_of_module": 0.0014, "pv_cell_cost_share": 0.60, "pv_module_cost_share": 0.10,
+    "pages": "pp. 61 (solar PV material intensity), 195-196 (silver outlook)",
+    "price_2025_start_usd_oz": 29, "price_2025_end_usd_oz": 72,
+    "supply_2025_billion_toz": 1.1, "recycled_2025_moz": 200, "mine_growth_2025": 0.03
+  },
+  "united_states": {
+    "source": "mcs2026",
+    "end_use_2025": {"electrical and electronics": 0.25, "other industrial uses and photography": 0.19, "net physical investment (bars)": 0.18,
+                     "photovoltaics": 0.15, "coins and medals": 0.14, "jewelry and silverware": 0.06, "brazing and solder": 0.03},
+    "net_import_reliance": {"2021": 0.76, "2022": 0.67, "2023": 0.69, "2024": 0.68, "2025": 0.77},
+    "import_sources_2021_24": {"Mexico": 0.47, "Canada": 0.18, "Chile": 0.05, "Turkey": 0.05, "other": 0.25},
+    "mine_t": {"2024": 1050, "2025": 1100}, "refinery_primary_t": {"2024": 1140, "2025": 1100}, "refinery_secondary_t": {"2024": 955, "2025": 1000},
+    "imports_t": {"2024": 4430, "2025": 7600}, "exports_t": {"2024": 113, "2025": 300}, "apparent_consumption_t": {"2024": 6320, "2025": 9400},
+    "comex_stocks_t": {"2024": 9910, "2025": 15000}, "price_usd_oz": {"2023": 23.54, "2024": 28.37, "2025": 38},
+    "silver_mines": 4, "byproduct_operations": 31, "recycled_t_2025": 1000, "recycled_share_2025": 0.11,
+    "world_consumption_t": {"2024": 36100, "2025": 35700},
+    "myb2022_primary_ore_share": 0.56, "myb2022_base_metal_share": 0.34
+  },
+  "myb2022_world": {
+    "source": "myb2022",
+    "note": "World Review, citing the World Silver Survey 2023 (Metals Focus for the Silver Institute).",
+    "consumption_2022_t": 38600, "industrial_share_2022": 0.45, "pv_2022_t": 4370, "pv_2021_t": 3420, "scrap_2022_t": 5620
+  },
+  "trade_boundaries": {
+    "261610": "Gross weight of concentrate; silver carried in copper, lead and zinc concentrates is recorded under those headings, not here.",
+    "710691": "Refined silver bars, dore and other unwrought silver, including bars bought for investment and metal moved between vaults."
+  },
+  "quotes": {
+    "mcs_byproduct": {"source": "mcs2026", "text": "Although silver was a principal product at several mines, silver was primarily obtained as a byproduct from lead-zinc, copper, and gold mines, in descending order of silver production."},
+    "mcs_us_mines": {"source": "mcs2026", "text": "Silver was produced at 4 silver mines and as a byproduct or coproduct from 31 domestic base- and precious-metal operations."},
+    "mcs_deficit": {"source": "mcs2026", "text": "The continued supply deficit was cited as a reason for price increases in 2025."},
+    "mcs_consumption": {"source": "mcs2026", "text": "In 2025, global consumption of silver was an estimated 35,700 tons, compared with 36,100 tons in 2024."},
+    "mcs_substitutes": {"source": "mcs2026", "text": "Aluminum and rhodium may be used to replace silver that was traditionally used in mirrors and other reflecting surfaces."},
+    "mcs_consumption_def": {"source": "mcs2026", "text": "Does not include investment purchases and sales."},
+    "mcs_imports_def": {"source": "mcs2026", "text": "Silver content of base metal ores and concentrates, ash and residues, refined bullion, and dore; excludes coinage and waste and scrap material."},
+    "mcs_list": {"source": "mcs2026", "text": "The changes in the 2025 list from the prior list published in 2022 (87 FR 10381) were the addition of copper, lead, potash, rhenium, silicon, and silver"},
+    "myb_split": {"source": "myb2022", "text": "According to the report from Metals Focus, produced for the Silver Institute, 30.2% of global silver production was from lead and zinc mines, 27.8% from primary silver mines, 25.8% from copper mines, 15.7% from gold mines, and 0.5% from other types of mining operations"},
+    "myb_us_split": {"source": "myb2022", "text": "Approximately 56% of domestic silver production was from primary silver ores at 4 mines, whereas 34% of domestic silver was produced from base-metal ores at 13 mines, and the remaining production was from gold ores"},
+    "myb_china": {"source": "myb2022", "text": "The production decrease was caused by less byproduct output from lead-zinc mines within the country because of reserve depletion and stricter environmental regulations."},
+    "myb_industrial": {"source": "myb2022", "text": "Industrial applications accounted for 45% of the total global consumption"},
+    "si_about": {"source": "si_about", "text": "The Silver Institute is a nonprofit international association that draws its membership from across the breadth of the silver industry."},
+    "wss_low": {"source": "wss2026", "page": "p. 32", "text": "the percentage of global supply from primary silver mines fell to a new low of 26%, highlighting increasing dependency on supply from by-product sources."},
+    "wss_dependent": {"source": "wss2026", "page": "p. 32", "text": "Global silver supply is increasingly dependent on gold and base metal prices, while the majority of producers benefit from growing silver prices in the form of by-product credits."},
+    "wss_china_source": {"source": "wss2026", "page": "p. 45", "text": "This is fueled by large volumes of refined silver being recovered from imported base metal concentrates and from domestic by-product silver mines"},
+    "wss_processing": {"source": "wss2026", "page": "p. 45", "text": "This activity is often conducted via processing trades, as refineries can benefit from zero import VAT being applied to the silver content, if the refined silver bullion is re-exported"},
+    "wss_london": {"source": "wss2026", "page": "p. 22", "text": "London commercial vaults serve as the primary custodial location for physically backed silver ETPs"},
+    "wss_tariffs": {"source": "wss2026", "page": "p. 42", "text": "This was in response to growing concerns that the US might impose tariffs on silver (and other precious metals)."},
+    "wss_fifth": {"source": "wss2026", "page": "p. 9", "text": "Even so, this was the fifth consecutive annual shortfall, adding further pressure to global stocks."},
+    "wss_stocks": {"source": "wss2026", "page": "p. 9", "text": "The crucial point, however, is that the market has clearly entered an era of reduced stocks."},
+    "wss_loadings": {"source": "wss2026", "page": "p. 53", "text": "drove an annual reduction of more than 15% in silver loadings per unit"},
+    "wss_paste": {"source": "wss2026", "page": "p. 54", "text": "By the fourth quarter of 2025, pastes with only a 10% silver content entered high-volume production."},
+    "wss_cost": {"source": "wss2026", "page": "p. 54", "text": "with silver jumping from 8–10% of the cost of solar cells at the beginning of last year to over 20%."},
+    "iea_byproduct": {"source": "iea2026", "page": "p. 195", "text": "The pace of supply growth also remained limited, reflecting the nature of silver production as a by-product of copper, gold, lead and zinc mining, as well as declining ore grades, delays in new project development and tighter environmental and permitting regulations."},
+    "iea_cost": {"source": "iea2026", "page": "p. 61", "text": "Despite making up just 0.14% of a PV module’s weight, silver accounts for approximately 60% of the cell cost and 10% of the module cost."},
+    "iea_intensity": {"source": "iea2026", "page": "p. 61", "text": "reduced silver consumption in mainstream crystalline silicon cells from around 16 milligrammes per watt (mg/W) in 2020 to close to 10 mg/W in 2024."},
+    "iea_copper": {"source": "iea2026", "page": "p. 61", "text": "The industry is increasingly pursuing copper substitution to mitigate exposure to rising silver prices and potential supply constraints"},
+    "iea_heading": {"source": "iea2026", "page": "p. 195", "text": "Strong industrial demand and persistent supply constraints are set to support elevated prices despite a narrowing supply deficit"},
+    "wss_japan": {"source": "wss2026", "page": "p. 54", "text": "Fierce competition from Chinese silver powder manufacturers was the main driver of the 27% decline in Japanese industrial fabrication last year."},
+    "wss_india": {"source": "wss2026", "page": "p. 44", "text": "The import composition changed completely in 2025 compared to 2024, as shipments through the India-UAE CEPA dried up."},
+    "wss_method": {"source": "wss2026", "page": "imprint page", "text": "More importantly, it is also based on a large series of interviews with the industry’s main players, carried out over the year by the team."},
+    "hs_precious": {"source": "wco_ch71", "text": "The expression \"precious metal\" means silver, gold and platinum."},
+    "hs_alloy": {"source": "wco_ch71", "text": "Other alloys containing 2 % or more, by weight, of silver are to be treated as alloys of silver."}
+  }
+}
