@@ -1,8 +1,12 @@
-# China made 45% of refined copper in 2024, mostly from imported feed; Chile led mining with 24%
+# Copper: China made 45% of refined copper in 2024 and Chile led mining; the EU imported 3.5 Mt of concentrate in 2025
 
-The [research note](copper-chain.html) sets out where copper is mined, smelted and refined, how concentrate, blister and
-anodes, refined copper, scrap and wire rod are traded, where six importing markets buy each form, and what three
-published forecasts say about supply. The [claim register](PRODUCTION.md) records the audit of the previous page.
+The [research note](copper-chain.html) opens, since 13 December 2026, with Europe's own position: EU trade in each form
+of copper by origin and member state, EU production, a register of the EU's smelters, refineries and mines, the copper
+content of concentrate as reported, two recorded disruptions (Panama and Indonesia; Russian refined copper) and a
+Modelled conversion of concentrate imports into copper. It then sets out where copper is mined, smelted and refined in
+the world, how concentrate, blister and anodes, refined copper, scrap and wire rod are traded, where six importing
+markets buy each form, and what three published forecasts say about supply. The [claim register](PRODUCTION.md)
+records both revisions.
 
 Run from the repository root. The builder needs no network access.
 
@@ -17,7 +21,14 @@ Run from the repository root. The builder needs no network access.
   - `out/copper_exposure.json`: trade by weight;
   - `out/copper_trade.json`: trade by value, written earlier by `extract_baci.py` and not rewritten.
 
-  It writes the page and `out/copper_chain.json` (inputs, results and the chokepoint-map entry).
+  - `data/europe_inputs.json` and the Eurostat tables in `data/` (see `data/README.md`), for the European sections.
+
+  It writes the page and `out/copper_chain.json` (inputs, results, the European results and the chokepoint-map entry).
+
+- Network scripts, run by hand and never by the site build: `python copper-chain/fetch_eu_copper.py --cache <folder>`
+  downloads the Eurostat responses into a folder outside the repository; `python copper-chain/pull_eu_copper.py --cache
+  <folder>` turns them into the tables in `data/`.
+- Tests: `python -m pytest copper-chain -q`.
 
 ## Calculations
 
@@ -41,6 +52,25 @@ Run from the repository root. The builder needs no network access.
   (annex p. 348), minus one.
 - ICSG utilisation = 2025 mine output over 2025 mine capacity.
 
+## Calculations for the European sections (added 13 December 2026)
+
+- EU trade is the EU-27 with countries outside the EU, by declared origin; trade between member states is left out.
+  Net imports = imports minus exports. Unit value = import value over import mass.
+- Scrap = the sum of CN 74040010, 74040091 and 74040099. Shares of origins and destinations are by mass.
+- Member-state tables use the importing member state as declared; Russia's monthly cathode figures are the sum of the
+  member states' imports from Russia (they equal the EU-27 annual figure within 1 thousand tonnes).
+- PRODCOM: EU-27 figures as published with Eurostat's flags; sold production 2019 to 2025, total production 2025.
+- KGHM reconciliation: Głogów plus Legnica electrolytic copper in 2024, minus Cedynia wire rod and oxygen-free rod,
+  set beside Poland's sold production of refined copper in 2024.
+- Register total for 2024: the sum of reported cathode output of the plants in the register (Aurubis fiscal year to
+  30 September 2024; Austria from USGS).
+- Chile's grade ratio = COCHILCO fine copper in concentrate exports over customs gross weight of ore and concentrate
+  exports, by year.
+- Modelled copper content of 2025 concentrate imports = imports by customs weight times a grade: central Chile's 2025
+  ratio, low KGHM's 2024 grade, high the ICSG typical grade; one input moved at a time.
+- Disruption tables: imports from Indonesia and Panama, and from Russia, by year and member state; 2026 is January to
+  September.
+
 ## Note on the atlas's own data layer
 
 In the atlas's harmonised store the copper rows labelled `processed` are refinery output: they match the USGS refinery
@@ -48,5 +78,5 @@ table (China 2022: 11.06 Mt), while USGS smelter output (10.39 Mt) is held as it
 USGS tables directly.
 
 The builder stops if country rows do not add to the world totals, if any sentence that states a result in words no
-longer matches the data, if the page has an unfilled field, or if a sentence would read as a different share for the
+longer matches the data (world or European), if a data file carries columns the site's publication guard rejects, if the page has an unfilled field, or if a sentence would read as a different share for the
 top miner than the atlas store's 24% for Chile.

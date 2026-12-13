@@ -21,8 +21,26 @@ TRADE = HERE / "out" / "antimony_trade.json"
 CONTROLS_STUDY = HERE.parent / "out" / "export_controls_origins.json"
 OUT = HERE / "out" / "antimony_chain.json"
 ARTICLE = HERE / "antimony-chain.html"
+DATA = HERE / "data"
+EU_TRADE = DATA / "eu_trade.json"            # Eurostat Comext, written by pull_antimony_tables.py
+EU_MONTHLY = DATA / "eu_monthly.csv"
+PRODCOM = DATA / "prodcom.json"
+PLANTS = DATA / "plants.json"                # transcribed by hand, 13 December 2026
+PARAMS = DATA / "parameters.json"            # transcribed by hand, 13 December 2026
+METAL, OXIDE, ORE, SULPHIDE, LEAD = "81101000", "28258000", "26171000", "28309011", "78019100"
+EU_FORMS = ((METAL, "Unwrought antimony and powders (CN 8110 10 00)"), (OXIDE, "Antimony oxides (CN 2825 80 00)"),
+            (ORE, "Antimony ores and concentrates (CN 2617 10 00)"), (SULPHIDE, "Sulphides of calcium, of antimony or of iron (CN 2830 90 11)"),
+            (LEAD, "Unwrought lead with antimony as the main other element (CN 7801 91 00)"))
+EU_YEARS = ("2019", "2022", "2023", "2024", "2025", "2026")
+ISO = {"CN": "China", "TJ": "Tajikistan", "VN": "Vietnam", "MM": "Myanmar", "TH": "Thailand", "TR": "Turkey", "KR": "South Korea", "BO": "Bolivia",
+       "US": "United States", "OM": "Oman", "BR": "Brazil", "BA": "Bosnia and Herzegovina", "GB": "United Kingdom", "MX": "Mexico", "PK": "Pakistan",
+       "UA": "Ukraine", "KZ": "Kazakhstan", "MY": "Malaysia", "IN": "India", "CM": "Cameroon", "BE": "Belgium", "FR": "France", "NL": "Netherlands",
+       "ES": "Spain", "IT": "Italy", "DE": "Germany", "SI": "Slovenia", "PL": "Poland", "AT": "Austria", "CZ": "Czechia", "BG": "Bulgaria", "GR": "Greece",
+       "PT": "Portugal", "SE": "Sweden"}
+GREY = "#aab5ba"
+WORDS = {5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine"}
 
-TITLE = "Antimony: China's largest share is in traded oxide; the metal Europe buys now comes from Tajikistan"
+TITLE = "Antimony: the EU makes its own oxide; its metal came mostly from Tajikistan in 2025, and China's share fell below 1%"
 PRODUCTS = ("ore", "oxide", "unwrought", "articles", "scrap")
 MARKETS = ("United States", "European Union", "Japan", "South Korea", "India", "China")
 EU_MEMBERS = ("Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece",
@@ -40,6 +58,11 @@ def load(path):
 
 def pct(x, places=0):
     return f"{100 * x:.{places}f}%"
+
+
+def pct_s(x):
+    """A table share: under 2% keeps one decimal, so a table never shows 2% where the prose says under 2%."""
+    return pct(x, 1) if 0 < x < 0.02 else pct(x)
 
 
 def share(x):
@@ -89,7 +112,8 @@ def evaluate(inputs):
             rec = now["markets"][market]
             own = market == leader or (market == "European Union" and leader in EU_MEMBERS)
             top = rec["top"][0] if rec["top"] else None
-            markets[market] = {"tonnes": rec["tonnes"], "from_world_leader": None if own else rec["share_from_world_leader"],
+            markets[market] = {"tonnes": rec["tonnes"], "own": own,
+                               "from_world_leader": None if own else (rec["share_from_world_leader"] or 0.0),
                                "from_china": None if market == "China" else rec["share_from_china"],
                                "largest_supplier": top["name"] if top else None, "largest_supplier_share": top["share"] if top else None,
                                "suppliers": {t["name"]: t["share"] for t in rec["top"]}}
@@ -176,6 +200,161 @@ def evaluate(inputs):
             "long_run": long_run, "trade_by_weight": trade, "ore": ore, "tajikistan_unwrought_t": tj_unw, "controls_study": study}
 
 
+def quarter(month):
+    y, m = month.split("-")
+    return f"{y} Q{(int(m) - 1) // 3 + 1}"
+
+
+def europe(r):
+    """EU imports, exports and output from Eurostat, the plant register, the quarterly record and the checks on them."""
+    import csv
+    tr = load(EU_TRADE)
+    lines = tr["lines"]
+    par = load(PARAMS)
+
+    def year_rec(code, y):
+        v = lines[code]["imports"][y]
+        cn = v["origins"].get("CN", {"kg": 0})["kg"]
+        lead = next(iter(v["origins"].items()), (None, {"kg": 0}))
+        return {"t": v["kg"] / 1000, "eur": v["eur"], "cn_t": cn / 1000, "cn": cn / v["kg"] if v["kg"] else 0.0,
+                "uv": v["eur"] / v["kg"] if v["kg"] else None, "months": v["months"],
+                "lead": lead[0], "lead_share": lead[1]["kg"] / v["kg"] if v["kg"] else 0.0,
+                "origins": {k: o["kg"] / v["kg"] for k, o in v["origins"].items()} if v["kg"] else {}}
+    forms = {code: {y: year_rec(code, y) for y in lines[code]["imports"]} for code, _ in EU_FORMS}
+    exports = {code: {y: {"t": v["kg"] / 1000, "eur": v["eur"], "uv": v["eur"] / v["kg"] if v["kg"] else None,
+                          "dest": list(v["destinations"])[:3]} for y, v in lines[code]["exports"].items()} for code, _ in EU_FORMS}
+    last_month = tr["last_month"]
+
+    def members(code, year, flow):
+        rows = []
+        for m, years in lines[code]["members"].items():
+            rec = years.get(year)
+            if not rec:
+                continue
+            if flow == "imports":
+                imp = rec["imports"]
+                if not imp["kg"]:
+                    continue
+                lead = next(iter(imp["origins"].items()), (None, 0))
+                rows.append({"member": m, "t": imp["kg"] / 1000, "uv": imp["eur"] / imp["kg"], "lead": lead[0], "lead_share": lead[1] / imp["kg"],
+                             "cn": imp["origins"].get("CN", 0) / imp["kg"]})
+            elif rec["exports"]["kg"]:
+                rows.append({"member": m, "t": rec["exports"]["kg"] / 1000, "uv": rec["exports"]["eur"] / rec["exports"]["kg"]})
+        return sorted(rows, key=lambda x: -x["t"])
+    metal_members = members(METAL, "2025", "imports")
+    oxide_exporters = members(OXIDE, "2025", "exports")
+    oxide_importers = members(OXIDE, "2025", "imports")
+    china_metal_by_member = {m: {y: lines[METAL]["members"].get(m, {}).get(y, {"imports": {"origins": {}}})["imports"]["origins"].get("CN", 0) / 1000
+                                 for y in ("2019", "2023", "2025")} for m in ("BE", "FR", "NL", "ES")}
+
+    # PRODCOM sold production
+    pc = {(p["dataset"], p["code"]): p for p in load(PRODCOM)["products"]}
+    oxide_prod = {}
+    for (ds, code) in (("DS-059358", "20121975"), ("DS-059367", "20121307")):
+        for y, reps in pc[(ds, code)]["years"].items():
+            eu = reps["EU27_2020"]
+            oxide_prod[y] = {"t": eu["quantity"] / 1000, "flag": (eu["quantity_flag"] or "").strip(":"), "base_t": (eu["quantity_base"] or 0) / 1000,
+                             "eur": eu["value_eur"], "confidential": sorted(k for k, v in reps.items() if k != "EU27_2020" and "C" in (v["quantity_flag"] or "")),
+                             "published": {k: v["quantity"] / 1000 for k, v in reps.items() if k != "EU27_2020" and v["quantity"]}}
+    metal_prod = {}
+    for (ds, code) in (("DS-059358", "24453045"), ("DS-059367", "24453045")):
+        for y, reps in pc[(ds, code)]["years"].items():
+            eu = reps["EU27_2020"]
+            metal_prod[y] = {"t": eu["quantity"] / 1000, "flag": (eu["quantity_flag"] or "").strip(":"), "base_t": (eu["quantity_base"] or 0) / 1000,
+                             "eur": eu["value_eur"]}
+    ore_prod = {y: reps for (ds, code), p in pc.items() if code in ("07291945", "07290945") for y, reps in p["years"].items()}
+
+    # quarterly record from the monthly file
+    quarters = {}
+    with EU_MONTHLY.open(encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            if row["cn8"] not in (METAL, OXIDE) or row["month"] < "2023-01":
+                continue
+            q = quarters.setdefault(row["cn8"], {}).setdefault(quarter(row["month"]), {"kg": 0, "eur": 0, "cn_kg": 0, "months": set()})
+            q["kg"] += int(row["kg"])
+            q["eur"] += int(row["eur"])
+            q["months"].add(row["month"])
+            if row["origin"] == "CN":
+                q["cn_kg"] += int(row["kg"])
+    quarterly = {code: {k: {"t": v["kg"] / 1000, "cn_t": v["cn_kg"] / 1000, "cn": v["cn_kg"] / v["kg"], "uv": v["eur"] / v["kg"], "months": len(v["months"])}
+                        for k, v in sorted(qs.items())} for code, qs in quarters.items()}
+    if any(v["months"] != 3 for qs in quarterly.values() for v in qs.values()):
+        raise SystemExit("antimony: a quarter in the monthly file does not have three months")
+    mq = quarterly[METAL]
+    peak = max(mq, key=lambda k: mq[k]["uv"])
+    first, last_q = next(iter(mq)), list(mq)[-1]
+
+    # Modelled: antimony in the EU's oxide output against net metal imports; antimony carried in antimonial lead
+    sb_ox = par["oxide_sb"]["value"]
+    net_metal_24 = forms[METAL]["2024"]["t"] - exports[METAL]["2024"]["t"]
+    balance = {"oxide_t": oxide_prod["2024"]["t"], "oxide_sb_t": oxide_prod["2024"]["t"] * sb_ox, "net_metal_t": net_metal_24,
+               "ratio": oxide_prod["2024"]["t"] * sb_ox / net_metal_24}
+    lead_t = forms[LEAD]["2025"]["t"]
+    al = par["antimonial_lead_sb"]
+    lead_sb = {"t": lead_t, "low": lead_t * al["low"], "high": lead_t * al["high"]}
+
+    out = {"forms": forms, "exports": exports, "metal_members": metal_members, "oxide_exporters": oxide_exporters, "oxide_importers": oxide_importers,
+           "china_metal_by_member": china_metal_by_member, "oxide_prod": oxide_prod, "metal_prod": metal_prod, "quarterly": quarterly, "peak": peak,
+           "first_q": first, "last_q": last_q, "balance": balance, "lead_sb": lead_sb, "last_month": last_month, "updated": lines[METAL]["updated"]}
+
+    m, o, x = forms[METAL], forms[OXIDE], exports[OXIDE]
+    baci_eu_ox = r["trade_by_weight"]["oxide"]["markets"]["European Union"]["from_china"]
+    baci_eu_tj = r["trade_by_weight"]["unwrought"]["markets"]["European Union"]["from_world_leader"]
+    checks = [
+        (m["2019"]["cn"] > 0.4 and m["2025"]["cn"] < 0.01 and m["2026"]["cn"] < 0.01, "China's share of EU metal imports no longer goes from over 40% (2019) to under 1% (2025, 2026)"),
+        (m["2025"]["lead"] == "TJ" and m["2024"]["lead"] == "TJ" and m["2019"]["lead"] == "CN", "the leading origin of EU metal imports has changed"),
+        (all(x[y]["t"] > o[y]["t"] for y in x) and x["2025"]["t"] > 3 * o["2025"]["t"], "the EU no longer exports more antimony oxide than it imports, or the 2025 ratio fell below three"),
+        ([e["member"] for e in oxide_exporters[:2]] == ["BE", "FR"], "Belgium and France are no longer the two largest exporters of oxide"),
+        (0.575 <= o["2024"]["cn"] < 0.585 and 0.365 <= o["2025"]["cn"] < 0.375, "China's share of EU oxide imports is no longer 58% (2024) and 37% (2025)"),
+        (round(100 * baci_eu_ox) != round(100 * o["2024"]["cn"]), "BACI and Comext now agree on China's 2024 share of EU oxide imports: rewrite the sentence on the two sources"),
+        (round(100 * baci_eu_tj) != round(100 * m["2024"]["origins"]["TJ"]), "BACI and Comext now agree on Tajikistan's 2024 share of EU metal imports"),
+        (not oxide_prod["2024"]["flag"] and oxide_prod["2025"]["flag"] == "R" and sorted(oxide_prod["2024"]["confidential"])[:3] == ["BE", "ES", "FR"],
+         "the PRODCOM oxide figures or their flags have changed"),
+        (oxide_prod["2025"]["confidential"] == ["BE"] and "FR" in oxide_prod["2025"]["published"] and "ES" not in oxide_prod["2025"]["published"]
+         and all({"BE", "ES", "FR"} <= set(oxide_prod[y]["confidential"]) for y in ("2019", "2020", "2021", "2022", "2023", "2024")),
+         "the sentence on confidential oxide producers (Belgium 2025; Belgium, Spain, France 2019-2024) no longer matches PRODCOM"),
+        (all(v["t"] > 15000 for v in oxide_prod.values()), "EU sold production of antimony oxides fell below 15,000 t in a year"),
+        (all(v["t"] < 200 for y, v in metal_prod.items() if y != "2024") and metal_prod["2024"]["flag"] == "R" and metal_prod["2024"]["t"] < 1500,
+         "PRODCOM unwrought antimony output no longer reads as described (under 200 t a year, 2024 rounded)"),
+        (all(not (v["quantity"] or v["value_eur"]) for reps in ore_prod.values() for v in reps.values()), "PRODCOM now reports antimony ore output in the EU"),
+        (peak == "2025 Q3" and mq[last_q]["uv"] < 0.5 * mq[peak]["uv"] and mq[first]["uv"] < 0.25 * mq[peak]["uv"],
+         "the quarterly unit value of EU metal imports no longer peaks in 2025 Q3 at more than four times early 2023 and twice the last quarter"),
+        (min(v["t"] for v in mq.values()) > 3000 and max(v["t"] for v in mq.values()) < 6500, "quarterly EU metal imports left the 3,000 to 6,500 t range described"),
+        (all(mq[k]["cn"] < 0.02 for k in mq if k >= "2025 Q1"), "China's share of EU metal imports rose above 2% in a quarter since 2025"),
+        (mq["2024 Q2"]["cn"] < 0.05 and mq["2023 Q1"]["cn"] > 0.2, "China's share of EU metal imports no longer falls from over 20% (2023 Q1) to under 5% (2024 Q2)"),
+        (quarterly[OXIDE][last_q]["cn"] > 0.25, "China's share of EU oxide imports in the last quarter is no longer above a quarter"),
+        (0.8 < balance["ratio"] < 1.0, "the Modelled oxide-to-metal balance left the range described"),
+        (all(china_metal_by_member[k]["2025"] < 60 for k in china_metal_by_member)
+         and all(china_metal_by_member[k]["2019"] > 1000 for k in ("BE", "FR", "NL")), "China-origin metal by member state no longer reads as described"),
+    ]
+    for ok, message in checks:
+        if not ok:
+            raise SystemExit("antimony page text no longer matches the European data: " + message)
+    return out
+
+
+def fmt_t(t):
+    return f"{t:,.0f}"
+
+
+def chart_quarters(q):
+    """Quarterly EU imports of unwrought antimony: China-origin and other tonnes, with the unit value at the bar end."""
+    left, plot, bar, step, head = 64, 260, 12, 18, 22
+    top = max(v["t"] for v in q.values())
+    body = [f'<rect x="{left}" y="4" width="10" height="10" fill="{AMBER}"/><text x="{left + 14}" y="13" fill="{INK}">China</text>'
+            f'<rect x="{left + 70}" y="4" width="10" height="10" fill="{TEAL}"/><text x="{left + 84}" y="13" fill="{INK}">Other origins</text>']
+    y = head
+    for k, v in q.items():
+        wc, wo = v["cn_t"] / top * plot, (v["t"] - v["cn_t"]) / top * plot
+        body.append(f'<text x="{left - 6}" y="{y + 10}" fill="{INK}" text-anchor="end">{escape(k)}</text>')
+        body.append(f'<rect x="{left}" y="{y}" width="{wc:.1f}" height="{bar}" fill="{AMBER}"><title>{escape(k)}: {fmt_t(v["cn_t"])} t from China</title></rect>')
+        body.append(f'<rect x="{left + wc:.1f}" y="{y}" width="{wo:.1f}" height="{bar}" fill="{TEAL}"><title>{escape(k)}: {fmt_t(v["t"] - v["cn_t"])} t from other origins</title></rect>')
+        body.append(f'<text x="{left + wc + wo + 6:.1f}" y="{y + 10}" fill="{INK}">{fmt_t(v["t"])} t · EUR {v["uv"]:.1f}/kg</text>')
+        y += step
+    return (f'<svg viewBox="0 0 520 {y + 4}" role="img" aria-label="EU imports of unwrought antimony by quarter, China and other origins, with unit value" '
+            f'style="{FONT};font-size:12px"><line x1="{left}" x2="{left}" y1="{head - 2}" y2="{y}" stroke="{RULE}"/>' + "".join(body) + "</svg>")
+
+
 def lr_both(long_run):
     """Between 2010 and 2024, holding either China's or everyone else's output at its 2010 level still lowers China's share by a large margin."""
     a, b = long_run[1], long_run[3]
@@ -232,7 +411,7 @@ def render(inputs, r):
 
     def cell(t, market):
         m = t["markets"][market]
-        if m["from_world_leader"] is None:
+        if m["own"]:
             return "own exporter"
         if m["tonnes"] < SMALL:
             return f'under {SMALL} t'
@@ -346,7 +525,112 @@ def render(inputs, r):
               "ec2023": "European Commission, 2023", "ec2020": "European Commission, 2020 factsheet", "mofcom33": "Announcement 2024 No. 33",
               "mofcom46": "Announcement 2024 No. 46", "mofcom72": "Announcement 2025 No. 72", "mofcom59": "Announcement 2026 No. 59", "baci": "CEPII BACI V202601"}
     values.update({"s_" + k: link(src, k, v) for k, v in labels.items()})
+    values.update(europe_values(inputs, r))
+    labels2 = {"comext": "Eurostat Comext", "prodcom": "Eurostat PRODCOM", "cn": "Eurostat, Combined Nomenclature texts", "myb2019": "USGS Minerals Yearbook 2019, antimony",
+               "usgs_outlook": "USGS World Minerals Outlook, 2026", "usgs_circular": "USGS Circular 1196-Q", "ec2020_docs": "European Commission, 2020 factsheet",
+               "reach_csr": "chemical safety report, 2014", "pet_review": "Carneado and others, 2023", "msa2015": "material-flow study, 2015",
+               "msa2023": "material-flow update, 2023", "campine_2024_08": "Campine, 21 August 2024", "campine_ar2025": "Campine annual report 2025",
+               "campine_h1_2026": "Campine, 1 September 2026", "plants_crma": "European Commission, strategic projects"}
+    values.update({"s_" + k: link(src, k, v) for k, v in labels2.items()})
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
+
+
+def europe_values(inputs, r):
+    e = r["europe"]
+    par = load(PARAMS)
+    plants = load(PLANTS)
+    f, x, q = e["forms"], e["exports"], e["quarterly"]
+    m, o = f[METAL], f[OXIDE]
+    mq, oq = q[METAL], q[OXIDE]
+
+    def cell(rec, ex=False):
+        if ex:
+            return f'{fmt_t(rec["t"])} t<br><small>EUR {rec["uv"]:.1f}/kg</small>'
+        return f'{fmt_t(rec["t"])} t<br><small>{pct_s(rec["cn"])} China; EUR {rec["uv"]:.1f}/kg</small>'
+    form_rows = []
+    for code, label in EU_FORMS:
+        form_rows.append(f'<tr><th scope="row">{escape(label)}</th>' + "".join(f'<td class="n">{cell(f[code][y])}</td>' for y in EU_YEARS) + "</tr>")
+    form_rows.append('<tr><th scope="row">Antimony oxides, exports to outside the EU</th>' + "".join(
+        f'<td class="n">{cell(x[OXIDE][y], ex=True)}</td>' if y in x[OXIDE] else '<td class="n">not yet published</td>' for y in EU_YEARS) + "</tr>")
+    member_rows = [row(ISO.get(r_["member"], r_["member"]), [fmt_t(r_["t"]), f'{ISO.get(r_["lead"], r_["lead"])} {pct(r_["lead_share"])}', pct(r_["cn"]), f'{r_["uv"]:.1f}'])
+                   for r_ in e["metal_members"][:5]]
+    prod_rows = []
+    for y, v in sorted(e["oxide_prod"].items()):
+        flag = {"R": f'rounded, within {fmt_t(v["base_t"])} t', "": "none"}.get(v["flag"], v["flag"])
+        prod_rows.append(row(y, [fmt_t(v["t"]), f'{v["eur"] / (v["t"] * 1000):.1f}', flag, ", ".join(ISO.get(c, c) for c in v["confidential"]) or "none"]))
+    src = plants["sources"]
+    plant_rows = []
+    for p in plants["plants"]:
+        links = " ".join(f'<a href="{escape(src[s]["url"], quote=True)}">{escape(src[s]["title"])}</a>.' for s in p["sources"])
+        plant_rows.append(f'<tr><th scope="row">{escape(p["operator"])}<br><small>{escape(p["place"])}</small></th><td>{escape(p["stage"])}</td><td>{escape(p["status"])}</td>'
+                          f'<td>{escape(p["capacity"])}</td><td>{escape(p["output"])}</td><td>{escape(p["feed"])} {links}</td></tr>')
+    qrows = [row(k, [fmt_t(v["t"]), pct_s(v["cn"]), f'{v["uv"]:.1f}', fmt_t(oq[k]["t"]), pct_s(oq[k]["cn"]), f'{oq[k]["uv"]:.1f}']) for k, v in mq.items()]
+    if not all(v["cn"] < 0.02 for k, v in mq.items() if k >= "2025 Q1"):
+        raise SystemExit("antimony page: China's quarterly share of EU metal imports is no longer under 2% in every quarter since 2025")
+    oxx = {r_["member"]: r_["t"] for r_ in e["oxide_exporters"]}
+    oxm = {r_["member"]: r_["t"] for r_ in e["oxide_importers"]}
+    cbm = e["china_metal_by_member"]
+    mp = e["metal_prod"]
+    lines = load(EU_TRADE)["lines"]
+    om22 = lines[METAL]["imports"]["2022"]["origins"].get("OM", {"kg": 0})["kg"] / 1000
+    second = list(m["2025"]["origins"].items())
+    ep = par["episode"]
+    bal, ls = e["balance"], e["lead_sb"]
+    sul = f[SULPHIDE]["2025"]
+    scrap_art = sum(lines[c]["imports"]["2025"]["kg"] for c in ("81102000", "81109000")) / 1000
+    w25 = r["mine"]["2025"]["world"]
+    cap = par["world_mine_capacity_2025"]["value_t"]
+    us = inputs["us_ore_imports_2019"]
+    return {
+        "date_text": "13 December 2026",
+        "eu_form_rows": "\n".join(form_rows), "metal_member_rows": "\n".join(member_rows), "prodcom_rows": "\n".join(prod_rows),
+        "plant_rows": "\n".join(plant_rows), "quarter_rows": "\n".join(qrows), "chart_quarters": chart_quarters(mq),
+        "n_plants": len([p for p in plants["plants"] if "not confirmed" not in p["operator"]]),
+        "n_plants_word": WORDS[len([p for p in plants["plants"] if "not confirmed" not in p["operator"]])],
+        "m_cn23": pct(m["2023"]["cn"]),
+        "it_ore_share25": pct(lines[ORE]["members"]["IT"]["2025"]["imports"]["kg"] / lines[ORE]["imports"]["2025"]["kg"]),
+        "top4_share": pct(sum(r_["t"] for r_ in e["metal_members"] if r_["member"] in ("NL", "FR", "BE", "ES")) / m["2025"]["t"]),
+        "absent_text": escape(" ".join(plants["absent"])),
+        "ox_prod24": fmt_t(e["oxide_prod"]["2024"]["t"]), "ox_prod25": fmt_t(e["oxide_prod"]["2025"]["t"]), "ox_prod25_base": fmt_t(e["oxide_prod"]["2025"]["base_t"]),
+        "ox_x25": fmt_t(x[OXIDE]["2025"]["t"]), "ox_m25": fmt_t(o["2025"]["t"]), "ox_m24": fmt_t(o["2024"]["t"]),
+        "ox_cn24": pct(o["2024"]["cn"]), "ox_cn25": pct(o["2025"]["cn"]),
+        "m_t19": fmt_t(m["2019"]["t"]), "m_t25": fmt_t(m["2025"]["t"]), "m_cn19": pct(m["2019"]["cn"]), "m_cn22": pct(m["2022"]["cn"]), "m_cn24": pct(m["2024"]["cn"]),
+        "m_cn25": "under 1%" if m["2025"]["cn"] < 0.01 else pct(m["2025"]["cn"]), "m_tj25": pct(m["2025"]["origins"]["TJ"]), "m_tj24": pct(m["2024"]["origins"]["TJ"]),
+        "m_2_25": f'{ISO[second[1][0]]} {pct(second[1][1])}',
+        "m_3_25": f'{ISO[second[2][0]]} {pct(second[2][1])}',
+        "m_uv19": f'{m["2019"]["uv"]:.1f}', "m_uv25": f'{m["2025"]["uv"]:.1f}', "ore_t25": fmt_t(f[ORE]["2025"]["t"]),
+        "be_cn19": fmt_t(cbm["BE"]["2019"]), "be_cn23": fmt_t(cbm["BE"]["2023"]), "be_cn25": fmt_t(cbm["BE"]["2025"]),
+        "fr_cn19": fmt_t(cbm["FR"]["2019"]), "fr_cn23": fmt_t(cbm["FR"]["2023"]), "fr_cn25": fmt_t(cbm["FR"]["2025"]),
+        "nl_cn19": fmt_t(cbm["NL"]["2019"]), "nl_cn23": fmt_t(cbm["NL"]["2023"]), "nl_cn25": fmt_t(cbm["NL"]["2025"]),
+        "be_ox_x": fmt_t(oxx["BE"]), "fr_ox_x": fmt_t(oxx["FR"]), "es_ox_x": fmt_t(oxx["ES"]),
+        "ox_x_uv25": f'{x[OXIDE]["2025"]["uv"]:.1f}', "ox_m_uv25": f'{o["2025"]["uv"]:.1f}', "it_ox_share": pct(oxm["IT"] / o["2025"]["t"]),
+        "fr_ox25": fmt_t(e["oxide_prod"]["2025"]["published"]["FR"]),
+        "mp_lo": fmt_small(min(v["t"] for y, v in mp.items() if y != "2024")),
+        "mp_hi": fmt_small(max(v["t"] for y, v in mp.items() if y != "2024")), "mp_uv19": f'{mp["2019"]["eur"] / (mp["2019"]["t"] * 1000):.0f}',
+        "mp24": fmt_t(mp["2024"]["t"]), "mp24_base": fmt_t(mp["2024"]["base_t"]),
+        "bal_ox": fmt_t(bal["oxide_t"]), "bal_sb": f'{round(bal["oxide_sb_t"], -2):,.0f}', "bal_metal": fmt_t(bal["net_metal_t"]), "bal_ratio": pct(bal["ratio"]),
+        "baci_eu_ox": pct(r["trade_by_weight"]["oxide"]["markets"]["European Union"]["from_china"]),
+        "baci_eu_tj": pct(r["trade_by_weight"]["unwrought"]["markets"]["European Union"]["from_world_leader"]),
+        "sul_t25": fmt_t(sul["t"]), "sul_uv25": f'{sul["uv"]:.1f}', "scrap_art_t25": fmt_t(scrap_art),
+        "us_ore_sb": fmt_t(us["sb_t"]), "us_ore_gross": fmt_t(us["gross_t"]),
+        "lead_t": fmt_t(ls["t"]), "lead_lo": fmt_t(ls["low"]), "lead_hi": fmt_t(ls["high"]),
+        "lead_grid_lo": fmt_t(ls["t"] * 0.01), "lead_grid_hi": fmt_t(ls["t"] * 0.03), "lead_hi_share": pct(ls["high"] / m["2025"]["t"]),
+        "q_min": fmt_t(min(v["t"] for v in mq.values())), "q_max": fmt_t(max(v["t"] for v in mq.values())),
+        "q_first": e["first_q"], "q_peak": e["peak"], "q_last": e["last_q"],
+        "q_uv_first": f'{mq[e["first_q"]]["uv"]:.1f}', "q_uv_peak": f'{mq[e["peak"]]["uv"]:.1f}', "q_uv_last": f'{mq[e["last_q"]]["uv"]:.1f}',
+        "q_cn_24q2": pct(mq["2024 Q2"]["cn"]), "q_uv_24q2": f'{mq["2024 Q2"]["uv"]:.1f}', "q_ox_cn_last": pct(oq[e["last_q"]]["cn"]),
+        "q_campine_24": escape(ep["campine_2024_08"]["quote"], quote=False), "q_campine_prices": escape(ep["campine_prices_2025"]["quote"], quote=False),
+        "q_campine_shift": escape(ep["campine_shift"]["quote"], quote=False), "q_campine_h126": escape(ep["campine_h1_2026"]["quote"], quote=False),
+        "q_usgs_spot": escape(ep["usgs_spot"]["quote"], quote=False), "q_capacity": escape(par["world_mine_capacity_2025"]["quote"] + ".", quote=False),
+        "cap_use": pct(w25 / cap), "w25": f"{w25:,}",
+        "q_msa_finished": escape(par["finished_goods_2012"]["quote"], quote=False), "q_msa_batteries": escape(par["finished_goods_2012"]["quote_batteries"], quote=False),
+        "q_msa_eolrr_def": escape(par["recycling"]["eolrr_definition"], quote=False), "om_eu22": fmt_t(om22),
+    }
+
+
+def fmt_small(t):
+    """Tonnes below a few thousand, printed to the tonne."""
+    return f"{t:,.0f}" if t >= 1 else f"{t:.1f}"
 
 
 def deck(r):
@@ -355,20 +639,22 @@ def deck(r):
             f'China sold {pct(ox["leader_share"])} of the antimony oxide traded that year, by weight, and South Korea, Japan and India bought '
             f'{pct(min(ox["markets"][m]["from_china"] for m in ("South Korea", "Japan", "India")))} or more of theirs from China. '
             f'In unwrought metal China\'s share of exports fell from {pct(uw["china_share_by_year"][str(r["base_year"])])} in {r["base_year"]} to '
-            f'{pct(uw["china_share_by_year"][str(r["trade_year"])])}, and the EU bought {pct(uw["markets"]["European Union"]["from_world_leader"])} '
-            f'of its unwrought-metal imports from Tajikistan.')
+            f'{pct(uw["china_share_by_year"][str(r["trade_year"])])} in {r["trade_year"]}, when the EU bought {pct(uw["markets"]["European Union"]["from_world_leader"])} '
+            f'of its unwrought-metal imports from outside the EU, by weight, from Tajikistan.')
 
 
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
+    results["europe"] = europe(results)
     m24, ox = results["mine"]["2024"], results["trade_by_weight"]["oxide"]
     data = {
         "title": "Antimony chain", "h1": TITLE, "deck": deck(results), "published": True, "version": inputs["version"],
         "chokepoint": {
             "product": "Flame retardant · munitions", "stage": "Refining (oxide)", "mechanism": "capability",
             "physics": ("Antimony is mined in China, Russia, Tajikistan and Myanmar, and China has imported ore from the other three for processing. "
-                        "No source publishes refined output by country; in traded antimony oxide, the form used with flame retardants, China is the largest seller"),
+                        "No source publishes refined output by country; in traded antimony oxide, the form used with flame retardants, China is the largest seller. "
+                        "The EU converts imported metal into oxide and exports more oxide than it imports (Eurostat)"),
             "holder": "China",
             "share": (f'{pct(ox["leader_share"])} of antimony oxide exports by weight ({results["trade_year"]}, BACI); '
                       f'{pct(m24["share"]["China"])} of mine output (2024, USGS), level with Russia'),

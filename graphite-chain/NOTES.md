@@ -1,3 +1,5 @@
 # Graphite: interpretation notes
 
 Superseded on 29 November 2026 by the evidence review; see [PRODUCTION.md](PRODUCTION.md) for the audit of the earlier claims and [README.md](README.md) for the method. The earlier reading, that the mine is the less concentrated stage and that China makes about 95% of anode graphite and put "that step" under licence in December 2023, is not carried forward as written: the page now reports each stage with its own source and basis, trade by weight for each form and each importer's own suppliers, and the export-control texts as written, including the October 2025 anode controls, which are suspended.
+
+13 December 2026: the world-level reading of 29 November is kept, and the European reading is added from the records. The EU buys most of its artificial graphite and a third of its natural flake from China, mines a few hundred tonnes of natural graphite a year, makes and exports furnace electrodes and specialty graphite, and has no commercial-scale anode-material plant in operation in this note's register; the Commission's 2016 to 2020 averages are no longer the page's account of the EU.

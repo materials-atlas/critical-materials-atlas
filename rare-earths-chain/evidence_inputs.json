@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29",
+ "version": "2026-12-13",
  "note": "Every figure and quotation the rare-earths page uses, transcribed from the source and checked on 29 November 2026. Chinese texts are given in the original with a translation made for this note. Trade by weight for six markets is in out/rare_earths_exposure.json (BACI, written by extract_exposure.py); China's own import records are transcribed here from UN Comtrade. Shares are computed by record_rare_earths.py, not typed.",
  "sources": {
   "mcs2026": {
@@ -141,6 +141,131 @@
    "title": "CEPII BACI V202601 (HS 2017), based on UN Comtrade",
    "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
    "vintage": "January 2026"
+  },
+  "comext": {
+   "title": "Eurostat, Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8 (dissemination API)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+   "vintage": "data updated 13 November 2026, read 13 December 2026"
+  },
+  "prodcom": {
+   "title": "Eurostat, PRODCOM sold production, DS-059358 (to 2024) and DS-059367 (2025)",
+   "url": "https://ec.europa.eu/eurostat/web/prodcom/database",
+   "vintage": "data updated 20 October and 27 November 2026, read 13 December 2026"
+  },
+  "cn_txt": {
+   "title": "Eurostat, Combined Nomenclature texts with validity dates (CN.txt)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_METADATA/CLASSIFICATIONS_AND_RELATIONS/CLASSIFICATIONS/ENGLISH/CN.txt",
+   "vintage": "read 13 December 2026"
+  },
+  "wco2022": {
+   "title": "WCO, Harmonized System 2022, Chapter 28",
+   "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0628_2022e.pdf",
+   "vintage": "HS 2022, read 13 December 2026"
+  },
+  "ec_factsheet": {
+   "title": "European Commission, Raw Materials Information System, Rare earth elements factsheet (CC BY 4.0)",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/1e925ebe-d23f-4bc2-8801-1e49824c2aaf_en?filename=RMSP_REEs_Factsheet_V2.pdf",
+   "vintage": "2025, read 13 December 2026"
+  },
+  "ec_sp2025": {
+   "title": "European Commission, Decision C(2025) 1904, annex: list of Strategic Projects",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/e9c90c91-7492-4047-bc51-d0c9d5e89a2f_en?filename=C_2025_1904_1_EN_annexe_acte_autonome_part1_v2.pdf",
+   "vintage": "25 March 2025"
+  },
+  "ec_sp2025_third": {
+   "title": "European Commission, Decision C(2025) 3491, annex: Strategic Projects in third countries",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/60c576a5-435e-43e6-83de-c81f3652259b_en?filename=C_2025_3491_1_EN_annexe_acte_autonome_part1_v3.pdf",
+   "vintage": "4 June 2025"
+  },
+  "ec_sp2026": {
+   "title": "European Commission, Decision C(2026) 8051, annex: list of Strategic Projects",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/efabd887-9c12-4a3d-910e-8433c0f63a81_en?filename=C_2026_8051_F1_ANNEX_EN_V3_P1_5091583.PDF",
+   "vintage": "9 October 2026"
+  },
+  "neo_aif2026": {
+   "title": "Neo Performance Materials, Annual Information Form 2025 (company statement)",
+   "url": "https://www.neomaterials.com/wp-content/uploads/2026/03/NPM-AIF-2026.pdf",
+   "vintage": "March 2026"
+  },
+  "neo_q3mda2026": {
+   "title": "Neo Performance Materials, MD&A for the third quarter of 2026 (company statement)",
+   "url": "https://www.neomaterials.com/wp-content/uploads/2026/11/Q326-MDA-11-09-vF.pdf",
+   "vintage": "9 November 2026"
+  },
+  "neo_q3call2026": {
+   "title": "Neo Performance Materials, third-quarter 2026 earnings call transcript (company statement)",
+   "url": "https://www.neomaterials.com/wp-content/uploads/2026/11/NPM-Q3-2026-Earnings-Transcript.pdf",
+   "vintage": "10 November 2026"
+  },
+  "neo_pr_hree": {
+   "title": "Neo Performance Materials, release on the heavy rare-earth separation line (company statement)",
+   "url": "https://www.neomaterials.com/neo-successfully-commissions-heavy-rare-earth-separation-small-scale-production-line-in-europe/",
+   "vintage": "10 April 2026"
+  },
+  "neo_pr_crma": {
+   "title": "Neo Performance Materials, release on Silmet 2.0 as a Strategic Project (company statement)",
+   "url": "https://www.neomaterials.com/neos-european-separation-facility-named-a-strategic-project-under-eu-critical-raw-materials-act/",
+   "vintage": "14 October 2026"
+  },
+  "solvay_2025": {
+   "title": "Solvay, release on the La Rochelle production line (company statement)",
+   "url": "https://www.solvay.com/en/press-release/solvay-advances-european-rare-earths-production-through-capacity-expansion",
+   "vintage": "8 April 2025, copy saved 4 December 2026"
+  },
+  "solvay_2022": {
+   "title": "Solvay, release on a rare-earth magnet hub at La Rochelle (company statement)",
+   "url": "https://www.solvay.com/en/press-release/solvay-develop-major-hub-rare-earth-magnets-europe",
+   "vintage": "16 September 2022, copy saved 4 December 2026"
+  },
+  "carester_2025": {
+   "title": "Carester, release on Caremag financing (company statement)",
+   "url": "https://www.carester.fr/en/?p=11477",
+   "vintage": "17 March 2025"
+  },
+  "lkab_sp": {
+   "title": "LKAB, page on its Strategic Projects (company statement)",
+   "url": "https://lkab.com/en/what-we-do/our-transformation/lkabs-projects-designated-as-strategic-under-the-eus-critical-raw-materials-act/",
+   "vintage": "read 13 December 2026"
+  },
+  "lkab_2026": {
+   "title": "LKAB, 'LKAB in Luleå: a look back at the past year' (company statement)",
+   "url": "https://lkab.com/en/news/lkab-in-lulea-a-look-back-at-the-past-year/",
+   "vintage": "4 February 2026"
+  },
+  "reetec_2022": {
+   "title": "REEtec, release on its financing round (company statement)",
+   "url": "https://www.reetec.no/artikler/reetec-raises-nok-1200-million-for-first-industrial-plant",
+   "vintage": "8 November 2022"
+  },
+  "reetec_home": {
+   "title": "REEtec, home page (company statement)",
+   "url": "https://www.reetec.no/",
+   "vintage": "read 13 December 2026"
+  },
+  "fmg_sokli": {
+   "title": "Finnish Minerals Group, Sokli project page (company statement)",
+   "url": "https://www.mineralsgroup.fi/business/sokli.html",
+   "vintage": "read 13 December 2026"
+  },
+  "heraeus_2024": {
+   "title": "Heraeus, release on the Remloy recycling plant (company statement)",
+   "url": "https://www.heraeus-group.com/en/news-and-stories/2024-remloy-largest-recycling-plant",
+   "vintage": "14 May 2024"
+  },
+  "usar_10q": {
+   "title": "USA Rare Earth, Form 10-Q for the quarter to 30 September 2026 (company statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm",
+   "vintage": "November 2026"
+  },
+  "mkango_2026": {
+   "title": "Mkango Magnetic Materials, presentation of November 2026 (company statement)",
+   "url": "https://www.mkangomagneticmaterials.com/wp-content/uploads/2026/11/20261126-Mkango-Magnetic-Materials-November-2026-v2-1.pdf",
+   "vintage": "26 November 2026"
+  },
+  "neo_pr_carester": {
+   "title": "Neo Performance Materials, release on its partnership with Carester (company statement)",
+   "url": "https://www.neomaterials.com/neo-partners-with-carester/",
+   "vintage": "31 August 2026"
   }
  },
  "mine_production": {
@@ -724,5 +849,268 @@
  "trade_boundaries": {
   "280530": "All rare-earth metals with scandium and yttrium, alloyed or not, light and heavy together. The code does not show where the ore was mined or separated.",
   "284690": "Every rare-earth compound except cerium compounds, from mixed carbonates and oxides shipped as feed to separated single-element oxides. Myanmar's exports are recorded by China as importer."
+ },
+ "europe": {
+  "note": "EU records added on 13 December 2026. Trade and production figures are read by the builder from data/ (written by fetch_comext_rare_earths.py); this block holds the legal texts, quotations and the plant register's sources.",
+  "cn8_legal_text": {
+   "25309050": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Bastnaesite, xenotime and similar minerals, suitable for the extraction of rare-earth metals, scandium or yttrium"
+    }
+   ],
+   "26122010": [
+    {
+     "from": "1988-01-01",
+     "to": "2500-12-31",
+     "text": "Monazite; urano-thorianite and other thorium ores, with a thorium content of > 20% by weight [Euratom]"
+    }
+   ],
+   "26122090": [
+    {
+     "from": "1988-01-01",
+     "to": "2500-12-31",
+     "text": "Thorium ores and concentrates (excl. monazite, urano-thorianite and other thorium ores and concentrates, with a thorium content of > 20% by weight)"
+    }
+   ],
+   "28053010": [
+    {
+     "from": "1988-01-01",
+     "to": "2500-12-31",
+     "text": "Intermixtures or interalloys of rare-earth metals, scandium and yttrium"
+    }
+   ],
+   "28053020": [
+    {
+     "from": "2016-01-01",
+     "to": "2022-12-31",
+     "text": "Cerium, lanthanum, praseodymium, neodymium and samarium, of a purity by weight of >=95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28053021": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Cerium and lanthanum, of a purity by weight of >=95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28053029": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Praseodymium, neodymium and samarium, of a purity by weight of >=95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28053030": [
+    {
+     "from": "2016-01-01",
+     "to": "2022-12-31",
+     "text": "Europium, gadolinium, terbium, dysprosium, holmium, erbium, thulium, ytterbium, lutetium and yttrium, of a purity by weight of >=95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28053031": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Gadolinium, terbium and dysprosium, of a purity by weight of >=95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28053039": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Europium, holmium, erbium, thulium, ytterbium, lutetium and yttrium, of a purity by weight of >=95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28053040": [
+    {
+     "from": "2016-01-01",
+     "to": "2500-12-31",
+     "text": "Scandium, of a purity by weight of >=95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28053080": [
+    {
+     "from": "2016-01-01",
+     "to": "2500-12-31",
+     "text": "Rare-earth metals, scandium and yttrium, of a purity by weight of <95% (excl. intermixtures and interalloys)"
+    }
+   ],
+   "28461000": [
+    {
+     "from": "1988-01-01",
+     "to": "2500-12-31",
+     "text": "Cerium compounds"
+    }
+   ],
+   "28469010": [
+    {
+     "from": "2016-01-01",
+     "to": "2022-12-31",
+     "text": "Compounds of lanthanum, praseodymium, neodymium or samarium, inorganic or organic"
+    }
+   ],
+   "28469020": [
+    {
+     "from": "2016-01-01",
+     "to": "2022-12-31",
+     "text": "Compounds of europium, gadolinium, terbium, dysprosium, holmium, erbium, thulium, ytterbium, lutetium or yttrium, inorganic or organic"
+    }
+   ],
+   "28469030": [
+    {
+     "from": "2016-01-01",
+     "to": "2500-12-31",
+     "text": "Scandium compounds, inorganic or organic"
+    }
+   ],
+   "28469040": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Lanthanum compounds, inorganic or organic"
+    }
+   ],
+   "28469050": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Compounds of praseodymium, neodymium or samarium, inorganic or organic"
+    }
+   ],
+   "28469060": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Compounds of gadolinium, terbium or dysprosium, inorganic or organic"
+    }
+   ],
+   "28469070": [
+    {
+     "from": "2023-01-01",
+     "to": "2500-12-31",
+     "text": "Compounds of europium, holmium, erbium, thulium, ytterbium, lutetium or yttrium, inorganic or organic"
+    }
+   ],
+   "28469090": [
+    {
+     "from": "2016-01-01",
+     "to": "2500-12-31",
+     "text": "Compounds of mixtures of rare-earth metals, yttrium and scandium, inorganic or organic"
+    }
+   ],
+   "32065000": [
+    {
+     "from": "1988-01-01",
+     "to": "2500-12-31",
+     "text": "Inorganic products of a kind used as luminophores, whether or not chemically defined"
+    }
+   ],
+   "84213200": [
+    {
+     "from": "2022-01-01",
+     "to": "2500-12-31",
+     "text": "Catalytic converters or particulate filters, whether or not combined, for purifying or filtering exhaust gases from internal combustion engines"
+    }
+   ],
+   "85075000": [
+    {
+     "from": "2012-01-01",
+     "to": "2500-12-31",
+     "text": "Nickel-metal hydride accumulators (excl. spent)"
+    }
+   ]
+  },
+  "cn8_supplementary_units": {
+   "85075000": [
+    "A",
+    "01/01/2012",
+    "31/12/2500"
+   ]
+  },
+  "quotes": {
+   "factsheet_dependence": {
+    "text": "The EU is highly dependent on third-country supply for REEs, lacking domestic mining production and metal making. The EU has processing capacity for some of the REEs.",
+    "source": "ec_factsheet"
+   },
+   "factsheet_demand": {
+    "text": "By 2030, the EU demand for REEs in strategic technologies is expected to increase 5 times compared to 2020 levels to 6800 tonnes",
+    "source": "ec_factsheet"
+   },
+   "usgs_y_controls": {
+    "text": "In April 2025, China tightened its export controls on rare-earth elements, adding specific controls on yttrium metals, oxides, alloys, and compounds.",
+    "source": "mcs2026_yttrium"
+   },
+   "usgs_y_price": {
+    "text": "The average price for Y2O3 increased by 42% and the average price for yttrium metal increased by 22% compared with prices in 2024.",
+    "source": "mcs2026_yttrium"
+   },
+   "usgs_y_price_basis": {
+    "text": "Free on board China. Source: Argus Media group, Argus Rare Earths.",
+    "source": "mcs2026_yttrium"
+   },
+   "usgs_y_lines": {
+    "text": "Although there were no domestic trade codes for yttrium materials exclusively, shipping records indicated imported yttrium alloys, compounds, and metals were from China,",
+    "source": "mcs2026_yttrium"
+   },
+   "wco_2805": {
+    "text": "Rare-earth metals, scandium and yttrium, whether or not intermixed or interalloyed",
+    "source": "wco2022"
+   },
+   "iea_codes": {
+    "text": "codes to improve the tracking of trade flows and the assessment of supply disruptions by separating codes for specific REEs or making distinctions among oxides, metals, compounds, alloys and magnets.",
+    "source": "iea_ree"
+   },
+   "usar_china_list": {
+    "text": "on June 22, 2026, we were added to China’s export control list, along with several other U.S. companies.",
+    "source": "usar_10q"
+   },
+   "neo_carester_toll": {
+    "text": "retaining the light rare earth output while returning the heavy rare earths to Carester",
+    "source": "neo_pr_carester"
+   }
+  },
+  "us_tariff_lines_usgs": {
+   "source": "mcs2026_yttrium",
+   "lines": {
+    "2805.30.0050": "Rare-earth metals, unspecified: Not alloyed",
+    "2805.30.0090": "Rare-earth metals, unspecified: Alloyed",
+    "2846.90.2015": "Mixtures of rare-earth oxides containing yttrium or scandium as the predominant metal",
+    "2846.90.2082": "Mixtures of rare-earth chlorides containing yttrium or scandium as the predominant metal",
+    "2846.90.4000": "Yttrium-bearing materials and compounds containing by weight >19% to <85% Y2O3",
+    "2846.90.8090": "Other rare-earth compounds, including yttrium and other compounds"
+   }
+  },
+  "yttrium_price_usd_kg_fob_china": {
+   "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "Y2O3": [
+    6,
+    12,
+    8,
+    6,
+    9
+   ],
+   "metal": [
+    39,
+    41,
+    33,
+    33,
+    40
+   ],
+   "source": "mcs2026_yttrium",
+   "note": "USGS table, footnote 6: free on board China, Argus; 2025 estimated"
+  },
+  "controls_window": {
+   "april_licences": "2025-04-04",
+   "october_suspended_from": "2025-11-07",
+   "note": "Dates of Announcement 2025 No. 18 and No. 70 (see controls)."
+  }
  }
 }

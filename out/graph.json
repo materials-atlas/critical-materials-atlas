@@ -3859,7 +3859,7 @@
     "aluminium-chain/out/aluminium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.2,
+   "secs": 0.3,
    "code_sha": "bafa985453677d13",
    "restored": 2
   },
@@ -3876,6 +3876,11 @@
    "reads": [
     "antimony-chain/",
     "antimony-chain/article.html.in",
+    "antimony-chain/data/eu_monthly.csv",
+    "antimony-chain/data/eu_trade.json",
+    "antimony-chain/data/parameters.json",
+    "antimony-chain/data/plants.json",
+    "antimony-chain/data/prodcom.json",
     "antimony-chain/evidence_inputs.json",
     "antimony-chain/out/antimony_exposure.json",
     "antimony-chain/out/antimony_trade.json",
@@ -3886,8 +3891,8 @@
     "antimony-chain/out/antimony_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "61f9e250594b128a",
+   "secs": 0.3,
+   "code_sha": "1993f73d672a7d19",
    "restored": 2
   },
   "arsenic-chain/record_arsenic.py": {
@@ -6721,6 +6726,17 @@
    "reads": [
     "cobalt-chain/",
     "cobalt-chain/article.html.in",
+    "cobalt-chain/data/all_products_from_cd_monthly.csv",
+    "cobalt-chain/data/country_names.csv",
+    "cobalt-chain/data/customs_lines.csv",
+    "cobalt-chain/data/eu_exports_annual.csv",
+    "cobalt-chain/data/eu_imports_annual.csv",
+    "cobalt-chain/data/eu_imports_by_member_state.csv",
+    "cobalt-chain/data/eu_imports_monthly.csv",
+    "cobalt-chain/data/fi_imports_from_cd.csv",
+    "cobalt-chain/data/plants.csv",
+    "cobalt-chain/data/prodcom.csv",
+    "cobalt-chain/europe_inputs.json",
     "cobalt-chain/evidence_inputs.json",
     "cobalt-chain/out/cobalt_exposure.json",
     "cobalt-chain/out/cobalt_trade.json"
@@ -6731,7 +6747,7 @@
    ],
    "exit": 0,
    "secs": 0.2,
-   "code_sha": "4cf6afb4f33ba01d",
+   "code_sha": "9e5d7dd49903990e",
    "restored": 2
   },
   "copper-chain/extract_baci.py": {
@@ -6774,6 +6790,14 @@
    "reads": [
     "copper-chain/",
     "copper-chain/article.html.in",
+    "copper-chain/data/eu_exports_by_destination.csv",
+    "copper-chain/data/eu_exports_by_member_state.csv",
+    "copper-chain/data/eu_imports_by_importer_origin.csv",
+    "copper-chain/data/eu_imports_by_origin.csv",
+    "copper-chain/data/eu_monthly_imports_by_importer.csv",
+    "copper-chain/data/eu_monthly_imports_by_origin.csv",
+    "copper-chain/data/europe_inputs.json",
+    "copper-chain/data/prodcom_production.csv",
     "copper-chain/evidence_inputs.json",
     "copper-chain/out/copper_exposure.json",
     "copper-chain/out/copper_trade.json"
@@ -6783,8 +6807,8 @@
     "copper-chain/out/copper_chain.json"
    ],
    "exit": 0,
-   "secs": 0.2,
-   "code_sha": "461a8c7a89b210cb",
+   "secs": 0.8,
+   "code_sha": "b8ee7e9d0a3d6a44",
    "restored": 2
   },
   "cube_query.py": {
@@ -6884,7 +6908,7 @@
     "defence-chain/out/defence_chain.json"
    ],
    "exit": 0,
-   "secs": 0.2,
+   "secs": 0.1,
    "code_sha": "315eba73b4edd745",
    "restored": 3
   },
@@ -7125,6 +7149,14 @@
    "reads": [
     "gallium-chain/",
     "gallium-chain/article.html.in",
+    "gallium-chain/data/eu_annual.json",
+    "gallium-chain/data/eu_monthly_exports.csv",
+    "gallium-chain/data/eu_monthly_member.csv",
+    "gallium-chain/data/eu_monthly_origin.csv",
+    "gallium-chain/data/europe_records.json",
+    "gallium-chain/data/names.json",
+    "gallium-chain/data/prodcom.json",
+    "gallium-chain/data/related_lines.json",
     "gallium-chain/evidence_inputs.json",
     "gallium-chain/out/gallium_trade.json"
    ],
@@ -7133,14 +7165,17 @@
     "gallium-chain/out/gallium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "9c44cd211088d40e",
+   "secs": 0.3,
+   "code_sha": "ce2818122193bf62",
    "restored": 2
   },
   "germanium-chain/record_germanium.py": {
    "reads": [
     "germanium-chain/",
     "germanium-chain/article.html.in",
+    "germanium-chain/data/eu_germanium_trade.json",
+    "germanium-chain/data/eu_prodcom.json",
+    "germanium-chain/data/plants.json",
     "germanium-chain/evidence_inputs.json",
     "germanium-chain/out/germanium_trade.json"
    ],
@@ -7149,8 +7184,8 @@
     "germanium-chain/out/germanium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "6ed09e22a68ffe67",
+   "secs": 0.4,
+   "code_sha": "34a2753d69b211a1",
    "restored": 2
   },
   "grid-chain/build_goes.py": {
@@ -7278,6 +7313,19 @@
    "reads": [
     "lithium-chain/",
     "lithium-chain/article.html.in",
+    "lithium-chain/data/embedded.json",
+    "lithium-chain/data/episode.json",
+    "lithium-chain/data/eu_annual.csv",
+    "lithium-chain/data/eu_destinations.csv",
+    "lithium-chain/data/eu_monthly.csv",
+    "lithium-chain/data/eu_origins.csv",
+    "lithium-chain/data/exporters.csv",
+    "lithium-chain/data/importers.csv",
+    "lithium-chain/data/importers_monthly.csv",
+    "lithium-chain/data/plants.json",
+    "lithium-chain/data/portugal.json",
+    "lithium-chain/data/practice.json",
+    "lithium-chain/data/prodcom.csv",
     "lithium-chain/evidence_inputs.json",
     "lithium-chain/out/lithium_tonnage.json",
     "lithium-chain/out/lithium_trade.json",
@@ -7288,8 +7336,8 @@
     "lithium-chain/out/lithium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "9ed7b2c609418ef5",
+   "secs": 0.2,
+   "code_sha": "7be8ee325f70aae9",
    "restored": 2
   },
   "magnesium-chain/record_magnesium.py": {
@@ -7405,11 +7453,26 @@
   },
   "nickel-chain/record_nickel.py": {
    "reads": [
+    "battery-chain/data/customs_annual.csv",
     "nickel-chain/",
     "nickel-chain/article.html.in",
+    "nickel-chain/data/eu_imports_by_member_state.csv",
+    "nickel-chain/data/eu_imports_monthly.csv",
+    "nickel-chain/data/eu_stainless_by_nickel_class.csv",
+    "nickel-chain/data/eu_trade_annual.csv",
+    "nickel-chain/data/legal_events.csv",
+    "nickel-chain/data/plants.csv",
+    "nickel-chain/data/practice.json",
+    "nickel-chain/data/prices_monthly.csv",
+    "nickel-chain/data/prodcom.json",
+    "nickel-chain/data/usgs_country_nickel.csv",
     "nickel-chain/evidence_inputs.json",
     "nickel-chain/out/nickel_tonnage.json",
     "nickel-chain/out/nickel_trade.json",
+    "steel-alloys-chain/content_inputs.json",
+    "steel-alloys-chain/data/eu_imports_by_origin.csv",
+    "steel-alloys-chain/data/eu_recycling_rates.csv",
+    "steel-alloys-chain/data/eu_stainless_trade.csv",
     "steel-alloys-chain/out/steel_chain.json"
    ],
    "writes": [
@@ -7417,8 +7480,8 @@
     "nickel-chain/out/nickel_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "3195f59b1fe022bc",
+   "secs": 0.3,
+   "code_sha": "fec13012ff57b052",
    "restored": 2
   },
   "nuclear-chain/record_nuclear.py": {
@@ -7438,7 +7501,7 @@
     "nuclear-chain/out/nuclear_chain.json"
    ],
    "exit": 0,
-   "secs": 0.2,
+   "secs": 0.1,
    "code_sha": "a8c1a170ffb4f444",
    "restored": 2
   },
@@ -8014,7 +8077,7 @@
     "pgm-catalyst-chain/pgm-catalyst-chain.html"
    ],
    "exit": 0,
-   "secs": 0.2,
+   "secs": 0.1,
    "code_sha": "98ccfae680e1fac4",
    "restored": 2
   },
@@ -8087,6 +8150,12 @@
     "out/export_controls_origins.json",
     "rare-earths-chain/",
     "rare-earths-chain/article.html.in",
+    "rare-earths-chain/data/comext_annual_eu.json",
+    "rare-earths-chain/data/comext_annual_member_states.json",
+    "rare-earths-chain/data/comext_monthly_eu.json",
+    "rare-earths-chain/data/comext_monthly_member_states.json",
+    "rare-earths-chain/data/plants.json",
+    "rare-earths-chain/data/prodcom_rare_earths.json",
     "rare-earths-chain/evidence_inputs.json",
     "rare-earths-chain/out/rare_earths_exposure.json",
     "rare-earths-chain/out/rare_earths_trade.json"
@@ -8096,8 +8165,8 @@
     "rare-earths-chain/rare-earths-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "45f3075d906c171d",
+   "secs": 0.6,
+   "code_sha": "7baec7c2e2afc10f",
    "restored": 2
   },
   "reconcile/backtest.py": {
@@ -8418,7 +8487,7 @@
     "steel-alloys-chain/steel-alloys-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
+   "secs": 0.2,
    "code_sha": "6d1abd09f1aba322",
    "restored": 2
   },
@@ -8538,6 +8607,13 @@
    "reads": [
     "tungsten-chain/",
     "tungsten-chain/article.html.in",
+    "tungsten-chain/data/eu_annual.csv",
+    "tungsten-chain/data/eu_intra_trade.csv",
+    "tungsten-chain/data/eu_members_annual.csv",
+    "tungsten-chain/data/eu_members_exports.csv",
+    "tungsten-chain/data/eu_members_monthly.csv",
+    "tungsten-chain/data/eu_monthly.csv",
+    "tungsten-chain/data/prodcom.json",
     "tungsten-chain/evidence_inputs.json",
     "tungsten-chain/out/tungsten_eu_monthly.json",
     "tungsten-chain/out/tungsten_tonnage.json",
@@ -8548,8 +8624,8 @@
     "tungsten-chain/tungsten-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "6557a7d809986edf",
+   "secs": 1.1,
+   "code_sha": "6ebc377e3d593ba0",
    "restored": 2
   },
   "vanadium-chain/record_vanadium.py": {
@@ -16358,6 +16434,15 @@
    "reads": [
     "graphite-chain/",
     "graphite-chain/article.html.in",
+    "graphite-chain/data/embedded.json",
+    "graphite-chain/data/eu_lines.csv",
+    "graphite-chain/data/eu_monthly.csv",
+    "graphite-chain/data/eu_origins.csv",
+    "graphite-chain/data/importers.csv",
+    "graphite-chain/data/importers_monthly.csv",
+    "graphite-chain/data/legal_lines.json",
+    "graphite-chain/data/plants.json",
+    "graphite-chain/data/prodcom.csv",
     "graphite-chain/evidence_inputs.json",
     "graphite-chain/out/graphite_exposure.json",
     "graphite-chain/out/graphite_trade.json",
@@ -16369,8 +16454,8 @@
     "graphite-chain/out/graphite_chain.json"
    ],
    "exit": 0,
-   "secs": 0.2,
-   "code_sha": "f155dde16351f705",
+   "secs": 0.4,
+   "code_sha": "78016ccf9b225b6f",
    "restored": 2
   },
   "build_risk_hub.py": {

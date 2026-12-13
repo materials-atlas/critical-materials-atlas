@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://criticalmaterialsatlas.org/copper-chain/copper-chain">
 <title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
 <meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
@@ -18,6 +18,10 @@
   figure.plot { margin: 1.2rem 0; }
   .plot-wrap { overflow-x: auto; }
   .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+  .wide table { min-width: 46rem; }
+  .wide th[scope="row"] { min-width: 8rem; }
+  ul.findings li { margin-bottom: .45rem; }
+  .cls { color: var(--mut); font-size: .92em; }
 </style>
 </head>
 <body>
@@ -29,11 +33,167 @@
   <div class="eyebrow">Copper · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="2026-12-13">13 December 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Copper reaches its users by two routes. Most of it leaves the mine as concentrate (customs code 2603), which a smelter turns into unrefined copper and anodes (7402) and a refinery into cathode (7403.11). The rest is leached and electrowon at the mine into cathode, a route that never passes a smelter: USGS counts $sx_22 of the $mine_22 million tonnes mined in 2022 this way. Scrap (7404) is fed back at the smelter, the refinery or the fabricator. This note keeps mine output, smelter output, refinery output and each traded form apart, and reports which suppliers six large importing markets rely on. Production figures are tonnes of copper; trade figures are customs weight, which for concentrate is the weight of the concentrate and not of the copper in it. $s_myb2022 $s_wco_ch74 $s_wco_ch26</p>
-  <p><strong>Finding.</strong> The stage with one large holder is smelting and refining. China had $cn of 2024 mine output but $cn_sm22 of smelter output in 2022, $cn_rf24 of refinery output in 2024 and an estimated $cn_rf25 in 2025; in $trade_year it took $cn_c of the concentrate traded across borders. Mining is led by Chile, with $cl, and the five largest producers had $top5_24, against $top5_00 in 2000. The previous version of this page called copper's constraint “a clock, not a map”: the time it takes to open mines. That reading rests on a projection by one agency. The IEA projects mined supply about 25% short of requirements in 2035, while the International Copper Study Group forecasts refined surpluses for 2026 and 2027 and the Australian government a balanced refined market in 2031. All three are forecasts, set side by side below. $s_mcs2026 $s_myb2022 $s_baci $s_iea2026 $s_icsg_forecast $s_req</p>
+  <h2 id="findings">Findings in brief</h2>
+  <p>The sections on Europe were added on 13 December 2026. The world account that follows them is the review of 29 November 2026, unchanged except where the revision note says so. Each finding names the kind of evidence behind it.</p>
+  <ul class="findings">
+    <li>In 2025 the EU imported $c_imp25 million tonnes of copper concentrate from outside the EU, by customs weight, and exported $c_exp25 million tonnes, $c_exp_cn of it to China. <span class="cls">Official statistic (Eurostat Comext).</span></li>
+    <li>The concentrate imported in 2025 held about $cont_c million tonnes of copper at Chile's 2025 ratio of fine copper to customs weight ($cont_c_pct%): $cont_lo million at KGHM's 2024 grade ($cont_lo_pct%) and $cont_hi million at the Study Group's typical grade ($cont_hi_pct%). <span class="cls">Modelled.</span></li>
+    <li>The EU imported $ca_imp25 thousand tonnes of refined copper cathode in 2025, $ca_cd25 from the DR Congo and $ca_cl25 from Chile. Russia's share was $ca_ru21 in 2021 and $ca_ru25 in 2025. <span class="cls">Official statistic.</span></li>
+    <li>EU production of unwrought refined copper in 2025 was $pc_tot_ref25 million tonnes, of which $pc_ref25 million was sold production (an estimate by Eurostat). The plant register below gives $reg_cath24 million tonnes of cathode for 2024 from $reg_n sites in the EU. <span class="cls">Official statistic; company statements (Austria from USGS).</span></li>
+    <li>The EU is a net exporter of copper wire rod ($wr_net25 thousand tonnes in 2025) and of copper scrap ($sc_net25 thousand tonnes); $sc_cn25 of its scrap exports went to China. <span class="cls">Official statistic.</span></li>
+    <li>Indonesia and Panama supplied $ep_23 thousand tonnes of the EU's concentrate in 2023, $ep_23_sh of its imports, and $ep_25 thousand tonnes in 2025, after Cobre Panamá was placed in preservation in November 2023, Indonesia prohibited concentrate exports from 1 January 2025 and the export licence of its Grasberg mine expired in September 2025. Spain, Germany and Bulgaria took $ep_es23, $ep_de23 and $ep_bg23 thousand tonnes of the 2023 total. <span class="cls">Official statistic; company statements.</span></li>
+    <li>EU imports of Russian cathode fell from $ru_22 thousand tonnes in 2022 to $ru_23 thousand in 2023, three years before the EU banned imports of Russian refined copper on 23 April 2026, with contracts concluded earlier allowed to run until 25 July 2026. <span class="cls">Official statistic; official status.</span></li>
+    <li>The EU mines that publish their output produced at least $mines24 thousand tonnes of copper in concentrate in 2024. <span class="cls">Company statements.</span></li>
+  </ul>
+
+  <h2 id="europe">Europe's own position: the EU buys concentrate and refined copper and sells wire rod and scrap</h2>
+  <p>This section answers two questions: which forms of copper the EU depends on imports for, and which it makes and sells abroad. Figures are trade of the 27 member states with countries outside the EU; trade between member states is left out, and the origin is the declared origin of the good, not of the ore inside it. In 2025 the EU imported $c_imp25 million tonnes of concentrate, worth EUR $c_eur25 billion, against $c_imp19 million tonnes in 2019. It came from $c_orig25 (shares of the tonnage). The EU also exported $c_exp25 million tonnes of concentrate, $c_exp_es from Spain and $c_exp_bg from Bulgaria, and $c_exp_cn of it went to China. $es_comext</p>
+  <p>For refined copper the EU is a net importer: $ca_imp25 thousand tonnes of cathode came in during 2025 and $ca_exp25 thousand went out, to $ca_dest25. Net imports were $ca_net25 thousand tonnes. The suppliers were $ca_orig25; in 2021 they had been $ca_orig21. The world sections below use CEPII's BACI, which reconciles what importers and exporters report and stops at 2024. For the EU in 2024 the two records differ: BACI gives $baci_c24 million tonnes of concentrate imports, Comext $cx_c24 million; BACI gives Chile $baci_cl24 and Russia $baci_ru24 of refined copper imports (all refined shapes), Comext $cx_cl24 and $cx_ru24 of cathode imports. Both are printed; this section uses Comext, the EU's own record. For the forms made from refined copper the EU is a net exporter: $wr_exp25 thousand tonnes of wire rod left the EU in 2025 and $wr_imp25 thousand came in; the largest buyers were $wr_dest25. $es_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU copper trade by form">
+    <table>
+      <caption>Question answered: for which forms of copper does the EU depend on imports? EU-27 trade with countries outside the EU, thousand tonnes by customs weight (concentrate and scrap are gross weight, not copper content); import value in million euros; import unit value in euros a tonne. Net imports are imports minus exports; a negative figure is a net export. Eurostat Comext, data of 13 November 2026.</caption>
+      <thead><tr><th scope="col">Form (CN8 lines)</th><th scope="col" class="n">Imports 2019</th><th scope="col" class="n">Imports 2025</th><th scope="col" class="n">Exports 2025</th><th scope="col" class="n">Net imports 2025</th><th scope="col" class="n">Import value 2025</th><th scope="col" class="n">Import unit value 2025</th></tr></thead>
+      <tbody>
+$eu_trade_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$eu_chart_trade</div>
+    <figcaption class="note">EU-27 imports from and exports to countries outside the EU in 2025, thousand tonnes by customs weight. Scrap is the sum of the three scrap lines. Eurostat Comext.</figcaption>
+  </figure>
+  <p>What the EU makes is measured by PRODCOM. Its long series is sold production, output invoiced by the enterprise that made it; from 2025 Eurostat also publishes total production (dataset DS-059368), which is larger. Most national figures are confidential, so the EU totals are often estimates or rounded. For 2025 EU sold production of unwrought refined copper was $pc_ref25 million tonnes and total production $pc_tot_ref25 million; total production of unrefined copper and anodes was $pc_tot_an25 million. Where the national figures are published they can be set beside the plant register: Finland's total production of anodes, $pc_fi_an tonnes, is the figure Boliden reports for Harjavalta, and Sweden's, $pc_se_an tonnes, is within 0.2% of Boliden's figure for Rönnskär. Finland's total production of refined copper, $pc_fi_ref thousand tonnes, is larger than the $pori25 thousand tonnes of cathode Boliden reports for Pori; the statistics do not say what the difference is. The gap between sold and total production matters for copper. KGHM reports $kghm_cath24 thousand tonnes of electrolytic copper from its two Polish smelters in 2024 and $kghm_rod24 thousand tonnes of wire rod made from its own cathode at its Cedynia plant; the remainder, $kghm_left24 thousand tonnes, is close to Poland's published sold production of refined copper, $pc_pl24 thousand tonnes. The two figures are consistent with sold production leaving out the cathode a company draws into its own wire rod; Eurostat does not publish the split. The figure for copper ores and concentrates in 2024, $pc_ores24 thousand tonnes rounded to a base of $pc_ores24_base thousand, carries no information. $es_prodcom $es_kghm2024</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU sold production of copper">
+    <table>
+      <caption>Question answered: how much copper does the EU make and sell? PRODCOM sold production and, for 2025, total production (Eurostat DS-059368), EU-27, thousand tonnes. Flags as published by Eurostat: estimate; rounded to the base shown, the true figure lying within one base of the printed value.</caption>
+      <thead><tr><th scope="col">Product (PRODCOM code)</th><th scope="col" class="n">Sold 2019</th><th scope="col" class="n">Sold 2022</th><th scope="col" class="n">Sold 2023</th><th scope="col" class="n">Sold 2024</th><th scope="col" class="n">Sold 2025</th><th scope="col" class="n">Total production 2025</th></tr></thead>
+      <tbody>
+$eu_prodcom_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The six member states that import most of the concentrate are those with primary smelters in the register below. The tables show, for 2025, each importer's share of EU imports and its three largest suppliers, so that a reader can see which member state would be affected if one supplier stopped.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Concentrate imports by member state">
+    <table>
+      <caption>Question answered: which member states would be affected if a concentrate supplier stopped? Imports of copper concentrate (CN 2603 00 00) from outside the EU by importing member state, 2025, thousand tonnes by customs weight, share of EU imports, and the three largest origins as shares of that member state's imports. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Importing member state</th><th scope="col" class="n">Thousand tonnes</th><th scope="col" class="n">Share of EU imports</th><th scope="col">Largest origins</th></tr></thead>
+      <tbody>
+$eu_conc_ms_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Cathode imports by member state">
+    <table>
+      <caption>Question answered: which member states would be affected if a cathode supplier stopped? Imports of refined copper cathode (CN 7403 11 00) from outside the EU by importing member state, 2025, thousand tonnes, share of EU imports and the three largest origins. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Importing member state</th><th scope="col" class="n">Thousand tonnes</th><th scope="col" class="n">Share of EU imports</th><th scope="col">Largest origins</th></tr></thead>
+      <tbody>
+$eu_cath_ms_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Scrap is three customs lines, and the EU trades them differently. In 2025 it exported $sc_exp25 thousand tonnes of copper and copper-alloy scrap and imported $sc_imp25 thousand; $sc_cn25 of the exports went to China, and the largest destinations were $sc_dest25. The EU was a net exporter of brass scrap ($sc_brass_net25 thousand tonnes) and a net importer of scrap of refined copper ($sc_ref_net25 thousand tonnes), whose import unit value was EUR $sc_ref_uv a tonne against EUR $sc_brass_uv for brass. Aurubis writes: “$eq_aurubis_secondary” Customs weight of scrap is not its copper content, and collection in Europe is not recorded by these lines at all: they show only what crosses the border. $es_comext $es_aurubis2526</p>
+  <p>Unrefined copper and anodes are a smaller trade that changed after 2023. The EU exported $an_exp25 thousand tonnes in 2025, against $an_exp21 thousand in 2021; Sweden shipped $an_se25 of it, and $an_ca25 of EU exports went to Canada. Boliden writes that “$eq_boliden_fire”. The record does not show who bought the anodes. Imports of refined copper foil, $foil_imp25 thousand tonnes in 2025, came mostly from $foil_orig25; the <a href="../battery-chain/battery-chain">battery study</a> reports the same line. $es_comext $es_boliden2024</p>
+
+  <h2 id="customs">What the customs lines hold</h2>
+  <p>Each line was read in Eurostat's Combined Nomenclature. None records copper content, and the concentrate line carries no supplementary unit. The question the table answers is which lines measure one product and which mix grades that a buyer would tell apart. Unit values differ by origin and by line; they reflect metal prices, grade and by-products together and are not a measure of content. A finer national line for concentrate was not found: the United States tariff service refused an automated request on 13 December 2026, and the Japanese, Chinese and Korean schedules were not opened. $es_cn $es_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="What the customs lines hold">
+    <table>
+      <caption>Question answered: which customs lines can be read as one product? Combined Nomenclature text as published by Eurostat, this note's reading of what the line mixes, EU-27 imports from outside the EU in 2025 (thousand tonnes) and their unit value (euros a tonne). Eurostat Comext and CN.txt.</caption>
+      <thead><tr><th scope="col">CN8 line</th><th scope="col">Legal text</th><th scope="col">What it mixes</th><th scope="col" class="n">Imports 2025</th><th scope="col" class="n">Unit value 2025</th></tr></thead>
+      <tbody>
+$eu_cn_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="plants">Europe's smelters, refineries and mines, plant by plant</h2>
+  <p>The register lists the copper smelters and refineries in the EU that companies or the US Geological Survey name, with the output each company reports and, separately, the capacity it or USGS states. Output and capacity are in separate columns, and a stated capacity is not a ceiling: Brixlegg and Pori reported more cathode than the capacity USGS prints for them, while Hamburg ran below its output of other years during its 2024 shutdown and Rönnskär made no cathode after its 2023 fire. Aurubis reports fiscal years ending on 30 September, the others calendar years. Together the $reg_n sites with reported output made $reg_cath24 million tonnes of cathode in 2024, a figure that mixes fiscal and calendar years and is not comparable with PRODCOM's sold production. Aurubis writes: “$eq_aurubis_conc” KGHM writes: “$eq_kghm_feed” Boliden's Rönnskär refinery made no cathode in 2024 or 2025 after a fire in June 2023; Boliden reports that “$eq_boliden_anodes”. $es_aurubis2526 $es_kghm2025 $es_bolidenq425 $es_fcx2025</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Register of EU copper smelters and refineries">
+    <table>
+      <caption>Question answered: what does each European plant make, how close to its capacity, and from what feed? Output in thousand tonnes of copper as each company reports it (basis column); capacity as stated, with its source; status and feed as stated. A dash means not published.</caption>
+      <thead><tr><th scope="col">Plant</th><th scope="col">Operator, member state</th><th scope="col">Stage</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col">Basis</th><th scope="col">Capacity</th><th scope="col">Status and feed</th><th scope="col">Sources</th></tr></thead>
+      <tbody>
+$eu_plant_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Mines in the EU supply part of this feed. The table gives copper contained in concentrate as each company reports it. KGHM reports that its smelters use its own concentrate as well as purchased material. Lundin Mining wrote of Neves-Corvo's concentrate that it is shipped from Setúbal, “$eq_neves”. Sandfire writes: “$eq_matsa” $es_kghm2025 $es_boliden2025 $es_lundin_aif2023 $es_sandfire2025 $es_atalaya2025 $es_dpm2025</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Register of EU copper mines">
+    <table>
+      <caption>Question answered: how much of the smelters' feed could come from mines inside the EU? Copper contained in concentrate, thousand tonnes, as reported by each company; concentrate grade as reported; where the company says the concentrate goes. Mines that publish no copper output are left out.</caption>
+      <thead><tr><th scope="col">Mine</th><th scope="col">Operator, country</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col">Concentrate grade</th><th scope="col">Where it goes</th></tr></thead>
+      <tbody>
+$eu_mine_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">$mines_note</p>
+
+  <h2 id="grade">Copper content of concentrate, as reported</h2>
+  <p>A tonne of concentrate is not a tonne of copper, and the content differs by mine. The table collects what producers and official bodies report, not textbook values. Chile's copper commission publishes both the customs gross weight of the country's concentrate exports and their fine copper content; their ratio, $ch_lo% to $ch_hi% over 2021 to 2025, is the conversion closest to the customs weight in the EU's records. The commission notes: “$eq_cochilco_gross” Company grades are for dry concentrate. KGHM writes: “$eq_kghm_grade”. The International Copper Study Group writes: “$eq_icsg_grade” $es_cochilco $es_kghm2021 $es_icsg_factbook</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Copper content of concentrate">
+    <table>
+      <caption>Question answered: how much copper is in a tonne of concentrate as traded? Copper content as reported or as this note divides two reported figures, by source.</caption>
+      <thead><tr><th scope="col">Source</th><th scope="col">Copper content</th><th scope="col">Year</th><th scope="col">Kind of figure</th></tr></thead>
+      <tbody>
+$eu_grade_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="episode">A recorded disruption: Panama and Indonesia stop shipping concentrate, 2023 to 2026</h2>
+  <p>This section answers who in Europe was supplied by the two sources that stopped and where those member states bought afterwards. It is a record of what happened, not a model. In 2023 the EU imported $ep_id23 thousand tonnes of concentrate from Indonesia and $ep_pa23 thousand from Panama, together $ep_23_sh of its imports. First Quantum, the operator of Cobre Panamá, reports: “$eq_pa_court” and “$eq_pa_closure” It also reports: “$eq_pa_psm” In 2024 the EU imported no concentrate from Panama. First Quantum later reports: “$eq_pa_export2025” Comext records $ep_pa_jul25 thousand tonnes from Panama in July 2025, imported by Bulgaria. For 2026 it reports: “$eq_pa_2026” Comext records $ep_pa_sep26 thousand tonnes from Panama in September 2026. $es_fqm2023 $es_fqm2025 $es_fqm2026q3 $es_comext</p>
+  <p>Indonesia's shipments ended in steps. Freeport-McMoRan, the operator of the Grasberg mine, wrote in its report for 2024: “$eq_id_ban” In its report for 2025: “$eq_id_licence” and “$eq_id_grasberg” The EU imported $ep_id24 thousand tonnes from Indonesia in 2024 and $ep_id25 thousand in 2025. Freeport also owns Atlantic Copper's smelter at Huelva and reports where it bought: for 2023, “$eq_atl_2023”; for 2024, “$eq_atl_2024”; for 2025, “$eq_atl_2025” $es_fcx2024 $es_fcx2025 $es_fcx2023 $es_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU concentrate imports from Indonesia and Panama">
+    <table>
+      <caption>Question answered: how large were the two supplies that stopped? EU-27 imports of copper concentrate from Indonesia and Panama, thousand tonnes by customs weight, and their share of all EU imports from outside the EU. 2026 covers January to September. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Indonesia</th><th scope="col" class="n">Panama</th><th scope="col" class="n">Both</th><th scope="col" class="n">All EU imports</th><th scope="col" class="n">Share of both</th></tr></thead>
+      <tbody>
+$eu_ep_a_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Importers of Indonesian and Panamanian concentrate">
+    <table>
+      <caption>Question answered: who was supplied by the two sources, and who supplied them afterwards? Imports from Indonesia and Panama and all concentrate imports from outside the EU, thousand tonnes, 2023 and 2025, with each member state's three largest origins in 2025. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Importing member state</th><th scope="col" class="n">Indonesia and Panama, 2023</th><th scope="col" class="n">All imports, 2023</th><th scope="col" class="n">Indonesia and Panama, 2025</th><th scope="col" class="n">All imports, 2025</th><th scope="col">Largest origins in 2025, thousand tonnes</th></tr></thead>
+      <tbody>
+$eu_ep_ms_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Spain had taken $ep_es23 thousand tonnes from the two countries in 2023, Germany $ep_de23 thousand and Bulgaria $ep_bg23 thousand. EU imports fell from $ep_tot23 million tonnes in 2023 to $ep_tot24 million in 2024 and were $ep_tot25 million in 2025; the import unit value rose from EUR $ep_uv23 to EUR $ep_uv25 a tonne over the same years, which mixes the copper price with grade and by-products. Atlantic Copper's anode output was $atl_an23 thousand tonnes in 2023 and $atl_an25 thousand in 2025 (register above). The record does not show how much each smelter would have treated had the two supplies continued, and this note does not estimate it. $es_comext $es_fcx2025</p>
+
+  <h2 id="russia">Russian refined copper: imports fell in 2023, the EU ban followed in 2026</h2>
+  <p>This section answers how EU purchases of Russian refined copper fell and which member states had bought it. EU imports of Russian cathode were $ru_21 thousand tonnes in 2021 and $ru_22 thousand in 2022, $ru_sh22 of EU cathode imports. They fell to $ru_23 thousand in 2023; monthly imports were $ru_dec22 thousand tonnes in December 2022 and $ru_jan23 thousand in January 2023. Refined copper was not on the EU's list of banned Russian imports until 2026. The Netherlands, which imported $ru_nl25 thousand tonnes from Russia in 2025, was the last large buyer; Germany went from $ru_de22 thousand tonnes in 2022 to $ru_de24 thousand in 2024. The record does not show why buyers stopped. $es_comext</p>
+  <figure class="plot">
+    <div class="plot-wrap">$eu_chart_russia</div>
+    <figcaption class="note">EU-27 imports of refined copper cathode (CN 7403 11 00) from Russia, thousand tonnes. *2026 covers January to September. Sum of the member states' imports. Eurostat Comext.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Russian cathode imports by member state">
+    <table>
+      <caption>Question answered: which member states bought Russian refined copper, and when did they stop? Imports of cathode from Russia by importing member state, thousand tonnes; 2026 covers January to September. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Importing member state</th><th scope="col" class="n">2019</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">2026</th></tr></thead>
+      <tbody>
+$eu_ru_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The EU's import ban works through Article 3i of Regulation 833/2014: “$eq_ru_3i” Copper wire (CN 7408) was added to Annex XXI in December 2023, and for it “$eq_ru_wire”. EU imports of Russian wire rod had been $ru_wr22 thousand tonnes in 2022 and were nil from 2023, before that measure. Regulation 2026/506 of 23 April 2026 added mattes, unrefined copper, refined copper and copper alloys, scrap and powders (CN 7401 to 7406); for most of them “$eq_ru_cathode”. Copper concentrate (CN 2603) was added by Regulation 2026/1848 of 23 July 2026, and for it “$eq_ru_conc”; the EU had imported $ru_conc21 thousand tonnes of Russian concentrate in 2021 and less than one thousand tonnes a year from 2023 to 2025. Imports of Russian cathode were $ru_jun26 thousand tonnes in June 2026, $ru_jul26 thousand in July, none in August and $ru_sep26 thousand in September. $es_reg833 $es_reg2023_2878 $es_comext</p>
+
+  <h2 id="customs-misses">What the customs lines miss</h2>
+  <p><strong>Modelled.</strong> Copper content of the concentrate imported in 2025. The EU's $c_imp25 million tonnes of customs weight multiplied by Chile's 2025 ratio of fine copper to customs weight ($cont_c_pct%) gives $cont_c million tonnes of copper. Moving only the grade: KGHM's 2024 grade ($cont_lo_pct%) gives $cont_lo million and the Study Group's typical grade ($cont_hi_pct%) $cont_hi million. The company grades are for dry concentrate, while customs weight may include water, so applied to customs weight they overstate content; the EU's mix of origins is not Chile's either. The range shows how far the grade alone moves the result; it is not a measurement.</p>
+  <p>Copper also enters the EU inside cables, motors, transformers, vehicles and electronics, which the lines here do not count. No sourced factor for the copper content of those imports was found, so the gap is named and not sized. The <a href="../grid-chain/grid-chain">electricity-grid study</a> reports insulated cable and wire rod for the grid. Copper processed under contract for a foreign owner is recorded as ordinary trade in these tables and cannot be told apart.</p>
+
+  <h2 id="unknown">What is not known for Europe</h2>
+  <p>Output by plant is missing for Aurubis's Berango plant, for Kovohuty in Slovakia, for Montanwerke Brixlegg after 2022 (USGS gives Austria's refinery output for 2023 and 2024) and for Umicore's copper at Hoboken; Boliden's anode output before 2024 was not found. KGHM does not split its Głogów output between the two smelters. Mines in Portugal (Aljustrel), Bulgaria (Asarel-Medet, Ellatzite) and Romania (Roșia Poieni) publish no copper output in the documents read. The copper content of each member state's concentrate imports, and the copper content of scrap, are not published.</p>
+
+  <h2>The world chain: mine, smelter, refinery and trade</h2>
+  <p>Copper reaches its users by two routes. Most of it leaves the mine as concentrate (customs code 2603), which a smelter turns into unrefined copper and anodes (7402) and a refinery into cathode (7403.11). The rest is leached and electrowon at the mine into cathode, a route that never passes a smelter: USGS counts $sx_22 million of the $mine_22 million tonnes mined in 2022 this way. Scrap (7404) is fed back at the smelter, the refinery or the fabricator. This note keeps mine output, smelter output, refinery output and each traded form apart, and reports which suppliers six large importing markets rely on. Production figures are tonnes of copper; trade figures are customs weight, which for concentrate is the weight of the concentrate and not of the copper in it. $s_myb2022 $s_wco_ch74 $s_wco_ch26</p>
+  <p><strong>Finding.</strong> The stage with one large holder is smelting and refining. China had $cn of 2024 mine output but $cn_sm22 of smelter output in 2022, $cn_rf24 of refinery output in 2024 and an estimated $cn_rf25 in 2025; in $trade_year it took $cn_c of the concentrate traded across borders. Mining is led by Chile, with $cl, and the five largest producers had $top5_24 of world output, against $top5_00 in 2000. The previous version of this page called copper's constraint “a clock, not a map”: the time it takes to open mines. That reading rests on a projection by one agency. The IEA projects mined supply about 25% short of requirements in 2035, while the International Copper Study Group forecasts refined surpluses for 2026 and 2027 and the Australian government a balanced refined market in 2031. All three are forecasts, set side by side below. $s_mcs2026 $s_myb2022 $s_baci $s_iea2026 $s_icsg_forecast $s_req</p>
   <figure class="plot">
     <div class="plot-wrap">$chart_stages</div>
     <figcaption class="note">China's share at each stage. Navy bars are output in tonnes of copper (USGS); teal bars are China's share of world imports by customs weight (BACI); the amber bar is China's share of world use of refined copper, an International Copper Study Group figure printed in the USGS yearbook. Smelter output by country is not published by USGS after 2022.</figcaption>
@@ -62,7 +222,7 @@ $history_rows
       </tbody>
     </table>
   </div>
-  <p>World output rose from $world_00 million tonnes in 2000 to $world_24 million in 2024. In 2000 the largest producer held $h00_cl, and in 2015 $h15_cl. The DR Congo went from under 1% to $cd and Peru from $h00_pe to $pe. Chile, the DR Congo and Peru together held $h00_t3 in 2000 and $h24_t3 in 2024, and the five largest producers of each year $top5_00 and $top5_24. The leader's share fell; the share of the leading group did not. The previous page drew Chile, the DR Congo and Peru from the atlas's own mine series; its figures are no more than $old_gap points from the USGS tables in any year shown. $s_myb2003 $s_myb2007 $s_myb2012 $s_myb2017 $s_myb2022 $s_mcs2025 $s_mcs2026</p>
+  <p>World output rose from $world_00 million tonnes in 2000 to $world_24 million in 2024. In 2000 the largest producer held $h00_cl, and in 2015 $h15_cl. The DR Congo went from under 1% to $cd and Peru from $h00_pe to $pe. Chile, the DR Congo and Peru together held $h00_t3 in 2000 and $h24_t3 in 2024, and the five largest producers of each year $top5_00 and $top5_24. The leader's share fell, and so did that of the five largest; the share of the three leading countries of 2024 rose. The previous page drew Chile, the DR Congo and Peru from the atlas's own mine series; its figures are no more than $old_gap points from the USGS tables in any year shown. $s_myb2003 $s_myb2007 $s_myb2012 $s_myb2017 $s_myb2022 $s_mcs2025 $s_mcs2026</p>
 
   <h2>Copper from the DR Congo leaves mostly as cathode, from Chile and Peru mostly as concentrate</h2>
   <p>In 2022, $sx_world of world output was leached and electrowon at the mine. The share was $sx_cd in the DR Congo, $sx_cl in Chile and under 5% in Peru (USGS table 20). The IEA, using a consultancy's data for 2025, writes: “$q_iea_drc_acid” It also writes: “$q_iea_sxew” The two sources give different years, and this note does not reconcile them. The route shows in trade. In $trade_year the DR Congo shipped $cd_ref_x of the refined copper traded by weight and $cd_conc_x of the concentrate. Chile shipped $cl_conc_x of the concentrate and $cl_ref_x of the refined copper, and Peru $pe_conc_x of the concentrate. $s_myb2022 $s_iea2026 $s_baci</p>
@@ -70,10 +230,10 @@ $history_rows
   <h2>Smelting and refining: China's share rose from about a tenth in 2000 to about half</h2>
   <p>USGS publishes separate tables for smelters and refineries. Refinery output includes electrowon copper made at mines and refined copper made from scrap, so it is larger: $rf_world million tonnes in 2022, against $sm_world million from smelters. China had $cn_sm22 of smelter output and $cn_rf22 of refinery output in 2022, against $cn_sm18 and $cn_rf18 in 2018. In 2000 it had $cn_rf00 of refinery output and $cn_sm00 of smelter output, the latter by gross weight, the basis of that year's table. The 2026 summary gives $cn_rf24 for 2024, revised from a first estimate of $cn_rf24_first, and an estimated $cn_rf25 for 2025. The yearbook for 2022 states that “$q_myb_refinery”. After China came the DR Congo ($cd_rf24 of 2024 refinery output), Chile ($cl_rf24) and Japan ($jp_rf24). Among smelters in 2022 Japan had $jp_sm22, Chile $cl_sm22, Russia $ru_sm22, Zambia $zm_sm22, South Korea $kr_sm22 and India $in_sm22. In the atlas's own data layer the copper series labelled processed is refinery output and matches the USGS refinery table; smelter output is kept as a stage of its own. $s_myb2003 $s_myb2022 $s_mcs2025 $s_mcs2026</p>
   <p>The IEA, using a consultancy's data, writes: “$q_iea_smelter” It adds that “$q_iea_refining_capacity”. Its supply table gives China $iea_cn_ref25 of refined output in 2025 and, in its base case, $iea_cn_ref40 in 2040. The Australian government writes of expanding capacity in China, from $req_cn25 million tonnes in 2025 to more than $req_cn31 million by 2031, without saying whether the figures are capacity or output. $s_iea2026 $s_req</p>
-  <p>Most of the feed comes from abroad. China mined $cn_mine_22 million tonnes of copper in 2022 and refined $cn_prim_22 million from primary feed, $cn_ratio times as much; another $cn_sec22 of its refined output was made from scrap. The difference was met from imported concentrate, blister and anodes and from stocks, which the tables do not separate. China also uses more refined copper than it makes. The yearbook, citing the International Copper Study Group, writes that “$q_myb_usage” in 2022, and the Group writes now that “$q_icsg_china” The IEA notes: “$q_iea_net_importer” $s_myb2022 $s_icsg_monthly $s_iea2026</p>
+  <p>Most of the feed comes from abroad. China mined $cn_mine_22 million tonnes of copper in 2022 and refined $cn_prim_22 million from primary feed, $cn_ratio times as much; another $cn_sec22 of its refined output was made from scrap. The tables do not show how the difference was met: from imported concentrate, from imported blister and anodes, or from stocks. China also uses more refined copper than it makes. The yearbook, citing the International Copper Study Group, writes that “$q_myb_usage” in 2022, and the Group writes now that “$q_icsg_china” The IEA notes: “$q_iea_net_importer” $s_myb2022 $s_icsg_monthly $s_iea2026</p>
   <p>Smelters earn a fee for processing concentrate, and the fee has fallen. The IEA writes: “$q_iea_tc” and “$q_iea_utilisation” It records that “$q_iea_cuts” The Australian government reports treatment and refining charges below minus US$$100 a tonne in recent months, with higher by-product credits lifting smelters' revenue margins. These are statements of market conditions; this note does not test them. $s_iea2026 $s_req</p>
 
-  <h2>China takes two-thirds of traded concentrate; Chile and Peru ship half</h2>
+  <h2>China takes two-thirds of traded concentrate; Chile and Peru ship over half</h2>
   <p>In $trade_year, $c_world million tonnes of copper concentrate crossed a border, by gross weight. Chile shipped $cl_conc_x and Peru $pe_conc_x. China took $cn_c of imports, against $cn_c_base in $base_year; Japan took $jp_c, South Korea $kr_c and India $in_c. Of Chile's shipments $cl_to_cn went to China, against $cl_to_cn_base in $base_year, and of Peru's $pe_to_cn. Chile was the largest supplier of Japan ($jp_cl of its imports), South Korea ($kr_cl), India ($in_cl) and China ($cn_cl, with Peru at $cn_pe). The EU bought $eu_br of its concentrate from Brazil, $eu_pe from Peru and $eu_cl from Chile. The United States imported $us_c_t tonnes: it exports concentrate, $us_c_x thousand tonnes of copper content in 2024 by USGS figures. $s_baci $s_mcs2026</p>
   <p class="note">BACI records, for 2019 to 2022, between $png_lo and $png_hi million tonnes a year of concentrate shipped from Papua New Guinea to the Philippines and North Korea, at no more than $png_uv US dollars a tonne. USGS puts Papua New Guinea's whole copper output at $png_mine tonnes of copper in 2022. These tonnages cannot be right, so this note compares $trade_year with $base_year and uses no world concentrate totals for 2019 to 2022. In $trade_year less than 0.5% of the recorded tonnage was priced below US$$300 a tonne. $s_baci $s_myb2022</p>
 
@@ -123,10 +283,10 @@ $forecast_rows
   <p>On substitution, USGS writes: “$q_mcs_substitutes” The IEA writes: “$q_iea_aluminium” Among aluminium's constraints it lists “$q_iea_conductivity”. The <a href="../aluminium-chain/aluminium-chain">aluminium study</a> reports where that metal is made and traded, and the <a href="../grid-chain/grid-chain">electricity-grid study</a> and the note on <a href="../grid-exposure">Europe's grid supply</a> treat the equipment in which the two metals compete. $s_mcs2026 $s_iea2026</p>
 
   <h2>Figures for the United States only</h2>
-  <p>USGS gives several figures for the United States alone. Net import reliance for refined copper was $us_nir24 of apparent consumption in 2024 and an estimated $us_nir25 in 2025, when refined imports rose from $us_ri24 to $us_ri25 thousand tonnes. US mine output was $us_mine24 thousand tonnes in 2024 and an estimated $us_mine25 in 2025. Figures of the Copper Development Association, an industry association, quoted by USGS, put US copper use at $us_build in building construction, $us_elec in electrical and electronic products, $us_trans in transportation equipment, $us_cons in consumer and general products and $us_mach in industrial machinery. “$q_mcs_scrap”. On the 2025 price, USGS writes: “$q_mcs_tariffs” The IEA writes: “$q_iea_tariff” Copper was added to the US list of critical minerals published on 7 November 2025. These figures describe the United States and no other market. $s_mcs2026 $s_iea2026</p>
+  <p>USGS gives several figures for the United States alone. Net import reliance for refined copper was $us_nir24 of apparent consumption in 2024 and an estimated $us_nir25 in 2025, when refined imports rose from $us_ri24 to $us_ri25 thousand tonnes. US mine output was $us_mine24 thousand tonnes in 2024 and an estimated $us_mine25 in 2025. Figures of the Copper Development Association, an industry association, quoted by USGS, put US copper use (USGS gives no year for these shares) at $us_build in building construction, $us_elec in electrical and electronic products, $us_trans in transportation equipment, $us_cons in consumer and general products and $us_mach in industrial machinery. In 2025, USGS writes, “$q_mcs_scrap”. On the 2025 price, USGS writes: “$q_mcs_tariffs” The IEA writes: “$q_iea_tariff” Copper was added to the US list of critical minerals published on 7 November 2025. These figures describe the United States and no other market. $s_mcs2026 $s_iea2026</p>
 
   <h2>What the customs records cover</h2>
-  <p>Customs records the copper chain under five headings that matter here. Concentrate is 2603.00, “$q_hs_2603” Smelter output is 7402.00, “$q_hs_7402” Refined copper is 7403.11 to 7403.19, of which cathode is 7403.11. Scrap is 7404.00, “$q_hs_7404” Wire of refined copper over 6 mm is 7408.11. The table gives the tonnage of each in $base_year and $trade_year. $s_wco_ch26 $s_wco_ch74 $s_baci</p>
+  <p>Customs records the copper chain under five headings that matter here. Concentrate is 2603.00, “$q_hs_2603” Unrefined copper and anodes, the smelter's product, are 7402.00, “$q_hs_7402” Refined copper is 7403.11 to 7403.19, of which cathode is 7403.11. Scrap is 7404.00, “$q_hs_7404” Wire of refined copper over 6 mm is 7408.11. The table gives the tonnage of each in $base_year and $trade_year. $s_wco_ch26 $s_wco_ch74 $s_baci</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Customs codes used">
     <table>
       <caption>Customs codes used in this note, world trade in thousand tonnes by customs weight, and the leading exporter in $trade_year. BACI.</caption>
@@ -151,16 +311,20 @@ $trade_rows
   </div>
 
   <h2>What remains open</h2>
-  <p>Mine, smelter and refinery output and trade by weight are measured. Several things are not. USGS publishes smelter output by country only to 2022, and the IEA's figure for 2025 rests on a consultancy's data. Concentrate trade is gross weight, and this note does not convert it to copper content. The tables do not say how much of China's primary refined copper came from imported concentrate and how much from imported blister and anodes. Where Zambian blister recorded as going to Switzerland was delivered, and what the refined copper recorded from the Republic of the Congo is, are not known from the sources read. Stocks held by producers, traders and China's state reserve are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one. The supply outlook is a set of forecasts that disagree.</p>
+  <p>Mine, smelter and refinery output are reported by companies and governments or estimated by USGS, and trade is recorded by weight. Several things are not recorded. USGS publishes smelter output by country only to 2022, and the IEA's figure for 2025 rests on a consultancy's data. World concentrate trade is gross weight, and this note does not convert it to copper content; the EU's imports are converted above, as a Modelled range. The tables do not say how much of China's primary refined copper came from imported concentrate and how much from imported blister and anodes. Where Zambian blister recorded as going to Switzerland was delivered, and what the refined copper recorded from the Republic of the Congo is, are not known from the sources read. Stocks held by producers, traders and China's state reserve are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one. The supply outlook is a set of forecasts that disagree.</p>
+
+  <h2>Revision note · 13 December 2026</h2>
+  <p>This revision adds Europe. The page of 29 November treated the EU as one of six importing markets and named no European plant. It now opens with the EU's own trade by form, origin and member state from Eurostat Comext (2019 to September 2026), sold production from PRODCOM, a register of the EU's smelters, refineries and mines from company reports, the copper content of concentrate as reported, the record of two disruptions (Panama and Indonesia, 2023 to 2026; Russian refined copper, 2022 to 2026, with the EU's import bans of December 2023, April 2026 and July 2026), and a Modelled conversion of the EU's concentrate imports into copper. The scrap heading is now read as its three EU lines. The world account below is unchanged, apart from one sentence in “What remains open”. The page of 29 November said of the fall in the EU's purchases of Russian refined copper: “The record does not show why.” That still holds; the monthly record now shows that the fall came in early 2023, before any EU measure on refined copper. The <a href="PRODUCTION.md">claim register</a> lists each addition.</p>
 
   <h2>Revision note · 29 November 2026</h2>
-  <p>The previous overview was headed “The copper chokepoint is a clock, not a map”. It held that copper mining was spread and diversifying, that refining in China was the one concentrated stage, and that the binding limit was time: demand rising about 30% by 2040 against a mine pipeline about 30% short by 2035, with mines taking 10 to 20 years to open. This revision tests that reading. The map matters: China had about half of smelter and refinery output and two-thirds of concentrate imports, and the three largest mining countries of 2024 hold a larger share than in 2000. The clock is one agency's projection, which that agency narrowed from 30% to 25% this year and which the Study Group and the Australian government do not share for the years they cover; it is now reported as a forecast beside the others. The page also adds smelter output, the electrowon route, trade by weight for concentrate, blister, refined copper, scrap and wire rod with each market's suppliers, and figures for the United States only. It drops a figure for the copper in electric cars and a deficit of more than 6 million tonnes a year, which were not found in the sources read. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+  <p>The previous overview was headed “The copper chokepoint is a clock, not a map”. It held that copper mining was spread and diversifying, that refining in China was the one concentrated stage, and that the binding limit was time: demand rising about 30% by 2040 against a mine pipeline about 30% short by 2035, with mines taking 10 to 20 years to open. This revision tests that reading. The map matters: China had about half of smelter and refinery output and two-thirds of concentrate imports, and the three largest mining countries of 2024 hold a larger share than in 2000. The clock is one agency's projection of mined supply in 2035, which that agency narrowed from 30% to 25% this year; the Study Group and the Australian government forecast refined copper for nearer years, and all three are now reported side by side. The page also adds smelter output, the electrowon route, trade by weight for concentrate, blister, refined copper, scrap and wire rod with each market's suppliers, and figures for the United States only. It drops a figure for the copper in electric cars and a deficit of more than 6 million tonnes a year, which were not found in the sources read. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
 
   <h2>Sources and downloads</h2>
   <ul>
 $references
+$eu_refs
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/copper_chain.json">evidence and calculations</a>, the <a href="out/copper_exposure.json">trade by weight and by market</a> and the <a href="out/copper_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/copper_chain.json">evidence and calculations</a>, the <a href="out/copper_exposure.json">trade by weight and by market</a>, the <a href="out/copper_trade.json">frozen trade extract by value</a> and, for the European sections, the <a href="data/README.md">Eurostat tables and registers in data/</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../aluminium-chain/aluminium-chain">Aluminium chain</a><br><a href="../grid-chain/grid-chain">Electricity-grid chain</a><br><a href="../grid-exposure">Europe's grid supply</a><br><a href="../nickel-chain/nickel-chain">Nickel chain</a></div><div><h4>Evidence</h4><a href="out/copper_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

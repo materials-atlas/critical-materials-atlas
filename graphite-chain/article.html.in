@@ -19,6 +19,11 @@
   .plot-wrap { overflow-x: auto; }
   .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
   blockquote.src { margin: .8rem 0; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--acc); }
+  th.grp { text-align: left; background: rgba(14,124,116,.08); font-weight: 600; }
+  .table-wrap th[scope="row"] { min-width: 11rem; }
+  ul.findings li { margin: .45rem 0; }
+  .cls { color: var(--mut); font-size: .92em; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style>
 </head>
 <body>
@@ -30,11 +35,138 @@
   <div class="eyebrow">Graphite · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Graphite reaches industry by two routes. Natural graphite is mined as crystalline flake, as finer amorphous graphite or, in Sri Lanka only, as vein graphite. Synthetic graphite is made by baking and graphitising petroleum or needle coke. USGS lists batteries, brake linings, lubricants, powdered metals, refractories and steelmaking among the uses of natural graphite. Synthetic graphite also goes into batteries, and into the electrodes of electric arc furnaces: “$q_electrode” In a lithium-ion cell the negative electrode, the anode, is mostly graphite. For natural graphite this means a further stage: “$q_spg_def” Synthetic graphite is made into anode material directly. This note keeps four things apart: natural graphite at the mine, synthetic graphite, spherical and coated anode material, and electrodes. Cell making and the anode inside the cell are covered by the atlas's <a href="../battery-chain/battery-chain">battery-chain study</a> and are not repeated here. $s_mcs2026 $s_myb2022</p>
-  <p><strong>Finding.</strong> China leads every stage that is measured, but the stages are measured in different ways, and its share runs from about two-thirds to over 95% in production and from about a third to two-thirds in the trade of natural flake and synthetic graphite. On USGS figures China had $cn24 of the natural graphite mined in 2024. Synthetic graphite is the larger route by weight: the IEA puts its output above 4.3 million tonnes in 2024, against $w24_t million tonnes of natural graphite in the USGS table. For battery-grade graphite the IEA puts China's share above 95%. In trade the picture differs by form: in $trade_year China sold $fl_cn of the natural graphite in powder or flakes traded, by weight, and $sy_cn of the artificial graphite, up from $sy_cn_base in $base_year. China's recorded flake exports, $cn_exp tonnes in $trade_year, were small beside its output, while its artificial graphite made up $sy_jp, $sy_kr and $sy_in of what Japan, South Korea and India bought. China's imports of flake fell from $cn_imp_base tonnes in $base_year to $cn_imp in $trade_year, and Mozambique, which sent $mz_cn_base of its flake exports to China in $base_year, sent $mz_cn in $trade_year. $s_mcs2026 $s_iea_gcmo2025 $s_baci</p>
+  <p>Graphite reaches industry by two routes. Natural graphite is mined as crystalline flake, as finer amorphous graphite or, in Sri Lanka only, as vein graphite. Synthetic graphite is made by baking and graphitising petroleum or needle coke. USGS lists batteries, brake linings, lubricants, powdered metals, refractories and steelmaking among the uses of natural graphite. Synthetic graphite also goes into batteries, and into the electrodes of electric arc furnaces: “$q_electrode” In a lithium-ion cell the negative electrode, the anode, is mostly graphite. For natural graphite this means a further stage: “$q_spg_def” Synthetic graphite does not pass through the spherical purified graphite step. This note keeps four things apart: natural graphite at the mine, synthetic graphite, spherical and coated anode material, and electrodes. Cell making and the anode inside the cell are covered by the atlas's <a href="../battery-chain/battery-chain">battery-chain study</a> and are not repeated here. $s_mcs2026 $s_myb2022</p>
+  <h2 id="findings">Findings</h2>
+  <p class="note">Each finding gives its class: official statistic, legal text, company statement, trade press, or Modelled. Tonnes are customs net mass or reported production of the product, not carbon content. The EU is the 27 member states, with trade between them left out.</p>
+  <ul class="findings">
+    <li>In 2025 the EU imported $art_t tonnes of artificial graphite from outside the EU, $art_cn of it of Chinese origin by mass ($art_cn_v by value), and $eu_fl_t tonnes of natural graphite in powder or flakes, $eu_fl_cn of Chinese origin. Imports of natural flake were $fl_t22 tonnes in 2022. <span class="cls">(Official statistic, Eurostat Comext.)</span></li>
+    <li>Since 1 January 2026 the Combined Nomenclature has a line for artificial graphite powders with 0.05% ash or less. In January to September 2026 it held $low_t tonnes, $low_cn of Chinese origin, and $low_pl of it was declared in Poland. The legal text names an ash content, not a use. <span class="cls">(Legal text; official statistic.)</span></li>
+    <li>The EU mines little natural graphite. The USGS gives Germany $eu_mine_de tonnes and Austria $eu_mine_at tonnes for 2025, against $no_mine25 tonnes, an estimate, in Norway; Sweden produced no graphite concentrate from 2016 to 2024. The PRODCOM figure of about $nat_prod tonnes of “natural graphite” sold in the EU in 2025, at EUR $nat_prod_uv a kilogram, is not mine output. <span class="cls">(Official statistics.)</span></li>
+    <li>No plant in the EU-27 in this note's register makes battery anode material at commercial scale. SGL Carbon stopped making graphite anode material in Poland in March 2025, Tokai COBEX paused its battery graphite project in France the same month, and a Chinese company cancelled a planned 100,000-tonne anode plant in Sweden in December 2024. Talga's refinery in Luleå, designed for 19,500 tonnes a year, targets an investment decision in early 2027. Vianode's plant in Norway is rated at 2,000 tonnes a year when fully ramped up; no output is published. <span class="cls">(Company statements; official documents; trade press.)</span></li>
+    <li>For electrodes for electric furnaces the EU sells more than it buys, by mass and by value: $el_exp tonnes exported against $el_imp tonnes imported in 2025, and PRODCOM puts sold production at about $el_prod tonnes, rounded to the nearest $el_prod_base. The line mixes graphite and carbon electrodes: $eu_el_nl of the exports left from the Netherlands at EUR $el_nl_uv a kilogram, against EUR $el_es_uv for Spain's. <span class="cls">(Official statistics.)</span></li>
+    <li>After China's licensing of graphite exports applied on 1 December 2023, EU imports of Chinese artificial graphite in December 2023 to May 2024 were $ep_art lower than a year earlier, while Chinese natural flake was $ep_nat higher, with $ep_jan tonnes in January 2024 and $ep_mar in March. The unit value of Chinese artificial graphite fell from EUR $uv23 a kilogram in 2023 to EUR $uv25 in 2025. The record does not show why. <span class="cls">(Official statistic.)</span></li>
+    <li>Mozambique sent the EU $mz24 tonnes of natural flake in 2024 and $mz25 in 2025, none of it from March to August 2025; the USGS reports that the Balama mine was suspended from late 2024 until June 2025. Madagascar sent $eu_mg25 tonnes in 2025. <span class="cls">(Official statistic; USGS.)</span></li>
+    <li>Graphite inside imported lithium-ion accumulators is in no graphite line. The $acc_t tonnes of accumulators imported in 2025 held about $g_low to $g_mid tonnes of graphite at two car-pack shares, more than the $direct_t tonnes of the two main graphite lines together; at the anode-coating share of one measured cell, which also counts binder and additive, the figure is $g_high tonnes. <span class="cls">(Modelled.)</span></li>
+  </ul>
+
+  <h2 id="europe-imports">What the EU imports, and from whom</h2>
+  <p>The table answers what the EU buys from outside the EU in each graphite line, from which origins, and whether it sells more than it buys. Each line is a customs line, not a product grade: the next section shows what each one holds. Declared origin is the origin of the good, not of its inputs. $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports of graphite by customs line">
+    <table>
+      <caption>EU-27 imports from outside the EU by CN line: tonnes of product, value, value per kilogram, China's share by mass and by value, the three leading origins by mass, and exports to outside the EU. 2025, except the two artificial-graphite lines created in 2026 (January to September 2026). Eurostat Comext DS-045409, data of 13 November 2026, monthly figures summed.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Period</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">EUR per kg</th><th scope="col" class="n">China, mass</th><th scope="col" class="n">China, value</th><th scope="col">Leading origins, by mass</th><th scope="col" class="n">Exports, tonnes</th></tr></thead>
+      <tbody>
+$eu_line_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Artificial graphite is the graphite line of largest value. China's share of it by mass was $art_cn19 in 2019 and $art_cn in 2025, and the line held $art_t22 tonnes in 2022 and $art_t23 in 2023. The EU also exported $art_exp tonnes of artificial graphite in 2025; exports can include re-exports, and PRODCOM (below) records sold production in several member states. Natural flake came from $fl_top. Lines beside the two main ones tell other stories. Electrode paste ($paste_t tonnes) came from $paste_top, and the EU exported $paste_exp tonnes. Graphite and carbon preparations ($prep_t tonnes, EUR $prep_uv a kilogram) came from $prep_top; Iceland, which the USGS does not list as a graphite producer, was not among the four largest origins in any year before 2024. Other electrodes ($oel_t tonnes, EUR $oel_uv a kilogram) were $oel_cn Chinese. Machined graphite and carbon articles were $art68_t tonnes worth EUR $art68_eur million, $art68_cn Chinese by mass, and the EU exported $art68_exp tonnes. One record is out of line: in 2023 the line for other natural graphite holds $no23_t tonnes, of which $no23_no tonnes from Norway declared at a total value of EUR $no23_no_eur, against at most $no_other_max tonnes in any other year since 2019. That year of that line is not used on this page.</p>
+
+  <h3>Which member states declare the imports</h3>
+  <p>The table answers where in the EU each line enters. The member state is where the import is declared, which need not be where the graphite is used. $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU graphite imports by member state">
+    <table>
+      <caption>Imports from outside the EU by declaring member state: the four largest, each with its share of the EU total and the Chinese share of its own imports, by mass. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Period</th><th scope="col" class="n">EU tonnes</th><th scope="col">Largest declaring member states</th></tr></thead>
+      <tbody>
+$eu_member_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The low-ash artificial graphite powders enter almost all through Poland, one of the two member states with the largest stated operating cell capacity in the <a href="../battery-chain/battery-chain">battery-chain study</a>'s register; the record names no plant. Artificial graphite as a whole spreads across Hungary, Germany and Poland. Italy declared the largest share of furnace-electrode imports.</p>
+
+  <h2 id="lines">What the customs lines hold</h2>
+  <p>The table answers which product each line records, read in its legal text, and where a finer line exists in another schedule. None of the lines measures carbon content. $s_cn_file $s_wco2022</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Legal texts of the graphite customs lines">
+    <table>
+      <caption>EU Combined Nomenclature lines used on this page, with the legal text as published by Eurostat, what the line holds, and finer lines elsewhere. Read 13 December 2026.</caption>
+      <thead><tr><th scope="col">CN line</th><th scope="col">Legal text</th><th scope="col">What it holds</th><th scope="col">Finer lines</th></tr></thead>
+      <tbody>
+$legal_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The 2026 split is the first division of the EU line for artificial graphite since 1988, and it separates a high-purity class: in January to September 2026 the low-ash powders were $low_t tonnes at EUR $low_uv a kilogram and $low_cn Chinese, and the rest $oth_t tonnes at EUR $oth_uv and $oth_cn Chinese. The text names ash content, not use, so the low-ash line bounds imported synthetic anode powder from above only if all such powder is declared there, which the record does not show. Natural graphite has no such split: flake concentrate and spherical graphite declared as natural graphite in powder or flakes share 2504 10 00. The United States has gone further. The US International Trade Commission writes: “$q_us_lines” It adds: “$q_us_split” Its import data use those numbers, “$q_us_mixed” It also records: “$q_us_surface”, that is, within the artificial-graphite subheading. Whether EU customs place coated natural graphite under 3801 or 2504 was not checked for this note. $s_cn_file $s_usitc_aam</p>
+  <p>The furnace-electrode line is one line for two industries. Graphite electrodes for electric arc steel furnaces and carbon electrodes for other furnaces share 8545 11 00, and the WCO text has no finer six-digit split. In 2025, $eu_el_nl of EU exports under the line left from the Netherlands at EUR $el_nl_uv a kilogram, while Spain's exports were valued at EUR $el_es_uv and France's at EUR $el_fr_uv. The low value is consistent with carbon rather than graphite electrodes, but the record does not say which. $s_comext</p>
+
+  <h2 id="output">What Europe produces</h2>
+  <p><strong>Mines.</strong> The USGS 2026 edition gives the EU two producing countries for 2025, as estimates: Germany $eu_mine_de tonnes and Austria $eu_mine_at tonnes, together $eu_mine_total tonnes, against $eu_fl_t tonnes of natural flake imported. Norway, outside the EU, is listed at $no_mine24 tonnes for 2024 and $no_mine25 tonnes for 2025 (estimate). The Geological Survey of Sweden records no graphite concentrate from 2016 to 2024. $s_mcs2026 $s_sgu_2024</p>
+  <p><strong>Sold production.</strong> The table answers how much the EU's own plants sold, as far as PRODCOM shows it. PRODCOM counts production sold by plants in each member state, rounds or estimates the EU totals and withholds confidential national figures; its codes are not the customs lines. $s_prodcom</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU sold production of graphite products">
+    <table>
+      <caption>EU-27 sold production by PRODCOM code, 2025: quantity and value as published (with Eurostat's rounding or estimate flag), member states with a published quantity, member states with figures withheld, and PRODCOM's own import and export columns. Eurostat PRODCOM DS-059367, update of 27 November 2026.</caption>
+      <thead><tr><th scope="col">Product (PRODCOM code)</th><th scope="col">Year</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR million</th><th scope="col">Published member states</th><th scope="col">Withheld, in whole or part</th><th scope="col" class="n">Imports, t</th><th scope="col" class="n">Exports, t</th></tr></thead>
+      <tbody>
+$prodcom_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Three readings follow, each with its limit. For furnace electrodes, sold production of about $el_prod tonnes is several times the $el_imp tonnes imported; Spain reported $el_es_t tonnes, France $el_fr_t and Slovakia $el_sk_t, and figures for $el_conf are withheld in whole or part. The series is weak year to year: it reads $el_p19 tonnes for 2019 and $el_p22 for 2022, a year in which recorded exports were $el_x22 tonnes, so it gives an order of magnitude, not a measurement. For artificial graphite and preparations, sold production was about $art_prod tonnes (rounded to the nearest $art_prod_base) worth EUR $art_prod_eur million; Germany reported $art_de_t tonnes worth EUR $art_de_eur million, about EUR $art_de_uv a kilogram, a value of specialty graphite rather than of anode powder, and Poland $art_pl_t tonnes and Spain $art_es_t. For natural graphite, the published “sold production” of about $nat_prod tonnes ($nat_prod24 tonnes in 2024) at EUR $nat_prod_uv a kilogram cannot be mine output, which is $eu_mine_total tonnes; the published national figures are $nat_pub, and figures for $nat_conf are withheld in whole or part. The record does not show what is counted. France reported $nat_fr tonnes for 2025; the British Geological Survey lists France at 39,282 tonnes for 2024 (below), while the USGS lists no French producer. Whether the two figures rest on the same reporting was not checked. $s_prodcom</p>
+
+  <h2 id="plants">The plant register</h2>
+  <p>The table answers which plants exist at each stage, which are running, and what they produce. Capacity and output are kept apart: a nameplate is not output, and where only a country total is published the record says so. Status carries its date and the class of its source. Norway and Switzerland are shown apart from the EU-27. Sources are listed in the <a href="data/plants.json">register file</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Register of graphite plants in Europe">
+    <table>
+      <caption>Graphite plants and projects in the EU-27, Norway and Switzerland, by stage, as of the latest saved source. Compiled 13 December 2026 from USGS Minerals Yearbook 2024 country chapters, national geological surveys, European Commission decisions, company statements and trade press.</caption>
+      <thead><tr><th scope="col">Operator and place</th><th scope="col">Status (class, date)</th><th scope="col">Capacity</th><th scope="col">Output</th></tr></thead>
+      <tbody>
+$plant_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Three things stand out. First, the EU's operating graphite industry is at the two ends of the chain: a few hundred tonnes of mined flake and processing of imported natural graphite in Germany and Austria, and furnace-electrode and specialty graphite plants in France, Spain, Austria, Germany and Poland. Second, battery anode material in the EU is a list of plans, closures and pauses, beside one qualification plant of 50 tonnes a year (Talga, Luleå). The IEA writes: “$q_iea26_scaled” It adds: “$q_iea26_equip”. Third, the Commission selected $sp25 graphite projects among $sp25_total strategic projects in March 2025 (“$q_sp25”) and $sp26 among $sp26_total in October 2026 (“$q_sp26”); eight of the fifteen are recycling, multi-metal or substitution projects. $s_iea_gcmo2026 $s_ec_ip_25_864 $s_ec_ip_26_2113</p>
+  <p>Two Chinese anode makers have planned plants in the Nordic EU. A Finnish environmental assessment concluded on 30 June 2025 for a plant of Shanshan New Material near Vaasa, assessed at 20,000 or 100,000 tonnes of anode material a year, fed with coke, spherical graphite refined from natural graphite, and bitumen. A plant of Shanghai Putailai in Sundsvall, planned at 100,000 tonnes a year, was cancelled in December 2024 after Sweden's Inspectorate of Strategic Products set additional requirements under the investment-screening law. Whether these are the projects the USGS means when it writes that Chinese companies were developing or considering facilities in Finland and Sweden is not stated. $s_ely_shanshan $s_yicai_putailai</p>
+
+  <h2 id="practice">Technical parameters in practice</h2>
+  <p>The table answers what the figures used on this page are: measured, official, a company's word, or a design value. The battery-material figures are the ones the <a href="../battery-chain/battery-chain">battery-chain study</a> uses, copied from its data tables.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Technical parameters by class">
+    <table>
+      <caption>Technical parameters behind this page, by class of evidence.</caption>
+      <thead><tr><th scope="col">Parameter</th><th scope="col">Value</th><th scope="col">Source</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$practice_rows
+      </tbody>
+    </table>
+  </div>
+  <p>None of the plants in the register publishes an anode-material yield or a flake-to-anode loss, and none publishes its own output of anode material. The IEA's equivalence of 700 kilotonnes of flake for 280 kilotonnes of refined material is a market ratio, not a plant measurement. $s_iea_gcmo2025</p>
+
+  <h2 id="episode">The record around China's licensing and Mozambique's stoppage</h2>
+  <p>The chart answers whether the EU's natural flake imports changed when China's licensing applied and when Mozambique's Balama mine was suspended. It shows declared origin by month; a shipment counts in the month it is declared, which may be weeks after it left. $s_comext</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_monthly</div>
+    <figcaption class="note">EU-27 imports of natural graphite in powder or flakes (CN 2504 10 00) from China, Madagascar and Mozambique, tonnes a month, January 2022 to September 2026; the last value of each line is printed. Eurostat Comext.</figcaption>
+  </figure>
+  <p><strong>China's licensing.</strong> Announcement 2023 No. 39 required licences for natural flake and spherical graphite and for high-grade artificial graphite from 1 December 2023 (text below). In December 2023 to May 2024 the EU imported $ep_art_a tonnes of Chinese artificial graphite, $ep_art less than the $ep_art_b tonnes of a year earlier, and $ep_nat_a tonnes of Chinese natural flake, $ep_nat more than the $ep_nat_b tonnes of a year earlier. The flake total rests on January 2024, when $ep_jan tonnes arrived (declared in $ep_jan_members); in March 2024 Chinese flake fell to $ep_mar tonnes. The USGS reported Chinese export delays early in 2024 and linked them to licensing (quoted below). The same figures for artificial graphite are in the <a href="../battery-chain/battery-chain">battery-chain study</a>, which shows them by month and member state. The unit value of Chinese artificial graphite imported into the EU was EUR $uv22 a kilogram in 2022, $uv23 in 2023, $uv25 in 2025 and $uv26 in January to September 2026 (both 2026 lines together). The IEA writes of the same years: “$q_iea26_prices” It also writes that “$q_iea26_over” Customs unit values mix grades and are not prices. $s_comext $s_iea_gcmo2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Chinese natural flake imports by member state around the licensing">
+    <table>
+      <caption>EU imports of Chinese natural graphite in powder or flakes (CN 2504 10 00) by declaring member state: December 2022 to May 2023 against December 2023 to May 2024, tonnes. Member states with at least 100 tonnes in the two windows together. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Member state</th><th scope="col" class="n">Dec 2022 to May 2023</th><th scope="col" class="n">Dec 2023 to May 2024</th><th scope="col" class="n">Change</th></tr></thead>
+      <tbody>
+$episode_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>The later controls.</strong> China's controls on graphite anode material announced in October 2025 never applied: they were suspended before they took effect, and the suspension now runs to 10 January 2027 (texts below). The IEA writes: “$q_iea26_susp” Chinese flake to the EU was between $post_min and $post_max tonnes a month from November 2025 to September 2026, against $pre_min to $pre_max tonnes a month in January to October 2025. $s_iea_gcmo2026</p>
+  <p><strong>Mozambique.</strong> The EU imported $mz22 tonnes of Mozambican flake in 2022, $mz24 in 2024 and $mz25 in 2025, with none declared from March to August 2025. The USGS writes: “$q_mozambique” The IEA writes: “$q_iea26_balama”. Of 2025 and early 2026 it writes that “$q_iea26_restr” Madagascar's flake to the EU went from $eu_mg24 tonnes in 2024 to $eu_mg25 in 2025, while total EU flake imports fell from $fl_t24 tonnes to $eu_fl_t. The record shows that Madagascar's tonnage rose as Mozambique's fell; it does not show that one replaced the other. $s_mcs2026 $s_iea_gcmo2026</p>
+
+  <h2 id="embedded">What the customs lines miss: graphite inside imported batteries</h2>
+  <p>The table answers how much graphite enters the EU inside lithium-ion accumulators, which no graphite line records. Every graphite figure in it is Modelled: an official tonnage multiplied by a share of graphite in battery mass, moved one input at a time over sourced values. The central share is a design model of a car pack; the high value is the anode coating of one measured cell, which includes binder and conductive additive and has no casing, so it overstates a pack. Cars, bicycles and devices with batteries inside are not included. $s_battery_study</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Graphite inside imported accumulators, Modelled">
+    <table>
+      <caption>Graphite inside lithium-ion accumulators imported into the EU from outside the EU, 2025. Accumulator tonnage: official statistic, Eurostat Comext, the same figure as in the battery-chain study ($acc_cn of Chinese origin). Graphite tonnes: Modelled. Cell mass of the measured cell: 295.4 Wh at 268 Wh per kg, $cell_g grams.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">Value</th><th scope="col">Result or class</th></tr></thead>
+      <tbody>
+$embedded_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Even at the low share, the graphite inside imported accumulators is larger than the direct imports of natural flake and artificial graphite together. Imported electric cars carry more; the battery-chain study sizes their batteries in kilowatt-hours. No public source read for this note splits the accumulator line into cells, modules and packs, so the share of casing in the imported mass is not known.</p>
+
+  <h2 id="world">The world picture</h2>
+  <p><strong>World picture.</strong> China leads every stage that is measured, but the stages are measured in different ways, and its share runs from about two-thirds to over 95% in production and from about a third to two-thirds in the trade of natural flake and synthetic graphite. On USGS figures China had $cn24 of the natural graphite mined in 2024. Synthetic graphite is the larger route by weight: the IEA puts its output above 4.3 million tonnes in 2024, against $w24_t million tonnes of natural graphite in the USGS table. For battery-grade graphite the IEA puts China's share above 95%. In trade the picture differs by form: in $trade_year China sold $fl_cn of the natural graphite in powder or flakes traded, by weight, and $sy_cn of the artificial graphite, up from $sy_cn_base in $base_year. China's recorded flake exports, $cn_exp tonnes in $trade_year, were small beside its output, while its artificial graphite made up $sy_jp, $sy_kr and $sy_in of what Japan, South Korea and India bought. China's imports of flake fell from $cn_imp_base tonnes in $base_year to $cn_imp in $trade_year, and Mozambique, which sent $mz_cn_base of its flake exports to China in $base_year, sent $mz_cn in $trade_year. $s_mcs2026 $s_iea_gcmo2025 $s_baci</p>
 
   <h2>Four stages, four measures</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="China's share at each stage of the graphite chain">
@@ -96,7 +228,7 @@ $china_rows
       </tbody>
     </table>
   </div>
-  <p><strong>Where African flake goes.</strong> In $base_year Mozambique exported $mz_t_base tonnes of flake and sent $mz_cn_base of it to China; Madagascar sent $mg_cn_base of its flake to China. In $trade_year Mozambique exported $mz_t tonnes, of which $mz_cn went to China; its largest buyers were $mz_top. Madagascar sent $mg_cn. Mozambique's recorded flake exports in $trade_year are larger than the $rev_mz_new tonnes USGS now gives for its 2024 output; the record does not show whether the difference is stock, reporting or the revision. China's recorded imports of flake fell from $cn_imp_base tonnes to $cn_imp, led in $trade_year by $cn_sup, while its exports went from $cn_exp_base to $cn_exp tonnes, led by $cn_dest. USGS writes of 2025: “$q_mozambique” The trade record does not show why the destinations changed. The six-digit code does not show whether the flake bought by India or Indonesia went into anode material. $s_baci $s_mcs2026</p>
+  <p><strong>Where African flake goes.</strong> In $base_year Mozambique exported $mz_t_base tonnes of flake and sent $mz_cn_base of it to China; Madagascar sent $mg_cn_base of its flake to China. In $trade_year Mozambique exported $mz_t tonnes, of which $mz_cn went to China; its largest buyers were $mz_top. Madagascar sent $mg_cn of its flake to China. Mozambique's recorded flake exports in $trade_year are larger than the $rev_mz_new tonnes USGS now gives for its 2024 output; the record does not show whether the difference is stock, reporting or the revision. China's recorded imports of flake fell from $cn_imp_base tonnes to $cn_imp, led in $trade_year by $cn_sup, while its exports went from $cn_exp_base to $cn_exp tonnes, led by $cn_dest. USGS writes of 2025: “$q_mozambique” The trade record does not show why the destinations changed. The six-digit code does not show whether the flake bought by India or Indonesia went into anode material. $s_baci $s_mcs2026</p>
 
   <h2>China's export controls: what the texts cover</h2>
   <p>On 20 October 2023 China's Ministry of Commerce and General Administration of Customs issued Announcement 2023 No. 39. It replaced temporary controls in place since 2006: “$q39_pre” ($q39_pre_en) Under it the two items below may not be exported without a licence. $s_mofcom39</p>
@@ -109,7 +241,7 @@ $item_rows
       </tbody>
     </table>
   </div>
-  <p>Clause 2 lifted the rest of the 2006 list: “$q39_c2” ($q39_c2_en) Clause 9 reads: “$q39_force” ($q39_force_en) The controlled items therefore cover natural flake and spherical graphite as such, whatever their purity, and synthetic graphite only above the stated purity, strength and density. Amorphous natural graphite is not named. In world trade the reference codes of the natural-graphite item fall within 250410, 380190, 382499 and 681519, and those of the synthetic item within 380110, 380190 and 681519. Only part of 380110 is covered, by purity, strength and density, so the trade tables above cannot show how much of the synthetic graphite traded needed a licence. $s_mofcom39</p>
+  <p>Clause 2 lifted the rest of the 2006 list: “$q39_c2” ($q39_c2_en) Clause 9 reads: “$q39_force” ($q39_force_en) The controlled items therefore cover natural flake graphite and its products, spheroidised graphite included, whatever their purity, and synthetic graphite only above the stated purity, strength and density. Amorphous natural graphite is not named. In world trade the reference codes of the natural-graphite item fall within 250410, 380190, 382499 and 681519, and those of the synthetic item within 380110, 380190 and 681519. Only part of 380110 is covered, by purity, strength and density, so the trade tables above cannot show how much of the synthetic graphite traded needed a licence. $s_mofcom39</p>
   <p>USGS reported a fall in China's exports in the months that followed: “$q_ce_flake” It added: “$q_ce_early” and “$q_ce_lic” For spherical graphite: “$q_ce_sph” The IEA writes of the licences: “$q_permits” $s_mcs2025 $s_iea_gcmo2025</p>
   <p>On 3 December 2024 Announcement 2024 No. 46 added, in clause 2: “$q46” ($q46_en) That clause was suspended by Announcement 2025 No. 72: “$q72” ($q72_en) On 24 November 2026 the Ministry published Announcement 2026 No. 59, dated 23 November: “$q59” ($q59_en) $s_mofcom46 $s_mofcom72 $s_mofcom59</p>
   <p>On 9 October 2025 Announcement 2025 No. 58 listed lithium batteries, cathode materials and the graphite anode items below, with the equipment and technology to make them. It stated: “$q58_force” ($q58_force_en) On 7 November 2025, the day before, Announcement 2025 No. 70 suspended it with five other announcements: “$q70” ($q70_en) On 9 November 2026 Announcement 2026 No. 58 extended the suspension: “$q2658” ($q2658_en) So the graphite anode controls announced in October 2025 have not applied. $s_mofcom58 $s_mofcom70 $s_mofcom2658</p>
@@ -129,10 +261,19 @@ $no58_rows
   <p>The yearbook adds, for 2022: “$q_us_use” It writes that “$q_us_syn”, that US production of synthetic graphite was $us_syn22 tonnes against imports of $us_synimp22, and that “$q_hp” Imports of graphite electrodes were $us_el22 tonnes, from India, Mexico, China and Russia in shares of $us_el_src. $s_myb2022</p>
 
   <h2>The European Union</h2>
-  <p>The European Commission's 2023 study gives figures for natural graphite at the extraction stage, averaged over 2016 to 2020: global supply $eu_gl; EU sourcing $eu_src; import reliance $eu_ir; and $eu_eol of demand met from end-of-life recycling. It lists batteries and refractories for steelmaking among the uses. It gives no figure for synthetic graphite or anode material. The EU's own trade in $trade_year is in the tables above. $s_ec2023</p>
+  <p>The European Commission's 2023 study gives figures for natural graphite at the extraction stage, averaged over 2016 to 2020: global supply $eu_gl; EU sourcing $eu_src; import reliance $eu_ir; and $eu_eol of demand met from end-of-life recycling. It lists batteries and refractories for steelmaking among the uses. It gives no figure for synthetic graphite or anode material. These are averages for 2016 to 2020; the EU's imports by line, origin and member state to September 2026, its sold production and its plants are set out in the sections above. $s_ec2023</p>
 
-  <h2>What remains open</h2>
-  <p>Natural graphite output and trade are measured, with the disagreements shown above. Several things are not. No public source read for this note gives synthetic graphite output, spherical graphite output or anode material output by country in a table; the shares for those stages are rounded figures or words from the IEA and from consultancies cited by USGS. The world trade codes do not separate spherical or coated anode material from flake or from other synthetic graphite, so no trade figure on this page measures the anode stage. Stocks held by producers and buyers are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of the controls.</p>
+  <h2 id="open">What is not known</h2>
+  <ul>
+    <li>The output of any European anode-material plant, and the plant-by-plant output of the EU's electrode makers; only group figures and country totals are published.</li>
+    <li>What the EU's PRODCOM figure for natural graphite counts: about $nat_prod tonnes sold against $eu_mine_total tonnes mined.</li>
+    <li>How much of the low-ash artificial graphite powder line is anode material, and whether coated natural graphite is declared under 2504 10 00 or 3801 10 in the EU. The EU's binding tariff information database and national customs rulings would settle the second point; they were not searched.</li>
+    <li>Synthetic graphite, spherical graphite and anode-material output by country: no public source read for this note gives a table; the shares are rounded figures or words from the IEA and from consultancies cited by USGS.</li>
+    <li>Stocks held by producers and buyers, so how long an interruption could be absorbed. This note makes no estimate of the effect of any control.</li>
+  </ul>
+
+  <h2 id="revision">Revision note · 13 December 2026</h2>
+  <p>This revision adds what Europe imports and produces, from the records: EU imports and exports by customs line, origin and member state from Eurostat Comext to September 2026, including the 2026 line for low-ash artificial graphite powders; EU sold production from PRODCOM; mine output in the EU and Norway; a register of graphite plants in the EU, Norway and Switzerland with status, capacity and output kept apart; the legal texts of the lines and the finer US lines; technical parameters by class; the monthly record around China's licensing and Mozambique's stoppage; and a Modelled estimate of graphite inside imported accumulators. The sections on world production, synthetic graphite, world trade, the Chinese texts and the United States are kept as published on 29 November 2026. The European Commission's 2016 to 2020 averages are kept and marked as older than the records above. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
 
   <h2>Revision note · 29 November 2026</h2>
   <p>The previous overview was headed “Every lithium battery has a graphite anode — and China makes almost all of it”. It gave China about 80% of natural graphite mining in the text and charted about 74% for 2024 from British Geological Survey figures without naming them, said China made roughly 95% of spherical, coated anode graphite, said flake from Madagascar or Mozambique was typically shipped to China, and said the December 2023 controls put the anode step under licence. This revision prints the USGS 2024 and 2025 figures and the disagreement between its table and text, gives the anode-stage shares in the words of the IEA and of the consultancies cited by USGS, reads the export-control announcements in the original, including the October 2025 anode controls and their suspension, and adds trade by weight for each form and six importing markets, in which China's flake imports from Africa fell sharply after 2019. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
@@ -156,7 +297,7 @@ $trade_rows
   <ul>
 $references
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/graphite_chain.json">evidence and calculations</a>, the <a href="out/graphite_exposure.json">trade by weight and by market</a> and the <a href="out/graphite_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="data/README.md">European data tables</a> (customs, production, plant register, legal texts), the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/graphite_chain.json">evidence and calculations</a>, the <a href="out/graphite_exposure.json">trade by weight and by market</a> and the <a href="out/graphite_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../battery-chain/battery-chain">Battery chain</a><br><a href="../ev-chain/ev-chain">Electric-vehicle chain</a><br><a href="../export-controls">Export-controls study</a></div><div><h4>Evidence</h4><a href="out/graphite_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

@@ -1,0 +1,23 @@
+{
+  "note": "Inputs for the Modelled estimate of lithium that enters the EU inside lithium-ion accumulators and cathode material rather than as lithium chemicals. The accumulator tonnage is the figure of the atlas's battery study (same Comext line, period and data stamp). Weight shares are read in the saved sources named. Compiled 13 December 2026.",
+  "accumulators": {
+    "line": "85076000", "label": "Lithium-ion accumulators (excl. spent)", "period": "2025",
+    "kg_extra_eu": 1623346908, "kg_from_china": 1527678710,
+    "source": "battery-chain/data/customs_annual.csv (Eurostat Comext DS-045409, data stamp 13 November 2026)"
+  },
+  "cases": [
+    {"key": "lfp_pack", "label": "LFP car pack, design model", "cathode": "LFP", "cam_share": 0.2780, "basis": "active material, % of pack weight, 300-mile car", "class": "model (national laboratory, design values)", "source": "greet2023"},
+    {"key": "nmc811_pack", "label": "NMC811 car pack, design model", "cathode": "NMC811", "cam_share": 0.2502, "basis": "active material, % of pack weight, 300-mile car", "class": "model (national laboratory, design values)", "source": "greet2023"},
+    {"key": "nmc_cell", "label": "NMC cell, measured (one Volkswagen ID.3 pouch cell)", "cathode": "NMC622_like", "coating_g": 481.4, "cell_g": 1101.4, "basis": "cathode coating, including binder and conductive additive, % of cell weight", "class": "measurement (peer-reviewed)", "source": "teardown_id3"}
+  ],
+  "cathodes": {
+    "LFP": {"formula": {"Li": 1, "Fe": 1, "P": 1, "O": 4}},
+    "NMC811": {"formula": {"Li": 1, "Ni": 0.8, "Mn": 0.1, "Co": 0.1, "O": 2}},
+    "NMC622_like": {"formula": {"Li": 1, "Ni": 0.65, "Mn": 0.2, "Co": 0.15, "O": 2}, "note": "the teardown cell's cathode, LiNi0.65Mn0.2Co0.15O2"},
+    "NMC111": {"formula": {"Li": 1, "Ni": 0.3333333, "Mn": 0.3333333, "Co": 0.3333333, "O": 2}}
+  },
+  "sources": {
+    "greet2023": {"title": "Argonne National Laboratory, R.K. Iyer and J.C. Kelly, Updates to Lithium-Ion Battery Material Composition for Vehicles, Table 11", "url": "", "date": "October 2023"},
+    "teardown_id3": {"title": "F.J. Guenter and N. Wassiliadis, State of the Art of Lithium-Ion Pouch Cells in Automotive Applications: Cell Teardown and Characterization, Journal of The Electrochemical Society 169, 030515", "url": "https://doi.org/10.1149/1945-7111/ac4e11", "date": "2022"}
+  }
+}

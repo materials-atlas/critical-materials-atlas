@@ -24,9 +24,10 @@ MINED = HERE.parent / "out" / "mined_shares.json"
 OUT = HERE / "out" / "lithium_chain.json"
 ARTICLE = HERE / "lithium-chain.html"
 
-TITLE = "Australia mined 37% of lithium in 2024; China made 70% of lithium chemicals"
-DECK = ("Most Australian spodumene concentrate is shipped to China for conversion, and 77% of Chile's lithium carbonate exports "
-        "went there in 2024. China in turn supplied 82% of South Korea's and 86% of Japan's lithium hydroxide imports, by weight. "
+TITLE = "Lithium: Australia mined 37% of lithium content in 2024 and China made an estimated 70% of lithium chemicals; no EU refinery publishes its output"
+DECK = ("In 2024 Australia shipped 95% of its exports under the customs code that holds spodumene concentrate to China, and 77% of "
+        "Chile's lithium carbonate exports went there. In 2024 China in turn supplied 82% of South Korea's and 86% of Japan's lithium "
+        "hydroxide imports, by weight. "
         "The chemical shares are IEA estimates: no official statistic of lithium refining by country was found.")
 MARKETS = ("United States", "European Union", "Japan", "South Korea", "India", "China")
 EU_MEMBERS = ("Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece",
@@ -252,12 +253,531 @@ def evaluate(inputs):
     for ok, message in checks:
         if not ok:
             raise SystemExit("lithium page text no longer matches the data: " + message)
-    return {"trade_year": int(year), "base_year": int(base), "mine": mine, "history": {str(y): history[y] for y in sorted(history)},
+    eu = europe()
+    europe_checks(eu)
+    return {"europe": eu, "trade_year": int(year), "base_year": int(base), "mine": mine, "history": {str(y): history[y] for y in sorted(history)},
             "history_sources": {str(y): hist_sources[y] for y in sorted(hist_sources)}, "history_peak_year": peak_year,
             "first_published_share": {"2018": first_2018, "2017_estimate": first_2017},
             "products_2022": products, "refining": refining, "demand": demand, "trade_by_weight": trade, "hydroxide_anomalies": anomalies,
             "basket": basket, "carbonate_series": carbonate_series, "chile_modelled": chile,
             "value_year": value_year}
+
+
+# ---------------------------------------------------------------- Europe's own imports, output and plants (13 December 2026)
+
+DATA = HERE / "data"
+LINES = {"28369100": "Lithium carbonates", "28252000": "Lithium oxide and hydroxide",
+         "25309040": "Lithium minerals (spodumene, petalite, lepidolite and others)", "25309000": "Other mineral substances n.e.s. (basket, to 2022)",
+         "28051990": "Alkali metals other than sodium", "28419040": "Lithium nickel manganese cobalt oxides", "28429020": "Lithium iron phosphate"}
+YEARS = [str(y) for y in range(2019, 2026)]
+NINE = "2026-01..09"
+COUNTRY = {"CL": "Chile", "AR": "Argentina", "CN": "China", "US": "United States", "AU": "Australia", "RU": "Russia", "KR": "South Korea",
+           "GB": "United Kingdom", "JP": "Japan", "ZW": "Zimbabwe", "BR": "Brazil", "CA": "Canada", "CH": "Switzerland", "IN": "India",
+           "TW": "Taiwan", "QZ": "not specified (confidential)", "QY": "not specified (confidential)", "QW": "not specified", "QX": "not specified (confidential)", "NO": "Norway", "TR": "Turkey", "ZA": "South Africa", "NG": "Nigeria", "MZ": "Mozambique", "NA": "Namibia",
+           "IL": "Israel", "BO": "Bolivia", "VN": "Vietnam", "MY": "Malaysia", "SG": "Singapore", "HK": "Hong Kong", "RS": "Serbia",
+           "UA": "Ukraine", "MA": "Morocco", "EG": "Egypt", "AE": "United Arab Emirates", "SA": "Saudi Arabia", "TH": "Thailand",
+           "ID": "Indonesia", "PE": "Peru", "MX": "Mexico", "XC": "Ceuta", "RW": "Rwanda", "CD": "DR Congo", "ET": "Ethiopia", "ML": "Mali",
+           "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CY": "Cyprus", "CZ": "Czechia", "DE": "Germany", "DK": "Denmark", "EE": "Estonia",
+           "ES": "Spain", "FI": "Finland", "FR": "France", "GR": "Greece", "HR": "Croatia", "HU": "Hungary", "IE": "Ireland", "IT": "Italy",
+           "LT": "Lithuania", "LU": "Luxembourg", "LV": "Latvia", "MT": "Malta", "NL": "Netherlands", "PL": "Poland", "PT": "Portugal",
+           "RO": "Romania", "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia", "EU27_2020": "EU-27"}
+ATOMIC = None   # filled from data/practice.json
+
+
+def name(code):
+    return COUNTRY.get(code, code)
+
+
+def read_csv(path):
+    import csv
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def li_share(formula, atomic):
+    mass = sum(atomic[el] * n for el, n in formula.items())
+    return atomic["Li"] * formula["Li"] / mass
+
+
+def europe():
+    """EU-27 trade, member states, PRODCOM, plants, practice, episode and the Modelled lithium content."""
+    practice, plants, episode, emb = (load(DATA / f) for f in ("practice.json", "plants.json", "episode.json", "embedded.json"))
+    atomic = practice["formula_content"]["atomic"]
+    content = {"Li2CO3": li_share({"Li": 2, "C": 1, "O": 3}, atomic), "LiOH": li_share({"Li": 1, "O": 1, "H": 1}, atomic),
+               "LiOH.H2O": li_share({"Li": 1, "O": 2, "H": 3}, atomic), "Li2O": li_share({"Li": 2, "O": 1}, atomic)}
+    for k, c in emb["cathodes"].items():
+        content[k] = li_share(c["formula"], atomic)
+    annual = {}
+    for r in read_csv(DATA / "eu_annual.csv"):
+        annual[(r["line"], r["period"], r["flow"])] = (int(r["kg"]), int(r["eur"]))
+    origins = {}
+    for r in read_csv(DATA / "eu_origins.csv"):
+        origins.setdefault((r["line"], r["period"]), {})[r["origin"]] = (int(r["kg"]), int(r["eur"]))
+    dests = {}
+    for r in read_csv(DATA / "eu_destinations.csv"):
+        dests.setdefault((r["line"], r["period"]), {})[r["destination"]] = (int(r["kg"]), int(r["eur"]))
+    importers = {}
+    for r in read_csv(DATA / "importers.csv"):
+        importers.setdefault((r["line"], r["period"]), {})[r["importer"]] = (int(r["kg_extra_eu"]), int(r["eur_extra_eu"]), int(r["kg_intra_eu"]), int(r["eur_intra_eu"]))
+    monthly = {}
+    for r in read_csv(DATA / "eu_monthly.csv"):
+        monthly[(r["line"], r["month"], r["flow"])] = (int(r["kg"]), int(r["eur"]))
+    mm = {}
+    for r in read_csv(DATA / "importers_monthly.csv"):
+        mm.setdefault((r["line"], r["month"]), []).append((r["importer"], r["origin"], int(r["kg"]), int(r["eur"])))
+    prodcom = read_csv(DATA / "prodcom.csv")
+
+    def tot(line, per, flow="import"):
+        return annual.get((line, per, flow), (0, 0))
+
+    def share_from(line, per, code):
+        k = tot(line, per)[0]
+        return origins.get((line, per), {}).get(code, (0, 0))[0] / k if k else 0.0
+
+    def top(dic, n=3, idx=0):
+        total = sum(v[idx] for v in dic.values()) or 1
+        return [(c, v[idx], v[idx] / total) for c, v in sorted(dic.items(), key=lambda kv: -kv[1][idx])[:n]]
+
+    lines = {}
+    for line in ("28369100", "28252000", "25309040", "25309000", "28051990", "28419040", "28429020"):
+        rows = {}
+        for per in YEARS + [NINE]:
+            kg, eur = tot(line, per)
+            if not kg and not eur:
+                continue
+            xkg, xeur = tot(line, per, "export")
+            rows[per] = {"kg": kg, "eur": eur, "eur_per_kg": eur / kg if kg else None, "export_kg": xkg, "export_eur": xeur,
+                         "net_kg": kg - xkg, "china": share_from(line, per, "CN"),
+                         "top_origins": top(origins.get((line, per), {})), "top_importers": top(importers.get((line, per), {}))}
+        lines[line] = rows
+    # each origin's share of a line by year, for the origin tables
+    def origin_shares(line, codes):
+        return {per: {c: share_from(line, per, c) for c in codes} for per in lines[line]}
+    carb, hyd, mine = lines["28369100"], lines["28252000"], lines["25309040"]
+    res = {"content": content, "lines": lines,
+           "origin_kg": {line: {per: {c: v[0] for c, v in origins.get((line, per), {}).items()} for per in lines[line]} for line in lines},
+           "carb_origins": origin_shares("28369100", ("CL", "AR", "US", "CN", "GB", "RU")),
+           "hyd_origins": origin_shares("28252000", ("CN", "CL", "US", "RU", "AU", "KR", "AR", "GB", "JP")),
+           "mine_origins": origin_shares("25309040", ("BR", "ZW", "CA", "AU", "NA", "PT", "US", "CN", "NO", "ZA", "MZ")),
+           "carb_importers": {per: top(importers.get(("28369100", per), {}), 5) for per in carb},
+           "hyd_importers": {per: top(importers.get(("28252000", per), {}), 5) for per in hyd},
+           "mine_importers": {per: top(importers.get(("25309040", per), {}), 5) for per in mine}}
+    # Russia and the hydroxide line, by month
+    ru = {}
+    for (line, month, flow), _ in monthly.items():
+        if line == "28252000" and flow == "import":
+            ru[month] = sum(kg for imp, o, kg, eur in mm.get((line, month), []) if o == "RU")
+    res["hyd_russia_monthly"] = dict(sorted(ru.items()))
+    res["hyd_russia_by_year"] = {per: origins.get(("28252000", per), {}).get("RU", (0, 0)) for per in YEARS + [NINE]}
+    res["carb_russia_by_year"] = {per: origins.get(("28369100", per), {}).get("RU", (0, 0)) for per in YEARS + [NINE]}
+    ru_imp = {}
+    for (line, month), recs in mm.items():
+        if line == "28252000":
+            for imp, o, kg, eur in recs:
+                if o == "RU":
+                    ru_imp[imp] = ru_imp.get(imp, 0) + kg
+    res["hyd_russia_importers"] = sorted(ru_imp.items(), key=lambda kv: -kv[1])
+    # monthly series of the two chemicals, extra-EU imports and unit value
+    res["monthly"] = {line: {m: monthly[(line, m, "import")] for (l, m, f) in sorted(monthly) if l == line and f == "import"}
+                      for line in ("28369100", "28252000", "25309040")}
+    # hydroxide by member state and origin in Jan-Sep 2026
+    hm = {}
+    for (line, month), recs in mm.items():
+        if line == "28252000" and month.startswith("2026"):
+            for imp, o, kg, eur in recs:
+                if o != "EXTRA_EU":
+                    hm.setdefault(imp, {}).setdefault(o, 0)
+                    hm[imp][o] += kg
+    res["hyd_2026_member_origin"] = hm
+    # low-value shipments under the hydroxide line: member state and origin pairs below EUR 2 a kg, by year
+    low = {}
+    for (line, month), recs in mm.items():
+        if line != "28252000":
+            continue
+        for imp, o, kg, eur in recs:
+            if o == "EXTRA_EU" or not kg:
+                continue
+            low.setdefault(period_of(month), {}).setdefault((imp, o), [0, 0])
+            low[period_of(month)][(imp, o)][0] += kg
+            low[period_of(month)][(imp, o)][1] += eur
+    res["hyd_low_value"] = {per: {f"{a}-{b}": v for (a, b), v in d.items() if v[0] >= 10000 and v[1] / v[0] < 2.0} for per, d in low.items()}
+    # PRODCOM
+    pc = {}
+    for r in prodcom:
+        pc.setdefault((r["code"], r["year"]), {})[r["country"]] = r
+    res["prodcom"] = pc
+    # Modelled lithium content of 2025 extra-EU imports, one input at a time
+    c = content
+    k25 = {line: lines[line]["2025"]["kg"] for line in ("28369100", "28252000", "25309040")}
+    k26 = {line: lines[line][NINE]["kg"] for line in ("28369100", "28252000", "25309040", "28419040", "28429020")}
+    li_grade = {"low": practice["zimbabwe_threshold"]["petalite_lepidolite_li2o_pct"] / 100 * c["Li2O"],
+                "high": 6.0 / 100 * c["Li2O"]}
+    acc = emb["accumulators"]
+    cases = {}
+    for case in emb["cases"]:
+        share = case["cam_share"] if "cam_share" in case else case["coating_g"] / case["cell_g"]
+        cases[case["key"]] = share * c[case["cathode"]]
+    res["modelled"] = {
+        "carbonate_li_2025": k25["28369100"] * c["Li2CO3"],
+        "hydroxide_li_2025": (k25["28252000"] * c["LiOH.H2O"], k25["28252000"] * c["LiOH"]),
+        "mineral_li_2025": (k25["25309040"] * li_grade["low"], k25["25309040"] * li_grade["high"]),
+        "accumulator_li_share": cases,
+        "accumulator_li_2025": {k: acc["kg_extra_eu"] * v for k, v in cases.items()},
+        "accumulator_kg_2025": acc["kg_extra_eu"],
+        "carbonate_li_2026": k26["28369100"] * c["Li2CO3"],
+        "hydroxide_li_2026": (k26["28252000"] * c["LiOH.H2O"], k26["28252000"] * c["LiOH"]),
+        "nmc_li_2026": (k26["28419040"] * c["NMC811"], k26["28419040"] * c["NMC111"]),
+        "lfp_li_2026": k26["28429020"] * c["LFP"],
+        "grade": li_grade}
+    m = res["modelled"]
+    m["chemicals_li_2025"] = (m["carbonate_li_2025"] + m["hydroxide_li_2025"][0], m["carbonate_li_2025"] + m["hydroxide_li_2025"][1])
+    acc_vals = sorted(m["accumulator_li_2025"].values())
+    m["accumulator_li_2025_range"] = (acc_vals[0], acc_vals[-1])
+    m["ratio_range"] = (acc_vals[0] / m["chemicals_li_2025"][1], acc_vals[-1] / m["chemicals_li_2025"][0])
+    # practice: Kwinana output against nameplate
+    kw = practice["kwinana"]
+    fy = {"FY25": sum(kw["quarters"][q] for q in ("2024-09", "2024-12", "2025-03", "2025-06")),
+          "FY26": sum(kw["quarters"][q] for q in ("2025-09", "2025-12", "2026-03", "2026-06"))}
+    res["kwinana"] = {"fy": fy, "fy_share": {k: v / kw["nameplate_t"] for k, v in fy.items()},
+                      "best_quarter": max(kw["quarters"].items(), key=lambda kv: kv[1]),
+                      "best_quarter_share": max(kw["quarters"].values()) / (kw["nameplate_t"] / 4)}
+    kem = practice["kemerton"]
+    res["kemerton_ratio"] = kem["design_concentrate_t"] / kem["design_hydroxide_t"]
+    res["plants"], res["practice"], res["episode"], res["embedded"] = plants, practice, episode, emb
+    res["portugal"] = load(DATA / "portugal.json")
+    ex = [r for r in read_csv(DATA / "exporters.csv") if r["line"] == "28252000" and r["period"] in ("2025", NINE)]
+    res["hyd_exp_nl_cn"] = sum(int(r["kg_to_cn"]) for r in ex if r["exporter"] == "NL") / max(1, sum(int(r["kg_to_cn"]) for r in ex))
+    intra = importers.get(("25309040", "2025"), {})
+    res["mineral_intra_2025"] = (sum(v[2] for v in intra.values()), sum(v[3] for v in intra.values()))
+    res["planned_capacity_t"] = {p["operator"]: p["capacity_t"] for p in plants["plants"] if p["capacity_kind"] == "target" and p["capacity_t"]}
+    return res
+
+
+def period_of(month):
+    return month[:4] if month[:4] <= "2025" else NINE
+
+
+def tn(kg):
+    return f"{kg / 1000:,.0f}"
+
+
+def eurm(eur, places=1):
+    return f"{eur / 1e6:,.{places}f}"
+
+
+def p1(x):
+    return f"{100 * x:.1f}%"
+
+
+def month_name(month):
+    names = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+    return f"{names[int(month[5:]) - 1]} {month[:4]}"
+
+
+def per_label(per):
+    return "Jan to Sep 2026" if per == NINE else per
+
+
+def dest_kg(line, per, code):
+    for r in read_csv(DATA / "eu_destinations.csv"):
+        if r["line"] == line and r["period"] == per and r["destination"] == code:
+            return int(r["kg"])
+    return 0
+
+
+def chart_hydroxide(e):
+    """EU-27 imports of lithium oxide and hydroxide from outside the EU, by origin, tonnes, stacked by year."""
+    groups = [("RU", "Russia", NAVY), ("CN", "China", AMBER), ("CL", "Chile", TEAL), ("AU", "Australia", "#5b8c85"), ("CH", "Switzerland (low value)", GREY)]
+    rows = e["lines"]["28252000"]
+    left, plot, h, step = 92, 380, 16, 24
+    top = max(r["kg"] for r in rows.values())
+    body, y = [], 34
+    for per, r in rows.items():
+        full = {}
+        for code, label, colour in groups:
+            full[code] = e["origin_kg"]["28252000"][per].get(code, 0)
+        x = left
+        body.append(f'<text x="{left - 8}" y="{y + 12}" fill="{INK}" text-anchor="end">{escape(per_label(per))}</text>')
+        for code, label, colour in groups:
+            w = full[code] / top * plot
+            if w <= 0:
+                continue
+            body.append(bar(x, y, w, h, colour, f"{per_label(per)}: {label} {tn(full[code])} tonnes of {tn(r['kg'])}."))
+            x += w
+        rest = r["kg"] - sum(full.values())
+        body.append(bar(x, y, max(rest, 0) / top * plot, h, RULE, f"{per_label(per)}: other origins {tn(rest)} tonnes."))
+        x += max(rest, 0) / top * plot
+        body.append(f'<text x="{x + 6:.1f}" y="{y + 12}" fill="{INK}">{tn(r["kg"])} t</text>')
+        y += step
+    legend = "".join(f'<rect x="{8 + i * 100}" y="4" width="10" height="10" rx="2" fill="{c}"/><text x="{8 + i * 100 + 14}" y="13" fill="{INK}" font-size="11">{escape(l.split(" (")[0])}</text>'
+                     for i, (code, l, c) in enumerate(groups))
+    return (f'<svg viewBox="0 0 540 {y + 4}" role="img" aria-label="EU imports of lithium oxide and hydroxide from outside the EU by origin, 2019 to September 2026" '
+            f'style="{FONT};font-size:12.5px">' + legend + "".join(body) + "</svg>")
+
+
+def chart_kwinana(practice):
+    """Kwinana Train 1 quarterly output against a quarter of its nameplate."""
+    kw = practice["kwinana"]
+    q = kw["quarters"]
+    left, plot, h, step = 70, 400, 13, 18
+    cap = kw["nameplate_t"] / 4
+    body, y = [], 30
+    for quarter, t in q.items():
+        w = t / cap * plot
+        body.append(f'<text x="{left - 8}" y="{y + 10}" fill="{INK}" text-anchor="end">{quarter}</text>'
+                    + bar(left, y, w, h, TEAL, f"Quarter to {quarter}: {t:,} tonnes, {t / cap:.0%} of a quarter of nameplate.")
+                    + f'<text x="{left + w + 6:.1f}" y="{y + 10}" fill="{INK}">{t:,}</text>')
+        y += step
+    body.append(f'<line x1="{left + plot}" y1="22" x2="{left + plot}" y2="{y}" stroke="{NAVY}" stroke-dasharray="4 3"/>'
+                f'<text x="{left + plot - 4}" y="16" fill="{NAVY}" text-anchor="end" font-size="11">nameplate, {cap:,.0f} t a quarter</text>')
+    return (f'<svg viewBox="0 0 540 {y + 4}" role="img" aria-label="Kwinana lithium hydroxide output by quarter against nameplate" '
+            f'style="{FONT};font-size:12px">' + "".join(body) + "</svg>")
+
+
+def europe_values(e):
+    """Text values and table rows for the European sections."""
+    L = e["lines"]
+    carb, hyd, mine, alk, base = L["28369100"], L["28252000"], L["25309040"], L["28051990"], L["25309000"]
+    nmc, lfp = L["28419040"][NINE], L["28429020"][NINE]
+    co, ho, mo = e["carb_origins"], e["hyd_origins"], e["mine_origins"]
+    m, pr, pl, ep = e["modelled"], e["practice"], e["plants"], e["episode"]["records"]
+    imp = {k: dict((c, s) for c, kg, s in v) for k, v in (("carb25", e["carb_importers"]["2025"]), ("carb26", e["carb_importers"][NINE]),
+                                                          ("hyd25", e["hyd_importers"]["2025"]), ("hyd26", e["hyd_importers"][NINE]),
+                                                          ("min25", e["mine_importers"]["2025"]))}
+    v = {}
+    # imports table
+    rows = []
+    for line, label in (("28369100", "Lithium carbonates (2836 91 00)"), ("28252000", "Lithium oxide and hydroxide (2825 20 00)"),
+                        ("25309040", "Lithium minerals (2530 90 40, from 2023)"), ("28051990", "Alkali metals other than sodium (2805 19 90)")):
+        for per, r in L[line].items():
+            if per in ("2019", "2021", "2023", "2025", NINE) or line == "28252000":
+                rows.append(row(f"{label}, {per_label(per)}", [tn(r["kg"]), eurm(r["eur"]), f'{r["eur_per_kg"]:.2f}', tn(r["export_kg"]),
+                                                               ", ".join(f"{name(c)} {p1(s)}" for c, k, s in r["top_origins"])]))
+    v["eu_rows"] = "\n".join(rows)
+    # origin shares table for the two chemicals
+    orow = []
+    for per in YEARS + [NINE]:
+        orow.append(row(per_label(per), [p1(co[per]["CL"]), p1(co[per]["AR"]), p1(co[per]["CN"]), p1(ho[per]["RU"]), p1(ho[per]["CN"]), p1(ho[per]["CL"]),
+                                          p1(ho[per]["US"]), p1(ho[per]["AU"]), p1(ho[per]["KR"])]))
+    v["origin_rows"] = "\n".join(orow)
+    # member states
+    mrow = []
+    for key, label in (("carb25", "Lithium carbonates, 2025"), ("carb26", "Lithium carbonates, Jan to Sep 2026"), ("hyd25", "Lithium oxide and hydroxide, 2025"),
+                       ("hyd26", "Lithium oxide and hydroxide, Jan to Sep 2026"), ("min25", "Lithium minerals, 2025")):
+        mrow.append(row(label, ["; ".join(f"{name(c)} {p1(s)}" for c, s in list(imp[key].items())[:4])]))
+    v["member_rows"] = "\n".join(mrow)
+    v.update({
+        "carb_t25": tn(carb["2025"]["kg"]), "carb_eur25": eurm(carb["2025"]["eur"]), "hyd_t25": tn(hyd["2025"]["kg"]), "hyd_eur25": eurm(hyd["2025"]["eur"]),
+        "carb_cl25": p1(co["2025"]["CL"]), "carb_ar25": p1(co["2025"]["AR"]), "carb_cn25": p1(co["2025"]["CN"]), "carb_us25": p1(co["2025"]["US"]),
+        "carb_t19": tn(carb["2019"]["kg"]), "carb_t21": tn(carb["2021"]["kg"]), "carb_t22": tn(carb["2022"]["kg"]), "carb_t23": tn(carb["2023"]["kg"]),
+        "carb_t26": tn(carb[NINE]["kg"]), "carb_cl26": p1(co[NINE]["CL"]),
+        "hyd_t26": tn(hyd[NINE]["kg"]), "hyd_eur26": eurm(hyd[NINE]["eur"]), "hyd_ratio": f'{hyd[NINE]["kg"] / hyd["2025"]["kg"]:.1f}',
+        "hyd_cn26": p1(ho[NINE]["CN"]), "hyd_cl26": p1(ho[NINE]["CL"]), "hyd_kr26": p1(ho[NINE]["KR"]), "hyd_au25": p1(ho["2025"]["AU"]), "hyd_cn25": p1(ho["2025"]["CN"]),
+        "hyd_cn24": p1(ho["2024"]["CN"]), "hyd_cn22": p1(ho["2022"]["CN"]), "hyd_au26": p1(ho[NINE]["AU"]),
+        "hyd_hu26": p1(imp["hyd26"]["HU"]), "hyd_pl26": p1(imp["hyd26"]["PL"]), "hyd_nl26": p1(imp["hyd26"]["NL"]), "hyd_nl25": p1(imp["hyd25"]["NL"]),
+        "carb_nl25": p1(imp["carb25"]["NL"]), "carb_de25": p1(imp["carb25"]["DE"]),
+        "hu_cn26_t": tn(e["hyd_2026_member_origin"]["HU"]["CN"]), "pl_kr26_t": tn(e["hyd_2026_member_origin"]["PL"]["KR"]),
+        "pl_cl26_t": tn(e["hyd_2026_member_origin"]["PL"]["CL"]), "pl_cn26_t": tn(e["hyd_2026_member_origin"]["PL"]["CN"]),
+        "nl_cl26_t": tn(e["hyd_2026_member_origin"]["NL"]["CL"]),
+        "uv_carb21": f'{carb["2021"]["eur_per_kg"]:.2f}', "uv_carb23": f'{carb["2023"]["eur_per_kg"]:.2f}', "uv_carb25": f'{carb["2025"]["eur_per_kg"]:.2f}',
+        "uv_carb26": f'{carb[NINE]["eur_per_kg"]:.2f}', "uv_hyd23": f'{hyd["2023"]["eur_per_kg"]:.2f}', "uv_hyd25": f'{hyd["2025"]["eur_per_kg"]:.2f}',
+        "uv_hyd26": f'{hyd[NINE]["eur_per_kg"]:.2f}',
+        # minerals
+        "min_t23": tn(mine["2023"]["kg"]), "min_t25": tn(mine["2025"]["kg"]), "min_t26": tn(mine[NINE]["kg"]), "min_au25": p1(mo["2025"]["AU"]),
+        "min_be25": p1(imp["min25"]["BE"]), "min_uv23": f'{mine["2023"]["eur_per_kg"]:.2f}', "min_uv25": f'{mine["2025"]["eur_per_kg"]:.2f}',
+        "min_uv26": f'{mine[NINE]["eur_per_kg"]:.2f}', "min_eur23": eurm(mine["2023"]["eur"]),
+        "base_t22": f'{base["2022"]["kg"] / 1e9:.1f}', "base_ch22": p1(dict((c, s) for c, k, s in base["2022"]["top_origins"])["CH"]),
+        "base_uv22": f'{base["2022"]["eur_per_kg"] * 1000:,.0f}',
+        "alk_t25": tn(alk["2025"]["kg"]), "alk_uv25": f'{alk["2025"]["eur_per_kg"]:.0f}', "alk_uv22": f'{alk["2022"]["eur_per_kg"]:.0f}',
+        "nmc_t": tn(nmc["kg"]), "nmc_cn": p1(nmc["china"]), "lfp_t": tn(lfp["kg"]), "lfp_cn": p1(lfp["china"]),
+    })
+    # low-value shipments under the hydroxide line
+    low = e["hyd_low_value"]
+    v.update({"low_t19": tn(low["2019"]["ES-CH"][0]), "low_uv19": f'{low["2019"]["ES-CH"][1] / low["2019"]["ES-CH"][0]:.2f}',
+              "low_share19": p1(low["2019"]["ES-CH"][0] / hyd["2019"]["kg"]), "low_t26": tn(low[NINE]["ES-CH"][0]),
+              "low_uv26": f'{low[NINE]["ES-CH"][1] / low[NINE]["ES-CH"][0]:.2f}', "low_t21": tn(low["2021"]["ES-CH"][0]),
+              "low_share21": p1(low["2021"]["ES-CH"][0] / hyd["2021"]["kg"])})
+    # Russia
+    ru = e["hyd_russia_by_year"]
+    last_ru = max(mth for mth, kg in e["hyd_russia_monthly"].items() if kg >= 1000)
+    v.update({"ru_t19": tn(ru["2019"][0]), "ru_t20": tn(ru["2020"][0]), "ru_t22": tn(ru["2022"][0]), "ru_t23": tn(ru["2023"][0]), "ru_t24": tn(ru["2024"][0]),
+              "ru_s20": p1(ho["2020"]["RU"]), "ru_s22": p1(ho["2022"]["RU"]), "ru_s19": p1(ho["2019"]["RU"]), "ru_last": month_name(last_ru),
+              "ru_imp": ", ".join(f"{name(c)} {tn(k)} t" for c, k in e["hyd_russia_importers"][:4]),
+              "rux20": tn(dest_kg("28369100", "2020", "RU")), "rux22": tn(dest_kg("28369100", "2022", "RU")), "rux23": tn(dest_kg("28369100", "2023", "RU")),
+              "rux_share20": p1(dest_kg("28369100", "2020", "RU") / carb["2020"]["export_kg"]),
+              "cnx24": tn(dest_kg("28252000", "2024", "CN")), "cnx25": tn(dest_kg("28252000", "2025", "CN")), "cnx26": tn(dest_kg("28252000", NINE, "CN"))})
+    rrows = []
+    for per in YEARS + [NINE]:
+        rrows.append(row(per_label(per), [tn(ru[per][0]), p1(ho[per]["RU"]), tn(dest_kg("28369100", per, "RU")), tn(dest_kg("28252000", per, "CN"))]))
+    v["russia_rows"] = "\n".join(rrows)
+    for key in ("eu_ru_2022", "eu_ru_carbonate", "eu_ru_carbonate_winddown", "eu_ru_export", "eu_ru_2026", "eu_ru_2026_winddown", "zw_2022", "zw_2027_announced",
+                "zw_2026_suspension", "zw_quota", "cn_tech", "cn_tech_licence"):
+        v["ep_" + key] = escape(ep[key]["quote"], quote=False)
+        v["ep_" + key + "_link"] = f'<a href="{escape(ep[key]["url"], quote=True)}">{escape(ep[key]["title"])}</a>' if ep[key]["url"] else escape(ep[key]["title"])
+    v["ep_cn_tech_gloss"] = escape(ep["cn_tech"]["gloss"])
+    carb_q, new_q = ep["eu_ru_carbonate"]["quote"], ep["eu_ru_2026"]["quote"]
+    v["ep_eu_ru_carbonate_short"] = escape(carb_q[carb_q.index("carbonates"):carb_q.index(" \"percarbonates")], quote=False)
+    v["ep_eu_ru_2026_entry"] = escape(new_q[new_q.index("ex 2825"):].rstrip("’"), quote=False)
+    v["ep_cn_tech_licence_gloss"] = escape(ep["cn_tech_licence"]["gloss"])
+    # PRODCOM
+    pc = e["prodcom"]
+
+    def pcq(code, year, country="EU27_2020"):
+        r = pc.get((code, year), {}).get(country)
+        if not r:
+            return "no figure"
+        if r["quantity_flag"] == "C":
+            return "confidential"
+        q = float(r["quantity"]) / 1000 if r["quantity"] else 0
+        txt = f"{q:,.1f}" if 0 < q < 10 else f"{q:,.0f}"
+        if r["quantity_flag"] == "R":
+            b = float(r["quantity_base"]) / 1000
+            return f"{txt} (rounded, base {b:,.0f})" if b >= 1 else f"{txt} (rounded, base under 1)"
+        if r["quantity_flag"] == "E":
+            return f"{txt} (estimate)"
+        return txt
+    prow = []
+    for code, ds_years, label in (("20134350", ("2019", "2020", "2021"), "Lithium carbonates (20.13.43.50)"),
+                                  ("20134351", ("2022", "2023", "2024", "2025"), "Lithium carbonates, 99.5% or more (20.13.43.51)"),
+                                  ("20134352", ("2022", "2023", "2024", "2025"), "Lithium carbonates, below 99.5% (20.13.43.52)"),
+                                  ("20121955", ("2019", "2020", "2021", "2022", "2023", "2024"), "Lithium oxide and hydroxide (20.12.19.55)"),
+                                  ("20132500", ("2025",), "Lithium oxide and hydroxide (20.13.25.00)")):
+        for y in ds_years:
+            prow.append(row(f"{label}, {y}", [pcq(code, y), pcq(code, y, "DE")]))
+    v["prodcom_rows"] = "\n".join(prow)
+    de24 = float(pc[("20134351", "2024")]["DE"]["quantity"])
+    v.update({"de_carb24": f"{de24 / 1000:,.0f}", "de_carb24_li": f"{de24 * e['content']['Li2CO3'] / 1e6:,.1f}",
+              "de_carb19": f'{float(pc[("20134350", "2019")]["DE"]["quantity"]) / 1000:,.0f}',
+              "de_carb20": f'{float(pc[("20134350", "2020")]["DE"]["quantity"]) / 1000:,.0f}'})
+    # plants
+    prow = []
+    for p in pl["plants"]:
+        src = "; ".join((f'<a href="{escape(pl["sources"][k]["url"], quote=True)}">' if pl["sources"][k]["url"] else "<span>")
+                        + f'{escape(pl["sources"][k]["title"].split(",")[0])}, {escape(pl["sources"][k]["date"])}'
+                        + ("</a>" if pl["sources"][k]["url"] else "</span>") for k in p["sources"])
+        cells = [escape(p["operator"]), escape(f'{p["place"]} ({p["state"]})'), escape(p["stage"] + "; " + p["product"]),
+                 escape(f'{p["status"]} ({p["status_class"]}, {p["status_date"]})'), escape(p["capacity"] + (f' [{p["capacity_kind"]}]' if p["capacity_kind"] else "")),
+                 escape(p["output"] or "not published"), escape(p["inputs"] or "not stated"), src]
+        prow.append("<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
+    v["plant_rows"] = "\n".join(prow)
+    targets = [p for p in pl["plants"] if p["capacity_kind"] == "target" and p["capacity_t"]]
+    v["n_targets"] = str(len(targets))
+    v["jadar"] = escape(pl["outside_eu"][0]["status"])
+    pt = e["portugal"]
+    v.update({"pt_t24": f'{pt["tonnes"]["2024"]:,.0f}', "pt_t23": f'{pt["tonnes"]["2023"]:,.0f}', "pt_t22": f'{pt["tonnes"]["2022"]:,.0f}',
+              "pt_v24": f'{pt["thousand_eur"]["2024"] * 1000 / pt["tonnes"]["2024"]:,.0f}', "pt_li24": f'{pt["usgs_li_t"]["2024"]:,}',
+              "pt_li25": f'{pt["usgs_li_t"]["2025"]:,}', "q_pt_ceramics": escape(pt["usgs_quote"]["text"], quote=False),
+              "src_dgeg": f'<a href="{escape(pt["source"]["url"], quote=True)}">{escape(pt["source"]["title"])}, {escape(pt["source"]["date"])}</a>.',
+              "min_intra_t25": tn(e["mineral_intra_2025"][0]), "min_intra_uv25": f'{e["mineral_intra_2025"][1] / e["mineral_intra_2025"][0]:.2f}',
+              "pc_hyd25": f'{float(e["prodcom"][("20132500", "2025")]["EU27_2020"]["quantity"]) / 1000:,.0f}'})
+    eurostat = {"comext": ("Eurostat, Comext database DS-045409 (EU trade since 1988 by CN8), monthly, data stamp 13 November 2026", "https://ec.europa.eu/eurostat/comext/newxtweb/"),
+                "cn": ("Eurostat, Combined Nomenclature texts with validity dates (CN.txt), read 13 December 2026", "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_METADATA/CLASSIFICATIONS_AND_RELATIONS/CLASSIFICATIONS/ENGLISH/CN.txt"),
+                "prodcom": ("Eurostat, PRODCOM DS-059358 (to 2024, update 20 October 2026) and DS-059367 (2025, update 27 November 2026)", "https://ec.europa.eu/eurostat/web/prodcom")}
+    for k, (title, url) in eurostat.items():
+        v["src_" + k] = f'<a href="{escape(url, quote=True)}">{escape(title)}</a>.'
+    refs = [f'    <li><a href="{escape(url, quote=True)}">{escape(title)}</a></li>' for title, url in eurostat.values()]
+    seen = set()
+    for block in (pt["source"],):
+        refs.append(f'    <li><a href="{escape(block["url"], quote=True)}">{escape(block["title"])}</a> · {escape(block["date"])}</li>')
+    for srcs in (pl["sources"], pr["sources"], e["embedded"]["sources"]):
+        for k, s in srcs.items():
+            if s["url"] in seen:
+                continue
+            seen.add(s["url"])
+            link = f'<a href="{escape(s["url"], quote=True)}">{escape(s["title"])}</a>' if s["url"] else escape(s["title"])
+            refs.append(f'    <li>{link} · {escape(s["date"])}</li>')
+    for k, rec in e["episode"]["records"].items():
+        if rec["url"] and rec["url"] not in seen:
+            seen.add(rec["url"])
+            refs.append(f'    <li><a href="{escape(rec["url"], quote=True)}">{escape(rec["title"])}</a> · {escape(rec["date"])}</li>')
+    v["references_new"] = "\n".join(refs)
+    # practice
+    kw, kem = pr["kwinana"], pr["kemerton"]
+    conc = pr["concentrate"]
+    crow = [row(f'{c["producer"]}: {c["what"]}', [f'{c["low"]:g} to {c["high"]:g}', escape(c["class"])]) for c in conc]
+    crow.append(row("USGS yearbook 2022, Australian spodumene concentrate: lithium content / gross weight, expressed as Li2O",
+                    [f'{e["spod_li_grade"] / e["content"]["Li2O"] * 100:.1f}', "official statistic"]))
+    crow.append(row("Zimbabwe, minimum lithia content for exportable concentrate (spodumene; petalite and lepidolite)",
+                    [f'{pr["zimbabwe_threshold"]["spodumene_li2o_pct"]:g}; {pr["zimbabwe_threshold"]["petalite_lepidolite_li2o_pct"]:g}', "official text (press reproduction)"]))
+    v["conc_rows"] = "\n".join(crow)
+    ks = e["kwinana"]
+    v.update({"kw_fy26": f'{kw["fy26_t"]:,}', "kw_fy26_share": pct(kw["fy26_t"] / kw["nameplate_t"]), "kw_np": f'{kw["nameplate_t"]:,}',
+              "kw_best": f'{ks["best_quarter"][1]:,}', "kw_best_q": month_name(ks["best_quarter"][0]), "kw_best_share": pct(ks["best_quarter_share"]),
+              "kw_sep26": f'{kw["quarters"]["2026-09"]:,}', "kw_q_ret": escape(kw["events"][2]["quote"], quote=False),
+              "kw_q_lhp2": escape(kw["events"][0]["quote"], quote=False), "kw_q_jun26": escape(kw["events"][3]["quote"], quote=False),
+              "kem_ratio": f'{e["kemerton_ratio"]:.0f}', "kem_q_design": escape(kem["design_quote"], quote=False), "kem_q_design2": escape(kem["design_quote_2"], quote=False),
+              "kem_q_2024": escape(kem["events"][0]["quote"], quote=False), "kem_q_2026": escape(kem["events"][1]["quote"], quote=False),
+              "kem_q_no": escape(kem["events"][2]["quote"], quote=False),
+              "chart_kwinana": chart_kwinana(pr), "chart_hydroxide": chart_hydroxide(e)})
+    links = {}
+    for block in (pr["sources"], pl["sources"]):
+        for k, s in block.items():
+            links[k] = f'<a href="{escape(s["url"], quote=True)}">{escape(s["title"])}, {escape(s["date"])}</a>.'
+    v.update({"src_" + k: s for k, s in links.items()})
+    # content factors and the Modelled lithium
+    c = e["content"]
+    v.update({"c_carb": p1(c["Li2CO3"]), "c_lioh": p1(c["LiOH"]), "c_liohh2o": p1(c["LiOH.H2O"]), "c_li2o": p1(c["Li2O"]), "c_nmc811": p1(c["NMC811"]),
+              "c_nmc111": p1(c["NMC111"]), "c_lfp": p1(c["LFP"]),
+              "g_low": p1(m["grade"]["low"]), "g_high": p1(m["grade"]["high"])})
+    acc = m["accumulator_li_2025"]
+    v.update({"m_carb25": f'{m["carbonate_li_2025"] / 1e6:,.2f}', "m_hyd25_lo": f'{m["hydroxide_li_2025"][0] / 1e6:,.2f}', "m_hyd25_hi": f'{m["hydroxide_li_2025"][1] / 1e6:,.2f}',
+              "m_chem25_lo": f'{m["chemicals_li_2025"][0] / 1e6:,.1f}', "m_chem25_hi": f'{m["chemicals_li_2025"][1] / 1e6:,.1f}',
+              "m_min25_lo": f'{m["mineral_li_2025"][0] / 1e6:,.2f}', "m_min25_hi": f'{m["mineral_li_2025"][1] / 1e6:,.2f}',
+              "m_acc_t": tn(m["accumulator_kg_2025"]), "m_acc_lfp": f'{acc["lfp_pack"] / 1e6:,.1f}', "m_acc_nmc": f'{acc["nmc811_pack"] / 1e6:,.1f}',
+              "m_acc_cell": f'{acc["nmc_cell"] / 1e6:,.1f}', "s_acc_lfp": p1(m["accumulator_li_share"]["lfp_pack"]), "s_acc_nmc": p1(m["accumulator_li_share"]["nmc811_pack"]),
+              "s_acc_cell": p1(m["accumulator_li_share"]["nmc_cell"]),
+              "m_ratio_lo": f'{m["ratio_range"][0]:.0f}', "m_ratio_hi": f'{m["ratio_range"][1]:.0f}',
+              "m_nmc26": f'{m["nmc_li_2026"][0] / 1e6:,.1f}', "m_chem26_lo": f'{(m["carbonate_li_2026"] + m["hydroxide_li_2026"][0]) / 1e6:,.1f}',
+              "m_chem26_hi": f'{(m["carbonate_li_2026"] + m["hydroxide_li_2026"][1]) / 1e6:,.1f}', "m_lfp26": f'{m["lfp_li_2026"] / 1e3:,.0f}'})
+    return v
+
+
+def europe_checks(e):
+    """Each sentence of the European sections that states a result in words, against the data."""
+    L, co, ho, mo = e["lines"], e["carb_origins"], e["hyd_origins"], e["mine_origins"]
+    carb, hyd, mine = L["28369100"], L["28252000"], L["25309040"]
+    m, ru = e["modelled"], e["hyd_russia_by_year"]
+    first = lambda r: r["top_origins"][0][0]
+    imp = lambda key, per: e[key][per][0][0]
+    checks = [
+        (all(first(carb[p]) == "CL" for p in carb), "Chile is no longer the leading origin of EU carbonate imports in every year"),
+        (carb["2025"]["kg"] < carb["2024"]["kg"] and carb["2023"]["kg"] < carb["2022"]["kg"], "the carbonate import tonnages no longer fall in 2023 and 2025"),
+        (first(hyd[NINE]) == "CN" and first(hyd["2025"]) == "AU" and hyd[NINE]["kg"] > 2.5 * hyd["2025"]["kg"], "the 2025 and 2026 hydroxide readings have changed"),
+        (imp("hyd_importers", NINE) == "HU" and e["hyd_2026_member_origin"]["HU"]["CN"] > 0.9 * sum(e["hyd_2026_member_origin"]["HU"].values()),
+         "Hungary is no longer the leading declarant of 2026 hydroxide imports, almost all from China"),
+        (imp("carb_importers", "2025") == "NL" and imp("hyd_importers", "2025") == "NL", "the Netherlands no longer declares most carbonate and hydroxide in 2025"),
+        ([first(hyd[p]) for p in YEARS + [NINE]] == ["CH", "RU", "CH", "RU", "CN", "CN", "AU", "CN"], "the sequence of leading hydroxide origins has changed"),
+        (carb["2025"]["kg"] < carb["2021"]["kg"], "carbonate imports in 2025 are no longer below 2021"),
+        (all(mo[p]["ZW"] < 0.01 for p in mine), "EU imports of Zimbabwean lithium minerals are no longer negligible"),
+        (dest_kg("28252000", "2025", "CN") > 0 and e["hyd_exp_nl_cn"] > 0.5, "the Netherlands no longer declares most hydroxide exports to China"),
+        (hyd[NINE]["eur_per_kg"] > hyd["2025"]["eur_per_kg"], "the 2026 hydroxide value per kilogram no longer rose"),
+        (abs(e["portugal"]["thousand_eur"]["2024"] * 1000 / e["portugal"]["tonnes"]["2024"] - 14) < 1, "the Portuguese value per tonne is no longer about EUR 14"),
+        (all(mo[p]["AU"] > 0.9 for p in mine) and all(imp("mine_importers", p) == "BE" for p in mine), "the lithium-mineral line is no longer Australian and Belgian"),
+        (mine[NINE]["eur_per_kg"] < 0.4 * mine["2023"]["eur_per_kg"], "the value per kilogram of the lithium-mineral line no longer fell by more than half"),
+        (carb["2023"]["eur_per_kg"] > 4 * carb["2021"]["eur_per_kg"] and carb["2025"]["eur_per_kg"] < 0.4 * carb["2023"]["eur_per_kg"], "the carbonate unit-value path has changed"),
+        (ho["2020"]["RU"] == max(ho["2020"].values()) and first(hyd["2022"]) == "RU", "Russia was no longer the leading hydroxide origin in 2020 and 2022"),
+        (ru["2025"][0] < 1000 and ru[NINE][0] < 1000 and ru["2024"][0] < 100000 and ru["2023"][0] < 0.3 * ru["2022"][0], "the fall of Russian hydroxide no longer reads as stated"),
+        (max(mth for mth, kg in e["hyd_russia_monthly"].items() if kg >= 1000) < "2026-04", "Russian hydroxide reached the EU after the April 2026 ban"),
+        (dest_kg("28369100", "2020", "RU") > 0.7 * carb["2020"]["export_kg"] and dest_kg("28369100", "2024", "RU") < 1000, "carbonate exports to Russia no longer read as stated"),
+        (dest_kg("28252000", "2025", "CN") > 0.5 * hyd["2025"]["export_kg"], "China is no longer the main destination of EU hydroxide exports in 2025"),
+        ("ES-CH" in e["hyd_low_value"]["2019"] and all("ES-CH" in e["hyd_low_value"][p] for p in YEARS + [NINE]), "the low-value Swiss shipments into Spain no longer appear every year"),
+        (0.35 < e["hyd_low_value"]["2019"]["ES-CH"][0] / hyd["2019"]["kg"] < 0.42, "the Swiss share of the 2019 hydroxide line is no longer about 39%"),
+        (m["ratio_range"][0] > 5, "lithium in imported accumulators is no longer several times that in imported chemicals"),
+        (m["nmc_li_2026"][0] > 0.7 * (m["carbonate_li_2026"] + m["hydroxide_li_2026"][0]), "lithium in NMC imports is no longer comparable to that in chemicals"),
+        (0.36 <= e["kwinana"]["fy_share"]["FY26"] < 0.375 and e["practice"]["kwinana"]["fy26_t"] == e["kwinana"]["fy"]["FY26"], "Kwinana's FY26 output no longer reads 37% of nameplate"),
+        (0.5 <= e["kwinana"]["best_quarter_share"] < 0.52, "Kwinana's best quarter no longer reads 51%"),
+        (all(p["output"] in ("", "none") or "no " in p["output"] or "samples" in p["output"] or p["state"] == "PT"
+             for p in e["plants"]["plants"] if p["stage"] in ("refinery", "brine extraction and refinery", "brine extraction and refinery, demonstration")),
+         "a European refinery now publishes an output tonnage"),
+    ]
+    pc = e["prodcom"]
+    checks += [
+        (pc[("20121955", "2024")]["EU27_2020"]["quantity"] in ("0", "0.0") and "DE" not in pc.get(("20132500", "2025"), {}), "PRODCOM now records German lithium hydroxide"),
+        (pc[("20134351", "2024")]["DE"]["quantity"] == pc[("20134352", "2024")]["DE"]["quantity"], "the two PRODCOM purity codes no longer carry the same German 2024 figure"),
+    ]
+    for ok, message in checks:
+        if not ok:
+            raise SystemExit("lithium page (Europe) no longer matches the data: " + message)
 
 
 def bar(x, y, w, h, fill, title):
@@ -482,6 +1002,10 @@ def render(inputs, r):
     }
     values.update({"q_" + k: escape(v["text"], quote=False) for k, v in quotes.items()})
     values.update({"s_" + k: link(src, k, v) for k, v in LABELS.items()})
+    eu = r["europe"]
+    eu["spod_li_grade"] = r["products_2022"]["spodumene_li_grade"]
+    values.update(europe_values(eu))
+    values.update({"iea_de24": iea["2024"]["chemicals"]["Germany"], "iea_de25": iea["2025"]["chemicals"]["Germany"]})
     page = Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
     left = re.findall(r"\$[a-z_][a-z0-9_]*", page)
     if left:
@@ -534,7 +1058,9 @@ def build():
         },
         "sources": inputs["sources"],
         "inputs": {k: inputs[k] for k in inputs if k not in ("sources", "version", "note")},
-        "results": results,
+        "results": {k: v for k, v in results.items() if k != "europe"},
+        "europe": {k: results["europe"][k] for k in ("content", "lines", "carb_origins", "hyd_origins", "mine_origins", "hyd_russia_by_year",
+                                                     "modelled", "kwinana", "kemerton_ratio")},
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     ARTICLE.write_text(page, encoding="utf-8", newline="\n")

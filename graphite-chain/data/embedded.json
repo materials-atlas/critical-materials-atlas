@@ -1,0 +1,80 @@
+{
+ "note": "Copied on 13 December 2026 from battery-chain/data/customs_annual.csv (Eurostat Comext DS-045409, data stamp 13 November 2026) and battery-chain/data/practice.json (sources named there). Read only.",
+ "accumulators_85076000": {
+  "2022": {
+   "kg": 678991079,
+   "china_kg": 579518769
+  },
+  "2023": {
+   "kg": 894017982,
+   "china_kg": 813274475
+  },
+  "2024": {
+   "kg": 1023919485,
+   "china_kg": 934958682
+  },
+  "2025": {
+   "kg": 1623346908,
+   "china_kg": 1527678710
+  },
+  "2026-01..09": {
+   "kg": 1837110057,
+   "china_kg": 1739181786
+  }
+ },
+ "content": {
+  "greet2023_nmc811": {
+   "key": "greet2023_nmc811",
+   "chemistry": "NMC811",
+   "basis": "pack, design model (300-mile car; weight shares of Table 11, specific energy of Table 5)",
+   "cam_share": 0.2502,
+   "graphite_share": 0.1751,
+   "wh_per_kg": 196.4,
+   "class": "model (design values, no factory scrap)",
+   "source": "greet2023"
+  },
+  "greet2023_lfp": {
+   "key": "greet2023_lfp",
+   "chemistry": "LFP",
+   "basis": "pack, design model (300-mile car; weight shares of Table 11, specific energy of Table 5)",
+   "cam_share": 0.278,
+   "graphite_share": 0.1432,
+   "wh_per_kg": 144.0,
+   "class": "model (design values, no factory scrap)",
+   "source": "greet2023"
+  },
+  "id3_teardown": {
+   "key": "id3_teardown",
+   "chemistry": "NMC (LiNi0.65Mn0.2Co0.15O2) with silicon-free graphite",
+   "basis": "one pouch cell from a Volkswagen ID.3, taken apart and measured",
+   "cathode_coating_g": 481.4,
+   "anode_coating_g": 352.2,
+   "energy_wh": 295.4,
+   "cell_wh_per_kg": 268,
+   "class": "measurement (coatings include binder and conductive additive)",
+   "source": "teardown_id3"
+  },
+  "greet2020_nmc811": {
+   "key": "greet2020_nmc811",
+   "chemistry": "NMC811",
+   "basis": "pack, design model (70.6 kWh car pack)",
+   "cam_kg": 89.81,
+   "graphite_kg": 64.6,
+   "energy_kwh": 70.6,
+   "class": "model (design values, no factory scrap)",
+   "source": "recipe",
+   "used_before": true
+  },
+  "greet2020_lfp": {
+   "key": "greet2020_lfp",
+   "chemistry": "LFP",
+   "basis": "pack, design model (70.6 kWh car pack)",
+   "cam_kg": 145.78,
+   "graphite_kg": 74.44,
+   "energy_kwh": 70.6,
+   "class": "model (design values, no factory scrap)",
+   "source": "recipe",
+   "used_before": true
+  }
+ }
+}

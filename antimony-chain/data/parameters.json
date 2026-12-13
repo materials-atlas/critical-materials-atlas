@@ -1,0 +1,171 @@
+{
+ "checked": "2026-12-13",
+ "note": "Technical parameters and dated statements used on the page, transcribed from the linked documents opened on 13 December 2026. Quotations are exact. Classes: measurement, official statistic, company statement, model estimate.",
+ "sources": {
+  "comext": {
+   "title": "Eurostat Comext DS-045409, EU trade by CN8 (update of 13 November 2026)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en",
+   "vintage": "update of 13 November 2026, data to September 2026"
+  },
+  "prodcom": {
+   "title": "Eurostat PRODCOM DS-059358 and DS-059367, sold production",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-059367/default/table?lang=en",
+   "vintage": "updates of 20 October and 27 November 2026"
+  },
+  "cn": {
+   "title": "Eurostat Comext classification file CN.txt (Combined Nomenclature texts with validity dates)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_METADATA/CLASSIFICATIONS_AND_RELATIONS/CLASSIFICATIONS/ENGLISH/CN.txt",
+   "vintage": "read 13 December 2026"
+  },
+  "usgs_outlook": {
+   "title": "USGS, World Minerals Outlook: Antimony, Copper, Graphite, Niobium, Potash, Silicon, Silver, and Tungsten Through 2030, Scientific Investigations Report 2026-5081",
+   "url": "https://pubs.usgs.gov/publication/sir20265081/full",
+   "vintage": "2026"
+  },
+  "usgs_circular": {
+   "title": "USGS Circular 1196-Q, Antimony recycling in the United States in 2000",
+   "url": "https://pubs.usgs.gov/circ/c1196q/c1196q.pdf",
+   "vintage": "2003"
+  },
+  "ec2020_docs": {
+   "title": "European Commission (2020), Critical Raw Materials Factsheets, antimony",
+   "url": "https://ec.europa.eu/docsroom/documents/42883/attachments/2/translations/en/renditions/native",
+   "vintage": "2020"
+  },
+  "reach_csr": {
+   "title": "Chemical safety report for diantimony trioxide under REACH, lead registrant, 5th revision (industry document, filed as a public comment to the US National Toxicology Program)",
+   "url": "https://ntp.niehs.nih.gov/ntp/roc/nominations/2016/publiccomm/braibant_attach2.pdf",
+   "vintage": "August 2014"
+  },
+  "pet_review": {
+   "title": "Carneado and others (2023), Antimony in polyethylene terephthalate-bottled beverages: the migration puzzle, Molecules 28(20), 7166",
+   "url": "https://doi.org/10.3390/molecules28207166",
+   "vintage": "2023"
+  },
+  "msa2015": {
+   "title": "Study on data for a raw material system analysis, final report, for the European Commission",
+   "url": "https://rmis.jrc.ec.europa.eu/uploads/Final_2015_MSA_Report.pdf",
+   "vintage": "2015, data for 2012"
+  },
+  "msa2023": {
+   "title": "European Commission, Update of the 2015 material system analysis, summary",
+   "url": "https://ec.europa.eu/docsroom/documents/58615/attachments/1/translations/en/renditions/native",
+   "vintage": "2023"
+  },
+  "campine_2024_08": {
+   "title": "Campine release, 21 August 2024",
+   "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2024/08/21/cpr01_hugin_240821antimony.pdf",
+   "vintage": "21 August 2024"
+  },
+  "campine_ar2025": {
+   "title": "Campine annual report 2025",
+   "url": "https://www.campine.com/wp-content/uploads/2026/04/campine-jaarverslag-2025-a4-eng-esef-digi.pdf",
+   "vintage": "April 2026"
+  },
+  "campine_h1_2026": {
+   "title": "Campine results release for the first half of 2026",
+   "url": "https://www.campine.com/wp-content/uploads/2026/09/26-pers-half-gb.pdf",
+   "vintage": "1 September 2026"
+  }
+ },
+ "oxide_sb": {
+  "value": 0.83,
+  "class": "official statistic (a USGS conversion convention)",
+  "source": "myb2022",
+  "quote": "Antimony content data were calculated by the U.S. Geological Survey using an average of 83% antimony content of “crude” antimony trioxide and finished antimony trioxide senarmontite."
+ },
+ "antimonial_lead_sb": {
+  "low": 0.0075,
+  "high": 0.1,
+  "class": "official statistic (USGS description of US secondary smelting, 2000)",
+  "source": "usgs_circular",
+  "quote": "Bullion from the electric furnace is combined with bullion from the reverberatory furnace to produce lead-antimony alloys with 0.75 to 10 percent antimony."
+ },
+ "battery_alloy_sb": {
+  "class": "official statistic (Commission factsheet, citing two studies)",
+  "source": "ec2020_docs",
+  "quote": "The incorporation of 1-15 % antimony in these alloys improves tensile strength and thus charging characteristics.",
+  "quote_grids": "Antimony-lead alloys that contain 1-3% antimony are easy to cast and are used in the production of grid plates, straps and terminals in lead-acid batteries"
+ },
+ "battery_max_sb": {
+  "class": "official statistic",
+  "source": "myb2022",
+  "quote": "Since 2001, a typical automotive lead-acid battery contained a maximum of 0.6% antimony."
+ },
+ "ato_in_plastic": {
+  "low": 0.016,
+  "high": 0.116,
+  "class": "company statement (registrant's chemical safety report)",
+  "source": "reach_csr",
+  "row": "Flame retarded plastic 1.6 - 11.6 %"
+ },
+ "sb_in_pet_mg_kg": {
+  "low": 100,
+  "high": 400,
+  "class": "measurement (review of published measurements)",
+  "source": "pet_review",
+  "where": "the review reports total antimony contents of 100 to 400 mg per kg in PET containers"
+ },
+ "recycling": {
+  "crm2023_eol_rir": 0.28,
+  "msa2023": {
+   "eol_rir": 0.43,
+   "eol_rr": 0.5,
+   "collection": 0.71,
+   "self_sufficiency_extraction": 0.07,
+   "self_sufficiency_processing": 1.39,
+   "self_sufficiency_manufacturing": 0.77
+  },
+  "class": "official statistic (Commission studies; the 2023 material-flow update gives a 'year of reference' it does not state in the summary)",
+  "sources": [
+   "ec2023",
+   "msa2023"
+  ],
+  "eolrr_definition": "the share of a material in waste flows that is sent to recycling"
+ },
+ "finished_goods_2012": {
+  "value_t": 12000,
+  "class": "model estimate (EU-28, 2012)",
+  "source": "msa2015",
+  "quote": "Imports of finished products amount to 12 kt of antimony, which is less than the antimony content in the European production sold in the EU (around 15 kt of Sb).",
+  "quote_batteries": "Antimony contained in lead-acid batteries (12 kt) is functionally recycled."
+ },
+ "world_mine_capacity_2025": {
+  "value_t": 192000,
+  "class": "official estimate (USGS)",
+  "source": "usgs_outlook",
+  "quote": "In 2025, world production capacity of mined antimony was 192,000 metric tons, 83 percent of which was accounted for by four countries: China, Russia, Burma, and Tajikistan, in descending order of capacity"
+ },
+ "episode": {
+  "usgs_spot": {
+   "source": "usgs_outlook",
+   "quote": "After China paused the export ban in November 2025, antimony spot prices decreased significantly, to approximately $12 per pound at the end of April 2026."
+  },
+  "campine_2024_08": {
+   "source": "campine_2024_08",
+   "date": "21 August 2024",
+   "quote": "We have reduced our antimony metal sourcing from China to below 5% and we are partly supplied internally through our antimony recycling."
+  },
+  "campine_prices_2025": {
+   "source": "campine_ar2025",
+   "date": "April 2026",
+   "quote": "Prices reached a peak of $ 59 750/mT on 4 July 2025, compared to $ 40 750/mT at the start of the year. In the second half of the year, however, prices declined significantly as demand adjusted and additional supply entered the market, closing the year at $ 34 750/mT on 31 December 2025."
+  },
+  "campine_shift": {
+   "source": "campine_ar2025",
+   "date": "April 2026",
+   "quote": "In 2025, the antimony market underwent a structural shift. Chinese export restrictions remained in place, while high prices triggered a significant demand correction and accelerated the development of non-Chinese smelting capacity."
+  },
+  "campine_h1_2026": {
+   "source": "campine_h1_2026",
+   "date": "1 September 2026",
+   "quote": "Volumes of antimony trioxide, Campine's main specialty chemicals product, decreased by 23%. The exceptionally high antimony prices reached in 2025 prompted customers to reduce consumption and, where technically possible, substitute antimony-based flame retardants with alternative solutions."
+  }
+ },
+ "us_ore_imports_2019": {
+  "source": "myb2019",
+  "table": "Table 6, ore and concentrates, total",
+  "gross_t": 169,
+  "sb_t": 121
+ }
+}

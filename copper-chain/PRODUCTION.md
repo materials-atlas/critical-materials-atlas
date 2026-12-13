@@ -125,3 +125,62 @@ numbers, or if any sentence would read as a different share for the top miner.
   concentrate and imported blister and anodes.
 - No estimate of stocks, or of the effect of an interruption, and no substitution model.
 - No expert review.
+
+## Rebuild of 13 December 2026
+
+The study was extended, not rewritten. Every section of 29 November stays; Europe is added in front of it. The
+additions rest on records saved on 13 December 2026 and transcribed into `data/` (see `data/README.md`): Eurostat
+Comext DS-045409 (data of 13 November 2026, months to September 2026) and PRODCOM DS-059358, DS-059367 and DS-059368;
+Eurostat's `CN.txt`; Council Regulation (EU) No 833/2014 as consolidated on 27 November 2026 and Regulation (EU)
+2023/2878; company reports of Aurubis, KGHM Polska Miedź, Boliden, Freeport-McMoRan (Atlantic Copper), Atlantic
+Copper, Montanwerke Brixlegg, Lundin Mining, Sandfire Resources, Atalaya Mining, Dundee Precious Metals and First
+Quantum Minerals; the USGS Minerals Yearbook 2024 and 2019 country chapters; COCHILCO's statistical yearbook database
+(official statistics of Chile); the International Copper Study Group's World Copper Factbook 2026.
+
+### Added
+
+| Addition | Evidence | Limit |
+| --- | --- | --- |
+| Findings in brief, each with its kind of evidence. | The sections below. | The register total mixes fiscal and calendar years. |
+| EU imports, exports and net imports by form, 2019 and 2025, with value and unit value; chart. | Comext, ten forms by CN8 line. | Declared origin; concentrate and scrap by gross weight. |
+| EU sold production 2019 to 2025 and total production 2025. | PRODCOM. | EU totals are estimates or rounded; ores and concentrates 2024 rounded to a base equal to the figure. |
+| KGHM reconciliation: cathode less own wire rod against Poland's sold production. | KGHM report 2024; PRODCOM. | Consistent, not proof of the definition. |
+| Concentrate and cathode imports by member state with each one's largest origins, 2025. | Comext. | Ten largest origins kept per member state. |
+| The scrap heading read as its three EU lines; scrap exports by destination. | Comext, `CN.txt`. | Copper content of scrap not published. |
+| What the customs lines hold, with EU legal texts and unit values. | `CN.txt`, Comext. | US tariff service refused an automated request; other national schedules not opened. |
+| Register of twelve EU smelter and refinery sites: output as reported, capacity apart with its source, status, feed. | Company reports; USGS 2024 and 2019 country chapters for capacity and Austria. | Berango, Kovohuty, Umicore Hoboken output not found; Glogow I and II reported together. |
+| Register of EU mines: copper in concentrate 2021 to 2025, grade, destination. | Company reports. | Aljustrel, Asarel-Medet, Ellatzite, Rosia Poieni publish no copper output. |
+| Copper content of concentrate as reported. | COCHILCO (two series divided), KGHM, Boliden, Atalaya, Atlantic Copper and Freeport (divided), ICSG. | Company grades are dry; customs weight may include water. |
+| Recorded disruption: Panama (from November 2023) and Indonesia (to September 2025), by year and member state, with dated company statements. | Comext; First Quantum; Freeport-McMoRan. | No estimate of what smelters would otherwise have treated. |
+| Russian refined copper 2019 to September 2026 by member state; chart; the EU import bans of December 2023 (wire), April 2026 (refined copper and other forms) and July 2026 (concentrate). | Comext; Regulation 833/2014 consolidated, Regulation 2023/2878. | The record does not show why buyers stopped in 2023. |
+| Modelled copper content of 2025 concentrate imports: 0.92 Mt, 0.79 to 0.99 Mt moving the grade. | Comext; COCHILCO; KGHM; ICSG. | Modelled; the EU's mix of origins is not Chile's. |
+| BACI and Comext set side by side for the EU in 2024. | Both sources. | BACI reconciles mirror flows; Comext is the EU's own record. |
+
+### Disposition of earlier statements affected
+
+| Statement of 29 November 2026 | Check | Disposition |
+| --- | --- | --- |
+| "The EU bought 23% of its concentrate from Brazil, 20% from Peru and 18% from Chile" (BACI, 2024). | Comext 2024: Brazil 23.2%, Chile 19.4%, Peru 19.0% of 3.50 Mt (BACI 3.64 Mt). | **Supported**; both sources now printed. |
+| "The EU bought 35% from Chile and 23% from the DR Congo" (refined copper, BACI, 2024). | Comext 2024, cathode only: Chile 39%, DR Congo 26%. | **Supported**, with the Comext figures beside them. |
+| "The EU bought 38% of its refined copper from Russia in 2018 and 3% in 2024 ... The record does not show why." | Comext: 36% in 2021 and 2022, 9% in 2023, 4.6% in 2024, 3.2% in 2025; the fall came in early 2023, before refined copper was on the EU's list of banned imports (April 2026). | **Supported**, extended with the monthly record and the dated legal texts; the cause is still not shown. |
+| Code table: 7404.00 "Copper and copper-alloy waste and scrap of every grade". | `CN.txt`: three EU lines (refined copper, brass, other alloys). | **Qualified**: the EU sections read the three lines. |
+| Code table: concentrate "Recorded by gross weight of concentrate, not copper content." | No supplementary unit for 26030000. | **Supported**; a Modelled conversion added for the EU. |
+| "What remains open": "Concentrate trade is gross weight, and this note does not convert it to copper content." | EU imports now converted as a Modelled range. | **Updated**: the sentence now says world trade is not converted and the EU's imports are. |
+| "Not found or not opened": the ICSG World Copper Factbook "for sale and were not read". | The 2026 Factbook was downloaded free from the Study Group's site on 13 December 2026. | **Superseded**; its statement on concentrate grade is quoted. |
+| All other statements of 29 November 2026. | Not affected by the new evidence. | **Supported** as before. |
+
+### Not found or not opened (13 December 2026)
+
+- US HTS10 lines for 2603 (the USITC search service answered HTTP 403); Japanese, Chinese and Korean schedules.
+- Output of Aurubis Berango, Kovohuty (Slovakia) after 2021, Umicore's copper at Hoboken, Montanwerke Brixlegg after
+  2022 in its own reports; Boliden's anode output before 2024; the split between Glogow I and II.
+- Copper output of Aljustrel, Asarel-Medet, Ellatzite, Rosia Poieni, Terrafame, Skouriotissa.
+- The buyers of Sweden's anode exports to Canada.
+- A sourced factor for copper inside imported cables, motors, vehicles and electronics.
+- Eurostat's own definition of total production in DS-059368 was not read in full; the page describes it only as larger.
+
+### Not done
+
+- No estimate of what Spanish, German and Bulgarian smelters would have treated had Panama and Indonesia kept shipping.
+- No copper-content conversion by member state or for scrap.
+- The world sections were not re-run with Comext.

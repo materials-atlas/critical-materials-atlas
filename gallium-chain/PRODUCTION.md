@@ -85,3 +85,82 @@ published world totals within 1.5%, or if a sentence on the page no longer match
 - No test of the export controls; the atlas's export-controls study is the place for that.
 - No conversion of wafers or magnets to gallium content.
 - No new BACI extract: the basket is shown by value from the existing extract, for reference only.
+
+## Rebuild of 13 December 2026
+
+The page of 29 November 2026 was extended on 13 December 2026 with Europe's own record. New evidence, all opened and
+saved on 13 December 2026: Eurostat Comext DS-045409 (update of 13 November 2026) for CN 8112 92 89 monthly by origin,
+by importing member state and by destination from January 2019 to September 2026, and annual for CN 8112 92 21,
+3818 00 90 and 8505 11 10; Eurostat PRODCOM codes 24.45.30.73 and 24.45.30.79; USGS Minerals Yearbook 2024 country
+tables for Germany, Belgium and Slovakia; METLEN releases of 16 January 2025 and 5 October 2026; Commission decisions
+C(2025) 1904 and C(2026) 8051 on strategic projects; CMK and Freiberger Compound Materials web pages; the Commission's
+Study on the Critical Raw Materials for the EU 2023; Combined Nomenclature 2026; CIAAW standard atomic weights. The
+derived tables are in `data/` (see `data/README.md`). Where the defence study uses the same line and months (CN 8112 92 89,
+January 2022 to September 2026), the monthly figures are equal; a test checks it.
+
+### What was added
+
+| Addition | Evidence | Class |
+| --- | --- | --- |
+| Findings list at the top, each with number and class | as below | as stated per line |
+| EU imports by year 2019 to January-September 2026 with China's share, unit value, other origins and exports | Comext monthly, checked against Comext annual | Official statistic |
+| EU imports by member state (Germany 99% in 2025, 79% in January-September 2026; Netherlands 23.0 t in 2022, 2 kg in 2025; Slovakia 1.1 t in 2026) | Comext monthly by reporter | Official statistic |
+| EU exports, 2022: 29.4 t, 20.5 t to China, almost all from Germany | Comext | Official statistic |
+| Commission study 2023: China 71% (Table B) and 69% (annex) of EU sourcing, import reliance 98%, end-of-life recycling input rate 0%, EU end use 70/25/5% | Study on the Critical Raw Materials for the EU 2023 | Official study, data 2016-2020 |
+| Register of seven European entries: METLEN (under construction, 50 t), Ingal Stade (inactive, 35 t; USGS 2023 tables give Germany 40 t, both printed), Hungary (8 t, ceased 2015), CMK (4 t, strategic project 9 October 2026), Vital Pure Metal Solutions, Hydrometal, Freiberger Compound Materials | USGS country tables, company statements, Commission decisions | Official estimate, official status, company statement |
+| PRODCOM: German figure identical under gallium and germanium codes in 2023-2025 (11,770 kg, EUR 964,000 in 2025, EUR 82/kg); not usable as output | PRODCOM | Official statistic, flagged estimated |
+| METLEN statements: 50 t capacity, alumina 865,000 to 1,265,000 t, commercial production planned 3Q 2027, up to 16% contracted to a Japanese chemical company, output "almost certain" to be sold out | METLEN releases | Company statement |
+| Parameters table (bauxite grade, realised and design grams per tonne of alumina, capacity use, purity, refinery input and output, NdFeB doping range, GaAs mass share, recycling rates) | USGS, METLEN, CMK, CIAAW, Commission study | Per row |
+| Quarterly chart of EU imports, China and other origins, 2019 Q1 to 2026 Q3, with three dated marks | Comext monthly | Official statistic |
+| Unit values by origin group: other origins EUR 1,033/kg against China EUR 344/kg in January-September 2026; EUR 373 and 360 in 2025 | Comext monthly | Official statistic; no cause claimed |
+| EU imports from China, August-December 2023: 1,657 kg, against 15,102 kg in January-June 2023 | Comext monthly | Official statistic |
+| EU customs lines that carry gallium, with CN 2026 legal texts and verdicts; 2025 imports of the baskets | CN 2026, Comext | Official statistic |
+| Upper bounds: gallium in magnets from China 2025, 29 to 88 t; gallium in CN 3818 00 90 if all gallium arsenide, 196 t | Comext, USGS (doping range), CIAAW | Modelled |
+
+### Disposition of every claim of the page of 29 November 2026
+
+| Claim of 29 November 2026 | Disposition |
+| --- | --- |
+| Title, deck, hero | **Supported**, kept unchanged |
+| Byline date 29 November 2026 | **Replaced** by 13 December 2026 |
+| Opening paragraph (by-product, three products) | **Supported**; its last sentence extended to the new sections |
+| "Finding." paragraph (60% alumina, 99% gallium, 2.5-fold, 77% EU, 8% US) | **Supported**, kept |
+| Chart of China's share by measure | **Supported**, kept; caption now states its question |
+| Production table 2019-2025 and paragraph | **Supported**, kept |
+| Capacity paragraph (1,700 t, 94%, 89%, 53%, 56%) | **Supported**; "plants on standby" now points to the German and Hungarian entries of the register |
+| Revisions note (600/524, 600/621, 750/839; BGS 96%) | **Supported**, kept |
+| Alumina comparison (72.5 to 85.5 Mt, 4.7 and 9.8 g/t, 1.1% outside China) | **Supported**, kept; the design ratio of a European plant (40 g/t, capacity) added beside it |
+| Modelled 4% recovery | **Qualified**: now also says it "is not a measured recovery rate" and why (grades not published) |
+| "On these figures the quantity depends on where recovery plants are built and run more than on how much ore is mined." | **Replaced** by a reading of the records: output 53% of listed capacity, rising where plants run, near zero where they stand idle |
+| Projects announced (USGS), DOE $6 million, Department of War $29.9 million | **Supported**, kept |
+| Three products: purity, refined 320 t, 42%, refining capacity 340 and 280 t, 2022 figures | **Supported**; "260 t recovered from new scrap" **Qualified** with what new scrap is and the USGS statement that no old scrap is recycled in the US |
+| China's and US end-use shares | **Supported**, kept; EU shares from the Commission study added |
+| Wafers paragraph (GaN 85% Japan; US doped GaAs imports; undoped line set aside) | **Supported**, kept; European wafer makers (Freiberger, CMK) added |
+| Market table (US 8%, EU 77%, Japan 58%, South Korea and India not found, China own producer) | **Supported**, kept |
+| Paragraph on the two customs records (82% from non-producers etc.) | **Supported**; adds that Germany, a supplier to the US, itself imported 21.8 t from China in 2024, with "the records do not link the two" |
+| EU and US series table, EU 2026 "not yet published" | **Corrected**: EU January-September 2026 now 14.3 t, 58% from China (the Comext update of 13 November 2026 holds it) |
+| US unit values and EU unit values 2022-2025; Chinese prices (USGS) | **Supported**; EU 2026 value (EUR 631/kg) added; the absence of a free price series stated |
+| Export controls: texts of 2023 No. 23, 2024 No. 46, 2025 No. 72, 2026 No. 59; item table | **Supported**, kept unchanged |
+| Import records around the controls (EU from China 48.6, 17.3, 24.5, 17.4 t; US monthly) | **Supported**, kept and moved to the new section "The record around the controls"; 2026 and monthly EU figures added |
+| Note on the export-controls study | **Supported**, merged into the new section with a link to the defence study's twelve-month windows |
+| Customs codes paragraph (seven-metal basket; 1.8% and 7.6% of value) | **Supported**, kept; a table of the EU lines that carry gallium in other forms added |
+| BACI basket table | **Supported** as a reference table only; it now says it answers none of the note's questions |
+| "What remains open" paragraph | **Replaced** by a list; items on plant output, purity, buyers and prices added; the item on gallium in wafers and magnets now points to the two Modelled bounds |
+| Revision note of 29 November 2026 | **Supported**, kept as a dated record |
+| Chokepoint block (product, stage, mechanism "byproduct", physics, holder, share, control, conf "estimate") | **Supported**, unchanged |
+
+### Not found or not opened (13 December 2026)
+
+- Output of any European gallium plant, and the purity split of EU imports of the metal: not published.
+- Hydrometal's own website did not answer; the register uses the USGS table only.
+- A fresh query to the US tariff schedule's search service was refused; the US line texts are taken from the USGS
+  tariff table and an export of the schedule saved on 13 December 2026.
+- A free monthly gallium price series: the reporters USGS cites (Asian Metal, Argus) sell their series by subscription.
+- The offtake to a US technology company that METLEN announced in July 2026 is reported by the press; the company's own
+  release was not found on its site, so the page cites only the October 2026 release.
+- The European Investment Bank's loan to METLEN: reported in the press, release not opened, not used.
+
+### Not done (13 December 2026)
+
+- No estimate of gallium inside LEDs, chips or solar cells; no split of CN 3818 00 90 by material.
+- No test of the export controls; no estimate of stocks or of the effect of an interruption.

@@ -1,0 +1,62 @@
+{
+  "note": "Technical parameters as practised: lithium content of each traded form, concentrate grades and recoveries reported by producers, and output against nameplate at hydroxide refineries. Each value was read in the saved source named by its key. Compiled 13 December 2026.",
+  "formula_content": {
+    "note": "Lithium content by formula, from atomic masses (Li 6.941, C 12.011, O 15.999, H 1.008, Fe 55.845, P 30.974, Ni 58.693, Mn 54.938, Co 58.933). The customs lines carry no supplementary unit, so content is never measured at the border.",
+    "atomic": {"Li": 6.941, "C": 12.011, "O": 15.999, "H": 1.008, "Fe": 55.845, "P": 30.974, "Ni": 58.693, "Mn": 54.938, "Co": 58.933}
+  },
+  "concentrate": [
+    {"producer": "PLS, Pilgangoora (Australia)", "what": "grade produced, % Li2O, quarters December 2023 to March 2026", "low": 5.1, "high": 5.3, "class": "company statement", "source": "pls_mar2026", "quote": "grade produced % 5.1 5.1 5.3 5.2 5.3 5.2 5.2"},
+    {"producer": "PLS, Pilgangoora (Australia)", "what": "lithia recovery at the concentrator, %, same quarters", "low": 65.3, "high": 78.2, "class": "company statement", "source": "pls_dec2024", "quote": "Lithia recovery % 65.9% 65.3% 72.2% 75.3% 72.1%"},
+    {"producer": "Mineral Resources, Wodgina (Australia)", "what": "average grade sold, % Li2O, September 2025 to September 2026", "low": 5.4, "high": 5.5, "class": "company statement", "source": "minres_sep2026", "quote": "Average grade sold % 5.4 5.5 (2%) 5.4"},
+    {"producer": "Mineral Resources, Wodgina (Australia)", "what": "plant recovery, %, December 2025 to September 2026", "low": 68, "high": 70, "class": "company statement", "source": "minres_sep2026", "quote": "recoveries improved to 70% (68% in Q4)"},
+    {"producer": "Mineral Resources, Mt Marion (Australia)", "what": "average grade sold, % Li2O, September 2025 to September 2026", "low": 4.3, "high": 4.6, "class": "company statement", "source": "minres_sep2026", "quote": "Average grade sold % 4.4 4.3 2% 4.6"},
+    {"producer": "Mineral Resources, Mt Marion (Australia)", "what": "plant recovery, %, March to September 2026", "low": 52, "high": 60, "class": "company statement", "source": "minres_sep2026", "quote": "with recoveries of 52% (59% in Q4), reflecting a higher proportion of lower-grade contact ore"}
+  ],
+  "zimbabwe_threshold": {"spodumene_li2o_pct": 3.0, "petalite_lepidolite_li2o_pct": 2.5, "class": "official text, read in a press reproduction", "source": "zw_si57",
+    "quote": "in the case of spodumene, has a lithia content of 3% or more and, in the case of petalite and lepidolite has a lithia content of 2,5 % and above"},
+  "kwinana": {
+    "operator": "Tianqi Lithium Energy Australia (Tianqi 51%, IGO 49%), Kwinana Train 1, Western Australia",
+    "nameplate_t": 24000, "nameplate_source": "wa_gov_2022", "nameplate_quote": "with a nameplate capacity of 24,000 tonnes",
+    "unit": "t lithium hydroxide, 100% basis",
+    "quarters": {"2022-12": 585, "2023-03": 963, "2023-06": 142, "2023-09": 607, "2023-12": 617, "2024-03": 954, "2024-06": 1331, "2024-09": 1502,
+                 "2024-12": 1593, "2025-03": 1562, "2025-06": 2126, "2025-09": 2775, "2025-12": 2120, "2026-03": 3047, "2026-06": 897, "2026-09": 918},
+    "company_pct_of_nameplate": {"2023-03": 16, "2025-03": 26, "2025-06": 35, "2025-09": 46, "2025-12": 35, "2026-03": 51},
+    "fy26_t": 8839, "fy26_quote": "Lithium hydroxide production t 2,775 2,120 3,047 897 8,839",
+    "events": [
+      {"date": "2025-01", "what": "shareholders agreed to cease all works on Lithium Hydroxide Plant 2", "quote": "Post Quarter end, TLEA shareholders agreed to cease all works on Lithium Hydroxide Plant 2 (LHP2).", "source": "igo_dec2024"},
+      {"date": "2025-07-30", "what": "a further impairment leaves Train 1 fully impaired", "quote": "resulting in Train 1 being fully impaired.", "source": "igo_jun2025"},
+      {"date": "2026-01-29", "what": "the company's view of the refinery", "quote": "we see the refinery as a high cost asset with no pathway to appropriate returns.", "source": "igo_dec2025"},
+      {"date": "2026-07-28", "what": "June 2026 quarter", "quote": "Lithium hydroxide production decreased to 897t in the quarter due to a major planned shutdown designed to implement two major capital projects to improve plant performance.", "source": "igo_jun2026"}
+    ],
+    "class": "company statement"
+  },
+  "kemerton": {
+    "operator": "Albemarle, Kemerton, Western Australia",
+    "design_concentrate_t": 1000000, "design_hydroxide_t": 100000,
+    "design_quote": "The Project’s approvals allow for the plant to process up to 1 million tonnes of spodumene ore concentrate",
+    "design_quote_2": "produce up to a total of 100,000 tonnes of lithium hydroxide monohydrate product",
+    "events": [
+      {"date": "2024-08", "what": "Train 2 placed in care and maintenance; construction of Trains 3 and 4 stopped", "quote": "in August 2024, Albemarle made a market-driven decision to cease construction activities on Trains 3 and 4 and to place Train 2 into care and maintenance", "source": "alb_epbc_2024"},
+      {"date": "2026-02-11", "what": "Train 1 idled", "quote": "today announced it will idle the remaining operating train, Train 1, at its Kemerton lithium hydroxide processing plant in Western Australia and place it into care and maintenance effective immediately.", "source": "alb_idle"},
+      {"date": "2026-12-07", "what": "no restart", "quote": "today announced that it will not restart its Kemerton lithium processing operations in Western Australia and will continue to explore options for the future of the site.", "source": "alb_norestart"}
+    ],
+    "output": "not published",
+    "class": "company statement"
+  },
+  "sources": {
+    "pls_dec2024": {"title": "PLS, quarterly activities report, December 2024 quarter", "url": "https://announcements.asx.com.au/asxpdf/20250129/pdf/06dxbf12jzj1mv.pdf", "date": "29 January 2025"},
+    "pls_mar2026": {"title": "PLS, quarterly activities report, March 2026 quarter", "url": "https://announcements.asx.com.au/asxpdf/20260424/pdf/06yt4d8csqz9m4.pdf", "date": "24 April 2026"},
+    "minres_sep2026": {"title": "Mineral Resources, quarterly report, September 2026 quarter", "url": "https://announcements.asx.com.au/asxpdf/20261023/pdf/075ns5gq8mfx51.pdf", "date": "23 October 2026"},
+    "zw_si57": {"title": "Mining Zimbabwe, text of Statutory Instrument 57 of 2023 (amendment order)", "url": "https://miningzimbabwe.com/?p=19306", "date": "9 May 2023"},
+    "wa_gov_2022": {"title": "Government of Western Australia, media statement on Kwinana's first battery-grade lithium hydroxide", "url": "https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/Tianqi-produces-Australia%27s-first-battery-grade-lithium-hydroxide-20220520", "date": "20 May 2022"},
+    "igo_dec2024": {"title": "IGO, quarterly activities report, December 2024 quarter", "url": "https://announcements.asx.com.au/asxpdf/20250130/pdf/06dz10vw3sjhz2.pdf", "date": "30 January 2025"},
+    "igo_jun2025": {"title": "IGO, quarterly activities report, June 2025 quarter", "url": "https://announcements.asx.com.au/asxpdf/20250730/pdf/06m92l8wvl3860.pdf", "date": "30 July 2025"},
+    "igo_dec2025": {"title": "IGO, quarterly activities report, December 2025 quarter", "url": "https://announcements.asx.com.au/asxpdf/20260129/pdf/06vp3ry3pkkk50.pdf", "date": "29 January 2026"},
+    "igo_jun2026": {"title": "IGO, quarterly activities report, June 2026 quarter", "url": "https://announcements.asx.com.au/asxpdf/20260728/pdf/0723kqz5668r86.pdf", "date": "28 July 2026"},
+    "igo_sep2026": {"title": "IGO, quarterly activities report, September 2026 quarter", "url": "https://announcements.asx.com.au/asxpdf/20261029/pdf/075yjyjd07bcll.pdf", "date": "29 October 2026"},
+    "alb_epbc_2024": {"title": "Albemarle, Kemerton EPBC annual compliance report 2024", "url": "https://albemarle.com/sites/default/files/2025-03/P74211-000-BA00-RPT-0217-kemerton-lithium-plant-epbc-arc-2024.pdf", "date": "March 2025"},
+    "alb_epbc_2025": {"title": "Albemarle, Kemerton EPBC annual compliance report 2025", "url": "https://www.albemarle.com/sites/default/files/2026-03/albemarle-australia-2025-epbc-2017-8099-annual-compliance-report.pdf", "date": "March 2026"},
+    "alb_idle": {"title": "Albemarle, plans to idle the Kemerton lithium hydroxide plant", "url": "https://www.albemarle.com/de/en/news/albemarle-announces-plans-to-idle-its-kemerton-lithium-hydroxide-processing-plant-a", "date": "11 February 2026"},
+    "alb_norestart": {"title": "Albemarle, will not restart Kemerton lithium processing operations", "url": "https://www.prnewswire.com/news-releases/albemarle-announces-it-will-not-restart-kemerton-lithium-processing-operations-302959630.html", "date": "7 December 2026"}
+  }
+}

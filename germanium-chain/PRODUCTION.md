@@ -1,6 +1,6 @@
-# Germanium: claim and source audit
+# Germanium: claim register
 
-Evidence review dated 29 November 2026. The previous public page was an undated overview rendered by a
+Evidence review dated 29 November 2026, rebuilt on 13 December 2026 (section at the end). The previous public page was an undated overview rendered by a
 script from `out/germanium_chain.json`. Its text, evidence file and builder are in version history (the last
 commit before this review). The dated source library (`library.md`, `library.html`) stays at its own address, unchanged.
 
@@ -91,3 +91,94 @@ or if a sentence on the page no longer matches the numbers.
 - No test of the export controls; the atlas's export-controls study is the place for that.
 - No conversion of fibre, lenses, wafers or solar cells to germanium content.
 - No new BACI extract: the basket is shown by value from the existing extract, for reference only.
+
+## Rebuild of 13 December 2026
+
+The page of 29 November 2026 was rebuilt on Europe's own records. Every source below was opened and saved on
+13 December 2026; figures come from `data/` (Eurostat Comext and PRODCOM, written by `fetch_germanium_comext.py` and
+`fetch_germanium_prodcom.py`; the plant register transcribed by hand) and from `evidence_inputs.json`.
+
+### What was added, and from which evidence
+
+- EU imports and exports of germanium metal on both EU lines, CN 8112 92 95 (unwrought, powders) and CN 8112 99 40
+  (wrought, articles), by origin, destination and importing member state, annual 2019 to 2025 and monthly January 2022
+  to September 2026 (Eurostat Comext DS-045409, data updated 13 November 2026). The figures equal, to the kilogram,
+  those of the optical-fibre and defence studies for the same line and period.
+- The legal text of each EU line that carries germanium (Combined Nomenclature 2026, Regulation (EU) 2025/1926).
+- EU sold production, PRODCOM 24.45.30.79, 2019 to 2025, with Eurostat's flags; the German figure compared with the
+  gallium code 24.45.30.73.
+- A register of European germanium plants and projects (`data/plants.json`): USGS Minerals Yearbook 2024 facilities
+  tables (Belgium, Germany), Critical Raw Materials Act decisions C(2025) 1904 and C(2026) 8051, Umicore releases,
+  annual report and transcripts, 5N Plus, the European Space Agency, Trafigura, the geological surveys of Finland and Sweden.
+- World estimates from USGS Open-File Report 2024-1057 (table 1.14, primary production 2022) and Open-File Report
+  2026-1018 (table 3, China 2023, on an assumed world total), and the IEA Global Critical Minerals Outlook 2026 (p. 39).
+- Dated statements (Commission spokesperson as reported, Umicore 2024 to 2026, Belgian state guarantee as reported).
+- The Commission's dependency figures: 42% at the processing stage (germanium factsheet), 45% on a single third
+  country in 2025 and a projected 0% in 2030 (RESourceEU factsheet), the last labelled a projection.
+- A table of parameters with their class, and a Modelled estimate of germanium dioxide in CN 2825 60 00 (cells at
+  EUR 500 a kilogram or more; range EUR 200 to 1,000; 69% germanium, the USGS factor).
+
+### Disposition of every claim of the page of 29 November 2026
+
+| Claim of 29 November 2026 | Check on 13 December 2026 | Disposition |
+| --- | --- | --- |
+| Deck: "USGS has published no country estimate of germanium output since 2020, when it put China at 68%." | USGS Open-File Report 2024-1057 gives primary production by country for 2022 (China 180 of 210 t); OFR 2026-1018 gives China 154 t for 2023. The annual summary gave a 2021 estimate in 2022 and withdrew it. | **Corrected**: the deck now reads "USGS's annual summary withdrew its country estimates of germanium output after 2020"; both reports are in the production table. Title unchanged. |
+| Finding paragraph: China 68% (USGS 2020), 94% (BGS 2024), 83% (EC 2016-2020); 89% of EU and 17% of US imports by weight in 2024; Germany 46%, Belgium 31% of US imports. | Recomputed; EU figures from the new Comext download equal the figures transcribed on 29 November (the builder checks it). | **Supported**; moved into the findings list with classes. |
+| Chart "China's share, by measure" (seven bars of different measures). | It set output estimates, import shares and a basket's value side by side. | **Replaced** by a chart of EU imports by origin and EU exports, by year. |
+| Production table (USGS 2019-2021, 2023 range; BGS 2021-2024; EC; Antaike; two Chinese producers). | Re-read in the saved USGS, BGS and EC files. | **Supported**; extended with OFR 2022, OFR 2023 and IEA 2025 rows. |
+| "USGS last published country figures for 2020 ... the 2023 summary and the 2023 yearbook replaced them with 'not available'." | As above. | **Qualified**: now "USGS's annual summaries give country figures up to 2020", followed by the two Open-File Reports. |
+| BGS paragraph (three countries recorded; note on Belgium, Canada, Germany, Japan, Ukraine; US row not matched by USGS; EC 7% EU processing). | Unchanged sources. | **Supported**. |
+| Company statements (Chihong, Lincang Xinyuan, 113.6 t; Antaike 110 t; Russian capacities). | Unchanged sources. | **Supported**. |
+| "On USGS's figures the host ores hold far more germanium than is recovered" (3%); scrap about 30% (2020); EC end-of-life rate 2%; Umicore "most of its germanium production was from recycled feed". | Unchanged sources; Umicore's own statement "more than 50 percent ... from secondary sources" (26 March 2025) added. | **Supported**; moved to the parameters table and paragraph, with the class of each figure. |
+| "The European Commission notes that 'major production of germanium in Finland ceased in 2015'." | The EC study could not be re-opened today (403). The geological surveys of Finland and Sweden: 13 t produced in 2015, "minimal" since 2016; USGS OFR 2024-1057: no primary production since 2016, capacity 20 t. | **Replaced** by the two sources opened today. |
+| US section: Alaska, Tennessee, Nyrstar reason; DoD, Congo and DoE measures; stockpile disposals 5,000 kg. | Unchanged sources. | **Supported**. |
+| Uses: USGS global uses, fibre, infrared, military outlook, chalcogenide substitute, US end uses, EC EU uses, US consumption 30 t (2021). | Unchanged sources. | **Supported**; European users (Umicore substrates, AZUR SPACE cells, ESA recycling path) added. |
+| Market table (US, EU, EU all sourcing; Japan, South Korea, India not opened; China own producer). | Unchanged. | **Supported**; moved to the US section. |
+| Series table, EU 2026 "not yet published". | The monthly records to September 2026 give 4.4 t, 58% China. | **Corrected**: January to September 2026 filled from the monthly records. |
+| US imports 7.1 t in 2025 and 6.3 t in 2026 so far; unit values; USGS price 1,392 to 4,100 USD/kg; EU imports 8.3 t, China 53%, US 21%, Japan 17%. | Unchanged sources. | **Supported**. |
+| Low-value note (USD 500 cut reproduces USGS sources and totals). | Unchanged. | **Supported**; adds that a reproduction is not an independent check, and that the Census interface now asks for a key, so the US records were not read again. |
+| Texts of Announcements 2023 No. 23, 2024 No. 46, 2025 No. 72, 2026 No. 59. | Unchanged saved texts. | **Supported**; "None of the notices names the EU" added. |
+| China's exports as USGS reports them; "against 200 tonnes of output in the BGS figure for that year" (2023). | The sentence used the 2024 variable; the 2023 BGS figure is also 200 t. | **Supported**; the builder now uses the 2023 figure. |
+| US monthly record of China-origin metal (1,419 kg Aug 2023; 1,337 kg in 2025 by period). | Unchanged. | **Supported**. |
+| EU imports from China 11.6, 10.8, 18.1, 4.4 t (2022-2025); EU unit value EUR 1,160 to 2,426. | Recomputed from the new download. | **Supported**. |
+| Export-controls study note. | Unchanged. | **Supported**. |
+| Customs codes: HS 8112.92 basket of seven metals; germanium 12% (US) and 20% (EU) of the basket's value; EU oxide line 13.1 kt at EUR 8/kg in 2024; US dioxide line since July 2025; tetrachloride not quantified. | Unchanged; CN 2026 legal text opened. | **Supported**; a table of the six EU lines with legal text added; the oxide line now shown for 2025 (14.1 kt at EUR 7.8/kg). |
+| World trade table (BACI 811292 by value). | It answers no question about germanium. | **Moved** to an appendix; kept as it was. |
+| "What remains open": "no producer-based country series exists after 2020 in USGS". | See the first row. | **Corrected** and **Replaced** by "What is not known". |
+| Revision note of 29 November 2026. | Filed text. | **Kept** unchanged. |
+| Chokepoint entry: physics, share. | As above. | **Restated**: physics adds USGS's 2022 primary estimate (210 t, "a high degree of uncertainty"); share adds 86% of primary output (USGS, 2022). `mechanism` kept as "byproduct": the evidence agrees. |
+
+### Findings of the rebuild
+
+- EU imports of unwrought germanium fell from 20.3 t (2024) to 8.3 t (2025) and 4.4 t (January to September 2026);
+  China's share of the mass from 89% to 53% and 58%. Belgium's China-origin imports went from 15.5 t to 2.0 t and
+  151 kg; Germany's held near 2.3 t a year.
+- By value the EU exported more germanium metal than it imported in 2025 (EUR 36.8 million against 23.2 million on
+  the two lines). By mass the comparison depends on 7.0 t of wrought-line exports to Hong Kong and China declared at
+  about EUR 100 to 160 a kilogram; leaving out records under EUR 500 a kilogram, exports were 10.5 t and imports 10.2 t.
+  The United States took 51% of the export value in 2025 and 72% in 2024.
+- EU sold production is published only as a rounded total (27 t in 2025, base 9 t, about EUR 40 million). Belgium is
+  confidential; the German figure repeats the gallium code's in 2023 to 2025.
+- No European germanium plant publishes output or capacity. USGS lists two Belgian refineries with capacity "NA"; the
+  strategic-project decisions give no capacity.
+- US records of German and Belgian origin (16.3 t in 2024) exceed EU records of exports to the United States on the two
+  lines (9.9 t). Not explained.
+
+### Not found or not opened (13 December 2026)
+
+- US Harmonized Tariff Schedule site ("Access Denied" to an automated request); the Census interface now requires a
+  key and was not used. US line texts are those quoted by USGS.
+- The EC Study on the Critical Raw Materials 2023 on the Publications Office site (403 today; the copy of 29 November is
+  used for figures already on the page).
+- Hydrometal and Jean Goldschmidt International websites (no answer); IV IR Optics, Eisenach (no answer); German
+  company register (interactive); Bundestag papers on germanium (verification page); the Belgian Council of Ministers
+  communiqué of 10 July 2026 (only press copies found); LightPath 10-K on SEC EDGAR (403).
+- A USGS Minerals Yearbook 2024 germanium chapter (not published; 404).
+- Output or capacity of STL is given only in the press (about 30 t a year; 4 to 5 t in 2025) and is not used.
+
+### Not done
+
+- No estimate of germanium inside wafers, lenses, solar cells or fibre imported into the EU (no published factor for
+  the first three; the optical-fibre study gives per-kilometre bases for fibre).
+- No reading of Japan's, South Korea's or India's customs records; no direct reading of China's customs statistics.
+- No test of the export controls.

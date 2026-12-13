@@ -3,7 +3,7 @@
   "h1": "China recovers almost all primary gallium; the EU and the United States buy it from different places",
   "deck": "China produced 99% of low-purity primary gallium in 2024, mostly at its alumina refineries, which made 60% of all alumina. By weight, China supplied 77% of the gallium the EU imported that year and 8% of what the United States imported, most of which was recorded as coming from Canada, Germany and Japan.",
   "published": true,
-  "version": "2026-11-29",
+  "version": "2026-12-13",
   "chokepoint": {
     "product": "Primary gallium (GaAs and GaN chips, magnets)",
     "stage": "By-product recovery at alumina refineries",
@@ -83,7 +83,7 @@
     "comext": {
       "title": "Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409)",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409",
-      "vintage": "updated 13 November 2026, read 29 November 2026. Recipe: freq=A, reporter=EU27_2020, flow=1, product=81129289 (and 811292), indicators VALUE_IN_EUROS and QUANTITY_IN_100KG; partner rows outside the EU summed, total from EXT_EU27_2020"
+      "vintage": "updated 13 November 2026; read 29 November and 13 December 2026. Recipes: freq=A, reporter=EU27_2020, flow=1, product=81129289 (and 811292), indicators VALUE_IN_EUROS and QUANTITY_IN_100KG, partner rows outside the EU summed, total from EXT_EU27_2020; and, for the monthly tables by origin, member state and destination, freq=M for January 2019 to September 2026 (fetch_gallium_comext.py, pull_gallium_tables.py)"
     },
     "wco_2017_ch81": {
       "title": "WCO, HS 2017, Chapter 81",
@@ -99,6 +99,76 @@
       "title": "CEPII BACI V202601, based on UN Comtrade",
       "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
       "vintage": "January 2026 release, trade to 2024"
+    },
+    "usgs_de_2024": {
+      "title": "USGS Minerals Yearbook 2024, Germany (facilities table)",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-germany.pdf",
+      "vintage": "2024 edition, read 13 December 2026"
+    },
+    "usgs_be_2024": {
+      "title": "USGS Minerals Yearbook 2024, Belgium (facilities table)",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-belgium.pdf",
+      "vintage": "2024 edition, read 13 December 2026"
+    },
+    "usgs_sk_2024": {
+      "title": "USGS Minerals Yearbook 2024, Slovakia (facilities table)",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-slovakia.pdf",
+      "vintage": "2024 edition, read 13 December 2026"
+    },
+    "metlen_2025": {
+      "title": "METLEN Energy & Metals, release on its bauxite, alumina and gallium investment",
+      "url": "https://www.metlen.com/news/press-releases/new-large-scale-mining-metallurgical-industrial-investment-by-metlen/",
+      "vintage": "16 January 2025"
+    },
+    "metlen_2026": {
+      "title": "METLEN Energy & Metals, release “METLEN attracts global commercial interest in European gallium”",
+      "url": "https://www.metlen.com/news/press-releases/metlen-attracts-global-commercial-interest-in-european-gallium/",
+      "vintage": "5 October 2026"
+    },
+    "crma_2025": {
+      "title": "European Commission, strategic projects under the Critical Raw Materials Act, decision C(2025) 1904, annex",
+      "url": "https://single-market-economy.ec.europa.eu/document/download/e9c90c91-7492-4047-bc51-d0c9d5e89a2f_en?filename=C_2025_1904_1_EN_annexe_acte_autonome_part1_v2.pdf",
+      "vintage": "25 March 2025"
+    },
+    "crma_2026": {
+      "title": "European Commission, strategic projects under the Critical Raw Materials Act, decision C(2026) 8051, annex",
+      "url": "https://single-market-economy.ec.europa.eu/document/download/efabd887-9c12-4a3d-910e-8433c0f63a81_en?filename=C_2026_8051_F1_ANNEX_EN_V3_P1_5091583.PDF",
+      "vintage": "9 October 2026"
+    },
+    "cmk_refining": {
+      "title": "CMK s.r.o., refining service page",
+      "url": "https://cmk.sk/services/refining/",
+      "vintage": "read 13 December 2026"
+    },
+    "cmk_recycling": {
+      "title": "CMK s.r.o., recycling service page",
+      "url": "https://cmk.sk/services/recycling/",
+      "vintage": "read 13 December 2026"
+    },
+    "fcm": {
+      "title": "Freiberger Compound Materials, company page",
+      "url": "https://www.freiberger.com/en/company/",
+      "vintage": "read 13 December 2026"
+    },
+    "ec_crm_2023": {
+      "title": "European Commission, Study on the Critical Raw Materials for the EU 2023, final report",
+      "url": "https://ec.europa.eu/docsroom/documents/54114/attachments/1/translations/en/renditions/native",
+      "vintage": "document dated 4 April 2023; data mostly 2016 to 2020"
+    },
+    "cn_2026": {
+      "title": "Combined Nomenclature 2026, Commission Implementing Regulation (EU) 2025/1926",
+      "url": "http://publications.europa.eu/resource/celex/32025R1926",
+      "vintage": "in force 1 January 2026"
+    },
+    "ciaaw": {
+      "title": "Commission on Isotopic Abundances and Atomic Weights, gallium and arsenic",
+      "url": "https://www.ciaaw.org/gallium.htm",
+      "vintage": "standard atomic weights, read 13 December 2026"
+    },
+    "prodcom": {
+      "title": "Eurostat PRODCOM, sold production (DS-059358 to 2024, DS-059367 for 2025)",
+      "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059358",
+      "vintage": "read 13 December 2026"
     }
   },
   "inputs": {
@@ -2050,6 +2120,205 @@
       "811292": "A basket. Under HS 2017, used here, it holds unwrought metal, powders, waste and scrap of germanium, vanadium, gallium, hafnium, indium, niobium and rhenium; HS 2022 moved hafnium and rhenium out. In US imports of 2024 gallium was under 2% of the value. Not a gallium series."
     }
   },
+  "europe_records": {
+    "checked": "2026-12-13",
+    "note": "Records transcribed by hand from documents opened on 13 December 2026. Capacity and output are kept apart. Classes: official statistic, official status, official estimate, company statement, Modelled. Quotations are exact.",
+    "plants": [
+      {
+        "operator": "METLEN Energy & Metals",
+        "place": "Agios Nikolaos, Viotia, Greece",
+        "stage": "Primary gallium from alumina refining",
+        "status": "Under construction. Investment decided 16 January 2025; commercial production “planned for 3Q 2027” (company statement, 5 October 2026). Part of a strategic project under the Critical Raw Materials Act, 25 March 2025 (official status)",
+        "capacity": "50 t a year (company statement)",
+        "output": "None yet",
+        "feed": "Bauxite refined at the company's own alumina refinery on the same site; alumina capacity to rise from 865,000 to 1,265,000 t a year (company statement)",
+        "sources": [
+          "metlen_2025",
+          "metlen_2026",
+          "crma_2025"
+        ]
+      },
+      {
+        "operator": "Ingal Stade (5N Plus 50%, Molycorp 50%, as listed by USGS)",
+        "place": "Stade, Germany",
+        "stage": "Primary gallium from alumina refining",
+        "status": "Inactive (USGS, 2024). USGS records that Germany ceased primary production in 2016",
+        "capacity": "35 t a year (USGS country table, 2024). The USGS gallium tables for 2023 give Germany 40 t",
+        "output": "None since 2016 (USGS)",
+        "feed": "Not stated",
+        "sources": [
+          "usgs_de_2024",
+          "mcs2026_gallium",
+          "myb2023_gallium"
+        ]
+      },
+      {
+        "operator": "Not named by USGS",
+        "place": "Hungary",
+        "stage": "Primary gallium from alumina refining",
+        "status": "USGS records that Hungary ceased primary production in 2015, and still counts it among countries “estimated to still have primary low-purity gallium production capacity”",
+        "capacity": "8 t a year (USGS gallium tables, 2023)",
+        "output": "None since 2015 (USGS)",
+        "feed": "Not stated",
+        "sources": [
+          "mcs2026_gallium",
+          "myb2023_gallium"
+        ]
+      },
+      {
+        "operator": "CMK s.r.o.",
+        "place": "Žarnovica, Slovakia",
+        "stage": "Refining of low-purity gallium to high purity; recovery of gallium from gallium arsenide waste; gallium arsenide crystals and wafers",
+        "status": "Operating. Its project “GaRefine - Gallium Recycling & Refining for Europe” is a strategic project under the Critical Raw Materials Act, 9 October 2026 (official status)",
+        "capacity": "4 t a year (USGS estimate, 2024)",
+        "output": "Not published",
+        "feed": "“The low-pure Gallium (3N, 4N) is used as an input material for the refining technology, where it is purified up to 7N (99.99999 %) quality.” Recycling takes waste “coming from the Gallium Arsenide production and processing” and yields metal “in 4N quality” (company statements)",
+        "sources": [
+          "usgs_sk_2024",
+          "crma_2026",
+          "cmk_refining",
+          "cmk_recycling"
+        ]
+      },
+      {
+        "operator": "Vital Pure Metal Solutions (Vital Materials Group)",
+        "place": "Langelsheim, Germany",
+        "stage": "Gallium refining (listed by USGS under gallium)",
+        "status": "Listed by USGS for 2024",
+        "capacity": "Not available (USGS)",
+        "output": "Not published",
+        "feed": "Not published",
+        "sources": [
+          "usgs_de_2024"
+        ]
+      },
+      {
+        "operator": "Hydrometal S.A. (Jean Goldschmidt International)",
+        "place": "Engis, Belgium",
+        "stage": "Secondary gallium (recycling)",
+        "status": "Listed by USGS for 2024",
+        "capacity": "Not available (USGS)",
+        "output": "Not published",
+        "feed": "Scrap (USGS lists the plant as secondary)",
+        "sources": [
+          "usgs_be_2024"
+        ]
+      },
+      {
+        "operator": "Freiberger Compound Materials",
+        "place": "Freiberg, Germany",
+        "stage": "Compound semiconductor wafers: the company lists gallium arsenide, indium phosphide and gallium nitride",
+        "status": "Operating (company statement): “Currently, we are operating a facility with 1,700 m² clean room space”",
+        "capacity": "Not published",
+        "output": "Not published",
+        "feed": "Not published",
+        "sources": [
+          "fcm"
+        ]
+      }
+    ],
+    "quotes": {
+      "metlen_fid": "Total Annual Production Capacity of 1,265,000 tonnes of alumina, 50 MT of Gallium, and ~2 million tonnes of bauxite",
+      "metlen_claim": "Full substitution of Gallium imports in Europe",
+      "metlen_schedule_2025": "Completion of the works and production start-up is scheduled for 2026 for bauxite, with alumina and Gallium production beginning gradually from 2027 and full-scale operation by 2028.",
+      "metlen_japan": "METLEN announces the signing of a long-term commercial agreement with a major Japanese chemical company for the future supply of gallium, representing up to 16% of METLEN’s total annual gallium production from its production facility in Greece, which is currently under construction.",
+      "metlen_sold_out": "With this new commercial agreement, it is almost certain that the entirety of the production of 50MT p.a. will be sold out months before commencement of commercial production, planned for 3Q 2027.",
+      "metlen_second": "The new agreement marks the second strategic commercial arrangement announced by METLEN for the future supply of gallium",
+      "crma_2025_project": "The project promoted by Metlen Energy & Metals and European Bauxites aims to contribute to the supply of bauxite/alumina/aluminium and gallium.",
+      "crma_2026_project": "GaRefine - Gallium Recycling & Refining for Europe is an ongoing recycling project in Slovakia. The project promoted by CMK s.r.o. aims to contribute to the supply of gallium.",
+      "cmk_refining": "The low-pure Gallium (3N, 4N) is used as an input material for the refining technology, where it is purified up to 7N (99.99999 %) quality.",
+      "ec_crm_germany": "Germany ceased gallium production in 2016 and China became major supplier to the EU with 71%",
+      "usgs_other_capacity": "Other countries estimated to still have primary low-purity gallium production capacity include Germany, Hungary, Kazakhstan, the Republic of Korea, and Ukraine.",
+      "usgs_old_scrap": "Recycling: Old scrap, none.",
+      "usgs_ndfeb": "the magnet is doped with different concentrations of gallium ranging from 0.15% to 0.45% of the magnet weight",
+      "usgs_ndfeb_china": "China's NdFeB magnet industry consumed 180 t of gallium in 2022"
+    },
+    "quote_sources": {
+      "metlen_fid": "metlen_2025",
+      "metlen_claim": "metlen_2025",
+      "metlen_schedule_2025": "metlen_2025",
+      "metlen_japan": "metlen_2026",
+      "metlen_sold_out": "metlen_2026",
+      "metlen_second": "metlen_2026",
+      "crma_2025_project": "crma_2025",
+      "crma_2026_project": "crma_2026",
+      "cmk_refining": "cmk_refining",
+      "ec_crm_germany": "ec_crm_2023",
+      "usgs_other_capacity": "mcs2026_gallium",
+      "usgs_old_scrap": "mcs2026_gallium",
+      "usgs_ndfeb": "myb2022_gallium",
+      "usgs_ndfeb_china": "myb2022_gallium"
+    },
+    "ec_crm_2023": {
+      "eu_import_reliance_processing": 0.98,
+      "eol_rir": 0.0,
+      "eu_sourcing_china_summary": 0.71,
+      "eu_sourcing_china_annex": 0.69,
+      "eu_end_use": {
+        "Integrated circuits": 0.7,
+        "Lighting": 0.25,
+        "CIGS solar cells": 0.05
+      }
+    },
+    "metlen": {
+      "gallium_capacity_t": 50,
+      "alumina_capacity_now_t": 865000,
+      "alumina_capacity_after_t": 1265000,
+      "japan_offtake_max_share": 0.16
+    },
+    "atomic_weights": {
+      "Ga": 69.723,
+      "As": 74.921595
+    },
+    "ndfeb_doping_share": [
+      0.0015,
+      0.0045
+    ],
+    "lines": [
+      {
+        "code": "8112 92 89",
+        "text": "Unwrought gallium; gallium powders (CN 2026: under 8112 92 “Unwrought; waste and scrap; powders”, “Other”, “Gallium”)",
+        "verdict": "Gallium metal only, every purity from low-purity primary metal to 7N and above in one line",
+        "key": "81129289"
+      },
+      {
+        "code": "8112 92 21",
+        "text": "Niobium, rhenium, gallium, indium, vanadium and germanium waste and scrap (excl. ashes and residues)",
+        "verdict": "Basket of six metals; gallium scrap has no line of its own",
+        "key": "81129221"
+      },
+      {
+        "code": "8112 99 70",
+        "text": "Articles of gallium, indium and vanadium, n.e.s.",
+        "verdict": "Basket of three metals",
+        "key": null
+      },
+      {
+        "code": "3818 00 90",
+        "text": "Chemical elements and compounds doped for use in electronics, in discs, wafers or similar forms (excl. doped silicon)",
+        "verdict": "Basket: gallium arsenide, indium phosphide, gallium nitride, silicon carbide and other doped wafers together",
+        "key": "38180090"
+      },
+      {
+        "code": "2825 90 85",
+        "text": "Inorganic bases and metal oxides, hydroxides and peroxides, n.e.s.",
+        "verdict": "Basket; gallium oxide is one of many",
+        "key": null
+      },
+      {
+        "code": "2853 90 90",
+        "text": "Inorganic compounds, n.e.s.; amalgams (excl. of precious metals)",
+        "verdict": "Basket; undoped gallium arsenide and gallium phosphide fall here among many",
+        "key": null
+      },
+      {
+        "code": "8505 11 10",
+        "text": "Permanent magnets of metal containing neodymium, praseodymium, dysprosium or samarium",
+        "verdict": "Basket of magnet types; some neodymium magnets carry gallium as a dopant",
+        "key": "85051110"
+      }
+    ]
+  },
   "results": {
     "primary_production": {
       "2019": {
@@ -2723,6 +2992,798 @@
         0.9831144465290806,
         0.9857142857142858
       ]
+    },
+    "europe": {
+      "periods": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "partial": "2026",
+      "last_month": "2026-09",
+      "eu": {
+        "2019": {
+          "kg": 25856,
+          "eur": 4499350,
+          "china_kg": 20479,
+          "china_eur": 3733925,
+          "china_share": 0.7920405321782178,
+          "uv": 174.01570235148515,
+          "uv_china": 182.32945944626204,
+          "other_kg": 5377,
+          "uv_other": 142.35168309466246,
+          "top_other": [
+            [
+              "US",
+              3116
+            ],
+            [
+              "UA",
+              1243
+            ],
+            [
+              "TW",
+              485
+            ]
+          ],
+          "exports_kg": 3734,
+          "exports_top": [
+            [
+              "US",
+              1958
+            ],
+            [
+              "GB",
+              756
+            ],
+            [
+              "CN",
+              398
+            ]
+          ],
+          "exports_china_kg": 398
+        },
+        "2020": {
+          "kg": 39982,
+          "eur": 6946106,
+          "china_kg": 35713,
+          "china_eur": 5987006,
+          "china_share": 0.8932269521284578,
+          "uv": 173.73082887299284,
+          "uv_china": 167.64220311931228,
+          "other_kg": 4269,
+          "uv_other": 224.6661981728742,
+          "top_other": [
+            [
+              "TW",
+              1260
+            ],
+            [
+              "UA",
+              1098
+            ],
+            [
+              "RU",
+              910
+            ]
+          ],
+          "exports_kg": 3105,
+          "exports_top": [
+            [
+              "US",
+              1571
+            ],
+            [
+              "GB",
+              1018
+            ],
+            [
+              "KR",
+              200
+            ]
+          ],
+          "exports_china_kg": 35
+        },
+        "2021": {
+          "kg": 49998,
+          "eur": 8793701,
+          "china_kg": 41950,
+          "china_eur": 7428984,
+          "china_share": 0.8390335613424537,
+          "uv": 175.8810552422097,
+          "uv_china": 177.09139451728248,
+          "other_kg": 8048,
+          "uv_other": 169.57219184890656,
+          "top_other": [
+            [
+              "CA",
+              5008
+            ],
+            [
+              "RU",
+              1435
+            ],
+            [
+              "UA",
+              840
+            ]
+          ],
+          "exports_kg": 8595,
+          "exports_top": [
+            [
+              "CN",
+              4000
+            ],
+            [
+              "JP",
+              2000
+            ],
+            [
+              "US",
+              1238
+            ]
+          ],
+          "exports_china_kg": 4000
+        },
+        "2022": {
+          "kg": 50808,
+          "eur": 15503214,
+          "china_kg": 48624,
+          "china_eur": 15013134,
+          "china_share": 0.9570146433632499,
+          "uv": 305.1333254605574,
+          "uv_china": 308.75974827245807,
+          "other_kg": 2184,
+          "uv_other": 224.3956043956044,
+          "top_other": [
+            [
+              "US",
+              937
+            ],
+            [
+              "CA",
+              659
+            ],
+            [
+              "RU",
+              561
+            ]
+          ],
+          "exports_kg": 29359,
+          "exports_top": [
+            [
+              "CN",
+              20535
+            ],
+            [
+              "JP",
+              4367
+            ],
+            [
+              "CH",
+              3193
+            ]
+          ],
+          "exports_china_kg": 20535
+        },
+        "2023": {
+          "kg": 21869,
+          "eur": 7266502,
+          "china_kg": 17318,
+          "china_eur": 6176969,
+          "china_share": 0.7918972060908135,
+          "uv": 332.2740866066121,
+          "uv_china": 356.6791199907611,
+          "other_kg": 4551,
+          "uv_other": 239.40518567347834,
+          "top_other": [
+            [
+              "RU",
+              2740
+            ],
+            [
+              "CA",
+              1063
+            ],
+            [
+              "JP",
+              382
+            ]
+          ],
+          "exports_kg": 11302,
+          "exports_top": [
+            [
+              "JP",
+              7006
+            ],
+            [
+              "US",
+              2510
+            ],
+            [
+              "CN",
+              960
+            ]
+          ],
+          "exports_china_kg": 960
+        },
+        "2024": {
+          "kg": 31571,
+          "eur": 11255579,
+          "china_kg": 24466,
+          "china_eur": 7646901,
+          "china_share": 0.7749516961768712,
+          "uv": 356.5163916252257,
+          "uv_china": 312.552154009646,
+          "other_kg": 7105,
+          "uv_other": 507.90682617874734,
+          "top_other": [
+            [
+              "CA",
+              3531
+            ],
+            [
+              "RU",
+              2906
+            ],
+            [
+              "JP",
+              295
+            ]
+          ],
+          "exports_kg": 7354,
+          "exports_top": [
+            [
+              "JP",
+              2422
+            ],
+            [
+              "CA",
+              2013
+            ],
+            [
+              "CH",
+              1339
+            ]
+          ],
+          "exports_china_kg": 0
+        },
+        "2025": {
+          "kg": 22544,
+          "eur": 8189044,
+          "china_kg": 17441,
+          "china_eur": 6284913,
+          "china_share": 0.7736426543647977,
+          "uv": 363.2471611071682,
+          "uv_china": 360.3527894042773,
+          "other_kg": 5103,
+          "uv_other": 373.1395257691554,
+          "top_other": [
+            [
+              "CA",
+              2877
+            ],
+            [
+              "RU",
+              1055
+            ],
+            [
+              "GB",
+              277
+            ]
+          ],
+          "exports_kg": 7777,
+          "exports_top": [
+            [
+              "US",
+              3249
+            ],
+            [
+              "JP",
+              2190
+            ],
+            [
+              "CN",
+              1089
+            ]
+          ],
+          "exports_china_kg": 1089
+        },
+        "2026": {
+          "kg": 14256,
+          "eur": 8993990,
+          "china_kg": 8326,
+          "china_eur": 2867636,
+          "china_share": 0.5840347923681257,
+          "uv": 630.8915544332211,
+          "uv_china": 344.4194090799904,
+          "other_kg": 5930,
+          "uv_other": 1033.1119730185496,
+          "top_other": [
+            [
+              "RU",
+              1970
+            ],
+            [
+              "TW",
+              1662
+            ],
+            [
+              "CA",
+              1313
+            ]
+          ],
+          "exports_kg": 3653,
+          "exports_top": [
+            [
+              "JP",
+              1576
+            ],
+            [
+              "US",
+              954
+            ],
+            [
+              "CH",
+              615
+            ]
+          ],
+          "exports_china_kg": 64
+        }
+      },
+      "member": {
+        "DE": {
+          "2019": {
+            "kg": 17721,
+            "china_kg": 12587
+          },
+          "2020": {
+            "kg": 26412,
+            "china_kg": 23677
+          },
+          "2021": {
+            "kg": 35200,
+            "china_kg": 28148
+          },
+          "2022": {
+            "kg": 27697,
+            "china_kg": 25605
+          },
+          "2023": {
+            "kg": 9402,
+            "china_kg": 6587
+          },
+          "2024": {
+            "kg": 25692,
+            "china_kg": 21799
+          },
+          "2025": {
+            "kg": 22334,
+            "china_kg": 17429
+          },
+          "2026": {
+            "kg": 11262,
+            "china_kg": 7326
+          }
+        },
+        "NL": {
+          "2019": {
+            "kg": 7864,
+            "china_kg": 7847
+          },
+          "2020": {
+            "kg": 12917,
+            "china_kg": 12014
+          },
+          "2021": {
+            "kg": 14257,
+            "china_kg": 13792
+          },
+          "2022": {
+            "kg": 23019,
+            "china_kg": 23019
+          },
+          "2023": {
+            "kg": 11788,
+            "china_kg": 10080
+          },
+          "2024": {
+            "kg": 5829,
+            "china_kg": 2660
+          },
+          "2025": {
+            "kg": 2,
+            "china_kg": 0
+          },
+          "2026": {
+            "kg": 1529,
+            "china_kg": 0
+          }
+        },
+        "SK": {
+          "2019": {
+            "kg": 0,
+            "china_kg": 0
+          },
+          "2020": {
+            "kg": 510,
+            "china_kg": 0
+          },
+          "2021": {
+            "kg": 150,
+            "china_kg": 0
+          },
+          "2022": {
+            "kg": 0,
+            "china_kg": 0
+          },
+          "2023": {
+            "kg": 628,
+            "china_kg": 628
+          },
+          "2024": {
+            "kg": 0,
+            "china_kg": 0
+          },
+          "2025": {
+            "kg": 0,
+            "china_kg": 0
+          },
+          "2026": {
+            "kg": 1120,
+            "china_kg": 1000
+          }
+        }
+      },
+      "de_export_share_2022": 0.9558908682175823,
+      "quarters": {
+        "2019 Q1": [
+          6125,
+          4237
+        ],
+        "2019 Q2": [
+          7500,
+          6926
+        ],
+        "2019 Q3": [
+          10117,
+          8900
+        ],
+        "2019 Q4": [
+          2114,
+          416
+        ],
+        "2020 Q1": [
+          13707,
+          13492
+        ],
+        "2020 Q2": [
+          8950,
+          7686
+        ],
+        "2020 Q3": [
+          9194,
+          7496
+        ],
+        "2020 Q4": [
+          8131,
+          7039
+        ],
+        "2021 Q1": [
+          12333,
+          10747
+        ],
+        "2021 Q2": [
+          13236,
+          11017
+        ],
+        "2021 Q3": [
+          10607,
+          8379
+        ],
+        "2021 Q4": [
+          13822,
+          11807
+        ],
+        "2022 Q1": [
+          12640,
+          11819
+        ],
+        "2022 Q2": [
+          16336,
+          16294
+        ],
+        "2022 Q3": [
+          12979,
+          11693
+        ],
+        "2022 Q4": [
+          8853,
+          8818
+        ],
+        "2023 Q1": [
+          8902,
+          7684
+        ],
+        "2023 Q2": [
+          8607,
+          7418
+        ],
+        "2023 Q3": [
+          1662,
+          1587
+        ],
+        "2023 Q4": [
+          2698,
+          629
+        ],
+        "2024 Q1": [
+          8997,
+          5646
+        ],
+        "2024 Q2": [
+          8834,
+          7745
+        ],
+        "2024 Q3": [
+          12215,
+          10435
+        ],
+        "2024 Q4": [
+          1525,
+          640
+        ],
+        "2025 Q1": [
+          9847,
+          8370
+        ],
+        "2025 Q2": [
+          2390,
+          1352
+        ],
+        "2025 Q3": [
+          7976,
+          7320
+        ],
+        "2025 Q4": [
+          2331,
+          399
+        ],
+        "2026 Q1": [
+          8670,
+          7305
+        ],
+        "2026 Q2": [
+          2088,
+          264
+        ],
+        "2026 Q3": [
+          3498,
+          757
+        ]
+      },
+      "china_kg_aug_dec_2023": 1657,
+      "china_kg_jan_jun_2023": 15102,
+      "related_year": "2025",
+      "related": {
+        "81129221": {
+          "imports_kg": 65101,
+          "imports_eur": 7561102,
+          "imports_su": null,
+          "china_kg": 2665,
+          "china_eur": 1218016,
+          "exports_kg": 15657,
+          "exports_eur": 462882,
+          "top_origins_by_value": [
+            {
+              "origin": "US",
+              "kg": 18077,
+              "eur": 3569061
+            },
+            {
+              "origin": "JP",
+              "kg": 20355,
+              "eur": 1595740
+            },
+            {
+              "origin": "CN",
+              "kg": 2665,
+              "eur": 1218016
+            },
+            {
+              "origin": "ZA",
+              "kg": 18712,
+              "eur": 374272
+            },
+            {
+              "origin": "KR",
+              "kg": 4623,
+              "eur": 349551
+            },
+            {
+              "origin": "GB",
+              "kg": 522,
+              "eur": 229626
+            }
+          ],
+          "top_importers_by_value": [
+            {
+              "importer": "BE",
+              "kg": 40747,
+              "eur": 3644456
+            },
+            {
+              "importer": "DE",
+              "kg": 21485,
+              "eur": 3614973
+            },
+            {
+              "importer": "NL",
+              "kg": 1000,
+              "eur": 96751
+            },
+            {
+              "importer": "CZ",
+              "kg": 824,
+              "eur": 92430
+            },
+            {
+              "importer": "ES",
+              "kg": 532,
+              "eur": 56804
+            }
+          ]
+        },
+        "38180090": {
+          "imports_kg": 406184,
+          "imports_eur": 455423950,
+          "imports_su": null,
+          "china_kg": 57333,
+          "china_eur": 103885796,
+          "exports_kg": 202951,
+          "exports_eur": 374371388,
+          "top_origins_by_value": [
+            {
+              "origin": "CN",
+              "kg": 57333,
+              "eur": 103885796
+            },
+            {
+              "origin": "JP",
+              "kg": 115541,
+              "eur": 98531635
+            },
+            {
+              "origin": "US",
+              "kg": 108386,
+              "eur": 89971776
+            },
+            {
+              "origin": "KR",
+              "kg": 18239,
+              "eur": 63978702
+            },
+            {
+              "origin": "TW",
+              "kg": 78813,
+              "eur": 43693049
+            },
+            {
+              "origin": "MY",
+              "kg": 685,
+              "eur": 41517991
+            }
+          ],
+          "top_importers_by_value": [
+            {
+              "importer": "AT",
+              "kg": 11089,
+              "eur": 137356458
+            },
+            {
+              "importer": "DE",
+              "kg": 168797,
+              "eur": 132112136
+            },
+            {
+              "importer": "CZ",
+              "kg": 15078,
+              "eur": 88612709
+            },
+            {
+              "importer": "IE",
+              "kg": 60100,
+              "eur": 31400053
+            },
+            {
+              "importer": "FR",
+              "kg": 54082,
+              "eur": 23046063
+            }
+          ]
+        },
+        "85051110": {
+          "imports_kg": 20887721,
+          "imports_eur": 769259849,
+          "imports_su": null,
+          "china_kg": 19567676,
+          "china_eur": 712471278,
+          "exports_kg": 988235,
+          "exports_eur": 69112358,
+          "top_origins_by_value": [
+            {
+              "origin": "CN",
+              "kg": 19567676,
+              "eur": 712471278
+            },
+            {
+              "origin": "PH",
+              "kg": 334076,
+              "eur": 19297495
+            },
+            {
+              "origin": "VN",
+              "kg": 298768,
+              "eur": 14267086
+            },
+            {
+              "origin": "JP",
+              "kg": 59172,
+              "eur": 5135198
+            },
+            {
+              "origin": "GB",
+              "kg": 269841,
+              "eur": 5042521
+            },
+            {
+              "origin": "CH",
+              "kg": 154324,
+              "eur": 4178449
+            }
+          ]
+        }
+      },
+      "prodcom_duplicate_years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "prodcom_published_years_gallium": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "prodcom_de_2025": {
+        "kg": 11770,
+        "eur": 964000,
+        "flag": ":E",
+        "eur_per_kg": 81.90314358538657
+      },
+      "metlen_g_per_t_alumina": 39.52569169960474,
+      "metlen_vs_eu_imports_2025": 2.2178850248403124,
+      "gaas_gallium_share": 0.4820297640572052,
+      "modelled_magnets": {
+        "china_magnets_kg": 19567676,
+        "gallium_low_kg": 29351.514,
+        "gallium_high_kg": 88054.54199999999,
+        "assumption": "every tonne of CN 8505 11 10 imported from China is gallium-doped NdFeB; doping 0.15% to 0.45% of magnet weight"
+      },
+      "modelled_wafers": {
+        "imports_kg": 406184,
+        "gallium_if_all_gaas_kg": 195792.77768381184,
+        "assumption": "every tonne of CN 3818 00 90 imported is gallium arsenide"
+      },
+      "plants_count": 7
+    },
+    "germany_share_of_eu_imports": {
+      "2025": 0.9906848828956707,
+      "2026": 0.789983164983165
     }
   }
 }

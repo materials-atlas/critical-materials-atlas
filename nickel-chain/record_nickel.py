@@ -8,6 +8,8 @@ check, ../steel-alloys-chain/out/steel_chain.json. No network access. Run from t
 """
 from __future__ import annotations
 
+from collections import defaultdict
+import csv
 from html import escape
 import json
 from pathlib import Path
@@ -460,7 +462,7 @@ def render(inputs, r):
         # smelting
         "cn_npi_2013": kt(pp["2013"]["china_npi"]), "cn_npi_2019": kt(pp["2019"]["china_npi"]), "cn_npi_2023": kt(pp["2023"]["china_npi"]),
         "id_alloy_2013": kt(pp["2013"]["indonesia"]), "id_alloy_2019": kt(pp["2019"]["indonesia"]), "id_alloy_2023": kt(pp["2023"]["indonesia"]),
-        "id_alloy_2024": kt(prim["indonesia_alloy_2024"]), "id_alloy_mine": pct(prim["indonesia_alloy_over_mine_2024"]),
+        "id_alloy_2024": kt(prim["indonesia_alloy_2024"]), "id_npi_2024": kt(inputs["indonesia_products"]["rows"]["Ferronickel and nickel pig iron"][-1]), "id_fn_sep_2024": kt(inputs["indonesia_products"]["rows"]["Ferronickel, listed separately"][-1]), "id_alloy_mine": pct(prim["indonesia_alloy_over_mine_2024"]),
         "npi_grade": pct(prim["npi_grade_2024"], 1),
         "prim_2013": pct(prim["indonesia_share"]["2013"], 1), "prim_2019": pct(prim["indonesia_share"]["2019"]), "prim_2023": pct(prim["indonesia_share"]["2023"]),
         "prim_cn_2023": pct(prim["china_share_2023"]), "prim_modelled": pct(prim["modelled_share_with_intermediates_2023"]),
@@ -543,8 +545,457 @@ def render(inputs, r):
         "references": "\n".join(f'    <li><a href="{escape(s["url"], quote=True)}">{escape(s["title"])}</a> · {escape(s["vintage"])}</li>' for s in src.values()),
     }
     values.update({"q_" + k: escape(v["text"], quote=False) for k, v in quotes.items()})
+    values.update(render_europe(inputs, r["europe"], trade["matte"]["markets"]["European Union"]["from_russia"]))
+    eu24 = r["europe"]
+    values.update({"baci_eu_metal_no": pct(trade["metal"]["markets"]["European Union"]["from_world_leader"]),
+                   "baci_eu_metal_ru": pct(trade["metal"]["markets"]["European Union"]["from_russia"]),
+                   "eu_metal_no24": pct(eu24["metal_shares_2024"]["Norway"]), "eu_metal_ru24": pct(eu24["russia"]["metal"]["share"][2024])})
     values.update({"s_" + k: link(src, k, v) for k, v in LABELS.items()})
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
+
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Europe's own records (rebuild of 13 December 2026). Reads only data/ in this folder; checks the series it shares
+# with sister studies against their committed files when those files are present.
+# ---------------------------------------------------------------------------------------------------------------
+DATA = HERE / "data"
+SISTER = {"steel_origin": HERE.parent / "steel-alloys-chain" / "data" / "eu_imports_by_origin.csv",
+          "steel_stainless": HERE.parent / "steel-alloys-chain" / "data" / "eu_stainless_trade.csv",
+          "steel_content": HERE.parent / "steel-alloys-chain" / "content_inputs.json",
+          "steel_recycling": HERE.parent / "steel-alloys-chain" / "data" / "eu_recycling_rates.csv",
+          "battery": HERE.parent / "battery-chain" / "data" / "customs_annual.csv"}
+EU_LINES = (  # key, CN8 lines, label
+    ("ore", ("26040000",), "Nickel ores and concentrates"),
+    ("matte", ("75011000",), "Nickel mattes"),
+    ("intermediates", ("75012000",), "Nickel oxide sinters and other intermediate products"),
+    ("ferronickel", ("72026000",), "Ferronickel"),
+    ("metal", ("75021000",), "Nickel, not alloyed, unwrought"),
+    ("alloy", ("75022000",), "Unwrought nickel alloys"),
+    ("powder", ("75040000",), "Nickel powders and flakes"),
+    ("sulphate", ("28332400",), "Nickel sulphates"),
+    ("oxides", ("28254000",), "Nickel oxides and hydroxides"),
+    ("scrap", ("75030010", "75030090"), "Nickel waste and scrap"),
+)
+NOT_NAMED = ("Extra-EU total", "Not specified", "Not specified (commercial or military reasons)")
+PRODCOM_ROWS = (  # label, code in the list to 2024, code in the list from 2025
+    ("Nickel ores and concentrates", "07291200", "07290200"), ("Nickel mattes", "24451210", "24451210"),
+    ("Nickel oxide sinters and other intermediates", "24451220", "24451220"), ("Ferronickel", "24101240", "24101240"),
+    ("Nickel, not alloyed, unwrought", "24451110", "24451110"), ("Unwrought nickel alloys", "24451120", "24451120"),
+    ("Nickel powders and flakes", "24452100", "24452100"), ("Sulphates of nickel", "20134161", "20134161"),
+    ("Nickel oxides and hydroxides", "20121965", "20121304"), ("Secondary raw materials of nickel", "38322400", "38212400"),
+)
+COUNTRY = {"AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CZ": "Czechia", "DE": "Germany", "DK": "Denmark", "ES": "Spain",
+           "FI": "Finland", "FR": "France", "GR": "Greece", "HU": "Hungary", "IE": "Ireland", "IT": "Italy", "LV": "Latvia",
+           "NL": "Netherlands", "NO": "Norway", "PL": "Poland", "PT": "Portugal", "RO": "Romania", "SE": "Sweden", "SI": "Slovenia",
+           "SK": "Slovakia", "CY": "Cyprus", "HR": "Croatia", "EE": "Estonia", "LT": "Lithuania", "LU": "Luxembourg", "MT": "Malta"}
+
+
+def read_csv(name):
+    with (DATA / name).open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def europe(inputs):
+    ann, ms, mon = read_csv("eu_trade_annual.csv"), read_csv("eu_imports_by_member_state.csv"), read_csv("eu_imports_monthly.csv")
+    st, prices, plants = read_csv("eu_stainless_by_nickel_class.csv"), read_csv("prices_monthly.csv"), read_csv("plants.csv")
+    usgs = read_csv("usgs_country_nickel.csv")
+    practice = load(DATA / "practice.json")
+    prodcom = load(DATA / "prodcom.json")
+    code2key = {c: k for k, cs, _ in EU_LINES for c in cs}
+    year = max(int(r["year"]) for r in ann)
+    years = list(range(2019, year + 1))
+
+    flows = defaultdict(lambda: [0, 0])          # (key, year, flow, origin) -> [kg, eur]
+    for r in ann:
+        k = code2key[r["cn8"]]
+        flows[(k, int(r["year"]), r["flow"], r["origin"])][0] += int(r["kg"])
+        flows[(k, int(r["year"]), r["flow"], r["origin"])][1] += int(r["eur"])
+    importers = defaultdict(int)                  # (key, year, member state) -> kg from named extra-EU origins
+    member_origin = defaultdict(int)              # (key, year, member state, origin) -> kg
+    for r in ms:
+        if r["origin"] in NOT_NAMED:
+            continue
+        k = code2key[r["cn8"]]
+        importers[(k, int(r["year"]), r["importer"])] += int(r["kg"])
+        member_origin[(k, int(r["year"]), r["importer"], r["origin"])] += int(r["kg"])
+
+    def total(k, y, flow="imports"):
+        return flows[(k, y, flow, "Extra-EU total")]
+
+    def origins(k, y, flow="imports"):
+        rows = [(o, v[0], v[1]) for (kk, yy, ff, o), v in flows.items() if kk == k and yy == y and ff == flow and o not in NOT_NAMED]
+        return sorted(rows, key=lambda x: -x[1])
+
+    def share_from(k, y, origin, flow="imports"):
+        t = total(k, y, flow)[0]
+        return flows[(k, y, flow, origin)][0] / t if t else 0.0
+
+    lines = {}
+    for k, codes, label in EU_LINES:
+        imp, exp = total(k, year), total(k, year, "exports")
+        ms_rows = sorted(((m, v) for (kk, yy, m), v in importers.items() if kk == k and yy == year), key=lambda x: -x[1])
+        ms_total = sum(v for _, v in ms_rows)
+        lines[k] = {"label": label, "codes": codes, "kg": imp[0], "eur": imp[1], "eur_per_kg": imp[1] / imp[0] if imp[0] else None,
+                    "export_kg": exp[0], "export_eur": exp[1],
+                    "origins": [(o, kg / imp[0], eur / imp[1] if imp[1] else 0) for o, kg, eur in origins(k, year)[:3]],
+                    "members": [(m, v / ms_total) for m, v in ms_rows[:3]],
+                    "by_year_kg": {y: total(k, y)[0] for y in years},
+                    "destinations": [(o, kg / exp[0]) for o, kg, _ in origins(k, year, "exports")[:3]] if exp[0] else []}
+
+    # Russia: matte and metal, by year, by quarter and by member state
+    russia = {k: {"share": {y: share_from(k, y, "Russia") for y in years}, "kg": {y: flows[(k, y, "imports", "Russia")][0] for y in years},
+                  "eur": {y: flows[(k, y, "imports", "Russia")][1] for y in years}} for k in ("matte", "metal", "ferronickel", "sulphate", "ore")}
+    russia["matte"]["finland_share"] = member_origin[("matte", year, "Finland", "Russia")] / russia["matte"]["kg"][year]
+    russia["metal"]["netherlands_share"] = member_origin[("metal", year, "Netherlands", "Russia")] / russia["metal"]["kg"][year]
+    monthly = defaultdict(int)
+    for r in mon:
+        k = code2key[r["cn8"]]
+        if r["origin"] in ("Russia", "Extra-EU total"):
+            monthly[(k, r["month"], r["origin"])] += int(r["kg"])
+    last_month = max(r["month"] for r in mon)
+    quarters = []
+    y, q = 2021, 1
+    while f"{y}-{3 * q:02d}" <= last_month:
+        ms_q = [f"{y}-{m:02d}" for m in range(3 * q - 2, 3 * q + 1)]
+        quarters.append({"label": f"{y} Q{q}", "matte": sum(monthly[("matte", m, "Russia")] for m in ms_q),
+                         "metal": sum(monthly[("metal", m, "Russia")] for m in ms_q),
+                         "metal_total": sum(monthly[("metal", m, "Extra-EU total")] for m in ms_q)})
+        y, q = (y + 1, 1) if q == 4 else (y, q + 1)
+    qd = {x["label"]: x for x in quarters}
+    after = [x for x in quarters if x["label"] >= "2023 Q3"]
+    russia["quarters"] = quarters
+    russia["metal_q1_2022"] = qd["2022 Q1"]["metal"]
+    russia["metal_max_from_2023q3"] = max(x["metal"] for x in after)
+    russia["metal_mean_before_apr2024"] = sum(qd[l]["metal"] for l in ("2023 Q3", "2023 Q4", "2024 Q1")) / 3
+    russia["metal_mean_after_apr2024"] = sum(x["metal"] for x in quarters if x["label"] >= "2024 Q3") / len([x for x in quarters if x["label"] >= "2024 Q3"])
+    russia["matte_min_q"] = min(x["matte"] for x in quarters)
+    russia["months_2026"] = [m for m in sorted({r["month"] for r in mon}) if m.startswith("2026")]
+    russia["metal_2026"] = sum(monthly[("metal", m, "Russia")] for m in russia["months_2026"])
+    russia["matte_2026"] = sum(monthly[("matte", m, "Russia")] for m in russia["months_2026"])
+    russia["ore_after_ban"] = sum(monthly[("ore", m, "Russia")] for m in russia["months_2026"] if m >= "2026-09")
+
+    # Modelled: nickel content of four forms imported in the latest year (central, low, high), one input at a time
+    pr = practice
+    fn = pr["ferronickel_by_origin"]
+    fn_rows = []
+    for o, kg, _ in origins("ferronickel", year):
+        c = fn["origins"].get(o) or (fn["indonesia"] if o == "Indonesia" else fn["other_origins"])
+        fn_rows.append((o, kg, c))
+    content = {
+        "metal": [lines["metal"]["kg"] * pr["metal_min"]["value"], lines["metal"]["kg"] * pr["metal_min"]["value"], lines["metal"]["kg"]],
+        "ferronickel": [sum(kg * c[i] for _, kg, c in fn_rows) for i in range(3)],
+        "sulphate": [lines["sulphate"]["kg"] * pr["sulphate"]["hexahydrate"], lines["sulphate"]["kg"] * pr["sulphate"]["heptahydrate"],
+                     lines["sulphate"]["kg"] * pr["sulphate"]["hexahydrate"]],
+        "matte": [lines["matte"]["kg"] * pr["matte"]["russian_to_finland"], lines["matte"]["kg"] * pr["matte"]["russian_to_finland"],
+                  lines["matte"]["kg"] * pr["matte"]["soroako"]],
+    }
+    central_total = sum(v[0] for v in content.values())
+    ru_metal = flows[("metal", year, "imports", "Russia")][0] * pr["metal_min"]["value"]
+    ru_matte = {g: flows[("matte", year, "imports", "Russia")][0] * pr["matte"][g] for g in ("russian_to_finland", "soroako")}
+    def ru_share(grade):
+        tot = central_total - content["matte"][0] + lines["matte"]["kg"] * pr["matte"][grade]
+        return (ru_metal + ru_matte[grade]) / tot
+    modelled = {"content_t": {k: [v / 1000 for v in vals] for k, vals in content.items()}, "central_total_t": central_total / 1000,
+                "total_at_78_t": (central_total - content["matte"][0] + lines["matte"]["kg"] * pr["matte"]["soroako"]) / 1000,
+                "russia_share": [ru_share("russian_to_finland"), ru_share("soroako")],
+                "matte_share_of_central": content["matte"][0] / central_total,
+                "fn_measured_share": sum(kg for o, kg, c in fn_rows if o in fn["origins"]) / lines["ferronickel"]["kg"]}
+
+    # Stainless steel lines split at 2.5% nickel
+    stain = defaultdict(int)
+    stain_origin = defaultdict(int)
+    for r in st:
+        cls = "ge_2.5" if r["nickel_class"] in ("ge_2.5", "ni_28_31") else r["nickel_class"]
+        if r["origin"] == "Extra-EU total":
+            stain[(int(r["year"]), cls)] += int(r["kg"])
+        elif r["origin"] not in NOT_NAMED:
+            stain_origin[(int(r["year"]), cls, r["origin"])] += int(r["kg"])
+    st_years = sorted({y for y, _ in stain})
+    ge = {y: stain[(y, "ge_2.5")] for y in st_years}
+    ge_top = sorted(((o, v) for (y, c, o), v in stain_origin.items() if y == year and c == "ge_2.5"), key=lambda x: -x[1])
+    s = pr["stainless"]
+    stainless = {"years": st_years, "ge": ge, "lt": {y: stain[(y, "lt_2.5")] for y in st_years},
+                 "not_stated": {y: stain[(y, "not_stated")] for y in st_years},
+                 "total": {y: sum(v for (yy, _), v in stain.items() if yy == y) for y in st_years},
+                 "ge_top": [(o, v / ge[year]) for o, v in ge_top[:4]],
+                 "indonesia": {y: stain_origin[(y, "ge_2.5", "Indonesia")] for y in st_years},
+                 "nickel_t": [ge[year] * s["legal_threshold"] / 1000, ge[year] * s["type_304"][0] / 1000, ge[year] * s["type_304"][1] / 1000],
+                 "lt_nickel_max_t": stain[(year, "lt_2.5")] * s["legal_threshold"] / 1000}
+
+    # Production statistics
+    pc = prodcom["codes"]
+    pc_rows = []
+    for label, old, new in PRODCOM_ROWS:
+        cells = {}
+        for y in range(2021, year + 1):
+            rec = pc.get(f"DS-059358:{old}" if y <= 2024 else f"DS-059367:{new}", {}).get("years", {}).get(str(y))
+            cells[y] = rec
+        pc_rows.append((label, cells))
+    fi = {lab: (cells[year] or {}).get("published", {}).get("FI", {}).get("quantity") for lab, cells in pc_rows}
+    fi24 = {lab: (cells[2024] or {}).get("published", {}).get("FI", {}).get("quantity") for lab, cells in pc_rows}
+
+    # Prices
+    pm = {r["month"]: int(r["usd_per_tonne"]) for r in prices}
+    annual_price = {y: sum(v for m, v in pm.items() if m.startswith(str(y))) / len([m for m in pm if m.startswith(str(y))])
+                    for y in range(2019, int(max(pm)[:4]) + 1)}
+    price = {"monthly": pm, "annual": annual_price, "peak_month": max(pm, key=pm.get), "last_month": max(pm)}
+
+    us = {r["country"] + "|" + r["row"]: r for r in usgs}
+    plants_n = len(plants)
+
+    sulphate_prod = (pc_rows[7][1][year] or {}).get("eu27") or {}
+    metal_24 = total("metal", 2024)[0]
+    res = {"metal_shares_2024": {o: kg / metal_24 for o, kg, _ in origins("metal", 2024)}, "year": year, "last_month": last_month, "lines": lines, "russia": russia, "modelled": modelled, "stainless": stainless,
+           "prodcom_rows": pc_rows, "prodcom_finland": fi, "prodcom_finland_2024": fi24, "price": price, "usgs": us, "plants": plants,
+           "fn_rows": [(o, kg, c) for o, kg, c in fn_rows], "sulphate_prod": sulphate_prod}
+
+    # ------------------------------------------------------------------ checks: sister studies use the same series
+    if SISTER["steel_origin"].exists():
+        sfn = [r for r in csv.DictReader(SISTER["steel_origin"].open(encoding="utf-8"))
+               if r["cn8"] == "72026000" and r["year"] == str(year) and r["origin"] == "Extra-EU total"]
+        if not sfn or int(sfn[0]["kg"]) != lines["ferronickel"]["kg"]:
+            raise SystemExit("nickel: EU ferronickel imports differ from the steel study's figure")
+    if SISTER["battery"].exists():
+        bs = [r for r in csv.DictReader(SISTER["battery"].open(encoding="utf-8")) if r["line"] == "28332400" and r["period"] == str(year)]
+        if not bs or int(bs[0]["kg"]) != lines["sulphate"]["kg"]:
+            raise SystemExit("nickel: EU nickel sulphate imports differ from the battery study's figure")
+    if SISTER["steel_stainless"].exists():
+        tot = sum(int(r["kg"]) for r in csv.DictReader(SISTER["steel_stainless"].open(encoding="utf-8"))
+                  if r["year"] == str(year) and r["flow"] == "imports" and r["origin"] == "Extra-EU total")
+        if abs(tot - stainless["total"][year]) > 0.001 * tot:
+            raise SystemExit("nickel: EU stainless steel imports differ from the steel study's figure")
+    if SISTER["steel_content"].exists():
+        sc = load(SISTER["steel_content"])["codes"]["720260"]["origins"]
+        for o, (c, lo, hi) in fn["origins"].items():
+            name = {"Dominican Republic": "Dominican Rep."}.get(o, o)
+            if abs(sc[name]["content"] - c) > 1e-6 or abs(sc[name]["range_2022_2025"][0] - lo) > 1e-6 or abs(sc[name]["range_2022_2025"][1] - hi) > 1e-6:
+                raise SystemExit(f"nickel: the ferronickel content for {o} differs from the steel study")
+    if SISTER["steel_recycling"].exists():
+        rr = [r for r in csv.DictReader(SISTER["steel_recycling"].open(encoding="utf-8")) if r["material"] == "nickel"]
+        if not rr or abs(int(rr[0]["eol_rir_2023_percent"]) / 100 - inputs["europe"]["crm2023"]["eol_rir_nickel"]) > 1e-9:
+            raise SystemExit("nickel: the EU recycling rate differs from the steel study")
+
+    L, R = lines, russia
+    gq = inputs["europe"]["boliden_matte_quarters_2025_t"]
+    checks = [
+        (all(R["matte"]["share"][y] > 0.995 for y in years), "Russia is no longer the origin of all EU matte imports in every year"),
+        (R["matte"]["finland_share"] > 0.999, "Finland no longer declares all Russian matte"),
+        (R["metal"]["share"][2019] > 0.3 and R["metal"]["share"][2022] > 0.3 and R["metal"]["share"][2024] < 0.15 and 0.14 < R["metal"]["share"][year] < 0.18,
+         "the Russian share of EU metal imports no longer reads 34%, 36%, 13% and 16%"),
+        (R["metal"]["netherlands_share"] > 0.95, "the Netherlands no longer declares nearly all Russian metal"),
+        (R["metal_max_from_2023q3"] < 6.5e6 and R["metal_q1_2022"] > 19e6, "the quarterly Russian metal series no longer reads as stated"),
+        (abs(R["metal_mean_after_apr2024"] / R["metal_mean_before_apr2024"] - 1) < 0.25, "Russian metal imports changed by more than a quarter after April 2024"),
+        (R["matte_2026"] > 60e6 and R["metal_2026"] > 10e6, "Russian matte or metal imports in 2026 no longer read as stated"),
+        (L["metal"]["origins"][0][0] == "Norway" and L["metal"]["origins"][1][0] == "Canada", "Norway and Canada are no longer the two largest origins of EU metal"),
+        (L["metal"]["members"][0][0] == "Netherlands", "the Netherlands no longer declares most EU metal imports"),
+        (L["ore"]["members"][0][0] == "Finland" and L["ore"]["members"][0][1] > 0.9, "Finland no longer declares over 90% of EU ore and concentrate imports"),
+        (L["sulphate"]["export_kg"] > L["sulphate"]["kg"], "the EU is no longer a net exporter of nickel sulphate"),
+        (L["matte"]["export_kg"] < L["matte"]["kg"] and L["matte"]["export_kg"] > 0.5 * L["matte"]["kg"], "matte exports no longer read as stated"),
+        (L["ferronickel"]["origins"][0][0] == "Brazil" and L["ferronickel"]["origins"][1][0] == "Indonesia", "the ferronickel origins no longer read Brazil then Indonesia"),
+        (stainless["ge"][year] > 1.5 * stainless["ge"][stainless["years"][0]], "stainless steel with 2.5% nickel or more no longer grew by half since 2023"),
+        (stainless["ge_top"][0][0] == "Indonesia", "Indonesia is no longer the largest origin of stainless steel with 2.5% nickel or more"),
+        (stainless["nickel_t"][1] > modelled["content_t"]["ferronickel"][0], "nickel in stainless imports at 8% no longer exceeds nickel in ferronickel imports"),
+        (0.2 < modelled["russia_share"][0] < modelled["russia_share"][1] < 0.5, "the Modelled Russian share of nickel in four forms has left 20% to 50%"),
+        (sum(gq) == 33551, "Boliden's quarterly matte figures no longer add to 33,551 tonnes"),
+        (price["peak_month"] == "2022-03", "March 2022 is no longer the highest monthly price in the series"),
+        (annual_price[2022] > annual_price[2023] > annual_price[2024] > annual_price[2025], "the annual price no longer falls each year from 2022 to 2025"),
+        (fi24["Nickel mattes"] is not None and fi24["Nickel mattes"] < 1e6 and fi["Nickel mattes"] is not None and fi["Nickel mattes"] > 5e7,
+         "Finland's 2024 matte figure is no longer a thousandth of its neighbours"),
+        (us["Finland|Nickel, smelter, matte, Ni content"]["t_2024"] == "40074", "USGS and Boliden no longer agree on 2024 matte"),
+        (plants_n == 9, "the plant register no longer has nine rows"),
+        (R["ore"]["kg"][year] == 0 and R["ferronickel"]["share"][2022] < 0.01, "Russian ore or ferronickel imports no longer read as stated"),
+        (R["matte"]["share"][2024] > 0.99, "Russia's 2024 share of EU matte imports is no longer over 99%"),
+        (sum(int(p["output_2025_t"]) for p in plants if p["plant"] == "Harjavalta smelter") == sum(gq), "the register and the quarterly matte figures differ"),
+    ]
+    for ok, message in checks:
+        if not ok:
+            raise SystemExit("nickel page text no longer matches the European data: " + message)
+    return res
+
+
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+
+
+def month_name(ym):
+    return f"{MONTHS[int(ym[5:7]) - 1]} {ym[:4]}"
+
+
+def day_name(ymd):
+    return f"{int(ymd[8:10])} {MONTHS[int(ymd[5:7]) - 1]} {ymd[:4]}"
+
+
+def rnd(x, step=1000):
+    """A Modelled tonnage rounded to the nearest step, as text."""
+    return f"{round(x / step) * step:,.0f}"
+
+
+def t_(kg):
+    """Tonnes from kilograms, as text."""
+    return f"{kg / 1000:,.0f}"
+
+
+def chart_russia(quarters):
+    """Quarterly EU imports of Russian-origin matte and metal, thousand tonnes."""
+    left, plot, h = 70, 300, 9
+    top = max(max(x["matte"], x["metal"]) for x in quarters)
+    body, y = [], 28
+    for x in quarters:
+        for value, fill, name in ((x["matte"], NAVY, "nickel matte"), (x["metal"], TEAL, "unwrought nickel")):
+            w = value / top * plot
+            body.append(bar(left, y, w, h, fill, f"{x['label']}: {value / 1e6:.1f} thousand tonnes of {name} of Russian origin")
+                        + f'<text x="{left + max(w, 1) + 5:.1f}" y="{y + 8}" fill="{INK}">{value / 1e6:.1f}</text>')
+            y += h + 1
+        body.append(f'<text x="{left - 6}" y="{y - h + 1}" fill="{INK}" text-anchor="end">{x["label"]}</text>')
+        y += 5
+    legend = (f'<rect x="{left}" y="4" width="10" height="10" rx="2" fill="{NAVY}"/><text x="{left + 15}" y="13" fill="{INK}">nickel matte</text>'
+              f'<rect x="{left + 110}" y="4" width="10" height="10" rx="2" fill="{TEAL}"/><text x="{left + 125}" y="13" fill="{INK}">unwrought nickel</text>')
+    return (f'<svg viewBox="0 0 480 {y}" role="img" aria-label="EU-27 imports of Russian-origin nickel matte and unwrought nickel by quarter, thousand tonnes" '
+            f'style="{FONT};font-size:11.5px">' + legend + f'<line x1="{left}" x2="{left}" y1="24" y2="{y - 4}" stroke="{RULE}"/>' + "".join(body) + "</svg>")
+
+
+def flag_cell(rec):
+    """A PRODCOM EU-27 quantity in tonnes with Eurostat's flag and rounding base."""
+    if not rec or not rec.get("eu27") or rec["eu27"].get("quantity") is None:
+        return "not published"
+    e = rec["eu27"]
+    text = f'{e["quantity"] / 1000:,.0f}'
+    if e.get("quantity_flag") == ":R":
+        text += f' R ({e["quantity_base"] / 1000:,.0f})' if e.get("quantity_base") else " R"
+    elif e.get("quantity_flag") == ":E":
+        text += " E"
+    return text
+
+
+def render_europe(inputs, eu, trade_eu_matte_ru):
+    src = inputs["sources"]
+    pl = {p["plant"]: p for p in eu["plants"]}
+    q = inputs["europe"]["quotes"]
+    L, R, M, S = eu["lines"], eu["russia"], eu["modelled"], eu["stainless"]
+    y = eu["year"]
+    pct0 = lambda x: pct(x)
+    imp_rows = []
+    for k, codes, label in EU_LINES:
+        l = L[k]
+        code_txt = " and ".join(f"{c[:4]} {c[4:6]} {c[6:]}" for c in codes)
+        imp_rows.append("<tr>" + f'<th scope="row">{escape(label)}</th><td>{code_txt}</td><td class="n">{t_(l["kg"])}</td>'
+                        f'<td class="n">{l["eur"] / 1e6:,.1f}</td><td class="n">{l["eur_per_kg"]:.2f}</td>'
+                        f'<td>{escape("; ".join(f"{o} {pct0(s)}" for o, s, _ in l["origins"] if s >= 0.005))}</td>'
+                        f'<td>{escape("; ".join(f"{m} {pct0(s)}" for m, s in l["members"] if s >= 0.005))}</td><td class="n">{t_(l["export_kg"])}</td></tr>')
+    ru_rows = []
+    for yy in range(2019, y + 1):
+        ru_rows.append(row(str(yy), [t_(R["matte"]["kg"][yy]), pct(R["matte"]["share"][yy], 1), t_(R["metal"]["kg"][yy]), pct(R["metal"]["share"][yy]),
+                                     f'{eu["price"]["annual"][yy]:,.0f}']))
+    content_rows = []
+    pr = load(DATA / "practice.json")
+    labels = {"metal": ("Unwrought nickel, not alloyed", "at least 99% (legal definition); 100% at most"),
+              "ferronickel": ("Ferronickel", "each origin's content in US imports; Indonesia 12.2% to 14.6%; other origins 20.6% to 40.4%"),
+              "sulphate": ("Nickel sulphates", "22.3% (hexahydrate) or 20.9% (heptahydrate), chemical formula"),
+              "matte": ("Nickel mattes", "40% (USGS estimate for Russian matte shipped to Finland) to 78% (the highest matte grade USGS reports)")}
+    for k in ("metal", "ferronickel", "matte", "sulphate"):
+        c, lo, hi = M["content_t"][k]
+        content_rows.append("<tr>" + f'<th scope="row">{labels[k][0]}</th><td class="n">{t_(L[k]["kg"])}</td><td>{escape(labels[k][1])}</td>'
+                            f'<td class="n">{rnd(c, 100)}</td><td class="n">{rnd(lo, 100)} to {rnd(hi, 100)}</td></tr>')
+    pc_rows = []
+    for label, cells in eu["prodcom_rows"]:
+        last = cells[y] or {}
+        pub = "; ".join(f'{COUNTRY.get(c, c)} {v["quantity"] / 1000:,.0f}' for c, v in sorted(last.get("published", {}).items())
+                        if v.get("quantity")) or "none"
+        conf = ", ".join(COUNTRY.get(c, c) for c in sorted(last.get("confidential", []))) or "none"
+        pc_rows.append("<tr>" + f'<th scope="row">{escape(label)}</th>' + "".join(f'<td class="n">{flag_cell(cells[yy])}</td>' for yy in range(2021, y + 1))
+                       + f"<td>{escape(pub)}</td><td>{escape(conf)}</td></tr>")
+    us_rows = []
+    for r in eu["usgs"].values():
+        us_rows.append(row(f'{r["country"]}: {r["row"].replace("Ni content", "nickel content")}',
+                           [f'{int(r[f"t_{yy}"]):,}' + ("e" if str(yy) in r["estimated_years"].split() else "") for yy in range(2020, 2025)]))
+    plant_rows = []
+    for p in eu["plants"]:
+        links = " ".join(f'<a href="{escape(u, quote=True)}">[{i + 1}]</a>' for i, u in enumerate(p["sources"].split()))
+        cap = f'{int(p["capacity_t"]):,}' if p["capacity_t"] else "not stated"
+        o24 = f'{int(p["output_2024_t"]):,}' if p["output_2024_t"] else "not published"
+        o25 = f'{int(p["output_2025_t"]):,}' if p["output_2025_t"] else "not published"
+        plant_rows.append("<tr>" + f'<th scope="row">{escape(p["operator"])}, {escape(p["plant"])} ({escape(p["country"])})</th>'
+                          f'<td>{escape(p["stage"])}: {escape(p["product"])}</td><td>{escape(p["status"])}</td><td class="n">{cap}</td>'
+                          f'<td>{escape(p["capacity_basis"])}</td><td class="n">{o24}</td><td class="n">{o25}</td><td>{escape(p["output_basis"])}</td>'
+                          f'<td>{escape(p["feed"])}</td><td>{escape(p["class"])} {links}</td></tr>')
+    legal = read_csv("legal_events.csv")
+    legal_rows = ["<tr>" + f'<th scope="row">{day_name(e["date"])}</th><td>{escape(e["instrument"])}</td><td>{escape(e["products"])}</td>'
+                  f'<td>“{escape(e["quote"])}”</td></tr>' for e in legal]
+    st_rows = []
+    for yy in S["years"]:
+        st_rows.append(row(str(yy), [f'{S["total"][yy] / 1e9:.2f}', f'{S["ge"][yy] / 1e9:.2f}', f'{S["lt"][yy] / 1e9:.2f}',
+                                     f'{S["not_stated"][yy] / 1e9:.2f}', f'{S["indonesia"][yy] / 1e6:,.1f}']))
+    pm = eu["price"]["monthly"]
+    fi, fi24 = eu["prodcom_finland"], eu["prodcom_finland_2024"]
+    us = eu["usgs"]
+    sp = eu["sulphate_prod"]
+    lab = lambda k, label=None: link(src, k, label)
+    v = {
+        "eu_year": y, "eu_last_month": month_name(eu["last_month"]), "mat_ru_s": pct(R["matte"]["share"][y], 1), "eu_imports_rows": "\n".join(imp_rows), "eu_ru_rows": "\n".join(ru_rows),
+        "eu_content_rows": "\n".join(content_rows), "eu_pc_rows": "\n".join(pc_rows), "eu_usgs_rows": "\n".join(us_rows),
+        "eu_plant_rows": "\n".join(plant_rows), "eu_legal_rows": "\n".join(legal_rows), "eu_st_rows": "\n".join(st_rows),
+        "chart_russia": chart_russia(R["quarters"]),
+        "m_kt": t_(L["metal"]["kg"]), "m_no": pct(L["metal"]["origins"][0][1]), "m_ca": pct(L["metal"]["origins"][1][1]),
+        "m_third": L["metal"]["origins"][2][0], "m_third_s": pct(L["metal"]["origins"][2][1]),
+        "m_nl": pct(L["metal"]["members"][0][1]), "m_eurkg": f'{L["metal"]["eur_per_kg"]:.2f}', "m_exp": t_(L["metal"]["export_kg"]),
+        "m_2019": t_(L["metal"]["by_year_kg"][2019]),
+        "fn_kt": t_(L["ferronickel"]["kg"]), "fn_br": pct(L["ferronickel"]["origins"][0][1]), "fn_id": pct(L["ferronickel"]["origins"][1][1]),
+        "mat_kt": t_(L["matte"]["kg"]), "mat_eur": f'{L["matte"]["eur"] / 1e6:,.0f}', "mat_exp": t_(L["matte"]["export_kg"]),
+        "mat_exp_no": pct(dict(L["matte"]["destinations"]).get("Norway", 0)),
+        "ore_kt": t_(L["ore"]["kg"]), "ore_fi": pct(L["ore"]["members"][0][1]),
+        "ore_o1": L["ore"]["origins"][0][0], "ore_o1s": pct(L["ore"]["origins"][0][1]), "ore_o2": L["ore"]["origins"][1][0],
+        "ore_o2s": pct(L["ore"]["origins"][1][1]), "ore_o3": L["ore"]["origins"][2][0], "ore_o3s": pct(L["ore"]["origins"][2][1]),
+        "int_kt": f'{L["intermediates"]["kg"] / 1e6:,.1f}', "int_o1": L["intermediates"]["origins"][0][0], "int_o1s": pct(L["intermediates"]["origins"][0][1]),
+        "int_exp": t_(L["intermediates"]["export_kg"]),
+        "sul_kt": f'{L["sulphate"]["kg"] / 1e6:,.1f}', "sul_exp": f'{L["sulphate"]["export_kg"] / 1e6:,.1f}',
+        "sul_o1": L["sulphate"]["origins"][0][0], "sul_o1s": pct(L["sulphate"]["origins"][0][1]),
+        "sul_2022": f'{L["sulphate"]["by_year_kg"][2022] / 1e6:,.1f}',
+        "sul_prod": f'{sp.get("quantity", 0) / 1e6:,.0f}', "sul_prod_base": f'{(sp.get("quantity_base") or 0) / 1e6:,.0f}',
+        "alloy_kt": t_(L["alloy"]["kg"]), "scrap_kt": t_(L["scrap"]["kg"]), "scrap_exp": t_(L["scrap"]["export_kg"]),
+        "ru_mat_kt": t_(R["matte"]["kg"][y]), "ru_mat_eur": f'{R["matte"]["eur"][y] / 1e6:,.0f}', "ru_met_kt": t_(R["metal"]["kg"][y]),
+        "ru_met_s": pct(R["metal"]["share"][y]), "ru_met_s19": pct(R["metal"]["share"][2019]), "ru_met_s22": pct(R["metal"]["share"][2022]),
+        "ru_met_s24": pct(R["metal"]["share"][2024]), "ru_met_s23": pct(R["metal"]["share"][2023]),
+        "ru_met_nl": pct(R["metal"]["netherlands_share"]), "ru_q1_22": f'{R["metal_q1_2022"] / 1e6:.1f}',
+        "ru_qmax": f'{R["metal_max_from_2023q3"] / 1e6:.1f}', "ru_q_before": f'{R["metal_mean_before_apr2024"] / 1e6:.1f}',
+        "ru_q_after": f'{R["metal_mean_after_apr2024"] / 1e6:.1f}', "ru_mat_qmin": f'{R["matte_min_q"] / 1e6:.1f}',
+        "ru_26_months": len(R["months_2026"]), "ru_26_months_w": WORDS[len(R["months_2026"])] if len(R["months_2026"]) < len(WORDS) else str(len(R["months_2026"])), "ru_26_mat": t_(R["matte_2026"]), "ru_26_met": t_(R["metal_2026"]),
+        "mod_total": rnd(M["central_total_t"]), "mod_total_78": rnd(M["total_at_78_t"]), "mod_fn_ni": rnd(M["content_t"]["ferronickel"][0]), "mod_ru_lo": pct(M["russia_share"][0]), "mod_ru_hi": pct(M["russia_share"][1]),
+        "mod_mat_share": pct(M["matte_share_of_central"]), "mod_fn": rnd(M["content_t"]["ferronickel"][0]),
+        "mod_fn_meas": pct(M["fn_measured_share"]), "mod_metal": rnd(M["content_t"]["metal"][0]),
+        "st_ge": f'{S["ge"][y] / 1e9:.2f}', "st_ge23": f'{S["ge"][S["years"][0]] / 1e9:.2f}', "st_y0": S["years"][0],
+        "st_id": pct(S["ge_top"][0][1]), "st_id_t": f'{S["indonesia"][y] / 1e6:,.0f}', "st_id23_t": f'{S["indonesia"][S["years"][0]] / 1e6:,.0f}',
+        "st_o2": S["ge_top"][1][0], "st_o2s": pct(S["ge_top"][1][1]), "st_o3": S["ge_top"][2][0], "st_o3s": pct(S["ge_top"][2][1]),
+        "st_ni_lo": rnd(S["nickel_t"][0]), "st_ni_mid": rnd(S["nickel_t"][1]), "st_ni_hi": rnd(S["nickel_t"][2]),
+        "st_lt": f'{S["lt"][y] / 1e9:.2f}', "st_lt_max": rnd(S["lt_nickel_max_t"]), "st_ns": f'{S["not_stated"][y] / 1e9:.2f}',
+        "p_2019": f'{eu["price"]["annual"][2019]:,.0f}', "p_2022": f'{eu["price"]["annual"][2022]:,.0f}', "p_2025": f'{eu["price"]["annual"][2025]:,.0f}',
+        "p_mar22": f'{pm["2022-03"]:,}', "p_feb22": f'{pm["2022-02"]:,}', "p_last": f'{pm[eu["price"]["last_month"]]:,}',
+        "p_last_month": month_name(eu["price"]["last_month"]),
+        "fi_pc_metal": f'{fi["Nickel, not alloyed, unwrought"] / 1000:,.0f}', "fi_pc_sul": f'{fi["Sulphates of nickel"] / 1000:,.0f}',
+        "fi_pc_matte": f'{fi["Nickel mattes"] / 1000:,.0f}', "fi_pc_matte24": f'{fi24["Nickel mattes"]:,}',
+        "fi_pc_ore24": f'{fi24["Nickel ores and concentrates"]:,}',
+        "us_fi_ref": f'{int(us["Finland|Nickel, refinery, metal, Ni content"]["t_2024"]):,}',
+        "us_fi_mine": f'{int(us["Finland|Nickel, mine, Ni content"]["t_2024"]):,}',
+        "us_fr_ref": f'{int(us["France|Nickel, refinery, metal, Ni content"]["t_2024"]):,}',
+        "us_no_ref": f'{int(us["Norway|Nickel, refinery, metal, Ni content"]["t_2024"]):,}',
+        "crm_eol": pct(inputs["europe"]["crm2023"]["eol_rir_nickel"]), "crm_ir": pct(inputs["europe"]["crm2023"]["import_reliance_nickel"]),
+        "q_crm_sourcing": escape(q["crm_eu_sourcing"]), "q_crm_def": escape(q["crm_eol_rir_definition"]),
+        "q_boliden_only": escape(q["boliden_only_smelter"]), "q_boliden_dist": escape(q["boliden_disturbances"]),
+        "q_terrafame_record": escape(q["terrafame_record"]), "q_terrafame_largest": escape(q["terrafame_largest"]),
+        "q_basf": escape(q["basf_harjavalta"]), "q_usgs_matte_fi": escape(q["usgs_matte_finland"]),
+        "glen_own": f'{inputs["europe"]["glencore_own_sourced_2025_t"]:,}',
+        "bol_25": f'{int(pl["Harjavalta smelter"]["output_2025_t"]):,}', "bol_24": f'{int(pl["Harjavalta smelter"]["output_2024_t"]):,}',
+        "kev_25": f'{int(pl["Kevitsa mine"]["output_2025_t"]):,}', "kev_24": f'{int(pl["Kevitsa mine"]["output_2024_t"]):,}',
+        "nik_25": f'{int(pl["Nikkelverk refinery"]["output_2025_t"]):,}',
+        "fi_rest": f'{round((int(us["Finland|Nickel, mine, Ni content"]["t_2024"]) - int(pl["Kevitsa mine"]["output_2024_t"])) / 100) * 100:,}',
+        "ru_fn22": pct(R["ferronickel"]["share"][2022], 1),
+        "baci_eu_matte_ru": pct(trade_eu_matte_ru), "eu_matte_ru24": pct(R["matte"]["share"][2024], 1),
+    }
+    for key in ("comext", "prodcom", "cn_file", "myb_finland", "myb_france", "myb_greece", "myb_norway", "myb2021", "boliden_q4", "boliden_ar",
+                "glencore", "terrafame", "basf", "larco_hradf", "eu_dec_2025_840", "eu_reg_2026_1848", "ofac_2024",
+                "treasury_2024", "uk_2024", "ewhc_2023", "worldbank", "japan_tariff", "us_hts", "crm2023", "cliffs_304", "cliffs_316",
+                "battery_study", "steel_study"):
+        v["se_" + key] = lab(key)[:-1]
+    return v
 
 
 LABELS = {"mcs2026": "USGS, nickel, 2026 edition", "mcs2025": "USGS, nickel, 2025 edition", "mcs2024": "USGS, nickel, 2024 edition",
@@ -564,6 +1015,7 @@ LABELS = {"mcs2026": "USGS, nickel, 2026 edition", "mcs2025": "USGS, nickel, 202
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
+    results["europe"] = europe(inputs)
     m, t, p = results["mine"], results["trade_by_weight"], results["primary_production"]
     data = {
         "title": "Nickel chain", "h1": TITLE, "deck": DECK, "published": True, "version": inputs["version"],

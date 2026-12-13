@@ -1,0 +1,31 @@
+{
+  "note": "Nickel contents used on the page, each with what it rests on and its class. Ferronickel contents by origin are copied from the steel study's content_inputs.json (US imports, gross and contained weight, 2022 to 2025); the builder checks them against that file.",
+  "metal_min": {"value": 0.99, "class": "legal definition", "basis": "Chapter 75, subheading note 1(a): nickel, not alloyed, is metal containing by weight at least 99% of nickel plus cobalt, with cobalt not over 1.5%.", "quote": "Metal containing by weight at least 99 % of nickel plus cobalt", "source": "wco_ch75"},
+  "sulphate": {"hexahydrate": 0.2233, "heptahydrate": 0.2090, "class": "chemical formula",
+    "basis": "Nickel's share of the formula mass of NiSO4·6H2O (58.693 / 262.85) and of NiSO4·7H2O (58.693 / 280.86), with standard atomic weights. The customs line does not state the hydrate."},
+  "matte": {"russian_to_finland": 0.40, "insg": 0.50, "soroako": 0.78, "tsingshan_above": 0.75, "class": "estimate (USGS); association figure via USGS; company figures via USGS",
+    "quotes": {
+      "russian_to_finland": "Nickel content of matte, primarily exported to Finland, as reported by the Global Trade Atlas reported using Harmonized System chapter number 7501, with an estimated 40% nickel content.",
+      "insg": "According to the International Nickel Study Group, the nickel content of matte was 50% and the nickel content of metallurgical-grade oxide was 75.2%.",
+      "soroako": "The Soroako matte was shipped to Japan for further processing and contained on average 78% nickel.",
+      "tsingshan": "Production capacity was 100,000 t/yr of nickel matte with greater than 75% nickel content."},
+    "source": "myb2021"},
+  "ferronickel_by_origin": {
+    "class": "measurement (US customs, gross and contained weight)",
+    "origins": {"Brazil": [0.2551, 0.2551, 0.2891], "New Caledonia": [0.2056, 0.2056, 0.267], "Colombia": [0.3137, 0.2618, 0.3195],
+                "Guatemala": [0.4039, 0.4039, 0.4039], "Dominican Republic": [0.3648, 0.3648, 0.3648], "North Macedonia": [0.2188, 0.2188, 0.2188],
+                "South Korea": [0.26, 0.26, 0.26]},
+    "indonesia": [0.1459, 0.122, 0.1459],
+    "indonesia_class": "estimate (USGS output estimates, high end) and company statement (low end)",
+    "other_origins": [0.25, 0.2056, 0.4039],
+    "other_basis": "central: all US imports of 2024 (25%); range: lowest and highest origin measured in US imports, 2022 to 2025",
+    "format": "[central, low, high]"},
+  "stainless": {"legal_threshold": 0.025, "type_304": [0.08, 0.12], "type_316l": [0.10, 0.14],
+    "class": "legal definition (threshold); producer data sheets (grades)",
+    "basis": "The EU's lines for stainless steel are split at 2.5% nickel. Type 304, a common grade, has 8.00% to 12.00% nickel on the producer's data sheet; Type 316L 10.0% to 14.0%.",
+    "sources": ["cliffs_304", "cliffs_316"]},
+  "us_content_units": {"class": "official schedule", "lines": {"2604.00.00.40": "Nickel content", "7501.10.00.00": ["kg", "Ni kg"], "7501.20.00.00": ["kg", "Ni kg"]},
+    "basis": "The US schedule asks for the nickel content of ore, matte and other intermediates. The trade data behind it now need a key."},
+  "japan_split": {"class": "official schedule", "lines": {"7501.20-100": "Nickel oxide sinters containing by weight not less than 88% of nickel",
+    "7501.20-210": "Nickel oxide, containing by weight not more than 1.5% of copper", "7501.20-290": "Other"}, "source": "japan_tariff"}
+}

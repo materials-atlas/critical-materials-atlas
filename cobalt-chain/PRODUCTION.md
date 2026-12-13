@@ -134,3 +134,58 @@ database and USGS disagree, or if a sentence on the page no longer matches the n
   or substitution model.
 - No trade figures for 2025.
 - No expert review.
+
+## Rebuild of 13 December 2026
+
+The page now opens with a list of findings, each with its class, and adds the European record: refinery and mine
+output by country (USGS 2024 country chapters), EU imports from outside the EU by CN8 line, origin and declaring
+member state, 2019 to September 2026 (Eurostat Comext DS-045409, queried 13 December 2026), sold production (PRODCOM),
+the legal texts of the lines (CN 2026, US HTS 2026, China's 2026 tariff, Japan's schedule) and EU binding tariff
+information, a register of twelve plants with status, capacity and output in separate columns, Finland's imports of all
+goods from the DR Congo by month, a Modelled estimate of the cobalt in imported NMC cathode material, and the Strategic
+Projects that name cobalt. Inputs: `europe_inputs.json` and `data/` (see `data/README.md`). Title kept.
+
+### Disposition of the claims of 29 November 2026
+
+| Claim on the page of 29 November | Evidence checked on 13 December | Disposition |
+|---|---|---|
+| Mine shares by year and edition (DR Congo 75% in 2024; 73% or 74% in 2025; 76% first estimate) | unchanged USGS figures | **Supported** |
+| Refinery shares (China 82% of 2023 output, 67% of capacity; history from 2000) | unchanged USGS yearbook figures | **Supported** |
+| Ownership of Congolese operations (CMOC mines 51%; operations with a Chinese majority owner 55%; Modelled equity 36% to 40%) | unchanged | **Supported** |
+| "Cobalt sulphate ... has no subheading of its own in either edition ... World trade in cobalt sulphate therefore cannot be read from these records." | CN 2026 2833 29 30 "Of cobalt; of titanium"; US HTS 2833.29.10.00 "Of cobalt" | **Qualified**: true at six digits; the page now names the EU and US lines |
+| "The trade record points to 8105.20 for the Congolese hydroxide ... no customs authority's statement of where the hydroxide is recorded was read." | EBTI BEBTIDT.50.024.220 (valid 9 July 2026 to 8 July 2029), NLBTI2024-0229, BEBTID.T.307.064 (2018): crude hydroxide in 8105 20 00 | **Replaced** by the rulings |
+| "the nickel study infers that it is recorded under 7501.20" (Indonesian mixed hydroxide) | NLBTI2024-0228: mixed hydroxide precipitate in 7501 20 00 | **Supported**, now with a ruling |
+| The EU bought 7% of its 8105.20 imports from the DR Congo by weight in 2024 (BACI) | Comext: 8% of the published CN8 tonnage; Finland's imports from the DR Congo (37,266 t, EUR 136 million in 2024) carry no product code and are missing from both records | **Qualified**: the share is of the published record only; the EU's purchases are understated |
+| Six-market exposure table, codes table, unit values, Congolese export series (BACI) | unchanged | **Supported**; EU column qualified in the caption |
+| Measures since February 2025 (IEA database, USGS, ACP, Cobalt Institute) | unchanged; the press report of a suspension from 30 November 2026 still has no official text | **Supported** |
+| "The trade record ends in 2024, before the suspension, so its effect on trade by country is not shown here." | Comext monthly to September 2026 | **Replaced**: the EU record after the suspension is now shown, with no causal claim |
+| US-only figures, demand shares, Indonesia section | unchanged | **Supported** |
+
+### New claims and their evidence
+
+| Claim | Source | Class |
+|---|---|---|
+| EU refineries 12,726 t of cobalt in 2024 (Finland 12,025; Belgium 600e; France 101); Finnish mines 1,008 t | USGS Minerals Yearbook 2024, country chapters (production tables) | official statistic; Belgium estimated |
+| EU refined output 11,454 t in 2023, 6% of 180,000 t world refinery output | USGS 2024 country chapters; USGS yearbook 2023 table 8 | official statistic (builder division) |
+| EU dependency 81% (extraction), 1% (processing) | Commission cobalt factsheet, from the 2023 criticality study | official (Commission) |
+| EU imports under 8105 20 00: 18,265 t (2019), 10,287 t (2025); United States and China the largest origins in 2025; origins under EUR 8/kg (DR Congo, Republic of the Congo) all declared in Belgium | Comext | official statistic |
+| Finland's imports of all goods from the DR Congo: 37,266 t and EUR 136 million in 2024, EUR 8,174 published by chapter; monthly average 3,106 t (2024) and 826 t (September 2025 to September 2026); EUR 3.6/kg (January 2025) to EUR 15.3/kg (March to August 2026) | Comext, all-goods total and chapters | official statistic; goods not named |
+| Unit value of EU 8105 20 00 imports EUR 21.9/kg (H1 2025) and EUR 37.2/kg (H1 2026) | Comext monthly | official statistic (builder division) |
+| 2833 29 30: Norway up to 9,511 t a year at no more than EUR 0.17/kg, declared in Ireland, none in 2025 | Comext | official statistic; the record does not name the salt |
+| PRODCOM sold production by product, with rounding bases and confidential states | Eurostat PRODCOM | official statistic (product mass) |
+| Kokkola capacity 16,000 t (Umicore, 2023) or 15,000 t (Jervois via KPMG, 2025); Jervois right to 6,250 t; no plant output published | Umicore EIA programme; KPMG administrators' report | company statement |
+| Kevitsa 506 t (2025) and 583 t (2024) of cobalt in concentrate | Boliden Annual Report 2025, mines table | company statement |
+| Nikkelverk 2,973 t (2025) and 3,033 t (2024) | Glencore Nikkelverk ESG reports | company statement |
+| Sandouville: no production at the inspection of 24 March 2026 | DREAL Normandie inspection report | official inspection |
+| 9 of 47 (March 2025) and 10 of 46 (October 2026) EU Strategic Projects name cobalt | Commission decisions C(2025) 1904, C(2026) 8051 | official status |
+| Modelled: NMC imports January to September 2026 (53,465 t) carried 3,239 t (all NMC811) to 6,501 t (all NMC622) of cobalt; 10,891 t at NMC111 | Comext 2841 90 40; cobalt fraction from the chemical formulas | **Modelled**, one input varied |
+
+### Data walls (tried, not climbed)
+
+- The goods in Finland's imports from the DR Congo: not published by product. Finnish Customs' own database was
+  not queried; a request to the statistical authority would be needed and was not made.
+- Plant output at Kokkola (Umicore, Jervois), Terrafame cobalt, Nornickel Harjavalta, Fortum: not published in any report read.
+- EU Battery Regulation (2023/1542) text: EUR-Lex returned an empty response; recovery and recycled-content targets not read.
+- WCO Explanatory Notes in English and CN Explanatory Notes: subscription or EUR-Lex challenge; the German translation
+  published by the Swiss customs was used. US CBP rulings (HTTP 403) and Korea's tariff (HTTP 400) not reached.
+- USGS Minerals Yearbook 2024 cobalt chapter: not yet published (HTTP 404 on 13 December 2026).

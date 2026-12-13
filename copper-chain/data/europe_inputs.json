@@ -1,0 +1,834 @@
+{
+ "version": "2026-12-13",
+ "note": "Figures and quotations transcribed on 13 December 2026 from company reports, EU legal texts and official statistics, each saved as received outside the repository. Trade and PRODCOM figures are not typed here: the builder reads them from the CSV files in this folder. Output is company-stated unless a row says otherwise; capacity is kept in its own field and is never used as output.",
+ "sources": {
+  "comext": {
+   "title": "Eurostat, Comext DS-045409, EU trade since 1988 by CN8",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+   "vintage": "data of 13 November 2026, months to September 2026"
+  },
+  "prodcom": {
+   "title": "Eurostat, PRODCOM DS-059358 (to 2024) and DS-059367 (from 2025), sold production",
+   "url": "https://ec.europa.eu/eurostat/web/prodcom/database",
+   "vintage": "data of 20 October and 27 November 2026"
+  },
+  "cn": {
+   "title": "Eurostat, Combined Nomenclature texts (CN.txt)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_METADATA/CLASSIFICATIONS_AND_RELATIONS/CLASSIFICATIONS/ENGLISH/CN.txt",
+   "vintage": "as served on 12 December 2026"
+  },
+  "reg833": {
+   "title": "Council Regulation (EU) No 833/2014, consolidated text of 27 November 2026 (Article 3i and Annex XXI)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20261127",
+   "vintage": "consolidated version 27 November 2026"
+  },
+  "reg2023_2878": {
+   "title": "Council Regulation (EU) 2023/2878 of 18 December 2023",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2878",
+   "vintage": "Official Journal, 18 December 2023"
+  },
+  "aurubis2425": {
+   "title": "Aurubis, Annual Report 2024/25",
+   "url": "https://annualreport2024-25.aurubis.com/fileadmin/static/pdf_en/Aurubis-AR-24-25-Complete-report.pdf",
+   "vintage": "fiscal year to 30 September 2025"
+  },
+  "aurubis2526": {
+   "title": "Aurubis, Annual Report 2025/26",
+   "url": "https://annualreport2025-26.aurubis.com/media/3264/download/Aurubis_25-26-Annual-Report.pdf",
+   "vintage": "fiscal year to 30 September 2026"
+  },
+  "aurubis2223": {
+   "title": "Aurubis, Annual Report 2022/23",
+   "url": "https://annualreport2022-23.aurubis.com/fileadmin/static/pdf_en/Aurubis-AR-22-23-Complete-report.pdf",
+   "vintage": "fiscal year to 30 September 2023"
+  },
+  "kghm2025": {
+   "title": "KGHM Polska Miedź, Management Board report on activities in 2025",
+   "url": "https://kghm.com/sites/default/files/2026-03/MBs%20report%20on%20activities%20in%202025.pdf",
+   "vintage": "March 2026"
+  },
+  "kghm2024": {
+   "title": "KGHM Polska Miedź, Management Board report on activities in 2024",
+   "url": "https://kghm.com/sites/default/files/2025-03/MBs%20report%20on%20activities%20in%202024.pdf",
+   "vintage": "March 2025"
+  },
+  "boliden2025": {
+   "title": "Boliden, Annual and Sustainability Report 2025",
+   "url": "https://investors.boliden.com/sites/boliden-ir/files/pr/Boliden_AR_2025_ENG_Print.pdf",
+   "vintage": "2026"
+  },
+  "boliden2024": {
+   "title": "Boliden, Annual and Sustainability Report 2024",
+   "url": "https://investors.boliden.com/sites/boliden-ir/files/pr/202503192744-1.pdf",
+   "vintage": "March 2025"
+  },
+  "bolidenq425": {
+   "title": "Boliden, interim report for the fourth quarter and year-end report 2025",
+   "url": "https://investors.boliden.com/sites/boliden-ir/files/pr/202602025006-1.pdf",
+   "vintage": "February 2026"
+  },
+  "bolidenq326": {
+   "title": "Boliden, interim report January to September 2026",
+   "url": "https://investors.boliden.com/sites/boliden-ir/files/pr/202610291842-1.pdf",
+   "vintage": "29 October 2026"
+  },
+  "fcx2023": {
+   "title": "Freeport-McMoRan, Form 10-K for 2023",
+   "url": "https://s22.q4cdn.com/529358580/files/doc_financials/10-K/10_k2023.pdf",
+   "vintage": "February 2024"
+  },
+  "fcx2024": {
+   "title": "Freeport-McMoRan, Form 10-K for 2024",
+   "url": "https://s22.q4cdn.com/529358580/files/doc_financials/10-K/10_k2024.pdf",
+   "vintage": "February 2025"
+  },
+  "fcx2025": {
+   "title": "Freeport-McMoRan, Form 10-K for 2025",
+   "url": "https://s22.q4cdn.com/529358580/files/doc_financials/10-K/10_k2025.pdf",
+   "vintage": "February 2026"
+  },
+  "atlantic2025": {
+   "title": "Atlantic Copper, news release on 2025 results",
+   "url": "https://atlantic-copper.es/atlantic-copper-refuerza-su-apuesta-por-la-eficiencia-y-la-sostenibilidad-en-un-2025-de-grandes-inversiones/",
+   "vintage": "2026"
+  },
+  "brixlegg2023": {
+   "title": "Montanwerke Brixlegg, Bericht 2023 (key figures 2018 to 2022)",
+   "url": "https://www.montanwerke-brixlegg.com/wp-content/uploads/2025/09/MB_Bericht_2023_DE.pdf",
+   "vintage": "2023"
+  },
+  "usgs_at2024": {
+   "title": "USGS Minerals Yearbook 2024, Austria",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-austria.pdf",
+   "vintage": "2024 edition"
+  },
+  "usgs_es2024": {
+   "title": "USGS Minerals Yearbook 2024, Spain",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-spain.pdf",
+   "vintage": "2024 edition"
+  },
+  "usgs_se2024": {
+   "title": "USGS Minerals Yearbook 2024, Sweden",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-sweden.pdf",
+   "vintage": "2024 edition"
+  },
+  "usgs_be2024": {
+   "title": "USGS Minerals Yearbook 2024, Belgium",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-belgium.pdf",
+   "vintage": "2024 edition"
+  },
+  "usgs_de2024": {
+   "title": "USGS Minerals Yearbook 2024, Germany",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-germany.pdf",
+   "vintage": "2024 edition"
+  },
+  "usgs_fi2024": {
+   "title": "USGS Minerals Yearbook 2024, Finland",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-finland.pdf",
+   "vintage": "2024 edition"
+  },
+  "usgs_pl2024": {
+   "title": "USGS Minerals Yearbook 2024, Poland",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-poland.pdf",
+   "vintage": "2024 edition"
+  },
+  "usgs_bg2024": {
+   "title": "USGS Minerals Yearbook 2024, Bulgaria",
+   "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-bulgaria.pdf",
+   "vintage": "2024 edition"
+  },
+  "fqm2023": {
+   "title": "First Quantum Minerals, management's discussion and analysis, fourth quarter 2023",
+   "url": "https://www.first-quantum.com/wp-content/uploads/2025/04/Q4-2023-FQM-Management-s-Discussion-Analysis-FINAL.pdf",
+   "vintage": "February 2024"
+  },
+  "fqm2025": {
+   "title": "First Quantum Minerals, management's discussion and analysis, fourth quarter 2025",
+   "url": "https://www.first-quantum.com/wp-content/uploads/2026/02/Q4-2025-FQM-Managements-Discussion-Analysis-FINAL.pdf",
+   "vintage": "February 2026"
+  },
+  "fqm2026q3": {
+   "title": "First Quantum Minerals, management's discussion and analysis, third quarter 2026",
+   "url": "https://www.first-quantum.com/wp-content/uploads/2026/10/2026-Q3-FQM-Managements-Discussion-Analysis-FINAL.pdf",
+   "vintage": "October 2026"
+  },
+  "lundin2024": {
+   "title": "Lundin Mining, 2024 annual MD&A and financial statements",
+   "url": "https://lundinmining.com/_resources/financials/annual_financial_statements_-_q4_2024_final_-_combined.pdf",
+   "vintage": "February 2025"
+  },
+  "lundin_aif2023": {
+   "title": "Lundin Mining, Annual Information Form 2023 (archived copy)",
+   "url": "https://web.archive.org/web/2024id_/https://lundinmining.com/site/assets/files/9155/aif-lmc-ye-2023-final-february-21-2024.pdf",
+   "vintage": "21 February 2024"
+  },
+  "sandfire2025": {
+   "title": "Sandfire Resources, Annual Report 2025",
+   "url": "https://www.sandfire.com.au/investors/reports/annual-reports/",
+   "vintage": "fiscal year to 30 June 2025"
+  },
+  "sandfire_q": {
+   "title": "Sandfire Resources, quarterly reports December 2023, December 2024 and December 2025",
+   "url": "https://sfr.live.irmau.com/site/pdf/bf714256-b5c0-490d-976f-5a235969b842/December-2025-Quarterly-Report.pdf",
+   "vintage": "quarterly"
+  },
+  "atalaya2025": {
+   "title": "Atalaya Mining, 2025 annual results",
+   "url": "https://www.investegate.co.uk/announcement/rns/atalaya-mining--atym/2025-annual-results/9481409",
+   "vintage": "2026"
+  },
+  "dpm2025": {
+   "title": "Dundee Precious Metals, fourth quarter 2025 report",
+   "url": "https://dundeeprecious.com/site/assets/files/18860/q4_2025_composite_binder_in_colour.pdf",
+   "vintage": "February 2026"
+  },
+  "cochilco": {
+   "title": "COCHILCO, Anuario de Estadísticas del Cobre y Otros Minerales 2025, database 2000-2025 (tables 4.6 and 8.14)",
+   "url": "https://www.cochilco.cl/web/download/1036/2026/16850/base-de-datos-anuario-de-estadisticas-cochilco",
+   "vintage": "2026"
+  },
+  "icsg_factbook": {
+   "title": "International Copper Study Group, The World Copper Factbook 2026",
+   "url": "https://icsg.org/copper-factbook/",
+   "vintage": "2026"
+  },
+  "kghm2021": {
+   "title": "KGHM Polska Miedź, Management Board report on activities in 2021",
+   "url": "https://kghm.com/sites/default/files/mbs_report_on_activities_in_2021.pdf",
+   "vintage": "2022"
+  },
+  "usgs_de2019": {
+   "title": "USGS Minerals Yearbook 2019, Germany",
+   "url": "https://pubs.usgs.gov/myb/vol3/2019/myb3-2019-germany.pdf",
+   "vintage": "2019 edition"
+  },
+  "atlantic2024": {
+   "title": "Atlantic Copper, news release on 2023 results",
+   "url": "https://atlantic-copper.es/economia-circular-eficiencia-y-personas-ejes-de-actuacion-de-atlantic-copper-en-2024/",
+   "vintage": "20 March 2024"
+  }
+ },
+ "prodcom_labels": {
+  "07291100": "Copper ores and concentrates",
+  "07290100": "Copper ores and concentrates",
+  "24441200": "Unrefined copper, copper anodes for electrolytic refining (including blister copper)",
+  "24441330": "Unwrought unalloyed refined copper (excluding rolled, extruded or forged sintered products)",
+  "24442330": "Copper wire, refined (transverse section > 6 mm)",
+  "24442500": "Copper foil, of a thickness (excluding any backing) <= 0,15 mm"
+ },
+ "plants": [
+  {
+   "plant": "Hamburg",
+   "operator": "Aurubis",
+   "ms": "Germany",
+   "stage": "Primary smelter and refinery, also recycling feed",
+   "output_kt": [
+    384,
+    373,
+    374,
+    349,
+    356
+   ],
+   "basis": "cathode, fiscal years to 30 September",
+   "capacity": "500 kt refined copper (USGS estimate, 2019); not stated by the company",
+   "status": "Largest scheduled maintenance shutdown in the site's history in mid-2024",
+   "feed": "Concentrate throughput 882 kt (2023/24), 1,071 kt (2024/25), 1,139 kt (2025/26)",
+   "src": [
+    "aurubis2223",
+    "aurubis2425",
+    "aurubis2526",
+    "usgs_de2019"
+   ]
+  },
+  {
+   "plant": "Pirdop",
+   "operator": "Aurubis",
+   "ms": "Bulgaria",
+   "stage": "Primary smelter and refinery",
+   "output_kt": [
+    221,
+    225,
+    229,
+    229,
+    226
+   ],
+   "basis": "cathode, fiscal years to 30 September",
+   "capacity": "Tankhouse to 340 kt refined copper after an expansion executed in 2025/26 (company); smelter 400 kt copper content (USGS estimate)",
+   "status": "Scheduled shutdown of about two months in 2024/25",
+   "feed": "Concentrate throughput 1,384 kt (2023/24), 1,109 kt (2024/25), 1,406 kt (2025/26)",
+   "src": [
+    "aurubis2425",
+    "aurubis2526",
+    "usgs_bg2024"
+   ]
+  },
+  {
+   "plant": "Olen",
+   "operator": "Aurubis",
+   "ms": "Belgium",
+   "stage": "Refinery with secondary smelting",
+   "output_kt": [
+    334,
+    336,
+    333,
+    334,
+    322
+   ],
+   "basis": "cathode, fiscal years to 30 September",
+   "capacity": "275 kt gross weight, recycled copper product (USGS)",
+   "status": "Operating",
+   "feed": "Recycling materials",
+   "src": [
+    "aurubis2526",
+    "usgs_be2024"
+   ]
+  },
+  {
+   "plant": "Lünen",
+   "operator": "Aurubis",
+   "ms": "Germany",
+   "stage": "Secondary smelter and refinery",
+   "output_kt": [
+    149,
+    152,
+    149,
+    156,
+    170
+   ],
+   "basis": "cathode, fiscal years to 30 September",
+   "capacity": "210 kt (USGS estimate)",
+   "status": "Tankhouse renovated, commissioned in the first half of 2024",
+   "feed": "Recycling materials",
+   "src": [
+    "aurubis2526",
+    "usgs_de2024"
+   ]
+  },
+  {
+   "plant": "Beerse",
+   "operator": "Aurubis",
+   "ms": "Belgium",
+   "stage": "Secondary smelter",
+   "output_kt": [
+    25,
+    25,
+    24,
+    24,
+    22
+   ],
+   "basis": "cathode, fiscal years to 30 September",
+   "capacity": "160 kt gross weight (USGS estimate)",
+   "status": "Operating",
+   "feed": "Recycling materials",
+   "src": [
+    "aurubis2526",
+    "usgs_be2024"
+   ]
+  },
+  {
+   "plant": "Berango",
+   "operator": "Aurubis",
+   "ms": "Spain",
+   "stage": "Secondary smelter",
+   "output_kt": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "basis": "no output published",
+   "capacity": "96 kt gross weight (USGS estimate)",
+   "status": "Operating",
+   "feed": "Recycling materials",
+   "src": [
+    "aurubis2526",
+    "usgs_es2024"
+   ]
+  },
+  {
+   "plant": "Głogów I and II",
+   "operator": "KGHM Polska Miedź",
+   "ms": "Poland",
+   "stage": "Primary smelters and refinery",
+   "output_kt": [
+    455.5,
+    463.5,
+    470.1,
+    466.1,
+    448.6
+   ],
+   "basis": "electrolytic copper, calendar years",
+   "capacity": "475 kt refinery, copper content (USGS); not stated by the company",
+   "status": "Planned maintenance at Głogów II in the first half of 2025",
+   "feed": "Own concentrate and purchased concentrate and scrap",
+   "src": [
+    "kghm2024",
+    "kghm2025",
+    "usgs_pl2024"
+   ]
+  },
+  {
+   "plant": "Legnica",
+   "operator": "KGHM Polska Miedź",
+   "ms": "Poland",
+   "stage": "Primary smelter, scrap furnace and refinery",
+   "output_kt": [
+    122.1,
+    122.5,
+    122.3,
+    122.6,
+    122.3
+   ],
+   "basis": "electrolytic copper, calendar years",
+   "capacity": "123 kt electrolytic copper (company)",
+   "status": "Operating",
+   "feed": "Own concentrate and scrap",
+   "src": [
+    "kghm2025"
+   ]
+  },
+  {
+   "plant": "Rönnskär",
+   "operator": "Boliden",
+   "ms": "Sweden",
+   "stage": "Primary smelter with large electronic-scrap feed; refinery",
+   "output_kt": [
+    223,
+    218,
+    96,
+    0,
+    0
+   ],
+   "basis": "cathode, calendar years; anodes 269 kt (2024) and 266 kt (2025)",
+   "capacity": "Not stated by the company; USGS lists 240 kt",
+   "status": "Tankhouse destroyed by fire in June 2023; new tankhouse close to ramp-up in the third quarter of 2026",
+   "feed": "Concentrate 654 kt (2024), 637 kt (2025); secondary materials about 136 kt",
+   "src": [
+    "boliden2024",
+    "boliden2025",
+    "bolidenq425",
+    "bolidenq326"
+   ]
+  },
+  {
+   "plant": "Harjavalta and Pori",
+   "operator": "Boliden",
+   "ms": "Finland",
+   "stage": "Primary smelter (Harjavalta) and refinery (Pori)",
+   "output_kt": [
+    151,
+    135,
+    129,
+    159,
+    162
+   ],
+   "basis": "cathode, calendar years, including anodes from Rönnskär since 2023; smelter anodes 164 kt (2024) and 168 kt (2025)",
+   "capacity": "Not stated by the company; USGS lists 155 kt refinery (estimate)",
+   "status": "Operating",
+   "feed": "Concentrate 573 kt (2024), 580 kt (2025)",
+   "src": [
+    "boliden2025",
+    "bolidenq425",
+    "usgs_fi2024"
+   ]
+  },
+  {
+   "plant": "Huelva",
+   "operator": "Atlantic Copper (Freeport-McMoRan)",
+   "ms": "Spain",
+   "stage": "Primary smelter and refinery",
+   "output_kt": [
+    277.0,
+    218.4,
+    260.3,
+    254.4,
+    249.6
+   ],
+   "basis": "cathode, calendar years; anodes 278.6, 215.0, 261.9, 247.6, 249.3 kt",
+   "capacity": "Smelter about 300 kt copper, refinery 286 kt (company)",
+   "status": "78-day turnaround in 2022",
+   "feed": "Concentrate 1,013 kt (2023), more than 947 kt (2025)",
+   "src": [
+    "fcx2023",
+    "fcx2025",
+    "atlantic2024",
+    "atlantic2025"
+   ]
+  },
+  {
+   "plant": "Brixlegg",
+   "operator": "Montanwerke Brixlegg",
+   "ms": "Austria",
+   "stage": "Secondary smelter and refinery",
+   "output_kt": [
+    133.5,
+    107.9,
+    100.5,
+    125.2,
+    null
+   ],
+   "basis": "cathode, calendar years; 2023 and 2024 are USGS figures for Austria, where Brixlegg is the only listed refinery",
+   "capacity": "122 kt secondary refinery (USGS)",
+   "status": "Operating",
+   "feed": "Recycled copper only",
+   "src": [
+    "brixlegg2023",
+    "usgs_at2024"
+   ]
+  }
+ ],
+ "plant_years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "mines": [
+  {
+   "mine": "KGHM mines (Lubin, Rudna, Polkowice-Sieroszowice)",
+   "operator": "KGHM Polska Miedź",
+   "country": "Poland",
+   "cu_t": [
+    391300,
+    392500,
+    395400,
+    400100,
+    401100
+   ],
+   "grade": "22.4% to 22.6%",
+   "to": "Own smelters",
+   "src": "kghm2025"
+  },
+  {
+   "mine": "Aitik",
+   "operator": "Boliden",
+   "country": "Sweden",
+   "cu_t": [
+    80000,
+    79000,
+    64263,
+    59818,
+    51077
+   ],
+   "grade": "24.6% to 25.5%",
+   "to": "Boliden's smelters, group statement",
+   "src": "boliden2025"
+  },
+  {
+   "mine": "Kevitsa",
+   "operator": "Boliden",
+   "country": "Finland",
+   "cu_t": [
+    29000,
+    25000,
+    20121,
+    26396,
+    22728
+   ],
+   "grade": "24.1% to 25.4%",
+   "to": "Boliden's smelters, group statement",
+   "src": "boliden2025"
+  },
+  {
+   "mine": "Boliden Area, Garpenberg, Zinkgruvan",
+   "operator": "Boliden (Zinkgruvan Lundin Mining to April 2025)",
+   "country": "Sweden",
+   "cu_t": [
+    7786,
+    8777,
+    9499,
+    8442,
+    8566
+   ],
+   "grade": "10.9% to 27.3%",
+   "to": "A European smelter (Zinkgruvan, company statement); Boliden group otherwise",
+   "src": "boliden2025"
+  },
+  {
+   "mine": "Neves-Corvo",
+   "operator": "Lundin Mining, Boliden from April 2025",
+   "country": "Portugal",
+   "cu_t": [
+    37941,
+    31906,
+    33823,
+    28228,
+    30665
+   ],
+   "grade": "22.8% (2025)",
+   "to": "Mainly European smelters",
+   "src": "lundin2024"
+  },
+  {
+   "mine": "MATSA",
+   "operator": "Sandfire Resources (from February 2022)",
+   "country": "Spain",
+   "cu_t": [
+    null,
+    57064,
+    57951,
+    55128,
+    53910
+   ],
+   "grade": "19% to 21%",
+   "to": "All sold to one trader at Huelva",
+   "src": "sandfire_q"
+  },
+  {
+   "mine": "Proyecto Riotinto",
+   "operator": "Atalaya Mining",
+   "country": "Spain",
+   "cu_t": [
+    56097,
+    52269,
+    51667,
+    46227,
+    51139
+   ],
+   "grade": "17.2% to 21.0%",
+   "to": "Offtake agreements, buyers not named",
+   "src": "atalaya2025"
+  },
+  {
+   "mine": "Chelopech",
+   "operator": "Dundee Precious Metals",
+   "country": "Bulgaria",
+   "cu_t": [
+    15734,
+    13987,
+    13856,
+    13459,
+    13606
+   ],
+   "grade": "not published (gold-copper concentrate)",
+   "to": "Customers in China, Europe or Canada (2025)",
+   "src": "dpm2025"
+  }
+ ],
+ "mines_note": "2022 for MATSA covers February to December. Chelopech converted from thousand pounds. Boliden 2021 and 2022 are rounded to the thousand tonnes in the company table. Mines without published copper output (Aljustrel, Asarel-Medet, Ellatzite, Roșia Poieni) are not in the table.",
+ "kghm_wire_rod_kt": {
+  "2024": 271.0,
+  "2025": 262.1
+ },
+ "kghm_ofe_rod_kt": {
+  "2024": 16.2,
+  "2025": 17.8
+ },
+ "grades": [
+  {
+   "what": "Chile, exports of copper concentrate: fine copper over customs gross weight",
+   "years": "2021 to 2025",
+   "gross_t": {
+    "2021": 12907923,
+    "2022": 11565330,
+    "2023": 11846763,
+    "2024": 14548008,
+    "2025": 14703525
+   },
+   "fine_kt": {
+    "2021": 3311.3,
+    "2022": 2937.1,
+    "2023": 3203.0,
+    "2024": 3735.5,
+    "2025": 3824.0
+   },
+   "class": "official statistic, two series divided by this note",
+   "src": "cochilco"
+  },
+  {
+   "what": "KGHM concentrate, Poland",
+   "years": "2024",
+   "grade": 22.5,
+   "class": "company statement",
+   "src": "kghm2025"
+  },
+  {
+   "what": "Aitik concentrate, Sweden",
+   "years": "2024",
+   "grade": 24.99,
+   "class": "company statement",
+   "src": "boliden2025"
+  },
+  {
+   "what": "Kevitsa concentrate, Finland",
+   "years": "2024",
+   "grade": 25.4,
+   "class": "company statement",
+   "src": "boliden2025"
+  },
+  {
+   "what": "Proyecto Riotinto concentrate, Spain",
+   "years": "2024",
+   "grade": 18.33,
+   "class": "company statement",
+   "src": "atalaya2025"
+  },
+  {
+   "what": "Atlantic Copper, Huelva: anode copper over concentrate treated",
+   "years": "2023",
+   "gross_t": 1013000,
+   "cu_t": 261900,
+   "class": "two company figures divided by this note (concentrate from the company release, anodes from Freeport-McMoRan); anodes may include some secondary copper",
+   "src": "atlantic2024"
+  },
+  {
+   "what": "World, typical concentrate",
+   "years": "2026 edition",
+   "grade": 28,
+   "class": "intergovernmental body",
+   "src": "icsg_factbook"
+  }
+ ],
+ "content_model": {
+  "central_pct": null,
+  "low_pct": 22.5,
+  "high_pct": 28.0,
+  "note": "central = Chile's 2025 ratio of fine copper to customs gross weight, computed by the builder; low = KGHM 2024 concentrate grade; high = ICSG typical grade"
+ },
+ "quotes": {
+  "icsg_grade": {
+   "text": "Copper concentrates typically contain around 28% copper, although grades can range from 20% to above 40%.",
+   "src": "icsg_factbook",
+   "where": "p. 15"
+  },
+  "kghm_grade": {
+   "text": "Usually, copper content in concentrate varies from percentages in the teens to several tens of percent",
+   "src": "kghm2021",
+   "where": "p. 30"
+  },
+  "cochilco_gross": {
+   "text": "Quantities correspond to the gross weight of the exported product and not to its fine metal content.",
+   "src": "cochilco",
+   "where": "table 4.6, note 1"
+  },
+  "aurubis_conc": {
+   "text": "A significant portion of our copper concentrates is sourced from South American countries such as Chile, Peru and Brazil. Raw materials are also purchased from other countries such as Bulgaria and Turkey.",
+   "src": "aurubis2526",
+   "where": "p. 60"
+  },
+  "aurubis_secondary": {
+   "text": "The five secondary smelters in Lünen (Germany), Olen and Beerse (both in Belgium), Berango (Spain), and Richmond County (United States) buy most of the copper scrap and metal-bearing recycling raw material input on the European and North American markets.",
+   "src": "aurubis2526",
+   "where": "p. 60"
+  },
+  "kghm_feed": {
+   "text": "The copper smelters/refineries produce electrolytic copper from own concentrates as well as from purchased metal-bearing material (copper concentrates, copper scrap).",
+   "src": "kghm2025",
+   "where": "p. 22"
+  },
+  "boliden_fire": {
+   "text": "Following the fire in June 2023, Rönnskär, only produced anode copper",
+   "src": "boliden2024",
+   "where": "p. 40"
+  },
+  "boliden_anodes": {
+   "text": "Anodes produced in Rönnskär increased the utilization rate in Harjavalta's tankhouse",
+   "src": "bolidenq425",
+   "where": "p. 11"
+  },
+  "neves": {
+   "text": "where the concentrates are shipped mainly to European smelters",
+   "src": "lundin_aif2023",
+   "where": "p. 19"
+  },
+  "matsa": {
+   "text": "100% of MATSA Copper Operation's production is sold to Trafigura under offtake agreements with sales on an ex-works (EXW) basis at Impala Terminals in Huelva, Spain.",
+   "src": "sandfire2025",
+   "where": "p. 83"
+  },
+  "atl_2023": {
+   "text": "During 2023, Atlantic Copper purchased 40% of its concentrate from our copper mining operations (20% from PT-FI, 17% from South America mining and 3% from the North America copper mines) and 60% from third parties.",
+   "src": "fcx2023",
+   "where": "p. 27"
+  },
+  "atl_2024": {
+   "text": "Atlantic Copper purchased 30% of its concentrate from our copper mining operations (15% from South America operations, 13% from Indonesia operations and 2% from the North America copper mines) and 70% from third parties.",
+   "src": "fcx2024",
+   "where": "p. 27"
+  },
+  "atl_2025": {
+   "text": "During 2025, Atlantic Copper purchased 77% of its copper concentrate from third parties, 21% from our South America operations and 2% from our U.S. copper mines.",
+   "src": "fcx2025",
+   "where": "p. 29"
+  },
+  "id_ban": {
+   "text": "Current regulations in Indonesia prohibit exports of copper concentrate as of January 1, 2025.",
+   "src": "fcx2024",
+   "where": "p. 97"
+  },
+  "id_licence": {
+   "text": "PTFI's copper concentrate export license for 1.4 million metric tons of copper concentrate (subject to a 7.5% export duty) expired on September 16, 2025.",
+   "src": "fcx2025",
+   "where": "note 13"
+  },
+  "id_grasberg": {
+   "text": "With the completion of PTFI's downstream processing facilities during 2025, all of Grasberg's copper concentrate is processed within Indonesia.",
+   "src": "fcx2025",
+   "where": "p. 6"
+  },
+  "pa_court": {
+   "text": "On November 28, 2023, the Supreme Court of Justice of Panama declared Law 406 unconstitutional.",
+   "src": "fqm2023",
+   "where": "p. 2"
+  },
+  "pa_closure": {
+   "text": "The Supreme Court did not order the closure of the Cobre Panamá mine.",
+   "src": "fqm2023",
+   "where": "p. 2"
+  },
+  "pa_psm": {
+   "text": "The Company's Cobre Panamá mine was placed into a phase of Preservation and Safe Management (\"P&SM\") in November 2023.",
+   "src": "fqm2023",
+   "where": "p. 2"
+  },
+  "pa_export2025": {
+   "text": "The 122,520 dry metric tonnes of copper concentrate was exported in June and July 2025.",
+   "src": "fqm2025",
+   "where": "Cobre Panamá section"
+  },
+  "pa_2026": {
+   "text": "In August, 33,000 wmt of copper concentrate was loaded and shipped, demonstrating the restoration of the integrated processing, filtration, storage, and export chain.",
+   "src": "fqm2026q3",
+   "where": "Cobre Panamá section"
+  },
+  "ru_3i": {
+   "text": "It shall be prohibited to purchase, import, or transfer, directly or indirectly, goods which generate significant revenues for Russia thereby enabling its actions destabilising the situation in Ukraine, as listed in Annex XXI into the Union if they originate in Russia or are exported from Russia.",
+   "src": "reg833",
+   "where": "Article 3i(1)"
+  },
+  "ru_wire": {
+   "text": "the prohibitions in paragraphs 1 and 2 shall not apply to the execution until 20 March 2024 of contracts concluded before 19 December 2023",
+   "src": "reg2023_2878",
+   "where": "Article 3i(3ca), inserted by Regulation (EU) 2023/2878"
+  },
+  "ru_cathode": {
+   "text": "the prohibitions in paragraphs 1 and 2 shall not apply to the execution until 25 July 2026 of contracts concluded before 24 April 2026",
+   "src": "reg833",
+   "where": "Article 3i(3be), inserted by Regulation (EU) 2026/506 of 23 April 2026"
+  },
+  "ru_conc": {
+   "text": "the prohibitions in paragraphs 1 and 2 shall not apply to the execution until 25 October 2026 of contracts concluded before 24 July 2026",
+   "src": "reg833",
+   "where": "Article 3i(3bg), inserted by Regulation (EU) 2026/1848 of 23 July 2026"
+  }
+ },
+ "anodes_kt": {
+  "Huelva": {
+   "2021": 278.6,
+   "2022": 215.0,
+   "2023": 261.9,
+   "2024": 247.6,
+   "2025": 249.3
+  },
+  "Rönnskär": {
+   "2024": 269.4,
+   "2025": 266.4
+  },
+  "Harjavalta": {
+   "2024": 164.3,
+   "2025": 168.4
+  }
+ }
+}

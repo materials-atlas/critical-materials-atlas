@@ -38,3 +38,27 @@ Run from the repository root. Neither script needs network access.
 
 The builder stops if the 2024 or 2025 country rows do not add to the published world totals within 1%, or if any
 sentence that states a result in words no longer matches the data.
+
+## Rebuild of 13 December 2026: Europe's own records
+
+- `python nickel-chain/fetch_nickel_europe.py download --cache <folder>` and `... derive --cache <folder>` (network; files outside
+  the repository; not run by the site build) fetch Eurostat Comext DS-045409 and PRODCOM and write the tables in `data/`
+  (see [data/README.md](data/README.md)).
+- `record_nickel.py` also reads `data/` and, to check that shared series are equal, the steel study's
+  `data/eu_imports_by_origin.csv`, `data/eu_stainless_trade.csv`, `data/eu_recycling_rates.csv` and `content_inputs.json`, and
+  the battery study's `data/customs_annual.csv`. It stops if any of those series differs.
+- `python -m pytest nickel-chain -q` runs the tests.
+
+Calculations added:
+
+- Shares of origin and of member state = tonnes from that origin (or declared by that member state) / the line's imports from
+  outside the EU; member-state shares use the sum of named origins.
+- Russian share of a line = Russian-origin tonnes / the line's extra-EU total, by year and by quarter.
+- Modelled nickel in four imported forms = tonnes x content: unwrought nickel 99% (100% high); ferronickel each origin's content
+  measured in US imports, Indonesia 14.6% (12.2% low), other origins 25% (20.6% to 40.4%); matte 40% (78% high); sulphate 22.3%
+  (20.9% low). Each range moves one form's content at a time.
+- Modelled Russian share of that nickel = (Russian metal x 99% + Russian matte x matte content) / the four-form total, at matte
+  40% and at 78%.
+- Modelled nickel in stainless steel = imports in the lines at 2.5% nickel or more x 2.5%, 8% and 12%.
+- Terrafame residual = Finland's mine output (USGS, 2024) minus Kevitsa's (company); labelled as a difference, not a figure.
+- Annual price = mean of the World Bank monthly prices.

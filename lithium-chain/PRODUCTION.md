@@ -121,3 +121,81 @@ gross is the weight of the product. Trade is customs net weight of the product.
 - No ownership register of conversion plants or mines; the IEA statement on Chinese ownership of new African capacity
   is quoted, not tested.
 - No expert review.
+
+## Rebuild of 13 December 2026
+
+The page dated 29 November 2026 answered where each stage sits in the world. It did not answer a European reader:
+what the EU imports, through which member states, what its customs lines hold, what it makes, which plants exist and
+what they produce, how the chain runs in practice, and what happened in the real disturbances. This rebuild adds that
+record from data fetched on 13 December 2026 (sources and scripts named in `README.md` and `data/README.md`) and
+keeps the world sections, with the corrections below. Nothing of the 29 November page was removed except the section
+"What is not measured", replaced by "What is not known".
+
+### What was added, and from which evidence
+
+| Addition | Evidence | Class |
+| --- | --- | --- |
+| EU imports and exports by line, year, origin, destination and member state, 2019 to September 2026 (three tables, one chart) | Eurostat Comext DS-045409, monthly, data stamp 13 November 2026, fetched by `fetch_lithium_comext.py`, tabled by `pull_lithium_data.py` | official statistic |
+| What each customs line holds, with legal text and validity dates; the EU line for lithium minerals (CN 2530 90 40) since 1 January 2023 | Eurostat `CN.txt`, `CN8-SU.txt` (no supplementary unit on any lithium line) | official text |
+| Low-value shipments under 2825 20 00: Switzerland into Spain, 1,990 t at EUR 0.26/kg in 2019 (38.8% of the line), every year to 2026 | Comext by member state and origin | official statistic; the reading is an inference from value |
+| Europe's output: PRODCOM lithium carbonate and hydroxide; Portugal's mine production of lithium-mineral mixes | PRODCOM DS-059358 and DS-059367 with flags; DGEG mine production by substance (provisional to 2024); USGS 2026 | official statistic |
+| Register of 20 EU lithium plants and projects, capacity (nameplate or target) apart from output, status with date and class, inputs | company releases (AMG, Albemarle, Vulcan, Rock Tech, Imerys, Eramet, Savannah, CEZ, Finnish Minerals Group), Finnish Government, EU CRMA decisions, trade press (labelled) | company statement / official / trade press |
+| Parameters in practice: concentrate grade and recovery (PLS, Mineral Resources), Kwinana output by quarter against its 24,000 t nameplate, Kemerton design ratio and status | company quarterly reports; Western Australian Government; Albemarle EPBC reports and releases | company statement; official |
+| The record of 2019 to 2026: Russian hydroxide and EU carbonate exports to Russia, set against the texts of Regulation 833/2014 (Annex XXI exception for 2825 20 00 from April 2022 to April 2026; carbonate covered from October 2022; lithium compounds added to the export ban in December 2023); prices in the customs record; the 2026 rise in hydroxide imports by member state | Comext; consolidated texts and Regulations 2022/1904, 2023/2878, 2026/506 (Publications Office repository) | official statistic; official text |
+| Measures at the source: Zimbabwe SI 213 of 2022, the June 2025 announcement of a 2027 concentrate ban (IEA record), the February 2026 suspension; China's technology catalogue amendment of 15 July 2025 | Zimbabwe Government Gazette (reproduction), Ministry of Mines statement (archived copy), IEA policy record, Reuters; MOFCOM spokesman | official text; trade press |
+| Modelled lithium content: chemicals, minerals, accumulators (2025) and NMC cathode material (2026), one input moved at a time | formula contents; Argonne design model 2023 (Table 11); VW ID.3 cell teardown (2022); accumulator tonnage from the battery study (same Comext series) | Modelled |
+
+### Disposition of the claims of 29 November 2026
+
+| Claim of the page of 29 November 2026 | Check on 13 December 2026 | Disposition |
+| --- | --- | --- |
+| Title, deck, chokepoint-map entry (Australia 37% of 2024 output; China 70% of chemicals, IEA estimate; 66% of hydroxide exports by weight) | Unchanged sources; the builder's checks pass | **Supported**; title kept (owner's decision) |
+| "Finding." paragraph (extraction against refining; trade split) | As before | **Supported**; kept as "World finding" |
+| Gross weight against content table (2022) and the unit paragraph | Unchanged | **Supported** |
+| Output history 2003 to 2025, revisions of 2018 and 2024 | Unchanged | **Supported** |
+| IEA chemical output table and the three IEA figures for China in 2025 | Unchanged | **Supported** |
+| China's feedstock in 2022 (USGS citing a consultancy) and the Modelled gap | Unchanged; labels kept | **Supported** |
+| "Spodumene concentrate has no customs code of its own ... national tariff lines that might isolate spodumene ... were not opened" | The HS has none; the EU CN has had 2530 90 40 for lithium minerals since 1 January 2023 | **Corrected** in place, dated |
+| Basket table and the 2018 mismatch | World data stop at six digits; unchanged | **Supported** |
+| "Lithium carbonate and lithium hydroxide have clean customs codes, 2836.91 and 2825.20" | 2825.20 is "Lithium oxide and hydroxide", two compounds and two forms; EU records show low-value shipments under it | **Corrected** in place, dated |
+| Six-market table and the carbonate and hydroxide paragraphs | Unchanged; the EU's own record is now beside it | **Supported** |
+| Modelled lithium in Chile's carbonate exports (93%) | Unchanged | **Supported** |
+| Low-value hydroxide shipments (Nigeria, Brazil) | Unchanged; the EU record shows a similar case (Switzerland into Spain) | **Supported** |
+| United States only paragraph | Unchanged | **Supported** |
+| Batteries and prices section | Unchanged; EU unit values added in the episode section | **Supported** |
+| Reserves section | Unchanged | **Supported** |
+| Measures section: the two IEA statements on China's refining-technology measure, "neither text says that it is in force" | True of the IEA texts; MOFCOM/MOST Announcement 2025 No. 28 restricted lithium extraction and refining technologies from 15 July 2025 | **Qualified**: sentence kept, dated addition |
+| Recycling section | Unchanged | **Supported** |
+| "What is not measured" | Partly overtaken: lithium minerals can now be separated in EU data; content is still not recorded | **Replaced** by "What is not known" |
+| Revision note of 29 November 2026 | Kept | **Supported** (kept as a dated record) |
+
+### Findings of the rebuild
+
+- EU imports of lithium chemicals are small and fell: 8,172 t of carbonate and 3,437 t of hydroxide in 2025, against
+  17,919 t and 4,593 t in 2021. Chile leads carbonate in every year; the leading hydroxide origin changed from Russia
+  or Switzerland (to 2022) to China (2023, 2024), Australia (2025) and China (2026, 50.9%).
+- Russian hydroxide (1,564 t in 2022) ended in May 2024, nearly two years before Regulation 2026/506 removed its
+  exception from the import ban; the record does not show why.
+- No EU lithium chemical plant publishes an output tonnage. PRODCOM shows German carbonate (12,364 t in 2024, an
+  estimate) and no German hydroxide in 2024 or 2025.
+- Kwinana produced 37% of its nameplate in the year to June 2026; Kemerton will not restart.
+- Modelled: lithium in imported accumulators in 2025 was 8 to 24 times that in imported carbonate and hydroxide.
+
+### Not found or not opened (13 December 2026)
+
+- Output of AMG Bitterfeld, Keliber or any EU refinery; the origin of AMG's feed.
+- The operator split and lithium content of Portugal's production (DGEG publishes gross tonnage only).
+- The Zimbabwe Gazette copy of SI 57 of 2023 (press reproduction used); any instrument for the 2027 concentrate ban;
+  the official text of MOFCOM/GAC 2026 No. 58.
+- EUR-Lex refused automated requests; the regulations were read from the Publications Office repository.
+- Sibanye-Stillwater, keliber.fi, SEC EDGAR, Felmica, the DERA price monitor and the Australian Resources and Energy
+  Quarterly refused automated requests.
+- The status of six CRMA recycling projects with lithium among their outputs (GALLICAM, NorthCYCLE, POLVOLT,
+  Portovesme, ECO LIFE STYLE, Back to Battery).
+- The URL of the Argonne 2023 composition update (the saved copy was read; its address was not recorded).
+
+### Not done
+
+- No estimate of stocks or of the effect of an interruption; the episode is a record, not a model.
+- No link between an import declarant and a plant: the declaring member state is not the user.
+- No split of the low-value Swiss shipments or of intra-EU arrivals under the mineral line.

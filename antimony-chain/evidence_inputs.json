@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29",
-  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact; quotations in Chinese are given in the original with an English translation made for this note. Where a share is this note's own division of two published numbers it is computed by the builder, not typed here.",
+  "version": "2026-12-13",
+  "note": "Figures transcribed from the source documents and read on 29 November 2026. Quotations are exact; quotations in Chinese are given in the original with an English translation made for this note. Where a share is this note's own division of two published numbers it is computed by the builder, not typed here. Rebuilt 13 December 2026: European trade, production, plant and parameter records are in data/ (see data/README.md); their sources are added below.",
   "sources": {
     "mcs2026": {
       "title": "USGS Mineral Commodity Summaries 2026, Antimony",
@@ -86,6 +86,81 @@
       "title": "CEPII BACI V202601, based on UN Comtrade",
       "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
       "vintage": "January 2026"
+    },
+    "comext": {
+      "title": "Eurostat Comext DS-045409, EU trade by CN8 (update of 13 November 2026)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en",
+      "vintage": "update of 13 November 2026, data to September 2026"
+    },
+    "prodcom": {
+      "title": "Eurostat PRODCOM DS-059358 and DS-059367, sold production",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-059367/default/table?lang=en",
+      "vintage": "updates of 20 October and 27 November 2026"
+    },
+    "cn": {
+      "title": "Eurostat Comext classification file CN.txt (Combined Nomenclature texts with validity dates)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_METADATA/CLASSIFICATIONS_AND_RELATIONS/CLASSIFICATIONS/ENGLISH/CN.txt",
+      "vintage": "read 13 December 2026"
+    },
+    "myb2019": {
+      "title": "USGS Minerals Yearbook 2019, Antimony (tables)",
+      "url": "https://pubs.usgs.gov/myb/vol1/2019/myb1-2019-antimony.pdf",
+      "vintage": "2019 edition"
+    },
+    "usgs_outlook": {
+      "title": "USGS, World Minerals Outlook: Antimony, Copper, Graphite, Niobium, Potash, Silicon, Silver, and Tungsten Through 2030, Scientific Investigations Report 2026-5081",
+      "url": "https://pubs.usgs.gov/publication/sir20265081/full",
+      "vintage": "2026"
+    },
+    "usgs_circular": {
+      "title": "USGS Circular 1196-Q, Antimony recycling in the United States in 2000",
+      "url": "https://pubs.usgs.gov/circ/c1196q/c1196q.pdf",
+      "vintage": "2003"
+    },
+    "ec2020_docs": {
+      "title": "European Commission (2020), Critical Raw Materials Factsheets, antimony",
+      "url": "https://ec.europa.eu/docsroom/documents/42883/attachments/2/translations/en/renditions/native",
+      "vintage": "2020"
+    },
+    "reach_csr": {
+      "title": "Chemical safety report for diantimony trioxide under REACH, lead registrant, 5th revision (industry document, filed as a public comment to the US National Toxicology Program)",
+      "url": "https://ntp.niehs.nih.gov/ntp/roc/nominations/2016/publiccomm/braibant_attach2.pdf",
+      "vintage": "August 2014"
+    },
+    "pet_review": {
+      "title": "Carneado and others (2023), Antimony in polyethylene terephthalate-bottled beverages: the migration puzzle, Molecules 28(20), 7166",
+      "url": "https://doi.org/10.3390/molecules28207166",
+      "vintage": "2023"
+    },
+    "msa2015": {
+      "title": "Study on data for a raw material system analysis, final report, for the European Commission",
+      "url": "https://rmis.jrc.ec.europa.eu/uploads/Final_2015_MSA_Report.pdf",
+      "vintage": "2015, data for 2012"
+    },
+    "msa2023": {
+      "title": "European Commission, Update of the 2015 material system analysis, summary",
+      "url": "https://ec.europa.eu/docsroom/documents/58615/attachments/1/translations/en/renditions/native",
+      "vintage": "2023"
+    },
+    "campine_2024_08": {
+      "title": "Campine release, 21 August 2024",
+      "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2024/08/21/cpr01_hugin_240821antimony.pdf",
+      "vintage": "21 August 2024"
+    },
+    "campine_ar2025": {
+      "title": "Campine annual report 2025",
+      "url": "https://www.campine.com/wp-content/uploads/2026/04/campine-jaarverslag-2025-a4-eng-esef-digi.pdf",
+      "vintage": "April 2026"
+    },
+    "campine_h1_2026": {
+      "title": "Campine results release for the first half of 2026",
+      "url": "https://www.campine.com/wp-content/uploads/2026/09/26-pers-half-gb.pdf",
+      "vintage": "1 September 2026"
+    },
+    "plants_crma": {
+      "title": "European Commission, strategic projects under the Critical Raw Materials Act",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/strategic-projects-under-crma/selected-projects_en",
+      "vintage": "four selections, 25 March 2025 to 8 December 2026, read 13 December 2026"
     }
   },
   "mine_production": {
@@ -494,5 +569,11 @@
   "trade_boundaries": {
     "811010": "Unwrought antimony and powders. By weight, China's share of this trade went from {cn_base} in {base} to {cn_last} in {last}, and the leading exporter in {last} was {leader}. Shown here by value.",
     "282580": "Antimony oxides, mostly the trioxide used with flame retardants. The code does not separate purities, so it holds oxide inside and outside the 99.99% purity line of China's 2024 control."
+  },
+  "us_ore_imports_2019": {
+    "source": "myb2019",
+    "table": "Table 6, ore and concentrates, total",
+    "gross_t": 169,
+    "sb_t": 121
   }
 }

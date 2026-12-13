@@ -96,3 +96,85 @@ world totals within 1%, or if a sentence on the page no longer matches the numbe
 - No metal-content conversion of traded forms other than concentrate.
 - No estimate of the effect of the control or of an interruption, and no substitution model.
 - No independent second reading of the page and no expert review.
+
+## Rebuild of 13 December 2026
+
+Every source below was opened and read on 13 December 2026. The Eurostat tables are in `data/` (see
+`data/README.md`), the transcriptions in `evidence_inputs.json` under `europe`. The builder stops when a sentence no
+longer matches; the tests check that EU figures equal those of the defence study for the five lines both read.
+
+### What was added, and from which evidence
+
+| Added | Evidence | Class |
+| --- | --- | --- |
+| Findings list at the top | The sections below | Each item labelled |
+| EU-27 imports and exports for 13 tungsten lines, 2025, by origin and member state, with net imports | Eurostat Comext DS-045409, update of 13 November 2026 | Official statistic |
+| Concentrate exports by member state; a Dutch ore flow from Portugal at a low unit value | Comext, member-state exports and intra-EU trade | Official statistic |
+| Scrap imports and exports, member states, destinations | Comext | Official statistic |
+| Tungsten content of each traded form and the EU's net tungsten imports | USGS conventions (MYB 2021), Austria's concentrate (USGS MYB 2024), APT 88.5% WO3 minimum (price specification quoted by a producer), IUPAC atomic weights, industry association ferrotungsten range | **Modelled**, one-at-a-time range |
+| Customs-line table with verdicts | Eurostat CN.txt; US and Chinese lines from the evidence of 29 November | Official nomenclature |
+| Cross-check of the tungstates line against oxides per kilogram of tungsten | Comext 2024 unit values and the content factors | **Modelled** |
+| Register of 13 EU mines and plants with capacity, output and inputs apart | USGS Minerals Yearbook 2024 (Austria, Portugal, Spain); Almonty MD&A 2025; EQ Resources quarterlies; H.C. Starck release of 30 July 2026; WBH products page; Tikomet release; Commission strategic-project decisions of 25 March 2025 and 9 October 2026 | Official statistic, company statement, official status |
+| PRODCOM sold production, 2024 and 2025 | Eurostat PRODCOM DS-059358 and DS-059367 | Official statistic |
+| Commission 2023 study: EU 3% of world extraction, import reliance 21% and 80%, China 86% of processing as a count of plants, EU sources, EoL-RIR 42%, EU end-use split | European Commission, Study on the critical raw materials for the EU 2023 (PDF pp. 30, 47, 53, 79, 117, 121, 122) | Commission estimate |
+| Parameters as practice: concentrate grade, plant recovery, recycling measures | USGS Austria; EQ Resources; Commission; industry association | Official statistic, company statement |
+| Quarterly unit values of EU imports and a chart; the European APT quotation by quarter as printed by a producer; Fastmarkets point of 30 June 2026 as printed by a producer | Comext; Almonty MD&A; EQ Resources quarterly of 28 July 2026 | Official statistic; company statement |
+| Member states' imports before and after the control | Comext, member-state monthly | Official statistic |
+| Tool and high-speed-steel lines; upper bound for tungsten in inserts | Comext; industry association (straight grade 90% WC, 10% Co) | Official statistic; **Modelled** upper bound |
+| "What is not known" list | - | - |
+
+### Disposition of the claims of 29 November 2026
+
+| Claim of 29 November | Check of 13 December | Disposition |
+| --- | --- | --- |
+| Lead finding: "In 2024 China produced 82% of mined tungsten ... By weight it shipped 25% of traded tungstates ..." | The mine share is in tungsten content, the trade shares in product weight. | **Qualified**: the paragraph now says so and when a weight share can stand for a content share. Figures unchanged. |
+| Chart caption: China's share of mine output and of exports by weight | Same mixing of bases. | **Qualified**: caption states the two bases. |
+| Form table: "Hardmetal tool tips ... 820900, plates, tips and the like of cermets"; trade table and chart "Cermet tool tips" | EU CN text: "of sintered metal carbides or cermets"; the code is a basket of WC-based and tungsten-free products. | **Corrected**: labelled as a basket of carbide or cermet tips. Figures unchanged. |
+| Concentrate model at 65% WO3: traded concentrate held about 14,100 t W, 17% of mine output, "so most concentrate is processed in the country that produces it" | Austria's own concentrate held 23% W in 2024 (USGS). At that grade the traded concentrate holds about 6,300 t, 8%. | **Supported**, with the range added; the conclusion holds at both grades. |
+| "The material profile shows 42%, from the European Commission's 2023 assessment, which did not open" | The study opened on 13 December: EoL-RIR 42%, defined as old scrap recycled in the EU over EU supply. | **Supported** as a Commission figure; shown beside the association's 35%, with both definitions. |
+| "No source read gives a world share of APT or carbide output" | The Commission's 2023 study gives China 86% at the processing stage, using "the distribution of tungsten smelters and refiners" as a proxy. | **Supported**: the 86% is printed with that caution; it is a count of plants, not output. No processing share is stated. |
+| EU before/after table and its two paragraphs | Re-read; the new download agrees with the old on 2024 for all seven lines (builder check). | **Supported**, kept as filed with a dated note pointing to the new section. |
+| "What remains open" paragraph | Partly answered (EU plants, PRODCOM, prices). | **Replaced** by "What is not known"; the old text is quoted on the page with its date. |
+| Unit values "rose on every intermediate line, listed or not" | Holds to September 2026, and scrap rose too (€24 to €89 a kilogram, January to September). | **Supported**, extended. |
+
+### Findings of the rebuild
+
+- The EU mined 2,185 t of tungsten in 2024 (USGS: Austria 835, Portugal 650, Spain 700) and in 2025 exported
+  4,946 t of concentrate gross against 180 t imported. France and Belgium, with no mine in the USGS tables, declared
+  most of the exports, so the flow is not all EU-mined ore.
+- In 2025 China supplied 83% of EU tungstates imports by mass (37% in 2024, when Vietnam supplied 60%); Vietnam 59%
+  of oxides; China 38% of carbide and 69% of ferrotungsten.
+- Modelled net imports of tungsten in ten forms: about 1,700 t in 2025, 1,600 to 3,100 t one factor at a time.
+- Scrap: about 5,300 t imported and 4,900 t exported in 2025; Germany 71% of imports; 66% of exports to the US.
+- After the control, unit values of tungstates, oxides, carbide, powder and scrap rose three to five times between
+  January-September 2025 and 2026, and of ferrotungsten 1.8 times; the Netherlands stopped importing Vietnamese tungstates and Germany's carbide from China fell from
+  38 to 10 t a month.
+
+### Not found or not opened (13 December 2026)
+
+- US Census ten-digit trade records with tungsten content: the API now requires a key (HTTP 302 to missing_key.html).
+- China's Ministry of Natural Resources mining-quota notices: the site did not answer. Secondary reports were not used.
+- USGS Minerals Yearbook tungsten 2022 and 2023: not published (404).
+- Output of any EU conversion plant; the grade of exported concentrate; the content of scrap.
+- The subscription price series themselves (Metal Bulletin, Fastmarkets): only as printed by producers.
+
+## Second reading, 13 December 2026
+Every point checked against the saved sources and the study's data; only errors fixed.
+- **Corrected:** EU masses are customs net weights (the page said gross in three places; Comext QUANTITY_IN_100KG is net mass; BACI is net weight).
+- **Corrected:** the Barruecopardo sentence attached "about 270 t" to the wrong quarter; 34,088 mtu x 0.793 x 0.01 = 270 t.
+- **Corrected:** "six importing markets" -> five (the sixth column is China, the exporter).
+- **Corrected:** China's share of traded concentrate prints 0.5% in the table (was rounded to 0%); table shares under 1% keep one decimal.
+- **Corrected:** Germany's carbide fall now names its window (April to September 2026); the months 7 to 12 value is 36.2.
+- **Corrected:** "most concentrate is processed in the country that produces it" -> "did not cross a border" (what the record shows).
+- **Corrected:** the announcement's solid-tungsten entries include copper- and silver-infiltrated tungsten as well as the two heavy alloys.
+- **Corrected:** Announcement 2024 No. 46 predates No. 10: "two later texts" -> "two other texts".
+- **Corrected:** "the quotation rose before the EU unit values" now states the ratios (1.8 against 1.2 by 2025 Q3) and is guarded.
+- **Corrected:** inserts at the 90/10 straight grade are an estimate at one grade, not an upper bound (lower-cobalt grades hold more).
+- **Corrected:** other tungstates hold more (anhydrous AMT 75%) or less (sodium tungstate dihydrate 56%) tungsten than APT, from CIAAW atomic weights.
+- **Corrected:** scrap: 66% of the EU's scrap EXPORTS went to the United States (the page said "of the scrap it collects").
+- **Corrected:** PRODCOM member figures carry Eurostat's flag; Germany's 2025 carbide (1,880 t) and powder figures are estimates.
+- **Corrected:** France and Belgium: the record shows only 70 and 0 t of ore arriving in 2025 against 1,101 and 1,058 t exported (guarded).
+- **Corrected:** the member-state episode table follows a stated rule (twelve largest changes by member state and named origin); France's oxide imports from Vietnam (15 -> 67 t a month) had been left out.
+- **Added:** the two records for EU tungstates in 2024 (BACI 39%, Eurostat 37%).
+- **Kept (rejected points):** "at most 53%" of reserves (2.5/>4.7 Mt); unit-value ratios (computed from unrounded values); the deck's "carbide" (outside 1C226, as the table says); the processing 86% (already stated to count plants).
+- Title: the second reading notes ferrotungsten, where China shipped 60% by weight in 2024, is a majority; title is the owner's decision.

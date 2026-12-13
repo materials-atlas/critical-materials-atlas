@@ -124,3 +124,61 @@ or if a sentence on the page no longer matches the numbers.
 - No estimate of the effect of the ban, and no estimate of the effect of an interruption; no stocks or substitution model.
 - No trade figures for 2025 (BACI ends in 2024).
 - No expert review.
+
+
+## Rebuild of 13 December 2026
+
+The page was rebuilt around Europe's own records. The title, the deck, the address, the trade-by-value table, the chokepoint
+entry (mechanism "policy", unchanged) and every section of 28 November 2026 are kept; the earlier opening paragraph is now
+headed "Finding of 28 November 2026" and sits at the head of the world sections. Nothing was deleted.
+
+### What was added, and from which evidence
+
+| Addition | Evidence | Class |
+| --- | --- | --- |
+| Findings list with classes | the sections below | as stated per finding |
+| EU-27 imports and exports by CN8 line, origin and member state, 2019 to 2025; monthly to September 2026 | Eurostat Comext DS-045409, update of 13 November 2026, fetched 13 December 2026 by `fetch_nickel_europe.py` | official statistic |
+| What the lines hold: no EU split, no supplementary unit; Japan's split of 7501.20 at 88% nickel oxide sinter; US nickel-content units for 2604, 7501.10, 7501.20 | Eurostat CN.txt and CN8-SU.txt; Japan Customs tariff schedule, chapter 75, 1 January 2026; US HTS | official schedule |
+| Nickel contents in practice, each with its class | WCO chapter 75 subheading note 1(a); formula masses; USGS Minerals Yearbook 2021, nickel (Russian matte to Finland 40%, INSG matte 50%, Soroako 78%, Tsingshan above 75%); US-measured ferronickel contents from the steel study; Cleveland-Cliffs data sheets for Types 304 and 316L | legal definition; chemical formula; estimate; measurement; company specification |
+| Modelled nickel in four imported forms, with one-at-a-time ranges; Modelled Russian share 26% to 36% | the contents above and the Comext tonnages | Modelled |
+| EU sold production of ten nickel products, 2021 to 2025, with flags | Eurostat PRODCOM DS-059358 and DS-059367 | official statistic |
+| Nickel output by country (Finland, France, Greece, Norway), 2020 to 2024 | USGS Minerals Yearbook 2024 country chapters, read from the page images | official statistic |
+| Plant register: Kevitsa, Terrafame, Boliden Harjavalta, Nornickel Harjavalta, BASF Harjavalta, Sandouville, Larco, Aguablanca, Nikkelverk | Boliden fourth-quarter report 2025 and annual report 2025; Terrafame results release of 27 February 2026; BASF release of 23 November 2026; Glencore full-year 2025 production report; USGS 2024 country chapters; Commission Decision (EU) 2025/840; HRADF | company statement; official estimate; official status |
+| Russian nickel, 2022 to 2026: dated texts, quarterly imports of Russian matte and metal, annual prices | High Court judgment [2023] EWHC 2969 (Admin); OFAC determination and Treasury release of 12 April 2024; UK Government release of 12 April 2024; Council Regulation (EU) 2026/1848 (Spanish OJ text); Comext; World Bank monthly prices | official status; official statistic |
+| Nickel inside imported stainless steel: lines split at 2.5% nickel, 2023 to 2025; Modelled nickel at 2.5%, 8% and 12% | Comext; CN line texts; Cleveland-Cliffs Type 304 data sheet | official statistic; Modelled |
+| EU end-of-life recycling input rate 16%, import reliance 75%, refined-nickel sourcing 29% Russia | European Commission, Study on the Critical Raw Materials for the EU 2023 | Commission estimate |
+| BACI and the EU's own declarations compared for matte and metal | BACI V202601 (world sections); Comext | official statistic |
+
+### Claims of the page of 28 November 2026
+
+| Claim or section | Check on 13 December 2026 | Disposition |
+| --- | --- | --- |
+| Heading, deck, mine series, Indonesian measures, smelters and owners, shares of processed nickel, six-market tables, output outside Indonesia, WTO, later measures, demand, recycling, substitutes, what is not measured | Not changed; the European sections add records and do not contradict them | **Supported** (unchanged) |
+| "The EU's matte came from Russia (86%)" (BACI, 2024) | The EU's own declarations give 99.9% for 2024 and every year 2019 to 2025 above 99.5%; BACI reconciles importer and exporter records | **Qualified**: both figures printed in the world note |
+| EU bought its refined metal "from Norway (40%)" and "29% of its metal from Russia in 2019 and 9% in 2024" (BACI) | EU declarations: Norway 32% in 2024; Russia 34% in 2019 and 13% in 2024 | **Qualified**: both printed |
+| Ferronickel: Indonesia supplied 40% of the EU's imports in 2024, 0.5% in 2019 | Comext 2024: 40.9% (equal to the steel study) | **Supported** |
+| "The United States bought almost none of its nickel ... from Indonesia" | Not an EU claim; not rechecked | **Supported** (unchanged) |
+| US-only figures (85% end use, about 60% recycled, 41% import reliance) | Kept, and set beside the EU rate of 16% with its definition | **Supported**; **Qualified** by the EU figure |
+| "No world figure for recycling was found" | Still true; an EU figure is now given | **Supported** |
+| "Stocks held by producers, traders and exchanges are not compiled in any source read" | Still true for Europe | **Supported** |
+| Where mixed hydroxide precipitate is recorded (7501.20) is an inference | Japan's schedule separates oxide sinter of at least 88% nickel; an aggregator lists a Chinese hydrometallurgy line that could not be verified at source | **Supported**; the Chinese line is **Not carried forward** as evidence |
+| "Finding." paragraph | Renamed "Finding of 28 November 2026" and moved to the head of the world sections | **Supported** |
+
+### Not found, refused or not opened (13 December 2026)
+
+- EUR-Lex returned empty responses (HTTP 202) for Council Regulation (EU) 2023/2878 and 2026/1848; the latter was read in the
+  Spanish text of the Official Journal reproduced by the Spanish official gazette. The ferro-alloy ban is reported through the
+  steel study. The consolidated Regulation 833/2014 was not opened; the page says only that the 2026 regulation does not list
+  matte or unwrought nickel.
+- Trade-press reports on the Sandouville refinery (engineeringnews.co.za, miningweekly.com) returned HTTP 403; the company's own
+  statement on the end of nickel production was not found.
+- The Finnish foreign ministry's page on the 21st sanctions package returned 403; the European Parliament question on Russian
+  nickel via Rotterdam returned an empty response.
+- Nornickel's site gave no production figures for its Harjavalta refinery; Terrafame's 2025 release gives no nickel tonnage.
+- The official Chinese tariff schedule (line 7501.20.10) was not opened. US Census trade data with nickel content need a key.
+
+### Not done
+
+- No nickel content for EU imports of ore, concentrate and other intermediates.
+- No estimate of how long stocks would cover an interruption, and no estimate of the effect of one.
+- No attribution of the fall in Russian metal imports to any cause.

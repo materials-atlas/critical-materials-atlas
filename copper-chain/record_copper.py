@@ -1,13 +1,16 @@
 """Build the static copper study and its evidence JSON.
 
 Inputs: evidence_inputs.json (source tables and quotations transcribed and checked on 29 Nov 2026), article.html.in,
-out/copper_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py) and
-out/copper_trade.json (trade by value, written earlier by extract_baci.py and not rewritten). No network access.
-Run from the repository root:
+out/copper_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py),
+out/copper_trade.json (trade by value, written earlier by extract_baci.py and not rewritten), and, for the European
+sections added on 13 Dec 2026, data/europe_inputs.json (plant and mine registers, grades, quotations) and the Eurostat
+tables in data/*.csv (written by pull_eu_copper.py). No network access. Run from the repository root:
     python copper-chain/record_copper.py
 """
 from __future__ import annotations
 
+from collections import defaultdict
+import csv
 from html import escape
 import json
 from pathlib import Path
@@ -22,7 +25,7 @@ TRADE = HERE / "out" / "copper_trade.json"
 OUT = HERE / "out" / "copper_chain.json"
 ARTICLE = HERE / "copper-chain.html"
 
-TITLE = "China made 45% of refined copper in 2024, mostly from imported feed; Chile led mining with 24%"
+TITLE = "Copper: China made 45% of refined copper in 2024 and Chile led mining; the EU imported 3.5 Mt of concentrate in 2025"
 DECK = ("Chile mined 24% of copper in 2024 and the five largest producers 61%. China made 45% of refined copper, its primary refinery "
         "output in 2022 was 4.5 times its own mine output, and in 2024 it took 66% of traded concentrate by gross weight. "
         "The IEA projects mined supply 25% short of requirements in 2035; the ICSG forecasts small refined surpluses for 2026 and 2027.")
@@ -333,7 +336,7 @@ LABELS = {"mcs2026": "USGS, copper, 2026 edition", "mcs2025": "USGS, copper, 202
           "wco_ch74": "WCO, HS 2017, Chapter 74", "wco_ch26": "WCO, HS 2017, Chapter 26", "baci": "CEPII BACI V202601"}
 
 
-def render(inputs, r):
+def render(inputs, r, extra):
     src, quotes = inputs["sources"], inputs["quotes"]
     mine, hist, trade, mid = r["mine"], r["history"], r["trade_by_weight"], r["midstream"]
     dem, out, sx, defect = r["demand"], r["outlook"], r["electrowon_share_2022"], r["concentrate_tonnage_defect"]
@@ -515,6 +518,7 @@ def render(inputs, r):
     }
     values.update({"q_" + k: q(k) for k in quotes})
     values.update({"s_" + k: link(src, k, v) for k, v in LABELS.items()})
+    values.update(extra)
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
 
 
@@ -542,11 +546,466 @@ def page_checks(page):
             raise SystemExit(f"copper page uses a word or dash the house style excludes: {word}")
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# Europe's own position (added 13 December 2026). Everything below reads the files in data/.
+# ---------------------------------------------------------------------------------------------------------------
+DATA = HERE / "data"
+EU_INPUTS = DATA / "europe_inputs.json"
+COUNTRY = {"AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "DE": "Germany", "ES": "Spain", "FI": "Finland", "FR": "France",
+           "GR": "Greece", "HR": "Croatia", "IT": "Italy", "NL": "Netherlands", "PL": "Poland", "PT": "Portugal", "RO": "Romania",
+           "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia", "CZ": "Czechia", "HU": "Hungary", "DK": "Denmark",
+           "CL": "Chile", "PE": "Peru", "BR": "Brazil", "CA": "Canada", "TR": "Türkiye", "XS": "Serbia", "ID": "Indonesia",
+           "PA": "Panama", "US": "United States", "MX": "Mexico", "AU": "Australia", "GE": "Georgia", "CD": "DR Congo",
+           "CG": "Republic of the Congo", "RU": "Russia", "ZM": "Zambia", "ZA": "South Africa", "NO": "Norway", "KZ": "Kazakhstan",
+           "CN": "China", "IN": "India", "TH": "Thailand", "MY": "Malaysia", "KR": "South Korea", "JP": "Japan", "PK": "Pakistan",
+           "GB": "United Kingdom", "CH": "Switzerland", "MA": "Morocco", "EG": "Egypt", "NA": "Namibia", "SG": "Singapore",
+           "PG": "Papua New Guinea", "MK": "North Macedonia", "BA": "Bosnia and Herzegovina", "TN": "Tunisia", "HN": "Honduras"}
+FORMS = [  # (key, label, CN8 lines) in the order of the chain
+    ("concentrate", "Concentrate", ["26030000"]),
+    ("blister_anodes", "Unrefined copper and anodes", ["74020000"]),
+    ("cathode", "Refined copper, cathode", ["74031100"]),
+    ("refined_other", "Refined copper, other shapes", ["74031200", "74031300", "74031900"]),
+    ("scrap_refined", "Scrap of refined copper", ["74040010"]),
+    ("scrap_brass", "Scrap of brass", ["74040091"]),
+    ("scrap_other_alloys", "Scrap of other copper alloys", ["74040099"]),
+    ("wire_rod", "Wire rod, over 6 mm", ["74081100"]),
+    ("wire_fine", "Wire, 6 mm or less", ["74081910", "74081990"]),
+    ("foil", "Foil of refined copper, not backed", ["74101100"]),
+]
+SCRAP = ("scrap_refined", "scrap_brass", "scrap_other_alloys")
+CN_TEXT = {  # legal text as in Eurostat's CN.txt (valid in every year shown), and what the line mixes
+    "26030000": ("Copper ores and concentrates", "Basket of grades: copper content differs by mine (10.9% to 27.3% in the reports of EU mines). No supplementary unit."),
+    "74020000": ("Copper, unrefined; copper anodes for electrolytic refining", "Two forms of unrefined metal; close to pure copper."),
+    "74031100": ("Copper, refined, in the form of cathodes and sections of cathodes", "One product; the grade of the cathode is not recorded."),
+    "74040010": ("Waste and scrap, of refined copper (excl. ...)", "Scrap of nearly pure copper."),
+    "74040091": ("Waste and scrap, of copper-zinc base alloys \"brass\" (excl. ...)", "Scrap of brass, an alloy of copper and zinc; copper content varies by alloy."),
+    "74040099": ("Waste and scrap, of copper alloys (excl. of copper-zinc alloys, ...)", "Scrap of bronze and other alloys; copper content varies."),
+    "74081100": ("Wire of refined copper, with a maximum cross-sectional dimension of > 6 mm", "One product: wire rod, the feed drawn into finer wire."),
+    "74101100": ("Refined copper foil, not backed, of a thickness of <= 0,15 mm (excl. ...)", "One product; battery foil is not separated from foil for circuit boards."),
+}
+EP_YEARS = ["2019", "2020", "2021", "2022", "2023", "2024", "2025"]
+
+
+def read_csv(name):
+    with (DATA / name).open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def guard_csv(name, rows):
+    """The site's publication guard rejects a CSV with both reporter and partner columns or a netwgt column."""
+    cols = set(rows[0]) if rows else set()
+    if {"reporter", "partner"} <= cols or "netwgt" in cols:
+        raise SystemExit(f"copper: {name} carries columns the site's publication guard rejects")
+
+
+def cname(code):
+    return COUNTRY.get(code, code)
+
+
+def europe_evaluate(eu):
+    tables = {n: read_csv(n) for n in ("eu_imports_by_origin.csv", "eu_exports_by_destination.csv", "eu_imports_by_importer_origin.csv",
+                                        "eu_exports_by_member_state.csv", "eu_monthly_imports_by_origin.csv",
+                                        "eu_monthly_imports_by_importer.csv", "prodcom_production.csv")}
+    for n, rows in tables.items():
+        guard_csv(n, rows)
+    imp, exp = defaultdict(lambda: [0, 0]), defaultdict(lambda: [0, 0])
+    imp_o, exp_d = defaultdict(lambda: defaultdict(int)), defaultdict(lambda: defaultdict(int))
+    for r in tables["eu_imports_by_origin.csv"]:
+        imp[r["year"], r["product"]][0] += int(r["kg"])
+        imp[r["year"], r["product"]][1] += int(r["eur"])
+        imp_o[r["year"], r["product"]][r["origin"]] += int(r["kg"])
+    for r in tables["eu_exports_by_destination.csv"]:
+        exp[r["year"], r["product"]][0] += int(r["kg"])
+        exp[r["year"], r["product"]][1] += int(r["eur"])
+        exp_d[r["year"], r["product"]][r["destination"]] += int(r["kg"])
+    for y in EP_YEARS:
+        for k in SCRAP:
+            for a, b in ((imp, imp_o), (exp, exp_d)):
+                a[y, "scrap"][0] += a[y, k][0]
+                a[y, "scrap"][1] += a[y, k][1]
+                for c, v in b[y, k].items():
+                    b[y, "scrap"][c] += v
+    forms = {}
+    for key, label, lines in FORMS + [("scrap", "Scrap, all three lines", ["74040010", "74040091", "74040099"])]:
+        f = {"label": label, "lines": lines}
+        for y in EP_YEARS:
+            i, e = imp[y, key], exp[y, key]
+            f[y] = {"imp_kg": i[0], "imp_eur": i[1], "exp_kg": e[0], "exp_eur": e[1], "net_kg": i[0] - e[0],
+                    "unit_value": i[1] / i[0] * 1000 if i[0] else None}
+        forms[key] = f
+
+    def shares(d):
+        tot = sum(d.values())
+        return {c: v / tot for c, v in sorted(d.items(), key=lambda x: (-x[1], x[0]))} if tot else {}
+    origins = {k: {y: shares(imp_o[y, k]) for y in EP_YEARS} for k in ("concentrate", "cathode", "blister_anodes", "scrap", "wire_rod", "foil")}
+    dests = {k: {y: shares(exp_d[y, k]) for y in EP_YEARS} for k in ("concentrate", "cathode", "blister_anodes", "scrap", "wire_rod")}
+
+    by_ms, by_ms_o = defaultdict(lambda: defaultdict(int)), defaultdict(lambda: defaultdict(lambda: defaultdict(int)))
+    for r in tables["eu_imports_by_importer_origin.csv"]:
+        by_ms[r["year"], r["product"]][r["importer"]] += int(r["kg"])
+        by_ms_o[r["year"], r["product"]][r["importer"]][r["origin"]] += int(r["kg"])
+    importers = {}
+    for k in ("concentrate", "cathode"):
+        importers[k] = {}
+        for y in ("2023", "2025"):
+            tot = sum(by_ms[y, k].values())
+            importers[k][y] = [{"ms": ms, "kg": v, "share": v / tot,
+                                "origins": [(o, w / v) for o, w in sorted(by_ms_o[y, k][ms].items(), key=lambda x: -x[1]) if o != "other" and w / v >= 0.005][:3]}
+                               for ms, v in sorted(by_ms[y, k].items(), key=lambda x: -x[1]) if v > 0]
+    exp_ms = defaultdict(lambda: defaultdict(int))
+    for r in tables["eu_exports_by_member_state.csv"]:
+        exp_ms[r["year"], r["product"]][r["exporter"]] += int(r["kg"])
+    exporters = {k: {y: shares(exp_ms[y, k]) for y in ("2024", "2025")} for k in ("concentrate", "blister_anodes", "cathode", "wire_rod")}
+
+    pc = defaultdict(dict)
+    total = defaultdict(dict)
+    for r in tables["prodcom_production.csv"]:
+        (pc if r["measure"] == "sold" else total)[r["code"], r["country"]][r["year"]] = r
+    def pq(code, year, country="EU27_2020"):
+        r = pc[code, country].get(year)
+        return None if not r or r["quantity"] in ("", None) else {"kg": int(r["quantity"]), "flag": r["quantity_flag"].strip(":"), "base": r["quantity_base"]}
+    prodcom = {"refined": {y: pq("24441330", y) for y in EP_YEARS}, "wire_rod": {y: pq("24442330", y) for y in EP_YEARS},
+               "anodes": {y: pq("24441200", y) for y in EP_YEARS},
+               "ores": {y: pq("07291100" if y < "2025" else "07290100", y) for y in EP_YEARS},
+               "poland_refined_2024": pq("24441330", "2024", "PL")}
+    def tq(code, country="EU27_2020"):
+        r = total[code, country].get("2025")
+        return None if not r or r["quantity"] in ("", None) else {"kg": int(r["quantity"]), "flag": r["quantity_flag"].strip(":"), "base": r["quantity_base"]}
+    prodcom["total_2025"] = {"refined": tq("24441330"), "wire_rod": tq("24442330"), "anodes": tq("24441200"), "ores": tq("07290100"),
+                             "finland_refined": tq("24441330", "FI"), "finland_anodes": tq("24441200", "FI"), "sweden_anodes": tq("24441200", "SE")}
+
+    # registers
+    yrs = [str(y) for y in eu["plant_years"]]
+    plants = eu["plants"]
+    cathode_2024 = sum(p["output_kt"][yrs.index("2024")] or 0 for p in plants)
+    k24 = {p["plant"]: p["output_kt"][yrs.index("2024")] for p in plants if p["operator"].startswith("KGHM")}
+    kghm_left_2024 = sum(k24.values()) - eu["kghm_wire_rod_kt"]["2024"] - eu["kghm_ofe_rod_kt"]["2024"]
+    mines_2024 = sum(m["cu_t"][yrs.index("2024")] or 0 for m in eu["mines"])
+    aurubis_2425 = sum(p["output_kt"][yrs.index("2025")] for p in plants if p["operator"] == "Aurubis" and p["output_kt"][4] is not None)
+
+    # parameters as practice: grade
+    ch = eu["grades"][0]
+    chile = {y: ch["fine_kt"][y] * 1000 / ch["gross_t"][y] for y in ch["gross_t"]}
+    atl = eu["grades"][5]
+    atl_grade = atl["cu_t"] / atl["gross_t"]
+    cm = eu["content_model"]
+    central = chile["2025"]
+    conc25 = forms["concentrate"]["2025"]["imp_kg"]
+    content = {"central": conc25 * central, "low": conc25 * cm["low_pct"] / 100, "high": conc25 * cm["high_pct"] / 100,
+               "central_pct": central, "low_pct": cm["low_pct"] / 100, "high_pct": cm["high_pct"] / 100}
+
+    # episode A: Indonesia and Panama
+    monthly = defaultdict(lambda: defaultdict(int))
+    for r in tables["eu_monthly_imports_by_origin.csv"]:
+        monthly[r["product"], r["origin"]][r["month"]] += int(r["kg"])
+    ep_a = {"years": {}, "by_ms": {}}
+    for y in EP_YEARS:
+        ep_a["years"][y] = {"ID": imp_o[y, "concentrate"].get("ID", 0), "PA": imp_o[y, "concentrate"].get("PA", 0),
+                            "total": forms["concentrate"][y]["imp_kg"]}
+    ep_a["years"]["2026"] = {o: sum(v for m, v in monthly["concentrate", o].items() if m.startswith("2026")) for o in ("ID", "PA")}
+    ep_a["years"]["2026"]["total"] = sum(v for (p, o), d in monthly.items() if p == "concentrate" for m, v in d.items() if m.startswith("2026"))
+    for ms in ("ES", "DE", "BG"):
+        ep_a["by_ms"][ms] = {y: {o: by_ms_o[y, "concentrate"][ms].get(o, 0) for o in ("ID", "PA")} | {"total": by_ms[y, "concentrate"][ms]}
+                             for y in ("2022", "2023", "2024", "2025")}
+        ep_a["by_ms"][ms]["origins_2025"] = [(o, w) for o, w in sorted(by_ms_o["2025", "concentrate"][ms].items(), key=lambda x: -x[1]) if o != "other"][:3]
+    ep_a["pa_months"] = {m: v for m, v in monthly["concentrate", "PA"].items() if m >= "2024-01" and v}
+    ep_a["id_months_2025"] = {m: v for m, v in monthly["concentrate", "ID"].items() if m >= "2025-01" and v}
+    ep_a["unit_value"] = {y: forms["concentrate"][y]["unit_value"] for y in EP_YEARS}
+
+    # episode B: Russian refined copper
+    ru = defaultdict(lambda: defaultdict(int))
+    ru_m = defaultdict(int)
+    for r in tables["eu_monthly_imports_by_importer.csv"]:
+        if r["product"] == "cathode" and r["from"] == "RU":
+            ru[r["importer"]][r["month"][:4]] += int(r["kg"])
+            ru_m[r["month"]] += int(r["kg"])
+    ru_years = EP_YEARS + ["2026"]
+    ru_tot = {y: sum(ru[ms][y] for ms in ru) for y in ru_years}
+    ep_b = {"by_ms": {ms: dict(v) for ms, v in ru.items()}, "total": ru_tot,
+            "share": {y: ru_tot[y] / forms["cathode"][y]["imp_kg"] for y in EP_YEARS},
+            "annual_eu_ru": {y: imp_o[y, "cathode"].get("RU", 0) for y in EP_YEARS},
+            "months": dict(ru_m), "wire_rod_ru": {y: imp_o[y, "wire_rod"].get("RU", 0) for y in EP_YEARS},
+            "conc_ru": {y: imp_o[y, "concentrate"].get("RU", 0) for y in EP_YEARS}}
+    ep_b["cathode_eu_2026_jan_sep"] = sum(v for (p, o), d in monthly.items() if p == "cathode" for m, v in d.items() if m.startswith("2026"))
+
+    E = {"forms": forms, "origins": origins, "dests": dests, "importers": importers, "exporters": exporters, "prodcom": prodcom,
+         "cathode_register_2024_kt": cathode_2024, "kghm_cathode_less_rod_2024_kt": kghm_left_2024, "mines_register_2024_t": mines_2024,
+         "aurubis_2024_25_kt": aurubis_2425, "chile_grade": chile, "atlantic_grade_2023": atl_grade, "content_2025": content,
+         "episode_concentrate": ep_a, "episode_russia": ep_b}
+
+    c, ca, sc, wr = (forms[k] for k in ("concentrate", "cathode", "scrap", "wire_rod"))
+    o, d = origins, dests
+    a23, a25 = ep_a["years"]["2023"], ep_a["years"]["2025"]
+    checks = [
+        (round(c["2025"]["imp_kg"] / 1e9, 2) == 3.52 and round(c["2025"]["exp_kg"] / 1e9, 2) == 1.05, "EU concentrate trade in 2025 is no longer 3.52 and 1.05 Mt"),
+        (round(100 * d["concentrate"]["2025"]["CN"]) == 90, "China's share of EU concentrate exports in 2025 is no longer 90%"),
+        (list(exporters["concentrate"]["2025"])[:2] == ["ES", "BG"], "Spain and Bulgaria are no longer the two concentrate exporters"),
+        (list(o["concentrate"]["2025"])[:3] == ["CL", "PE", "BR"], "Chile, Peru and Brazil are no longer the three largest concentrate origins"),
+        (round(ca["2025"]["imp_kg"] / 1e6) == 827 and round(ca["2025"]["net_kg"] / 1e6) == 539, "EU cathode imports or net imports in 2025 have changed"),
+        (list(o["cathode"]["2025"])[:2] == ["CD", "CL"] and round(100 * o["cathode"]["2025"]["CD"]) == 40, "the DR Congo and Chile no longer lead EU cathode imports"),
+        (round(100 * o["cathode"]["2021"]["RU"]) == 36 and round(100 * o["cathode"]["2025"]["RU"]) == 3, "Russia's share of EU cathode imports no longer reads 36% and 3%"),
+        (round(wr["2025"]["net_kg"] / 1e6) == -274 and round(sc["2025"]["net_kg"] / 1e6) == -169, "the EU's net exports of wire rod or scrap have changed"),
+        (round(100 * d["scrap"]["2025"]["CN"]) == 48, "China's share of EU scrap exports in 2025 is no longer 48%"),
+        (prodcom["refined"]["2025"]["flag"] == "E" and round(prodcom["refined"]["2025"]["kg"] / 1e9, 2) == 2.01
+         and round(prodcom["refined"]["2024"]["kg"] / 1e9, 2) == 1.84, "PRODCOM refined copper no longer reads 1.84 and 2.01 Mt"),
+        (round(prodcom["total_2025"]["refined"]["kg"] / 1e9, 2) == 3.06 and prodcom["total_2025"]["finland_anodes"]["kg"] == 168374000
+         and abs(prodcom["total_2025"]["sweden_anodes"]["kg"] / 1e6 / eu["anodes_kt"]["Rönnskär"]["2025"] - 1) < 0.002
+         and prodcom["total_2025"]["finland_refined"]["kg"] / 1e6 > [p for p in eu["plants"] if p["plant"].startswith("Harjavalta")][0]["output_kt"][4] + 30,
+         "PRODCOM total production for 2025 no longer reads as the page states"),
+        (abs(kghm_left_2024 - prodcom["poland_refined_2024"]["kg"] / 1e6) < 2, "KGHM's cathode less wire rod no longer matches Poland's sold production"),
+        (2150 < cathode_2024 < 2250, "the register's 2024 cathode total has moved out of the stated range"),
+        (round(mines_2024 / 1e3) == 638, "the mine register's 2024 total is no longer 638 kt"),
+        (all(0.25 < v < 0.28 for v in chile.values()) and round(100 * central, 1) == 26.0, "Chile's grade ratio is no longer 25% to 28% (26.0% in 2025)"),
+        (round(100 * atl_grade) == 26, "Atlantic Copper's implied grade is no longer 26%"),
+        (round(content["central"] / 1e9, 2) == 0.92 and round(content["low"] / 1e9, 2) == 0.79 and round(content["high"] / 1e9, 2) == 0.99,
+         "the modelled copper content of concentrate imports has changed"),
+        (round((a23["ID"] + a23["PA"]) / 1e6) == 814 and round(100 * (a23["ID"] + a23["PA"]) / a23["total"]) == 20
+         and round((a25["ID"] + a25["PA"]) / 1e6) == 68, "the Indonesia and Panama tonnages no longer read 814 kt (20%) and 68 kt"),
+        (ep_a["years"]["2024"]["PA"] == 0 and ep_a["years"]["2026"]["ID"] < 1e6, "Panama or Indonesia shipments no longer read as stated"),
+        (round(ep_a["pa_months"].get("2025-07", 0) / 1e6, 1) == 33.5 and round(ep_a["pa_months"].get("2026-09", 0) / 1e6, 1) == 33.0,
+         "the Panama shipments of July 2025 and September 2026 have changed"),
+        (round(ru_tot["2022"] / 1e6) == 301 and round(ru_tot["2023"] / 1e6) == 62 and abs(ru_tot["2022"] - ep_b["annual_eu_ru"]["2022"]) < 2e6,
+         "Russian cathode imports no longer read 301 kt (2022) and 62 kt (2023)"),
+        (ep_b["months"].get("2026-08", 0) == 0 and round(ep_b["months"].get("2026-09", 0) / 1e6, 1) == 0.5, "Russian cathode in August and September 2026 has changed"),
+        (all(ep_b["conc_ru"][y] < 1e6 for y in ("2023", "2024", "2025")) and round(ep_b["conc_ru"]["2021"] / 1e6) == 25,
+         "Russian concentrate no longer reads 25 kt in 2021 and under 1 kt a year since 2023"),
+        (min(float(m["grade"].split("%")[0]) for m in eu["mines"] if m["grade"][0].isdigit()) == 10.9
+         and max(float(x.strip(" %")) for m in eu["mines"] if m["grade"][0].isdigit() for x in m["grade"].split("(")[0].replace("to", "%").split("%") if x.strip()) == 27.3,
+         "the range of EU mine concentrate grades is no longer 10.9% to 27.3%"),
+        (ep_b["wire_rod_ru"]["2022"] > 9e6 and all(ep_b["wire_rod_ru"][y] == 0 for y in ("2023", "2024", "2025")), "Russian wire rod no longer stops in 2023"),
+        (list(exporters["blister_anodes"]["2025"])[0] == "SE" and round(100 * d["blister_anodes"]["2025"]["CA"]) == 68, "the anode exports no longer read as stated"),
+    ]
+    for ok, message in checks:
+        if not ok:
+            raise SystemExit("copper page text no longer matches the European data: " + message)
+    return E
+
+
+def kt0(kg):
+    return f"{kg / 1e6:,.0f}"
+
+
+def kt1(kg):
+    return f"{kg / 1e6:,.1f}"
+
+
+def chart_eu_trade(forms):
+    """EU imports from and exports to outside the EU, 2025, thousand tonnes, one pair of bars per form."""
+    keys = ["concentrate", "blister_anodes", "cathode", "wire_rod", "scrap", "foil"]
+    top = max(max(forms[k]["2025"]["imp_kg"], forms[k]["2025"]["exp_kg"]) for k in keys)
+    left, plot, h = 190, 250, 12
+    body, y = [], 6
+    for k in keys:
+        f = forms[k]
+        body.append(f'<text x="{left - 8}" y="{y + 18}" fill="{INK}" text-anchor="end">{escape(f["label"])}</text>')
+        for kind, colour, label in (("imp_kg", TEAL, "imports"), ("exp_kg", NAVY, "exports")):
+            v = f["2025"][kind]
+            w = max(v / top * plot, 1.0)
+            body.append(bar(left, y, w, h, colour, f'{f["label"]}, EU {label} 2025: {kt0(v)} thousand tonnes'))
+            body.append(f'<text x="{left + w + 5:.1f}" y="{y + 10}" fill="{INK}">{kt0(v)}</text>')
+            y += h + 2
+        y += 12
+    legend = (f'<rect x="{left}" y="{y}" width="10" height="10" fill="{TEAL}"/><text x="{left + 14}" y="{y + 9}" fill="{INK}">imports</text>'
+              f'<rect x="{left + 80}" y="{y}" width="10" height="10" fill="{NAVY}"/><text x="{left + 94}" y="{y + 9}" fill="{INK}">exports</text>')
+    return (f'<svg viewBox="0 0 520 {y + 18}" role="img" aria-label="EU copper trade with countries outside the EU by form, 2025, thousand tonnes" '
+            f'style="{FONT};font-size:12.5px">' + "".join(body) + legend + "</svg>")
+
+
+def chart_russia(ep):
+    """EU imports of refined copper cathode from Russia by year, thousand tonnes."""
+    years = ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+    top = max(ep["total"][y] for y in years)
+    base, plot, w, step, x0 = 190, 150, 40, 58, 30
+    body = []
+    for i, y in enumerate(years):
+        v = ep["total"][y]
+        hgt = max(v / top * plot, 1.0)
+        x = x0 + i * step
+        colour = AMBER if y == "2026" else TEAL
+        label = "2026, January to September" if y == "2026" else y
+        body.append(f'<rect x="{x}" y="{base - hgt:.1f}" width="{w}" height="{hgt:.1f}" fill="{colour}"><title>EU imports of cathode from Russia, {label}: {kt0(v)} thousand tonnes</title></rect>')
+        body.append(f'<text x="{x + w / 2}" y="{base - hgt - 5:.1f}" fill="{INK}" text-anchor="middle" font-weight="600">{kt0(v)}</text>')
+        body.append(f'<text x="{x + w / 2}" y="{base + 16}" fill="{INK}" text-anchor="middle">{y if y != "2026" else "2026*"}</text>')
+    return (f'<svg viewBox="0 0 500 215" role="img" aria-label="EU imports of refined copper cathode from Russia, 2019 to September 2026, thousand tonnes" '
+            f'style="{FONT};font-size:12.5px"><line x1="{x0 - 6}" x2="{x0 + 8 * step}" y1="{base}" y2="{base}" stroke="{RULE}"/>' + "".join(body) + "</svg>")
+
+
+def europe_render(eu, E, world):
+    src, quotes = eu["sources"], eu["quotes"]
+    forms, o, d = E["forms"], E["origins"], E["dests"]
+
+    def s(key, label=None):
+        return link(src, key, label)
+
+    def q(key):
+        return escape(quotes[key]["text"], quote=False)
+
+    def top_list(sh, n=3):
+        return ", ".join(f"{cname(c)} {pct(v)}" for c, v in list(sh.items())[:n])
+
+    trade_rows = []
+    for key, label, lines in FORMS:
+        f = forms[key]
+        uv = f["2025"]["unit_value"]
+        trade_rows.append(row(f'{label} ({", ".join(l[:4] + " " + l[4:6] + " " + l[6:] for l in lines)})',
+                              [kt1(f["2019"]["imp_kg"]), kt1(f["2025"]["imp_kg"]), kt1(f["2025"]["exp_kg"]), kt1(f["2025"]["net_kg"]),
+                               f'{f["2025"]["imp_eur"] / 1e6:,.0f}', f"{uv:,.0f}" if uv else "-"]))
+    pcr = E["prodcom"]
+
+    def pcell(r):
+        if not r:
+            return "not published"
+        if r["flag"] == "E":
+            flag = " (estimate)"
+        elif r["flag"] == "R" and r["base"]:
+            flag = f" (rounded, base {int(r['base']) / 1e6:,.0f})" if int(r["base"]) >= 5e5 else f" (rounded, base {int(r['base']) / 1e6:g})"
+        else:
+            flag = ""
+        return f'{r["kg"] / 1e6:,.0f}{flag}'
+    prodcom_rows = [row(lbl, [pcell(pcr[k][y]) for y in ("2019", "2022", "2023", "2024", "2025")] + [pcell(pcr["total_2025"][k])]) for k, lbl in
+                    (("refined", "Unwrought unalloyed refined copper (24.44.13.30)"), ("wire_rod", "Copper wire over 6 mm, refined or of copper alloy (24.44.23.30)"),
+                     ("anodes", "Unrefined copper and anodes (24.44.12.00)"), ("ores", "Copper ores and concentrates (07.29.11.00, 07.29.01.00 from 2025)"))]
+
+    def ms_rows(k):
+        out = []
+        for r in E["importers"][k]["2025"][:6]:
+            out.append(row(cname(r["ms"]), [kt0(r["kg"]), pct(r["share"]), ", ".join(f"{cname(c)} {pct(v)}" for c, v in r["origins"])]))
+        return "\n".join(out)
+
+    cn_rows = []
+    for line, (text, verdict) in CN_TEXT.items():
+        key = next(k for k, _, ls in FORMS if line in ls)
+        f = forms[key]["2025"]
+        lines_in = [l for k, _, ls in FORMS if k == key for l in ls]
+        mass = f["imp_kg"] if len(lines_in) == 1 else None
+        cn_rows.append("<tr>" + f'<th scope="row">{line[:4]} {line[4:6]} {line[6:]}</th><td>{escape(text)}</td><td>{escape(verdict)}</td>'
+                       + f'<td class="n">{kt1(mass) if mass is not None else "-"}</td><td class="n">{f["unit_value"]:,.0f}</td></tr>')
+
+    plant_rows = []
+    for p in eu["plants"]:
+        cells = ["-" if v is None else (f"{v:,.1f}" if v % 1 else f"{v:,.0f}") for v in p["output_kt"]]
+        plant_rows.append("<tr>" + f'<th scope="row">{escape(p["plant"])}</th><td>{escape(p["operator"])}, {escape(p["ms"])}</td><td>{escape(p["stage"])}</td>'
+                          + "".join(f'<td class="n">{c}</td>' for c in cells)
+                          + f'<td>{escape(p["basis"])}</td><td>{escape(p["capacity"])}</td><td>{escape(p["status"])}. {escape(p["feed"])}.</td>'
+                          + f'<td>{" ".join(s(k) for k in p["src"])}</td></tr>')
+    yrs = [str(y) for y in eu["plant_years"]]
+    mine_rows = []
+    for m in eu["mines"]:
+        cells = ["-" if v is None else f"{v / 1000:,.1f}" for v in m["cu_t"]]
+        mine_rows.append("<tr>" + f'<th scope="row">{escape(m["mine"])}</th><td>{escape(m["operator"])}, {escape(m["country"])}</td>'
+                         + "".join(f'<td class="n">{c}</td>' for c in cells) + f'<td>{escape(m["grade"])}</td><td>{escape(m["to"])}</td></tr>')
+
+    g = eu["grades"]
+    ch = E["chile_grade"]
+    grade_rows = [row(g[0]["what"], [f'{min(ch.values()) * 100:.1f}% to {max(ch.values()) * 100:.1f}% (2025: {ch["2025"] * 100:.1f}%)', g[0]["years"], g[0]["class"]], numeric=False)]
+    for x in g[1:5] + g[6:]:
+        grade_rows.append(row(x["what"], [f'{x["grade"]:g}%', x["years"], x["class"]], numeric=False))
+    grade_rows.insert(5, row(g[5]["what"], [f'{E["atlantic_grade_2023"] * 100:.1f}%', g[5]["years"], g[5]["class"]], numeric=False))
+
+    ea = E["episode_concentrate"]
+    ep_a_rows = []
+    for y in ("2019", "2021", "2022", "2023", "2024", "2025", "2026"):
+        r = ea["years"][y]
+        both = r["ID"] + r["PA"]
+        ep_a_rows.append(row(y if y != "2026" else "2026, January to September",
+                             [kt0(r["ID"]), kt0(r["PA"]), kt0(both), kt0(r["total"]), pct(both / r["total"])]))
+    ep_ms_rows = []
+    for ms, v in ea["by_ms"].items():
+        ep_ms_rows.append(row(cname(ms), [kt0(v["2023"]["ID"] + v["2023"]["PA"]), kt0(v["2023"]["total"]),
+                                          kt0(v["2025"]["ID"] + v["2025"]["PA"]), kt0(v["2025"]["total"]),
+                                          ", ".join(f"{cname(c)} {kt0(w)}" for c, w in v["origins_2025"])]))
+    eb = E["episode_russia"]
+    ru_years = ["2019", "2021", "2022", "2023", "2024", "2025", "2026"]
+    ru_rows = []
+    for ms in sorted(eb["by_ms"], key=lambda m: -sum(eb["by_ms"][m].values()))[:6]:
+        ru_rows.append(row(cname(ms), [kt1(eb["by_ms"][ms].get(y, 0)) for y in ru_years]))
+    ru_rows.append(row("EU total", [kt1(eb["total"][y]) for y in ru_years]))
+    ru_rows.append(row("Share of EU cathode imports", [pct(eb["share"][y]) if y in eb["share"] else pct(eb["total"]["2026"] / eb["cathode_eu_2026_jan_sep"]) for y in ru_years]))
+
+    f, c25 = forms, E["content_2025"]
+    a = ea["years"]
+    v = {
+        "eu_chart_trade": chart_eu_trade(forms), "eu_chart_russia": chart_russia(eb),
+        "eu_trade_rows": "\n".join(trade_rows), "eu_prodcom_rows": "\n".join(prodcom_rows), "eu_conc_ms_rows": ms_rows("concentrate"),
+        "eu_cath_ms_rows": ms_rows("cathode"), "eu_cn_rows": "\n".join(cn_rows), "eu_plant_rows": "\n".join(plant_rows),
+        "eu_mine_rows": "\n".join(mine_rows), "eu_grade_rows": "\n".join(grade_rows), "eu_ep_a_rows": "\n".join(ep_a_rows),
+        "eu_ep_ms_rows": "\n".join(ep_ms_rows), "eu_ru_rows": "\n".join(ru_rows),
+        "plant_y1": yrs[0], "plant_y5": yrs[-1],
+        # findings and trade
+        "c_imp25": f'{f["concentrate"]["2025"]["imp_kg"] / 1e9:.2f}', "c_exp25": f'{f["concentrate"]["2025"]["exp_kg"] / 1e9:.2f}',
+        "c_net25": f'{f["concentrate"]["2025"]["net_kg"] / 1e9:.2f}', "c_eur25": f'{f["concentrate"]["2025"]["imp_eur"] / 1e9:.1f}',
+        "c_imp19": f'{f["concentrate"]["2019"]["imp_kg"] / 1e9:.2f}', "c_exp_cn": pct(d["concentrate"]["2025"]["CN"]),
+        "c_orig25": top_list(o["concentrate"]["2025"], 6), "c_orig19": top_list(o["concentrate"]["2019"], 5),
+        "c_exp_es": pct(E["exporters"]["concentrate"]["2025"]["ES"]), "c_exp_bg": pct(E["exporters"]["concentrate"]["2025"]["BG"]),
+        "ca_imp25": kt0(f["cathode"]["2025"]["imp_kg"]), "ca_exp25": kt0(f["cathode"]["2025"]["exp_kg"]), "ca_net25": kt0(f["cathode"]["2025"]["net_kg"]),
+        "ca_orig25": top_list(o["cathode"]["2025"], 6), "ca_orig21": top_list(o["cathode"]["2021"], 4),
+        "ca_ru21": pct(o["cathode"]["2021"]["RU"]), "ca_ru25": pct(o["cathode"]["2025"]["RU"]),
+        "ca_cd25": pct(o["cathode"]["2025"]["CD"]), "ca_cl25": pct(o["cathode"]["2025"]["CL"]),
+        "ca_dest25": top_list(d["cathode"]["2025"], 4), "ca_uv25": f'{f["cathode"]["2025"]["unit_value"]:,.0f}',
+        "wr_exp25": kt0(f["wire_rod"]["2025"]["exp_kg"]), "wr_imp25": kt0(f["wire_rod"]["2025"]["imp_kg"]),
+        "wr_net25": kt0(-f["wire_rod"]["2025"]["net_kg"]), "wr_dest25": top_list(d["wire_rod"]["2025"], 3),
+        "sc_exp25": kt0(f["scrap"]["2025"]["exp_kg"]), "sc_imp25": kt0(f["scrap"]["2025"]["imp_kg"]), "sc_net25": kt0(-f["scrap"]["2025"]["net_kg"]),
+        "sc_cn25": pct(d["scrap"]["2025"]["CN"]), "sc_dest25": top_list(d["scrap"]["2025"], 4),
+        "sc_brass_net25": kt0(-f["scrap_brass"]["2025"]["net_kg"]), "sc_ref_net25": kt0(f["scrap_refined"]["2025"]["net_kg"]),
+        "sc_ref_uv": f'{f["scrap_refined"]["2025"]["unit_value"]:,.0f}', "sc_brass_uv": f'{f["scrap_brass"]["2025"]["unit_value"]:,.0f}',
+        "an_exp25": kt0(f["blister_anodes"]["2025"]["exp_kg"]), "an_se25": pct(E["exporters"]["blister_anodes"]["2025"]["SE"]),
+        "an_ca25": pct(d["blister_anodes"]["2025"]["CA"]), "an_exp21": kt0(f["blister_anodes"]["2021"]["exp_kg"]),
+        "foil_imp25": kt1(f["foil"]["2025"]["imp_kg"]), "foil_orig25": top_list(o["foil"]["2025"], 2),
+        "pc_ref24": f'{pcr["refined"]["2024"]["kg"] / 1e9:.2f}', "pc_ref25": f'{pcr["refined"]["2025"]["kg"] / 1e9:.2f}',
+        "pc_wr25": f'{pcr["wire_rod"]["2025"]["kg"] / 1e9:.2f}', "pc_pl24": kt0(pcr["poland_refined_2024"]["kg"]),
+        "pc_tot_ref25": f'{pcr["total_2025"]["refined"]["kg"] / 1e9:.2f}', "pc_tot_an25": f'{pcr["total_2025"]["anodes"]["kg"] / 1e9:.2f}',
+        "pc_fi_an": f'{pcr["total_2025"]["finland_anodes"]["kg"] / 1000:,.0f}', "pc_se_an": f'{pcr["total_2025"]["sweden_anodes"]["kg"] / 1000:,.0f}',
+        "pc_fi_ref": kt0(pcr["total_2025"]["finland_refined"]["kg"]), "pori25": f'{[p for p in eu["plants"] if p["plant"].startswith("Harjavalta")][0]["output_kt"][4]:.0f}',
+        "pc_ores24": kt0(pcr["ores"]["2024"]["kg"]), "pc_ores24_base": kt0(int(pcr["ores"]["2024"]["base"])),
+        # registers
+        "reg_cath24": f'{E["cathode_register_2024_kt"] / 1000:.1f}',
+        "reg_n": str(sum(1 for p in eu["plants"] if (p["output_kt"][yrs.index("2024")] or 0) > 0)),
+        "kghm_cath24": f'{sum(p["output_kt"][yrs.index("2024")] for p in eu["plants"] if p["operator"].startswith("KGHM")):,.1f}',
+        "kghm_rod24": f'{eu["kghm_wire_rod_kt"]["2024"] + eu["kghm_ofe_rod_kt"]["2024"]:,.1f}', "kghm_left24": f'{E["kghm_cathode_less_rod_2024_kt"]:,.0f}',
+        "mines24": f'{E["mines_register_2024_t"] / 1000:,.0f}', "aurubis2425": f'{E["aurubis_2024_25_kt"]:,.0f}',
+        # grades and content
+        "ch_lo": f'{min(ch.values()) * 100:.1f}', "ch_hi": f'{max(ch.values()) * 100:.1f}', "ch_25": f'{ch["2025"] * 100:.1f}',
+        "atl_grade": f'{E["atlantic_grade_2023"] * 100:.1f}',
+        "cont_c": f'{c25["central"] / 1e9:.2f}', "cont_lo": f'{c25["low"] / 1e9:.2f}', "cont_hi": f'{c25["high"] / 1e9:.2f}',
+        "cont_c_pct": f'{c25["central_pct"] * 100:.1f}', "cont_lo_pct": f'{c25["low_pct"] * 100:.1f}', "cont_hi_pct": f'{c25["high_pct"] * 100:.0f}',
+        # episode A
+        "ep_23": kt0(a["2023"]["ID"] + a["2023"]["PA"]), "ep_23_sh": pct((a["2023"]["ID"] + a["2023"]["PA"]) / a["2023"]["total"]),
+        "ep_25": kt0(a["2025"]["ID"] + a["2025"]["PA"]), "ep_id23": kt0(a["2023"]["ID"]), "ep_pa23": kt0(a["2023"]["PA"]),
+        "ep_id24": kt0(a["2024"]["ID"]), "ep_id25": kt0(a["2025"]["ID"]), "ep_pa25": kt0(a["2025"]["PA"]),
+        "ep_tot23": f'{a["2023"]["total"] / 1e9:.2f}', "ep_tot24": f'{a["2024"]["total"] / 1e9:.2f}', "ep_tot25": f'{a["2025"]["total"] / 1e9:.2f}',
+        "ep_pa_jul25": kt1(ea["pa_months"]["2025-07"]), "ep_pa_sep26": kt1(ea["pa_months"]["2026-09"]),
+        "ep_uv23": f'{ea["unit_value"]["2023"]:,.0f}', "ep_uv25": f'{ea["unit_value"]["2025"]:,.0f}',
+        "ep_es23": kt0(ea["by_ms"]["ES"]["2023"]["ID"] + ea["by_ms"]["ES"]["2023"]["PA"]),
+        "ep_de23": kt0(ea["by_ms"]["DE"]["2023"]["ID"] + ea["by_ms"]["DE"]["2023"]["PA"]),
+        "ep_bg23": kt0(ea["by_ms"]["BG"]["2023"]["ID"] + ea["by_ms"]["BG"]["2023"]["PA"]),
+        # episode B
+        "ru_22": kt0(eb["total"]["2022"]), "ru_23": kt0(eb["total"]["2023"]), "ru_21": kt0(eb["total"]["2021"]),
+        "ru_24": kt0(eb["total"]["2024"]), "ru_25": kt0(eb["total"]["2025"]), "ru_26": kt1(eb["total"]["2026"]),
+        "ru_sh22": pct(eb["share"]["2022"]), "ru_sh23": pct(eb["share"]["2023"]),
+        "ru_dec22": kt1(eb["months"]["2022-12"]), "ru_jan23": kt1(eb["months"]["2023-01"]), "ru_jun26": kt1(eb["months"]["2026-06"]),
+        "ru_jul26": kt1(eb["months"]["2026-07"]), "ru_sep26": kt1(eb["months"]["2026-09"]),
+        "ru_nl25": kt0(eb["by_ms"]["NL"]["2025"]), "ru_de22": kt0(eb["by_ms"]["DE"]["2022"]), "ru_de24": kt1(eb["by_ms"]["DE"]["2024"]),
+        "ru_wr22": kt1(eb["wire_rod_ru"]["2022"]), "ru_conc21": kt0(eb["conc_ru"]["2021"]),
+        "baci_c24": f'{world["trade_by_weight"]["concentrate"]["markets"]["European Union"]["tonnes"] / 1e6:.2f}',
+        "baci_cl24": pct(world["trade_by_weight"]["refined"]["markets"]["European Union"]["named"]["Chile"]),
+        "baci_ru24": pct(world["trade_by_weight"]["refined"]["markets"]["European Union"]["named"]["Russia"]),
+        "cx_c24": f'{f["concentrate"]["2024"]["imp_kg"] / 1e9:.2f}', "cx_cl24": pct(o["cathode"]["2024"]["CL"]), "cx_ru24": pct(o["cathode"]["2024"]["RU"], 1),
+        "mines_note": escape(eu["mines_note"]),
+        "atl_an23": f'{eu["anodes_kt"]["Huelva"]["2023"]:.1f}', "atl_an25": f'{eu["anodes_kt"]["Huelva"]["2025"]:.1f}',
+        "eu_refs": "\n".join(f'    <li><a href="{escape(x["url"], quote=True)}">{escape(x["title"])}</a> · {escape(x["vintage"])}</li>' for x in src.values()),
+    }
+    v.update({"eq_" + k: q(k) for k in quotes})
+    v.update({"es_" + k: s(k, src[k]["title"]) for k in src})
+    return v
+
+
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
+    eu = load(EU_INPUTS)
+    europe = europe_evaluate(eu)
     colours = results.pop("_stage_colours")
-    page = render(inputs, {**results, "_stage_colours": colours})
+    page = render(inputs, {**results, "_stage_colours": colours}, europe_render(eu, europe, results))
     page_checks(page)
     t, m, mid = results["trade_by_weight"], results["mine"], results["midstream"]
     data = {
@@ -565,6 +1024,8 @@ def build():
         "sources": inputs["sources"],
         "inputs": {k: inputs[k] for k in inputs if k not in ("sources", "version", "note")},
         "results": results,
+        "europe": {"rebuilt": eu["version"], "sources": eu["sources"], "results": europe,
+                   "note": "European sections added on 13 December 2026; trade from Eurostat Comext, sold production from PRODCOM, plants and mines from company reports (data/)."},
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     ARTICLE.write_text(page, encoding="utf-8", newline="\n")

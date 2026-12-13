@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://criticalmaterialsatlas.org/antimony-chain/antimony-chain">
 <title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
 <meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
@@ -11,14 +11,17 @@
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
   .table-wrap table { min-width: 30rem; }
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
-  th[scope="row"] { font-weight: 600; }
+  th[scope="row"] { font-weight: 600; min-width: 9rem; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  td small { color: var(--mut); }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
   figure.plot { margin: 1.2rem 0; }
   .plot-wrap { overflow-x: auto; }
   .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
   blockquote.src { margin: .8rem 0; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--acc); }
+  ul.findings li { margin-bottom: .45rem; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style>
 </head>
 <body>
@@ -30,13 +33,153 @@
   <div class="eyebrow">Antimony · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Antimony goes into flame retardants, lead alloys for batteries and ammunition, glass, ceramics and plastics. In flame retardants it is used as antimony trioxide, which the European Commission describes as not a flame retardant in itself but a partner to brominated or chlorinated compounds. It is mined for itself and recovered with other metals: “$q_byproduct” It is then smelted to metal or roasted to oxide, and each form is traded under its own customs code. This note sets out where antimony is mined, what the sources say about where it is smelted, how each form is traded and where six large importing markets buy it, and what China's export controls cover, read from the official texts. $s_myb2022 $s_ec2020</p>
-  <p><strong>Finding.</strong> Of the current measures, China's largest share is in antimony oxide. In $trade_year it sold $ox_cn of the oxide traded, by weight, and South Korea ($ox_kr), Japan ($ox_jp) and India ($ox_in) bought most of theirs from China. In unwrought metal China's share of exports fell from $uw_cn_base in $base_year to $uw_cn in $trade_year, most of the fall coming before the 2024 controls, and Tajikistan, whose recorded ore exports fell as its metal exports rose, became the largest exporter. The EU bought $uw_eu_tj of the unwrought antimony it imported from outside the EU from Tajikistan. At the mine, the 2026 USGS edition puts China and Russia level for 2024, after revising both. No public source gives refined output by country, so the smelting stage cannot be measured directly. $s_baci $s_mcs2026</p>
+  <p>Antimony goes into flame retardants, lead alloys for batteries and ammunition, glass, ceramics and plastics. In flame retardants it is used as antimony trioxide, which the European Commission describes as not a flame retardant in itself but a partner to brominated or chlorinated compounds. It is mined for itself and recovered with other metals: “$q_byproduct” It is then smelted to metal or roasted to oxide, and each form is traded under its own customs code. This note sets out what the EU imports, makes and exports, what its customs lines hold, which plants in the EU convert or recover antimony, and what the record shows around China's export controls; then where antimony is mined, what the sources say about where it is smelted, how each form is traded worldwide and where six large importing markets buy it, and what the controls cover, read from the official texts. $s_myb2022 $s_ec2020</p>
 
-  <h2>Where antimony is mined</h2>
+  <h2>Findings</h2>
+  <ul class="findings">
+    <li><strong>The EU turns imported metal into oxide and sells much of it abroad.</strong> The Commission's 2020 factsheet: “$q_ec_eu_oxide” EU sold production of antimony oxides was $ox_prod24 tonnes in 2024 and about $ox_prod25 tonnes in 2025, a figure Eurostat rounds to within $ox_prod25_base tonnes (official statistic). In 2025 the EU exported $ox_x25 tonnes of oxide to countries outside it and imported $ox_m25 tonnes (official statistic). <a href="#europe">Section</a>.</li>
+    <li><strong>China's share of the EU's metal imports fell below 1%.</strong> China supplied $m_cn19 of the $m_t19 tonnes of unwrought antimony the EU imported from outside the EU in 2019, and $m_cn25 of $m_t25 tonnes in 2025; Tajikistan supplied $m_tj25 in 2025 (official statistic, by weight).</li>
+    <li><strong>Unit values moved far more than tonnes.</strong> Quarterly EU imports of the metal stayed between $q_min and $q_max tonnes from 2023 to the third quarter of 2026, while their unit value went from EUR $q_uv_first a kilogram in $q_first to EUR $q_uv_peak in $q_peak and EUR $q_uv_last in $q_last (official statistic; a unit value is not a price). <a href="#episode">Section</a>.</li>
+    <li><strong>A Belgian maker reports lower volumes and substitution.</strong> Campine, which makes trioxide in Belgium, reported trioxide volumes 23% lower in the first half of 2026 than a year earlier and wrote that customers reduced consumption and substituted where they could (company statement, 1 September 2026).</li>
+    <li><strong>China still supplies much of the little oxide the EU imports.</strong> $ox_cn24 of $ox_m24 tonnes in 2024 and $ox_cn25 of $ox_m25 tonnes in 2025, by weight (official statistic).</li>
+    <li><strong>No plant in the EU publishes its antimony output.</strong> The register below has $n_plants_word entries in Belgium, France and Italy, one of them a unit not yet built, and a candidate in Spain. The one stated figure for trioxide, about 18,000 tonnes a year, is a capacity (company statement). No antimony mine operates in the EU (official statistic). <a href="#plants">Register</a>.</li>
+    <li><strong>Antimony also enters inside lead.</strong> The EU imported $lead_t tonnes of unwrought lead with antimony as its main other element in 2025; at 0.75% to 10% antimony that would carry $lead_lo to $lead_hi tonnes of antimony (Modelled). <a href="#misses">Section</a>.</li>
+    <li><strong>World mine capacity is well above output.</strong> USGS estimates world mine capacity at 192,000 tonnes of antimony in 2025, against estimated output of $w25 tonnes (official estimates).</li>
+    <li><strong>The world picture is unchanged from the November review.</strong> China and Russia each had $cn24 of 2024 mine output on USGS estimates, and China sold $ox_cn of the oxide traded worldwide in $trade_year (official statistic). <a href="#mined">Section</a>.</li>
+  </ul>
+  <p><strong>In world terms.</strong> Of the current measures, China's largest share is in antimony oxide. In $trade_year it sold $ox_cn of the oxide traded, by weight, and South Korea ($ox_kr), Japan ($ox_jp) and India ($ox_in) bought most of theirs from China. In unwrought metal China's share of exports fell from $uw_cn_base in $base_year to $uw_cn in $trade_year, most of the fall coming before the 2024 controls, and Tajikistan, whose recorded ore exports fell as its metal exports rose, became the largest exporter. In $trade_year the EU bought $uw_eu_tj of the unwrought antimony it imported from outside the EU, by weight, from Tajikistan in CEPII's reconciled data ($m_tj24 in Eurostat's own record; $m_tj25 in 2025). At the mine, the 2026 USGS edition puts China and Russia level for 2024, after revising both. No public source gives refined output for every country, so no world share can be formed for the smelting stage; USGS gives an estimate for China alone (below). $s_baci $s_mcs2026</p>
+
+  <h2 id="europe">What the EU imports, makes and exports</h2>
+  <p>This section uses Eurostat: imports from outside the EU by declared origin, which is the origin of the good and not of its inputs; exports to outside the EU; and sold production from PRODCOM. Trade between member states is left out. Weights are net mass of the product, not antimony content. 2026 covers January to September. The atlas's <a href="../defence-chain/defence-chain#antimony-forms">defence note</a> uses four of these lines for 2022 to 2026, and its figures are the same. $s_comext $s_prodcom</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU antimony imports by form">
+    <table>
+      <caption>In what form does antimony enter the EU, and how much of it comes from China? Imports from outside the EU, tonnes, with China's share of the mass and the unit value in euros per kilogram; the last row gives exports of oxide to outside the EU. 2026 is January to September.</caption>
+      <thead><tr><th scope="col">Customs line</th><th scope="col" class="n">2019</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">2026</th></tr></thead>
+      <tbody>
+$eu_form_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Metal.</strong> The EU imports its antimony mostly as unwrought metal: $m_t25 tonnes in 2025, against $ox_m25 tonnes of oxide and $ore_t25 tonnes of ore and concentrate. China's share of the metal fell from $m_cn19 in 2019 to $m_cn22 in 2022 and $m_cn23 in 2023. For 2024 as a whole it was $m_cn24, and it was already $q_cn_24q2 in the second quarter, before the licences were announced (see the quarterly table below); in 2025 it was $m_cn25. In 2025 Tajikistan supplied $m_tj25, $m_2_25 and $m_3_25. The Netherlands, France, Belgium and Spain took $top4_share of the metal in 2025. Belgium bought $be_cn19 tonnes of metal from China in 2019, $be_cn23 in 2023 and $be_cn25 in 2025; France $fr_cn19, $fr_cn23 and $fr_cn25; the Netherlands $nl_cn19, $nl_cn23 and $nl_cn25. $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU member states importing antimony metal in 2025">
+    <table>
+      <caption>Which member states buy the metal, and from whom? Imports of unwrought antimony (CN 8110 10 00) from outside the EU in 2025, tonnes, the leading declared origin with its share, China's share and the unit value. The importing member state is where the goods were declared, not necessarily where they are used.</caption>
+      <thead><tr><th scope="col">Member state</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">Leading origin</th><th scope="col" class="n">China</th><th scope="col" class="n">EUR/kg</th></tr></thead>
+      <tbody>
+$metal_member_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Oxide.</strong> The EU exported more antimony oxide than it imported in every year from 2019 to 2025. In 2025 Belgium exported $be_ox_x tonnes to countries outside the EU, France $fr_ox_x and Spain $es_ox_x, at EUR $ox_x_uv25 a kilogram on average, against EUR $ox_m_uv25 for oxide imported. Italy took $it_ox_share of the EU's oxide imports in 2025. $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU sold production of antimony oxides">
+    <table>
+      <caption>How much antimony oxide does the EU make? Sold production of antimony oxides, EU-27, tonnes, with Eurostat's flags. PRODCOM code 20.12.19.75 to 2024 and 20.12.13.07 from 2025. Member states whose figure is confidential are listed.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR per kg</th><th scope="col">Flag</th><th scope="col">Confidential</th></tr></thead>
+      <tbody>
+$prodcom_rows
+      </tbody>
+    </table>
+  </div>
+  <p>France published its own figure for 2025: $fr_ox25 tonnes. PRODCOM records no sold production of antimony ore in the EU from 2019 to 2025. It records sales of unwrought antimony of $mp_lo to $mp_hi tonnes a year in 2019 to 2023 and 2025, several figures estimated or rounded, and about $mp24 tonnes in 2024, rounded to within $mp24_base tonnes. In 2019 their unit value was EUR $mp_uv19 a kilogram, against EUR $m_uv19 for imported metal; that suggests a high-purity product, and no source read names the maker. $s_prodcom</p>
+  <p><span class="conf estimate">Modelled</span> At USGS's average of 83% antimony in trioxide, the $bal_ox tonnes of oxide the EU sold in 2024 held about $bal_sb tonnes of antimony, $bal_ratio of the $bal_metal tonnes of unwrought metal the EU imported net that year (imports minus exports, product weight). The ratio is a consistency check, not a flow: metal also goes into lead alloys, oxide is also made from recovered antimony, and stocks are not published. $s_myb2022</p>
+  <p class="note">The six-market table further down uses CEPII's reconciled data, which give China $baci_eu_ox of EU oxide imports and Tajikistan $baci_eu_tj of EU metal imports in 2024. Eurostat gives $ox_cn24 and $m_tj24. CEPII reconciles the declarations of importers and exporters, so the two sources differ; this section uses Eurostat for the EU, the comparison of markets uses CEPII.</p>
+
+  <h2 id="lines">What the customs lines hold</h2>
+  <p>Each EU line below is the eight-digit Combined Nomenclature code, read in Eurostat's classification file. None of them gives antimony content.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs lines carrying antimony">
+    <table>
+      <caption>What does each customs line hold, and can it be split? Text of the line, what it holds, and where a national schedule splits it further. EU imports from outside the EU in 2025, tonnes.</caption>
+      <thead><tr><th scope="col">EU line</th><th scope="col">Text</th><th scope="col">What it holds</th><th scope="col" class="n">2025 imports, t</th><th scope="col">Finer lines</th></tr></thead>
+      <tbody>
+<tr><th scope="row">2617 10 00</th><td>Antimony ores and concentrates</td><td>Ore and concentrate of any grade, at the weight of the concentrate</td><td class="n">$ore_t25</td><td>China splits it in three ten-digit codes (Announcement No. 33). US imports are recorded in gross weight and antimony content.</td></tr>
+<tr><th scope="row">8110 10 00</th><td>Unwrought antimony; antimony powders</td><td>Metal of every grade, ingot or powder</td><td class="n">$m_t25</td><td>China splits it in two ten-digit codes (Announcement No. 33). No EU split.</td></tr>
+<tr><th scope="row">2825 80 00</th><td>Antimony oxides</td><td>All antimony oxides and purities</td><td class="n">$ox_m25</td><td>China separates oxide of 99.99% purity or more (2825800010), the only part under licence. No EU split.</td></tr>
+<tr><th scope="row">2830 90 11</th><td>Sulphides of calcium, of antimony or of iron</td><td>Antimony trisulfide, in one line with calcium sulphide and iron sulphide</td><td class="n">$sul_t25</td><td>No line for antimony sulphide alone in the EU or the US.</td></tr>
+<tr><th scope="row">7801 91 00</th><td>Unwrought lead, containing by weight antimony as the principal other element</td><td>Antimonial lead; the antimony share is not declared</td><td class="n">$lead_t</td><td>None found.</td></tr>
+<tr><th scope="row">8110 20 00, 8110 90 00</th><td>Antimony waste and scrap; articles of antimony, n.e.s.</td><td>Scrap and articles; small</td><td class="n">$scrap_art_t25</td><td>None.</td></tr>
+<tr><th scope="row">2841 90 (since 2005)</th><td>Salts of oxometallic or peroxometallic acids, other</td><td>Antimonates, such as sodium antimonate, together with other salts. Antimonates had their own line, 2841 90 10, until 2004.</td><td class="n">not separable</td><td>None.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Two lines need care: the sulphide line and the ore line. The sulphide line came in at EUR $sul_uv25 a kilogram in 2025, against EUR $m_uv25 for unwrought antimony, so most of its mass is unlikely to be antimony trisulfide; that is an inference from the unit value. The ore line carries concentrate whose grade differs by mine: the USGS records US imports of ore both in gross weight and in contained antimony, and in 2019 they held $us_ore_sb tonnes of antimony in $us_ore_gross tonnes of ore and concentrate. Those US imports are small and say nothing about the grade of the Turkish concentrate that makes up most of EU ore imports. $s_cn $s_myb2019</p>
+
+  <h2 id="plants">The plants in the EU</h2>
+  <p>The register lists the plants found in USGS country chapters, company reports and the French geological survey's 2024 fiche. Capacity and output are kept apart. None of the companies publishes its antimony output in tonnes; Eurostat's national totals are the only measure of output, and they are confidential for Belgium in every year and for Spain to 2024.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Register of antimony plants in the EU">
+    <table>
+      <caption>Who converts or recovers antimony in the EU, and how much can they make? Operator, place, stage, status, capacity and output as published, and the feed where stated. Sources opened 13 December 2026.</caption>
+      <thead><tr><th scope="col">Operator and place</th><th scope="col">Stage</th><th scope="col">Status</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Feed</th></tr></thead>
+      <tbody>
+$plant_rows
+      </tbody>
+    </table>
+  </div>
+  <p>$absent_text The capacity Campine states for trioxide, about 18,000 tonnes a year, compares with its own statement in August 2024 that it consumed 10,000 to 12,000 tonnes of antimony a year; neither is an output figure. $s_plants_crma</p>
+
+  <h2 id="practice">Parameters as practice</h2>
+  <p>The page converts weight into antimony content only where a source gives the factor. The table gives each factor with its class.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Antimony content and recycling parameters">
+    <table>
+      <caption>How much antimony is in each product, and how much comes back? Factors as published, with their class and source.</caption>
+      <thead><tr><th scope="col">Parameter</th><th scope="col">Value</th><th scope="col">Class</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Antimony in antimony trioxide</th><td>83% on average</td><td>Official statistic, a USGS conversion convention, not a measurement</td><td>$s_myb2022</td></tr>
+<tr><th scope="row">Antimony in lead-antimony alloys from secondary smelting</th><td>0.75% to 10%</td><td>Official statistic, US practice in 2000</td><td>$s_usgs_circular</td></tr>
+<tr><th scope="row">Antimony in lead alloys for batteries</th><td>1% to 15%; 1% to 3% for grids, straps and terminals</td><td>Official statistic, Commission factsheet citing two studies</td><td>$s_ec2020_docs</td></tr>
+<tr><th scope="row">Antimony in a typical car battery since 2001</th><td>A maximum of 0.6%; the source does not say of what mass</td><td>Official statistic</td><td>$s_myb2022</td></tr>
+<tr><th scope="row">Antimony trioxide in flame-retarded plastic</th><td>1.6% to 11.6%</td><td>Company statement, the registrant's chemical safety report</td><td>$s_reach_csr</td></tr>
+<tr><th scope="row">Antimony in PET containers</th><td>100 to 400 mg per kg</td><td>Measurement, review of published measurements</td><td>$s_pet_review</td></tr>
+<tr><th scope="row">End-of-life recycling input rate, EU</th><td>28% (Commission, 2023); 43% (material-flow update, 2023)</td><td>Official statistic; the two studies disagree</td><td>$s_ec2023 $s_msa2023</td></tr>
+<tr><th scope="row">Collection rate and end-of-life recycling rate, EU</th><td>71% collected; 50% sent to recycling</td><td>Official statistic</td><td>$s_msa2023</td></tr>
+<tr><th scope="row">EU self-sufficiency: extraction, processing, manufacturing (the study's year of reference; data 2016 to 2020)</th><td>7%, 139%, 77%; the summary does not explain the 7% for extraction, although PRODCOM records no EU antimony ore output</td><td>Official statistic</td><td>$s_msa2023</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Collection is not recovery. The material-flow update defines the end-of-life recycling rate as “$q_msa_eolrr_def”; on its figures 71% of antimony at end of life is collected and 50% is sent to recycling, and recycling supplies 43% of EU demand, against 28% in the Commission's criticality study of the same year. How much of what is sent to recycling comes back as usable antimony is not given. Most recovered antimony comes from lead-acid batteries, where it returns inside lead alloys: the 2015 material-flow study, a model estimate for 2012, puts about 23,000 tonnes of antimony a year into waste management, less than 20% of it disposed, and says “$q_msa_batteries” A processing self-sufficiency of 139% matches the trade record above, in which the EU exports more oxide than it imports.</p>
+
+  <h2 id="controls">China's export controls: what the texts cover</h2>
+  <p>On 15 August 2024 China's Ministry of Commerce and General Administration of Customs issued Announcement 2024 No. 33, under which the antimony items below may not be exported without a licence; it also covers superhard-material items, not listed here. It states: “$q33_force” (This announcement formally takes effect from 15 September 2024.) $s_mofcom33</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Antimony items in Announcement 2024 No. 33">
+    <table>
+      <caption>Antimony items in Announcement 2024 No. 33, in the original, with a translation made for this note and the Chinese customs codes the announcement gives for reference.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">Translation</th><th scope="col">Reference codes</th></tr></thead>
+      <tbody>
+$item_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The oxide item is limited by purity: “$q33_oxide” ($q33_oxide_en) The six-digit code used in world trade, 282580, and the EU line 2825 80 00 do not separate purities, so the trade tables cannot show how much traded oxide needs a licence. Ores and metal, including waste and scrap and articles, are listed without a purity limit. USGS summarised the scope as follows: “$q_usgs_scope” $s_mofcom33 $s_mcs2025</p>
+  <p>On 3 December 2024 the Ministry of Commerce issued Announcement 2024 No. 46. Clause 1 reads “$q46_1” ($q46_1_en) Clause 2 reads “$q46_2” ($q46_2_en) It took effect on publication: “$q46_eff” USGS describes the December measure as a ban on all exports of antimony to the United States. On 9 November 2025 Announcement 2025 No. 72 suspended clause 2: “$q72” ($q72_en) On 24 November 2026 the Ministry published Announcement 2026 No. 59, dated 23 November: “$q59” ($q59_en) Neither suspension notice mentions clause 1 or the licence requirement of Announcement No. 33. $s_mofcom46 $s_mofcom72 $s_mofcom59</p>
+  <p>Prices rose over the same months. USGS writes: “$q_price” The annual average was $$$p24 a pound in 2024 and $$$p25 in 2025, against $$$p23 in 2023; the monthly average was $$$p_jun25 in June 2025 and $$$p_nov25 in November 2025. These are US prices for metal of at least 99.65% antimony. $s_mcs2026</p>
+  <p class="note">The atlas's <a href="../export-controls">export-controls study</a> treats antimony as exploratory. It follows EU imports of antimony ores, unwrought metal, waste and scrap and articles (CN 2617 10 00, 8110 10 00, 8110 20 00 and 8110 90 00), not oxide. In those lines China supplied $ec_eu_cn of EU tonnes in the two years before the announcement. Imports from China averaged $ec_cn_pre tonnes a month in those two years and $ec_cn_post in months 7 to 12 after the control, the fall had begun months before it, and the unit value of all EU imports rose $ec_uv-fold. The suspension of the clause on the United States that the study follows is now the one in Announcement 2026 No. 59, to 27 January 2027.</p>
+
+  <h2 id="episode">The record around the controls, quarter by quarter</h2>
+  <p>The table and chart follow EU imports from outside the EU of the two forms the EU buys most, by quarter, from January 2023 to September 2026. They show what happened, not why: the record does not say which purchases were driven by the controls, by prices or by stocks. $s_comext</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_quarters</div>
+    <figcaption class="note">EU imports of unwrought antimony (CN 8110 10 00) from outside the EU by quarter, tonnes from China and from other declared origins, with the unit value in euros per kilogram. Eurostat Comext.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Quarterly EU imports of antimony metal and oxide">
+    <table>
+      <caption>Did the EU lose volume, or pay more? EU imports from outside the EU by quarter: tonnes, China's share of the mass and the unit value in euros per kilogram.</caption>
+      <thead><tr><th scope="col">Quarter</th><th scope="col" class="n">Metal, t</th><th scope="col" class="n">China</th><th scope="col" class="n">EUR/kg</th><th scope="col" class="n">Oxide, t</th><th scope="col" class="n">China</th><th scope="col" class="n">EUR/kg</th></tr></thead>
+      <tbody>
+$quarter_rows
+      </tbody>
+    </table>
+  </div>
+  <p>China's share of the metal was already down to $q_cn_24q2 in the second quarter of 2024, before the announcement of 15 August, and has been under 2% in every quarter since the start of 2025. Tonnes held up: no quarter fell below $q_min tonnes. The unit value rose from EUR $q_uv_24q2 in the second quarter of 2024 to a peak of EUR $q_uv_peak in $q_peak, and fell back to EUR $q_uv_last in $q_last. China's share of the oxide fell less: it was $q_ox_cn_last in $q_last.</p>
+  <p>Campine, the Belgian trioxide maker, wrote on 21 August 2024: “$q_campine_24” In its 2025 annual report it gave antimony metal prices: “$q_campine_prices” It described the year as follows: “$q_campine_shift” On 1 September 2026 it reported: “$q_campine_h126” USGS writes: “$q_usgs_spot” These are company and agency statements; the page draws no causal link beyond them. $s_campine_2024_08 $s_campine_ar2025 $s_campine_h1_2026 $s_usgs_outlook</p>
+
+  <h2 id="misses">What the customs lines miss</h2>
+  <p><span class="conf estimate">Modelled</span> <strong>Antimony inside lead.</strong> The EU imported $lead_t tonnes of unwrought lead with antimony as its main other element in 2025, from outside the EU. The line does not declare the antimony share. At the range USGS gives for lead-antimony alloys from secondary smelting, 0.75% to 10%, it would carry $lead_lo to $lead_hi tonnes of antimony; at the 1% to 3% the Commission gives for battery grids, $lead_grid_lo to $lead_grid_hi tonnes. Only the antimony share is varied; the tonnage is the customs record. Even the upper end is about $lead_hi_share of the metal imported in 2025. $s_usgs_circular $s_ec2020_docs $s_comext</p>
+  <p><strong>Antimony inside finished goods.</strong> No customs line records it. The only EU estimate found is a model estimate for 2012, for the EU-28: “$q_msa_finished” It is fourteen years old and was not updated in the 2023 summary. A registrant's 2014 chemical safety report gives 1.6% to 11.6% trioxide in flame-retarded plastics, so plastics and electronics imported into the EU can carry antimony the trade record does not show. $s_msa2015 $s_reach_csr</p>
+  <p><strong>Sodium antimonate and residues.</strong> Antimonates have had no line of their own since 2005, and residues containing antimony are declared with residues of beryllium, cadmium and chromium (CN 2620 91 00). Neither can be followed in the trade record.</p>
+
+  <h2 id="mined">Where antimony is mined</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Antimony mine production, 2024 and 2025">
     <table>
       <caption>Mine production, tonnes of antimony content, and share of the published world total. USGS, 2026 edition; 2025 and most 2024 figures are estimates. The last column gives the British Geological Survey's figure for 2024, whose world figure is the sum of the countries it lists. USGS writes Burma for Myanmar.</caption>
@@ -47,11 +190,12 @@ $mine_rows
     </table>
   </div>
   <p>The USGS gives China and Russia $cn24 each of the $w24 tonnes mined in 2024, and Tajikistan $tj24. Of the antimony mined in 2025, it estimates that China had $cn25, Russia $ru25 and Tajikistan $tj25. These are estimates, and they move. The 2025 edition put China's 2024 output at $rev_cn_old tonnes and Russia's at $rev_ru_old, with a world total of $rev_w_old; the 2026 edition gives $rev_cn_new for each. On the 2025 edition China had $rev_cn_share_old of 2024 output. USGS writes: “$rev_text” $s_mcs2026 $s_mcs2025</p>
+  <p>USGS also estimates mine capacity, which is not output: “$q_capacity” Against the $w25 tonnes it estimates were mined in 2025, that capacity was used at about $cap_use. $s_usgs_outlook</p>
   <p>Two official sources also disagree about the level. The British Geological Survey gives Russia $bgs_ru24_t tonnes for 2024, against $rev_ru_new from USGS, and Tajikistan $bgs_tj24_t; on its figures China had $bgs_cn24 of the total for the countries it lists. For Russia the sources disagree most. The USGS antimony yearbook gives $ru22_myb tonnes for 2022 and its Russia country chapter gives $ru22_cty, an estimate, for the same year. The yearbook reports, citing the company, that Polyus's Olimpiada mine, whose focus it describes as gold, produced $polyus22 tonnes of antimony in flotation concentrate in 2022 against $polyus20 in 2020, and, citing a consultancy, a capacity of about $olimpiada tonnes a year. $s_bgs $s_myb2022 $s_myb3_russia</p>
   <p class="note">The atlas's <a href="../export-controls">export-controls study</a> compares China's share of world output across sources: $ec_bgs on the British Geological Survey's figures for 2021 to 2023, $ec_wmd on World Mining Data and $ec_usgs in the 2025 USGS edition, for 2023. The lower figure on this page is for 2024 and comes from the 2026 edition, which cut China's 2024 estimate by a third and tripled Russia's. A lower share for China would not change that study's ordering, in which antimony already had the lowest Chinese share of the six controlled goods.</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="China and world antimony mine output in four USGS editions">
     <table>
-      <caption>China's mine output and the world total, tonnes of antimony content, as printed in four USGS editions. China's figures are USGS estimates. Each row comes from a different edition and later editions revise earlier years, so the rows show a direction, not a consistent series.</caption>
+      <caption>How far can the mine share be trusted over time? China's mine output and the world total, tonnes of antimony content, as printed in four USGS editions. China's figures are USGS estimates. Each row comes from a different edition and later editions revise earlier years, so the rows show a direction, not a consistent series.</caption>
       <thead><tr><th scope="col">Year</th><th scope="col" class="n">China</th><th scope="col" class="n">World</th><th scope="col" class="n">China's share</th><th scope="col" class="n">Rest of world</th><th scope="col">Edition</th></tr></thead>
       <tbody>
 $long_rows
@@ -62,18 +206,18 @@ $long_rows
 
   <h2>Where antimony is smelted: no world series</h2>
   <p>No public source read for this note gives refined antimony output by country. The European Commission's 2020 factsheet says so: “$q_ec_nodata” It used exports of metal and oxide instead, and warned: “$q_ec_reexport” On that basis China had $ec20_cn of exported metal and oxide in 2012 to 2016. The Commission's 2023 study gives, for the processing stage in 2016 to 2020, $proc_text. Its list for that stage includes Hong Kong, Singapore and San Marino, which suggests the same trade-based method; the pages read do not state it. On those figures China's share of processing, $proc_cn, was lower than its share of extraction, $extr_cn, in the same years. $s_ec2020 $s_ec2023</p>
-  <p>USGS describes China's position without a share: “$q_usgs_china” It adds: “$q_usgs_feed” Its China chapter gives refinery output of antimony metal of $cn_ref23 tonnes in 2023, an estimate, in a table whose default unit is gross weight. That is more than the $w23_mine tonnes of antimony USGS has mined worldwide that year, and no world total is given for this stage, so the figure cannot be read as a share. $s_myb2022 $s_myb3_china</p>
+  <p>USGS describes China's position without a share: “$q_usgs_china” It adds: “$q_usgs_feed” Its China chapter gives refinery output of antimony metal of $cn_ref23 tonnes in 2023, an estimate, in a table whose default unit is gross weight. That is more than the $w23_mine tonnes of antimony that USGS estimates was mined worldwide that year, in contained antimony against the refinery figure's gross weight, and no world total is given for this stage, so the figure cannot be read as a share. $s_myb2022 $s_myb3_china</p>
   <p><strong>Tajikistan.</strong> USGS, citing the national statistics agency, writes: “$q_tj_ore” Tajikistan also exported $tj_metal_usd million US dollars of unwrought antimony and powder in 2023, mainly to France ($tj_fr) and Belgium ($tj_be), against $tj_ore_usd million of ore and concentrates. A joint venture with a Chinese company was building a plant: “$q_talco” In the trade record Tajikistan's ore exports fell from $tj_ore_base tonnes in $base_year to $tj_ore in $trade_year, and its unwrought metal exports rose from $tj_unw_base to $tj_unw tonnes. $s_myb3_tajikistan $s_baci</p>
-  <p><strong>Russia.</strong> USGS lists two producers of antimony concentrate. The trade record shows exports under the antimony ore code of $ru_ore_base tonnes in $base_year and $ru_ore in $trade_year. It does not show in what form, or to whom, the rest of Russia's estimated output was sold. $s_myb3_russia $s_baci</p>
+  <p><strong>Russia.</strong> USGS lists two producers of antimony concentrate. The trade record shows exports under the antimony ore code of $ru_ore_base tonnes in $base_year and $ru_ore in $trade_year. It does not show in what form, or to whom, Russia's estimated output was sold; the ore figures are gross weight of ore and the output is contained antimony, so one cannot be subtracted from the other. $s_myb3_russia $s_baci</p>
   <p><strong>Myanmar.</strong> USGS lists an antimony refinery at Mawlamyine, with no capacity given. In $trade_year, $ore_mm_th of the ore Myanmar exported went to Thailand. $s_myb3_burma $s_baci</p>
-  <p><strong>Oman.</strong> The Commission's 2020 factsheet reports: “$q_oman” USGS records $oman_us tonnes, gross weight, of unwrought antimony imported into the United States from Oman in 2022. $s_ec2020 $s_myb2022</p>
+  <p><strong>Oman.</strong> The Commission's 2020 factsheet reports: “$q_oman” USGS records $oman_us tonnes, gross weight, of unwrought antimony imported into the United States from Oman in 2022. Eurostat records $om_eu22 tonnes of unwrought antimony imported into the EU from Oman in 2022. $s_ec2020 $s_myb2022 $s_comext</p>
   <p><strong>China.</strong> China's recorded imports of ore were $ore_cn_m_base tonnes in $base_year, led by $ore_cn_sup_base, and $ore_cn_m tonnes in $trade_year, led by $ore_cn_sup. These are gross weights of ore and concentrate, whose grades differ. USGS gives China's exports of unwrought antimony as $cn_unw_x22 tonnes in 2022 and $cn_unw_x23 in 2023. $s_baci $s_myb3_china</p>
 
   <h2>How each form is traded, and where six markets buy</h2>
   <p>The table sets the leading exporter of each form beside the share that each of six markets bought from it. Trade is by customs net weight of the product, not antimony content: USGS takes oxide as $ox_sb antimony, ore and concentrate carry much less, and grades vary. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets.</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market and form of antimony">
     <table>
-      <caption>World trade in $trade_year, tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. Markets that bought less than 50 tonnes get no share. CEPII BACI, customs net weight, six-digit codes in brackets.</caption>
+      <caption>Which markets depend on the leading exporter of each form? World trade in $trade_year, tonnes, the leading exporter and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. Markets that bought less than 50 tonnes get no share. CEPII BACI, customs net weight, six-digit codes in brackets.</caption>
       <thead><tr><th scope="col">Form (code)</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
       <tbody>
 $exposure_rows
@@ -88,41 +232,28 @@ $exposure_rows
   <p><strong>Unwrought metal.</strong> China's share of unwrought antimony exports fell in every year shown: $uw_cn_base in $base_year, $uw_cn_22 in 2022, $uw_cn_23 in 2023 and $uw_cn in $trade_year. Most of that fall came before the export controls of September 2024, and the record does not show why. In $trade_year Tajikistan led with $uw_tj of $uw_t tonnes, followed by $uw_2 and $uw_3. The EU took $uw_eu_take of traded unwrought antimony and bought $uw_eu_tj of it from Tajikistan and $uw_eu_cn from China. Japan and South Korea still bought $uw_jp_cn and $uw_kr_cn of theirs from China, and the largest supplier of the United States was $uw_us_lead. $s_baci</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="China's share of world exports by form of antimony">
     <table>
-      <caption>China's share of world exports by weight, by form and year. CEPII BACI.</caption>
+      <caption>Did China's share of world exports fall in every form? China's share of world exports by weight, by form and year. CEPII BACI.</caption>
       <thead><tr><th scope="col">Form</th><th scope="col" class="n">2019</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th></tr></thead>
       <tbody>
 $china_rows
       </tbody>
     </table>
   </div>
-  <p><strong>Ore and concentrates.</strong> In $trade_year Myanmar shipped $ore_mm of the $ore_t tonnes of ore recorded in trade, which had been $ore_t_base tonnes in $base_year. World trade counts re-exports twice: Thailand took $ore_th_m of traded ore and shipped $ore_th_x, and most of the ore it received came from Myanmar. The EU bought $ore_eu_tr of its ore from Turkey, and the United States $ore_us_mx from Mexico. Other antimony articles (811090) were led by $ar_lead and $ar_2; trade in waste and scrap (811020) is small. $s_baci</p>
-  <p class="note">The EU's own sourcing, in the Commission's 2023 study, is at the extraction stage: Turkey $eu_src_tr, Bolivia $eu_src_bo and China $eu_src_cn in 2016 to 2020, with import reliance of 100% and $eu_eol of demand met from secondary materials. $s_ec2023</p>
-
-  <h2>China's export controls: what the texts cover</h2>
-  <p>On 15 August 2024 China's Ministry of Commerce and General Administration of Customs issued Announcement 2024 No. 33, under which the antimony items below may not be exported without a licence; it also covers superhard-material items, not listed here. It states: “$q33_force” (This announcement formally takes effect from 15 September 2024.) $s_mofcom33</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Antimony items in Announcement 2024 No. 33">
-    <table>
-      <caption>Antimony items in Announcement 2024 No. 33, in the original, with a translation made for this note and the Chinese customs codes the announcement gives for reference.</caption>
-      <thead><tr><th scope="col">Item</th><th scope="col">Translation</th><th scope="col">Reference codes</th></tr></thead>
-      <tbody>
-$item_rows
-      </tbody>
-    </table>
-  </div>
-  <p>The oxide item is limited by purity: “$q33_oxide” ($q33_oxide_en) The six-digit code used in world trade, 282580, does not separate purities, so the trade tables above cannot show how much traded oxide needs a licence. Ores and metal, including waste and scrap and articles, are listed without a purity limit. USGS summarised the scope as follows: “$q_usgs_scope” $s_mofcom33 $s_mcs2025</p>
-  <p>On 3 December 2024 the Ministry of Commerce issued Announcement 2024 No. 46. Clause 1 reads “$q46_1” ($q46_1_en) Clause 2 reads “$q46_2” ($q46_2_en) It took effect on publication: “$q46_eff” USGS describes the December measure as a ban on all exports of antimony to the United States. On 9 November 2025 Announcement 2025 No. 72 suspended clause 2: “$q72” ($q72_en) On 24 November 2026 the Ministry published Announcement 2026 No. 59, dated 23 November: “$q59” ($q59_en) Neither suspension notice mentions clause 1 or the licence requirement of Announcement No. 33. $s_mofcom46 $s_mofcom72 $s_mofcom59</p>
-  <p>Prices rose over the same months. USGS writes: “$q_price” The annual average was $$$p24 a pound in 2024 and $$$p25 in 2025, against $$$p23 in 2023; the monthly average was $$$p_jun25 in June 2025 and $$$p_nov25 in November 2025. These are US prices for metal of at least 99.65% antimony. $s_mcs2026</p>
-  <p class="note">The atlas's <a href="../export-controls">export-controls study</a> treats antimony as exploratory. It follows EU imports of antimony ores, unwrought metal, waste and scrap and articles (CN 2617 10 00, 8110 10 00, 8110 20 00 and 8110 90 00), not oxide. In those lines China supplied $ec_eu_cn of EU tonnes in the two years before the announcement. Imports from China averaged $ec_cn_pre tonnes a month in those two years and $ec_cn_post in months 7 to 12 after the control, the fall had begun months before it, and the unit value of all EU imports rose $ec_uv-fold. The EU oxide share on this page is a different code, a whole year and a different database, so the two do not compare directly. The US suspension that study follows is now the one in Announcement 2026 No. 59, to 27 January 2027.</p>
+  <p><strong>Ore and concentrates.</strong> In $trade_year Myanmar shipped $ore_mm of the $ore_t tonnes of ore recorded in trade, which had been $ore_t_base tonnes in $base_year. World trade can count the same ore at each border it crosses: Thailand took $ore_th_m of traded ore and shipped $ore_th_x, and most of the ore it received came from Myanmar. The EU bought $ore_eu_tr of its ore from Turkey, and the United States $ore_us_mx from Mexico. In Eurostat's record Italy took $it_ore_share25 of EU ore imports in 2025; no source read names the plant that takes them. Other antimony articles (811090) were led by $ar_lead and $ar_2; trade in waste and scrap (811020) is small. $s_baci</p>
+  <p class="note">The EU's own sourcing, in the Commission's 2023 study, is at the extraction stage: Turkey $eu_src_tr, Bolivia $eu_src_bo and China $eu_src_cn in 2016 to 2020, with import reliance of 100% and an end-of-life recycling input rate of $eu_eol. $s_ec2023</p>
 
   <h2>The United States: imports, uses and reliance</h2>
   <p>These figures are for the United States only. USGS puts net import reliance at $us_nir24 of apparent consumption in 2024 and $us_nir25 in 2025, an estimate. Imports of oxide, in antimony content, rose from $us_ox24 tonnes in 2024 to $us_ox25 in 2025, and apparent consumption from $us_ac24 to $us_ac25 tonnes, both 2025 figures being estimates; the import sources USGS gives stop at 2024, so the record read here does not show where the 2025 oxide came from. For 2021 to 2024 USGS gives: oxide, $us_ox_src; unwrought metal and powder, $us_uw_src; ore, Mexico $us_ore_mx; metal and oxide together, China $us_all_cn. The trade record for $trade_year alone gives China $ox_us of US oxide imports by weight, less than the four-year figure. $s_mcs2026 $s_baci</p>
   <p>Uses in 2025 were metal products including flame retardants $us_fr, antimonial lead and ammunition $us_lead, and nonmetal products $us_nonmetal. The 2025 edition, for 2024, gave antimonial lead and ammunition $us24_lead and flame retardants $us24_fr; the two editions group flame retardants differently. Recycling, mostly of lead-acid batteries, supplied $us_rec of apparent consumption in 2025. USGS also writes: “$q_us_mine” Potential acquisitions for the government stockpile were $us_stock tonnes in fiscal year 2025. $s_mcs2026 $s_mcs2025</p>
 
   <h2>Uses and substitutes</h2>
-  <p>The Commission's 2023 study uses these shares for the EU: flame retardants $eu_fr, lead-acid batteries $eu_lab, lead alloys $eu_alloy, plastics (catalysts and stabilisers) $eu_plast, and glass and ceramics $eu_glass. It lists defence applications among the selected uses but gives them no share, and no world figure for ammunition or other military use was found. USGS expects that “$q_outlook” On substitutes it writes: “$q_subs” $s_ec2023 $s_myb2022 $s_mcs2026</p>
+  <p>The Commission's 2023 study uses these shares for the EU: flame retardants $eu_fr, lead-acid batteries $eu_lab, lead alloys $eu_alloy, plastics (catalysts and stabilisers) $eu_plast, and glass and ceramics $eu_glass. It lists defence applications among the selected uses but gives them no share, and no world figure for ammunition or other military use was found. USGS expects that “$q_outlook” On substitutes it writes: “$q_subs” Campine's statement of September 2026, quoted above, reports that some of its customers substituted other flame retardants when prices were high. $s_ec2023 $s_myb2022 $s_mcs2026</p>
 
   <h2>What remains open</h2>
-  <p>Mine output and trade are measured, with the disagreements shown above. Several things are not. No source gives refined antimony or oxide output by country, so the share of smelting held by China, Tajikistan, Oman or anyone else is not known; trade shares stand in for it and count re-exports. For Russia's 2024 output the two official sources give $bgs_ru24_t and $rev_ru_new tonnes, and the trade record does not show where it goes. The customs record does not separate oxide by purity, so the part of oxide trade under China's licence is not known. Stocks held by producers and buyers are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of the controls.</p>
+  <p>No source gives refined antimony output for every country, and no EU plant publishes its antimony output. Eurostat gives the EU's oxide output as a rounded total and France's own figure ($fr_ox25 tonnes in 2025); Belgium's is confidential, as Belgium's, Spain's and France's were from 2019 to 2024. The grade of the Turkish concentrate Italy imports, and who processes it, were not found. The antimony carried in antimonial lead and in finished goods is known only as a range or an old model estimate. For Russia's 2024 output the two official sources give $bgs_ru24_t and $rev_ru_new tonnes, and the trade record does not show where it goes. The customs record does not separate oxide by purity, so the part of oxide trade under China's licence is not known. Stocks held by producers and buyers are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of the controls.</p>
+
+  <h2>Revision note · 13 December 2026</h2>
+  <p>This revision adds what the EU imports, makes and exports, from Eurostat's trade and production records for 2019 to September 2026; the text of each customs line and what it holds; a register of the plants in the EU with capacity and output kept apart; the content factors and recycling indicators with their class; the quarterly record around China's controls, with dated company and agency statements; and the antimony carried in lead, as a Modelled range. The world sections of the review of 29 November 2026 are kept as they were, with two captions reworded as questions. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
 
   <h2>Revision note · 29 November 2026</h2>
   <p>The previous overview was headed “The metal in flame retardants and ammunition — and China just made it a lever”. It said that about half of antimony goes into flame retardants, listed night-vision and nuclear uses without a source, said that China refines most antimony worldwide and that the 2024 controls target refined antimony and trioxide, and gave China's mine share as 84% falling to 43% from British Geological Survey figures without naming them. This revision uses the USGS 2026 tables beside the British figures, shows that no public series measures refining by country, reads the export-control announcements in the original, and adds trade by weight for each form and six importing markets. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
@@ -146,7 +277,7 @@ $trade_rows
   <ul>
 $references
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/antimony_chain.json">evidence and calculations</a>, the <a href="out/antimony_exposure.json">trade by weight and by market</a> and the <a href="out/antimony_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous pages. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="data/README.md">European data tables</a> (<a href="data/eu_trade.json">EU trade by line, origin and member state</a>, <a href="data/eu_monthly.csv">monthly imports by origin</a>, <a href="data/members_monthly.csv">monthly imports by member state</a>, <a href="data/prodcom.json">sold production</a>, <a href="data/plants.json">plant register</a>, <a href="data/parameters.json">parameters and statements</a>), the <a href="out/antimony_chain.json">evidence and calculations</a>, the <a href="out/antimony_exposure.json">trade by weight and by market</a> and the <a href="out/antimony_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../export-controls">Export-controls study</a><br><a href="../defence-chain/defence-chain">Defence chain</a><br><a href="../tungsten-chain/tungsten-chain">Tungsten chain</a><br><a href="../gallium-chain/gallium-chain">Gallium chain</a></div><div><h4>Evidence</h4><a href="out/antimony_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

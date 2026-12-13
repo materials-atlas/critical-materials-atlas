@@ -50,6 +50,7 @@ def DATED(p):
 
 # (page, fact name, number printed) -> why it is allowed to differ
 ALLOW = {
+    ('antimony-chain/antimony-chain.html', 'top miner: antimony', 1): "the 1% in the title is China's share of EU imports of antimony METAL in 2025 (Eurostat), not a mine share; the check reads the h1 and the next sentence as one",
     ('refining.html', 'top miner: lithium', 35): "the IEA dataset's own mine share, labelled IEA, beside IEA refining",
     ('challenge.html', 'top miner: lithium', 35): "quotes the IEA figure of refining.html, labelled IEA",
     ('profile-tungsten.html', 'top miner: tungsten', 79): "the refining line's source note (source_ledger.json): "

@@ -1,6 +1,8 @@
 """Build the static graphite study and its evidence JSON.
 
-Inputs: evidence_inputs.json (source tables and quotations transcribed and checked 29 Nov 2026), article.html.in,
+Inputs: evidence_inputs.json (source tables and quotations transcribed and checked 29 Nov 2026, European sources added
+13 Dec 2026), article.html.in, the European tables in data/ (Eurostat Comext and PRODCOM extracts, the plant register,
+the legal texts of the customs lines and the accumulator figures shared with the battery study; see data/README.md),
 out/graphite_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py),
 out/graphite_trade.json (trade by value, written earlier by the shared extractor) and, read only, the atlas's
 export-controls results in ../out/export_controls.json and ../out/export_controls_origins.json. No network access.
@@ -9,12 +11,15 @@ Run from the repository root:
 """
 from __future__ import annotations
 
+import csv
+from collections import defaultdict
 from html import escape
 import json
 from pathlib import Path
 from string import Template
 
 HERE = Path(__file__).resolve().parent
+DATA = HERE / "data"
 INPUTS = HERE / "evidence_inputs.json"
 TEMPLATE = HERE / "article.html.in"
 EXPOSURE = HERE / "out" / "graphite_exposure.json"
@@ -32,7 +37,53 @@ EU_MEMBERS = ("Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czechia", 
               "Slovakia", "Slovenia", "Spain", "Sweden")
 SMALL = 500         # a market buying fewer tonnes than this gets no share in the table
 NAVY, TEAL, INK, RULE = "#15323a", "#0e7c74", "#1a1f24", "#e6e9e8"
+AMBER, GREY = "#b7791f", "#aab5ba"
 FONT = "font-family:Inter,system-ui,Segoe UI,Arial,sans-serif"
+DATE_TEXT = "13 December 2026"
+ISO = {"CN": "China", "MZ": "Mozambique", "MG": "Madagascar", "BR": "Brazil", "NO": "Norway", "IN": "India", "TZ": "Tanzania",
+       "CA": "Canada", "JP": "Japan", "US": "United States", "IS": "Iceland", "RU": "Russia", "UA": "Ukraine", "MX": "Mexico",
+       "CH": "Switzerland", "GB": "United Kingdom", "KR": "South Korea", "BA": "Bosnia and Herzegovina", "TR": "Turkey",
+       "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CY": "Cyprus", "CZ": "Czechia", "DE": "Germany", "DK": "Denmark",
+       "EE": "Estonia", "ES": "Spain", "FI": "Finland", "FR": "France", "GR": "Greece", "HR": "Croatia", "HU": "Hungary",
+       "IE": "Ireland", "IT": "Italy", "LT": "Lithuania", "LU": "Luxembourg", "LV": "Latvia", "MT": "Malta", "NL": "Netherlands",
+       "PL": "Poland", "PT": "Portugal", "RO": "Romania", "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia", "ME": "Montenegro",
+       "ID": "Indonesia", "MY": "Malaysia", "ZA": "South Africa", "TW": "Taiwan", "VN": "Vietnam", "LK": "Sri Lanka", "AU": "Australia"}
+EU_LINES = (("25041000", "Natural graphite in powder or flakes"), ("25049000", "Natural graphite, other"),
+            ("38011000", "Artificial graphite (to 2025)"), ("38011010", "Artificial graphite powders, ash 0.05% or less (from 2026)"),
+            ("38011090", "Artificial graphite, other (from 2026)"), ("38013000", "Carbonaceous pastes for electrodes"),
+            ("38019000", "Graphite and carbon preparations and semi-manufactures"), ("85451100", "Electrodes for electric furnaces"),
+            ("85451900", "Other electrodes of graphite or carbon"), ("68151900", "Articles of graphite or carbon, non-electrical"))
+
+
+def cn(code):
+    """CN 25041000 -> 2504 10 00."""
+    return f"{code[:4]} {code[4:6]} {code[6:]}"
+
+
+def name(iso):
+    return ISO.get(iso, iso)
+
+
+def read_csv(path):
+    with open(path, encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def kt(kg, places=1):
+    return f"{kg / 1e6:,.{places}f}"
+
+
+def tonnes(kg):
+    return f"{kg / 1000:,.0f}"
+
+
+def about(kg):
+    """A Modelled tonnage, rounded to the nearest thousand tonnes."""
+    return f"{round(kg / 1e6) * 1000:,}"
+
+
+def eur_m(eur):
+    return f"{eur / 1e6:,.1f}"
 
 
 def load(path):
@@ -184,6 +235,180 @@ def evaluate(inputs):
             "controls_study": study}
 
 
+def evaluate_europe(inputs, mine):
+    """EU imports, exports and output, the plant register, the episodes and the Modelled content of imported cells."""
+    n = lambda x: int(x) if x not in ("", None) else 0
+    lines = defaultdict(dict)
+    for r in read_csv(DATA / "eu_lines.csv"):
+        lines[r["line"]][r["period"]] = {"kg": n(r["kg"]), "eur": n(r["eur"]), "china_kg": n(r["china_kg"]), "china_eur": n(r["china_eur"]),
+                                         "months": n(r["months"]), "export_kg": n(r["export_kg"]) if r["export_kg"] else None,
+                                         "export_eur": n(r["export_eur"]) if r["export_eur"] else None}
+    origins = defaultdict(lambda: defaultdict(dict))
+    for r in read_csv(DATA / "eu_origins.csv"):
+        origins[r["line"]][r["period"]][r["origin"]] = (n(r["kg"]), n(r["eur"]))
+    monthly = defaultdict(lambda: defaultdict(dict))
+    for r in read_csv(DATA / "eu_monthly.csv"):
+        monthly[r["line"]][r["month"]][r["origin"]] = (n(r["kg"]), n(r["eur"]))
+    members = defaultdict(dict)
+    for r in read_csv(DATA / "importers.csv"):
+        members[(r["line"], r["period"], r["flow"])][r["importer"]] = (n(r["kg"]), n(r["eur"]), n(r["china_kg"]), n(r["china_eur"]))
+    members_m = defaultdict(dict)
+    for r in read_csv(DATA / "importers_monthly.csv"):
+        members_m[(r["line"], r["month"])][r["importer"]] = (n(r["kg"]), n(r["china_kg"]))
+    prodcom = defaultdict(dict)
+    for r in read_csv(DATA / "prodcom.csv"):
+        prodcom[(r["code"], r["year"])][r["country"]] = r
+    plants = load(DATA / "plants.json")
+    legal = load(DATA / "legal_lines.json")
+    emb = load(DATA / "embedded.json")
+
+    def summary(line, period):
+        row = lines[line][period]
+        named = sorted(((o, v) for o, v in origins[line][period].items() if len(o) == 2), key=lambda kv: -kv[1][0])
+        return {"kg": row["kg"], "eur": row["eur"], "eur_per_kg": row["eur"] / row["kg"], "china_mass": row["china_kg"] / row["kg"],
+                "china_value": row["china_eur"] / row["eur"], "top": [(o, v[0] / row["kg"]) for o, v in named[:3]],
+                "export_kg": row["export_kg"], "export_eur": row["export_eur"],
+                "net_kg": row["kg"] - row["export_kg"] if row["export_kg"] is not None else None, "months": row["months"]}
+
+    table = {}
+    for line, _ in EU_LINES:
+        period = "2026-01..09" if line in ("38011010", "38011090") else "2025"
+        table[line] = summary(line, period)
+    table["38011000_2026"] = None  # the old line has no 2026 months
+
+    def share_of_members(line, period, flow="import"):
+        rec = members[(line, period, flow)]
+        total = sum(v[0] for v in rec.values())
+        ranked = sorted(rec.items(), key=lambda kv: -kv[1][0])
+        return total, [(m, v[0] / total, (v[2] / v[0]) if (flow == "import" and v[0]) else None, v[1] / v[0] if v[0] else 0) for m, v in ranked]
+
+    importers = {k: share_of_members(*k) for k in (("25041000", "2025"), ("38011000", "2025"), ("38011010", "2026-01..09"),
+                                                  ("38011090", "2026-01..09"), ("85451100", "2025"))}
+    elec_exp_total, elec_exp = share_of_members("85451100", "2025", "export")
+
+    # PRODCOM, EU-27 and member states with a published figure
+    def pc(code, year):
+        rec = prodcom[(code, year)]
+        eu = rec["EU27"]
+        q = lambda r: n(r["quantity_kg"]) if r["quantity_kg"] else None
+        v = lambda r: n(r["value_eur"]) if r["value_eur"] else None
+        published = sorted(((c, q(r), v(r)) for c, r in rec.items() if c != "EU27" and (q(r) or v(r))), key=lambda x: -(x[1] or 0))
+        confidential = sorted(c for c, r in rec.items() if c != "EU27" and (r["quantity_flag"] == ":C" or r["value_flag"] == ":C"))
+        return {"kg": q(eu), "kg_flag": eu["quantity_flag"], "kg_base": n(eu["quantity_base"]) if eu["quantity_base"] else None,
+                "eur": v(eu), "eur_flag": eu["value_flag"], "eur_base": n(eu["value_base"]) if eu["value_base"] else None,
+                "export_kg": n(eu["export_kg"]), "import_kg": n(eu["import_kg"]), "published": published, "confidential": confidential}
+
+    prod = {"natural_2025": pc("08992310", "2025"), "natural_2024": pc("08992910", "2024"), "artificial_2025": pc("23991400", "2025"),
+            "artificial_2024": pc("23991400", "2024"), "electrodes_2025": pc("27901330", "2025"),
+            "electrodes_series": {y: pc("27901330", y)["kg"] for y in ("2019", "2020", "2021", "2022", "2023", "2024")}}
+    prod["electrodes_series"]["2025"] = prod["electrodes_2025"]["kg"]
+    prod["electrodes_exports"] = {y: pc("27901330", y)["export_kg"] for y in ("2019", "2020", "2021", "2022", "2023", "2024")}
+    prod["electrodes_exports"]["2025"] = prod["electrodes_2025"]["export_kg"]
+
+    # mine output in Europe, USGS 2026 edition (2025 estimates)
+    rows25 = mine["2025"]["rows"]
+    eu_mine = {"Germany": rows25["Germany"], "Austria": rows25["Austria"]}
+    eu_mine_total = sum(eu_mine.values())
+
+    # episode 1: China's licensing from 1 December 2023
+    def window(line, origin, first, last):
+        return sum(v.get(origin, (0, 0))[0] for m, v in monthly[line].items() if first <= m <= last)
+
+    ep = {"art_after": window("38011000", "CN", "2023-12", "2024-05"), "art_before": window("38011000", "CN", "2022-12", "2023-05"),
+          "nat_after": window("25041000", "CN", "2023-12", "2024-05"), "nat_before": window("25041000", "CN", "2022-12", "2023-05"),
+          "nat_jan24": monthly["25041000"]["2024-01"]["CN"][0], "nat_mar24": monthly["25041000"]["2024-03"]["CN"][0]}
+    ep["art_change"] = ep["art_after"] / ep["art_before"] - 1
+    ep["nat_change"] = ep["nat_after"] / ep["nat_before"] - 1
+    mw = defaultdict(lambda: [0, 0])
+    for (line, month), rec in members_m.items():
+        if line != "25041000":
+            continue
+        for m, (kg, ckg) in rec.items():
+            if "2022-12" <= month <= "2023-05":
+                mw[m][0] += ckg
+            elif "2023-12" <= month <= "2024-05":
+                mw[m][1] += ckg
+    ep["members"] = sorted(((m, v[0], v[1]) for m, v in mw.items() if v[0] + v[1] >= 100000), key=lambda x: -x[2])
+    jan = members_m[("25041000", "2024-01")]
+    ep["jan24_members"] = sorted(((m, v[1]) for m, v in jan.items() if v[1] >= 200000), key=lambda x: -x[1])
+    uv = {y: lines["38011000"][y]["china_eur"] / lines["38011000"][y]["china_kg"] for y in ("2022", "2023", "2024", "2025")}
+    uv["2026-01..09"] = ((lines["38011010"]["2026-01..09"]["china_eur"] + lines["38011090"]["2026-01..09"]["china_eur"])
+                         / (lines["38011010"]["2026-01..09"]["china_kg"] + lines["38011090"]["2026-01..09"]["china_kg"]))
+    ep["china_artificial_eur_per_kg"] = uv
+    flake_cn = {mo: v["CN"][0] for mo, v in monthly["25041000"].items()}
+    post = [k for mo, k in flake_cn.items() if "2025-11" <= mo <= "2026-09"]
+    pre = [k for mo, k in flake_cn.items() if "2025-01" <= mo <= "2025-10"]
+    ep["post_range"], ep["pre_range"] = (min(post), max(post)), (min(pre), max(pre))
+
+    # episode 2: Mozambique's flake to the EU
+    mz = {y: origins["25041000"][y].get("MZ", (0, 0))[0] for y in ("2022", "2023", "2024", "2025")}
+    mg = {y: origins["25041000"][y].get("MG", (0, 0))[0] for y in ("2022", "2023", "2024", "2025")}
+    mz_zero = [m for m in sorted(monthly["25041000"]) if "2025-01" <= m <= "2025-12" and monthly["25041000"][m]["MZ"][0] == 0]
+    moz = {"mz": mz, "mg": mg, "mz_zero_months": mz_zero, "total": {y: lines["25041000"][y]["kg"] for y in ("2022", "2023", "2024", "2025")}}
+
+    # Modelled: graphite inside imported lithium-ion accumulators, one factor at a time
+    acc = emb["accumulators_85076000"]["2025"]
+    c = emb["content"]
+    id3 = c["id3_teardown"]
+    cell_kg = id3["energy_wh"] / id3["cell_wh_per_kg"]
+    shares = {"low": c["greet2023_lfp"]["graphite_share"], "central": c["greet2023_nmc811"]["graphite_share"],
+              "high": id3["anode_coating_g"] / 1000 / cell_kg}
+    direct = lines["25041000"]["2025"]["kg"] + lines["38011000"]["2025"]["kg"]
+    embedded = {"acc_kg": acc["kg"], "acc_china_kg": acc["china_kg"], "shares": shares, "cell_kg": cell_kg,
+                "graphite_kg": {k: acc["kg"] * s for k, s in shares.items()}, "direct_kg": direct,
+                "kg_per_kwh": {"nmc811": c["greet2023_nmc811"]["graphite_share"] * 1000 / c["greet2023_nmc811"]["wh_per_kg"],
+                               "lfp": c["greet2023_lfp"]["graphite_share"] * 1000 / c["greet2023_lfp"]["wh_per_kg"]}}
+
+    ps = plants["plants"]
+    anode_operating_eu = [p for p in ps if p["stage"] == "processing and anode material" and p["group"] == "EU-27" and p["status"].startswith("operating")]
+    E = {"table": table, "importers": importers, "electrode_exports": {"total_kg": elec_exp_total, "by_member": elec_exp},
+         "prod": prod, "eu_mine": eu_mine, "eu_mine_total": eu_mine_total, "norway_mine": [mine["2024"]["rows"]["Norway"], rows25["Norway"]],
+         "episode": ep, "mozambique": moz, "embedded": embedded, "plants": plants, "legal": legal, "monthly": monthly,
+         "flake_2022_kg": lines["25041000"]["2022"]["kg"], "artificial_2022_kg": lines["38011000"]["2022"]["kg"],
+         "artificial_2023_kg": lines["38011000"]["2023"]["kg"],
+         "artificial_2019_china": lines["38011000"]["2019"]["china_kg"] / lines["38011000"]["2019"]["kg"], "anode_operating_eu": [p["operator"] for p in anode_operating_eu]}
+
+    t = table
+    nl = next(x for x in elec_exp if x[0] == "NL")
+    es = next(x for x in elec_exp if x[0] == "ES")
+    checks = [
+        (t["38011000"]["kg"] == 116045989 and round(1000 * t["38011000"]["china_mass"]) == 701, "EU artificial graphite imports in 2025 are no longer 116,046 t, 70.1% Chinese (the battery study's figure)"),
+        (t["25041000"]["kg"] == 65283849 and round(1000 * t["25041000"]["china_mass"]) == 339, "EU natural flake imports in 2025 are no longer 65,284 t, 33.9% Chinese (the battery study's figure)"),
+        (round(t["38011010"]["kg"] / 1000) == 16630, "the low-ash powder line no longer holds 16,630 t in January to September 2026"),
+        (t["38011010"]["china_mass"] > 0.96 and importers[("38011010", "2026-01..09")][1][0][0] == "PL" and importers[("38011010", "2026-01..09")][1][0][1] > 0.9,
+         "low-ash artificial graphite powders are no longer over 96% Chinese and over 90% declared in Poland"),
+        (E["flake_2022_kg"] > 1.8 * t["25041000"]["kg"], "EU flake imports in 2025 are no longer below 55% of 2022"),
+        (t["85451100"]["export_kg"] > 4 * t["85451100"]["kg"], "EU exports of furnace electrodes are no longer more than four times its imports"),
+        (t["85451100"]["export_eur"] > t["85451100"]["eur"], "EU exports of furnace electrodes are no longer above its imports by value"),
+        (t["38011000"]["eur"] == max(t[c]["eur"] for c, _ in EU_LINES if t[c]["months"] == 12), "artificial graphite is no longer the graphite line of largest value"),
+        (nl[1] > 0.6 and elec_exp_total and nl[3] < 1.0 and es[3] > 2.5 and t["85451100"]["export_kg"] - nl[1] * elec_exp_total > t["85451100"]["kg"],
+         "the Netherlands' low-value electrode exports, or the rest of the EU's surplus on the line, have changed"),
+        (prod["electrodes_2025"]["kg"] == 270000000 and prod["electrodes_2025"]["kg_flag"] == ":R" and prod["electrodes_2025"]["kg_base"] == 30000000,
+         "PRODCOM furnace electrodes 2025 is no longer 270,000 t rounded to 30,000 t"),
+        (prod["electrodes_series"]["2022"] < prod["electrodes_exports"]["2022"] and prod["electrodes_series"]["2023"] < prod["electrodes_exports"]["2023"],
+         "PRODCOM electrode output is no longer below recorded exports in 2022 and 2023"),
+        (prod["natural_2025"]["kg"] == 300000000 and prod["natural_2025"]["eur"] / prod["natural_2025"]["kg"] < 0.15 < t["25041000"]["eur_per_kg"],
+         "PRODCOM natural graphite 2025 is no longer 300,000 t at under EUR 0.15 a kilogram"),
+        (eu_mine_total < 1000 and E["norway_mine"][1] > 5 * eu_mine_total, "EU mine output is no longer under 1,000 t, or Norway's no longer five times it"),
+        (prod["artificial_2025"]["kg"] == 90000000 and prod["artificial_2025"]["kg_base"] == 30000000, "PRODCOM artificial graphite 2025 is no longer 90,000 t rounded to 30,000 t"),
+        (round(1000 * ep["art_change"]) == -223 and round(1000 * ep["nat_change"]) == 389 and round(ep["nat_jan24"] / 1000) == 6522,
+         "the December 2023 to May 2024 windows no longer match the battery study (-22.3%, +38.9%, 6,522 t)"),
+        (round(ep["nat_mar24"] / 1000) == 489, "Chinese flake in March 2024 is no longer 489 t"),
+        (uv["2023"] > 5.5 and uv["2025"] < 3.1, "the unit value of Chinese artificial graphite no longer fell from over EUR 5.5 to under EUR 3.1 a kilogram"),
+        (mz["2024"] > 6 * mz["2025"] and mg["2025"] > mz["2025"] and {"2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08"} <= set(mz_zero),
+         "Mozambique's flake to the EU no longer fell sixfold with no shipment from March to August 2025"),
+        (embedded["graphite_kg"]["low"] > direct, "graphite inside imported accumulators (Modelled, low end) is no longer above direct imports"),
+        (0.30 < shares["high"] < 0.33 and shares["low"] < shares["central"] < shares["high"], "the content shares have changed"),
+        (sorted(E["anode_operating_eu"]) == ["Graphit Kropfmühl", "Hycamite (methane pyrolysis)", "Talga (qualification plant)"],
+         "the operating EU entries at the processing and anode stage have changed; the text names three"),
+        (plants["strategic_projects"]["eu_2025"]["graphite"] == 11 and plants["strategic_projects"]["eu_2026"]["graphite"] == 4, "the strategic-project counts have changed"),
+    ]
+    for ok, message in checks:
+        if not ok:
+            raise SystemExit("graphite page text no longer matches the European data: " + message)
+    return E
+
+
 def fr_check(ex, last, inputs):
     """Mozambique's recorded flake exports in the last trade year exceed the 2024 output in the 2026 USGS table."""
     return ex["by_year"][last]["flake_destinations"]["Mozambique"]["tonnes"] > inputs["mine_production"]["rows"]["Mozambique"][0]
@@ -191,7 +416,207 @@ def fr_check(ex, last, inputs):
 
 def link(sources, key, label=None):
     s = sources[key]
+    if not s.get("url"):
+        return f'{escape(label or s["title"])}.'
     return f'<a href="{escape(s["url"], quote=True)}">{escape(label or s["title"])}</a>.'
+
+
+def chart_monthly(E):
+    """EU-27 monthly imports of natural graphite in powder or flakes from China, Madagascar and Mozambique."""
+    m = E["monthly"]["25041000"]
+    months = [k for k in sorted(m) if "2022-01" <= k <= "2026-09"]
+    series = (("CN", "China", NAVY), ("MG", "Madagascar", TEAL), ("MZ", "Mozambique", AMBER))
+    left, top, w, h = 46, 34, 520, 210
+    ymax = 7000
+    x = lambda i: left + w * i / (len(months) - 1)
+    y = lambda kg: top + h - h * min(kg / 1000, ymax) / ymax
+    parts = [f'<line x1="{left}" x2="{left + w}" y1="{top + h}" y2="{top + h}" stroke="{RULE}"/>']
+    for v in range(0, ymax + 1, 1000):
+        parts.append(f'<line x1="{left}" x2="{left + w}" y1="{y(v * 1000):.1f}" y2="{y(v * 1000):.1f}" stroke="{RULE}" stroke-width="0.6"/>'
+                     f'<text x="{left - 6}" y="{y(v * 1000) + 4:.1f}" fill="{INK}" text-anchor="end">{v:,}</text>')
+    for i, k in enumerate(months):
+        if k.endswith("-01"):
+            parts.append(f'<text x="{x(i):.1f}" y="{top + h + 16}" fill="{INK}" text-anchor="middle">{k[:4]}</text>')
+    for k, label in (("2023-12", "Licensing applies, 1 Dec 2023"), ("2025-06", "Balama restart reported, June 2025")):
+        i = months.index(k)
+        parts.append(f'<line x1="{x(i):.1f}" x2="{x(i):.1f}" y1="{top - 4}" y2="{top + h}" stroke="{GREY}" stroke-dasharray="3 3"/>'
+                     f'<text x="{x(i) + 3:.1f}" y="{top - 6}" fill="{INK}" font-size="11">{escape(label)}</text>')
+    for iso, label, colour in series:
+        pts = " ".join(f"{x(i):.1f},{y(m[k][iso][0]):.1f}" for i, k in enumerate(months))
+        parts.append(f'<polyline points="{pts}" fill="none" stroke="{colour}" stroke-width="1.8"><title>{label}, tonnes a month</title></polyline>')
+        for i, k in enumerate(months):
+            parts.append(f'<circle cx="{x(i):.1f}" cy="{y(m[k][iso][0]):.1f}" r="2" fill="{colour}"><title>{label}, {k}: {tonnes(m[k][iso][0])} t</title></circle>')
+    # last values, moved apart so that the labels do not overlap
+    ends = sorted(((y(m[months[-1]][iso][0]) + 4, tonnes(m[months[-1]][iso][0]), colour) for iso, _, colour in series), key=lambda e: e[0])
+    placed = []
+    for ypos, text, colour in ends:
+        if placed and ypos - placed[-1] < 13:
+            ypos = placed[-1] + 13
+        placed.append(ypos)
+        parts.append(f'<text x="{left + w + 4}" y="{ypos:.1f}" fill="{colour}">{text}</text>')
+    legend = "".join(f'<rect x="{left + 150 * j}" y="{top + h + 26}" width="10" height="10" fill="{c}"/><text x="{left + 150 * j + 14}" y="{top + h + 35}" fill="{INK}">{l}</text>'
+                     for j, (_, l, c) in enumerate(series))
+    return (f'<svg viewBox="0 0 620 {top + h + 44}" role="img" aria-label="EU monthly imports of natural graphite in powder or flakes from China, Madagascar and Mozambique, tonnes" '
+            f'style="{FONT};font-size:12px">' + "".join(parts) + legend + "</svg>")
+
+
+def render_europe(inputs, E):
+    """Values for the European sections of the page."""
+    t, imp, prod, ep, moz, emb = E["table"], E["importers"], E["prod"], E["episode"], E["mozambique"], E["embedded"]
+    eq = inputs["europe_quotes"]
+    q = lambda text: escape(text, quote=False)
+
+    def origins_text(s):
+        return ", ".join(f"{name(o)} {pct(v, 1)}" for o, v in s["top"])
+
+    line_rows = []
+    for code, label in EU_LINES:
+        s = t[code]
+        period = "Jan to Sep 2026" if s["months"] == 9 else "2025"
+        line_rows.append(row(f"{label} ({cn(code)})", [period, tonnes(s["kg"]), eur_m(s["eur"]), f'{s["eur_per_kg"]:.2f}', pct(s["china_mass"], 1),
+                                                       pct(s["china_value"], 1), origins_text(s), tonnes(s["export_kg"]) if s["export_kg"] is not None else "not yet annual"]))
+    member_rows = []
+    for (code, period), label in ((("25041000", "2025"), "Natural graphite in powder or flakes"), (("38011000", "2025"), "Artificial graphite"),
+                                  (("38011010", "2026-01..09"), "Artificial graphite powders, ash 0.05% or less"),
+                                  (("38011090", "2026-01..09"), "Artificial graphite, other"), (("85451100", "2025"), "Electrodes for electric furnaces")):
+        total, ranked = imp[(code, period)]
+        cells = "; ".join(f"{name(m)} {pct(s, 1)} (China {pct(c, 0)})" for m, s, c, _ in ranked[:4])
+        member_rows.append(row(f"{label} ({cn(code)})", ["Jan to Sep 2026" if period != "2025" else "2025", tonnes(total), cells]))
+
+    legal_rows = []
+    finer = {"25041000": "US: 2504.10.1000 (crystalline flake) and 2504.10.5000; China: 2504101000, 2504109100 (control-list codes)",
+             "38011000": "Split in the EU from 2026 (next two rows); US: 3801.10.5010 and .5090 from 1 January 2025; China: 3801100030 for high purity, strength and density",
+             "38011010": "New on 1 January 2026", "38011090": "New on 1 January 2026",
+             "85451100": "None found in the EU line; the WCO text is the same six-digit subheading"}
+    for r in E["legal"]["eu"]:
+        if r["code"] in ("25041000", "38011000", "38011010", "38011090", "38019000", "85451100"):
+            legal_rows.append(f'<tr><th scope="row">{cn(r["code"])}</th><td>{escape(r["text"])}</td><td>{escape(r["holds"])}</td>'
+                              f'<td>{escape(finer.get(r["code"], "No finer EU line"))}</td></tr>')
+
+    def pc_row(label, code, p, year):
+        kg = f'{tonnes(p["kg"])}' + (f' (rounded to {tonnes(p["kg_base"])})' if p["kg_flag"] == ":R" and p["kg_base"] else " (estimate)" if p["kg_flag"] == ":E" else "")
+        eur = f'{eur_m(p["eur"])}' + (f' (rounded to {eur_m(p["eur_base"])})' if p["eur_flag"] == ":R" and p["eur_base"] else " (estimate)" if p["eur_flag"] == ":E" else "")
+        pub = ", ".join(f'{name(c)} {tonnes(k) + " t" if k else "value only"}' for c, k, v in p["published"][:4]) or "none"
+        return row(f"{label} ({code[:2]}.{code[2:4]}.{code[4:6]}.{code[6:]})", [year, kg, eur, pub, ", ".join(name(c) for c in p["confidential"]) or "none",
+                                                                                 tonnes(p["import_kg"]), tonnes(p["export_kg"])])
+
+    prodcom_rows = [pc_row("Natural graphite", "08992310", prod["natural_2025"], "2025"),
+                    pc_row("Artificial graphite, colloidal graphite and preparations", "23991400", prod["artificial_2025"], "2025"),
+                    pc_row("Carbon electrodes for furnaces", "27901330", prod["electrodes_2025"], "2025")]
+
+    stage_names = {"mine": "Natural graphite mines", "processing and anode material": "Processing, spherical graphite and anode material",
+                   "electrodes and specialty graphite": "Synthetic graphite, electrodes and specialty graphite"}
+    plant_rows = []
+    for stage, title in stage_names.items():
+        for group in ("EU-27", "Norway and Switzerland"):
+            ps = [p for p in E["plants"]["plants"] if p["stage"] == stage and p["group"] == group]
+            if not ps:
+                continue
+            plant_rows.append(f'<tr><th scope="rowgroup" colspan="4" class="grp">{escape(title)}: {escape(group)}</th></tr>')
+            for p in ps:
+                plant_rows.append(f'<tr><th scope="row">{escape(p["operator"])}<br><span class="note">{escape(p["place"])}, {escape(p["country"])}</span></th>'
+                                  f'<td>{escape(p["status"])} <span class="note">({escape(p["status_class"])}, {escape(str(p["status_date"]))})</span></td>'
+                                  f'<td>{escape(p["capacity"] or "not published")}</td><td>{escape(p["output"] or "not published")}</td></tr>')
+
+    c = inputs["controls"]["no39"]
+    pr = inputs["processing"]
+    practice = [
+        ("Purity of spherical purified graphite", "99.95%", "USGS Minerals Yearbook 2022, definition", "official definition"),
+        ("EU line for high-purity artificial graphite powders", "ash 0.05% or less", "Combined Nomenclature 2026", "legal threshold of a customs line"),
+        ("China's licence threshold for artificial graphite", "purity above 99.9%, flexural strength above 30 MPa, density above 1.73 g/cm3", "Announcement 2023 No. 39", "legal threshold"),
+        ("Flake per tonne of refined natural anode material", f"about {700 / 280:.1f} t (700 kt for 280 kt)", "IEA, 2025", "agency equivalence, not a plant yield"),
+        ("Graphite in a car battery pack, by mass", f'{pct(emb["shares"]["low"], 1)} (LFP) to {pct(emb["shares"]["central"], 1)} (NMC811); {emb["kg_per_kwh"]["nmc811"]:.3f} to {emb["kg_per_kwh"]["lfp"]:.3f} kg per kWh',
+         "Argonne GREET 2023, via the battery study", "design model, no factory scrap"),
+        ("Anode coating in one measured car cell", f'{pct(emb["shares"]["high"], 1)} of cell mass (includes binder and conductive additive)', "Volkswagen ID.3 cell teardown, via the battery study", "measurement, one cell"),
+        ("Time to qualify a new anode-material supplier", "“may take at least two to three years to obtain”", "US International Trade Commission, 2026, via the battery study", "official finding (United States)"),
+        ("Utilisation of graphite electrode plants", "64% in the third quarter of 2026, 68% in the first nine months", "GrafTech, three plants of which two in the EU", "company statement"),
+    ]
+    practice_rows = [row(a, [b, cc, d], numeric=False) for a, b, cc, d in practice]
+
+    ep_rows = [row(name(m), [tonnes(a), tonnes(b), (f"{b / a - 1:+.0%}" if a else "from zero")]) for m, a, b in ep["members"]]
+    acc = emb["acc_kg"]
+    g = emb["graphite_kg"]
+    emb_rows = [
+        row("Lithium-ion accumulators imported, 2025 (CN 8507 60 00)", [f"{tonnes(acc)} t", "official statistic, Comext (same figure as the battery study)"], numeric=False),
+        row("Graphite share of mass, central: car pack, NMC811 (GREET 2023)", [pct(emb["shares"]["central"], 1), f'about {about(g["central"])} t of graphite'], numeric=False),
+        row("Low: car pack, LFP (GREET 2023)", [pct(emb["shares"]["low"], 1), f'about {about(g["low"])} t'], numeric=False),
+        row("High: anode coating of one measured cell (ID.3); a cell, not a pack", [pct(emb["shares"]["high"], 1), f'about {about(g["high"])} t'], numeric=False),
+        row("For scale: direct imports of the two main graphite lines, 2025 (CN 2504 10 00 and 3801 10 00)", [f'{tonnes(emb["direct_kg"])} t', "official statistic"], numeric=False),
+    ]
+
+    nat25, nat24 = prod["natural_2025"], prod["natural_2024"]
+    el, ex = prod["electrodes_2025"], E["electrode_exports"]
+    nl = next(x for x in ex["by_member"] if x[0] == "NL")
+    es = next(x for x in ex["by_member"] if x[0] == "ES")
+    fr = next(x for x in ex["by_member"] if x[0] == "FR")
+    art = prod["artificial_2025"]
+    pub = dict((cc, (k, v)) for cc, k, v in art["published"])
+    elpub = dict((cc, (k, v)) for cc, k, v in el["published"])
+    no_series = [r for r in read_csv(DATA / "eu_lines.csv") if r["line"] == "25049000"]
+    no23 = next(int(r["kg"]) for r in no_series if r["period"] == "2023")
+    no_other_max = max(int(r["kg"]) for r in no_series if r["period"] not in ("2023",))
+    no_row = next(r for r in read_csv(DATA / "eu_origins.csv") if r["line"] == "25049000" and r["period"] == "2023" and r["origin"] == "NO")
+    no_origin23, no_eur23 = int(no_row["kg"]), int(no_row["eur"])
+    pl_low = imp[("38011010", "2026-01..09")][1][0]
+    sp = E["plants"]["strategic_projects"]
+    vals = {
+        "date_text": DATE_TEXT,
+        "eu_line_rows": "\n".join(line_rows), "eu_member_rows": "\n".join(member_rows), "legal_rows": "\n".join(legal_rows),
+        "prodcom_rows": "\n".join(prodcom_rows), "plant_rows": "\n".join(plant_rows), "practice_rows": "\n".join(practice_rows),
+        "episode_rows": "\n".join(ep_rows), "embedded_rows": "\n".join(emb_rows), "chart_monthly": chart_monthly(E),
+        "art_t": tonnes(t["38011000"]["kg"]), "art_cn": pct(t["38011000"]["china_mass"], 1), "art_cn_v": pct(t["38011000"]["china_value"], 1),
+        "art_t22": tonnes(E["artificial_2022_kg"]), "art_t23": tonnes(E["artificial_2023_kg"]),
+        "eu_fl_t": tonnes(t["25041000"]["kg"]), "eu_fl_cn": pct(t["25041000"]["china_mass"], 1), "fl_t22": tonnes(E["flake_2022_kg"]),
+        "fl_top": origins_text(t["25041000"]), "art_top": origins_text(t["38011000"]),
+        "low_t": tonnes(t["38011010"]["kg"]), "low_cn": pct(t["38011010"]["china_mass"], 1), "low_pl": pct(pl_low[1], 1),
+        "low_uv": f'{t["38011010"]["eur_per_kg"]:.2f}', "oth_t": tonnes(t["38011090"]["kg"]), "oth_cn": pct(t["38011090"]["china_mass"], 1),
+        "oth_uv": f'{t["38011090"]["eur_per_kg"]:.2f}',
+        "el_imp": tonnes(t["85451100"]["kg"]), "el_exp": tonnes(t["85451100"]["export_kg"]), "eu_el_cn": pct(t["85451100"]["china_mass"], 1),
+        "el_top": origins_text(t["85451100"]), "eu_el_nl": pct(nl[1], 1), "el_nl_uv": f"{nl[3]:.2f}", "el_es": pct(es[1], 1), "el_es_uv": f"{es[3]:.2f}",
+        "el_fr_uv": f"{fr[3]:.2f}", "el_exp_rest": tonnes(t["85451100"]["export_kg"] - nl[1] * ex["total_kg"]),
+        "el_prod": tonnes(el["kg"]), "el_prod_base": tonnes(el["kg_base"]), "el_prod_eur": eur_m(el["eur"]),
+        "el_es_t": tonnes(elpub["ES"][0]), "el_fr_t": tonnes(elpub["FR"][0]), "el_sk_t": tonnes(elpub["SK"][0]),
+        "el_conf": ", ".join(name(cc) for cc in el["confidential"]),
+        "el_p22": tonnes(prod["electrodes_series"]["2022"]), "el_x22": tonnes(prod["electrodes_exports"]["2022"]),
+        "el_p19": tonnes(prod["electrodes_series"]["2019"]), "el_p23": tonnes(prod["electrodes_series"]["2023"]),
+        "paste_t": tonnes(t["38013000"]["kg"]), "paste_top": origins_text(t["38013000"]), "paste_exp": tonnes(t["38013000"]["export_kg"]),
+        "prep_t": tonnes(t["38019000"]["kg"]), "prep_top": origins_text(t["38019000"]), "prep_uv": f'{t["38019000"]["eur_per_kg"]:.2f}',
+        "oel_t": tonnes(t["85451900"]["kg"]), "oel_cn": pct(t["85451900"]["china_mass"], 1), "oel_uv": f'{t["85451900"]["eur_per_kg"]:.2f}',
+        "art68_t": tonnes(t["68151900"]["kg"]), "art68_eur": eur_m(t["68151900"]["eur"]), "art68_cn": pct(t["68151900"]["china_mass"], 1),
+        "art68_exp": tonnes(t["68151900"]["export_kg"]),
+        "no23_t": tonnes(no23), "no23_no": tonnes(no_origin23), "no23_no_eur": f"{no_eur23:,}", "no_other_max": tonnes(no_other_max),
+        "art_exp": tonnes(t["38011000"]["export_kg"]),
+        "fl_exp": tonnes(t["25041000"]["export_kg"]), "fl_uv": f'{t["25041000"]["eur_per_kg"]:.2f}', "art_uv": f'{t["38011000"]["eur_per_kg"]:.2f}',
+        "eu_mine_de": f'{E["eu_mine"]["Germany"]:,}', "eu_mine_at": f'{E["eu_mine"]["Austria"]:,}', "eu_mine_total": f'{E["eu_mine_total"]:,}',
+        "no_mine24": f'{E["norway_mine"][0]:,}', "no_mine25": f'{E["norway_mine"][1]:,}',
+        "nat_prod": tonnes(nat25["kg"]), "nat_prod_base": tonnes(nat25["kg_base"]), "nat_prod_eur": eur_m(nat25["eur"]),
+        "nat_prod_uv": f'{nat25["eur"] / nat25["kg"]:.2f}', "nat_prod24": tonnes(nat24["kg"]),
+        "nat_conf": ", ".join(name(cc) for cc in nat25["confidential"]),
+        "nat_pub": "; ".join(f'{name(cc)} {tonnes(k)} t' for cc, k, v in nat25["published"] if k),
+        "art_prod": tonnes(art["kg"]), "art_prod_base": tonnes(art["kg_base"]), "art_prod_eur": eur_m(art["eur"]),
+        "art_de_t": tonnes(pub["DE"][0]), "art_de_eur": eur_m(pub["DE"][1]), "art_de_uv": f'{pub["DE"][1] / pub["DE"][0]:.0f}',
+        "art_pl_t": tonnes(pub["PL"][0]), "art_es_t": tonnes(pub["ES"][0]), "art_conf": ", ".join(name(cc) for cc in art["confidential"]),
+        "sp25": sp["eu_2025"]["graphite"], "sp25_total": sp["eu_2025"]["total"], "sp26": sp["eu_2026"]["graphite"], "sp26_total": sp["eu_2026"]["total"],
+        "q_sp25": q(sp["eu_2025"]["quote"]), "q_sp26": q(sp["eu_2026"]["quote"]),
+        "ep_art": f'{-ep["art_change"]:.1%}', "ep_nat": f'{ep["nat_change"]:.1%}', "ep_jan": tonnes(ep["nat_jan24"]), "ep_mar": tonnes(ep["nat_mar24"]),
+        "ep_art_a": tonnes(ep["art_after"]), "ep_art_b": tonnes(ep["art_before"]), "ep_nat_a": tonnes(ep["nat_after"]), "ep_nat_b": tonnes(ep["nat_before"]),
+        "ep_jan_members": ", ".join(f"{name(m)} {tonnes(k)} t" for m, k in ep["jan24_members"]),
+        "uv23": f'{ep["china_artificial_eur_per_kg"]["2023"]:.2f}', "uv22": f'{ep["china_artificial_eur_per_kg"]["2022"]:.2f}',
+        "uv25": f'{ep["china_artificial_eur_per_kg"]["2025"]:.2f}', "uv26": f'{ep["china_artificial_eur_per_kg"]["2026-01..09"]:.2f}',
+        "mz24": tonnes(moz["mz"]["2024"]), "mz25": tonnes(moz["mz"]["2025"]), "mz22": tonnes(moz["mz"]["2022"]), "eu_mg25": tonnes(moz["mg"]["2025"]),
+        "eu_mg24": tonnes(moz["mg"]["2024"]), "fl_t24": tonnes(moz["total"]["2024"]),
+        "acc_t": tonnes(acc), "acc_cn": pct(emb["acc_china_kg"] / acc, 1), "g_low": about(g["low"]), "g_mid": about(g["central"]), "g_high": about(g["high"]),
+        "direct_t": tonnes(emb["direct_kg"]), "cell_g": f'{emb["cell_kg"] * 1000:,.0f}',
+        "q_iea26_mine": q(eq["iea26_mine_share"]), "q_iea26_balama": q(eq["iea26_balama"]), "q_iea26_restr": q(eq["iea26_restrictions"]),
+        "q_iea26_scaled": q(eq["iea26_scaled_back"]), "q_iea26_prices": q(eq["iea26_prices"]), "q_iea26_over": q(eq["iea26_oversupply"]),
+        "q_iea26_equip": q(eq["iea26_equipment"]), "q_iea26_susp": q(eq["iea26_suspended"]),
+        "q_us_lines": q(E["legal"]["us"]["quote_lines"]), "q_us_split": q(E["legal"]["us"]["quote_split"]), "q_us_mixed": q(E["legal"]["us"]["quote_mixed"]),
+        "q_us_surface": q(E["legal"]["us"]["quote_surface"]),
+        "art_cn19": pct(E["artificial_2019_china"], 1), "nat_fr": tonnes(dict((cc, k) for cc, k, v in nat25["published"])["FR"]),
+        "post_min": tonnes(ep["post_range"][0]), "post_max": tonnes(ep["post_range"][1]),
+        "pre_min": tonnes(ep["pre_range"][0]), "pre_max": tonnes(ep["pre_range"][1]),
+    }
+    return vals
 
 
 def chart_china(trade):
@@ -218,13 +643,15 @@ def chart_china(trade):
 def deck(r):
     m24, fl, sy = r["mine"]["2024"], r["trade_by_weight"]["flake"], r["trade_by_weight"]["synthetic"]
     lo = min(sy["markets"][m]["from_china"] for m in ("Japan", "South Korea", "India"))
-    return (f'On USGS figures, {pct(m24["share"]["China"])} of the natural graphite mined in 2024 came from China, and the IEA puts over 95% of '
-            f'battery-grade graphite there. By weight, China sold {pct(fl["leader_share"])} of the natural flake traded in {r["trade_year"]} and '
+    return (f'On USGS figures, {pct(m24["share"]["China"])} of the natural graphite mined in 2024 came from China, and the IEA puts China’s share of battery-grade '
+            f'graphite production in 2024 above 95%. By weight, China sold {pct(fl["leader_share"])} of the natural flake traded in {r["trade_year"]} and '
             f'{pct(sy["leader_share"])} of the synthetic graphite, up from {pct(sy["china_share_by_year"][str(r["base_year"])])} in {r["base_year"]}; '
-            f'Japan, South Korea and India bought {pct(lo)} or more of their synthetic graphite from China.')
+            f'Japan, South Korea and India bought {pct(lo)} or more of their synthetic graphite imports from China.')
 
 
-def render(inputs, r):
+def render(inputs, r, E=None):
+    if E is None:
+        E = evaluate_europe(inputs, r["mine"])
     src = inputs["sources"]
     mine, rev, bt, bgs, trade, fr, study = r["mine"], r["revision"], r["by_type_2022"], r["bgs_2024"], r["trade_by_weight"], r["flake_routes"], r["controls_study"]
     pr, ctl, us, eun, ce = inputs["processing"], inputs["controls"], inputs["united_states"], inputs["european_union"], inputs["china_exports_2024_usgs"]
@@ -363,14 +790,24 @@ def render(inputs, r):
         "eu_gl": ", ".join(f"{c} {pct(v)}" for c, v in eun["global_supply"].items()), "eu_src": ", ".join(f"{c} {pct(v)}" for c, v in eun["eu_sourcing"].items()),
         "eu_ir": pct(eun["import_reliance"]), "eu_eol": pct(eun["eol_rir"]),
         "trade_rows": "\n".join(trade_rows), "value_year": tyear,
-        "references": "\n".join(f'    <li><a href="{escape(s["url"], quote=True)}">{escape(s["title"])}</a> · {escape(s["vintage"])}</li>' for s in src.values()),
+        "references": "\n".join((f'    <li><a href="{escape(s["url"], quote=True)}">{escape(s["title"])}</a> · {escape(s["vintage"])}</li>' if s.get("url")
+                                 else f'    <li>{escape(s["title"])} · {escape(s["vintage"])}</li>') for s in src.values()),
     }
+    values.update(render_europe(inputs, E))
     labels = {"mcs2026": "USGS, graphite, 2026 edition", "mcs2025": "USGS, graphite, 2025 edition", "myb2022": "USGS Minerals Yearbook 2022, graphite",
               "bgs": "British Geological Survey", "iea_gcmo2025": "IEA, Global Critical Minerals Outlook 2025", "iea_gevo2026": "IEA, Global EV Outlook 2026",
               "ec2023": "European Commission, 2023", "mofcom39": "Announcement 2023 No. 39", "mofcom46": "Announcement 2024 No. 46",
               "mofcom72": "Announcement 2025 No. 72", "mofcom59": "Announcement 2026 No. 59", "mofcom58": "Announcement 2025 No. 58",
               "mofcom70": "Announcement 2025 No. 70", "mofcom2658": "Announcement 2026 No. 58", "wco_ch25": "WCO, HS 2017, Chapter 25",
-              "wco_ch38": "WCO, HS 2017, Chapter 38", "wco_ch85": "WCO, HS 2017, Chapter 85", "baci": "CEPII BACI V202601"}
+              "wco_ch38": "WCO, HS 2017, Chapter 38", "wco_ch85": "WCO, HS 2017, Chapter 85", "baci": "CEPII BACI V202601",
+              "comext": "Eurostat Comext", "prodcom": "Eurostat PRODCOM", "cn_file": "Combined Nomenclature", "wco2022": "WCO, HS 2022",
+              "usitc_aam": "US International Trade Commission, Publication 5719", "iea_gcmo2026": "IEA, Global Critical Minerals Outlook 2026",
+              "usgs_myb_norway": "USGS Minerals Yearbook 2024, Norway", "sgu_2024": "Geological Survey of Sweden, 2024",
+              "sgl_2025": "SGL Carbon, Annual Report 2025", "graftech_q3": "GrafTech, third quarter 2026", "jde_tokai": "Le Journal des Entreprises, March 2025",
+              "ec_c2025_1904": "Commission Decision C(2025) 1904", "ec_ip_25_864": "Commission press release, 25 March 2025",
+              "ec_ip_26_2113": "Commission press release, 9 October 2026", "ely_shanshan": "Finnish ELY Centre, 30 June 2025",
+              "yicai_putailai": "Yicai Global, December 2024", "vianode_2024": "Vianode, 15 October 2024", "talga_hanwa": "Talga, 2026",
+              "battery_study": "battery-chain study"}
     values.update({"s_" + k: link(src, k, v) for k, v in labels.items()})
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
 
@@ -378,6 +815,10 @@ def render(inputs, r):
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
+    E = evaluate_europe(inputs, results["mine"])
+    results["europe"] = {k: E[k] for k in ("table", "prod", "eu_mine", "eu_mine_total", "norway_mine", "episode", "mozambique", "embedded",
+                                           "electrode_exports", "anode_operating_eu")}
+    results["europe"]["importers"] = {f"{k[0]} {k[1]}": v for k, v in E["importers"].items()}
     m24, sy, fl = results["mine"]["2024"], results["trade_by_weight"]["synthetic"], results["trade_by_weight"]["flake"]
     data = {
         "title": "Graphite chain", "h1": TITLE, "deck": deck(results), "published": True, "version": inputs["version"],
@@ -397,7 +838,7 @@ def build():
         "results": results,
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
-    ARTICLE.write_text(render(inputs, results), encoding="utf-8", newline="\n")
+    ARTICLE.write_text(render(inputs, results, E), encoding="utf-8", newline="\n")
     print("wrote graphite_chain.json and graphite-chain.html: China %s of natural graphite mined (2024), %s of flake and %s of synthetic exports (%d)"
           % (pct(m24["share"]["China"]), pct(fl["leader_share"]), pct(sy["leader_share"]), results["trade_year"]))
 

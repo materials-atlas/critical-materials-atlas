@@ -92,3 +92,83 @@ published 24 November 2026: 28 November 2026 to 27 January 2027). The study is n
 - Monthly trade for 2025-2026 was not pulled; the EU monthly record is in the export-controls study.
 - Where Russian antimony went in 2024 was not traced beyond the ore code.
 - The intermediate points of the old BGS share series were not re-read.
+
+## Rebuild of 13 December 2026
+
+The page was rebuilt on European records. Sources were opened and saved on 13 December 2026; the European tables
+are in `data/` (see `data/README.md`), written by `pull_antimony_tables.py` from Eurostat responses downloaded by
+`fetch_antimony_comext.py`. The builder stops if any sentence on the European data no longer matches the files.
+
+### What was added, and from which evidence
+
+| Added | Evidence | Class |
+| --- | --- | --- |
+| Findings list at the head of the page | Figures below | Each item states its class |
+| EU imports by customs line, 2019 to September 2026, with China's share and unit value; oxide exports | Eurostat Comext DS-045409 (update of 13 November 2026), `data/eu_trade.json` | Official statistic |
+| Member states importing metal in 2025, with leading origin; China-origin metal by member state 2019, 2023, 2025; oxide exporters by member state | Same | Official statistic |
+| EU sold production of antimony oxides 2019 to 2025 with flags; France 2025; unwrought antimony; no ore | Eurostat PRODCOM DS-059358, DS-059367, `data/prodcom.json` | Official statistic |
+| Modelled consistency check: oxide output at 83% antimony against net metal imports, 2024 (90%) | PRODCOM, Comext, USGS 83% convention | Modelled |
+| Note on BACI against Comext for EU shares in 2024 (55% and 58% for oxide from China; 71% and 66% for metal from Tajikistan) | CEPII BACI V202601; Comext | Official statistic |
+| Customs lines and what they hold, including 2830 90 11, 7801 91 00, 2620 91 00 and antimonates (own line to 2004 only) | Eurostat CN.txt, read 13 December 2026; Announcement 2024 No. 33 | Official text |
+| US ore imports in gross weight and content, 2019 (169 and 121 t) | USGS Minerals Yearbook 2019, antimony, table 6 | Official statistic |
+| Register of plants in the EU, capacity and output apart | `data/plants.json`: USGS Minerals Yearbook 2024 (Belgium, France, Italy), Campine releases and annual report, AMG annual report 2025, Umicore, BRGM fiche 2024, a regional directory (candidate only), Commission CRMA selections | Company statement, official status, official statistic |
+| Parameters as practice: oxide 83%, antimonial lead 0.75% to 10%, battery alloys 1% to 15% and grids 1% to 3%, car battery maximum 0.6%, trioxide in plastic 1.6% to 11.6%, PET 100 to 400 mg/kg, recycling indicators | `data/parameters.json`: USGS yearbook 2022 and Circular 1196-Q, Commission 2020 factsheet, REACH chemical safety report (2014), Carneado and others (2023), Commission 2023 study and 2023 material-flow update | As stated in the table |
+| Quarterly record 2023 Q1 to 2026 Q3, metal and oxide, with a chart | `data/eu_monthly.csv` | Official statistic |
+| Dated statements around the controls: Campine (21 August 2024; annual report 2025; 1 September 2026), USGS World Minerals Outlook (2026) | Saved documents | Company statement, official statement |
+| Antimony inside lead (CN 7801 91 00): 132 to 1,756 t in 2025 at 0.75% to 10%; 176 to 527 t at 1% to 3% | Comext; USGS Circular 1196-Q; Commission 2020 | Modelled, one input varied |
+| Antimony in imported finished goods, 12 kt in 2012 (EU-28) | Material-flow study 2015 | Model estimate, quoted |
+| World mine capacity 192,000 t in 2025 against output of 110,000 t | USGS World Minerals Outlook (2026); USGS MCS 2026 | Official estimate |
+
+### Disposition of the claims of the page of 29 November 2026
+
+| Claim on the page of 29 November | Disposition |
+| --- | --- |
+| Title, deck, eyebrow, hero | **Supported**; kept unchanged (title is the owner's decision) |
+| "Finding." paragraph (world shares by form, Tajikistan, EU 71% from Tajikistan, mine shares, no refining series) | **Supported**; kept as "In world terms", with "in CEPII's reconciled data" added because Eurostat gives 66% |
+| Mine table, USGS revision text, BGS disagreement, Russia and Polyus figures, four-edition table, long-run decomposition | **Supported**; kept. Caption of the four-edition table now states its question. Capacity sentence added |
+| Smelting section (no world series, Commission 2020 and 2023, USGS China, Tajikistan, Russia, Myanmar, Oman, China) | **Supported**; kept. Oman paragraph adds EU imports from Oman in 2022 (1,503 t, Eurostat) |
+| Six-market table, chart, oxide and unwrought paragraphs, China share table, ore paragraph | **Supported**; kept, captions reworded as questions; the ore paragraph adds that almost all EU ore imports go to Italy and no source names the plant |
+| Note "28% of demand met from secondary materials" (Commission 2023) | **Corrected** to "an end-of-life recycling input rate of 28%", and the 2023 material-flow update's 43%, with collection 71% and sent to recycling 50%, now shown beside it |
+| Controls section (Announcements No. 33, 46, 72, 59; USGS scope; prices) | **Supported**; kept, moved before the quarterly record. "The trade tables above" now names the EU line too |
+| Export-controls note: "The EU oxide share on this page is a different code, a whole year and a different database, so the two do not compare directly." | **Replaced** by the Eurostat section, which shows oxide and the other lines by year and quarter on the same basis |
+| US section | **Supported**; kept unchanged |
+| Uses and substitutes | **Supported**; kept, with Campine's September 2026 statement on substitution added |
+| What remains open | **Replaced** by a version that adds EU plant output, the Italian ore buyer, and hidden flows; the earlier points are kept |
+| Revision note of 29 November 2026 | **Supported**; kept as a dated record |
+| Value table (BACI by value) | **Supported**; kept unchanged |
+| Chokepoint block | **Supported**; mechanism "capability" kept; physics adds that the EU converts imported metal into oxide and exports more oxide than it imports |
+
+### Findings of the rebuild
+
+1. The EU is a net maker of antimony oxide: 20,213 t sold in 2024; 12,809 t exported against 3,225 t imported in 2025.
+2. China's share of EU metal imports went from 43% (2019) to under 1% (2025). It was 3% in the second quarter of 2024, before the controls were announced.
+3. Quarterly tonnes held between 3,324 and 5,930 t from 2023 to 2026 Q3; the unit value went from EUR 10.9/kg to EUR 50.1/kg (2025 Q3) and back to EUR 18.4/kg (2026 Q3).
+4. No EU plant publishes antimony output; Eurostat's totals are confidential for Belgium and Spain.
+5. The sister defence note's EU figures for the same four lines (2022 to 2026) are equal to this page's; a test checks it.
+
+### Not found or not opened (13 December 2026)
+
+- US HTS ten-digit texts: hts.usitc.gov refused the plain request.
+- The buyer of Italy's imported antimony ore; the German maker of unwrought antimony; whether COPLOSA still makes trioxide.
+- ECHA's 2008 risk assessment on antimony trioxide and its registrant list (refused).
+- Any EU plant's antimony output in tonnes; the grade of Turkish concentrate.
+- A public monthly antimony price series after 2017; the page uses USGS and Campine statements.
+
+### Not done
+
+- Antimony carried in imported batteries, plastics and electronics was not estimated beyond the 2012 model figure.
+- Member states' national subdivisions of CN 2830 90 11 were not checked.
+
+## Second reading, 13 December 2026
+Every point checked against the saved sources and the study's data; only errors fixed.
+- **Corrected:** the deck's 12% and 71% now carry their year (2024), basis (weight) and scope (imports from outside the EU); the world paragraph gives Eurostat's own figures beside CEPII's (66% in 2024, 57% in 2025).
+- **Corrected:** "no public source gives refined output by country" -> for every country; USGS gives China alone.
+- **Corrected:** EU oxide output: France published 6,207 t for 2025; only Belgium is confidential in 2025 (Belgium, Spain and France 2019-2024); Spain records none for 2025 (guarded).
+- **Corrected:** "own exporter" was shown for Japan, South Korea and China in the scrap row although Mexico leads; the label now follows the market, and those three bought under 50 t.
+- **Corrected:** table shares under 2% keep one decimal (2025 Q1 is 1.8%, matching "under 2%"); a guard checks every quarter since 2025.
+- **Corrected:** Russia's output (contained) and ore exports (gross weight) are no longer subtracted.
+- **Corrected:** wording: "USGS has mined", "re-exports twice", "the US suspension", "both ways", the sulphide basket, "two lines need care".
+- **Added:** the self-sufficiency row states the study's period (data 2016 to 2020) and that the 7% for extraction is unexplained (image of Table 2 checked); the flame-retardant range is attributed to the registrant's report; the battery-recycling share now has its denominator (about 23 kt to waste management, under 20% disposed, 12 kt functionally recycled); the oxide finding quotes the Commission's 2020 factsheet.
+- **Checked, confirmed:** Campine figures (18,000 t capacity, +50%; trioxide +16% in 2024; -23% H1 2026; 10-12 kt consumption; China under 5%; 15% own recovery); the 11% for 2025 is now quoted as the Group's; the French PRODCOM figure; the 1-15% factsheet links (docsroom 42883 attachment 2, page 12; the RMIS copy is the same document).
+- **Kept (rejected points):** USGS "Iran Kazakhstan" (no comma in the USGS PDF itself); "tripled" (13,000 -> 40,000); USGS's own use groupings (verbatim).
+- Title: the second reading questions "the metal Europe buys now comes from Tajikistan" (57% in 2025); title is the owner's decision.

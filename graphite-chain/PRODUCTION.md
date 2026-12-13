@@ -103,3 +103,77 @@ and makes no estimate of an effect. For the suspensions it uses Announcement 202
 - The use of African flake bought by India, Indonesia and others was not traced.
 - The intermediate points of the old BGS share series were not re-read.
 - No contained-carbon or grade adjustment was made to traded tonnages.
+
+## Rebuild of 13 December 2026
+
+The page published on 29 November 2026 was sourced at world level but showed no European plant, no EU import record
+after 2020 in its EU section, and none of the finer customs lines that exist. This rebuild adds the European record. It
+keeps every section of the 29 November page (world mine output, synthetic graphite and anode material, the six-market
+trade table, the Chinese texts, the United States, the trade appendix) and its revision note.
+
+### What was added, and from which evidence
+
+| Added | Evidence | Class |
+|---|---|---|
+| Findings list at the top of the page, each with its class | the sections below | - |
+| EU imports and exports by CN line, origin, value and value per kilogram, 2019 to September 2026 (`data/eu_lines.csv`, `data/eu_origins.csv`, `data/eu_monthly.csv`) | Eurostat Comext DS-045409, data stamp 13 November 2026, fetched by `fetch_graphite_comext.py` | official statistic |
+| Imports by declaring member state, by year and month, with the Chinese share (`data/importers.csv`, `data/importers_monthly.csv`) | as above | official statistic |
+| Legal texts of the lines; the 2026 EU split of artificial graphite by ash content; the US 10-digit lines (`data/legal_lines.json`) | Eurostat CN file; WCO HS 2022; US International Trade Commission, Publication 5719 | legal text |
+| EU sold production (`data/prodcom.csv`) | Eurostat PRODCOM DS-059358 and DS-059367 | official statistic |
+| Plant register, 29 records, capacity and output in separate fields (`data/plants.json`) | USGS Minerals Yearbook 2024 country chapters, Swedish and Czech geological surveys, Commission decisions and press releases, company statements, trade press | as stated per record |
+| Technical parameters by class | USGS, CN 2026, Announcement 2023 No. 39, IEA, the battery study's practice table, USITC, GrafTech | as stated per row |
+| The record around China's licensing (December 2023 to May 2024 against a year earlier, by member state) and around the suspension of the Balama mine (2025) | Comext; USGS Mineral Commodity Summaries 2026; IEA Global Critical Minerals Outlook 2026 | official statistic; agency text |
+| Graphite inside imported lithium-ion accumulators, one factor at a time (`data/embedded.json`) | Comext accumulator tonnage and content factors, both copied from the battery study's data | **Modelled** |
+
+Where this note and the battery study use the same series (CN 2504 10 00, 3801 10 00, 3801 10 10, 3801 10 90; same
+months), the kilograms and euros are identical; a test checks it. Member-state euro values taken from the annual
+member-state responses differ from the battery study's monthly sums by a few euros in some cells; no figure on the page
+is affected.
+
+### Disposition of the claims of the 29 November page
+
+| Claim (29 November 2026) | Disposition |
+|---|---|
+| Stage table, mine table, type split, BGS-USGS disagreement, synthetic and anode-stage quotations | **Supported** (unchanged) |
+| Six-market table by weight, China's export shares by year, African flake destinations | **Supported** (unchanged; it answers where each market buys) |
+| "Finding." paragraph at world level | **Supported**; relabelled "World picture." under a new heading, below the European findings |
+| Export-control texts (2023 No. 39, 2024 No. 46, 2025 Nos. 58, 70, 72, 2026 Nos. 58, 59) | **Supported** (unchanged) |
+| "No six-digit code identifies coated anode material." | **Qualified**: true at six digits; the page now shows the EU's 2026 low-ash line and the US 10-digit lines, and that the US classifies surface-modified natural graphite under artificial graphite |
+| The furnace-electrode code "holds carbon electrodes of any kind used for furnaces, not only graphite electrodes for steel" | **Supported**, and now shown in EU trade: 68.8% of EU exports under the line left from the Netherlands at EUR 0.78 a kilogram |
+| European Union section: Commission 2016-2020 averages; "The EU's own trade in 2024 is in the tables above." | **Qualified**: averages kept and marked as older than the records; the sentence is **Replaced** by a pointer to the new European sections |
+| "What remains open" | **Replaced** by "What is not known", updated to the new evidence |
+| World value table ("What the customs records cover") | **Supported** as the trade appendix, unchanged |
+| Byline date 29 November 2026 | **Replaced** by 13 December 2026 |
+
+### Findings of the rebuild
+
+- EU imports in 2025: artificial graphite 116,046 t (70.1% Chinese by mass, 65.0% by value); natural flake 65,284 t
+  (33.9% Chinese), against 121,404 t in 2022. The low-ash powder line (from 2026) held 16,630 t in January to September
+  2026, 96.7% Chinese, 94.3% declared in Poland.
+- EU mine output is a few hundred tonnes a year (USGS: Germany 140 t, Austria 200 t, 2025); Norway 6,600 t (estimate).
+  PRODCOM's "natural graphite" of about 300,000 t at EUR 0.10 a kilogram is not mine output; what it counts is not known.
+- Furnace electrodes: EU exports 217,735 t against imports 45,245 t (2025); PRODCOM about 270,000 t sold (rounded to
+  30,000 t); the line mixes carbon and graphite electrodes.
+- Anode material: no commercial-scale plant in the EU-27 in the register; SGL Racibórz closed (March 2025), Tokai COBEX
+  paused (March 2025), Putailai Sundsvall cancelled (December 2024); Talga Luleå (19,500 t a year) targets a decision in
+  early 2027; Vianode (Norway) 2,000 t a year when ramped up, no output published.
+- After 1 December 2023, Chinese artificial graphite into the EU fell 22.3% (December to May against a year earlier)
+  and Chinese flake rose 38.9%, carried by January 2024. No cause is asserted.
+- Mozambican flake into the EU: 16,542 t (2024), 2,550 t (2025), none from March to August 2025.
+- Modelled: graphite inside imported accumulators 2025, about 232,000 to 519,000 t, above the 181,330 t of the two
+  main graphite lines.
+
+### Not found or not opened (13 December 2026)
+
+- US tariff schedule service (hts.usitc.gov): refused automated requests; the US lines are taken from the USITC report.
+- SEC EDGAR (GrafTech annual report): refused without contact details in the request; the quarterly release was used.
+- Talga investor portal (captcha), some Resonac pages (403), EUR-Lex, the German geological survey's report.
+- Plant-level output of any EU electrode or graphite plant; Skaland's 2025-2026 output; Norway's official mining statistics.
+- Mersen, Schunk, Carbone Savoie, Tokai COBEX electrode and cathode-block plants, SGL's Polish and Meitingen specialty
+  sites: not researched; the register's third stage is incomplete.
+
+### Not done
+
+- The EU binding tariff information database was not searched for the classification of coated spherical graphite.
+- Cars, bicycles and devices with batteries inside are left out of the Modelled graphite estimate.
+- No price series by month was found free of charge; customs unit values are shown and are not prices.

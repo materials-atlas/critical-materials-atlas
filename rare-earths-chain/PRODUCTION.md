@@ -87,3 +87,93 @@ study is edited here.
 - Monthly trade for 2025-2026 was not pulled; the EU monthly record is in the export-controls study.
 - China's exports by eight-digit line, which would separate elements, were not read.
 - Scandium was not reviewed beyond its place in the controls.
+
+## Rebuild of 13 December 2026
+
+The page of 29 November 2026 described the world chain and used BACI for every trade figure. This rebuild adds the
+EU's own records and Europe's own plants, read at source on 13 December 2026, and checks the older claims against
+them. Added evidence:
+
+- **EU customs record** (Eurostat Comext DS-045409, data of 13 November 2026): every eight-digit line of HS 2805 30
+  and 2846 (element groups since 2016, finer since 2023), the ore line 2530 90 50 (since 2023) and the thorium-ore
+  lines; EU-27 and member-state imports and exports by partner, 2019 to 2025; monthly imports by origin to
+  September 2026, and by member state from January 2024 for the lines that hold the elements licensed by China.
+  Fetched by `fetch_comext_rare_earths.py`; derived tables in `data/`.
+- **EU production** (PRODCOM DS-059358 and DS-059367, 2015 to 2025): compounds by group and metals, with flags.
+- **Legal texts** of every line (Eurostat CN.txt, read 13 December 2026) and the WCO HS 2022 chapter 28.
+- **Plant register** (`data/plants.json`): Neo Performance Materials' filings and releases (Sillamäe), Solvay's
+  releases (La Rochelle; saved 4 December 2026, solvay.com refused automated requests on 13 December), Carester
+  (Caremag), the Commission's Strategic Project decisions C(2025) 1904, C(2025) 3491 and C(2026) 8051, LKAB,
+  REEtec, Finnish Minerals Group, Heraeus, Mkango, USA Rare Earth's Form 10-Q (Less Common Metals). Every
+  quotation was checked word for word against the saved text.
+- **USGS yttrium chapter** (MCS 2026): April 2025 controls on yttrium, price change, price basis (FOB China, Argus).
+- **Cross-checks**: the export-controls study's two windows for CN 2805 30 31 and 2846 90 60 (5.59 and 2.34 t a
+  month from China) are reproduced exactly; the catalytic-converter line 8421 32 00 equals the platinum-group
+  study's (18,303 t in 2025, South Africa 52.9%).
+
+Disposition of the claims of the page of 29 November 2026:
+
+| Claim of 29 November 2026 | Checked against | Disposition |
+| --- | --- | --- |
+| Deck: China 71% of 2024 mine output (USGS); IEA 91% refined against 60% mined; Myanmar 60% of China's 284690 imports; "the United States, the EU, Japan and South Korea bought 72% to 92% of their imports of these compounds from China". | USGS, IEA and Comtrade unchanged. For the EU, its own record gives China 88% of "other" compounds by weight in 2024, against BACI's 72%. | World figures **Supported**; the four-market range **Qualified** (the EU's own figure printed beside BACI's); deck **Replaced** by one that starts from the EU record. |
+| "Finding. China's share is higher at separation than at the mine ..." | Same sources. | **Supported**; moved to the world section. |
+| Stage table and chart of China's shares. | Same sources. | **Supported.** |
+| Mine table; "for 2025 China's share is 69%". | USGS 2026 edition: China 270,000 t in 2024 and 2025; MIIT "did not release public information on 2025 quotas". | Table **Supported**; the 2025 share **Qualified**: the page now says it rests on a figure repeated without a published quota. |
+| Revisions between USGS editions; yearbook series; BGS shares; the export-controls study's BGS and WMD shares. | Same sources. | **Supported.** |
+| Light and heavy definitions; mining and separation paragraphs. | Same sources. | **Supported.** |
+| "No six-digit customs code separates light from heavy rare earths ... US customs has no line for each heavy rare earth either; USGS reports import sources from shipping records instead." | Eurostat CN.txt: EU lines split metals and compounds into groups (2805 30 21/29/31/39, 2846 90 40/50/60/70). USGS yttrium chapter lists US ten-digit lines for yttrium-bearing materials. | Six-digit statement **Supported**; the rest **Qualified**: the EU's eight-digit lines and China's ten-digit lines separate groups, and the page now uses the EU lines. |
+| Myanmar section and table; Laos. | Same sources. | **Supported.** |
+| China's imports for processing; BACI's China figures. | Same sources. | **Supported.** |
+| Six-market table (BACI). | Same source. | **Supported**, with the EU's own figure stated beside it. |
+| "The EU changed supplier: in 2019 it bought 45% of these compounds from Russia and 32% from China, and in 2022 to 2024 China supplied between 68% and 75%. The record does not show why." | Comext: in 2019 the EU's member states declared 4,970 t from Russia, all under cerium compounds (2846 10 00), and 4.0 t under the 2846 90 lines; China supplied 81% of the 2846 90 lines in 2019 and 88% in 2022 and 2024. BACI holds 4,953 t from Russia under 284690 and 4,970 t under 284610 for 2019: the same tonnage under two codes. | **Withdrawn.** The page shows both records and says why they differ. |
+| Metals (280530) paragraph: China 64% by weight, Vietnam 50% by value, unit values, Japan. | BACI. Comext for the EU: 778 t of metal in 2025, 96% from China by weight. | **Supported**; EU detail added. |
+| Cerium compounds (284610): EU 49% Russia, 33% Malaysia, 14% China (BACI, 2024). | Comext 2024: Russia 50%, Malaysia 33%, China 14%. | **Supported**; the two records agree on this code. |
+| Controls texts and item table. | MOFCOM texts unchanged. | **Supported**; a column with the EU lines that hold each licensed element added. |
+| Note on the export-controls study (Gd, Tb, Dy: 25% from China before April 2025; 5.6 to 2.3 t a month; unit value x3.2). | Comext monthly, same lines and windows. | **Supported** (figures equal); extended into the section on the April 2025 licences. |
+| United States section; uses. | USGS, IEA. | **Supported.** |
+| "What the customs codes cover" (world codes; "Ores have no six-digit code of their own"; "Magnets are in 8505.11 ..."; "National lines go further ..."). | WCO HS 2022; Eurostat CN.txt; USGS. | Six-digit statements **Supported**; the magnet sentence **Not carried forward** (magnet study); the national-lines sentence **Replaced** by the EU's legal texts and the US lines as USGS prints them. |
+| "No source read gives output of rare-earth metals or alloys by country; the magnet study reports the same gap." | PRODCOM: EU metal totals of about 2 to 3 t a year per group, rounded or estimated, no member state published. | **Qualified**: the PRODCOM figures are described and called unusable; the reference to the magnet study dropped. |
+| "What remains open" paragraph. | This rebuild. | **Replaced** by the list "What is not known". |
+| Value appendix (BACI by value). | Unchanged extract. | **Supported**; kept as the trade appendix. |
+| IEA list of industrial-scale refiners outside China (Solvay in France, Neo in Estonia). | Company filings and releases. | **Supported**; extended by the plant register. |
+
+### Findings of the rebuild
+
+1. In 2025 the EU imported 14,340 t of rare-earth compounds (EUR 113.7 million) and 778 t of metal (EUR 11.2
+   million) from outside the EU. China supplied 44% of the compounds by weight and 37% by value, and 96% of the
+   metal by weight. EU exports of compounds were 6,618 t worth EUR 122.5 million, more by value than imports.
+2. By line (2025, weight): lanthanum compounds 97% China; the europium-to-yttrium group 93%; praseodymium,
+   neodymium and samarium compounds 11% (Malaysia 60%); gadolinium, terbium and dysprosium compounds 37% (Japan
+   41%); cerium compounds Russia 42%, Malaysia 35%, China 21%.
+3. Europe's separation output is published by group only for Estonia (PRODCOM): 1,646 t of cerium compounds and
+   559 t of lanthanum-group compounds in 2025. France's figures are confidential; Germany's are one figure repeated
+   under every group. No usable figure exists for metal.
+4. Estonia imported 3,918 t of cerium compounds from Russia in 2025 (over 99% of its compound imports from outside
+   the EU) and 2,257 t in January to September 2026; the plant's owner announced in October 2026 that it will end
+   this sourcing, and in November 2026 put the plant at "about 50 percent capacity".
+5. France imported 4,560 t of cerium compounds from Malaysia and China in 2025 at EUR 0.84 a kilogram and exported
+   2,176 t at EUR 18.27, 97% to Japan and South Korea. The record does not name the firm.
+6. Gadolinium, terbium and dysprosium compounds from China: 5.6 t a month (24 months to March 2025, EUR 66/kg),
+   1.9 t (November 2025 to April 2026, EUR 266/kg), 16.6 t (May to September 2026, EUR 90/kg). The europium-to-
+   yttrium group from China rose from 27.4 to 45.6 t a month. No cause is claimed.
+7. The ore line 2530 90 50 recorded 10,278 t in 2025 at EUR 0.45 a kilogram, 83% into Belgium; what these minerals
+   are is not shown.
+
+Nothing on the page is Modelled: every figure is a record, a division of records, or a quoted statement.
+
+### Not found or not opened (13 December 2026)
+
+- solvay.com: every page refused automated requests (403); the April 2025 and September 2022 releases saved on
+  4 December 2026 are used, dated as such. Solvay's annual report (tonnages for La Rochelle) not obtained.
+- US HTS search service (hts.usitc.gov): refused (403). US lines are quoted as USGS prints them.
+- Japan and South Korea national tariff lines: not opened.
+- Element-level EU trade (TARIC ten-digit): not published by Eurostat.
+- Statistics Estonia (foreign trade by importer): not tried; the customs record does not name importers.
+- France's and Germany's PRODCOM figures by group: confidential or not separable.
+- A public factor turning NiMH batteries, luminophores or catalytic converters into rare-earth content for the EU.
+
+### Not done
+
+- No conversion of product weight to rare-earth oxide.
+- No estimate of rare earths inside imported goods (no sourced factor found); the goods are sized instead.
+- Magnets are left to the magnet study.
