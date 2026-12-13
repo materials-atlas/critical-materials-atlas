@@ -1,26 +1,16 @@
 # Solar study notes
 
-The study follows the crystalline-silicon manufacturing sequence from
-polysilicon through ingots, wafers, cells and modules. The inverter
-comparison concerns deployment equipment. The [claim register](PRODUCTION.md)
-gives the scope and publication date of each source.
+The interpretation of 24 November 2026, a calculated ceiling from rounded IEA "Europe" capacities and a wafer
+stress test on an assumed 8.5 GW a year import lane, is superseded by the rebuild of 13 December 2026, which
+reads what EU customs, the plant inventory, national output surveys and the dated record of the price episode
+show. The earlier text and its model stay in the page's archive and in `solar_flow.py`, unchanged.
 
-- Historical production shares measure factory output. The cited figures
-  mix technologies at the polysilicon and module ends as documented.
-- Capacity reports give rated manufacturing capability at a point in time.
-  The two IEA 2024 wafer figures come from different publications. The
-  July 2026 commentary adds a separate 2025 context. These figures do not
-  establish annual changes on a common basis.
-- Europe in the IEA capacity estimates and the EU-27 in the Fraunhofer
-  status inventory use different regional labels. The European ingot
-  capacity in the IEA comparison remains missing.
-- Fraunhofer’s historical silicon numbers are grams of polysilicon per
-  watt-peak of crystalline-silicon cell output. Changes in cell output,
-  wafer thickness, sawing loss and recycling all affect that ratio.
-- The customs series uses HS02 through 2016 and HS17 from 2017 through 2024.
-  HS 280461 covers electronic and solar polysilicon. HS 854140 in those
-  versions covers cells and modules along with LEDs and other photosensitive
-  devices. Price and shipment origin cannot identify individual solar stages.
-- The throughput model explores assumptions about compatibility and timing.
-  Its ranges make no claim about expected losses or the performance of a
-  specific company or project.
+- EU customs lines for cells (85414200) and modules (85414300) carry no supplementary unit: every GW derived from
+  them is Modelled, with its factors and range.
+- CN 38180011 isolates solar wafers from 1 January 2026; before that, solar and semiconductor wafers share
+  38180010.
+- CN 28046100 holds every grade of high-purity silicon; unit values by origin show the mix.
+- Intra-EU arrivals of bare cells are treated as misdeclared and are not used (see `data/README.md`).
+- Capacity (Fraunhofer ISE, IEA) and output (national surveys) are kept apart; the IEA's "Europe" has no
+  published country list.
+- Stocks of unsold modules are estimates only; they are shown with their dates and authors.

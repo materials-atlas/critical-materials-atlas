@@ -1,209 +1,170 @@
 {
-  "version": "2026-11-24",
+  "version": "2026-12-13",
+  "note": "Figures and quotations transcribed from the documents in `sources`. Trade, production and installation statistics are read by record_solar.py from the tables in data/. The inputs of the text filed on 24 November 2026 are kept unchanged in data/filed_2026-11-24_inputs.json.",
   "sources": {
-    "pvps": {
-      "title": "IEA PVPS, Trends in Photovoltaic Applications 2024, Figures 4.2–4.5",
-      "url": "https://iea-pvps.org/wp-content/uploads/2024/10/IEA-PVPS-Task-1-Trends-Report-2024.pdf#page=53",
-      "vintage": "October 2024"
-    },
-    "policy": {
-      "title": "IEA, State of Energy Policy 2026, p. 52",
-      "url": "https://www.iea.org/files/b3912b14-b276-4729-8f94-3d6f17b84226/StateofEnergyPolicy2026.pdf#page=53",
-      "vintage": "2026"
-    },
-    "etp": {
-      "title": "IEA, Energy Technology Perspectives 2026, supply chain risks",
-      "url": "https://www.iea.org/reports/energy-technology-perspectives-2026/supply-chain-risks-and-industrial-competitiveness",
-      "vintage": "26 March 2026"
-    },
-    "europe": {
-      "title": "IEA, Inverter supply chains and cybersecurity",
-      "url": "https://www.iea.org/commentaries/inverter-supply-chains-and-cybersecurity/",
-      "vintage": "29 July 2026"
-    },
-    "europe_chart": {
-      "title": "IEA, 2025 geographic distribution chart and notes",
-      "url": "https://www.iea.org/data-and-statistics/charts/geographic-distribution-of-global-manufacturing-capacity-and-demand-for-inverters-solar-pv-modules-and-battery-energy-storage-system-cells-2025",
-      "vintage": "July 2026"
-    },
-    "fraunhofer": {
-      "title": "Fraunhofer ISE, Photovoltaics Report, pp. 8 and 36",
-      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf#page=8",
-      "vintage": "14 July 2026"
-    },
-    "fraunhofer_eu": {
-      "title": "Fraunhofer ISE, EU-27 manufacturing status, p. 14",
-      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf#page=14",
-      "vintage": "14 July 2026, inventory updated August 2025"
-    },
-    "etp_cost": {
-      "title": "IEA, Energy Technology Perspectives 2026, executive summary",
-      "url": "https://www.iea.org/reports/energy-technology-perspectives-2026/executive-summary",
-      "vintage": "26 March 2026"
-    },
-    "renewables": {
-      "title": "IEA, Renewables 2026, executive summary",
-      "url": "https://www.iea.org/reports/renewables-2026/executive-summary",
-      "vintage": "2026"
-    },
-    "supply": {
-      "title": "IEA, Solar PV Global Supply Chains, executive summary",
-      "url": "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary",
-      "vintage": "2022"
-    },
-    "baci": {
-      "title": "CEPII BACI V202601, based on UN Comtrade",
-      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html",
-      "vintage": "January 2026"
-    }
+    "comext": {"title": "Eurostat Comext, dataset DS-045409 (EU trade by CN8)", "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en", "vintage": "update of 13 November 2026"},
+    "cn2026": {"title": "Commission Implementing Regulation (EU) 2025/1926, Combined Nomenclature for 2026", "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1926/oj", "vintage": "in force 1 January 2026"},
+    "cn2022": {"title": "Commission Implementing Regulation (EU) 2021/1832, Combined Nomenclature for 2022", "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/1832/oj", "vintage": "in force 1 January 2022"},
+    "prodcom": {"title": "Eurostat PRODCOM, datasets DS-059358 and DS-059367, sold production", "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-059367/default/table?lang=en", "vintage": "update of 27 November 2026"},
+    "prodcom_meta": {"title": "Eurostat, PRODCOM reference metadata (flags and rounding)", "url": "https://ec.europa.eu/eurostat/cache/metadata/en/prom_esms.htm", "vintage": "2026"},
+    "eurostat_capacity": {"title": "Eurostat, electricity production capacities for renewables (nrg_inf_epcrw), solar photovoltaic", "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table?lang=en", "vintage": "update of 9 October 2026"},
+    "fraunhofer_report": {"title": "Fraunhofer ISE, Photovoltaics Report (slides 4, 14 to 16, 33, 40)", "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf", "vintage": "updated 1 December 2026; EU-27 inventory last updated August 2025; German table November 2024"},
+    "iea_commentary": {"title": "IEA, Inverter supply chains and cybersecurity (commentary)", "url": "https://www.iea.org/commentaries/inverter-supply-chains-and-cybersecurity", "vintage": "29 July 2026"},
+    "pvps_trends_2026": {"title": "IEA PVPS, Trends in Photovoltaic Applications 2026", "url": "https://iea-pvps.org/wp-content/uploads/2026/09/Trends-In-PV-Applications-2026.pdf", "vintage": "2026"},
+    "nsr_italy": {"title": "IEA PVPS, National Survey Report of PV Power Applications in Italy 2025 (RSE)", "url": "https://iea-pvps.org/wp-content/uploads/2026/11/IEA-PVPS-NSR-Italy-2025.pdf", "vintage": "November 2026"},
+    "nsr_france": {"title": "IEA PVPS, National Survey Report of PV Power Applications in France 2025", "url": "https://iea-pvps.org/wp-content/uploads/2026/08/National-Survey-Report-of-PV-Power-Applications-in-France-2025.pdf", "vintage": "2026"},
+    "nsr_austria": {"title": "IEA PVPS, National Survey Report of PV Power Applications in Austria 2024", "url": "https://iea-pvps.org/wp-content/uploads/2025/10/IEA-PVPS-Task-1-NSR-Austria-2024.pdf", "vintage": "October 2025"},
+    "nsr_spain": {"title": "IEA PVPS, National Survey Report of PV Power Applications in Spain 2023", "url": "https://iea-pvps.org/wp-content/uploads/2024/12/IEA-PVPS-2023-National-Survey-Report-Spain.pdf", "vintage": "December 2024 (data for 2022)"},
+    "nsr_sweden": {"title": "IEA PVPS, National Survey Report of PV Power Applications in Sweden 2025", "url": "https://iea-pvps.org/wp-content/uploads/2026/11/IEA-PVPS-NSR-Sweden-2025.pdf", "vintage": "November 2026"},
+    "nsr_belgium": {"title": "IEA PVPS, National Survey Report of PV Power Applications in Belgium 2024", "url": "https://iea-pvps.org/wp-content/uploads/2025/12/IEA-PVPS-Task-1-NSR-Belgium-2024.pdf", "vintage": "December 2025"},
+    "nsr_switzerland": {"title": "IEA PVPS, National Survey Report of PV Power Applications in Switzerland 2024", "url": "https://iea-pvps.org/wp-content/uploads/2025/09/NSR-Switzerland-2024.pdf", "vintage": "September 2025"},
+    "wacker": {"title": "Wacker Chemie AG, Annual Report 2025 (company report)", "url": "https://reports.wacker.com/2025/annual-report/management-report/segments/polysilicon.html", "vintage": "2026"},
+    "eurofound_203365": {"title": "Eurofound, European Restructuring Monitor, event 203365 (Meyer Burger Industries)", "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/203365", "vintage": "September 2025"},
+    "eurofound_203523": {"title": "Eurofound, European Restructuring Monitor, event 203523 (Meyer Burger)", "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/203523", "vintage": "September 2025"},
+    "pvmag_2024_01_17": {"title": "pv magazine, Meyer Burger to cease PV module production in Germany", "url": "https://www.pv-magazine.com/2024/01/17/meyer-burger-to-cease-pv-module-production-in-germany/", "vintage": "17 January 2024"},
+    "pvmag_2024_02_23": {"title": "pv magazine, Meyer Burger prepares to shut down plant in Germany", "url": "https://www.pv-magazine.com/2024/02/23/meyer-burger-prepares-to-shut-down-plant-in-germany/", "vintage": "23 February 2024"},
+    "pvmag_2025_06_02": {"title": "pv magazine, Meyer Burger's German subsidiaries file for insolvency", "url": "https://www.pv-magazine.com/2025/06/02/meyer-burgers-german-subsidiaries-file-for-insolvency/", "vintage": "2 June 2025"},
+    "glass_ad_repeal": {"title": "Commission Implementing Regulation (EU) 2026/2314 repealing the anti-dumping duty on solar glass from China", "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2314/oj/eng", "vintage": "19 October 2026"},
+    "glass_cvd_repeal": {"title": "Commission Implementing Regulation (EU) 2026/2310 (countervailing duty on solar glass from China)", "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2310/oj/eng", "vintage": "October 2026"},
+    "nzia": {"title": "Regulation (EU) 2024/1735, Net-Zero Industry Act", "url": "https://eur-lex.europa.eu/eli/reg/2024/1735/oj/eng", "vintage": "13 June 2024"},
+    "nzia_list": {"title": "Commission Implementing Regulation (EU) 2025/1178, list of net-zero technology products and main specific components", "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1178/oj/eng", "vintage": "23 May 2025"},
+    "forced_labour": {"title": "Regulation (EU) 2024/3015 on prohibiting products made with forced labour on the Union market", "url": "https://eur-lex.europa.eu/eli/reg/2024/3015/oj/eng", "vintage": "27 November 2024"},
+    "solar_charter": {"title": "European Commission, European Solar Charter", "url": "https://energy.ec.europa.eu/topics/renewable-energy/solar-energy/european-solar-charter_en", "vintage": "signed 15 April 2024"},
+    "henan_rebate": {"title": "Henan Provincial People's Government, China to adjust or cancel export tax rebates for photovoltaic and battery products", "url": "https://english.henan.gov.cn/2026/01-10/3308135.html", "vintage": "10 January 2026"},
+    "chinadaily_rebate": {"title": "China Daily, report of the export rebate announcement", "url": "https://www.chinadaily.com.cn/a/202601/10/WS6961e299a310d6866eb330e9.html", "vintage": "10 January 2026"},
+    "pvxchange": {"title": "pvXchange, price index for crystalline modules (commercial price index)", "url": "https://www.pvxchange.com/Price-Index", "vintage": "November 2026"},
+    "infolink": {"title": "InfoLink, spot prices (commercial price index)", "url": "https://www.infolink-group.com/spot-price/", "vintage": "week of 3 to 9 December 2026"},
+    "bernreuter": {"title": "Bernreuter Research, polysilicon price trend (consultancy)", "url": "https://www.bernreuter.com/polysilicon/price-trend/", "vintage": "read 13 December 2026"},
+    "pvmag_2023_07_19": {"title": "pv magazine, European warehouses store 40 GW of unsold solar panels (Rystad Energy figures)", "url": "https://www.pv-magazine.com/2023/07/19/european-warehouses-currently-host-40-gw-of-unsold-solar-panels/", "vintage": "19 July 2023"},
+    "pvmag_2023_10_05": {"title": "pv magazine, European warehouses now storing more than 80 GW of unsold solar panels (Rystad Energy figures)", "url": "https://www.pv-magazine.com/2023/10/05/european-warehouses-now-storing-more-than-80-gw-of-unsold-solar-panels/", "vintage": "5 October 2023"},
+    "esmc": {"title": "European Solar Manufacturing Council (industry association), letter of 30 January 2024", "url": "https://esmc.solar/news/", "vintage": "30 January 2024"},
+    "smm": {"title": "Shanghai Metals Market (commercial data provider), Beyond the peak: the structural transformation of Europe's PV market", "url": "https://news.metal.com/newscontent/HFQCN4NNSD7ZIFK7F6AWZMLAFZNCLLCRIDWBPTA-smm-analysis-beyond-the-peak-the-structural-transformation-of-europes-pv-market", "vintage": "23 December 2025"},
+    "pvmag_2024_02_06": {"title": "pv magazine, European Commission wary of trade measures to protect solar industry", "url": "https://www.pv-magazine.com/2024/02/06/european-commission-wary-of-trade-measures-to-protect-solar-industry/", "vintage": "6 February 2024"},
+    "spe_statement": {"title": "SolarPower Europe (industry association), statement of 5 February 2024", "url": "https://www.solarpowereurope.org/press-releases", "vintage": "5 February 2024"},
+    "pvps": {"title": "IEA PVPS, Trends in Photovoltaic Applications 2024, Figures 4.2 to 4.5", "url": "https://iea-pvps.org/wp-content/uploads/2024/10/IEA-PVPS-Task-1-Trends-Report-2024.pdf#page=53", "vintage": "October 2024"},
+    "policy": {"title": "IEA, State of Energy Policy 2026, p. 52", "url": "https://www.iea.org/files/b3912b14-b276-4729-8f94-3d6f17b84226/StateofEnergyPolicy2026.pdf#page=53", "vintage": "2026"},
+    "etp_cost": {"title": "IEA, Energy Technology Perspectives 2026, executive summary", "url": "https://www.iea.org/reports/energy-technology-perspectives-2026/executive-summary", "vintage": "26 March 2026"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html", "vintage": "January 2026"}
   },
-  "concentration": {
-    "production_2023": {
-      "observation_year": 2023,
-      "metric": "Reported share of world output",
-      "geography": "China",
-      "source": "pvps",
-      "stage_shares_pct": {
-        "polysilicon": 92,
-        "wafers": 98,
-        "cells": 91.8,
-        "modules": 84.6
-      },
-      "stage_notes": {
-        "polysilicon": "Figure 4.2 includes semiconductor polysilicon.",
-        "wafers": "Figure 4.3 reports approximately 98%.",
-        "cells": "Figure 4.4 reports 91.8%.",
-        "modules": "Figure 4.5 includes thin film. The total and China volumes in the text do not reproduce its 84.6% share."
-      }
-    },
-    "capacity_2024": {
-      "observation_year": 2024,
-      "metric": "Share of world manufacturing capacity",
-      "underlying_source": "IEA, World Energy Outlook 2025, as credited on the chart",
-      "geography": "China",
-      "source": "policy",
-      "stage_shares_pct": {
-        "polysilicon": 87,
-        "wafers": 87,
-        "cells": 82,
-        "modules": 75
-      }
-    },
-    "different_vintage_wafers": [
-      {
-        "observation_year": 2024,
-        "metric": "Manufacturing capacity context",
-        "share_pct": 95,
-        "source": "etp"
-      },
-      {
-        "observation_year": 2025,
-        "metric": "Wafer production in manufacturing-capacity discussion, wafer denominator unspecified",
-        "share_pct": 95,
-        "source": "europe"
-      }
-    ]
+  "lines": [
+    {"code": "85414300", "text": "Photovoltaic cells assembled in modules or made up into panels", "valid": "since 1 January 2022", "unit": "none", "holds": "Modules and panels of every technology. Mass is declared; watts and pieces are not."},
+    {"code": "85414200", "text": "Photovoltaic cells not assembled in modules or made up into panels", "valid": "since 1 January 2022", "unit": "none", "holds": "Bare cells. No watts, no pieces."},
+    {"code": "85414090", "text": "Photosensitive semiconductor devices, incl. photovoltaic cells", "valid": "1 January 1999 to 31 December 2021", "unit": "none", "holds": "Cells, modules and other photosensitive devices in one line, before the split."},
+    {"code": "38180011", "text": "Doped silicon wafers of a thickness <=200μm, rectangular, whether or not with cut or rounded corners \"photovoltaic wafers\"", "valid": "since 1 January 2026", "unit": "none", "holds": "Solar wafers, separated for the first time."},
+    {"code": "38180010", "text": "Silicon doped for use in electronics, in the form of discs, wafers, cylinders, rods or similar forms ...", "valid": "to 31 December 2025", "unit": "none", "holds": "Solar and semiconductor wafers together, with rods and discs."},
+    {"code": "28046100", "text": "Silicon containing >= 99,99% by weight of silicon", "valid": "since 1988", "unit": "none", "holds": "Every grade of polysilicon in one line, solar and semiconductor."},
+    {"code": "70071980", "text": "Toughened \"tempered\" safety glass (excl. enamelled, coloured ... vehicles ...)", "valid": "since 1990", "unit": "m²", "holds": "All toughened flat glass n.e.s.; solar glass is identified only by TARIC subdivisions named in the duty acts."},
+    {"code": "85044084", "text": "Inverters with maximum power point tracking functionality", "valid": "since 1 January 2026 (the same number meant inverters of 7.5 kVA or less until 2022)", "unit": "number of items", "holds": "Solar inverters and other MPPT inverters. Before 2026 inverters were split by power only (85044085, 85044086), for all uses."}
+  ],
+  "factors": {
+    "status": "Modelled",
+    "module_efficiency": {"central": 0.227, "low": 0.20, "high": 0.233, "source": "fraunhofer_report", "basis": "Shipment-weighted efficiency of crystalline modules: 23.3% in Q4 2025 to Q3 2026, 22.7% in the previous period (slide 33). The low value of 20% is an assumption for the older modules imported in 2022."},
+    "module_areal_mass_kg_m2": {"central": 11.6, "high": 12.6, "source": "fraunhofer_report", "basis": "Glass-backsheet module of 11.6 kg/m², date of data 2021 (slide 40). The high value adds 1 kg/m² for heavier glass-glass modules (assumption)."},
+    "irradiance_w_m2": 1000,
+    "wafer_thickness_um": {"central": 130, "low": 110, "high": 150, "source": "pvps_trends_2026", "basis": "About 150 µm on average; 130 µm for TOPCon; 110 µm for heterojunction (2025, p. 47)."},
+    "silicon_density_g_cm3": 2.329,
+    "cell_efficiency": {"central": 0.254, "low": 0.233, "source": "infolink", "basis": "Price class of TOPCon cells of 25.4% or more (December 2026); the low value is the module average (slide 33)."},
+    "silicon_g_per_w": {"central": 2.0, "high": 2.1, "source": "pvps_trends_2026", "quote": "Specific silicon consumption in 2025 is estimated to have declined from 2.1 g/W in 2024 to 2.0 g/W."},
+    "assumed_wafer_lane_gw_per_year": 8.5
   },
-  "silicon_intensity": {
-    "source": "fraunhofer",
-    "metric": "Polysilicon input in grams per watt-peak of crystalline-silicon cell output",
-    "values": [
-      {
-        "year": 2004,
-        "grams_per_wp": 16,
-        "wafer_thickness_um": 300
-      },
-      {
-        "year": 2024,
-        "grams_per_wp": 2,
-        "wafer_thickness_um": 140
-      }
-    ],
-    "limitations": "Rounded endpoints. The chart includes silicon recycling from 2017. Sources and accounting change across the series. Process-loss and efficiency contributions are not separately quantified."
+  "installations_gw": {
+    "spe_via_fraunhofer": {"2024": 65.6, "2025": 65.1, "source": "fraunhofer_report", "basis": "Quick facts (slide 4): EU27 PV installation market, source SolarPower Europe"},
+    "pvps": {"2025": 68.0, "source": "pvps_trends_2026", "quote": "After adding 68 GW in 2025"}
   },
-  "europe_capacity": {
-    "source": "europe",
-    "observation_year": 2025,
-    "region": "Europe as published by IEA",
-    "annual_gw_equivalent": {
-      "polysilicon": 27,
-      "ingots": null,
-      "wafers": 1.5,
-      "cells": 10,
-      "modules": 33
-    },
-    "inverter_gw_per_year": 95,
-    "limitations": "The commentary gives rounded stage capacities in GW. It does not define country membership, upstream conversions, factory availability or compatibility. Its companion chart has no upstream rows or download."
-  },
-  "eu27_inventory": {
-    "source": "fraunhofer_eu",
-    "reference_month": "2025-08",
+  "inventory": {
+    "source": "fraunhofer_report",
+    "reference": "August 2025",
     "scope": "EU-27",
-    "operating_gwp_per_year": {
-      "polysilicon": 9,
-      "ingots": 0,
-      "wafers": 0,
-      "cells": 2.9,
-      "modules": 6.7
+    "unit": "GWp per year",
+    "stages": {
+      "polysilicon": {"nominal": 9.0, "operating": 9.0, "idle": null, "closed_2024_25": null, "announced": null, "potential_2030": 9.0},
+      "ingots": {"nominal": 0, "operating": 0, "idle": null, "closed_2024_25": 0.4, "announced": 10.0, "potential_2030": 10.0},
+      "wafers": {"nominal": 0, "operating": 0, "idle": null, "closed_2024_25": null, "announced": 10.0, "potential_2030": 10.0},
+      "cells": {"nominal": 4.8, "operating": 2.9, "idle": 1.9, "closed_2024_25": null, "announced": 22.2, "potential_2030": 27.0},
+      "modules": {"nominal": 12.2, "operating": 6.7, "idle": 5.5, "closed_2024_25": 4.7, "announced": 32.5, "potential_2030": 44.6}
     },
-    "ingot_capacity_closed_2024_25_gwp_per_year": 0.4,
-    "limitations": "Source reports no active ingot or wafer production. This inventory is separate from the wider IEA Europe estimates."
+    "quotes": ["No active Ingot & Wafer production.", "One Polysilicon manufacturer.", "Many PV Module manufacturers still exist. But almost all of them with a small production capacity (< 1 GWp/a)."]
   },
-  "cost_case": {
-    "source": "etp_cost",
-    "region": "EU",
-    "partner": "North Africa",
-    "modeled_saving_pct": "almost 20",
-    "measure": "levelised cost of producing modules in same-size facilities, compared with a fully EU-made module"
+  "iea_europe": {
+    "source": "iea_commentary",
+    "year": 2025,
+    "gw": {"polysilicon": 27, "wafers": 1.5, "cells": 10, "modules": 33, "inverters": 95},
+    "module_demand_gw": 70,
+    "quote": "around 33 GW of domestic manufacturing capacity for solar PV modules, 10 GW for solar PV cells, 1.5 GW for wafers and 27 GW for polysilicon",
+    "pvps_quote": "several European countries, principally Türkiye",
+    "inverter_quote": "Europe had capacity to manufacture around 95 GW of inverters per year in 2025, compared with total shipments – equivalent to demand – across all inverter categories of around 90 GW."
   },
-  "illustration": {
-    "status": "Hypothetical six-month wafer procurement stress test. All procurement, compatibility, yields, utilization and inventory quantities are assumptions; neither exposure nor import volume is measured.",
-    "months": 6,
-    "normal_wafer_import_rate_gw_per_year": 8.5,
-    "point": {
-      "exposed_import_share": 1,
-      "operable_ingots_gw_per_year": 1.5
-    },
-    "exposed_share_range": [
-      0,
-      1
-    ],
-    "operable_ingots_range_gw_per_year": [
-      0,
-      1.5
-    ],
-    "yields": {
-      "ingots": 1,
-      "wafers": 1,
-      "cells": 1,
-      "modules": 1
-    },
-    "scenarios": {
-      "open": {
-        "label": "Open wafer sourcing",
-        "loss_fraction": 0,
-        "replace_fraction_of_lost": 0,
-        "opening_wafer_stock_gw": 0
-      },
-      "partial": {
-        "label": "Half of exposed wafer supply lost",
-        "loss_fraction": 0.5,
-        "replace_fraction_of_lost": 0,
-        "opening_wafer_stock_gw": 0
-      },
-      "severe": {
-        "label": "All exposed wafer supply lost",
-        "loss_fraction": 1,
-        "replace_fraction_of_lost": 0,
-        "opening_wafer_stock_gw": 0
-      },
-      "buffered": {
-        "label": "Severe case with replacement supply and stock",
-        "loss_fraction": 1,
-        "replace_fraction_of_lost": 0.5,
-        "opening_wafer_stock_gw": 0.5
-      }
-    },
-    "policy_target_fraction": 0.8
+  "output": [
+    {"geo": "Italy", "year": 2025, "stage": "cells", "output_mw": 200, "capacity_mw": 3000, "source": "nsr_italy", "class": "national survey"},
+    {"geo": "Italy", "year": 2025, "stage": "modules", "output_mw": 203, "capacity_mw": 3078, "source": "nsr_italy", "class": "national survey"},
+    {"geo": "Italy, 3SUN Catania", "year": 2025, "stage": "cells and modules (each)", "output_mw": 200, "capacity_mw": 3000, "source": "nsr_italy", "class": "national survey (company data given to the surveyor)"},
+    {"geo": "Austria", "year": 2024, "stage": "modules", "output_mw": 70, "capacity_mw": null, "source": "nsr_austria", "class": "national survey"},
+    {"geo": "Austria", "year": 2024, "stage": "cells", "output_mw": 0, "capacity_mw": 0, "source": "nsr_austria", "class": "national survey"},
+    {"geo": "Spain", "year": 2022, "stage": "modules", "output_mw": 6.19, "capacity_mw": 72.5, "source": "nsr_spain", "class": "national survey"},
+    {"geo": "Spain", "year": 2022, "stage": "wafers and cells", "output_mw": 0, "capacity_mw": null, "source": "nsr_spain", "class": "national survey"},
+    {"geo": "Sweden", "year": 2025, "stage": "cells and modules (thin film)", "output_mw": 1, "capacity_mw": null, "source": "nsr_sweden", "class": "national survey"},
+    {"geo": "France", "year": 2025, "stage": "modules", "output_mw": null, "capacity_mw": 680, "source": "nsr_france", "class": "national survey (capacity only)"}
+  ],
+  "quotes": {
+    "italy_3sun": {"source": "nsr_italy", "text": "Annual output reached 200 MW of cells and 200 MW of modules."},
+    "italy_total": {"source": "nsr_italy", "text": "domestic production amounted to 200 MW of cells and 203 MW of modules"},
+    "italy_caveat": {"source": "nsr_italy", "text": "they should not be interpreted as a comprehensive assessment of national production capacity"},
+    "austria": {"source": "nsr_austria", "text": "In 2024, in Austria photovoltaic modules with a total of about 70 MWpeak were produced. Of this, 39 MWpeak were exported"},
+    "wacker_sales": {"source": "wacker", "text": "primarily prompted by lower solar-grade polysilicon volumes sold"},
+    "wacker_mix": {"source": "wacker", "text": "We have now significantly increased the amount of semiconductor-grade polysilicon that accounts for our total volumes"},
+    "pvps_poly_others": {"source": "pvps_trends_2026", "text": "However, polysilicon production in Korea and Japan is limited to semiconductor applications."},
+    "thalheim": {"source": "eurofound_203365", "text": "The production was stopped and employees laid off at the beginning of September 2025."},
+    "freiberg": {"source": "eurofound_203365", "text": "March 2024 when the module production site in Freiberg (Saxony) was closed, affecting 300 employees"},
+    "freiberg_company": {"source": "pvmag_2024_02_23", "text": "As there has not yet been any decision on policy support measures to remediate current market distortions created by oversupply and dumping prices of solar modules, the group has decided to start preparations for the closure of its Freiberg site"},
+    "photowatt": {"source": "nsr_france", "text": "In the absence of a viable alternative, the closure of the company was confirmed in early 2025."},
+    "reden": {"source": "nsr_france", "text": "in July 2026, Reden announced the closure of its module manufacturing activity"},
+    "creawatt": {"source": "nsr_france", "text": "CréaWatt and its subsidiaries were placed in judicial receivership in July 2025"},
+    "nordcell": {"source": "nsr_sweden", "text": "The company cited the unsustainably low prices of imported modules on the European market."},
+    "glass_ceased": {"source": "glass_ad_repeal", "text": "both producers ceased production in the first quarter of 2025"},
+    "glass_finding": {"source": "glass_ad_repeal", "text": "the Union industry has ceased its production activities concerning the product under review"},
+    "glass_share": {"source": "glass_ad_repeal", "text": "imports of solar glass from the PRC accounted for about 3 % of the Union market in the review investigation period"},
+    "rebate_2026": {"source": "henan_rebate", "text": "export tax rebates for the value added tax of photovoltaic products will be canceled starting from April 1, 2026"},
+    "rebate_2024": {"source": "chinadaily_rebate", "text": "lowered export rebate rates for solar wafers, cells and modules from 13 percent to 9 percent"},
+    "nzia_date": {"source": "nzia", "text": "Articles 26 and 28 shall apply from 30 December 2025."},
+    "forced_labour_date": {"source": "forced_labour", "text": "It shall apply from 14 December 2027."},
+    "commission_2024": {"source": "pvmag_2024_02_06", "text": "any potential measure needs to be weighed against the objectives we have set ourselves when it comes to the energy transition"},
+    "spe_2024": {"source": "spe_statement", "text": "History has shown that trade defence measures did not bring back the reshoring of solar manufacturing and coincided with deep declines in solar deployment."},
+    "bernreuter": {"source": "bernreuter", "text": "the spot price soared from the trough of $6.75/kg in June 2020 to a peak of $39/kg in August 2022"},
+    "france_prices": {"source": "nsr_france", "text": "The downward pressure on prices was mainly driven by production capacity in China continuing to exceed market demand."}
+  },
+  "prices": {
+    "polysilicon_usd_kg": {"peak_2022_08": 39, "jan_2025": 4.83, "end_dec_2025": 6.5, "sources": ["bernreuter", "pvps_trends_2026"]},
+    "module_eur_wp_pvxchange_via_france": {"2022": [0.25, 0.4], "2023": [0.15, 0.3], "2024": [0.09, 0.22], "2025": [0.07, 0.14], "source": "nsr_france"},
+    "pvxchange_nov_2026": {"mainstream": 0.120, "mainstream_since_jan_pct": 14.3, "high_efficiency": 0.140, "high_efficiency_since_jan_pct": 21.7, "low_cost": 0.065, "low_cost_since_jan_pct": 18.2, "source": "pvxchange", "basis": "average offer prices in retail and on the European spot market, customs cleared, tax-free"},
+    "infolink_topcon_cell_usd_w": 0.041
+  },
+  "stocks": [
+    {"date": "19 July 2023", "estimate": "about 40 GWdc", "low": 40, "high": 40, "who": "Rystad Energy (consultancy)", "source": "pvmag_2023_07_19"},
+    {"date": "end of August 2023", "estimate": "about 80 GW", "low": 80, "high": 80, "who": "Rystad Energy (consultancy)", "source": "pvmag_2023_10_05"},
+    {"date": "30 January 2024", "estimate": "70 to 85 GW", "low": 70, "high": 85, "who": "ESMC (industry association), derived from imports less installations", "source": "esmc"},
+    {"date": "start of 2024", "estimate": "about 25 GW", "low": 25, "high": 25, "who": "SMM (commercial data provider)", "source": "smm"},
+    {"date": "November 2024", "estimate": "more than 50 GW", "low": 50, "high": 50, "who": "SMM", "source": "smm"},
+    {"date": "June 2025", "estimate": "about 30 GW", "low": 30, "high": 30, "who": "SMM", "source": "smm"},
+    {"date": "December 2025", "estimate": "about 33 GW", "low": 33, "high": 33, "who": "SMM, article of 23 December 2025", "source": "smm"}
+  ],
+  "measures": [
+    {"date": "2024-04-15", "what": "European Solar Charter signed: voluntary actions", "source": "solar_charter", "class": "official status"},
+    {"date": "2024-11", "what": "China lowers the export VAT rebate on wafers, cells and modules from 13% to 9% (as reported in January 2026)", "source": "chinadaily_rebate", "class": "official status, state-media report"},
+    {"date": "2025-05-23", "what": "Implementing Regulation (EU) 2025/1178 lists PV-grade polysilicon, ingots, wafers, cells, solar glass, modules and PV inverters among the main specific components of solar PV", "source": "nzia_list", "class": "official text"},
+    {"date": "2025-12-30", "what": "Net-Zero Industry Act: Article 26 (pre-qualification and other non-price criteria in renewable-energy auctions) applies", "source": "nzia", "class": "official text"},
+    {"date": "2026-04-01", "what": "China cancels the export VAT rebate on photovoltaic products (announced 9 January 2026; the notice itself was read only through a provincial government report)", "source": "henan_rebate", "class": "official status, provincial-government report"},
+    {"date": "2026-10-19", "what": "Anti-dumping duty on solar glass from China repealed (2026/2314); the countervailing duty in a parallel act (2026/2310)", "source": "glass_ad_repeal", "class": "official act"},
+    {"date": "2027-12-14", "what": "Forced Labour Regulation (EU) 2024/3015 applies", "source": "forced_labour", "class": "official text (date of application)"}
+  ],
+  "concentration": {
+    "production_2023": {"source": "pvps", "stage_shares_pct": {"polysilicon": 92, "wafers": 98, "cells": 91.8, "modules": 84.6}},
+    "capacity_2024": {"source": "policy", "stage_shares_pct": {"polysilicon": 87, "wafers": 87, "cells": 82, "modules": 75}}
+  },
+  "silicon_intensity": {"source": "fraunhofer_report", "values": [{"year": 2004, "grams_per_wp": 16, "wafer_thickness_um": 300}, {"year": 2024, "grams_per_wp": 2, "wafer_thickness_um": 140}]},
+  "cost_case": {"source": "etp_cost", "modeled_saving_pct": "almost 20", "measure": "levelised cost of producing modules in same-size facilities, EU-made modules using North African wafers compared with a fully EU-made module"},
+  "chokepoint": {
+    "product": "Solar modules", "stage": "Ingot and wafer supply", "mechanism": "thermodynamic",
+    "physics": "Ingot and wafer capacity depends on energy, equipment and compatible inputs",
+    "holder": "China", "share": "~98% of wafer output (2023); 87% of wafer capacity (2024)", "control": "—", "conf": "estimate", "research": true
   }
 }

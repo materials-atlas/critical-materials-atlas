@@ -1,0 +1,75 @@
+{
+  "note": "Material content, yields, qualification records and the Chinese export-control texts used by the page. Every value was read in the saved source named by its key (sources in evidence_inputs.json). Compiled 13 December 2026.",
+  "content": [
+    {"key": "greet2020_nmc811", "chemistry": "NMC811", "basis": "pack, design model (70.6 kWh car pack)", "cam_kg": 89.81, "graphite_kg": 64.6, "energy_kwh": 70.6,
+     "class": "model (design values, no factory scrap)", "source": "recipe", "used_before": true},
+    {"key": "greet2020_lfp", "chemistry": "LFP", "basis": "pack, design model (70.6 kWh car pack)", "cam_kg": 145.78, "graphite_kg": 74.44, "energy_kwh": 70.6,
+     "class": "model (design values, no factory scrap)", "source": "recipe", "used_before": true},
+    {"key": "greet2023_nmc811", "chemistry": "NMC811", "basis": "pack, design model (300-mile car; weight shares of Table 11, specific energy of Table 5)", "cam_share": 0.2502, "graphite_share": 0.1751, "wh_per_kg": 196.4,
+     "class": "model (design values, no factory scrap)", "source": "greet2023"},
+    {"key": "greet2023_lfp", "chemistry": "LFP", "basis": "pack, design model (300-mile car; weight shares of Table 11, specific energy of Table 5)", "cam_share": 0.278, "graphite_share": 0.1432, "wh_per_kg": 144.0,
+     "class": "model (design values, no factory scrap)", "source": "greet2023"},
+    {"key": "id3_teardown", "chemistry": "NMC (LiNi0.65Mn0.2Co0.15O2) with silicon-free graphite", "basis": "one pouch cell from a Volkswagen ID.3, taken apart and measured", "cathode_coating_g": 481.4, "anode_coating_g": 352.2, "energy_wh": 295.4, "cell_wh_per_kg": 268,
+     "class": "measurement (coatings include binder and conductive additive)", "source": "teardown_id3"},
+    {"key": "tesla4680_teardown", "chemistry": "NMC811 with graphite, no silicon", "basis": "one Tesla 4680 cylindrical cell, taken apart and measured", "cell_wh_per_kg": 232.5,
+     "class": "measurement", "source": "teardown_4680"}
+  ],
+  "yields": [
+    {"chemistry": "NMC", "year": 2023, "cell_yield": 0.89, "source": "batpac2024"},
+    {"chemistry": "NMC", "year": 2026, "cell_yield": 0.91, "source": "batpac2024"},
+    {"chemistry": "NMC", "year": 2035, "cell_yield": 0.95, "source": "batpac2024"},
+    {"chemistry": "LFP", "year": 2023, "cell_yield": 0.89, "source": "batpac2024"},
+    {"chemistry": "LFP", "year": 2026, "cell_yield": 0.92, "source": "batpac2024"},
+    {"chemistry": "LFP", "year": 2035, "cell_yield": 0.95, "source": "batpac2024"}
+  ],
+  "qualification": [
+    {"case": "Anode active material, United States (official finding)", "material": "anode active material",
+     "events": [
+       {"date": "2026-03", "what": "staff report: \"qualifications that are required may take at least two to three years to obtain\"", "class": "official", "source": "usitc_final"},
+       {"date": "2025-02", "what": "Panasonic says that period assumes no \"glitches\"; Tesla calls the estimate \"the fastest time possible\"", "class": "company statements in an official record", "source": "usitc_prelim"},
+       {"date": "2026-03", "what": "\"no domestic producers of AAM have fully qualified their product for commercial use\"", "class": "official", "source": "usitc_final"}
+     ]},
+    {"case": "NOVONIX synthetic graphite for Panasonic Energy", "material": "synthetic graphite anode material", "start": "2024-02-09", "last": "2026-06-11",
+     "events": [
+       {"date": "2024-02-09", "what": "binding offtake, \"with shipments scheduled to start in 2025\"", "class": "company statement", "source": "panasonic_offtake"},
+       {"date": "2026-06-11", "what": "mass-production qualification sample (\"C-sample\") delivered", "class": "company statement", "source": "novonix_sample"},
+       {"date": "2026-10-30", "what": "mass-production sales still guided for the second half of 2027, subject to qualification", "class": "company guidance", "source": "novonix_q3"}
+     ]},
+    {"case": "Syrah natural graphite (Vidalia) for Tesla", "material": "natural graphite anode material", "start": "2021-12-01", "last": "2026-07-23",
+     "events": [
+       {"date": "2021-12", "what": "offtake agreement with Tesla executed", "class": "company statement", "source": "syrah_2024a"},
+       {"date": "2024-02", "what": "\"Ramping up AAM production from February 2024 to begin product qualification toward commercial AAM sales\"", "class": "company statement", "source": "syrah_2024a"},
+       {"date": "2024-10-30", "what": "\"Vidalia AAM sales expected to commence in 2025 with the actual timing dependent on qualification progress\"", "class": "company guidance", "source": "syrah_2024b"},
+       {"date": "2026-07-23", "what": "\"Timing of sales commencement under these offtake agreements is being determined by customer qualification\" progress", "class": "company statement", "source": "syrah_2026"}
+     ]},
+    {"case": "AMG battery-grade lithium hydroxide, Bitterfeld-Wolfen", "material": "lithium hydroxide",
+     "events": [
+       {"date": "2025-12", "what": "first stage of qualification with cathode makers started at the end of 2025", "class": "company statement", "source": "amg_2025"},
+       {"date": "2026", "what": "\"We expect to begin selling commercial volumes by mid-year 2026\"", "class": "company guidance", "source": "amg_2025"}
+     ]},
+    {"case": "BASF Schwarzheide cathode material for CATL", "material": "cathode active material", "start": "2025-07-01", "last": "2026-11-23",
+     "events": [
+       {"date": "2025-07", "what": "global framework agreement for cathode material signed", "class": "company statement", "source": "basf_catl"},
+       {"date": "2026-11-23", "what": "first deliveries from Schwarzheide announced", "class": "company statement", "source": "basf_catl"}
+     ]},
+    {"case": "Kwinana lithium hydroxide refinery, Train 1 (Australia)", "material": "lithium hydroxide",
+     "events": [
+       {"date": "2022-12", "what": "\"Commercial production was declared for Train 1 at Kwinana during the Quarter\" (quarter to December 2022)", "class": "company statement", "source": "igo_2023"},
+       {"date": "2025-07-30", "what": "\"June quarter lithium hydroxide production of 2,126t represented 35% of nameplate capacity\"; a further impairment of the refinery assets expected", "class": "company statement", "source": "igo_2025"}
+     ]}
+  ],
+  "china_measures": [
+    {"name": "MOFCOM and General Administration of Customs, announcement of 20 October 2023 on graphite items", "announced": "2023-10-20", "in_force": "2023-12-01",
+     "items": "Artificial graphite of high purity (above 99.9%), high strength (flexural strength above 30 MPa) and high density (above 1.73 g/cm3), and its products; natural flake graphite and its products, including spheroidised and expanded graphite. Exports need a licence.",
+     "status": "in force from 1 December 2023", "source": "cs_2023"},
+    {"name": "MOFCOM and General Administration of Customs, Announcement 2025 No. 58", "announced": "2025-10-09", "in_force": "2025-11-08 (planned)",
+     "items": "Rechargeable lithium-ion cells and packs of 300 Wh/kg or more; lithium iron phosphate cathode material with a compacted density of 2.5 g/cm3 or more and a specific capacity of 156 mAh/g or more; precursors of ternary cathode materials; lithium-rich manganese cathode material; artificial graphite anode material and blends of artificial and natural graphite; manufacturing equipment and technology.",
+     "status": "never applied: suspended from 7 November 2025 to 10 November 2026 by Announcement 2025 No. 70, and from 11 November 2026 to 10 January 2027 by Announcement 2026 No. 58", "source": "xinhua_58"},
+    {"name": "MOFCOM and General Administration of Customs, Announcement 2025 No. 70", "announced": "2025-11-07", "in_force": "2025-11-07",
+     "items": "Suspends Announcements 2025 Nos. 55, 56, 57 and 58 and MOFCOM 2025 Nos. 61 and 62 \"from today until 10 November 2026\".",
+     "status": "ran to 10 November 2026", "source": "hk_tid_70"},
+    {"name": "MOFCOM and General Administration of Customs, Announcement 2026 No. 58", "announced": "2026-11", "in_force": "2026-11-11",
+     "items": "Continues the suspension of the same announcements from 11 November 2026 to 10 January 2027.",
+     "status": "reported in a newspaper; the official text was not saved", "source": "people_2026"}
+  ]
+}

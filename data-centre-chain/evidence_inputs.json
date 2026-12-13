@@ -1,0 +1,863 @@
+{
+ "version": "2026-12-13",
+ "note": "Every figure and quotation the page uses that is not computed from the data files in data/. Quotations are copied from the saved documents; translations from Dutch, German, Danish and Swedish are marked as translations made for this page.",
+ "sources": {
+  "cso_2025": {
+   "title": "Central Statistics Office (Ireland), Data Centres Metered Electricity Consumption 2025, and PxStat table MEC02",
+   "body": "official statistics",
+   "date": "2026-07-07",
+   "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/"
+  },
+  "cru_21_124": {
+   "title": "Commission for Regulation of Utilities, CRU Direction to the System Operators related to Data Centre grid connection processing, CRU/21/124",
+   "body": "regulator",
+   "date": "2021-11-23",
+   "url": "https://api.cru.ie/documents/27097/CRU21124-CRU-Direction-to-the-System-Operators-related-to-Data-Centre-grid-connection-.pdf"
+  },
+  "cru_2025236": {
+   "title": "Commission for Regulation of Utilities, Large Energy Users connection policy, decision paper CRU2025236",
+   "body": "regulator",
+   "date": "2025-12-12",
+   "url": "https://www.cru.ie/publications/28573/"
+  },
+  "eirgrid_gcs_2021": {
+   "title": "EirGrid and SONI, All-Island Generation Capacity Statement 2021-2030",
+   "body": "system operator",
+   "date": "2021-10",
+   "url": "https://www.eirgridgroup.com/site-files/library/EirGrid/208281-All-Island-Generation-Capacity-Statement-LR13A.pdf"
+  },
+  "eirgrid_outlook_2022": {
+   "title": "EirGrid and SONI, Ireland Capacity Outlook 2022-2031",
+   "body": "system operator",
+   "date": "2022-10",
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/EirGrid_SONI_Ireland_Capacity_Outlook_2022-2031.pdf"
+  },
+  "eirgrid_airaa_2026": {
+   "title": "EirGrid, All-Island Resource Adequacy Assessment 2026-2035 (Ireland)",
+   "body": "system operator",
+   "date": "2026-02-26",
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/AIRAA-2026-2035_Ireland.pdf"
+  },
+  "eirgrid_constrained_2026": {
+   "title": "EirGrid, Data Centre Constrained Area Overview, R1",
+   "body": "system operator",
+   "date": "2026-05-20",
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/Data-Centre-Constrained-Area-Overview-May-2026.pdf"
+  },
+  "ie_statement_2022": {
+   "title": "Government of Ireland, Government Statement on the Role of Data Centres in Ireland's Enterprise Strategy",
+   "body": "government",
+   "date": "2022-07",
+   "url": "https://enterprise.gov.ie/en/publications/publication-files/government-statement-on-the-role-of-data-centres-in-irelands-enterprise-strategy.pdf"
+  },
+  "nl_haarlemmermeer_2019": {
+   "title": "Gemeente Haarlemmermeer, Voorbereidingsbesluit Datacenters, Gemeenteblad 2019 nr. 181101",
+   "body": "municipality",
+   "date": "2019-07-22",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2019-181101.pdf"
+  },
+  "nl_haarlemmermeer_2020": {
+   "title": "Gemeente Haarlemmermeer, Datacenterbeleid, Gemeenteblad 2020 nr. 306084",
+   "body": "municipality",
+   "date": "2020-11-23",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2020-306084.pdf"
+  },
+  "nl_amsterdam_policy": {
+   "title": "Gemeente Amsterdam, Vestigingsbeleid datacenters 2020-2030, eerste herziening",
+   "body": "municipality",
+   "date": "2025",
+   "url": "https://odnzkg.nl/wp-content/uploads/2026/07/Vestigingsbeleid-datacenters-2020-2030-Amsterdam-Duurzaam-Digitaal-eerste-herziening.pdf"
+  },
+  "nl_bkl_2023": {
+   "title": "Besluit van 20 december 2023 (hyperscale datacentra), Staatsblad 2023, 492",
+   "body": "national government",
+   "date": "2023-12-20",
+   "url": "https://zoek.officielebekendmakingen.nl/stb-2023-492.pdf"
+  },
+  "nl_tennet_2024": {
+   "title": "TenneT, Komende tien jaar groot deel Noord-Holland geen extra ruimte op elektriciteitsnet",
+   "body": "transmission system operator",
+   "date": "2024-12-19",
+   "url": "https://www.tennet.eu/nl/nieuws/komende-tien-jaar-groot-deel-noord-holland-geen-extra-ruimte-op-elektriciteitsnet"
+  },
+  "nl_liander_2026": {
+   "title": "Liander, Langere wachttijden in Noord-Holland, maar ook eerder ruimte voor deel Amsterdamse klanten",
+   "body": "distribution system operator",
+   "date": "2026-01-15",
+   "url": "https://www.liander.nl/over-ons/nieuws/2026/langere-wachttijden-in-noord-holland-maar-ook-eerder-ruimte-voor-deel-amsterdamse-klanten"
+  },
+  "nl_cbs_2026": {
+   "title": "CBS (Statistics Netherlands), Datacenters verbruiken 5,0 procent van de elektriciteit",
+   "body": "official statistics",
+   "date": "2026-11-18",
+   "url": "https://www.cbs.nl/nl-nl/nieuws/2026/47/datacenters-verbruiken-5-0-procent-van-de-elektriciteit"
+  },
+  "nl_queue_2026": {
+   "title": "Landelijk Actieprogramma Netcongestie, Actualisatie van de voortgang, najaar 2026",
+   "body": "national government and grid operators",
+   "date": "2026-10-05",
+   "url": "https://www.eerstekamer.nl/overig/20261005/actualisatie_van_de_voortgang_lan/document"
+  },
+  "de_nrm": {
+   "title": "NRM Netzdienste Rhein-Main, Pro-Rata-Verfahren Strom (web page, retrieved 13 December 2026)",
+   "body": "distribution system operator",
+   "date": "2026-12-13",
+   "url": "https://www.nrm-netzdienste.de/de/netzanschluss/pro-rata-verfahren-strom"
+  },
+  "de_uba": {
+   "title": "Umweltbundesamt, Rechenzentrumsregister: Daten widerlegen hohe Auslastung",
+   "body": "federal agency",
+   "date": "2026-09-21",
+   "url": "https://www.umweltbundesamt.de/themen/rechenzentrumsregister-daten-widerlegen-hohe"
+  },
+  "se_svk_queue": {
+   "title": "Svenska kraftnät, Information om pågående anslutningsärenden (statistics at 1 December 2026)",
+   "body": "transmission system operator",
+   "date": "2026-12-08",
+   "url": "https://www.svk.se/aktorsportalen/anslut-till-transmissionsnatet/information-om-pagaende-anslutningsarenden/"
+  },
+  "se_svk_pause": {
+   "title": "Svenska kraftnät, Besked om nya stora elanslutningar pausas",
+   "body": "transmission system operator",
+   "date": "2026-12-03",
+   "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/"
+  },
+  "dk_energinet": {
+   "title": "Energinet, Ingen kapacitet til fordeling i kategori 3 og 4",
+   "body": "transmission system operator",
+   "date": "2026-11-30",
+   "url": "https://www.energinet.dk/om-nyheder/nyheder/2026/11/29/ingen-kapacitet-til-fordeling-i-kategori-3-og-4-alle-nye-veje-skal-afsoges-for-at-batterier-kan-tilsluttes-og-datacentre-fa-strom/"
+  },
+  "fi_fingrid": {
+   "title": "Fingrid, Financial statements bulletin January-December 2025",
+   "body": "transmission system operator",
+   "date": "2026-03-03",
+   "url": "https://www.fingrid.fi/en/news/news/2026/fingrid-oyjs-financial-statements-bulletin-januarydecember-2025/"
+  },
+  "gb_ofgem": {
+   "title": "Ofgem, Demand Connections: Data Centre Queue Analysis",
+   "body": "regulator (Great Britain)",
+   "date": "2026-12-07",
+   "url": "https://www.ofgem.gov.uk/sites/default/files/2026-12/Queue-analysis-publication.pdf"
+  },
+  "ec_com_2026_500": {
+   "title": "European Commission, Report on the energy efficiency of data centres in the EU, COM(2026) 500",
+   "body": "European Commission",
+   "date": "2026-09-21",
+   "url": "https://build-up.ec.europa.eu/system/files/2026-10/39-2026-48_Report%20on%20the%20energy%20efficiency%20of%20data%20centres%20in%20the%20EU.pdf"
+  },
+  "ec_dashboard": {
+   "title": "European Commission, dashboard of the European database on data centres",
+   "body": "European Commission",
+   "date": "2026",
+   "url": "https://link.europa.eu/q7x39t"
+  },
+  "ec_cada_ia": {
+   "title": "European Commission, impact assessment accompanying the Cloud and AI Development Act, SWD(2026) 502, part 1",
+   "body": "European Commission",
+   "date": "2026",
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/129113"
+  },
+  "eurostat_dc": {
+   "title": "Eurostat, Data centres' electricity consumption (isoc_env_ict_nrg)",
+   "body": "official statistics",
+   "date": "2026-07-08",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table"
+  },
+  "iea_kq_2026": {
+   "title": "IEA, Key Questions on Energy and AI, Annex A",
+   "body": "IEA",
+   "date": "2026-04-16",
+   "url": "https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf"
+  },
+  "iea_observatory": {
+   "title": "IEA, Energy and AI Observatory",
+   "body": "IEA",
+   "date": "2026-12-10",
+   "url": "https://www.iea.org/data-and-statistics/data-tools/energy-and-ai-observatory"
+  },
+  "uptime_2025": {
+   "title": "Uptime Institute, Global Data Center Survey 2025",
+   "body": "industry survey",
+   "date": "2025-07",
+   "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf?version=0"
+  },
+  "entsoe_2026": {
+   "title": "ENTSO-E, investment and supply chain assessment",
+   "body": "association of transmission system operators",
+   "date": "2026-10-30",
+   "url": "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/Position%20papers%20and%20reports/2026/entso-e_report_investment_supply_chain_assessment_2026_261030.pdf"
+  },
+  "iea_grid_2025": {
+   "title": "IEA, Building the Future Transmission Grid",
+   "body": "IEA",
+   "date": "2025-02-07",
+   "url": "https://www.iea.org/files/744ff0bb-905a-4f9f-83e3-2d04ce99e09c/BuildingtheFutureTransmissionGrid.pdf"
+  },
+  "ec_grid_plan": {
+   "title": "European Commission, Grids, the missing link: an EU Action Plan for Grids, COM(2023) 757",
+   "body": "European Commission",
+   "date": "2023-11-28",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16137-2023-INIT/en/pdf"
+  },
+  "comext": {
+   "title": "Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8",
+   "body": "official statistics",
+   "date": "2026-11-13",
+   "url": "https://ec.europa.eu/eurostat/comext/newxtweb/"
+  },
+  "prodcom": {
+   "title": "Eurostat PRODCOM DS-059358 and DS-059367, sold production",
+   "body": "official statistics",
+   "date": "2026",
+   "url": "https://ec.europa.eu/eurostat/web/prodcom"
+  }
+ },
+ "quotes": [
+  {
+   "id": "cso_growth",
+   "source": "cso_2025",
+   "page": "Key findings",
+   "class": "official statistic",
+   "text": "The percentage share of total metered electricity consumption used by data centres rose to 23 % in 2025 from 5% in 2015"
+  },
+  {
+   "id": "cso_method",
+   "source": "cso_2025",
+   "page": "Background notes",
+   "class": "official statistic",
+   "text": "There is no agreed definition of a data centre."
+  },
+  {
+   "id": "cru_criterion_generation",
+   "source": "cru_21_124",
+   "page": "p. 5",
+   "class": "regulatory decision",
+   "text": "The ability of the data centre applicant to bring onsite dispatchable generation (and/or storage) equivalent to or greater than their demand"
+  },
+  {
+   "id": "cru_no_moratorium",
+   "source": "cru_21_124",
+   "page": "p. 29",
+   "class": "regulatory decision",
+   "text": "the CRU remains of the view that it is not currently appropriate to impose a moratorium on data centre connections"
+  },
+  {
+   "id": "cru_2025_mic",
+   "source": "cru_2025236",
+   "page": "pp. 2-3",
+   "class": "regulatory decision",
+   "text": "The connection cannot be operational or ramp up to its full MIC without achieving delivery of associated onsite or proximate generation."
+  },
+  {
+   "id": "cru_2025_renewables",
+   "source": "cru_2025236",
+   "page": "pp. 2-3",
+   "class": "regulatory decision",
+   "text": "Data centres with MIC equal to or above the de-minimis level are required to meet at least 80% of their annual demand with additional renewable electricity generated in the Republic of Ireland."
+  },
+  {
+   "id": "ie_statement_limited",
+   "source": "ie_statement_2022",
+   "page": "p. 2",
+   "class": "government statement",
+   "text": "However, in the short term, there is only limited capacity for further data centre development"
+  },
+  {
+   "id": "eirgrid_one_contracted",
+   "source": "eirgrid_airaa_2026",
+   "page": "p. 13",
+   "class": "system-operator statement",
+   "text": "As of the freeze date for this study, there was only one new data centre contracted as it had met the requirements of the CRU/21/124 direction for data centres."
+  },
+  {
+   "id": "eirgrid_dublin",
+   "source": "eirgrid_constrained_2026",
+   "page": "p. 11",
+   "class": "system-operator statement",
+   "text": "The greater Dublin region is considered fully constrained."
+  },
+  {
+   "id": "eirgrid_west",
+   "source": "eirgrid_constrained_2026",
+   "page": "p. 11",
+   "class": "system-operator statement",
+   "text": "It is prudent to assume that these areas will only be able to facilitate new connections from the mid-2030s."
+  },
+  {
+   "id": "nl_hold_2019",
+   "source": "nl_haarlemmermeer_2019",
+   "page": "p. 1",
+   "class": "municipal decision",
+   "text": "Het voorbereidingsbesluit heeft tot doel om vooruitlopend op beleid voor datacenters de bestaande situatie met betrekking tot datacenters ‘on hold’ te zetten.",
+   "translation": "The purpose of the preparatory decision is to put the existing situation regarding data centres 'on hold' ahead of a data-centre policy."
+  },
+  {
+   "id": "nl_amsterdam_cap",
+   "source": "nl_amsterdam_policy",
+   "page": "p. 5",
+   "class": "municipal decision",
+   "text": "maximale groei van het aansluitvermogen 67 MW/jaar (670 MVA tot 2030)",
+   "translation": "maximum growth of connected capacity of 67 MW a year (670 MVA to 2030)"
+  },
+  {
+   "id": "nl_amsterdam_full",
+   "source": "nl_amsterdam_policy",
+   "page": "p. 6",
+   "class": "municipal decision",
+   "text": "er is thans geen ruimte meer voor groei",
+   "translation": "there is now no room left for growth"
+  },
+  {
+   "id": "nl_haarlemmermeer_cap",
+   "source": "nl_haarlemmermeer_2020",
+   "page": "p. 14",
+   "class": "municipal decision",
+   "text": "Om de groei te borgen zetten wij in op een maximaal jaarlijkse groei van 70 MVA (gemiddelde groei van 10% per jaar) voor Haarlemmermeer.",
+   "translation": "To safeguard growth we aim for a maximum annual growth of 70 MVA (average growth of 10% a year) for Haarlemmermeer."
+  },
+  {
+   "id": "nl_tennet_ten_years",
+   "source": "nl_tennet_2024",
+   "page": "web page",
+   "class": "transmission-operator statement",
+   "text": "Dit betekent dat op veel plaatsen in de provincie ten minste de komende tien jaar wachtlijsten zijn voor grootverbruikers van elektriciteit, zoals bedrijven, datacenters, supermarkten en zwembaden.",
+   "translation": "This means that in many places in the province there will be waiting lists for large electricity users, such as businesses, data centres, supermarkets and swimming pools, for at least the next ten years."
+  },
+  {
+   "id": "nl_liander_vijfhuizen",
+   "source": "nl_liander_2026",
+   "page": "web page",
+   "class": "distribution-operator statement",
+   "text": "Het verwachte aansluitmoment schuift in dit deelnet op van 2031 naar 2036.",
+   "translation": "The expected connection date in this sub-grid moves from 2031 to 2036."
+  },
+  {
+   "id": "nl_cbs",
+   "source": "nl_cbs_2026",
+   "page": "web page",
+   "class": "official statistic (provisional)",
+   "text": "In 2025 werd aan datacenters 5 664 gigawattuur (GWh) elektriciteit geleverd. Dit is 5,0 procent van het totale elektriciteitsverbruik van Nederland",
+   "translation": "In 2025, 5,664 gigawatt-hours (GWh) of electricity were supplied to data centres. That is 5.0 percent of total electricity consumption in the Netherlands"
+  },
+  {
+   "id": "de_nrm",
+   "source": "de_nrm",
+   "page": "web page",
+   "class": "distribution-operator statement",
+   "text": "Nach aktueller Einschätzung ist bis Mitte der 2030er Jahre mit Einschränkungen bei der Vergabe von Netzanschlussleistungen zu rechnen.",
+   "translation": "On current assessment, restrictions on the allocation of connection capacity are to be expected until the mid-2030s."
+  },
+  {
+   "id": "de_uba_load",
+   "source": "de_uba",
+   "page": "web page",
+   "class": "federal agency analysis of an official register",
+   "text": "Die Rechenzentren sind bezogen auf ihre elektrische Anschlussleistung durchschnittlich nur zu rund 35 Prozent ausgelastet.",
+   "translation": "Relative to their electrical connected load, the data centres are on average only about 35 percent utilised."
+  },
+  {
+   "id": "de_uba_count",
+   "source": "de_uba",
+   "page": "web page",
+   "class": "federal agency analysis of an official register",
+   "text": "Für das aktuelle Berichtsjahr sind Daten von nur 319 Rechenzentren veröffentlicht.",
+   "translation": "For the current reporting year, data from only 319 data centres have been published."
+  },
+  {
+   "id": "se_pause",
+   "source": "se_svk_pause",
+   "page": "web page",
+   "class": "transmission-operator decision",
+   "text": "Mot denna bakgrund lämnar Svenska kraftnät inga besked fram till den 30 juni 2027.",
+   "translation": "Against this background, Svenska kraftnät will give no decisions until 30 June 2027."
+  },
+  {
+   "id": "dk_none",
+   "source": "dk_energinet",
+   "page": "web page",
+   "class": "transmission-operator statement",
+   "text": "Det er ikke muligt her-og-nu at indgå nettilslutningsaftaler med nye datacentre eller nye batterianlæg.",
+   "translation": "It is not possible right now to enter into grid connection agreements with new data centres or new battery plants."
+  },
+  {
+   "id": "fi_enquiries",
+   "source": "fi_fingrid",
+   "page": "web page",
+   "class": "transmission-operator statement",
+   "text": "the total amount of enquiries reaching over 100 gigawatts, more than half of which is related to data centre projects"
+  },
+  {
+   "id": "gb_queue",
+   "source": "gb_ofgem",
+   "page": "p. 3",
+   "class": "regulator",
+   "text": "The identified data centre connections queue comprises 75.8GW across 373 projects"
+  },
+  {
+   "id": "ec_pue",
+   "source": "ec_com_2026_500",
+   "page": "p. 6",
+   "class": "reported data, Commission analysis",
+   "text": "In 2024, the average reported PUE of data centres in the EU stood at 1.3625."
+  },
+  {
+   "id": "ec_reporters",
+   "source": "ec_com_2026_500",
+   "page": "p. 4",
+   "class": "reported data, Commission analysis",
+   "text": "770 data centres reported their data in the first reporting period, representing around 36% of"
+  },
+  {
+   "id": "ec_68",
+   "source": "ec_com_2026_500",
+   "page": "p. 2",
+   "class": "estimate, citing the IEA",
+   "text": "In 2024, data centres in the EU consumed 68 TWh of electricity"
+  },
+  {
+   "id": "iea_europe",
+   "source": "iea_kq_2026",
+   "page": "Annex B",
+   "class": "definition",
+   "text": "Europe: European Union regional grouping and Albania, Belarus, Bosnia and Herzegovina,"
+  },
+  {
+   "id": "ia_99",
+   "source": "ec_cada_ia",
+   "page": "p. 73",
+   "class": "projection (model of a study for the Commission)",
+   "text": "DCs in the EU currently are projected to consume around 99 TWh of electricity in 2025"
+  },
+  {
+   "id": "ec_dashboard_monthly",
+   "source": "ec_dashboard",
+   "page": "Commission web page on the energy performance of data centres",
+   "class": "description",
+   "text": "It is updated monthly to include any data that has been submitted and validated by EU countries."
+  },
+  {
+   "id": "uptime_pue",
+   "source": "uptime_2025",
+   "page": "p. 7",
+   "class": "industry survey",
+   "text": "In 2025, respondents’ annual PUE had a weighted average of 1.54"
+  },
+  {
+   "id": "ec_grid_2032",
+   "source": "ec_grid_plan",
+   "page": "p. 2",
+   "class": "European Commission",
+   "text": "Waiting times for new products can reach 2032."
+  }
+ ],
+ "figures": {
+  "ireland_connections_nov_2021": {
+   "source": "cru_21_124",
+   "page": "p. 17",
+   "unit": "MVA",
+   "class": "system-operator figures quoted in a regulatory decision",
+   "rows": [
+    {
+     "network": "Transmission",
+     "region": "Greater Dublin",
+     "connected": 427.5,
+     "contracted": 839.4,
+     "application": 1199.21,
+     "on_hold": 55.5
+    },
+    {
+     "network": "Transmission",
+     "region": "Outside Dublin",
+     "connected": 0,
+     "contracted": 57,
+     "application": 788.2,
+     "on_hold": 225
+    },
+    {
+     "network": "Distribution",
+     "region": "Greater Dublin",
+     "connected": 496.8,
+     "contracted": 120.65,
+     "application": 86.1,
+     "on_hold": 72.3
+    },
+    {
+     "network": "Distribution",
+     "region": "Outside Dublin",
+     "connected": 7,
+     "contracted": 0,
+     "application": 40,
+     "on_hold": 10
+    }
+   ]
+  },
+  "ireland_contracted": {
+   "unit": "MVA",
+   "class": "system-operator figures",
+   "rows": [
+    {
+     "source": "eirgrid_gcs_2021",
+     "as_of": "2021",
+     "transmission": 1700,
+     "distribution": null,
+     "drawn_share_pct": 30,
+     "page": "PDF p. 26"
+    },
+    {
+     "source": "eirgrid_outlook_2022",
+     "as_of": "2022",
+     "transmission": 1700,
+     "distribution": 600,
+     "drawn_share_pct": 34,
+     "page": "p. 8"
+    },
+    {
+     "source": "eirgrid_airaa_2026",
+     "as_of": "30 June 2025 (freeze date)",
+     "transmission": 2100,
+     "distribution": 300,
+     "drawn_share_pct": null,
+     "page": "p. 49"
+    }
+   ]
+  },
+  "ireland_interest_gw": {
+   "source": "eirgrid_constrained_2026",
+   "page": "p. 7",
+   "contracted_gw": 2,
+   "further_interest_gw": 6,
+   "peak_gw": 7.5,
+   "west_mw": [
+    150,
+    300
+   ]
+  },
+  "netherlands_cbs": {
+   "source": "nl_cbs_2026",
+   "gwh_2025": 5664,
+   "share_2025_pct": 5.0,
+   "share_2024_pct": 4.6,
+   "provisional": true
+  },
+  "netherlands_tennet_queue": {
+   "source": "nl_queue_2026",
+   "page": "p. 23",
+   "as_of": "2026-06-30",
+   "requests": 205,
+   "gw_chart_label": 34.2,
+   "split_by_sector": false
+  },
+  "sweden_queue": {
+   "source": "se_svk_queue",
+   "as_of": "2026-12-01",
+   "unit": "MW",
+   "data_centres": 8200,
+   "industry": 14450,
+   "storage": 2650,
+   "other_use": 2950,
+   "total_use": 28250,
+   "rounded_to": 50
+  },
+  "denmark_capacity": {
+   "source": "dk_energinet",
+   "free_gw_incl_agreements": 17,
+   "current_consumption_capacity_gw": 12
+  },
+  "finland_enquiries": {
+   "source": "fi_fingrid",
+   "as_of": "2026-03-03",
+   "gw_over": 100,
+   "data_centre_share": "more than half"
+  },
+  "gb_queue": {
+   "source": "gb_ofgem",
+   "gw": 75.8,
+   "projects": 373,
+   "by_2030_gw": 8.2
+  },
+  "germany_register": {
+   "source": "de_uba",
+   "data_centres": 319,
+   "utilisation_pct": 35,
+   "published": "2026-08-14",
+   "threshold_kw": 300
+  },
+  "eu_reporting": {
+   "source": "ec_com_2026_500",
+   "reporters": 770,
+   "share_of_obliged_pct": 36,
+   "pue_reliable_reporters": 681,
+   "pue_eu": 1.36,
+   "pue_range": [
+    1.15,
+    1.66
+   ],
+   "period": "reports filed May to September 2024",
+   "pue_by_member_state_chart_labels": {
+    "AT": [
+     1.5,
+     true
+    ],
+    "BE": [
+     1.15,
+     true
+    ],
+    "BG": [
+     1.46,
+     false
+    ],
+    "DE": [
+     1.39,
+     true
+    ],
+    "DK": [
+     1.21,
+     true
+    ],
+    "EL": [
+     1.63,
+     true
+    ],
+    "ES": [
+     1.66,
+     true
+    ],
+    "FI": [
+     1.17,
+     true
+    ],
+    "FR": [
+     1.55,
+     true
+    ],
+    "HR": [
+     1.38,
+     false
+    ],
+    "HU": [
+     2.0,
+     false
+    ],
+    "IE": [
+     1.18,
+     true
+    ],
+    "IT": [
+     1.46,
+     true
+    ],
+    "LT": [
+     1.28,
+     true
+    ],
+    "LU": [
+     1.37,
+     false
+    ],
+    "LV": [
+     1.4,
+     false
+    ],
+    "MT": [
+     1.4,
+     false
+    ],
+    "NL": [
+     1.39,
+     true
+    ],
+    "PL": [
+     1.55,
+     true
+    ],
+    "PT": [
+     1.58,
+     true
+    ],
+    "SE": [
+     1.17,
+     true
+    ]
+   }
+  },
+  "capacity_mw_2025_ia": {
+   "source": "ec_cada_ia",
+   "page": "p. 10, Figure 1 (chart labels)",
+   "class": "estimate (Technopolis et al. 2025, commercial sites listed in Data Center Map; cloud and edge)",
+   "total_gw_text": 12.4,
+   "values": {
+    "DE": 2309,
+    "FR": 1893,
+    "NL": 1873,
+    "IE": 1638,
+    "IT": 1069,
+    "ES": 881,
+    "SE": 652,
+    "DK": 463,
+    "PL": 382,
+    "FI": 272,
+    "BE": 141,
+    "RO": 134,
+    "AT": 81,
+    "CZ": 69,
+    "SI": 41,
+    "EE": 38,
+    "EL": 36,
+    "PT": 36,
+    "LU": 32,
+    "SK": 30,
+    "HR": 18,
+    "MT": 13,
+    "BG": 12,
+    "LV": 9,
+    "LT": 7,
+    "CY": 5,
+    "HU": 4
+   }
+  },
+  "eu_totals": [
+   {
+    "scope": "IEA region 'Europe' (EU and 16 other economies)",
+    "year": "2024",
+    "twh": 68,
+    "class": "estimate",
+    "source": "iea_kq_2026",
+    "note": "COM(2026) 500 cites this figure as the EU's"
+   },
+   {
+    "scope": "European Union",
+    "year": "2025",
+    "twh": 57.3,
+    "class": "estimate",
+    "source": "iea_observatory",
+    "note": "IEA Energy and AI Observatory chart"
+   },
+   {
+    "scope": "European Union",
+    "year": "2025",
+    "twh": 99,
+    "class": "projection",
+    "source": "ec_cada_ia",
+    "note": "model of a study for the Commission; 12.4 GW"
+   },
+   {
+    "scope": "Data centres reporting to the EU scheme",
+    "year": "2025 reporting set",
+    "twh": null,
+    "class": "reported data",
+    "source": "ec_dashboard",
+    "note": "the dashboard could not be read by machine; not used"
+   }
+  ],
+  "pue_practice": [
+   {
+    "measure": "Reported EU average, energy-weighted",
+    "value": 1.36,
+    "scope": "EU, 681 data centres with reliable values, first reporting period",
+    "class": "reported data",
+    "source": "ec_com_2026_500"
+   },
+   {
+    "measure": "Estimated average",
+    "value": 1.45,
+    "scope": "IEA region Europe, 2024",
+    "class": "estimate",
+    "source": "iea_kq_2026"
+   },
+   {
+    "measure": "Survey weighted average",
+    "value": 1.54,
+    "scope": "worldwide, survey respondents, 2025",
+    "class": "industry survey",
+    "source": "uptime_2025"
+   },
+   {
+    "measure": "Design value assumed on the page of 24 November 2026",
+    "value": 1.25,
+    "scope": "one hypothetical phase",
+    "class": "assumption",
+    "source": null
+   }
+  ],
+  "iea_europe_capacity_factor_pct": {
+   "source": "iea_kq_2026",
+   "page": "Table A.3",
+   "2024": 48
+  },
+  "waits": [
+   {
+    "gate": "Power transformer, 245 to 420 kV (European grid operators)",
+    "low_months": 36,
+    "high_months": null,
+    "kind": "lead time, \"at least\"",
+    "source": "entsoe_2026",
+    "dated": "2026-10-30",
+    "short": "Power transformer 245-420 kV, Europe"
+   },
+   {
+    "gate": "Large power transformer (US, 100 MVA and above)",
+    "low_months": 36,
+    "high_months": 60,
+    "kind": "lead time",
+    "source": "lead_row_0",
+    "dated": "2024-07",
+    "short": "Large power transformer, US"
+   },
+   {
+    "gate": "Circuit breakers, 245 to 420 kV (European grid operators)",
+    "low_months": 18,
+    "high_months": 24,
+    "kind": "lead time",
+    "source": "entsoe_2026",
+    "dated": "2026-10-30",
+    "short": "HV circuit breakers 245-420 kV, Europe"
+   },
+   {
+    "gate": "Uninterruptible power, distribution and cooling (one maker's backlog)",
+    "low_months": 12,
+    "high_months": 18,
+    "kind": "backlog horizon",
+    "source": "lead_row_48",
+    "dated": "2026-02",
+    "short": "UPS, power and cooling (one maker)"
+   },
+   {
+    "gate": "Data-centre generator sets (one maker's demand horizon)",
+    "low_months": 18,
+    "high_months": 24,
+    "kind": "demand horizon",
+    "source": "lead_row_54",
+    "dated": "2026-02",
+    "short": "Generator sets (one maker)"
+   },
+   {
+    "gate": "Grid connection, Vijfhuizen sub-grid, Amsterdam",
+    "from": "2026-01",
+    "to_year": 2036,
+    "kind": "expected connection year",
+    "source": "nl_liander_2026",
+    "dated": "2026-01-15",
+    "short": "Grid: Vijfhuizen, Amsterdam"
+   },
+   {
+    "gate": "Grid connection, west of Ireland (220 kV)",
+    "from": "2026-05",
+    "to_year": 2035,
+    "kind": "\"from the mid-2030s\", taken as 2035",
+    "source": "eirgrid_constrained_2026",
+    "dated": "2026-05-20",
+    "short": "Grid: west of Ireland, 220 kV"
+   },
+   {
+    "gate": "Grid connection, Frankfurt (requests of 3.5 MW and above)",
+    "from": "2026-12",
+    "to_year": 2035,
+    "kind": "\"until the mid-2030s\", taken as 2035; undated page, read on the date shown",
+    "source": "de_nrm",
+    "dated": "2026-12-13",
+    "short": "Grid: Frankfurt, 3.5 MW and above"
+   }
+  ]
+ }
+}

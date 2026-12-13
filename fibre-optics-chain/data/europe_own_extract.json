@@ -1,0 +1,3710 @@
+{
+"copied_from": "europe-own/data/fibre-optics-chain.json",
+"sources": {
+"trade": {
+"dataset": "Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8",
+"updated": [
+"2026-11-13T11:00:00+0100"
+]
+},
+"production": [
+{
+"dataset": "Eurostat PRODCOM DS-059358",
+"years": [
+2019,
+2020,
+2021,
+2022,
+2023,
+2024
+],
+"updated": [
+"2026-10-20T11:00:00+0200"
+]
+},
+{
+"dataset": "Eurostat PRODCOM DS-059367",
+"years": [
+2025
+],
+"updated": [
+"2026-11-27T11:00:00+0100"
+]
+}
+],
+"nomenclature": "Eurostat, Comext metadata: Combined Nomenclature self-explanatory texts with validity dates (CN.txt)"
+},
+"definitions": {
+"importer": "EU-27 as one market: imports from outside the EU. Trade between member states is left out.",
+"origin": "Declared origin of the good, not of its inputs.",
+"kg": "Net mass in kilograms (published in units of 100 kg).",
+"eur": "Statistical value in nominal euros.",
+"su": "Quantity in the line's supplementary unit, where it has one.",
+"concentration": "Sum of squared shares of the period's total; every named origin counted separately; quantities with no named origin add nothing. One means a single origin.",
+"net_imports": "Extra-EU imports minus extra-EU exports under the same lines.",
+"production_flags": "Eurostat's own: C confidential; E reliable estimate; R rounded with the rounding base given (the figure lies within one base of the printed value); U low-reliability estimate, withheld from national data and included in EU totals; - not applicable."
+},
+"no_line": [
+{
+"product": "Preforms",
+"note": "No line names them."
+},
+{
+"product": "Single-mode as distinct from multimode fibre",
+"note": "No line separates them."
+},
+{
+"product": "Germanium tetrachloride",
+"note": "Inside the residual line for other chlorides, CN 2827 39 85."
+},
+{
+"product": "Submarine as distinct from land cables",
+"note": "CN 8544 70 00 is a single line."
+}
+],
+"products": {
+"optical_fibre": {
+"name": "Optical fibres, bundles and unsheathed cables",
+"lines": [
+{
+"code": "90011090",
+"text": "Optical fibres, optical fibre bundles and cables (excl. made up of individually sheathed fibres of heading 8544 and image conductor cables)",
+"verdict": "basket",
+"valid_from": "1988-01-01",
+"note": "glass and plastic fibre, fibre bundles and cables not made of individually sheathed fibres: single-mode and multimode are not separated"
+},
+{
+"code": "90011010",
+"text": "Image conductor cables of optical fibres (excl. cables made up of individually sheathed fibres of heading 8544)",
+"verdict": "single product",
+"valid_from": "1988-01-01",
+"note": "Image conductor cables."
+}
+],
+"imports_by_year": {
+"2022": {
+"kg": 6408540,
+"eur": 497855587
+},
+"2023": {
+"kg": 6436465,
+"eur": 490079289
+},
+"2024": {
+"kg": 5364894,
+"eur": 361091844
+},
+"2025": {
+"kg": 4706674,
+"eur": 344636416
+}
+},
+"origins": [
+{
+"origin": "CN",
+"name": "China",
+"kg": {
+"2022": 2122292,
+"2023": 2554745,
+"2024": 1879081,
+"2025": 2125442
+},
+"eur": {
+"2022": 133053116,
+"2023": 171219899,
+"2024": 113034988,
+"2025": 109029509
+}
+},
+{
+"origin": "IN",
+"name": "India",
+"kg": {
+"2022": 1558522,
+"2023": 1416664,
+"2024": 857482,
+"2025": 703151
+},
+"eur": {
+"2022": 75261730,
+"2023": 72122310,
+"2024": 34092687,
+"2025": 32003315
+}
+},
+{
+"origin": "US",
+"name": "United States",
+"kg": {
+"2022": 1774808,
+"2023": 1093794,
+"2024": 916130,
+"2025": 617677
+},
+"eur": {
+"2022": 179570355,
+"2023": 128323975,
+"2024": 101208385,
+"2025": 104692420
+}
+},
+{
+"origin": "JP",
+"name": "Japan",
+"kg": {
+"2022": 445228,
+"2023": 431002,
+"2024": 473143,
+"2025": 469035
+},
+"eur": {
+"2022": 46737511,
+"2023": 48693757,
+"2024": 48980262,
+"2025": 43289614
+}
+},
+{
+"origin": "KR",
+"name": "Republic of Korea",
+"kg": {
+"2022": 356883,
+"2023": 365040,
+"2024": 367733,
+"2025": 285095
+},
+"eur": {
+"2022": 27913812,
+"2023": 27434782,
+"2024": 19684292,
+"2025": 14606299
+}
+},
+{
+"origin": "ID",
+"name": "Indonesia",
+"kg": {
+"2022": 4052,
+"2023": 84356,
+"2024": 246338,
+"2025": 271725
+},
+"eur": {
+"2022": 164485,
+"2023": 5332933,
+"2024": 10098250,
+"2025": 10036957
+}
+},
+{
+"origin": "TN",
+"name": "Tunisia",
+"kg": {
+"2022": 3414,
+"2023": 243628,
+"2024": 551941,
+"2025": 71157
+},
+"eur": {
+"2022": 237264,
+"2023": 3702973,
+"2024": 7025279,
+"2025": 1775993
+}
+},
+{
+"origin": "BR",
+"name": "Brazil",
+"kg": {
+"2022": 260,
+"2023": 51,
+"2024": 21,
+"2025": 62528
+},
+"eur": {
+"2022": 33047,
+"2023": 7754,
+"2024": 2947,
+"2025": 4361318
+}
+}
+],
+"exports_by_year": {
+"2022": {
+"kg": 1250322,
+"eur": 284524275
+},
+"2023": {
+"kg": 1589052,
+"eur": 284516856
+},
+"2024": {
+"kg": 1375202,
+"eur": 256704729
+},
+"2025": {
+"kg": 2095714,
+"eur": 376146360
+}
+},
+"members_2025": [
+{
+"importer": "RO",
+"name": "Romania",
+"kg": {
+"2022": 881244,
+"2023": 924639,
+"2024": 830976,
+"2025": 1129867
+},
+"eur": {
+"2022": 68574672,
+"2023": 58245853,
+"2024": 38247791,
+"2025": 56056199
+}
+},
+{
+"importer": "PL",
+"name": "Poland",
+"kg": {
+"2022": 782051,
+"2023": 894266,
+"2024": 767190,
+"2025": 910896
+},
+"eur": {
+"2022": 48320704,
+"2023": 67123826,
+"2024": 39542605,
+"2025": 51689202
+}
+},
+{
+"importer": "IT",
+"name": "Italy",
+"kg": {
+"2022": 746825,
+"2023": 949012,
+"2024": 727250,
+"2025": 738756
+},
+"eur": {
+"2022": 51016998,
+"2023": 65497793,
+"2024": 48501083,
+"2025": 35930432
+}
+},
+{
+"importer": "NL",
+"name": "Netherlands",
+"kg": {
+"2022": 637324,
+"2023": 679956,
+"2024": 676104,
+"2025": 402476
+},
+"eur": {
+"2022": 62161603,
+"2023": 82305451,
+"2024": 80260476,
+"2025": 58334986
+}
+},
+{
+"importer": "DE",
+"name": "Germany",
+"kg": {
+"2022": 529295,
+"2023": 404772,
+"2024": 215323,
+"2025": 345772
+},
+"eur": {
+"2022": 72797277,
+"2023": 62453723,
+"2024": 46571079,
+"2025": 60931600
+}
+},
+{
+"importer": "FR",
+"name": "France",
+"kg": {
+"2022": 726250,
+"2023": 867757,
+"2024": 1068149,
+"2025": 323084
+},
+"eur": {
+"2022": 80788403,
+"2023": 50875061,
+"2024": 52977360,
+"2025": 29243250
+}
+},
+{
+"importer": "ES",
+"name": "Spain",
+"kg": {
+"2022": 752509,
+"2023": 661299,
+"2024": 343859,
+"2025": 181141
+},
+"eur": {
+"2022": 31848069,
+"2023": 29057046,
+"2024": 13850852,
+"2025": 8078195
+}
+},
+{
+"importer": "HU",
+"name": "Hungary",
+"kg": {
+"2022": 10054,
+"2023": 25621,
+"2024": 13579,
+"2025": 154891
+},
+"eur": {
+"2022": 711104,
+"2023": 810302,
+"2024": 683908,
+"2025": 5725062
+}
+},
+{
+"importer": "SE",
+"name": "Sweden",
+"kg": {
+"2022": 209885,
+"2023": 227803,
+"2024": 120604,
+"2025": 126477
+},
+"eur": {
+"2022": 14357260,
+"2023": 17585904,
+"2024": 8592771,
+"2025": 9695161
+}
+},
+{
+"importer": "CZ",
+"name": "Czechia",
+"kg": {
+"2022": 164691,
+"2023": 133465,
+"2024": 107671,
+"2025": 112330
+},
+"eur": {
+"2022": 9416056,
+"2023": 8220394,
+"2024": 5654321,
+"2025": 8721934
+}
+}
+],
+"production": [
+{
+"code": "27311200",
+"dataset": "DS-059358",
+"label": "Optical fibres and optical fibre bundles; optical fibre cables (except those made up of individually sheathed fibres)",
+"unit": "KG",
+"years": {
+"2019": {
+"eu27": {
+"quantity": 67057438,
+"quantity_flag": null,
+"quantity_rounding_base": null,
+"value_eur": 611375443,
+"value_flag": null,
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 4433172,
+"quantity_flag": null,
+"value_eur": 132268968,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 2109000,
+"quantity_flag": null,
+"value_eur": 100339000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 797050,
+"quantity_flag": null,
+"value_eur": 60454186,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 3024664,
+"quantity_flag": null,
+"value_eur": 46373943,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 491321,
+"quantity_flag": null,
+"value_eur": 4225399,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 642428,
+"value_flag": null
+},
+{
+"country": "PT",
+"name": "Portugal",
+"quantity": 284190,
+"quantity_flag": null,
+"value_eur": 207542,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 63,
+"quantity_flag": null,
+"value_eur": 132551,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"ES",
+"FR",
+"IE",
+"LV",
+"NL",
+"PL",
+"SE",
+"SI"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 11139460,
+"value_eur": 344644017
+}
+},
+"2020": {
+"eu27": {
+"quantity": 64037369,
+"quantity_flag": null,
+"quantity_rounding_base": null,
+"value_eur": 647234260,
+"value_flag": null,
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "RO",
+"name": "Romania",
+"quantity": 861800,
+"quantity_flag": null,
+"value_eur": 132510351,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 4301503,
+"quantity_flag": null,
+"value_eur": 126817261,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 179530,
+"quantity_flag": null,
+"value_eur": 66801937,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 2368000,
+"quantity_flag": null,
+"value_eur": 64173000,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 4722295,
+"quantity_flag": null,
+"value_eur": 36267211,
+"value_flag": null
+},
+{
+"country": "SE",
+"name": "Sweden",
+"quantity": 439000,
+"quantity_flag": null,
+"value_eur": 1455917,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 32258,
+"quantity_flag": null,
+"value_eur": 950259,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 73,
+"quantity_flag": null,
+"value_eur": 201604,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 410758,
+"quantity_flag": null,
+"value_eur": null,
+"value_flag": ":C"
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"CZ",
+"ES",
+"FR",
+"IE",
+"LV",
+"NL",
+"PT"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 13315217,
+"value_eur": 429177540
+}
+},
+"2021": {
+"eu27": {
+"quantity": 54000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 9000000,
+"value_eur": 720000000,
+"value_flag": ":R",
+"value_rounding_base": 30000000
+},
+"members_published": [
+{
+"country": "RO",
+"name": "Romania",
+"quantity": 1100500,
+"quantity_flag": null,
+"value_eur": 147820380,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 4320684,
+"quantity_flag": null,
+"value_eur": 130922000,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 6902000,
+"quantity_flag": null,
+"value_eur": 73848000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 158701,
+"quantity_flag": null,
+"value_eur": 55748958,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": null,
+"quantity_flag": ":U",
+"value_eur": 36248000,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 2935906,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 520,
+"quantity_flag": null,
+"value_eur": 1943000,
+"value_flag": null
+},
+{
+"country": "SE",
+"name": "Sweden",
+"quantity": 485000,
+"quantity_flag": null,
+"value_eur": 1546445,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"CZ",
+"ES",
+"FR",
+"IE",
+"LV",
+"NL",
+"PL",
+"PT",
+"SI"
+],
+"members_withheld_low_reliability": [
+"FI"
+],
+"published_members_sum": {
+"quantity": 12967405,
+"value_eur": 451012689
+}
+},
+"2022": {
+"eu27": {
+"quantity": 24000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 8000000,
+"value_eur": 720000000,
+"value_flag": ":R",
+"value_rounding_base": 80000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 2649059,
+"quantity_flag": null,
+"value_eur": 104679000,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 6418000,
+"quantity_flag": null,
+"value_eur": 85349000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 136232,
+"quantity_flag": null,
+"value_eur": 60534169,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 2563811,
+"quantity_flag": null,
+"value_eur": 40034000,
+"value_flag": null
+},
+{
+"country": "PT",
+"name": "Portugal",
+"quantity": 851601,
+"quantity_flag": null,
+"value_eur": 7966000,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 45556,
+"quantity_flag": null,
+"value_eur": 1946181,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"CZ",
+"ES",
+"FR",
+"HU",
+"IE",
+"LV",
+"NL",
+"RO",
+"SE",
+"SI"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 12664259,
+"value_eur": 300508350
+}
+},
+"2023": {
+"eu27": {
+"quantity": 40000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 20000000,
+"value_eur": 810000000,
+"value_flag": ":R",
+"value_rounding_base": 90000000
+},
+"members_published": [
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 4135000,
+"quantity_flag": null,
+"value_eur": 70194000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 52881,
+"quantity_flag": null,
+"value_eur": 64224725,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 1993928,
+"quantity_flag": null,
+"value_eur": 35053000,
+"value_flag": null
+},
+{
+"country": "PT",
+"name": "Portugal",
+"quantity": 1199617,
+"quantity_flag": null,
+"value_eur": 11479000,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 31505,
+"quantity_flag": null,
+"value_eur": 224000,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 44230,
+"quantity_flag": null,
+"value_eur": null,
+"value_flag": ":C"
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"CZ",
+"DE",
+"ES",
+"FR",
+"GR",
+"IE",
+"LV",
+"NL",
+"PL",
+"RO",
+"SE",
+"SI"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 7457161,
+"value_eur": 181174725
+}
+},
+"2024": {
+"eu27": {
+"quantity": 40000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 40000000,
+"value_eur": 760000000,
+"value_flag": ":R",
+"value_rounding_base": 40000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 2233777,
+"quantity_flag": null,
+"value_eur": 111477000,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 10135218,
+"quantity_flag": null,
+"value_eur": 92268000,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 3932000,
+"quantity_flag": null,
+"value_eur": 83149000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 134846,
+"quantity_flag": null,
+"value_eur": 65030903,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 1777520,
+"quantity_flag": null,
+"value_eur": 26526000,
+"value_flag": null
+},
+{
+"country": "HU",
+"name": "Hungary",
+"quantity": 0,
+"quantity_flag": null,
+"value_eur": 8,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 88886,
+"quantity_flag": null,
+"value_eur": null,
+"value_flag": ":C"
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"CZ",
+"FR",
+"GR",
+"IE",
+"LV",
+"NL",
+"PL",
+"PT",
+"RO",
+"SE",
+"SI"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 18302247,
+"value_eur": 378450911
+}
+}
+}
+},
+{
+"code": "27311200",
+"dataset": "DS-059367",
+"label": "Optical fibres and optical fibre bundles; optical fibre cables (except those made up of individually sheathed fibres)",
+"unit": "KG",
+"years": {
+"2025": {
+"eu27": {
+"quantity": 30082483,
+"quantity_flag": null,
+"quantity_rounding_base": null,
+"value_eur": 829569670,
+"value_flag": null,
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 2424397,
+"quantity_flag": null,
+"value_eur": 114284000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 143975,
+"quantity_flag": null,
+"value_eur": 96194228,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 10497348,
+"quantity_flag": null,
+"value_eur": 86612000,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 2697000,
+"quantity_flag": null,
+"value_eur": 51043000,
+"value_flag": null
+},
+{
+"country": "FR",
+"name": "France",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 33957000,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 1390145,
+"quantity_flag": null,
+"value_eur": 23189000,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"CZ",
+"FR",
+"GR",
+"IE",
+"LV",
+"NL",
+"PL",
+"PT",
+"RO",
+"SE",
+"SI"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 17152865,
+"value_eur": 405279228
+}
+}
+}
+}
+]
+},
+"cables": {
+"name": "Optical fibre cables",
+"lines": [
+{
+"code": "85447000",
+"text": "Optical fibre cables made up of individually sheathed fibres, whether or not containing electric conductors or fitted with connectors",
+"verdict": "basket",
+"valid_from": "1988-01-01",
+"note": "land and submarine cables of individually sheathed fibres"
+}
+],
+"imports_by_year": {
+"2022": {
+"kg": 57212479,
+"eur": 1038687719
+},
+"2023": {
+"kg": 48539545,
+"eur": 893407384
+},
+"2024": {
+"kg": 40945824,
+"eur": 822926013
+},
+"2025": {
+"kg": 49239519,
+"eur": 1063897163
+}
+},
+"origins": [
+{
+"origin": "CN",
+"name": "China",
+"kg": {
+"2022": 21363949,
+"2023": 20820515,
+"2024": 13260862,
+"2025": 13826696
+},
+"eur": {
+"2022": 377430782,
+"2023": 323799611,
+"2024": 257509568,
+"2025": 358304705
+}
+},
+{
+"origin": "NO",
+"name": "Norway",
+"kg": {
+"2022": 594103,
+"2023": 537184,
+"2024": 899516,
+"2025": 6464518
+},
+"eur": {
+"2022": 9887748,
+"2023": 8289982,
+"2024": 11666585,
+"2025": 68414092
+}
+},
+{
+"origin": "US",
+"name": "United States",
+"kg": {
+"2022": 1263617,
+"2023": 1157873,
+"2024": 2061318,
+"2025": 4805934
+},
+"eur": {
+"2022": 81479995,
+"2023": 81087755,
+"2024": 130955900,
+"2025": 200894162
+}
+},
+{
+"origin": "IN",
+"name": "India",
+"kg": {
+"2022": 8569666,
+"2023": 7437470,
+"2024": 5032119,
+"2025": 4383817
+},
+"eur": {
+"2022": 117447846,
+"2023": 97716535,
+"2024": 54323234,
+"2025": 47352493
+}
+},
+{
+"origin": "MA",
+"name": "Morocco",
+"kg": {
+"2022": 3849773,
+"2023": 4149285,
+"2024": 4563078,
+"2025": 3596858
+},
+"eur": {
+"2022": 57698385,
+"2023": 66787910,
+"2024": 50914696,
+"2025": 35894274
+}
+},
+{
+"origin": "TR",
+"name": "Türkiye",
+"kg": {
+"2022": 2606066,
+"2023": 2243090,
+"2024": 2214039,
+"2025": 3245076
+},
+"eur": {
+"2022": 24253690,
+"2023": 23619974,
+"2024": 17694957,
+"2025": 24379624
+}
+},
+{
+"origin": "GB",
+"name": "United Kingdom",
+"kg": {
+"2022": 3617903,
+"2023": 2931347,
+"2024": 2468574,
+"2025": 1719899
+},
+"eur": {
+"2022": 64813537,
+"2023": 65131353,
+"2024": 62266339,
+"2025": 49972669
+}
+},
+{
+"origin": "KR",
+"name": "Republic of Korea",
+"kg": {
+"2022": 3112116,
+"2023": 1691719,
+"2024": 1338887,
+"2025": 1646472
+},
+"eur": {
+"2022": 51332679,
+"2023": 26946996,
+"2024": 17872963,
+"2025": 18180879
+}
+}
+],
+"exports_by_year": {
+"2022": {
+"kg": 85891277,
+"eur": 1254788499
+},
+"2023": {
+"kg": 63912061,
+"eur": 1123131546
+},
+"2024": {
+"kg": 52991581,
+"eur": 942929669
+},
+"2025": {
+"kg": 45151288,
+"eur": 1038525672
+}
+},
+"members_2025": [
+{
+"importer": "DE",
+"name": "Germany",
+"kg": {
+"2022": 11382386,
+"2023": 6693093,
+"2024": 4450535,
+"2025": 10464640
+},
+"eur": {
+"2022": 264944273,
+"2023": 215832054,
+"2024": 169825164,
+"2025": 261736346
+}
+},
+{
+"importer": "FR",
+"name": "France",
+"kg": {
+"2022": 8932335,
+"2023": 6998466,
+"2024": 6958152,
+"2025": 8131648
+},
+"eur": {
+"2022": 162948078,
+"2023": 133816891,
+"2024": 120031222,
+"2025": 138482793
+}
+},
+{
+"importer": "PL",
+"name": "Poland",
+"kg": {
+"2022": 6024220,
+"2023": 4249046,
+"2024": 4847128,
+"2025": 5307064
+},
+"eur": {
+"2022": 65812547,
+"2023": 48694607,
+"2024": 68895968,
+"2025": 107772659
+}
+},
+{
+"importer": "ES",
+"name": "Spain",
+"kg": {
+"2022": 4532069,
+"2023": 5368097,
+"2024": 6386772,
+"2025": 5021802
+},
+"eur": {
+"2022": 47435793,
+"2023": 47290239,
+"2024": 53689763,
+"2025": 39605709
+}
+},
+{
+"importer": "NL",
+"name": "Netherlands",
+"kg": {
+"2022": 9426271,
+"2023": 9643515,
+"2024": 5267383,
+"2025": 4457785
+},
+"eur": {
+"2022": 205996179,
+"2023": 212220750,
+"2024": 194903390,
+"2025": 252070013
+}
+},
+{
+"importer": "IT",
+"name": "Italy",
+"kg": {
+"2022": 1880126,
+"2023": 1917600,
+"2024": 1760808,
+"2025": 2228538
+},
+"eur": {
+"2022": 36021791,
+"2023": 31085128,
+"2024": 27139027,
+"2025": 30414449
+}
+},
+{
+"importer": "GR",
+"name": "Greece",
+"kg": {
+"2022": 889422,
+"2023": 2256071,
+"2024": 1507820,
+"2025": 2170826
+},
+"eur": {
+"2022": 8145323,
+"2023": 22867644,
+"2024": 14426008,
+"2025": 22550287
+}
+},
+{
+"importer": "BG",
+"name": "Bulgaria",
+"kg": {
+"2022": 1038840,
+"2023": 858348,
+"2024": 904126,
+"2025": 1874814
+},
+"eur": {
+"2022": 8700523,
+"2023": 5908904,
+"2024": 7782466,
+"2025": 10605424
+}
+},
+{
+"importer": "RO",
+"name": "Romania",
+"kg": {
+"2022": 1934325,
+"2023": 1411536,
+"2024": 1096924,
+"2025": 1241041
+},
+"eur": {
+"2022": 13195812,
+"2023": 10300645,
+"2024": 9511651,
+"2025": 9289122
+}
+},
+{
+"importer": "PT",
+"name": "Portugal",
+"kg": {
+"2022": 915191,
+"2023": 965973,
+"2024": 1376097,
+"2025": 1204053
+},
+"eur": {
+"2022": 10526810,
+"2023": 8542101,
+"2024": 12488312,
+"2025": 9263212
+}
+}
+],
+"production": [
+{
+"code": "27311100",
+"dataset": "DS-059358",
+"label": "Optical fibre cables made up of individually sheathed fibres whether or not assembled with electric conductors or fitted with connectors",
+"unit": "KG",
+"years": {
+"2019": {
+"eu27": {
+"quantity": 97553354,
+"quantity_flag": ":E",
+"quantity_rounding_base": null,
+"value_eur": 1549647117,
+"value_flag": ":E",
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "FR",
+"name": "France",
+"quantity": 38229854,
+"quantity_flag": null,
+"value_eur": 696271240,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 16852000,
+"quantity_flag": null,
+"value_eur": 192301680,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 14393611,
+"quantity_flag": null,
+"value_eur": 123302458,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 9451000,
+"quantity_flag": null,
+"value_eur": 117102000,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 5892885,
+"quantity_flag": null,
+"value_eur": 113320157,
+"value_flag": null
+},
+{
+"country": "SK",
+"name": "Slovakia",
+"quantity": 3525700,
+"quantity_flag": null,
+"value_eur": 46217081,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 1077214,
+"quantity_flag": null,
+"value_eur": 14366459,
+"value_flag": null
+},
+{
+"country": "GR",
+"name": "Greece",
+"quantity": 834096,
+"quantity_flag": null,
+"value_eur": 8306516,
+"value_flag": null
+},
+{
+"country": "PT",
+"name": "Portugal",
+"quantity": 1060241,
+"quantity_flag": null,
+"value_eur": 8062676,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 306242,
+"quantity_flag": null,
+"value_eur": 7153514,
+"value_flag": null
+},
+{
+"country": "HU",
+"name": "Hungary",
+"quantity": 630000,
+"quantity_flag": null,
+"value_eur": 6709173,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 60300,
+"quantity_flag": null,
+"value_eur": 2503624,
+"value_flag": ":E"
+},
+{
+"country": "RO",
+"name": "Romania",
+"quantity": 11168,
+"quantity_flag": null,
+"value_eur": 1402459,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 1736,
+"quantity_flag": null,
+"value_eur": 22770,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"BG",
+"IE",
+"LV",
+"NL",
+"SE"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 92326047,
+"value_eur": 1337041807
+}
+},
+"2020": {
+"eu27": {
+"quantity": 82443204,
+"quantity_flag": ":E",
+"quantity_rounding_base": null,
+"value_eur": 1360846655,
+"value_flag": null,
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "FR",
+"name": "France",
+"quantity": 31840687,
+"quantity_flag": null,
+"value_eur": 551229154,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 14753000,
+"quantity_flag": null,
+"value_eur": 195853702,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 8347000,
+"quantity_flag": null,
+"value_eur": 100701000,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 98640790,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 6886342,
+"quantity_flag": null,
+"value_eur": 86528087,
+"value_flag": null
+},
+{
+"country": "SE",
+"name": "Sweden",
+"quantity": 3182500,
+"quantity_flag": null,
+"value_eur": 67054212,
+"value_flag": null
+},
+{
+"country": "SK",
+"name": "Slovakia",
+"quantity": 2697966,
+"quantity_flag": null,
+"value_eur": 44784156,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 1202626,
+"quantity_flag": null,
+"value_eur": 11569306,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": null,
+"quantity_flag": ":U",
+"value_eur": 9795151,
+"value_flag": null
+},
+{
+"country": "HU",
+"name": "Hungary",
+"quantity": 318000,
+"quantity_flag": null,
+"value_eur": 5980290,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 81100,
+"quantity_flag": null,
+"value_eur": 3501035,
+"value_flag": null
+},
+{
+"country": "RO",
+"name": "Romania",
+"quantity": 13288,
+"quantity_flag": null,
+"value_eur": 1636319,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 354,
+"quantity_flag": null,
+"value_eur": 7915,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"DE",
+"GR",
+"IE",
+"LV",
+"NL",
+"PT"
+],
+"members_withheld_low_reliability": [
+"FI"
+],
+"published_members_sum": {
+"quantity": 69322863,
+"value_eur": 1177281117
+}
+},
+"2021": {
+"eu27": {
+"quantity": 102000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 2000000,
+"value_eur": 1800000000,
+"value_flag": ":R",
+"value_rounding_base": 300000000
+},
+"members_published": [
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 14735000,
+"quantity_flag": null,
+"value_eur": 175013362,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 8319255,
+"quantity_flag": null,
+"value_eur": 125887000,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 8290000,
+"quantity_flag": null,
+"value_eur": 118244000,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 5522749,
+"quantity_flag": null,
+"value_eur": 79255000,
+"value_flag": null
+},
+{
+"country": "SE",
+"name": "Sweden",
+"quantity": 4439600,
+"quantity_flag": null,
+"value_eur": 75050116,
+"value_flag": null
+},
+{
+"country": "AT",
+"name": "Austria",
+"quantity": 453819,
+"quantity_flag": null,
+"value_eur": 11206000,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 1120812,
+"quantity_flag": null,
+"value_eur": 10196919,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": null,
+"quantity_flag": ":U",
+"value_eur": 5270000,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 26600,
+"quantity_flag": null,
+"value_eur": 1372000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 61103,
+"quantity_flag": null,
+"value_eur": 1173726,
+"value_flag": null
+},
+{
+"country": "FR",
+"name": "France",
+"quantity": 46630747,
+"quantity_flag": null,
+"value_eur": null,
+"value_flag": ":C"
+}
+],
+"members_confidential": [
+"BE",
+"FR",
+"GR",
+"HU",
+"IE",
+"LV",
+"NL",
+"PT",
+"RO",
+"SK"
+],
+"members_withheld_low_reliability": [
+"FI"
+],
+"published_members_sum": {
+"quantity": 89599685,
+"value_eur": 602668123
+}
+},
+"2022": {
+"eu27": {
+"quantity": 102285273,
+"quantity_flag": ":E",
+"quantity_rounding_base": null,
+"value_eur": 1600000000,
+"value_flag": ":R",
+"value_rounding_base": 400000000
+},
+"members_published": [
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 14469000,
+"quantity_flag": null,
+"value_eur": 261015557,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 8269457,
+"quantity_flag": null,
+"value_eur": 135777000,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 8915000,
+"quantity_flag": null,
+"value_eur": 126216000,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 6534794,
+"quantity_flag": null,
+"value_eur": 111500000,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 884699,
+"quantity_flag": null,
+"value_eur": 10590857,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 11230,
+"quantity_flag": null,
+"value_eur": 7044062,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 88296,
+"quantity_flag": null,
+"value_eur": 5527000,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 127400,
+"quantity_flag": null,
+"value_eur": 3833000,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"FR",
+"GR",
+"HU",
+"IE",
+"LV",
+"NL",
+"PT",
+"RO",
+"SE",
+"SK"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 39299876,
+"value_eur": 661503476
+}
+},
+"2023": {
+"eu27": {
+"quantity": 120000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 20000000,
+"value_eur": 1666298334,
+"value_flag": null,
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 36745000,
+"quantity_flag": null,
+"value_eur": 266391237,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 12372000,
+"quantity_flag": null,
+"value_eur": 176985000,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 148478000,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 5708574,
+"quantity_flag": null,
+"value_eur": 96617000,
+"value_flag": null
+},
+{
+"country": "GR",
+"name": "Greece",
+"quantity": 1284431,
+"quantity_flag": null,
+"value_eur": 13850000,
+"value_flag": null
+},
+{
+"country": "HU",
+"name": "Hungary",
+"quantity": 511000,
+"quantity_flag": null,
+"value_eur": 12400948,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 47873,
+"quantity_flag": null,
+"value_eur": 11455126,
+"value_flag": null
+},
+{
+"country": "PT",
+"name": "Portugal",
+"quantity": 779858,
+"quantity_flag": null,
+"value_eur": 9771000,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 745172,
+"quantity_flag": null,
+"value_eur": 8236627,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 99574,
+"quantity_flag": null,
+"value_eur": 5419000,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 117450,
+"quantity_flag": null,
+"value_eur": 4868000,
+"value_flag": null
+},
+{
+"country": "RO",
+"name": "Romania",
+"quantity": 17095,
+"quantity_flag": null,
+"value_eur": 1517375,
+"value_flag": null
+},
+{
+"country": "NL",
+"name": "Netherlands",
+"quantity": 3353616,
+"quantity_flag": null,
+"value_eur": null,
+"value_flag": ":C"
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"DE",
+"FR",
+"IE",
+"LV",
+"NL",
+"SE",
+"SK"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 61781643,
+"value_eur": 755989313
+}
+},
+"2024": {
+"eu27": {
+"quantity": 90137152,
+"quantity_flag": ":E",
+"quantity_rounding_base": null,
+"value_eur": 1589006258,
+"value_flag": ":E",
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "FR",
+"name": "France",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 613336000,
+"value_flag": ":E"
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 17571000,
+"quantity_flag": null,
+"value_eur": 202885000,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 7399055,
+"quantity_flag": null,
+"value_eur": 135285000,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 5607951,
+"quantity_flag": null,
+"value_eur": 90927000,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 473703,
+"quantity_flag": null,
+"value_eur": 13419000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 121758,
+"quantity_flag": null,
+"value_eur": 11168939,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 774289,
+"quantity_flag": null,
+"value_eur": 10415884,
+"value_flag": null
+},
+{
+"country": "GR",
+"name": "Greece",
+"quantity": 1028873,
+"quantity_flag": null,
+"value_eur": 9147000,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 178300,
+"quantity_flag": null,
+"value_eur": 7624000,
+"value_flag": null
+},
+{
+"country": "NL",
+"name": "Netherlands",
+"quantity": 2257190,
+"quantity_flag": null,
+"value_eur": null,
+"value_flag": ":C"
+}
+],
+"members_confidential": [
+"AT",
+"BE",
+"BG",
+"FR",
+"HU",
+"IE",
+"LV",
+"NL",
+"PL",
+"PT",
+"RO",
+"SE",
+"SK"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 35412119,
+"value_eur": 1094207823
+}
+}
+}
+},
+{
+"code": "27311100",
+"dataset": "DS-059367",
+"label": "Optical fibre cables made up of individually sheathed fibres whether or not assembled with electric conductors or fitted with connectors",
+"unit": "KG",
+"years": {
+"2025": {
+"eu27": {
+"quantity": 200000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 20000000,
+"value_eur": 1650000000,
+"value_flag": ":R",
+"value_rounding_base": 30000000
+},
+"members_published": [
+{
+"country": "FR",
+"name": "France",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 549395000,
+"value_flag": null
+},
+{
+"country": "PL",
+"name": "Poland",
+"quantity": 144560000,
+"quantity_flag": null,
+"value_eur": 303943675,
+"value_flag": null
+},
+{
+"country": "IT",
+"name": "Italy",
+"quantity": 13219000,
+"quantity_flag": null,
+"value_eur": 172899000,
+"value_flag": null
+},
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 9123025,
+"quantity_flag": null,
+"value_eur": 154127000,
+"value_flag": null
+},
+{
+"country": "ES",
+"name": "Spain",
+"quantity": 4707574,
+"quantity_flag": null,
+"value_eur": 75475000,
+"value_flag": null
+},
+{
+"country": "NL",
+"name": "Netherlands",
+"quantity": 2249221,
+"quantity_flag": null,
+"value_eur": 71617000,
+"value_flag": null
+},
+{
+"country": "CZ",
+"name": "Czechia",
+"quantity": 1039076,
+"quantity_flag": null,
+"value_eur": 31259519,
+"value_flag": null
+},
+{
+"country": "EE",
+"name": "Estonia",
+"quantity": 179187,
+"quantity_flag": null,
+"value_eur": 12419000,
+"value_flag": null
+},
+{
+"country": "FI",
+"name": "Finland",
+"quantity": 399006,
+"quantity_flag": null,
+"value_eur": 11024000,
+"value_flag": null
+},
+{
+"country": "GR",
+"name": "Greece",
+"quantity": 1205112,
+"quantity_flag": null,
+"value_eur": 10510000,
+"value_flag": null
+},
+{
+"country": "DK",
+"name": "Denmark",
+"quantity": 90638,
+"quantity_flag": null,
+"value_eur": 8272905,
+"value_flag": null
+},
+{
+"country": "HU",
+"name": "Hungary",
+"quantity": 233000,
+"quantity_flag": null,
+"value_eur": 7117684,
+"value_flag": null
+},
+{
+"country": "RO",
+"name": "Romania",
+"quantity": 11909,
+"quantity_flag": null,
+"value_eur": 1473505,
+"value_flag": null
+}
+],
+"members_confidential": [
+"AT",
+"BG",
+"FR",
+"IE",
+"LV",
+"PT",
+"SE",
+"SK"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 177016748,
+"value_eur": 1409533288
+}
+}
+}
+}
+]
+},
+"germanium": {
+"name": "Germanium, unwrought and powders",
+"lines": [
+{
+"code": "81129295",
+"text": "Unwrought germanium; germanium powders",
+"verdict": "single product",
+"valid_from": "2007-01-01",
+"note": "Unwrought metal and powders. Germanium dioxide and tetrachloride are declared elsewhere."
+}
+],
+"imports_by_year": {
+"2022": {
+"kg": 13294,
+"eur": 14872806
+},
+"2023": {
+"kg": 11521,
+"eur": 13366273
+},
+"2024": {
+"kg": 20335,
+"eur": 29311675
+},
+"2025": {
+"kg": 8307,
+"eur": 20155605
+}
+},
+"origins": [
+{
+"origin": "CN",
+"name": "China",
+"kg": {
+"2022": 11613,
+"2023": 10839,
+"2024": 18141,
+"2025": 4406
+},
+"eur": {
+"2022": 12307590,
+"2023": 11705478,
+"2024": 24449022,
+"2025": 11365832
+}
+},
+{
+"origin": "US",
+"name": "United States",
+"kg": {
+"2022": 525,
+"2023": 424,
+"2024": 1298,
+"2025": 1764
+},
+"eur": {
+"2022": 2291476,
+"2023": 1329570,
+"2024": 3521164,
+"2025": 3936530
+}
+},
+{
+"origin": "JP",
+"name": "Japan",
+"kg": {
+"2022": 69,
+"2023": 5,
+"2024": 27,
+"2025": 1380
+},
+"eur": {
+"2022": 108972,
+"2023": 8144,
+"2024": 55289,
+"2025": 4135715
+}
+},
+{
+"origin": "GB",
+"name": "United Kingdom",
+"kg": {
+"2022": 22,
+"2023": 8,
+"2024": 1,
+"2025": 462
+},
+"eur": {
+"2022": 24797,
+"2023": 5849,
+"2024": 3182,
+"2025": 498105
+}
+},
+{
+"origin": "CH",
+"name": "Switzerland",
+"kg": {
+"2022": 263,
+"2023": 10,
+"2024": 17,
+"2025": 257
+},
+"eur": {
+"2022": 46554,
+"2023": 3026,
+"2024": 34862,
+"2025": 140998
+}
+},
+{
+"origin": "CA",
+"name": "Canada",
+"kg": {
+"2022": 39,
+"2023": 4,
+"2024": 43,
+"2025": 14
+},
+"eur": {
+"2022": 4720,
+"2023": 2046,
+"2024": 27834,
+"2025": 9045
+}
+},
+{
+"origin": "KR",
+"name": "Republic of Korea",
+"kg": {
+"2022": 750,
+"2023": 200,
+"2024": 750,
+"2025": 13
+},
+"eur": {
+"2022": 75682,
+"2023": 290532,
+"2024": 1089363,
+"2025": 43298
+}
+},
+{
+"origin": "IL",
+"name": "Israel",
+"kg": {
+"2022": 3,
+"2023": 8,
+"2024": 0,
+"2025": 10
+},
+"eur": {
+"2022": 1048,
+"2023": 500,
+"2024": 0,
+"2025": 24696
+}
+}
+],
+"exports_by_year": {
+"2022": {
+"kg": 3792,
+"eur": 6960466
+},
+"2023": {
+"kg": 6359,
+"eur": 8884206
+},
+"2024": {
+"kg": 7740,
+"eur": 14204699
+},
+"2025": {
+"kg": 6486,
+"eur": 23852364
+}
+},
+"members_2025": [
+{
+"importer": "BE",
+"name": "Belgium",
+"kg": {
+"2022": 8509,
+"2023": 6438,
+"2024": 15786,
+"2025": 3348
+},
+"eur": {
+"2022": 10832499,
+"2023": 7432653,
+"2024": 22052083,
+"2025": 12249604
+}
+},
+{
+"importer": "DE",
+"name": "Germany",
+"kg": {
+"2022": 3561,
+"2023": 3846,
+"2024": 3344,
+"2025": 3238
+},
+"eur": {
+"2022": 3508358,
+"2023": 3742975,
+"2024": 5681723,
+"2025": 7226910
+}
+},
+{
+"importer": "RO",
+"name": "Romania",
+"kg": {
+"2022": 18,
+"2023": 0,
+"2024": 0,
+"2025": 1230
+},
+"eur": {
+"2022": 24215,
+"2023": 0,
+"2024": 0,
+"2025": 339736
+}
+},
+{
+"importer": "IE",
+"name": "Ireland",
+"kg": {
+"2022": 0,
+"2023": 19,
+"2024": 558,
+"2025": 320
+},
+"eur": {
+"2022": 0,
+"2023": 230,
+"2024": 6789,
+"2025": 3897
+}
+},
+{
+"importer": "FR",
+"name": "France",
+"kg": {
+"2022": 842,
+"2023": 473,
+"2024": 367,
+"2025": 79
+},
+"eur": {
+"2022": 195021,
+"2023": 1481433,
+"2024": 1215947,
+"2025": 194482
+}
+},
+{
+"importer": "NL",
+"name": "Netherlands",
+"kg": {
+"2022": 249,
+"2023": 695,
+"2024": 225,
+"2025": 54
+},
+"eur": {
+"2022": 232140,
+"2023": 685882,
+"2024": 296462,
+"2025": 120409
+}
+},
+{
+"importer": "CZ",
+"name": "Czechia",
+"kg": {
+"2022": 1,
+"2023": 2,
+"2024": 5,
+"2025": 25
+},
+"eur": {
+"2022": 2765,
+"2023": 2905,
+"2024": 6885,
+"2025": 4699
+}
+},
+{
+"importer": "ES",
+"name": "Spain",
+"kg": {
+"2022": 12,
+"2023": 4,
+"2024": 6,
+"2025": 5
+},
+"eur": {
+"2022": 9909,
+"2023": 3526,
+"2024": 5920,
+"2025": 8842
+}
+},
+{
+"importer": "PL",
+"name": "Poland",
+"kg": {
+"2022": 40,
+"2023": 4,
+"2024": 4,
+"2025": 4
+},
+"eur": {
+"2022": 5147,
+"2023": 2046,
+"2024": 4417,
+"2025": 4322
+}
+},
+{
+"importer": "IT",
+"name": "Italy",
+"kg": {
+"2022": 0,
+"2023": 26,
+"2024": 0,
+"2025": 2
+},
+"eur": {
+"2022": 0,
+"2023": 9579,
+"2024": 0,
+"2025": 2207
+}
+}
+],
+"production": [
+{
+"code": "24453079",
+"dataset": "DS-059358",
+"label": "Unwrought germanium; germanium powders",
+"unit": "KG",
+"years": {
+"2019": {
+"eu27": {
+"quantity": 25000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 5000,
+"value_eur": 20000000,
+"value_flag": ":R",
+"value_rounding_base": 20000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 14340,
+"quantity_flag": ":E",
+"value_eur": 872300,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 14340,
+"value_eur": 872300
+}
+},
+"2020": {
+"eu27": {
+"quantity": 16000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 8000,
+"value_eur": 40000000,
+"value_flag": ":R",
+"value_rounding_base": 20000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 9120,
+"quantity_flag": ":E",
+"value_eur": 453170,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 9120,
+"value_eur": 453170
+}
+},
+"2021": {
+"eu27": {
+"quantity": 27000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 9000,
+"value_eur": 40000000,
+"value_flag": ":R",
+"value_rounding_base": 40000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 8610,
+"quantity_flag": ":E",
+"value_eur": 388000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 8610,
+"value_eur": 388000
+}
+},
+"2022": {
+"eu27": {
+"quantity": 45000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 9000,
+"value_eur": 30000000,
+"value_flag": ":R",
+"value_rounding_base": 30000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 20530,
+"quantity_flag": ":E",
+"value_eur": 710000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 20530,
+"value_eur": 710000
+}
+},
+"2023": {
+"eu27": {
+"quantity": 60000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 30000,
+"value_eur": 80000000,
+"value_flag": ":R",
+"value_rounding_base": 40000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 16050,
+"quantity_flag": ":E",
+"value_eur": 875000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 16050,
+"value_eur": 875000
+}
+},
+"2024": {
+"eu27": {
+"quantity": 30000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 30000,
+"value_eur": 30000000,
+"value_flag": ":R",
+"value_rounding_base": 30000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 12190,
+"quantity_flag": ":E",
+"value_eur": 782000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 12190,
+"value_eur": 782000
+}
+}
+}
+},
+{
+"code": "24453079",
+"dataset": "DS-059367",
+"label": "Unwrought germanium; germanium powders",
+"unit": "KG",
+"years": {
+"2025": {
+"eu27": {
+"quantity": 27000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 9000,
+"value_eur": 40000000,
+"value_flag": ":R",
+"value_rounding_base": 40000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 11770,
+"quantity_flag": ":E",
+"value_eur": 964000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE",
+"PL"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 11770,
+"value_eur": 964000
+}
+}
+}
+}
+]
+},
+"germanium_oxides": {
+"name": "Germanium oxides and zirconium dioxide",
+"lines": [
+{
+"code": "28256000",
+"text": "Germanium oxides and zirconium dioxide",
+"verdict": "basket",
+"valid_from": "1993-01-01",
+"note": "germanium oxides and zirconium dioxide together"
+}
+],
+"imports_by_year": {
+"2022": {
+"kg": 14205975,
+"eur": 124355492
+},
+"2023": {
+"kg": 9990333,
+"eur": 94635237
+},
+"2024": {
+"kg": 13127375,
+"eur": 105884659
+},
+"2025": {
+"kg": 14120279,
+"eur": 110329352
+}
+},
+"origins": [
+{
+"origin": "CN",
+"name": "China",
+"kg": {
+"2022": 9727964,
+"2023": 6572094,
+"2024": 9479526,
+"2025": 10755359
+},
+"eur": {
+"2022": 75573201,
+"2023": 49266053,
+"2024": 59706393,
+"2025": 63352498
+}
+},
+{
+"origin": "AU",
+"name": "Australia",
+"kg": {
+"2022": 1274043,
+"2023": 1119512,
+"2024": 1388804,
+"2025": 1569020
+},
+"eur": {
+"2022": 8394452,
+"2023": 8109276,
+"2024": 8994609,
+"2025": 9821759
+}
+},
+{
+"origin": "JP",
+"name": "Japan",
+"kg": {
+"2022": 1366324,
+"2023": 994473,
+"2024": 857558,
+"2025": 767033
+},
+"eur": {
+"2022": 14680072,
+"2023": 14594564,
+"2024": 14102572,
+"2025": 13027172
+}
+},
+{
+"origin": "US",
+"name": "United States",
+"kg": {
+"2022": 655982,
+"2023": 437966,
+"2024": 542369,
+"2025": 454670
+},
+"eur": {
+"2022": 9551421,
+"2023": 7910150,
+"2024": 8554403,
+"2025": 9552384
+}
+},
+{
+"origin": "GB",
+"name": "United Kingdom",
+"kg": {
+"2022": 592471,
+"2023": 545053,
+"2024": 446373,
+"2025": 409125
+},
+"eur": {
+"2022": 10912998,
+"2023": 11328151,
+"2024": 11155353,
+"2025": 11428791
+}
+},
+{
+"origin": "ZA",
+"name": "South Africa",
+"kg": {
+"2022": 552352,
+"2023": 292693,
+"2024": 358607,
+"2025": 126654
+},
+"eur": {
+"2022": 3955904,
+"2023": 2224220,
+"2024": 2107440,
+"2025": 779151
+}
+},
+{
+"origin": "KR",
+"name": "Republic of Korea",
+"kg": {
+"2022": 27095,
+"2023": 19760,
+"2024": 24916,
+"2025": 25840
+},
+"eur": {
+"2022": 997037,
+"2023": 847575,
+"2024": 934377,
+"2025": 984792
+}
+},
+{
+"origin": "CH",
+"name": "Switzerland",
+"kg": {
+"2022": 199,
+"2023": 492,
+"2024": 229,
+"2025": 5921
+},
+"eur": {
+"2022": 26008,
+"2023": 151796,
+"2024": 21588,
+"2025": 90931
+}
+}
+],
+"exports_by_year": {
+"2022": {
+"kg": 1449989,
+"eur": 26085470
+},
+"2023": {
+"kg": 1335731,
+"eur": 21370885
+},
+"2024": {
+"kg": 1114457,
+"eur": 23304773
+},
+"2025": {
+"kg": 931030,
+"eur": 26446172
+}
+},
+"members_2025": [
+{
+"importer": "FR",
+"name": "France",
+"kg": {
+"2022": 3792616,
+"2023": 3310234,
+"2024": 4039588,
+"2025": 6077959
+},
+"eur": {
+"2022": 30753119,
+"2023": 25681252,
+"2024": 27105411,
+"2025": 38723482
+}
+},
+{
+"importer": "DE",
+"name": "Germany",
+"kg": {
+"2022": 2896280,
+"2023": 1707332,
+"2024": 3329866,
+"2025": 2818953
+},
+"eur": {
+"2022": 31231577,
+"2023": 18473268,
+"2024": 25844729,
+"2025": 27531972
+}
+},
+{
+"importer": "ES",
+"name": "Spain",
+"kg": {
+"2022": 2153038,
+"2023": 586700,
+"2024": 2083303,
+"2025": 1938876
+},
+"eur": {
+"2022": 8044288,
+"2023": 3322686,
+"2024": 10406537,
+"2025": 9012023
+}
+},
+{
+"importer": "NL",
+"name": "Netherlands",
+"kg": {
+"2022": 2527768,
+"2023": 1957805,
+"2024": 1664855,
+"2025": 1363724
+},
+"eur": {
+"2022": 22705468,
+"2023": 21527813,
+"2024": 21446370,
+"2025": 18693156
+}
+},
+{
+"importer": "IT",
+"name": "Italy",
+"kg": {
+"2022": 1245524,
+"2023": 1275619,
+"2024": 1254239,
+"2025": 1087077
+},
+"eur": {
+"2022": 10430916,
+"2023": 9141331,
+"2024": 8387276,
+"2025": 7386071
+}
+},
+{
+"importer": "PL",
+"name": "Poland",
+"kg": {
+"2022": 299014,
+"2023": 266002,
+"2024": 234708,
+"2025": 554225
+},
+"eur": {
+"2022": 3305753,
+"2023": 2614778,
+"2024": 1795126,
+"2025": 3808920
+}
+},
+{
+"importer": "HU",
+"name": "Hungary",
+"kg": {
+"2022": 141215,
+"2023": 315441,
+"2024": 120044,
+"2025": 160382
+},
+"eur": {
+"2022": 1877036,
+"2023": 2921323,
+"2024": 1314593,
+"2025": 1480520
+}
+},
+{
+"importer": "BE",
+"name": "Belgium",
+"kg": {
+"2022": 840616,
+"2023": 398363,
+"2024": 298327,
+"2025": 38404
+},
+"eur": {
+"2022": 10136986,
+"2023": 6890067,
+"2024": 7062985,
+"2025": 1778478
+}
+},
+{
+"importer": "AT",
+"name": "Austria",
+"kg": {
+"2022": 88342,
+"2023": 26660,
+"2024": 38493,
+"2025": 27501
+},
+"eur": {
+"2022": 1665405,
+"2023": 688095,
+"2024": 781013,
+"2025": 644315
+}
+},
+{
+"importer": "CZ",
+"name": "Czechia",
+"kg": {
+"2022": 25088,
+"2023": 23004,
+"2024": 24381,
+"2025": 17797
+},
+"eur": {
+"2022": 493181,
+"2023": 429427,
+"2024": 450793,
+"2025": 612680
+}
+}
+],
+"production": [
+{
+"code": "20121970",
+"dataset": "DS-059358",
+"label": "Germanium oxides and zirconium dioxide",
+"unit": "KG",
+"years": {
+"2019": {
+"eu27": {
+"quantity": 11788459,
+"quantity_flag": ":E",
+"quantity_rounding_base": null,
+"value_eur": 51173360,
+"value_flag": ":E",
+"value_rounding_base": null
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 23757214,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE",
+"DE",
+"FR",
+"PT"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 0,
+"value_eur": 23757214
+}
+},
+"2020": {
+"eu27": {
+"quantity": 13955395,
+"quantity_flag": ":E",
+"quantity_rounding_base": null,
+"value_eur": 45000000,
+"value_flag": ":R",
+"value_rounding_base": 9000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 25612718,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE",
+"DE",
+"FR"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 0,
+"value_eur": 25612718
+}
+},
+"2021": {
+"eu27": {
+"quantity": 15000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 5000000,
+"value_eur": 45000000,
+"value_flag": ":R",
+"value_rounding_base": 9000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 26992000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"DE",
+"FR"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 0,
+"value_eur": 26992000
+}
+},
+"2022": {
+"eu27": {
+"quantity": 15000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 5000000,
+"value_eur": 90000000,
+"value_flag": ":R",
+"value_rounding_base": 30000000
+},
+"members_published": [],
+"members_confidential": [
+"DE",
+"FR"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 0,
+"value_eur": 0
+}
+},
+"2023": {
+"eu27": {
+"quantity": 15000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 5000000,
+"value_eur": 50000000,
+"value_flag": ":R",
+"value_rounding_base": 50000000
+},
+"members_published": [],
+"members_confidential": [
+"DE",
+"FR"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 0,
+"value_eur": 0
+}
+},
+"2024": {
+"eu27": {
+"quantity": 9827920,
+"quantity_flag": ":E",
+"quantity_rounding_base": null,
+"value_eur": 60000000,
+"value_flag": ":R",
+"value_rounding_base": 10000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": null,
+"quantity_flag": ":C",
+"value_eur": 34430000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE",
+"DE",
+"FR"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 0,
+"value_eur": 34430000
+}
+}
+}
+},
+{
+"code": "20121305",
+"dataset": "DS-059367",
+"label": "Germanium oxides and zirconium dioxide",
+"unit": "KG",
+"years": {
+"2025": {
+"eu27": {
+"quantity": 7000000,
+"quantity_flag": ":R",
+"quantity_rounding_base": 1000000,
+"value_eur": 36000000,
+"value_flag": ":R",
+"value_rounding_base": 9000000
+},
+"members_published": [
+{
+"country": "DE",
+"name": "Germany",
+"quantity": 5808000,
+"quantity_flag": ":E",
+"value_eur": 24157000,
+"value_flag": ":E"
+}
+],
+"members_confidential": [
+"BE",
+"FR"
+],
+"members_withheld_low_reliability": [],
+"published_members_sum": {
+"quantity": 5808000,
+"value_eur": 24157000
+}
+}
+}
+}
+]
+},
+"glass_rods": {
+"name": "Rods of optical glass",
+"lines": [
+{
+"code": "70022010",
+"text": "Rods of optical glass, unworked",
+"verdict": "scope to verify",
+"valid_from": "1988-01-01",
+"note": "Whether optical fibre preforms are declared on this line is not established."
+}
+],
+"imports_by_year": {
+"2022": {
+"kg": 108186,
+"eur": 12159596
+},
+"2023": {
+"kg": 93708,
+"eur": 10931664
+},
+"2024": {
+"kg": 77265,
+"eur": 3703652
+},
+"2025": {
+"kg": 115062,
+"eur": 6207880
+}
+},
+"origins": [
+{
+"origin": "CN",
+"name": "China",
+"kg": {
+"2022": 31080,
+"2023": 49413,
+"2024": 36034,
+"2025": 106818
+},
+"eur": {
+"2022": 3462222,
+"2023": 4731748,
+"2024": 1195789,
+"2025": 4484769
+}
+},
+{
+"origin": "JP",
+"name": "Japan",
+"kg": {
+"2022": 24375,
+"2023": 4434,
+"2024": 3687,
+"2025": 4089
+},
+"eur": {
+"2022": 2621099,
+"2023": 1904886,
+"2024": 1815918,
+"2025": 1284415
+}
+},
+{
+"origin": "US",
+"name": "United States",
+"kg": {
+"2022": 49051,
+"2023": 37953,
+"2024": 9186,
+"2025": 2226
+},
+"eur": {
+"2022": 5660409,
+"2023": 3717605,
+"2024": 454934,
+"2025": 377906
+}
+},
+{
+"origin": "GB",
+"name": "United Kingdom",
+"kg": {
+"2022": 2687,
+"2023": 1617,
+"2024": 3877,
+"2025": 1182
+},
+"eur": {
+"2022": 301182,
+"2023": 368059,
+"2024": 48740,
+"2025": 13159
+}
+},
+{
+"origin": "BR",
+"name": "Brazil",
+"kg": {
+"2022": 0,
+"2023": 0,
+"2024": 22,
+"2025": 411
+},
+"eur": {
+"2022": 0,
+"2023": 0,
+"2024": 3155,
+"2025": 38146
+}
+},
+{
+"origin": "IN",
+"name": "India",
+"kg": {
+"2022": 15,
+"2023": 20,
+"2024": 11,
+"2025": 310
+},
+"eur": {
+"2022": 199,
+"2023": 226,
+"2024": 185,
+"2025": 8215
+}
+},
+{
+"origin": "KW",
+"name": "Kuwait",
+"kg": {
+"2022": 0,
+"2023": 0,
+"2024": 0,
+"2025": 13
+},
+"eur": {
+"2022": 0,
+"2023": 0,
+"2024": 0,
+"2025": 248
+}
+},
+{
+"origin": "TR",
+"name": "Türkiye",
+"kg": {
+"2022": 0,
+"2023": 216,
+"2024": 24014,
+"2025": 9
+},
+"eur": {
+"2022": 10,
+"2023": 38107,
+"2024": 7197,
+"2025": 475
+}
+}
+],
+"exports_by_year": {
+"2022": {
+"kg": 368189,
+"eur": 37657046
+},
+"2023": {
+"kg": 349085,
+"eur": 43384581
+},
+"2024": {
+"kg": 405961,
+"eur": 41973352
+},
+"2025": {
+"kg": 426084,
+"eur": 39511958
+}
+},
+"members_2025": [
+{
+"importer": "FR",
+"name": "France",
+"kg": {
+"2022": 190,
+"2023": 3672,
+"2024": 8066,
+"2025": 51625
+},
+"eur": {
+"2022": 44659,
+"2023": 172383,
+"2024": 363666,
+"2025": 2722711
+}
+},
+{
+"importer": "NL",
+"name": "Netherlands",
+"kg": {
+"2022": 22268,
+"2023": 1043,
+"2024": 27717,
+"2025": 45415
+},
+"eur": {
+"2022": 1333829,
+"2023": 10899,
+"2024": 834175,
+"2025": 1394813
+}
+},
+{
+"importer": "DE",
+"name": "Germany",
+"kg": {
+"2022": 35063,
+"2023": 51477,
+"2024": 12146,
+"2025": 16140
+},
+"eur": {
+"2022": 4221980,
+"2023": 5907894,
+"2024": 1465093,
+"2025": 1466501
+}
+},
+{
+"importer": "LV",
+"name": "Latvia",
+"kg": {
+"2022": 1604,
+"2023": 2559,
+"2024": 1067,
+"2025": 665
+},
+"eur": {
+"2022": 843509,
+"2023": 1145872,
+"2024": 775005,
+"2025": 322525
+}
+},
+{
+"importer": "DK",
+"name": "Denmark",
+"kg": {
+"2022": 48030,
+"2023": 34271,
+"2024": 2293,
+"2025": 360
+},
+"eur": {
+"2022": 5449876,
+"2023": 3456600,
+"2024": 97790,
+"2025": 103195
+}
+},
+{
+"importer": "HU",
+"name": "Hungary",
+"kg": {
+"2022": 24,
+"2023": 30,
+"2024": 22,
+"2025": 303
+},
+"eur": {
+"2022": 9820,
+"2023": 494,
+"2024": 3155,
+"2025": 20279
+}
+},
+{
+"importer": "IT",
+"name": "Italy",
+"kg": {
+"2022": 121,
+"2023": 89,
+"2024": 1632,
+"2025": 131
+},
+"eur": {
+"2022": 9551,
+"2023": 6726,
+"2024": 14722,
+"2025": 10232
+}
+},
+{
+"importer": "SI",
+"name": "Slovenia",
+"kg": {
+"2022": 41,
+"2023": 151,
+"2024": 22,
+"2025": 121
+},
+"eur": {
+"2022": 58475,
+"2023": 54948,
+"2024": 94943,
+"2025": 33971
+}
+},
+{
+"importer": "SE",
+"name": "Sweden",
+"kg": {
+"2022": 39,
+"2023": 71,
+"2024": 40,
+"2025": 119
+},
+"eur": {
+"2022": 62441,
+"2023": 66182,
+"2024": 1154,
+"2025": 103949
+}
+},
+{
+"importer": "IE",
+"name": "Ireland",
+"kg": {
+"2022": 443,
+"2023": 110,
+"2024": 61,
+"2025": 86
+},
+"eur": {
+"2022": 14341,
+"2023": 24198,
+"2024": 19195,
+"2025": 25274
+}
+}
+],
+"production": []
+}
+}
+}

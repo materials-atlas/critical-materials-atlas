@@ -1,17 +1,24 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://criticalmaterialsatlas.org/solar-chain/solar-chain">
 <meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow"><title>$title — Critical Materials Atlas</title><meta property="og:title" content="$title"><meta name="description" content="$deck"><link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css"><style>
-  :root { --acc: #95601d; }
+  :root { --acc: #15323a; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
-  .table-wrap table { min-width: 32rem; }
+  .table-wrap table { min-width: 36rem; }
+  .table-wrap.wide table { min-width: 56rem; }
   .table-wrap caption { text-align: left; font-size: .82rem; color: var(--mut); padding: .35rem .5rem; }
-  th[scope="row"] { font-weight: 600; }
-  meter { display: block; inline-size: 100%; min-inline-size: 8rem; accent-color: var(--acc); }
+  .table-wrap th[scope="row"] { font-weight: 600; min-width: 9rem; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  ul.plain { padding-left: 1.1rem; } ul.plain li { margin: .4rem 0; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 34rem; max-width: 46rem; height: auto; }
   .evidence-label { color: var(--ink); }
   .sensitivity-grid tbody td { text-align: right; font-variant-numeric: tabular-nums; background: #eef7f5; color: #17302c; }
-  .sensitivity-grid tbody td { background: color-mix(in srgb, #8cc9bc var(--level), #eef7f5); }
+  .filed { border-top: 1px solid var(--line, #d9dee0); margin-top: 2.5rem; padding-top: 1rem; }
+  .filed details { margin: .6rem 0 1.2rem; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="draftbar" id="draftbar">Value Chains — a research layer of the Critical Materials Atlas</div>
@@ -21,111 +28,233 @@
   <div class="eyebrow">Solar photovoltaics · Manufacturing</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$version">24 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$version">$version_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p><strong class="evidence-label">Calculated ceiling.</strong> Europe had about $module_capacity GW per year of solar module manufacturing capacity in the IEA’s 2025 estimates. It had much less wafer capacity. With compatible equipment, full availability and a route with no imports or stocks at those manufacturing stages, the reported stages could support at most $closed_ceiling GW per year of module-equivalent output, or about $ratio of module nameplate capacity. The IEA figures omit ingots, so enforcing that additional step could lower the ceiling.</p>
-  <p>Capacity measures what factories are rated to make. Production measures what they actually make. The effect of a disruption also depends on qualified suppliers, inventories, utilization and how quickly alternative inputs can reach factories.</p>
-  <p class="note"><a href="#wafer-sensitivity">Dated addendum on wafer sourcing and output</a></p>
+  <p>To find what limits solar module manufacturing in Europe, this review starts with what Europe buys and what it makes. Customs figures here are imports of the EU-27 from outside the EU, by declared origin, from Eurostat Comext (update of 13 November 2026). Declared origin is the origin of the good, not of the wafers or polysilicon inside it. EU customs give mass and value for cells and modules but no watts, so every figure in watts derived from them is marked Modelled and given with its range. The model filed on 24 November 2026 rested on an assumed wafer import lane; it is kept, unchanged, in the <a href="#filed-2026-11-24">archive</a> at the end.</p>
 
-  <h2>Europe’s upstream capacity is smaller</h2>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="European solar manufacturing capacity">
+  <h2 id="findings">Findings</h2>
+  <ul class="plain">
+    <li><strong>Modules imported (official statistic).</strong> The EU-27 imported $mod_imp_25_mt million tonnes of modules from outside the EU in 2025, worth EUR $mod_eur_25 billion, against $mod_imp_22_mt million tonnes worth EUR $mod_eur_22 billion in 2022. The declared value per kilogram fell by $mod_eurkg_fall%, from EUR $mod_eurkg_22 to EUR $mod_eurkg_25, while the mass stayed within $mod_mass_band% of its 2022 level. China was the declared origin of $mod_cn_25 of the 2025 mass. Imports of bare cells fell from $cell_22 tonnes in 2022 to $cell_25 tonnes in 2025.</li>
+    <li><strong>No watts in the customs record (official nomenclature).</strong> Neither the cell line nor the module line has a supplementary unit. Converted with a published module mass and efficiency (Modelled), net module imports in 2025 were about $gw25 GW ($gw25_lo to $gw25_hi GW when one factor is changed), against $inst_spe_25 GW installed in the EU in 2025 according to SolarPower Europe and $inst_pvps_25 GW according to IEA PVPS.</li>
+    <li><strong>Wafers (official statistic, then Modelled).</strong> Solar wafers have had a customs line of their own since 1 January 2026. From January to September 2026 it recorded $waf_t tonnes, $waf_cn of them of Chinese origin and $waf_it imported into Italy. Converted (Modelled), that is about $waf_gw_yr GW a year ($waf_gw_yr_lo to $waf_gw_yr_hi GW), against the $wafer_lane GW a year of wafer imports that the text filed on 24 November 2026 assumed.</li>
+    <li><strong>Polysilicon (official statistic).</strong> The EU exported $poly_exp_25 tonnes of high-purity silicon in 2025 and imported $poly_imp_25 tonnes. Exports were $poly_exp_fall% lower than in 2022, and China's share of their mass fell from $poly_exp_cn_22 to $poly_exp_cn_25. Chinese-origin silicon was $poly_imp_cn_mass_25 of the 2025 import mass but $poly_imp_cn_val_25 of its value: EUR $poly_cn_eurkg a kilogram against EUR $poly_rest_eurkg for all other origins. The line holds at least two grades.</li>
+    <li><strong>Plants (research-institute inventory and national surveys).</strong> In August 2025 Fraunhofer ISE counted $inv_mod_nom GWp a year of nominal module capacity in the EU-27, $inv_mod_op of it operating, and $inv_cell_nom GWp of cell capacity, $inv_cell_op operating. It recorded “$q_inv1” and “$q_inv2” The one plant of 1 GW or more whose output was found in a published source is in Italy (company data given to the national survey): 200 MW of cells and 200 MW of modules in 2025 at a site rated at 3,000 MW a year for each, a utilisation of $util_3sun. The IEA's figure of about $iea_mod GW of module capacity in “Europe” is nameplate for a region it does not list; the EU-27 nominal figure is $eu_iea_ratio% of it.</li>
+    <li><strong>Closures (official database, official act, company statements).</strong> Meyer Burger closed its module site at Freiberg in March 2024, and cell production at Thalheim stopped at the beginning of September 2025. The closure of Photowatt, the French ingot and wafer maker, was confirmed in early 2025. In October 2026 the Commission found that “$q_glass_finding” for solar glass and repealed the duties on solar glass from China.</li>
+    <li><strong>The episode (prices, estimates, official texts).</strong> Polysilicon spot prices peaked at USD 39 a kilogram in August 2022 (consultancy series) and stood at USD 4.83 in January 2025 (IEA PVPS). The declared value of EU module imports fell from EUR $uv_peak a kilogram in $uv_peak_m to EUR $uv_low in $uv_low_m and was EUR $uv_last in $uv_last_m. Published estimates of unsold modules held in Europe ranged from about $stock_min to $stock_max GW between July 2023 and December 2025; for early 2024 two of them differ by a factor of about three. China cancelled its export VAT rebate on photovoltaic products from 1 April 2026. The record does not show what caused the price movements.</li>
+    <li><strong>Not known.</strong> The capacity of the Thalheim cell line, the output of most plants, line yields, stocks measured rather than estimated, and the split of the polysilicon line by grade. <a href="#unknown">The list is below</a>.</li>
+  </ul>
+  <p class="note">Customs: <a href="https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en">Eurostat Comext</a>, extra-EU trade, update of 13 November 2026; tonnes are net mass as declared. <a href="data/README.md">Data tables</a> · <a href="out/solar_chain.json">calculated record</a> · <a href="PRODUCTION.md">claim register</a>.</p>
+
+  <h2 id="imports">What Europe imports, stage by stage</h2>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="EU-27 imports by customs line and year">
     <table>
-      <caption><strong class="evidence-label">Source estimates.</strong> Approximate 2025 manufacturing capacity in Europe as reported by the IEA. The comparison treats upstream GW as module-equivalent annual rates.</caption>
-      <thead><tr><th scope="col">Stage</th><th scope="col">GW-equivalent per year</th><th scope="col">Capacity on a common scale</th></tr></thead>
+      <caption>Which stages of the chain does the EU buy from outside, and from where? EU-27 imports from outside the EU by CN line. Tonnes; EUR million; EUR per kilogram; China's share of the period's mass and value. The 2026 lines cover January to September.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Period</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">EUR per kg</th><th scope="col" class="n">China, share of mass</th><th scope="col" class="n">China, share of value</th></tr></thead>
       <tbody>
-$capacity_rows
+$stage_rows
       </tbody>
     </table>
   </div>
-  <p>$europe. The commentary gives rounded figures for Europe. Its public materials do not specify country membership, conversion factors for the upstream rates, the share of operating lines, or technical compatibility.</p>
-  <p><b>A separate EU-27 inventory.</b> In its August 2025 inventory, Fraunhofer lists no active ingot or wafer production in the EU-27 and identifies 0.4 GWp per year of ingot capacity closed in 2024–25. Its operating estimates for cells and modules were 2.9 and 6.7 GWp per year. Under that inventory, a route using only active EU-27 lines would need another source of ingots and wafers before it could operate. The narrower inventory cannot supply an ingot rate for the IEA’s wider Europe series. $eu.</p>
-  <p><b>Inverters.</b> The IEA puts Europe’s inverter manufacturing capacity at about $inverter GW per year in 2025 across solar PV and battery applications. An inverter converts electricity after installation. It sits outside the serial module manufacturing calculation. $europe.</p>
+  <p>Module mass held steady from 2022 to 2025 while value fell by more than half, so value and mass tell different stories and both are shown. China's share of module mass rose from $mod_cn_22 in 2022 to $mod_cn_25 in 2025 ($mod_cnv_25 of value). Bare-cell imports, from which a European module maker would assemble its own panels, fell by more than four fifths from 2022 to 2025; China was the declared origin of $cell_cn_25 of their 2025 mass. Wafers before 2026 sit in a line shared with semiconductor wafers, at EUR $wold_lo to $wold_hi a kilogram from 2022 to 2025, so that line says little about solar wafers. The 2026 split shows the difference: PV wafers were declared at EUR $waf_eurkg a kilogram, the rest of the old line at EUR $oth_eurkg.</p>
 
-  <h2>China’s share depends on the measure</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU-27 exports of modules and polysilicon">
+    <table>
+      <caption>What does the EU sell outside? EU-27 exports of modules and of polysilicon, tonnes, with polysilicon imports for comparison. Destinations are the three largest by mass in each year.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Module exports, t</th><th scope="col">Largest destinations of modules, share of mass</th><th scope="col" class="n">Polysilicon exports, t</th><th scope="col" class="n">Polysilicon imports, t</th><th scope="col" class="n">China, share of polysilicon export mass</th></tr></thead>
+      <tbody>
+$export_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The EU sells more high-purity silicon than it buys in every year shown. Exports fell by $poly_exp_fall% from $poly_exp_22 tonnes in 2022 to $poly_exp_25 tonnes in 2025. Module exports are a small fraction of imports; their destinations are neighbouring markets outside the EU.</p>
+  <p><b>Inverters and glass.</b> Inverters had no solar-specific line until 2026. In 2025 the EU imported inverters of 7.5 kVA or less worth EUR $inv_small_eur billion (China $inv_small_cnv of value, $inv_small_cnm of mass) and larger inverters worth EUR $inv_big_eur billion (China $inv_big_cnv of value, $inv_big_cnm of mass), for all uses. The new line for inverters with maximum power point tracking counted $mppt_items million items, $mppt_t tonnes and EUR $mppt_eur billion from January to September 2026, $mppt_cn of the mass of Chinese origin. Solar glass has no line of its own; it is declared under toughened safety glass, which received $glass_t tonnes and $glass_m2 million m² in 2025, $glass_cn of the mass from China and $glass_tr from Türkiye. The Commission's 2026 act states that “$q_glass_share” (1 July 2024 to 30 June 2025). The basket's Chinese mass and the act's market share are on different bases and are not reconciled here.</p>
+
+  <h2 id="member-states">Where the modules enter: member states</h2>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Module imports by member state, 2025">
+    <table>
+      <caption>Which member states bring modules in from outside the EU, and which pass them on? CN 8541 43 00, 2025, tonnes. Arrivals and dispatches are trade between member states as each declares it; the two sides do not match exactly and are not added to the extra-EU figures.</caption>
+      <thead><tr><th scope="col">Member state</th><th scope="col" class="n">From outside the EU, t</th><th scope="col" class="n">Share of EU-27 extra-EU mass</th><th scope="col" class="n">China, share of its extra-EU mass</th><th scope="col" class="n">Arrivals from other member states, t</th><th scope="col" class="n">Dispatches to other member states, t</th></tr></thead>
+      <tbody>
+$member_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The Netherlands declared $nl_t tonnes of modules from outside the EU in 2025, $nl_share of the EU-27 total, and dispatched $nl_dispatch tonnes to other member states, $nl_dispatch_share% of its extra-EU mass. The next largest declarant was $second_ms with $second_t tonnes. The figures fit a port and warehouse hub, but customs data do not separate goods passing through from other trade. Chinese-origin polysilicon entered mainly through $poly_ms1_the ($poly_ms1_t tonnes in 2025) and $poly_ms2 ($poly_ms2_t tonnes). Bare cells from outside the EU went to many member states in small amounts: $cell_ms.</p>
+
+  <h2 id="lines">What the customs lines hold</h2>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Customs lines used in this study">
+    <table>
+      <caption>What does each line contain, and does it carry a unit other than mass? Legal texts of the Combined Nomenclature, as published by Eurostat with their validity dates.</caption>
+      <thead><tr><th scope="col">CN line</th><th scope="col">Legal text</th><th scope="col">Valid</th><th scope="col">Supplementary unit</th><th scope="col">What it holds</th></tr></thead>
+      <tbody>
+$lines_rows
+      </tbody>
+    </table>
+  </div>
+  <p><b>Polysilicon grades.</b> One line holds every grade of silicon at 99.99% purity or more. Unit values differ by origin: in 2025 Chinese-origin imports were declared at EUR $poly_cn_eurkg a kilogram and imports of all other origins at EUR $poly_rest_eurkg (in 2024, EUR $poly_cn_eurkg_24 and EUR $poly_rest_eurkg_24). The United States accounted for $poly_us_val_25 of the 2025 import value. The Chinese-origin figure is below the Chinese spot price of solar-grade polysilicon in 2025, USD 4.83 to 6.5 a kilogram according to IEA PVPS; the record does not show the grade or form of these imports.</p>
+  <p><b>Records left out.</b> Arrivals of bare cells declared between member states are several times the extra-EU cell mass and far above the operating cell capacity in the inventory; they are treated as misdeclared and are not used. In November 2024 the cell line recorded $nov24_cell_t tonnes at EUR $nov24_cell_eurkg a kilogram, the unit value of modules rather than cells; that month is kept in the totals and flagged here. Eurostat's installed capacity for Germany shows a net addition of $de_2022 GW in 2022 against $de_2023 GW in 2023, a series break, so the EU-27 total for 2022 is not compared below.</p>
+
+  <h2 id="watts">What the import mass amounts to in watts (Modelled)</h2>
+  <p class="note">Figures in this section are Modelled: customs mass times a published conversion factor, with each factor changed in turn.</p>
+  <p>A module of $mass_c kg/m² (Fraunhofer ISE, glass-backsheet module, data of 2021) at $eff_c efficiency (Fraunhofer's shipment-weighted average for the period before Q4 2025) gives $wkg W a kilogram. The range uses 20% efficiency for older modules, 23.3% for the latest period and 12.6 kg/m² for heavier glass-glass modules. Net imports are imports less exports to outside the EU.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Modelled net module imports in GW against installations">
+    <table>
+      <caption>Did the EU import more modules than it installed? Modelled GW from net import mass, against installations as published. The difference is not a stock measure: it also carries the conversion error, goods in transit and installations outside the series.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Net imports, t</th><th scope="col" class="n">Modelled GW, central</th><th scope="col" class="n">Range, GW</th><th scope="col">Installed, GW (source)</th><th scope="col" class="n">Central minus installed, GW</th></tr></thead>
+      <tbody>
+$watts_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot"><div class="plot-wrap">$chart_watts</div>
+    <figcaption class="note">Modelled. Net module imports converted to GW (teal; the amber line is the range when one factor is changed) against installations as published (navy). Eurostat reports $eurostat_2024 GW for 2024 against SolarPower Europe's 65.6 GW.</figcaption>
+  </figure>
+  <p>In 2025 the Modelled net imports exceed installations by $surplus_lo to $surplus_hi GW across the factor range and the two installation figures. The direction holds across the range; the size depends mostly on the efficiency factor. <b>Cross-check.</b> In September 2026 modules were declared at EUR $sep26 a kilogram; at $wkg W a kilogram that is EUR $mod_eur_w a watt, against EUR $pvx a watt for pvXchange's mainstream class in November 2026 (customs-cleared offer prices). Bare cells in 2025, at EUR $cell_eurkg_25 a kilogram and $waf_gpw g of wafer a watt, give EUR $cell_eur_w a watt, against USD $infolink_cell for Chinese TOPCon cells for export (InfoLink, December 2026). The factors put customs values on the scale of market prices.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="One factor at a time, 2025">
+    <table>
+      <caption>How much does each factor move the 2025 figure? Modelled, one factor changed at a time. Silicon consumed to make the modules at $si_g g a watt (IEA PVPS specific consumption, world, 2025).</caption>
+      <thead><tr><th scope="col">Factor changed</th><th scope="col" class="n">Net imports, GW</th><th scope="col" class="n">Silicon consumed, thousand tonnes</th></tr></thead>
+      <tbody>
+$oat_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="plants">Europe's own manufacturing: plants, capacity and output</h2>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="EU-27 manufacturing capacity by stage">
+    <table>
+      <caption>How much can EU-27 plants make, and how much of it runs? Fraunhofer ISE inventory, last updated August 2025, GWp a year (research institute). The last column is the IEA's “Europe”, 2025, whose countries are not listed.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col" class="n">Nominal</th><th scope="col" class="n">Operating</th><th scope="col" class="n">Idle</th><th scope="col" class="n">Closed in 2024/25</th><th scope="col" class="n">Announced</th><th scope="col" class="n">Potentially operating 2030</th><th scope="col" class="n">IEA “Europe”, 2025</th></tr></thead>
+      <tbody>
+$inventory_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Fraunhofer adds: “$q_inv3” ($s_fraunhofer_report). The IEA reports “$q_iea” for Europe ($s_iea_commentary) without a list of countries; IEA PVPS lists, besides the main producing countries, modules made in “$q_pvps_eu” ($s_pvps_trends_2026). The EU-27 nominal module capacity is $eu_iea_ratio% of the IEA figure, and no source opened attributes the rest. Capacity is what plants are rated to make; the table below gives what they made, where it is published.</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Published output against capacity">
+    <table>
+      <caption>What did European plants actually make? Output and capacity as published in national surveys, MW. The ratio is a division of the two published figures.</caption>
+      <thead><tr><th scope="col">Where</th><th scope="col">Year</th><th scope="col">Stage</th><th scope="col" class="n">Output, MW</th><th scope="col" class="n">Capacity, MW a year</th><th scope="col" class="n">Output ÷ capacity</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$output_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The Italian survey reports for 3SUN at Catania that “$q_italy_3sun” and says of the national figures: “$q_italy_caveat”. In Austria, “$q_austria” ($s_nsr_austria). PRODCOM cannot fill the gap: EU-27 sold production of modules in 2025 is given as $pm_q million pieces rounded to a base of $pm_qbase million, and EUR $pm_v million rounded to a base of EUR $pm_vbase million; cells as $pc_q million pieces and EUR $pc_v million. Italy reported $pi_q modules. EU-27 sold production of high-purity silicon in 2025 is $ppoly_q thousand tonnes with a rounding base of $ppoly_base thousand tonnes ($s_prodcom).</p>
+
+  <h3>The plant register</h3>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Plant register">
+    <table>
+      <caption>Which plants exist, at which stage, and in what state? $n_register entries for the EU-27, from the sources named in each row. Capacity is nameplate unless the row says otherwise. Plants in Switzerland (Megasol, 400 MW; 3S Swiss Solar Solutions, 240 MW) are outside the EU-27 and left out.</caption>
+      <thead><tr><th scope="col">Operator, site</th><th scope="col">Stage</th><th scope="col">Country</th><th scope="col">Status (date)</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Inputs or destination, where stated</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$register_rows
+      </tbody>
+    </table>
+  </div>
+  <p><b>Polysilicon.</b> Fraunhofer counts one maker in the EU-27, with $inv_poly GWp a year. The maker, Wacker Chemie, gives no tonnage in its 2025 report. Polysilicon sales fell in 2025, “$q_wacker_sales”, and the company states: “$q_wacker_mix” ($s_wacker, company statement). IEA PVPS records polysilicon output outside China in Germany, the United States, Malaysia, Korea and Japan, and adds: “$q_pvps_poly_others”</p>
+  <p><b>Cells.</b> Meyer Burger's cell plant at Thalheim is on Fraunhofer's map of August 2025. Eurofound records: “$q_thalheim” ($s_eurofound_203365). The inventory of August 2025 ($inv_cell_op GWp operating) predates that stop, and no source opened gives the Thalheim capacity, so the operating figure after September 2025 cannot be computed.</p>
+  <p><b>Solar glass.</b> In its expiry review the Commission found that the two producers still operating when the review was requested, GMB Glasmanufaktur Brandenburg and AGC Glass Europe, “$q_glass_ceased”. It concluded that “$q_glass_finding” and repealed the anti-dumping and countervailing duties on solar glass from China in October 2026 ($s_glass_ad_repeal; <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/2310/oj/eng">Regulation 2026/2310</a>).</p>
+  <p><b>Inverters.</b> The IEA writes: “$q_iea_inv” PRODCOM gives EU-27 sold production of inverters of all uses in 2025 as $pinv_q million pieces worth EUR $pinv_v billion. No plant list for inverters was built.</p>
+
+  <h3>Closures and insolvencies, dated</h3>
+  <ul class="plain">
+    <li><strong>March 2024, Freiberg, Germany (modules).</strong> Eurofound: “$q_freiberg”. The company had said: “$q_freiberg_company” (company statement, $s_pvmag_2024_02_23).</li>
+    <li><strong>Early 2025, France (ingots and wafers).</strong> Photowatt: “$q_photowatt” ($s_nsr_france).</li>
+    <li><strong>First quarter of 2025 (solar glass).</strong> Both EU producers stopped; GMB filed for insolvency in November 2025 ($s_glass_ad_repeal).</li>
+    <li><strong>End of May 2025, Germany.</strong> Meyer Burger's two German subsidiaries filed for insolvency ($s_pvmag_2025_06_02).</li>
+    <li><strong>July 2025, France (modules).</strong> “$q_creawatt” ($s_nsr_france).</li>
+    <li><strong>2025, Sweden (integrated project of 1.2 GW).</strong> Nordcell abandoned its plan. “$q_nordcell” (company statement reported by $s_nsr_sweden).</li>
+    <li><strong>Beginning of September 2025, Thalheim, Germany (cells).</strong> Production stopped ($s_eurofound_203365).</li>
+    <li><strong>July 2026, France (modules).</strong> “$q_reden” ($s_nsr_france).</li>
+  </ul>
+  <p>The IEA's <em>Energy Technology Perspectives 2026</em> estimates that EU-made modules using North African wafers could cost $cost_saving% less than fully EU-made modules in plants of the same size; this is a model result ($s_etp_cost).</p>
+
+  <h2 id="parameters">Parameters as practised</h2>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Technical parameters">
+    <table>
+      <caption>What do plants use and achieve today? Published values with their year, scope and class. World values are not EU values.</caption>
+      <thead><tr><th scope="col">Parameter</th><th scope="col">Value</th><th scope="col">Year, scope</th><th scope="col">Class</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$params_rows
+      </tbody>
+    </table>
+  </div>
+  <p>IEA PVPS: “$q_si” Fraunhofer's longer series gives about 16 g a watt-peak in 2004 and 2 g in 2024, with wafers near 300 µm and 140 µm; its sources change over time and recycling enters from 2017. Published output over published capacity gives $util_3sun at 3SUN in 2025, a plant the survey describes as “ready for gradual activation in line with market demand”, $util_it_mod for Italian modules in 2025 and $util_es_mod for Spanish modules in 2022 (national surveys). None is a rate for the EU.</p>
+  <h3>China's share depends on the measure</h3>
   <div class="table-wrap" tabindex="0" role="region" aria-label="China production and capacity shares">
     <table>
-      <caption><strong class="evidence-label">Source estimates.</strong> China’s reported shares of global output and manufacturing capacity from separate sources</caption>
-      <thead><tr><th scope="col">Stage</th><th scope="col">2023 output · IEA PVPS 2024</th><th scope="col">2024 capacity · IEA policy report 2026</th></tr></thead>
+      <caption>China's share of world output (2023) and of world manufacturing capacity (2024), from two sources. The two columns are not a time series.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col" class="n">2023 output · IEA PVPS 2024</th><th scope="col" class="n">2024 capacity · IEA policy report 2026</th></tr></thead>
       <tbody>
 $share_rows
       </tbody>
     </table>
   </div>
-  <p>The former 85–98% headline came from the four rounded 2023 output readings. The polysilicon output figure includes semiconductor grades. The 2023 module share includes thin film, and the adjacent reported volumes do not reproduce the chart’s 84.6%. The 2024 policy chart reports capacity shares on its own basis. $pvps and $cap_share.</p>
-  <p>The IEA’s <em>Energy Technology Perspectives 2026</em> cites about 95% for wafers in its own 2024 capacity discussion. The July 2026 commentary repeats about 95% in its 2025 discussion and calls the wafer figure production, with no wafer-specific denominator. Differences in definitions and source vintages prevent a like-for-like trend. $etp and $europe.</p>
+  <p>The polysilicon output share includes semiconductor grades. The 2023 module share includes thin film, and the volumes printed beside it (510 GW of 612 GW) give 83.3%, not the chart's 84.6%. $s_pvps; $s_policy.</p>
 
-  <h2>Silicon use fell per watt of cell output</h2>
-  <table>
-    <caption><strong class="evidence-label">Source estimates.</strong> Rounded figures from the July 2026 Fraunhofer report</caption>
-    <thead><tr><th scope="col">Year</th><th scope="col">Grams of polysilicon input per watt-peak of cell output</th><th scope="col">Wafer thickness, µm</th></tr></thead>
-    <tbody>
-$intensity_rows
-    </tbody>
-  </table>
-  <p>The earlier intensity was about $intensity_ratio times the later one. This compares manufacturing input with rated cell output. The estimate reflects thinner wafers, improved cell efficiency, reduced sawing losses and changes in recycling. The chart changes sources and includes recycling from 2017, so it cannot isolate how much each mechanism contributed. Grams per panel would also depend on the panel’s rated output and construction. $fraun.</p>
-
-  <h2>A wafer supply stress test</h2>
-  <p class="note">Figures in this section: <a href="../how-it-works#evidence" title="Modelled: depends on a model with assumptions or settings" style="display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;vertical-align:.12em;text-decoration:none;white-space:nowrap;background:#efe9f6;color:#5b3a85">modelled</a> The import rate, exposure, yields and stocks are assumptions, not observed data.</p>
-  <p><strong>Illustrative scenarios.</strong> The model follows one compatible crystalline-silicon route through polysilicon, ingots, wafers, cells and modules. The six-month open case assumes wafer deliveries sufficient to fill cell capacity at the stated point assumptions. The shocks remove half or all of the assumed China-origin wafer lane. The model varies that lane’s exposure from zero to all imports and usable ingot capacity from zero to the rate needed to support the published wafer capacity. No observed sourcing or inventory data set these values.</p>
-  <section id="wafer-sensitivity" aria-labelledby="wafer-sensitivity-title">
-    <h3 id="wafer-sensitivity-title">How sourcing changes the result</h3>
-    <p class="note">Addendum · <time datetime="$review_date">24 November 2026</time></p>
-    <p>The shock removes the exposed China-origin share of an assumed wafer import rate of $normal_wafer_rate GW-equivalent per year. The domestic wafer nameplate rate is fixed at $fixed_wafer_rate GW-equivalent per year. Rows vary the compatible ingot supply those plants can use. Columns vary the share of the assumed import lane lost. The model assumes no replacement shipments or opening stocks.</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Module output under a wafer supply shock">
-      <table class="sensitivity-grid">
-        <caption><strong class="evidence-label">Modelled.</strong> Module-equivalent output in GW over $months months. Darker cells show higher output.</caption>
-        <colgroup><col></colgroup>
-        <colgroup span="5"></colgroup>
-        <thead>
-          <tr><td></td><th colspan="5" scope="colgroup">China-origin share of assumed wafer imports lost</th></tr>
-          <tr><th scope="col">Usable ingots (GW-equivalent/year)</th>$sensitivity_header</tr>
-        </thead>
-        <tbody>
-$sensitivity_rows
-        </tbody>
-      </table>
-    </div>
-    <p>At the highest assumed ingot rate, module output reaches $output_with_imports GW over $months months with the import lane intact and falls to $output_without_imports GW if the whole lane is lost. The wider Europe test has no plant-level sourcing data to establish which part of the table describes current supply.</p>
-
-    <h4>What the EU-27 inventory can bound</h4>
-    <p><strong class="evidence-label">Modelled from an operating-capacity inventory.</strong> In its August 2025 EU-27 inventory, Fraunhofer lists no active ingot or wafer plants. With no stocks or other imported intermediates, the compatible route yields $no_wafer_output GW over $months months without wafer deliveries. Supplying qualified wafers at an annual rate of $full_wafer_rate GW-equivalent would support up to $full_wafer_output GW in the same period, assuming full availability, compatibility and unit yields. This example uses the EU-27 inventory alone. The delivery rate is hypothetical. $eu.</p>
-
-    <h4>What a supply agreement can establish</h4>
-    <p>In 2022, Meyer Burger announced a binding agreement for wafers from Norwegian Crystals and reported initial deliveries for its heterojunction production route. Norway sits outside the EU-27. The company gave no delivery volume, and IEA PVPS records that Norwegian Crystals ceased operations in 2023. In Spain, Sunwafe described an integrated ingot and wafer project with commercial operations targeted for early 2029. These examples distinguish a historical supply lane from proposed capacity. Estimating replacement supply today requires evidence of operating lines, qualified buyers and available shipments. <a href="https://www.semiconductorpackagingnews.com/uploads/1/20220816_MBTN_MM_Wafer_EN.pdf">Meyer Burger release</a>, <a href="https://www.iea-pvps.org/wp-content/uploads/2024/05/PVPS_Annual_Report_2023_v4-6.pdf#page=91">IEA PVPS Norway report</a> and <a href="https://sunwafe.com/sunwafe-secures-site-approval-and-appoints-ceo-to-advance-europes-first-large-scale-solar-wafer-plant/">Sunwafe announcement</a>.</p>
-  </section>
-
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Solar wafer supply scenario results">
+  <h2 id="episode">The 2023 to 2026 episode, from the record</h2>
+  <figure class="plot"><div class="plot-wrap">$chart_monthly</div>
+    <figcaption class="note">Official statistic. EU-27 imports of modules from outside the EU by month, January 2022 to September 2026: declared value per kilogram (teal) and mass (bars; navy from April 2026). The amber line marks the first month without China's export VAT rebate. Eurostat Comext.</figcaption>
+  </figure>
+  <p>The declared value of imported modules rose to EUR $uv_peak a kilogram in $uv_peak_m, fell to EUR $uv_low in $uv_low_m and was EUR $uv_last in $uv_last_m, $uv_rise_26% above January 2026. pvXchange's mainstream module price rose by $pvx_mainstream_rise% between January and November 2026 ($s_pvxchange). The two measure different things: a declared customs value per kilogram, and an offer price per watt. Import mass from January to September 2026 was $js26 tonnes against $js25 tonnes a year earlier, $js_change. Earlier prices: polysilicon “$q_bernreuter” ($s_bernreuter); module prices on pvXchange were EUR 0.25 to 0.4 a watt in 2022 and EUR 0.07 to 0.14 in 2025 (as transcribed by $s_nsr_france, which attributes the fall to “capacity in China continuing to exceed market demand”).</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Estimates of unsold module stocks in Europe">
     <table>
-      <caption><strong class="evidence-label">Modelled.</strong> Module output in GW-equivalent over $months months. Ranges are from assumed inputs.</caption>
-      <thead><tr><th scope="col">Scenario</th><th scope="col">Point output</th><th scope="col">Output range</th><th scope="col">Loss range versus matched open case</th><th scope="col">Active capacity limits at the point</th></tr></thead>
+      <caption>How large were stocks of unsold modules in Europe? Published estimates, none of them a measurement, with their date and author.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Estimate</th><th scope="col">Who</th><th scope="col">Published</th></tr></thead>
       <tbody>
-$scenario_rows
+$stocks_rows
       </tbody>
     </table>
   </div>
-  <p>At the severe case’s point assumptions, adding capacity at either the ingot or wafer stage alone leaves the other stage limiting supply. Adding one GW per year at both raises output by $paired_gain GW over the six-month shock. Imports of qualified cells could bypass the wafer and cell stages. This stress test holds that route outside the calculation so it isolates exposure to the wafer lane.</p>
+  <p>For the start of 2024 the association's range of 70 to 85 GW is $esmc_ratio_lo to $esmc_ratio_hi times the data provider's figure of about 25 GW. The association derived its range from imports and installations; the provider describes its figure as an estimate. Neither gives a method that can be checked against the customs record.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Measures, dated">
+    <table>
+      <caption>Which measures were taken, and when do they apply? Dates from the official texts or, for China, from published reports of them.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Measure</th><th scope="col">Class</th><th scope="col">Text</th></tr></thead>
+      <tbody>
+$measures_rows
+      </tbody>
+    </table>
+  </div>
+  <p><b>Statements during the episode.</b> On 5 February 2024 Commissioner Mairead McGuinness told the European Parliament that “$q_commission_2024” ($s_pvmag_2024_02_06). SolarPower Europe, an industry association, said the same day: “$q_spe_2024” ($s_spe_statement). On 23 February 2024 Meyer Burger said that, with no decision on support measures, it would prepare the closure of Freiberg (company statement, quoted above). According to a provincial government's report of China's notice of 9 January 2026, “$q_rebate_2026” ($s_henan_rebate). It followed a decision of November 2024, when China “$q_rebate_2024” ($s_chinadaily_rebate). The record shows these events in sequence; it does not show that any of them caused the price movements or the closures.</p>
 
-  <h2>Comparing ways to preserve output</h2>
-  <p class="note">Figures in this section: <a href="../how-it-works#evidence" title="Modelled: depends on a model with assumptions or settings" style="display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;vertical-align:.12em;text-decoration:none;white-space:nowrap;background:#efe9f6;color:#5b3a85">modelled</a> The same assumed model as the stress test above.</p>
-  <p>In the severe case, preserving $target_fraction of the open point output means producing $target_gw GW over the shock. The model requires $wafer_needed GW-equivalent of additional compatible wafers. This puts manufacturing, qualified imports and inventories on the same physical target.</p>
-  <ul>
-    <li><b>Integrated production.</b> Add $wafer_rate GW-equivalent per year of wafer throughput and the ingot supply to support it before the shock.</li>
-    <li><b>Diversified sourcing.</b> Arrange for suppliers outside the affected lane to deliver $wafer_needed GW-equivalent of qualified wafers during the shock.</li>
-    <li><b>Stocks.</b> Hold $wafer_needed GW-equivalent of compatible wafers available at the start. The reserve is used once and must be replenished.</li>
+  <h2 id="misses">What the customs lines miss (Modelled)</h2>
+  <p class="note">Figures in this section are Modelled, with one factor changed at a time.</p>
+  <p><b>Silicon used to make imported modules.</b> At $si_g g of silicon consumed a watt (IEA PVPS's specific consumption, which counts silicon lost in wafer cutting), making the $gw25 GW of net module imports in 2025 took about $si_c thousand tonnes of silicon ($si_lo to $si_hi with the module range), against $poly_exp_25 tonnes of polysilicon exported and $poly_imp_25 tonnes imported under the polysilicon line in the same year. The wafers and cells inside imported modules appear in no customs line of their own, and their origin is not recorded.</p>
+  <p><b>Solar wafers.</b> At $waf_gpw g of wafer a watt (130 µm, 25.4% cell efficiency), the $waf_t tonnes of PV wafers imported from January to September 2026 correspond to about $waf_gw_9m GW ($waf_gw_9m_lo to $waf_gw_9m_hi GW), or $waf_gw_yr GW a year. The text filed on 24 November 2026 assumed a wafer import lane of $wafer_lane GW a year, which with Europe's own wafer nameplate filled the IEA's European cell nameplate. Italy's $waf_it tonnes correspond to about $waf_it_gw GW in nine months; the one Italian cell maker with published output made 200 MW of cells in 2025. The customs record names no importer, so the wafers are not attributed to a plant.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="PV wafer imports in GW, one factor at a time">
+    <table>
+      <caption>How much do the wafer factors move the figure? Modelled GW from the mass of PV wafer imports, January to September 2026, one factor at a time.</caption>
+      <thead><tr><th scope="col">Factor</th><th scope="col" class="n">GW, January to September 2026</th><th scope="col" class="n">GW a year at the same rate</th></tr></thead>
+      <tbody>
+$wafer_rows
+      </tbody>
+    </table>
+  </div>
+  <p><b>Not separable in customs.</b> Processing under customs control, transfers within a company and goods passing through the Dutch hub all appear in the same lines as other trade.</p>
+
+  <h2 id="unknown">What is not known</h2>
+  <ul class="plain">
+    <li><strong>Output of most plants.</strong> Output was found for Italy, Austria, Spain and Sweden; for Germany and France no output figure was found in any source opened. The JRC's 2025 status report on photovoltaics, which may hold a plant table, refused automated download.</li>
+    <li><strong>Thalheim's capacity and the cell capacity after September 2025.</strong> Not in any source opened.</li>
+    <li><strong>Line yields and the cell-to-module ratio.</strong> The ITRPV survey holds them; it was not obtained.</li>
+    <li><strong>Stocks.</strong> Only estimates exist, and they disagree.</li>
+    <li><strong>The grade of the polysilicon line.</strong> No finer national line was found; unit values show the mix.</li>
+    <li><strong>The solar glass inside the glass basket.</strong> The TARIC subdivisions named in the duty acts are not published in Comext.</li>
+    <li><strong>China's export notice itself.</strong> It was read only through a provincial government report and state media.</li>
   </ul>
-  <p>The IEA estimates that EU production with North African wafers could cost almost 20% less than fully EU-made modules under its same-size facility assumptions. A cost ranking at equal resilience would also need qualified capacity, delivery terms, inventory carrying costs and the length and frequency of interruptions. $cost.</p>
-  <p>See the <a href="README.md">methods and reproduction instructions</a>, <a href="evidence_inputs.json">source data and scenario inputs</a>, and <a href="out/solar_chain.json">calculated evidence</a>.</p>
 
-  <h2>What the customs data cover</h2>
-  <p>The table shows nominal export values and leading exporters from BACI. HS 280461 includes multiple grades of high-purity silicon. HS 854140 in the historical nomenclatures includes cells, modules and other photosensitive devices. These categories cannot establish direct wafer sourcing or trace wafers embedded in traded modules.</p>
+  <h2 id="trade-appendix">Appendix: world exports in the older customs categories</h2>
+  <p>The table keeps the world export values of the text of 24 November 2026, from BACI. HS 854140 in the HS 2002 and HS 2017 versions holds cells, modules, light-emitting diodes and other photosensitive devices, so the China share it shows is not a share of cells and modules alone; the EU lines above separate cells from modules. HS 280461 holds every grade of high-purity silicon. Neither answers what Europe buys; both are kept for continuity.</p>
   <div class="panel">
     <div class="control" id="static-trade" hidden>
       <label for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0">
     </div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="World exports in broad solar-related categories">
       <table>
-        <caption><strong class="evidence-label">Customs data.</strong> CEPII BACI V202601, <span id="trade-year" aria-live="polite">$trade_year</span></caption>
+        <caption><strong class="evidence-label">Customs data.</strong> CEPII BACI V202601, world exports by value, <span id="trade-year" aria-live="polite">$trade_year</span></caption>
         <thead><tr><th scope="col">Traded category</th><th scope="col">Nominal export value</th><th scope="col">Leading exporter</th><th scope="col">Scope</th></tr></thead>
         <tbody id="trade-body">
 $trade_rows
@@ -135,11 +264,20 @@ $trade_rows
     <a href="out/solar_trade.json">Download the yearly trade data</a>
   </div>
 
-  <h2>Sources and evidence gaps</h2>
-  <p>The <a href="PRODUCTION.md">claim register</a> records source dates and definitions. Estimating actual disruption losses would require matched plant data, qualified import flows, inventories and yields by wafer and cell technology. The wafer figures, cost comparison and hypothetical shocks answer different questions.</p>
+  <h2 id="evidence">Evidence and reproduction</h2>
+  <p>See the <a href="README.md">methods and reproduction instructions</a>, the <a href="evidence_inputs.json">source figures and quotations</a>, the <a href="data/README.md">data tables</a>, the <a href="out/solar_chain.json">calculated evidence</a> and the <a href="PRODUCTION.md">claim register</a>.</p>
   <ul class="source-list">
 $references
   </ul>
+
+  <section class="filed" id="filed-2026-11-24" aria-labelledby="filed-heading">
+    <h2 id="filed-heading">Archive: the text filed on 24 November 2026</h2>
+    <p class="note">Superseded on 13 December 2026. Its wafer import lane, exposure, yields and stocks were assumptions; the sections above replace them with the customs record, the plant register and the record of the episode. The text is kept unchanged below. Its figures are reproduced by <code>solar_flow.py</code> from <a href="data/filed_2026-11-24_inputs.json">its inputs</a>.</p>
+    <p class="note"><strong>Note of <time datetime="2026-12-13">13 December 2026</time>.</strong> In the filed section "Comparing ways to preserve output", "the severe case" is the case where all exposed wafer supply is lost (0.75 GW), so 3.25 GW-equivalent of additional wafers is needed to reach 4 GW. The table's row "Severe case with replacement supply and stock" (3.375 GW) is that case after the replacement supply and stock the model assumes; from that row, 0.625 GW-equivalent would be needed. The filed text is kept as written.</p>
+    <details><summary>Show the text of 24 November 2026</summary>
+$filed
+    </details>
+  </section>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap">

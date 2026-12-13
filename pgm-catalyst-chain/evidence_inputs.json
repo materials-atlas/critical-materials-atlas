@@ -1,88 +1,548 @@
 {
-  "version": "2026-11-25",
+  "version": "2026-12-13",
   "sources": {
-    "mcs2026": {"title": "USGS Mineral Commodity Summaries 2026, Platinum-Group Metals", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf", "vintage": "February 2026"},
-    "mcs2025": {"title": "USGS Mineral Commodity Summaries 2025, Platinum-Group Metals", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-platinum-group.pdf", "vintage": "January 2025"},
-    "mcs2022": {"title": "USGS Mineral Commodity Summaries 2022, Platinum-Group Metals", "url": "https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-platinum.pdf", "vintage": "January 2022"},
-    "mcs2017": {"title": "USGS Mineral Commodity Summaries 2017, Platinum-Group Metals", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/mcs-2017-plati.pdf", "vintage": "January 2017"},
-    "mcs2012": {"title": "USGS Mineral Commodity Summaries 2012, Platinum-Group Metals", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/mcs-2012-plati.pdf", "vintage": "January 2012"},
-    "mcs2007": {"title": "USGS Mineral Commodity Summaries 2007, Platinum-Group Metals", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/platimcs07.pdf", "vintage": "January 2007"},
-    "mcs2002": {"title": "USGS Mineral Commodity Summaries 2002, Platinum-Group Metals", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/550302.pdf", "vintage": "January 2002"},
-    "jm2026": {"title": "Johnson Matthey, PGM Market Report, May 2026", "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-markets/pgm-market-reports", "vintage": "May 2026"},
-    "ipa_recycling": {"title": "International Platinum Group Metals Association, Mining and recycling", "url": "https://ipa-news.com/index/about-pgms/mining-und-recycling/", "vintage": "read 25 November 2026"},
-    "ipa_rhodium": {"title": "International Platinum Group Metals Association, Rhodium fact sheet, May 2026", "url": "https://ipa-news.com/assets/pdfs/factsheets/2026-05-ipa-rhodium-factsheet.pdf", "vintage": "May 2026"},
-    "ipa_palladium": {"title": "International Platinum Group Metals Association, Palladium fact sheet, May 2026", "url": "https://ipa-news.com/assets/pdfs/factsheets/2026-05-ipa-palladium-factsheet.pdf", "vintage": "May 2026"},
-    "usgs_pp1802": {"title": "USGS Professional Paper 1802-N, Platinum-Group Elements", "url": "https://pubs.usgs.gov/pp/1802/n/pp1802n.pdf", "vintage": "2017"},
-    "wco_ch71": {"title": "World Customs Organization, HS 2017, Chapter 71", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1471_2017e.pdf", "vintage": "HS 2017"},
-    "wco_2022": {"title": "World Customs Organization, HS 2022 correlation table I", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/table-i_en.pdf?la=en", "vintage": "HS 2022"},
-    "bgs": {"title": "British Geological Survey, World Mineral Statistics", "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/", "vintage": "series to 2024"},
-    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026"}
+    "mcs2026": {
+      "title": "USGS Mineral Commodity Summaries 2026, Platinum-Group Metals",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+      "vintage": "February 2026"
+    },
+    "mcs2025": {
+      "title": "USGS Mineral Commodity Summaries 2025, Platinum-Group Metals",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-platinum-group.pdf",
+      "vintage": "January 2025"
+    },
+    "mcs2022": {
+      "title": "USGS Mineral Commodity Summaries 2022, Platinum-Group Metals",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-platinum.pdf",
+      "vintage": "January 2022"
+    },
+    "mcs2017": {
+      "title": "USGS Mineral Commodity Summaries 2017, Platinum-Group Metals",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/mcs-2017-plati.pdf",
+      "vintage": "January 2017"
+    },
+    "mcs2012": {
+      "title": "USGS Mineral Commodity Summaries 2012, Platinum-Group Metals",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/mcs-2012-plati.pdf",
+      "vintage": "January 2012"
+    },
+    "mcs2007": {
+      "title": "USGS Mineral Commodity Summaries 2007, Platinum-Group Metals",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/platimcs07.pdf",
+      "vintage": "January 2007"
+    },
+    "mcs2002": {
+      "title": "USGS Mineral Commodity Summaries 2002, Platinum-Group Metals",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/platinum/550302.pdf",
+      "vintage": "January 2002"
+    },
+    "jm2026": {
+      "title": "Johnson Matthey, PGM Market Report, May 2026",
+      "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-markets/pgm-market-reports",
+      "vintage": "May 2026"
+    },
+    "ipa_recycling": {
+      "title": "International Platinum Group Metals Association, Mining and recycling",
+      "url": "https://ipa-news.com/index/about-pgms/mining-und-recycling/",
+      "vintage": "read 25 November 2026"
+    },
+    "ipa_rhodium": {
+      "title": "International Platinum Group Metals Association, Rhodium fact sheet, May 2026",
+      "url": "https://ipa-news.com/assets/pdfs/factsheets/2026-05-ipa-rhodium-factsheet.pdf",
+      "vintage": "May 2026"
+    },
+    "ipa_palladium": {
+      "title": "International Platinum Group Metals Association, Palladium fact sheet, May 2026",
+      "url": "https://ipa-news.com/assets/pdfs/factsheets/2026-05-ipa-palladium-factsheet.pdf",
+      "vintage": "May 2026"
+    },
+    "usgs_pp1802": {
+      "title": "USGS Professional Paper 1802-N, Platinum-Group Elements",
+      "url": "https://pubs.usgs.gov/pp/1802/n/pp1802n.pdf",
+      "vintage": "2017"
+    },
+    "wco_ch71": {
+      "title": "World Customs Organization, HS 2017, Chapter 71",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1471_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_2022": {
+      "title": "World Customs Organization, HS 2022 correlation table I",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/table-i_en.pdf?la=en",
+      "vintage": "HS 2022"
+    },
+    "bgs": {
+      "title": "British Geological Survey, World Mineral Statistics",
+      "url": "https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/",
+      "vintage": "series to 2024"
+    },
+    "baci": {
+      "title": "CEPII BACI V202601, based on UN Comtrade",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026"
+    },
+    "comext": {
+      "title": "Eurostat, Comext DS-045409, EU trade by CN8 line, declared origin and member state",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en",
+      "vintage": "update of 13 November 2026, read 13 December 2026"
+    },
+    "eurostat_elv": {
+      "title": "Eurostat, end-of-life vehicles (env_waselvt, env_waselv)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waselv/default/table?lang=en",
+      "vintage": "update of 30 November 2026"
+    },
+    "eurostat_cars": {
+      "title": "Eurostat, new passenger cars by type of motor energy (road_eqr_carpda)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table?lang=en",
+      "vintage": "update of 2 December 2026"
+    },
+    "prodcom": {
+      "title": "Eurostat, PRODCOM sold production, as compiled in the atlas's Europe layer (europe-own/data/pgm-catalyst-chain.json)",
+      "url": "https://ec.europa.eu/eurostat/web/prodcom",
+      "vintage": "update of 20 October 2026"
+    },
+    "usgs_mis": {
+      "title": "USGS, Mineral Industry Surveys, Platinum-Group Metals, monthly (table of prices: Engelhard quotes, S&P Global Platts Metals Week)",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/platinum-group-metals-statistics-and-information",
+      "vintage": "issues of August 2017 to April 2026"
+    },
+    "jm_history": {
+      "title": "Johnson Matthey, PGM supply and demand history, May 2026 (workbook)",
+      "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-market-data",
+      "vintage": "May 2026"
+    },
+    "jm2024": {
+      "title": "Johnson Matthey, PGM Market Report, May 2024",
+      "url": "https://matthey.com/documents/161599/509428/PGM-Market-Report-24.pdf",
+      "vintage": "May 2024"
+    },
+    "jm2025": {
+      "title": "Johnson Matthey, PGM Market Report, May 2025",
+      "url": "https://matthey.com/documents/161599/509428/PGM_Market_Report_25.pdf",
+      "vintage": "May 2025"
+    },
+    "jm2026pdf": {
+      "title": "Johnson Matthey, PGM Market Report, May 2026 (PDF)",
+      "url": "https://matthey.com/documents/161599/509428/pgm-market-report-26.pdf",
+      "vintage": "May 2026"
+    },
+    "jm_ar2026": {
+      "title": "Johnson Matthey, Annual Report and Accounts 2026, Business units",
+      "url": "https://matthey.com/documents/161599/7603892/JMA017_Business%20units-260608.pdf",
+      "vintage": "June 2026"
+    },
+    "valterra_iar2025": {
+      "title": "Valterra Platinum, Integrated Report 2025, Our performance in 2025",
+      "url": "https://reports.valterraplatinum.com/25/downloads/vp-iar-2025-our-performance-in-2025.pdf",
+      "vintage": "2026"
+    },
+    "valterra_q4": {
+      "title": "Valterra Platinum, Fourth quarter production report, 31 December 2025 (regulatory announcement)",
+      "url": "https://www.investegate.co.uk/announcement/rns/valterra-platinum-limited--valt/fourth-quarter-production-report-31-december-2025/9410244",
+      "vintage": "January 2026"
+    },
+    "valterra_ormr": {
+      "title": "Valterra Platinum, Ore Reserves and Mineral Resources Report 2025",
+      "url": "https://reports.valterraplatinum.com/25/downloads/valterra-platinum-ore-reserves-and-mineral-resources-report-2025.pdf",
+      "vintage": "2026"
+    },
+    "amplats_fy24": {
+      "title": "Anglo American Platinum, Annual Results 2024",
+      "url": "https://senspdf.jse.co.za/documents/2025/jse/isse/ANANP/FY24result.pdf",
+      "vintage": "February 2025"
+    },
+    "implats_ir2025": {
+      "title": "Impala Platinum, Annual Integrated Report 2025",
+      "url": "https://implats.co.za/pdf/annual-reports/annual-integrated-report/2025/integrated-report-2025.pdf",
+      "vintage": "2025"
+    },
+    "implats_mrmr2026": {
+      "title": "Impala Platinum, Mineral Resource and Mineral Reserve Statement 2026",
+      "url": "https://implats.co.za/pdf/annual-reports/annual-integrated-report/2026/MRMR-2026.pdf",
+      "vintage": "2026"
+    },
+    "sibanye_rr2025": {
+      "title": "Sibanye-Stillwater, Mineral Resources and Mineral Reserves Report 2025",
+      "url": "https://reports.sibanyestillwater.com/2025/download/SSW-RR25.pdf",
+      "vintage": "2026 (read in the Internet Archive copy)"
+    },
+    "sibanye_ir2025": {
+      "title": "Sibanye-Stillwater, Integrated Report 2025",
+      "url": "https://www.sibanyestillwater.com/news-investors/reports/annual/",
+      "vintage": "2026 (read in a copy held by a third-party site; the company's own download was not reached)"
+    },
+    "northam_air2026": {
+      "title": "Northam Platinum, Annual Integrated Report 2026",
+      "url": "https://www.northam.co.za/investors-and-media/publications/annual-reports",
+      "vintage": "2026"
+    },
+    "northam_11yr": {
+      "title": "Northam Platinum, eleven-year operational and financial performance (workbook)",
+      "url": "https://www.northam.co.za/investors-and-media/publications/annual-reports",
+      "vintage": "2026"
+    },
+    "umicore_fy2025": {
+      "title": "Umicore, Full Year Results 2025, press release of 20 February 2026",
+      "url": "https://www.umicore.com/en/media/newsroom/full-year-results-2025/",
+      "vintage": "20 February 2026"
+    },
+    "wpic2026": {
+      "title": "World Platinum Investment Council (industry body), Platinum Essentials, June 2026, two- to five-year supply and demand outlook",
+      "url": "https://platinuminvestment.com/files/essentials/WPIC_Platinum_Essentials_June_2026_UpdatedWPICtwo-tofive-yearsupplyanddemandoutlook.pdf",
+      "vintage": "June 2026"
+    },
+    "lppm_lists": {
+      "title": "London Platinum and Palladium Market, Good Delivery and Sponge Accreditation lists",
+      "url": "https://www.lppm.com/good-delivery/palladium-list",
+      "vintage": "read 13 December 2026"
+    },
+    "lppm_2022": {
+      "title": "London Platinum and Palladium Market, LPPM Good Delivery Platinum and Palladium Update, 8 April 2022",
+      "url": "https://www.lppm.com/news/lppm-good-delivery-platinum-and-palladium-update_2283.html",
+      "vintage": "8 April 2022"
+    },
+    "reuters_2022": {
+      "title": "Reuters, as published by Engineering News: Russian refiners still OK to trade, says London Platinum and Palladium Market, 8 March 2022",
+      "url": "https://www.engineeringnews.co.za/article/russian-refiners-still-ok-to-trade-says-london-platinum-and-palladium-market-2022-03-08",
+      "vintage": "8 March 2022"
+    },
+    "uk_2022": {
+      "title": "UK Government press release: UK punishes Putin with new round of sanctions on £1.7 billion of goods",
+      "url": "https://www.gov.uk/government/news/uk-punishes-putin-with-new-round-of-sanctions-on-17-billion-of-goods",
+      "vintage": "8 May 2022"
+    },
+    "uk_list": {
+      "title": "UK Government: Additional duties on Russian and Belarusian imports, product lists",
+      "url": "https://www.gov.uk/guidance/additional-duties-on-goods-originating-in-russia-and-belarus",
+      "vintage": "read 13 December 2026"
+    },
+    "us_init": {
+      "title": "US Department of Commerce, Unwrought Palladium From the Russian Federation: Initiation of Less-Than-Fair-Value Investigation, 90 FR 41032",
+      "url": "https://www.federalregister.gov/documents/2025/08/22/2025-16156/unwrought-palladium-from-the-russian-federation-initiation-of-less-than-fair-value-investigation",
+      "vintage": "22 August 2025"
+    },
+    "us_prelim_ad": {
+      "title": "US Department of Commerce, Unwrought Palladium from the Russian Federation: Preliminary Affirmative Determination of Sales at Less-Than-Fair Value",
+      "url": "https://federalregister.gov/d/2026-03218",
+      "vintage": "19 February 2026"
+    },
+    "us_prelim_cvd": {
+      "title": "US Department of Commerce, Unwrought Palladium from the Russian Federation: Preliminary Affirmative Countervailing Duty Determination",
+      "url": "https://federalregister.gov/d/2026-04765",
+      "vintage": "11 March 2026"
+    },
+    "us_final_ad": {
+      "title": "US Department of Commerce, Unwrought Palladium from the Russian Federation: Final Affirmative Determination of Sales at Less Than Fair Value",
+      "url": "https://www.federalregister.gov/d/2026-08487",
+      "vintage": "1 May 2026"
+    },
+    "iea_gevo2026": {
+      "title": "IEA, Global EV Outlook 2026 (CC BY 4.0)",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+      "vintage": "May 2026 (report text read in the copy hosted by the Clean Energy Ministerial)"
+    },
+    "usgs_myb_za2022": {
+      "title": "USGS Minerals Yearbook 2022, The Mineral Industry of South Africa (advance release)",
+      "url": "https://pubs.usgs.gov/myb/vol3/2022/myb3-2022-south-africa.pdf",
+      "vintage": "2024"
+    },
+    "usgs_myb_ru2022": {
+      "title": "USGS Minerals Yearbook 2022, The Mineral Industry of Russia",
+      "url": "https://pubs.usgs.gov/myb/vol3/2022/myb3-2022-russia.pdf",
+      "vintage": "2024"
+    }
   },
   "usgs_mcs2026": {
     "unit": "kilograms of metal content",
     "note": "The 2025 column is estimated. The Russia row is estimated in both years. World totals are rounded by USGS.",
     "countries": {
-      "South Africa": {"pd_2024": 82600, "pd_2025": 70000, "pt_2024": 126000, "pt_2025": 120000, "reserves": 63000000},
-      "Russia": {"pd_2024": 89000, "pd_2025": 84000, "pt_2024": 22000, "pt_2025": 20000, "reserves": 11000000},
-      "Zimbabwe": {"pd_2024": 15200, "pd_2025": 15000, "pt_2024": 18400, "pt_2025": 18000, "reserves": 1300000},
-      "Canada": {"pd_2024": 17000, "pd_2025": 16000, "pt_2024": 5700, "pt_2025": 5000, "reserves": 310000},
-      "United States": {"pd_2024": 10200, "pd_2025": 6200, "pt_2024": 3010, "pt_2025": 1800, "reserves": 590000},
-      "Other countries": {"pd_2024": 2870, "pd_2025": 2900, "pt_2024": 3860, "pt_2025": 3900, "reserves": null}
+      "South Africa": {
+        "pd_2024": 82600,
+        "pd_2025": 70000,
+        "pt_2024": 126000,
+        "pt_2025": 120000,
+        "reserves": 63000000
+      },
+      "Russia": {
+        "pd_2024": 89000,
+        "pd_2025": 84000,
+        "pt_2024": 22000,
+        "pt_2025": 20000,
+        "reserves": 11000000
+      },
+      "Zimbabwe": {
+        "pd_2024": 15200,
+        "pd_2025": 15000,
+        "pt_2024": 18400,
+        "pt_2025": 18000,
+        "reserves": 1300000
+      },
+      "Canada": {
+        "pd_2024": 17000,
+        "pd_2025": 16000,
+        "pt_2024": 5700,
+        "pt_2025": 5000,
+        "reserves": 310000
+      },
+      "United States": {
+        "pd_2024": 10200,
+        "pd_2025": 6200,
+        "pt_2024": 3010,
+        "pt_2025": 1800,
+        "reserves": 590000
+      },
+      "Other countries": {
+        "pd_2024": 2870,
+        "pd_2025": 2900,
+        "pt_2024": 3860,
+        "pt_2025": 3900,
+        "reserves": null
+      }
     },
-    "world": {"pd_2024": 217000, "pd_2025": 190000, "pt_2024": 179000, "pt_2025": 170000, "reserves_at_least": 76000000},
-    "recycling_2025_kg": {"world_pd_pt_from_scrap": 140000, "us_converters_pd": 50000, "us_converters_pt": 8600}
+    "world": {
+      "pd_2024": 217000,
+      "pd_2025": 190000,
+      "pt_2024": 179000,
+      "pt_2025": 170000,
+      "reserves_at_least": 76000000
+    },
+    "recycling_2025_kg": {
+      "world_pd_pt_from_scrap": 140000,
+      "us_converters_pd": 50000,
+      "us_converters_pt": 8600
+    }
   },
   "usgs_mcs2025_estimates_for_2024": {
-    "South Africa": {"pd": 72000, "pt": 120000}, "Russia": {"pd": 75000, "pt": 18000}, "world": {"pd": 190000, "pt": 170000},
-    "reserves": {"Russia": 16000000, "United States": 820000, "world_at_least": 81000000}
+    "South Africa": {
+      "pd": 72000,
+      "pt": 120000
+    },
+    "Russia": {
+      "pd": 75000,
+      "pt": 18000
+    },
+    "world": {
+      "pd": 190000,
+      "pt": 170000
+    },
+    "reserves": {
+      "Russia": 16000000,
+      "United States": 820000,
+      "world_at_least": 81000000
+    }
   },
   "usgs_history": [
-    {"year": 2000, "source": "mcs2002", "pt": {"South Africa": 114000, "Russia": 30000, "world": 155000}, "pd": {"South Africa": 55900, "Russia": 94000, "world": 174000}},
-    {"year": 2005, "source": "mcs2007", "pt": {"South Africa": 169000, "Russia": 30000, "world": 217000}, "pd": {"South Africa": 84900, "Russia": 97400, "world": 219000}},
-    {"year": 2010, "source": "mcs2012", "pt": {"South Africa": 148000, "Russia": 25100, "world": 192000}, "pd": {"South Africa": 82200, "Russia": 84700, "world": 202000}},
-    {"year": 2015, "source": "mcs2017", "pt": {"South Africa": 139000, "Russia": 22000, "world": 189000}, "pd": {"South Africa": 83000, "Russia": 81000, "world": 216000}},
-    {"year": 2020, "source": "mcs2022", "pt": {"South Africa": 112000, "Russia": 23000, "world": 166000}, "pd": {"South Africa": 73500, "Russia": 93000, "world": 217000}},
-    {"year": 2024, "source": "mcs2026", "pt": {"South Africa": 126000, "Russia": 22000, "world": 179000}, "pd": {"South Africa": 82600, "Russia": 89000, "world": 217000}}
+    {
+      "year": 2000,
+      "source": "mcs2002",
+      "pt": {
+        "South Africa": 114000,
+        "Russia": 30000,
+        "world": 155000
+      },
+      "pd": {
+        "South Africa": 55900,
+        "Russia": 94000,
+        "world": 174000
+      }
+    },
+    {
+      "year": 2005,
+      "source": "mcs2007",
+      "pt": {
+        "South Africa": 169000,
+        "Russia": 30000,
+        "world": 217000
+      },
+      "pd": {
+        "South Africa": 84900,
+        "Russia": 97400,
+        "world": 219000
+      }
+    },
+    {
+      "year": 2010,
+      "source": "mcs2012",
+      "pt": {
+        "South Africa": 148000,
+        "Russia": 25100,
+        "world": 192000
+      },
+      "pd": {
+        "South Africa": 82200,
+        "Russia": 84700,
+        "world": 202000
+      }
+    },
+    {
+      "year": 2015,
+      "source": "mcs2017",
+      "pt": {
+        "South Africa": 139000,
+        "Russia": 22000,
+        "world": 189000
+      },
+      "pd": {
+        "South Africa": 83000,
+        "Russia": 81000,
+        "world": 216000
+      }
+    },
+    {
+      "year": 2020,
+      "source": "mcs2022",
+      "pt": {
+        "South Africa": 112000,
+        "Russia": 23000,
+        "world": 166000
+      },
+      "pd": {
+        "South Africa": 73500,
+        "Russia": 93000,
+        "world": 217000
+      }
+    },
+    {
+      "year": 2024,
+      "source": "mcs2026",
+      "pt": {
+        "South Africa": 126000,
+        "Russia": 22000,
+        "world": 179000
+      },
+      "pd": {
+        "South Africa": 82600,
+        "Russia": 89000,
+        "world": 217000
+      }
+    }
   ],
   "jm_2025": {
     "unit": "thousand troy ounces",
     "definitions": "Primary supply is producer sales, allocated to the region where mining took place. Secondary supply is open-loop recycling only. Demand is net of closed-loop recycling. A negative movement in stocks is a market deficit.",
     "metals": {
       "Platinum": {
-        "primary": {"South Africa": 3957, "Russia": 650, "North America": 224, "Zimbabwe": 513, "Others": 213},
-        "secondary": {"Automotive": 1132, "Electrical and other": 85, "Jewellery": 330},
-        "demand": {"Automotive": 3329, "Jewellery": 1507, "Investment": 556, "Industrial": 2627},
-        "total_demand": 8019, "movement_in_stocks": -915, "pages": "27-28"
+        "primary": {
+          "South Africa": 3957,
+          "Russia": 650,
+          "North America": 224,
+          "Zimbabwe": 513,
+          "Others": 213
+        },
+        "secondary": {
+          "Automotive": 1132,
+          "Electrical and other": 85,
+          "Jewellery": 330
+        },
+        "demand": {
+          "Automotive": 3329,
+          "Jewellery": 1507,
+          "Investment": 556,
+          "Industrial": 2627
+        },
+        "total_demand": 8019,
+        "movement_in_stocks": -915,
+        "pages": "27-28"
       },
       "Palladium": {
-        "primary": {"South Africa": 2246, "Russia": 2950, "North America": 712, "Zimbabwe": 422, "Others": 259},
-        "secondary": {"Automotive": 2657, "Electrical and other": 467, "Jewellery": 11},
-        "demand": {"Automotive": 8227, "Jewellery": 83, "Investment": 382, "Industrial": 1448},
-        "total_demand": 10140, "movement_in_stocks": -416, "pages": "29-30"
+        "primary": {
+          "South Africa": 2246,
+          "Russia": 2950,
+          "North America": 712,
+          "Zimbabwe": 422,
+          "Others": 259
+        },
+        "secondary": {
+          "Automotive": 2657,
+          "Electrical and other": 467,
+          "Jewellery": 11
+        },
+        "demand": {
+          "Automotive": 8227,
+          "Jewellery": 83,
+          "Investment": 382,
+          "Industrial": 1448
+        },
+        "total_demand": 10140,
+        "movement_in_stocks": -416,
+        "pages": "29-30"
       },
       "Rhodium": {
-        "primary": {"South Africa": 566, "Russia": 68, "North America": 15, "Zimbabwe": 45, "Others": 7},
-        "secondary": {"Automotive": 312},
-        "demand": {"Automotive": 899, "Industrial": 164},
-        "total_demand": 1063, "movement_in_stocks": -50, "pages": "31-32"
+        "primary": {
+          "South Africa": 566,
+          "Russia": 68,
+          "North America": 15,
+          "Zimbabwe": 45,
+          "Others": 7
+        },
+        "secondary": {
+          "Automotive": 312
+        },
+        "demand": {
+          "Automotive": 899,
+          "Industrial": 164
+        },
+        "total_demand": 1063,
+        "movement_in_stocks": -50,
+        "pages": "31-32"
       }
     }
   },
   "scenarios": {
     "supply_cut_fraction": 0.5,
-    "automotive_demand_cuts": [0.1, 0.25, 0.5]
+    "automotive_demand_cuts": [
+      0.1,
+      0.25,
+      0.5
+    ]
   },
   "trade_checks": {
     "code": "711021",
     "checked": "2026-11-25",
     "note": "Six bilateral records in the BACI extract carry a weight about a thousand times what their value implies (about USD 0.01 per gram, when palladium traded at several dollars per gram).",
     "records": [
-      {"year": 2002, "exporter": "United Kingdom", "importer": "Canada", "tonnes": 1937.847, "usd_thousand": 21076.951},
-      {"year": 2002, "exporter": "South Africa", "importer": "Canada", "tonnes": 730.268, "usd_thousand": 8400.225},
-      {"year": 2002, "exporter": "Belgium", "importer": "Canada", "tonnes": 387.277, "usd_thousand": 3899.062},
-      {"year": 2002, "exporter": "Russia", "importer": "Canada", "tonnes": 279.299, "usd_thousand": 2046.658},
-      {"year": 2002, "exporter": "Norway", "importer": "Canada", "tonnes": 146.185, "usd_thousand": 1900.226},
-      {"year": 2009, "exporter": "United Kingdom", "importer": "Cyprus", "tonnes": 4848.960, "usd_thousand": 77946.291}
+      {
+        "year": 2002,
+        "exporter": "United Kingdom",
+        "importer": "Canada",
+        "tonnes": 1937.847,
+        "usd_thousand": 21076.951
+      },
+      {
+        "year": 2002,
+        "exporter": "South Africa",
+        "importer": "Canada",
+        "tonnes": 730.268,
+        "usd_thousand": 8400.225
+      },
+      {
+        "year": 2002,
+        "exporter": "Belgium",
+        "importer": "Canada",
+        "tonnes": 387.277,
+        "usd_thousand": 3899.062
+      },
+      {
+        "year": 2002,
+        "exporter": "Russia",
+        "importer": "Canada",
+        "tonnes": 279.299,
+        "usd_thousand": 2046.658
+      },
+      {
+        "year": 2002,
+        "exporter": "Norway",
+        "importer": "Canada",
+        "tonnes": 146.185,
+        "usd_thousand": 1900.226
+      },
+      {
+        "year": 2009,
+        "exporter": "United Kingdom",
+        "importer": "Cyprus",
+        "tonnes": 4848.96,
+        "usd_thousand": 77946.291
+      }
     ]
   },
   "trade_boundaries": {
@@ -91,5 +551,663 @@
     "711031": "Rhodium, unwrought or in powder form. A small market with large price swings, so value shares move with price.",
     "711510": "Catalysts in the form of wire cloth or grill, of any platinum-group metal. Industrial gauzes, not vehicle catalytic converters."
   },
-  "bgs_all_pgm_note": "The atlas's BGS mine series stored under the label platinum is the BGS line 'platinum group metals, mine', which sums all six metals."
+  "bgs_all_pgm_note": "The atlas's BGS mine series stored under the label platinum is the BGS line 'platinum group metals, mine', which sums all six metals.",
+  "previous_version": "2026-11-25",
+  "rebuild_2026_12_13": {
+    "note": "Figures and quotations added on 13 December 2026. Every quotation is copied from a saved copy of the source; page numbers are PDF pages unless marked.",
+    "sibanye_sa_4e_2025_koz": 1700,
+    "sibanye_guidance_6e_koz": {
+      "2025": 1850,
+      "2030": 1600
+    },
+    "jm_russia_production_2025": {
+      "palladium_koz": 2730,
+      "platinum_koz": 667,
+      "source": "jm2026pdf",
+      "page": "p. 10"
+    },
+    "wpic_mine_supply_koz": {
+      "note": "World Platinum Investment Council (industry body), June 2026. 2025 as printed; 2030 forecast. Mine supply is 'based solely upon publicly published company guidance'.",
+      "Platinum": {
+        "South Africa": [
+          3957,
+          3922
+        ],
+        "Zimbabwe": [
+          516,
+          572
+        ],
+        "North America": [
+          212,
+          224
+        ],
+        "Russia": [
+          677,
+          656
+        ],
+        "Other": [
+          196,
+          193
+        ],
+        "Total": [
+          5561,
+          5566
+        ]
+      },
+      "Palladium": {
+        "South Africa": [
+          2246,
+          2337
+        ],
+        "Zimbabwe": [
+          423,
+          480
+        ],
+        "North America": [
+          685,
+          536
+        ],
+        "Russia": [
+          2725,
+          2655
+        ],
+        "Other": [
+          231,
+          234
+        ],
+        "Total": [
+          6296,
+          6241
+        ]
+      }
+    },
+    "iea": {
+      "ev_share_of_car_sales": {
+        "2025": 0.25,
+        "2026": 0.28,
+        "2035": 0.5
+      },
+      "bev_share_of_ev_sales_europe_2025": 0.7,
+      "quotes": [
+        {
+          "text": "Electric car sales grew by 20% globally to exceed 20 million in 2025, meaning one-quarter of all new cars sold were electric.",
+          "page": "p. 9 (PDF p. 10)"
+        },
+        {
+          "text": "Global electric car sales are expected to grow to 23 million in 2026, representing 28% of total car sales.",
+          "page": "p. 11"
+        },
+        {
+          "text": "pushing up the share of EVs in global car sales to around 50% in 2035 in the IEA's exploratory scenarios.",
+          "page": "p. 11 (PDF p. 12)"
+        },
+        {
+          "text": "The BEV share in electric car sales rose from 55% in 2020 to nearly 70% in 2025. As a result, Europe and China reached similar shares of BEVs in EVs in 2025, with Europe ending the year slightly higher.",
+          "page": "p. 22"
+        }
+      ],
+      "data_wall": "The IEA's Global EV Data Explorer download requires an IEA account; it was not used. The figures above are from the report text (CC BY 4.0)."
+    },
+    "demand_model": {
+      "label": "Modelled",
+      "rule": "automotive demand in a year = 2025 automotive demand x (share of new cars with an engine in that year / share in 2025); share with an engine = 1 - EV share x BEV share of EVs; loading per engine car and total car sales held at 2025 unless a case moves them",
+      "central": {
+        "bev_share_of_evs": 0.7,
+        "ev_share_2030": null,
+        "ev_share_2035": 0.5,
+        "loading_change_2035": 0.0
+      },
+      "cases": [
+        {
+          "name": "Plug-in hybrids counted as having no catalyst (every EV battery electric)",
+          "bev_share_of_evs": 1.0
+        },
+        {
+          "name": "EV share of 2035 car sales 40% instead of 50%",
+          "ev_share_2035": 0.4
+        },
+        {
+          "name": "EV share of 2035 car sales 60% instead of 50%",
+          "ev_share_2035": 0.6
+        },
+        {
+          "name": "Catalyst loading per engine car 10% higher by 2035",
+          "loading_change_2035": 0.1
+        },
+        {
+          "name": "Catalyst loading per engine car 10% lower by 2035",
+          "loading_change_2035": -0.1
+        }
+      ],
+      "assumption_notes": [
+        "2030 EV share is a straight line between the IEA's 28% for 2026 and around 50% for 2035 (an assumption).",
+        "The BEV share of EV sales (70%) is the IEA's figure for Europe and China in 2025, applied to the world and held constant (an assumption).",
+        "Johnson Matthey's automotive demand includes heavy-duty vehicles, motorcycles and non-car light vehicles; the car shares are applied to all of it (an assumption that overstates the fall where trucks stay on engines).",
+        "The plus or minus 10% loading cases are assumptions with no measured basis; Johnson Matthey reports both thrifting and higher loadings for new standards and for plug-in hybrids."
+      ]
+    },
+    "jm_quotes": [
+      {
+        "key": "jm2024",
+        "page": "p. 15",
+        "text": "All the major South African PGM producers have announced restructuring programmes in response to weak PGM prices. These primarily target cost and head-count reductions, along with the deferral of replacement and expansion CAPEX, rather than near-term closures of existing assets."
+      },
+      {
+        "key": "jm2024",
+        "page": "p. 15",
+        "text": "Automotive scrap intakes at collectors and refiners were weak last year, especially in Europe and North America (by far the largest recycling markets)."
+      },
+      {
+        "key": "jm2024",
+        "page": "p. 17",
+        "text": "another modest increase in platinum-for-palladium substitution"
+      },
+      {
+        "key": "jm2024",
+        "page": "p. 18",
+        "text": "At present, average loadings on plug-in hybrids are slightly higher than those used on equivalent ICE vehicles."
+      },
+      {
+        "key": "jm2025",
+        "page": "p. 8",
+        "text": "However, weak metal prices have prompted a restructuring, announced in November 2024, that will see annual PGM output being cut by at least 35% in 2025."
+      },
+      {
+        "key": "jm2025",
+        "page": "p. 16",
+        "text": "Since Russian PGM no longer qualifies for ‘good delivery’ status, and cannot be delivered into market clearing locations, sales are heavily dependent on purchasing activity by PGM consumers in China and (for palladium) the USA."
+      },
+      {
+        "key": "jm2026pdf",
+        "page": "p. 10",
+        "text": "Nevertheless, several countries which were formerly large importers of Russian palladium (including the UK, Germany, South Korea and Japan) have either significantly cut, or entirely ceased, purchases of Russian metal over the last four years."
+      },
+      {
+        "key": "jm2026pdf",
+        "page": "p. 11",
+        "text": "Anti-dumping duties have been fixed at 133%, while a preliminary ruling has set countervailing duties at 109%; this will permanently exclude Russian palladium from the US market."
+      },
+      {
+        "key": "jm2026pdf",
+        "page": "p. 10",
+        "text": "Overall, we estimate that the recovery of PGM from autocatalyst scrap collected outside China increased by 4% last year."
+      },
+      {
+        "key": "jm_ar2026",
+        "page": "report p. 16",
+        "text": "Compared to 2022 estimates, updated 2025 forecasts for global light-duty internal combustion engine (ICE) vehicle production between 2027 and 2034 are higher by c.19m units, largely reflecting slower-than-anticipated battery electric vehicle (BEV) penetration."
+      }
+    ],
+    "episode": [
+      {
+        "date": "2022-03-08",
+        "actor": "London Platinum and Palladium Market",
+        "event": "Keeps the two Russian refiners on its Good Delivery lists",
+        "text": "Following a meeting of the Management Committee of the LPPM last night, there will be no changes to our Good Delivery list",
+        "class": "industry body statement, as reported by Reuters",
+        "source": "reuters_2022"
+      },
+      {
+        "date": "2022-04-08",
+        "actor": "London Platinum and Palladium Market",
+        "event": "Suspends Krastsvetmet and the Prioksky plant",
+        "text": "It has decided, with immediate effect, to suspend the following government-owned Russian Refiners from the LPPM’s Platinum and Palladium Good Delivery and Sponge Accreditation lists",
+        "class": "industry body notice",
+        "source": "lppm_2022"
+      },
+      {
+        "date": "2022-05-08",
+        "actor": "UK Government",
+        "event": "Announces a 35 percentage point additional tariff on goods including platinum and palladium",
+        "text": "The new import tariffs will cover £1.4 billion worth of goods – including platinum and palladium – hampering Putin’s ability to fund his war effort.",
+        "class": "official measure",
+        "source": "uk_2022"
+      },
+      {
+        "date": "2022-07-20",
+        "actor": "UK Government",
+        "event": "Additional duty in force for HS 7110 (platinum, including palladium, rhodium, iridium, osmium and ruthenium)",
+        "text": "Table 3: 35 percentage point additional duties in force from 20 July 2022",
+        "class": "official measure",
+        "source": "uk_list"
+      },
+      {
+        "date": "2024-11",
+        "actor": "Sibanye-Stillwater (as reported by Johnson Matthey)",
+        "event": "Restructuring of the US palladium operations announced",
+        "text": "However, weak metal prices have prompted a restructuring, announced in November 2024, that will see annual PGM output being cut by at least 35% in 2025.",
+        "class": "market report",
+        "source": "jm2025"
+      },
+      {
+        "date": "2025-07-30",
+        "actor": "Stillwater Mining Company (Sibanye-Stillwater) and the domestic industry",
+        "event": "Anti-dumping and countervailing duty petitions on unwrought palladium from Russia filed in the United States",
+        "text": "On July 30, 2025, the U.S. Department of Commerce (Commerce) received an antidumping duty (AD) Petition concerning imports of unwrought palladium from the Russian Federation (Russia)",
+        "class": "official record",
+        "source": "us_init"
+      },
+      {
+        "date": "2026-02-19",
+        "actor": "US Department of Commerce",
+        "event": "Preliminary dumping margin for the Russia-wide entity: 132.83%",
+        "text": "Russia-wide Entity* 132.83",
+        "class": "official measure",
+        "source": "us_prelim_ad"
+      },
+      {
+        "date": "2026-03-11",
+        "actor": "US Department of Commerce",
+        "event": "Preliminary countervailing duty rate: 109.10% (JSC Urals Innovative Technologies; Prioksky Plant of Non Ferrous Metals; all others)",
+        "text": "All Others 109.10",
+        "class": "official measure",
+        "source": "us_prelim_cvd"
+      },
+      {
+        "date": "2026-05-01",
+        "actor": "US Department of Commerce",
+        "event": "Final dumping margin: 132.83%",
+        "text": "Russia-Wide Entity 132.83*",
+        "class": "official measure",
+        "source": "us_final_ad"
+      }
+    ],
+    "lppm_lists": {
+      "palladium_good_delivery": [
+        [
+          "Aida Chemical Industries Co. Ltd.",
+          "Japan"
+        ],
+        [
+          "Argor-Heraeus SA",
+          "Switzerland"
+        ],
+        [
+          "ASAHI METALFINE, Inc. (with effect from 1st April 2023)",
+          "Japan"
+        ],
+        [
+          "BASF Metals LLC",
+          "USA"
+        ],
+        [
+          "C. HAFNER GmbH and Co. KG",
+          "Germany"
+        ],
+        [
+          "Chimet SpA",
+          "Italy"
+        ],
+        [
+          "Furuya Metal Co. Ltd.",
+          "Japan"
+        ],
+        [
+          "Heesung PM Tech Corp",
+          "Korea"
+        ],
+        [
+          "Heraeus Limited",
+          "Hong Kong"
+        ],
+        [
+          "Heraeus PGM SA (Pty) Ltd",
+          "South Africa"
+        ],
+        [
+          "Heraeus Precious Metals GmbH & Co. KG",
+          "Germany"
+        ],
+        [
+          "Heraeus Precious Metals North Amercia LLC",
+          "USA"
+        ],
+        [
+          "Hindustan Platinum Pvt. Ltd.",
+          "India"
+        ],
+        [
+          "Ishifuku Metal Industry Co. Limited",
+          "Japan"
+        ],
+        [
+          "Johnson Matthey Inc.",
+          "USA"
+        ],
+        [
+          "Johnson Matthey plc",
+          "United Kingdom"
+        ],
+        [
+          "Matsuda Sangyo Co. Limited",
+          "Japan"
+        ],
+        [
+          "Metalor Technologies SA",
+          "Switzerland"
+        ],
+        [
+          "Metalor U.S.A. Refining Corporation",
+          "USA"
+        ],
+        [
+          "MKS PAMP S.A.",
+          "Switzerland"
+        ],
+        [
+          "Nihon Material Co. Ltd.",
+          "Japan"
+        ],
+        [
+          "Onahama Smelting & Refining Co., Ltd. (formerly Materials Eco-Refining Co. Ltd., effective 1st April 2025)",
+          "Japan"
+        ],
+        [
+          "Ravindra Heraeus Private Limited",
+          "India"
+        ],
+        [
+          "Rustenburg Platinum Mines Limited",
+          "South Africa"
+        ],
+        [
+          "Sabin Metal Corporation",
+          "USA"
+        ],
+        [
+          "SAXONIA Edelmetalle GmbH",
+          "Germany"
+        ],
+        [
+          "Shenzhen Cuilu Gold Refinery Co., Ltd",
+          "China"
+        ],
+        [
+          "Shenzhen Point Gold Refining Co., Ltd.",
+          "China"
+        ],
+        [
+          "Shenzhen Yuexin Precious Metals Co., Ltd.",
+          "China"
+        ],
+        [
+          "T.C.A. S.p.A.",
+          "Italy"
+        ],
+        [
+          "TANAKA PRECIOUS METAL TECHNOLOGIES Co., Ltd.",
+          "Japan"
+        ],
+        [
+          "Tokuriki Honten Co. Limited",
+          "Japan"
+        ],
+        [
+          "Valcambi SA",
+          "Switzerland"
+        ],
+        [
+          "Western Platinum (PTY) Limited (Sibanye-Stillwater Group)",
+          "South Africa"
+        ]
+      ],
+      "platinum_good_delivery": [
+        [
+          "Aida Chemical Industries Co. Ltd.",
+          "Japan"
+        ],
+        [
+          "Argor-Heraeus SA",
+          "Switzerland"
+        ],
+        [
+          "ASAHI METALFINE, Inc. (with effect from 1st April 2023)",
+          "Japan"
+        ],
+        [
+          "BASF Metals LLC",
+          "USA"
+        ],
+        [
+          "C. HAFNER GmbH and Co. KG",
+          "Germany"
+        ],
+        [
+          "Chengdu Guangming Paite Precious Metal Co. Ltd",
+          "China"
+        ],
+        [
+          "Chimet SpA",
+          "Italy"
+        ],
+        [
+          "Furuya Metal Co. Ltd.",
+          "Japan"
+        ],
+        [
+          "Guangdong Jinzhenglong Technology Co., Ltd.",
+          "China"
+        ],
+        [
+          "Heesung PM Tech Corp",
+          "Korea"
+        ],
+        [
+          "Heraeus Limited",
+          "Hong Kong"
+        ],
+        [
+          "Heraeus PGM SA (Pty) Ltd",
+          "South Africa"
+        ],
+        [
+          "Heraeus Precious Metals GmbH & Co. KG",
+          "Germany"
+        ],
+        [
+          "Heraeus Precious Metals North Amercia LLC",
+          "USA"
+        ],
+        [
+          "Hindustan Platinum Pvt. Ltd.",
+          "India"
+        ],
+        [
+          "Impala Platinum Limited",
+          "South Africa"
+        ],
+        [
+          "Ishifuku Metal Industry Co. Limited",
+          "Japan"
+        ],
+        [
+          "ITP Co., Ltd.",
+          "China"
+        ],
+        [
+          "Johnson Matthey Inc.",
+          "USA"
+        ],
+        [
+          "Johnson Matthey plc",
+          "United Kingdom"
+        ],
+        [
+          "Matsuda Sangyo Co. Limited",
+          "Japan"
+        ],
+        [
+          "Metalor Precious Metals (Suzhou) Ltd",
+          "China"
+        ],
+        [
+          "Metalor Technologies SA",
+          "Switzerland"
+        ],
+        [
+          "Metalor U.S.A. Refining Corporation",
+          "USA"
+        ],
+        [
+          "MKS PAMP S.A.",
+          "Switzerland"
+        ],
+        [
+          "Nihon Material Co. Ltd.",
+          "Japan"
+        ],
+        [
+          "Onahama Smelting & Refining Co., Ltd. (formerly Materials Eco-Refining Co. Ltd., effective 1st April 2025)",
+          "Japan"
+        ],
+        [
+          "Ravindra Heraeus Private Limited",
+          "India"
+        ],
+        [
+          "Rustenburg Platinum Mines Limited",
+          "South Africa"
+        ],
+        [
+          "Sabin Metal Corporation",
+          "USA"
+        ],
+        [
+          "SAXONIA Edelmetalle GmbH",
+          "Germany"
+        ],
+        [
+          "Shenzhen Cuilu Gold Refinery Co., Ltd",
+          "China"
+        ],
+        [
+          "Shenzhen Point Gold Refining Co., Ltd.",
+          "China"
+        ],
+        [
+          "Shenzhen Yuexin Precious Metals Co., Ltd.",
+          "China"
+        ],
+        [
+          "Solar Applied Materials Technology Corp.",
+          "Taiwan"
+        ],
+        [
+          "T.C.A. S.p.A.",
+          "Italy"
+        ],
+        [
+          "TANAKA PRECIOUS METAL TECHNOLOGIES Co., Ltd.",
+          "Japan"
+        ],
+        [
+          "Tokuriki Honten Co. Limited",
+          "Japan"
+        ],
+        [
+          "Valcambi SA",
+          "Switzerland"
+        ],
+        [
+          "Western Platinum (PTY) Limited (Sibanye-Stillwater Group)",
+          "South Africa"
+        ]
+      ],
+      "rhodium_sponge": [
+        [
+          "BASF Metals LLC",
+          "USA"
+        ],
+        [
+          "Chimet SpA",
+          "Italy"
+        ],
+        [
+          "Heesung PM Tech Corp",
+          "Korea"
+        ],
+        [
+          "Heraeus Precious Metals GmbH & Co. KG",
+          "Germany"
+        ],
+        [
+          "Hindustan Platinum Pvt. Ltd.",
+          "India"
+        ],
+        [
+          "Impala Platinum Limited",
+          "South Africa"
+        ],
+        [
+          "Johnson Matthey Inc.",
+          "USA"
+        ],
+        [
+          "Johnson Matthey plc",
+          "United Kingdom"
+        ],
+        [
+          "Metalor Technologies SA",
+          "Switzerland"
+        ],
+        [
+          "MKS PAMP S.A.",
+          "Switzerland"
+        ],
+        [
+          "Ravindra Heraeus Private Limited",
+          "India"
+        ],
+        [
+          "Rustenburg Platinum Mines Limited",
+          "South Africa"
+        ],
+        [
+          "SAXONIA Edelmetalle GmbH",
+          "Germany"
+        ],
+        [
+          "Shenzhen Point Gold Refining Co., Ltd.",
+          "China"
+        ],
+        [
+          "T.C.A. S.p.A.",
+          "Italy"
+        ],
+        [
+          "TANAKA PRECIOUS METAL TECHNOLOGIES Co., Ltd.",
+          "Japan"
+        ],
+        [
+          "Umicore S.A.",
+          "Belgium"
+        ],
+        [
+          "Valcambi SA",
+          "Switzerland"
+        ],
+        [
+          "Western Platinum (PTY) Limited (Sibanye-Stillwater Group)",
+          "South Africa"
+        ]
+      ],
+      "read": "2026-12-13"
+    },
+    "usgs_myb2022": {
+      "south_africa_brakpan_refined_2022_kg": {
+        "pgm_total": 28866,
+        "platinum": 15419,
+        "palladium": 7055,
+        "rhodium": 2070,
+        "text": "Sibanye-Stillwater produced 28,866 kg of refined PGMs at its Precious Metals Refinery at Brakpan in 2022 compared with 33,821 kg in 2021.",
+        "page": "PDF p. 10"
+      },
+      "russia_refinery_output_2022_kg": {
+        "palladium": 86779,
+        "platinum": 20248,
+        "page": "table 1, PDF p. 13",
+        "note": "refinery output; table 2 prints the capacity of the refineries as NA"
+      }
+    }
+  }
 }

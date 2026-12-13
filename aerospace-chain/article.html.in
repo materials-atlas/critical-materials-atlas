@@ -8,14 +8,21 @@
 <meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
 <style>
-  :root { --acc: #35617f; }
+  :root { --acc: #15323a; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
-  .table-wrap table { min-width: 30rem; }
-  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
-  th[scope="row"] { font-weight: 600; }
-  .shares meter { width: 100%; max-width: 14rem; display: block; accent-color: var(--acc); }
+  .table-wrap table { min-width: 32rem; margin: 0; }
+  .table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
+  caption, figcaption { padding: .4rem .5rem; text-align: left; color: var(--mut); font-size: .83rem; }
+  th[scope="row"] { font-weight: 600; min-width: 10rem; }
+  td.n, th.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  thead th.n { white-space: normal; vertical-align: bottom; }
+  td.wide { min-width: 16rem; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 44rem; height: auto; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
+  blockquote { margin: .8rem 0; padding-left: .9rem; border-left: 3px solid #aab5ba; }
 </style>
 </head>
 <body>
@@ -27,73 +34,283 @@
   <div class="eyebrow">Civil aviation · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$version">25 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p><strong>Abstract.</strong> We ask where supply for civil aero-engines is concentrated, which alternatives can meet the requirements of a particular programme, and what allows a buyer to keep producing during a disruption. Recalculating the European Commission Joint Research Centre’s estimates for 2023 gives a country Herfindahl–Hirschman Index (HHI) of $hhi_all for all titanium sponge capacity and $hhi_aviation for aviation-grade capacity, a $hhi_change reduction. The leading country shifts from China to Japan. Supplier approval, uncommitted capacity and stocks determine whether this different supplier geography can help a particular buyer. Public evidence supports testing these constraints for individual programmes.</p>
+  <p>Engines and airframes are made of titanium bought as mill products and forgings, which are worked from ingot melted from titanium sponge and scrap. Rotating engine parts need premium-quality sponge, from plants that buyers have qualified. This note sets out what the records show: where sponge is made and how much, which countries the sources name as qualified, what Europe imports and produces, what happened to Russian titanium after February 2022, and how much titanium the aircraft delivered in 2025 used. Each figure states what it is: an official statistic, an official report, a legal text, a company statement, or Modelled, which means computed here beyond a single division.</p>
+  <h2>Findings</h2>
+  <ul>
+    <li><strong>Sponge output.</strong> In 2025 China produced $china_25 kt of the $world_sum_25 kt of titanium sponge that USGS reports by country, $china_share_25, against $china_share_19 in 2019. The country concentration index (HHI) of output rose from $hhi_out_19 in 2019 to $hhi_out_25 in 2025. Output was $util_cn of year-end capacity in China and $util_jp in Japan, against $util_kz in Kazakhstan and $util_ru in Russia. Basis: official statistics; shares, index and use of capacity calculated.</li>
+    <li><strong>The aviation-grade split is a split by country.</strong> The JRC's estimate of $jrc_av kt of aviation-grade sponge capacity in 2023 equals the whole capacity USGS records for Japan, Russia and Kazakhstan, $three_kt kt, plus $china_av_kt kt for China derived from an assumption. The sources that state qualification name countries, not plants or plant tonnages; the US Section 232 report of 2021 says that Chinese producers "have not yet been certified in the U.S." to supply rotating-quality sponge. Basis: official reports; the reconstruction is calculated.</li>
+    <li><strong>Output of the countries with certified plants.</strong> Japan, Russia and Kazakhstan produced $cert_25 kt of sponge of all grades in 2025, $cert_share_25 of the sum of countries USGS reports, against $cert_19 kt and $cert_share_19 in 2019. Without Russia, $cert_no_ru_25 kt. The $cert_25 kt bounds from above the rotating-grade output of the three, which no source publishes. The fourth country the US names, the United States, produced none in 2025; its earlier output is withheld by USGS. Basis: official statistics; calculated.</li>
+    <li><strong>Europe's own industry.</strong> The EU has no sponge plant. Four plants melt sponge and scrap into ingot, with $melt_total kt a year of melting capacity and no published output. Eurostat's estimate of EU sold production of wrought titanium is $wr_eu_25 t for 2025, $wr_fr_25 t of it in France. Basis: official report (JRC); official statistic (PRODCOM).</li>
+    <li><strong>Imports and scrap.</strong> In 2025 the EU imported $unw_25 t of unwrought titanium from outside the EU (by declared origin: $top5_unw of the mass) and $mill_25 t of mill products and other articles. It exported $scrap_exp_25 t of titanium scrap, $scrap_us_25 of it to the United States. Basis: official statistic (Eurostat Comext), tonnes.</li>
+    <li><strong>Russia after February 2022.</strong> EU imports of Russian-origin unwrought titanium averaged $ru_unw_pre t a month before the invasion and $ru_unw_25 t a month in 2025 ($drop_unw). Russian bars fell $fall_bars and plate $fall_plate; other articles rose by $rise_art. Titanium entered no EU import ban: the consolidated sanctions regulation names it only in carve-outs. Basis: official statistic; legal text.</li>
+    <li><strong>What buyers said.</strong> Boeing reported that it suspended purchases of Russian titanium in 2022 and that this "has not disrupted our operations". Its filings say that qualifying an alternative source of raw material "could take a year or more". Basis: company filings.</li>
+    <li><strong>Demand.</strong> Airbus delivered $airbus_25 aircraft and Boeing $boeing_25 in 2025. Modelled: at the purchase weights per aircraft printed by a titanium producer in 2011, the deliveries of the six programmes with a weight come to about $buy_25 kt of titanium purchased, $buy_low to $buy_high kt with one assumption moved at a time. Basis: company records for deliveries; Modelled for the tonnage.</li>
+  </ul>
+  <p class="note">This revision of $date_text replaces the note of 25 November 2026. That note's headline, a concentration index of 2023 capacity by grade ($hhi_all_printed for all sponge and $hhi_av_printed for aviation grade), is replaced by output by country and by the reconstruction of the grade split below. Its stock-and-delivery scenarios and its access cases rested on assumed inputs and are withdrawn in favour of the record of what happened after 2022. Its exporter table by value is moved to the appendix and its $china_series_years-year series of China's export share is dropped. The follow-up of 25 November 2026 is kept as a <a href="#second-review">filed text</a>. Every old claim and its disposition are in the <a href="PRODUCTION.md">claim register</a>.</p>
 
-  <p class="note"><a href="#second-review">Follow-up on capacity and disruption</a></p>
-
-  <h2 id="titanium">Aviation-grade capacity has a different geography</h2>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Titanium sponge operating capacity">
-    <table class="shares">
-      <caption><strong>Source estimates.</strong> Global titanium sponge operating capacity by quality in 2023. Shares are rounded as shown in JRC Figure 5.</caption>
-      <thead><tr><th scope="col">Geography</th><th scope="col">All qualities</th><th scope="col">Aviation grade</th></tr></thead>
-      <tbody>
-$capacity_rows
-      </tbody>
-      <tfoot><tr><th scope="row">Global capacity</th><td>$all_kt kt per year</td><td>$aviation_kt kt per year</td></tr><tr><th scope="row">Country HHI</th><td>$hhi_all</td><td>$hhi_aviation</td></tr></tfoot>
-    </table>
-  </div>
-  <p><strong>Calculated.</strong> Aviation grade represents about $capacity_fraction of total sponge capacity. The largest two country shares fall from $top_two_all for all qualities to $top_two_aviation for aviation grade. We square the reported percentage shares and sum them to compute the Herfindahl–Hirschman Index (HHI) on a 0–10,000 scale. The all-quality “Other” value is the residual to 100% from the rounded labels. A dash indicates that the chart shows no aviation-grade segment. It contributes zero to this calculation only.</p>
-  <p>The JRC estimated China’s aviation-grade capacity assuming that domestic output met 30% of Chinese aerospace demand. Its estimates cover a material category. Critical rotating parts can require a higher grade than airframes or non-rotating parts, and each buyer still needs to know which material routes are approved, deliverable and able to take additional orders. A lower country HHI alone gives no estimate of how much a buyer could obtain or how quickly. $jrc</p>
-  <p><strong>Separate production benchmark.</strong> USGS estimates China produced $china_output_kt kt of about $world_output_kt kt of titanium sponge globally in $output_year, or $china_output_share. In its $import_period US sponge import series, Japan supplied $japan_import_share, Saudi Arabia $saudi_import_share and Kazakhstan $kazakh_import_share. The import series covers sponge across grades and uses. $usgs_titanium</p>
-
-  <h2 id="methods">What each stage can tell us</h2>
-  <p>Two material routes feed the engine programme. Titanium sponge passes through melting and mill or forged products on the way to qualified titanium parts. Primary and recovered rhenium can enter nickel superalloys used in some hot-section parts. Engines bring these parts together with many other inputs. Airframe sourcing appears below as a comparator.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Stage evidence and missing measures">
+  <h2 id="lines">What the customs lines hold</h2>
+  <p>The EU records titanium in six lines. None of them names a grade or an end use, and the line for unwrought metal puts sponge, ingot and powder together. The United States splits the same heading into four ten-digit lines, sponge among them; the EU does not. The table answers: how much of each form crossed the EU border, and at what value per kilogram.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU customs lines for titanium and rhenium">
     <table>
-      <thead><tr><th scope="col">Stage</th><th scope="col">Available evidence and unit</th><th scope="col">What would establish a bottleneck</th></tr></thead>
+      <caption><strong>Official statistic.</strong> EU-27 trade with countries outside the EU, tonnes, by CN line; unit value of 2025 imports in euros per kg. Source: Eurostat Comext, dataset updated 13 November 2026.</caption>
+      $lines_head
       <tbody>
-$stage_rows
+$lines_rows
       </tbody>
     </table>
   </div>
-  <p>For a programme-specific test, identify the approved part or grade and the plant and owner supplying it in the same period. Confirm technical eligibility and the programme holder’s approval before looking at independent sources, uncommitted output, inventory and delivery timing. A country, a plant and a joint venture count different things. For engine market concentration, define the segment and the measure, such as delivered engines, then count each joint-venture programme once. Under FAA guidance, production approval holders are responsible for the conformity of their suppliers’ parts, including those from lower-tier suppliers. $faa_quality</p>
-  <p><strong>Rhenium.</strong> USGS estimates $rhenium_world_t t of world mine-linked recovery in $rhenium_year, including $rhenium_chile_t t in Chile ($rhenium_chile_share). The estimate for Chile includes material recovered from imported residues. Primary recovery generally accompanies copper and molybdenum production. Industry estimates cited by USGS put secondary output at $rhenium_secondary_range t that year, excluding recovery from catalysts reused in a closed loop. Commercial scrap recovery already supplies some new melts. These totals give no share of spare capacity or a particular programme’s supply. $usgs_rhenium</p>
+  <p><strong>What the unit values show.</strong> In 2025 unwrought titanium from Saudi Arabia entered at $uv_sa euros per kg, from Japan at $uv_jp and from China at $uv_cn, while metal from Kazakhstan entered at $uv_kz, from the United States at $uv_us and from the United Kingdom at $uv_gb. US imports of sponge, the one form with its own line, were $us_imp_25 t in 2025 at a customs value of about $us_sponge_uv US dollars per kg (USGS). The low-priced origins are priced like sponge and the high-priced ones like ingot or alloy. This is a reading of value per kilogram, not a record of the form: the EU line does not say which it is. The United States produced no sponge in 2025 and none since $henderson_year, so what enters under this line with US origin is ingot or powder, or sponge made in the United States before then. $src_comext. $src_usgs_ti_2026.</p>
 
-  <h2 id="cases">Two documented responses</h2>
-  <div class="split">
-    <section class="panel">
-      <h3>Titanium sourcing after 2022</h3>
-      <p><strong>Reported outcome.</strong> Boeing suspended titanium purchases from Russia in 2022. It reported that existing inventory and alternative sources kept the suspension from disrupting its operations that year. Its filing says qualifying alternative sources for major raw materials can take a year or more. The buyer’s stocks and alternatives explain why a loss of supply need not interrupt production immediately. The filing provides neither stock volumes nor approval dates by engine programme. $boeing</p>
-    </section>
-    <section class="panel">
-      <h3>Engine inspections and shop capacity</h3>
-      <p><strong>Reported outcome.</strong> The FAA required inspections and accelerated part replacements on affected commercial geared turbofan engines in 2024. The directive cited covers the PW1100G and PW1400G; other variants fall under separate directives. JetBlue reported $grounded aircraft grounded for lack of engines at mid-2025, citing both required inspections and other reliability issues. It expected removed engines to take about $shop_days days per shop visit. The grounding count is reported and the shop duration was an estimate. This case concerns engine and maintenance availability. The disclosures give no market share or capacity estimate for a single-crystal blade caster. $faa_ad $jetblue</p>
-    </section>
-  </div>
-
-  <h2 id="scenarios">How long can inventory bridge a supply gap?</h2>
-  <p><strong>Modelled.</strong> A hypothetical civil buyer needs $demand units of one qualified input every month and loses a supplier delivering $loss units per month for $months months. The model varies opening stock, how soon alternative deliveries begin, and how much usable supply arrives. The delays and volumes are illustrative. Boeing’s disclosure identifies the mechanisms but gives too little data to calibrate these inputs to its experience.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Modelled sensitivity to stock, timing and supply">
+  <h2 id="imports">Where Europe's titanium comes from</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Unwrought titanium imports by origin">
     <table>
-      <caption>Inputs and unmet requirements over $months months, in units of the same qualified input.</caption>
-      <thead><tr><th scope="col">Opening stock (units)</th><th scope="col">Months before alternatives arrive</th><th scope="col">New deliveries (units/month)</th><th scope="col">First shortage (month)</th><th scope="col">Unmet units</th></tr></thead>
+      <caption><strong>Official statistic.</strong> Which countries the EU's unwrought titanium (CN 8108 20 00) comes from: imports from outside the EU by declared origin, tonnes, share of mass, and 2025 unit value in euros per kg. Declared origin is the origin of the good, not of the ore or sponge in it.</caption>
+      <thead><tr><th scope="col">Origin</th><th scope="col" class="n">2019, t</th><th scope="col" class="n">2019, share</th><th scope="col" class="n">2025, t</th><th scope="col" class="n">2025, share</th><th scope="col" class="n">2025, EUR/kg</th></tr></thead>
       <tbody>
-$scenario_rows
+$unw_origin_rows
       </tbody>
     </table>
   </div>
-  <p>Each month the buyer draws the smaller of its stock and the remaining gap. Unmet requirements are summed without backorders, stock replenishment or a gradual ramp. With $buffer stock units and full replacement, the $short_delay-month delay leaves $early_shortfall unmet units. The $long_delay-month delay leaves $late_shortfall unmet units. If the replacement rate remains below the lost rate, the gap continues after deliveries resume. <a href="out/aerospace_supply_scenarios.csv">Download the monthly supply, stock and shortage paths (CSV)</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Mill products by origin">
+    <table>
+      <caption><strong>Official statistic.</strong> Which countries supply the EU's titanium mill products: the four leading origins of 2025 imports from outside the EU by mass, with unit values, and the Russian share.</caption>
+      <thead><tr><th scope="col">CN line</th><th scope="col" class="n">2025, t</th><th scope="col">Four leading origins, share of mass (EUR/kg)</th><th scope="col" class="n">Russia</th></tr></thead>
+      <tbody>
+$mill_origin_rows
+      </tbody>
+    </table>
+  </div>
+  <p>In 2025 the United States was the first origin of the bars ($bars_us) and plate ($plate_us) that the EU imports, ahead of China ($bars_cn and $plate_cn). US bars and plate enter at more than twice the price per kg of Chinese ones. The table cannot say which grade either is.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Importing member states">
+    <table>
+      <caption><strong>Official statistic.</strong> Which member states import unwrought titanium: imports from outside the EU, tonnes, and share of the EU total in 2025.</caption>
+      <thead><tr><th scope="col">Member state</th><th scope="col" class="n">2019</th><th scope="col" class="n">2022</th><th scope="col" class="n">2025</th><th scope="col" class="n">2025 share</th></tr></thead>
+      <tbody>
+$importer_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Scrap leaves.</strong> The EU exported $scrap_exp_25 t of titanium scrap outside the EU in 2025 and imported $scrap_imp_25 t; the United States took $scrap_us_25 of the exports ($scrap_us_19 of $scrap_exp_19 t in 2019). The JRC describes buy-back contracts under which producers outside the EU sell metal at a discount against the return of the scrap, and writes: "$q_jrc_buyback" No source found gives the tonnage under such contracts. $src_jrc, p.40.</p>
+  <p><strong>Observation not explained: Estonia.</strong> Estonia imported $ee_unw_19 t of unwrought titanium in 2019 and $ee_unw_25 t in 2025, $ee_unw_sa_25 t of it of Saudi origin. Its imports of Russian-origin titanium scrap were $ee_scrap_ru_23 t in 2023, $ee_scrap_ru_24 t in 2024 and $ee_scrap_ru_25 t in 2025, and PRODCOM prints Estonian sold production of wrought titanium of $ee_wrought_23 t, $ee_wrought_24 t and $ee_wrought_25 t in the same three years. No source found names the plant. The figures appear in the tables as recorded and carry no interpretation in this note.</p>
 
-  <h2 id="trade">Customs records describe traded products</h2>
-  <p>BACI counts annual traded value across borders. HS 810820 covers unwrought titanium and powders, including sponge and ingots. HS 841112 covers turbojets traded as goods within its thrust category. Neither heading identifies engine programmes, approvals, plant output or the ownership of each shipment. $baci</p>
+  <h2 id="sponge">Where sponge is made: output and capacity</h2>
+  <p>Sponge is the first metal stage. The question here is how much each country produced, not how much it could produce. The previous version of this note measured concentration on capacity; output is now the basis, with capacity beside it.</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_sponge</div>
+    <figcaption class="note">Official statistic. Titanium sponge output in 2025 and year-end operating capacity, thousand tonnes, with the share of capacity used. Source: USGS, Mineral Commodity Summaries 2026.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Sponge output by country">
+    <table>
+      <caption><strong>Official statistic.</strong> Titanium sponge output by country, thousand tonnes, each year from the latest USGS edition that prints it; share of the 2025 sum of countries; year-end capacity 2025; output as a share of that capacity. United States output is withheld for 2019 to 2024 and zero in 2025, and is left out of the sums. HHI: sum of squared percentage shares of the countries listed, 0 to 10,000.</caption>
+      <thead><tr><th scope="col">Country</th>$sponge_years<th scope="col" class="n">Share 2025</th><th scope="col" class="n">Capacity end-2025</th><th scope="col" class="n">Used 2025</th></tr></thead>
+      <tbody>
+$sponge_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Calculated.</strong> On year-end capacity in 2023 the country index is $hhi_cap_23, on a total of $cap_sum_23 kt, which reproduces the JRC's 414 kt. On output the same year it is $hhi_out_23, because China ran its plants harder than Russia and Kazakhstan: Russia used $util_ru_23 of its capacity in 2023 and $util_ru in 2025. World output in 2025 was $util_all_25 of year-end capacity. USGS notes for its latest edition: "$usgs_revision" The United States produced no sponge in 2025; a plant in Henderson, Nevada, with $henderson t a year of capacity has been idle since $henderson_year. $src_usgs_ti_2026. $src_usgs_ti_editions.</p>
+
+  <h2 id="grade">Which plants can supply engine-grade sponge</h2>
+  <p>Premium-quality sponge, the grade for rotating engine parts, is a purity standard plus a buyer's approval of the plant. The JRC writes: "$q_jrc_box1". The previous version of this note showed the JRC's estimate that aviation-grade capacity in 2023 was $jrc_av kt, with $jrc_av_shares, and computed a country index of $hhi_av_printed on it. The table below rebuilds that estimate from USGS capacity.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Rebuilding the aviation-grade split">
+    <table>
+      <caption><strong>Calculated</strong> from official reports. How the JRC's aviation-grade capacity of 2023 relates to USGS capacity by country, and what the sources say about qualification. Capacity in thousand tonnes at the end of 2023 (USGS); output 2025 (USGS), all grades.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">Capacity, end-2023</th><th scope="col" class="n">JRC aviation-grade share</th><th scope="col">Whole-country capacity over $jrc_av kt</th><th scope="col" class="n">Output 2025, all grades</th><th scope="col">What the sources say</th></tr></thead>
+      <tbody>
+$grade_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The three printed shares match the whole capacity of each country divided by $jrc_av kt to within a point, and China's 12% is the remainder. Every tonne of capacity in Japan, Russia and Kazakhstan is therefore counted as aviation grade, and China's part comes from an assumption the JRC states: "$jrc_china_rule" The grade split is a split by country. The JRC's text gives a range instead: "$jrc_share_text" (p.17).</p>
+  <p><strong>What the sources say, in their words.</strong> The US Section 232 report on titanium sponge (published 26 October 2021): "$q_s232" The US Titanium Sponge Working Group (2023): "$q_tswg" The JRC: "$q_jrc_qualified" (p.17); and the Saudi plant, a joint venture with a Japanese producer, "$q_jrc_saudi" (p.16). None of these sources names a plant or a buyer's list, and the JRC's tonnage is by country. The qualification they describe is by commercial buyers, and the lists are not public. $src_s232. $src_tswg. $src_jrc.</p>
+  <p><strong>A US melter's sources.</strong> ATI, a US titanium melter, wrote in its report for 2022: "$q_ati22" In its report for 2025: "$q_ati25". Company filings. $src_ati_fy2022. $src_ati_fy2025.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Output of countries with certified plants">
+    <table>
+      <caption><strong>Calculated</strong> from official statistics. How much sponge, of all grades, the three countries with certified plants produced: thousand tonnes, share of the sum of countries, the index among the three, and the total without Russia. An upper bound on the three countries' premium-grade output, not a measure of it. United States output, withheld by USGS for 2019 to 2024 and nil in 2025, is not included.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Japan, Russia, Kazakhstan</th><th scope="col" class="n">Share of world</th><th scope="col" class="n">HHI among the three</th><th scope="col" class="n">Without Russia</th><th scope="col" class="n">World (sum of countries)</th></tr></thead>
+      <tbody>
+$certified_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The sum of countries USGS reports rose by $world_growth from 2019 to 2025 (US output, withheld for 2019, is not in it) while the output of the three countries with certified plants fell from $cert_19 to $cert_25 kt. Among the three, the index was $cert_hhi_25 in 2025, and $cert_no_ru_hhi_25 between Japan and Kazakhstan alone. US imports of sponge, the market the Section 232 statement refers to, came $us_jp_25 from Japan, $us_kz_25 from Kazakhstan and $us_sa_25 from Saudi Arabia from January to July 2025, and over 2021 to 2024 $us_2124 (USGS, US imports only).</p>
+
+  <h2 id="europe">Europe's plants and output</h2>
+  <p>The JRC: "$q_jrc_no_sponge" (p.16). What Europe has is melting, forging and machining. The register answers: who melts titanium in the EU, where, with what capacity and what feed. No operator publishes its output.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU titanium melting plants">
+    <table>
+      <caption><strong>Official report</strong> (JRC, Table 3, p.43, owners as of 2023 or 2024 in Orbis) and company statements. Melting capacity in thousand tonnes a year. Melting capacity is not output.</caption>
+      <thead><tr><th scope="col">Operator</th><th scope="col">Place</th><th scope="col">Owners</th><th scope="col">Status</th><th scope="col" class="n">Capacity</th><th scope="col">Output</th><th scope="col">Feed</th></tr></thead>
+      <tbody>
+$plants_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The JRC warns that capacity overstates what melting can deliver: "$q_jrc_note5" (note 5, p.19). On its figures, about $jrc_aero_melt kt a year of world melting capacity for aerospace alloys corresponded in 2020 to about $jrc_aero_solid kt a year of solid products. The European Investment Bank, which financed EcoTitanium, wrote in 2017: "$q_eib". On sponge for France the JRC writes: "$q_jrc_box3" (Box 3, p.45). For the plant behind the first origin of the EU's unwrought titanium, UKTMP in Kazakhstan, the only company figure found is a government meeting reported by the press: UKTMP "$q_uktmp_sales", with "$q_uktmp_plant" (press report, 12 June 2026; tonnes of products, not of sponge). $src_eib_ecotitanium. $src_astana_uktmp.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="PRODCOM wrought titanium">
+    <table>
+      <caption><strong>Official statistic.</strong> How much wrought titanium the EU makes: sold production, PRODCOM 24453042 (bars, rods, profiles, wire, plate, sheet, strip, foil, tubes and other), tonnes. E: estimated; R: rounded by Eurostat; confidential: withheld. Source: Eurostat PRODCOM DS-059358 and DS-059367.</caption>
+      <thead><tr><th scope="col">Country</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$prodcom_rows
+      </tbody>
+    </table>
+  </div>
+  <p>France made $wr_fr_share_25 of the EU estimate in 2025. Set beside it, the EU imported $mill_25 t of mill products and other articles from outside the EU that year. PRODCOM's line for unwrought titanium (24453041), which in the EU can only be ingot or powder, prints $unw_pc_22 t for 2022 and $unw_pc_25 t for 2025, almost all of it in Germany.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="PRODCOM before 2022">
+    <table>
+      <caption><strong>Official statistic.</strong> The same product under its earlier code, PRODCOM 24453043, tonnes. The EU figure for 2019 is rounded by Eurostat and is not the sum of the published countries.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">EU-27</th><th scope="col" class="n">France</th><th scope="col" class="n">Germany</th></tr></thead>
+      <tbody>
+$prodcom_old_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Two official readings disagree.</strong> PRODCOM prints $pc_old_19 t for the EU in 2019; the JRC, citing PRODCOM, estimates "the EU's production of all titanium products" at $jrc_17 kt in 2019 and $jrc_8 kt in 2021 (p.44), where PRODCOM prints $pc_old_21 t for 2021. Both are shown; neither is used for a share. $src_prodcom.</p>
+
+  <h2 id="parameters">Parameters as practice</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Titanium purchased per aircraft">
+    <table>
+      <caption><strong>Company statement.</strong> How much titanium an aircraft takes: titanium purchased per aircraft, approximate tonnes, airframe and engines, as estimated by TIMET in its report for 2010. Purchase weight is metal bought, most of which is machined away; it is not the titanium in the finished aircraft.</caption>
+      <thead><tr><th scope="col">Aircraft</th><th scope="col" class="n">Tonnes purchased</th></tr></thead>
+      <tbody>
+$weights_rows
+      </tbody>
+    </table>
+  </div>
+  <p>TIMET: "$q_timet_weights" And: "$q_timet_maturity" No newer per-aircraft figure was found. $src_timet_fy2010.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Qualification time and stocks">
+    <table>
+      <caption>How long qualification takes and how much stock buyers held, as the sources state it.</caption>
+      <thead><tr><th scope="col">Source</th><th scope="col">Statement</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Boeing, reports for 2021 to 2025</th><td class="wide">"$q_boeing_q25"</td><td>Company filing</td></tr>
+        <tr><th scope="row">JRC, Box 5, p.67</th><td class="wide">Certification of new suppliers "$q_jrc_months". The numbers are missing from the PDF's text layer and were read from the rendered page; the JRC relays them from media reports.</td><td>Official report relaying media</td></tr>
+        <tr><th scope="row">US Titanium Sponge Working Group, 2023</th><td class="wide">"$q_tswg_lead" No number is given.</td><td>Official report</td></tr>
+        <tr><th scope="row">JRC, Box 5, p.67</th><td class="wide">"$q_jrc_stocks"</td><td>Official report relaying media</td></tr>
+        <tr><th scope="row">Forging lead times</th><td class="wide">No published figure found.</td><td>Not known</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="episode">The Russian episode, from the records</h2>
+  <p>Both large aircraft makers bought titanium from Russia, as their filings for 2022 below say: Boeing until it suspended purchases during 2022, Airbus still at the time of its report. The question here is what the records show after the invasion of 24 February 2022: which EU imports of Russian titanium fell, which did not, who supplied the difference, and what the law and the buyers said. Declared origins are records of trade; the record does not show why any flow changed.</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_russia</div>
+    <figcaption class="note">Official statistic. EU-27 imports of Russian-origin titanium, tonnes a month, averaged over each period. Navy: before the invasion; grey: 2022 to 2024; teal: 2025 and 2026. Source: Eurostat Comext, monthly data to September 2026.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Russian-origin imports by period">
+    <table>
+      <caption><strong>Official statistic.</strong> EU-27 imports of Russian origin: tonnes a month, and in brackets the Russian share of imports from outside the EU by mass. The last column compares 2025 with January 2019 to January 2022. February 2022 is left out.</caption>
+      <thead><tr><th scope="col">CN line</th>$window_heads<th scope="col" class="n">2025 against before</th></tr></thead>
+      <tbody>
+$windows_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Russian unwrought metal fell from $ru_unw_share_pre of EU imports of the line from outside the EU before the invasion to $ru_unw_share_25 in 2025. Mill products fell much less, and other articles, which include forgings and machined parts, rose. The JRC, in its report published in 2025, wrote of Russia's exports as a whole: "$q_jrc_unabated" (p.71). In $peak_month, the first full month after the invasion, the EU imported $peak_plate t of Russian-origin plate, against a pre-war average of $ru_plate_pre t a month, with $peak_bars t of bars and $peak_unw t of unwrought metal; the record shows the quantities, not the reason. Of the Russian-origin scrap in 2024 and 2025, Estonia took $ee_scrap_share_24 and $ee_scrap_share_25 of the EU's imports by mass (see the observation above); the flow fell to $ru_scrap_26 t a month from January to September 2026.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Unwrought titanium by origin after 2022">
+    <table>
+      <caption><strong>Official statistic.</strong> Which origins grew as Russian unwrought titanium fell: EU-27 imports from outside the EU, tonnes. Declared origins; no causal link is recorded.</caption>
+      <thead><tr><th scope="col">Origin</th><th scope="col" class="n">2019</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$replacement_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Between 2019 and 2025 Saudi Arabia went from nothing to $sa_unw_25 t, Japan from $jp_unw_19 to $jp_unw_25 t and China from $cn_unw_19 to $cn_unw_25 t; Kazakhstan was at $kz_unw_25 t, against $kz_unw_19 t in 2019 and $kz_unw_24 t in 2024. Imports of Ukrainian origin fell to almost nothing after 2022; the JRC writes: "$q_jrc_ukraine" (p.68).</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Russian-origin imports by member state">
+    <table>
+      <caption><strong>Official statistic.</strong> Which member states kept importing Russian titanium: imports of Russian origin by importing member state, tonnes; rows above 100 t in at least one year shown.</caption>
+      <thead><tr><th scope="col">Line and member state</th><th scope="col" class="n">2019</th><th scope="col" class="n">2021</th><th scope="col" class="n">2023</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$member_rows
+      </tbody>
+    </table>
+  </div>
+  <p>France's imports of Russian-origin plate were $fr_plate_19 t in 2019 and $fr_plate_25 t in 2025, and of other articles $fr_art_19 t and $fr_art_25 t. Germany's Russian plate fell from $de_plate_19 to $de_plate_25 t and its bars from $de_bars_19 to $de_bars_25 t. $src_comext.</p>
+  <h3>The legal and company record</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Legal and company record">
+    <table>
+      <caption>What governments decided and buyers said, by date, with their own words. Classes as stated.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">What, in their words</th><th scope="col">Class</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$events_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Legal text.</strong> In the consolidated EU sanctions regulation of 27 November 2026, titanium appears in exceptions only: transactions "strictly necessary" for its purchase, and the allowance of "$q_eu_trans"; and two derogations that let authorities permit otherwise banned exports when "$q_eu_derog". CN 8108 has no entry in an import-ban annex, and no VSMPO or AVISMA entry was found in the asset-freeze regulation. The JRC: "$q_jrc_exempt" (p.68). The United States listed VSMPO-AVISMA on its Entity List in September 2023 and Canada sanctioned it in February 2024. The two US notices raising duties on Russian goods that were searched (87 FR 38875 and 88 FR 13277) do not name titanium or CN heading 8108. $src_eu_833. $src_eu_269.</p>
+  <p><strong>Company statements.</strong> Boeing, report for 2022: "$q_boeing_suspended" Airbus, annual report for 2022: "$q_airbus" (copy held by a university library). Embraer, report for 2022: "$q_embraer". No statement from Safran, Rolls-Royce or VSMPO-AVISMA was found in the documents read. $src_boeing_fy2022. $src_airbus_ar2022. $src_embraer_fy2022.</p>
+
+  <h2 id="demand">What the customs lines miss: titanium inside aircraft</h2>
+  <p>Titanium that arrives inside aircraft, engines and parts is recorded under those goods, not under CN 8108. The size of the flow is not published. The first table below is a record of deliveries; the second is Modelled.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Deliveries and modelled titanium purchased">
+    <table>
+      <caption>Aircraft delivered (company records: Airbus workbook; Boeing reports, from cumulative counts) and <strong>Modelled</strong> titanium purchased for them, thousand tonnes, at the 2011 purchase weights. The Airbus A220 and the Boeing 767 have no weight in the source and are left out.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Airbus deliveries</th><th scope="col" class="n">Boeing deliveries</th><th scope="col" class="n">Modelled: Airbus programmes</th><th scope="col" class="n">Modelled: Boeing programmes</th><th scope="col" class="n">Modelled: total</th></tr></thead>
+      <tbody>
+$buy_series_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Modelled titanium purchased in 2025">
+    <table>
+      <caption><strong>Modelled.</strong> Titanium purchased for the aircraft delivered in 2025: deliveries times the purchase weight, thousand tonnes, and the central case with one assumption moved at a time. Not covered: $uncovered.</caption>
+      <thead><tr><th scope="col">Programme or case</th><th scope="col" class="n">Delivered 2025</th><th scope="col" class="n">Tonnes per aircraft</th><th scope="col" class="n">Thousand tonnes</th></tr></thead>
+      <tbody>
+$buy_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Modelled, and what it assumes.</strong> The figure of $buy_25 kt assumes that the weights printed in 2011 still apply in 2025, that the A320 weight applies to the whole family, that metal is bought in the year of delivery, and that no stock is built or drawn. Moving one assumption at a time gives $buy_var_787 kt if the 787 now needs no more than the 777, and $buy_var_a350 kt if the A350 needs no more than the A330. It is the purchase of the two makers' supply chains wherever they are, not an EU figure; the Airbus programmes account for $buy_airbus_25 kt of it. It is not a forecast and not a measurement.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="GE Aerospace engine units">
+    <table>
+      <caption><strong>Company filing.</strong> Engines sold by GE Aerospace, units, as printed in its reports for 2021, 2023, 2024 and 2025; the 2020 figure is the restated one (the report for 2020 printed $ge_2020_printed).</caption>
+      <thead><tr><th scope="col">Series</th><th scope="col" class="n">2019</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+$ge_rows
+      </tbody>
+    </table>
+  </div>
+  <p>$src_airbus_od. $src_boeing_fy2025. $src_boeing_fy2023. $src_ge_fy2025.</p>
+
+  <h2 id="rhenium">Rhenium</h2>
+  <p>Rhenium is used in some nickel superalloys for hot-section engine parts. In 2025, on the USGS basis of rhenium recovered with copper and molybdenum, world output was $re_world t, $re_chile t of it in Chile ($re_chile_share); the figure for Chile includes material recovered from imported residues. Industry estimates cited by USGS put secondary output at $re_secondary t that year, excluding recovery from catalysts reused in a closed loop. USGS gives an average price for rhenium metal pellets of $re_price_22 US dollars per kg in 2022 and $re_price_25 in 2025. These totals give no share of spare capacity or of a particular programme's supply. $src_usgs_re_2026.</p>
+  <p>Rhenium has had its own EU customs line since 2022. EU imports of unwrought rhenium and powders from outside the EU were $re_imp_25 t in 2025 and exports $re_exp_25 t. Since a regulation of 23 October 2025 the consolidated sanctions regulation lists the rhenium lines among goods whose export to Russia is banned (Annex VII). <strong>Observation not resolved:</strong> PRODCOM prints EU sold production of unwrought rhenium of $re_pc_22 t for 2022 and $re_pc_25 t for 2025, both rounded by Eurostat. Germany, the only member state with a published quantity above zero, accounts for $re_de_22 t in 2022 at a value of $re_de_val22 million euros, about $re_de_uv euros per kg, when EU imports of the same line averaged $re_imp_uv_22 euros per kg and USGS gives a metal price of $re_price_22 US dollars per kg. Against world output of about $re_world t, the quantity is not read here as rhenium metal. It is not used.</p>
+
+  <h2 id="shop">Engine shop capacity: one documented case</h2>
+  <p><strong>Reported outcome.</strong> The FAA required inspections and accelerated part replacements on affected commercial geared turbofan engines in 2024. The directive cited covers the PW1100G and PW1400G; other variants fall under separate directives. JetBlue reported $jb_grounded aircraft grounded for lack of engines at mid-2025, citing both required inspections and other reliability issues. It expected removed engines to take about $jb_days days per shop visit. The grounding count is reported and the shop duration was an estimate. The disclosures give no market share or capacity estimate for a single-crystal blade caster. Under FAA guidance, production approval holders are responsible for the conformity of their suppliers' parts, including those from lower-tier suppliers. $src_faa_ad. $src_jetblue. $src_faa_quality.</p>
+
+  <h2 id="unknown">What is not known</h2>
+  <ul>
+    <li>Premium-grade sponge output by plant, and buyers' lists of qualified plants. The sources name countries; no plant tonnage of rotating-grade sponge is published.</li>
+    <li>Output of the four EU melting plants. Only capacity is published.</li>
+    <li>The form inside CN 8108 20 00 (sponge, ingot or powder). The EU has no subdivision; unit values give a reading, not a record.</li>
+    <li>Titanium inside imported aircraft, engines and parts, and metal that producers outside the EU own while it is worked in the EU.</li>
+    <li>The plant behind Estonia's titanium flows, and what the PRODCOM rhenium figure measures.</li>
+    <li>Stocks held by makers and their suppliers. The only figure is the JRC's relay of media reports.</li>
+    <li>UKTMP's output of sponge by year. Its annual reports are filed on the Kazakhstan stock exchange; their text could not be read by machine and they are to be opened by hand.</li>
+  </ul>
+
+  <section id="second-review">
+    <h2>Follow-up of 25 November 2026, superseded</h2>
+    <p class="note"><time datetime="$date">$date_text</time>. The text below was filed on <time datetime="2026-11-25">25 November 2026</time> under the heading "Follow-up on capacity and disruption". It is superseded by this revision and is kept as filed. Its access cases, built on assumed shares of the JRC's aviation-grade capacity, and its comparison of stock and delivery scenarios are withdrawn: the grade split is a split by country (see above), and the scenarios rested on illustrative inputs. The evidence file it mentions no longer holds those calculations; the monthly scenario paths stay in <a href="out/aerospace_supply_scenarios.csv">out/aerospace_supply_scenarios.csv</a> as filed, and the note it followed is kept in the repository history linked from the claim register.</p>
+    <details>
+      <summary>Filed text of 25 November 2026</summary>
+$filed_followup
+    </details>
+  </section>
+
+  <h2 id="trade">Customs trade appendix</h2>
+  <p>The frozen BACI series measures world trade by value in mixed-use categories. HS 810820 covers unwrought titanium and powders, including sponge and ingots. HS 841112 covers turbojets traded as goods within its thrust category. Neither heading identifies engine programmes, approvals, plant output or the ownership of each shipment. A world exporter's share is not an importer's exposure; the EU's own imports by origin are in the tables above. $src_baci.</p>
   <div class="panel">
     <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$trade_year</b></div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Aerospace customs trade">
       <table>
-        <caption>CEPII BACI V202601. The most recent year in this extract is $trade_year.</caption>
+        <caption>CEPII BACI V202601, world trade by value. The most recent year in this extract is $trade_year.</caption>
         <thead><tr><th scope="col">Traded product</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
         <tbody id="trade-body">
 $trade_rows
@@ -101,72 +318,14 @@ $trade_rows
       </table>
     </div>
   </div>
-  <p>The $trade_year US imports-to-exports ratios by value were $us_ratios. These ratios describe the US trade balance in the headings. Consumption and domestic production would be needed to estimate import reliance. The extract records a country exporter HHI of $engine_export_hhi for HS 841112, which measures the distribution of export value across countries.</p>
-  <details><summary>China’s export share of unwrought titanium and powders by year</summary>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="China’s annual export shares">
-      <table>
-        <caption>Share of world export value, HS 810820. The extract uses HS02 up to 2016 and HS17 from 2017.</caption>
-        <thead><tr><th scope="col">Year</th><th scope="col">Share</th></tr></thead>
-        <tbody>
-$history_rows
-        </tbody>
-      </table>
-    </div>
-  </details>
 
-  <h2>What would establish a binding constraint?</h2>
-  <p>The titanium comparison establishes a change in geography and concentration with grade. The cases show why usable inventory and qualified throughput matter for different outcomes. Estimating production lost or time to recover for a specific civil engine programme would require approved supplier and ownership records, available capacity by part, usable stocks and dated order or delivery data. The public series here cannot supply those inputs.</p>
-  <section id="second-review">
-    <h2>Follow-up on capacity and disruption</h2>
-    <p class="note"><time datetime="$review_date">25 November 2026</time></p>
-
-    <h3>Access can change the amount and concentration of supply</h3>
-    <p><strong>Modelled.</strong> Apply the stated access fraction to each country’s share in JRC Figure 5. Keep the full displayed share wherever a case leaves it unchanged. Add the included shares to estimate the size of the remaining pool. Divide each included amount by that total, then square and sum the new percentage shares to get the country HHI. These examples vary assumed access for a hypothetical civil buyer. The inputs give no estimate of export availability, programme approval or spare production capacity. $jrc</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Illustrative access to aviation-grade sponge capacity">
-      <table>
-        <caption>Share and size of the included pool, based on the JRC’s rounded 2023 aviation-grade capacity estimates.</caption>
-        <thead><tr><th scope="col">Assumed access</th><th scope="col">Share of capacity included</th><th scope="col">Included capacity (kt/year)</th><th scope="col">Country HHI</th></tr></thead>
-        <tbody>
-$access_rows
-        </tbody>
-      </table>
-    </div>
-    <p>Halving every share cuts the included pool to $half_capacity kt per year and leaves the HHI at $full_capacity_hhi because every country’s relative share stays the same. Including half of Japan’s displayed capacity brings the HHI down to $half_japan_hhi as the remaining shares become more even. Omitting the China and Russia segments leaves $restricted_pool of the displayed capacity and raises the index to $restricted_hhi. Whether the remaining capacity can meet a particular order still depends on approvals, spare capacity and delivery schedules.</p>
-
-    <h3>Earlier deliveries reduce the modelled shortfall</h3>
-    <p><strong>Modelled.</strong> Each comparison changes one input in the existing $months-month scenario and holds the other two fixed. The table gives the mean and range across the four matched comparisons for each input. The mean gives equal weight to each comparison.</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Matched effects on unmet requirements">
-      <table>
-        <caption>Reduction in total unmet units across the matched scenarios.</caption>
-        <thead><tr><th scope="col">Change</th><th scope="col">Settings compared</th><th scope="col">Mean reduction</th><th scope="col">Range of reductions</th></tr></thead>
-        <tbody>
-$effect_rows
-        </tbody>
-      </table>
-    </div>
-    <p>Shortening the delivery wait has the largest mean effect over these settings. Its benefit is larger when the alternative supplier can replace the full monthly loss. Extra stock reduces more of the shortfall than earlier deliveries when the replacement rate is low. The ranking applies to the tested changes in volumes and timing. The <a href="out/aerospace_chain.json">evidence JSON</a> records the access fractions and every matched comparison.</p>
-
-    <h3>What each source establishes</h3>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Findings and open questions">
-      <table>
-        <thead><tr><th scope="col">Evidence</th><th scope="col">Finding</th><th scope="col">What remains to be measured</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">JRC capacity estimates</th><td>Geography and country concentration change with sponge grade.</td><td>Approved plants, accessible volumes, uncommitted capacity and independent supply routes by programme.</td></tr>
-          <tr><th scope="row">Boeing’s titanium sourcing</th><td>The aircraft manufacturer reported continuity after it suspended Russian titanium purchases. It used inventory and alternative suppliers.</td><td>Stock coverage, qualified volumes and switching time for individual programmes.</td></tr>
-          <tr><th scope="row">JetBlue’s engine availability</th><td>The airline reported grounded aircraft while inspections and other reliability issues limited engine availability. The shop-visit duration in its filing was an expectation.</td><td>Actual shop turnaround, spare engine availability and the contribution of each cause to downtime.</td></tr>
-          <tr><th scope="row">Inventory and replacement scenarios</th><td>Changing usable stock and deliveries changes unmet requirements for the same assumed interruption.</td><td>Buyer records for qualified deliveries, usable stocks and deferred or lost output.</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p>Boeing documents a material-sourcing response at an aircraft manufacturer. JetBlue documents engine availability during airline operations. Ranking constraints along an engine supply chain would require comparable evidence for the same programme and outcome. $boeing $jetblue</p>
-    <p>The JRC estimates titanium capacity by grade. USGS reports mineral production and describes recovery from scrap. The Atlas adds comparable concentration calculations from the JRC shares and applies explicit assumptions about access and replacement. A measured estimate of disruption exposure would require approved supplier and buyer records. $jrc $usgs_rhenium</p>
-  </section>
-
-  <h2>Sources and reproduction</h2>
+  <h2>Evidence and reproduction</h2>
+  <details><summary>Sources</summary>
   <ul class="source-list">
 $source_items
   </ul>
-  <p><a href="PRODUCTION.md">Claim register and evidence gaps</a> · <a href="out/aerospace_chain.json">Evidence JSON</a> · <a href="out/aerospace_trade.json">Trade JSON</a> · <a href="record_aerospace.py">Calculation and page builder</a></p>
+  </details>
+  <p>See the <a href="PRODUCTION.md">claim register</a>, <a href="README.md">methods and commands</a>, <a href="evidence_inputs.json">source figures and quotations</a>, <a href="data/README.md">the tables of records</a>, <a href="out/aerospace_chain.json">evidence JSON</a>, <a href="out/aerospace_trade.json">trade JSON</a> and <a href="record_aerospace.py">calculation and page builder</a>.</p>
   <p class="note">Related study · <a href="../titanium-chain/titanium-chain">Titanium supply chain</a> · <a href="../rhenium-chain/rhenium-chain">Rhenium supply chain</a> · <a href="library">August 2026 research library</a></p>
 </article>
 </main>

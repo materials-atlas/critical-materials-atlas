@@ -1,7 +1,7 @@
 {
   "title": "Electricity-grid chain",
   "published": true,
-  "version": "2026-11-25",
+  "version": "2026-12-13",
   "h1": "When does transformer procurement delay the grid?",
   "deck": "Procurement is slow and trade in transformer core steel is concentrated. Which constraint delays a project depends on the equipment it needs and when the site is ready.",
   "sources": {
@@ -52,8 +52,8 @@
     "mechanism": "capability",
     "conf": "estimate",
     "research": true,
-    "physics": "Large units are built to order in a small number of plants, and order backlogs have grown to several years of revenue. Deliverable capacity by rating is not published. In the EU there was no shortage of electrical steel in total tonnage in 2025; the highest grades come from imports and are not measured separately.",
-    "holder": "A small group of makers in Europe, Japan, South Korea and the United States",
+    "physics": "Large units are built to order in a small number of plants, and order backlogs have grown to several years of revenue. Deliverable capacity by rating is not published. In the EU there was no shortage of electrical steel in total tonnage in 2025; the highest grades come from imports and are not measured separately. EU makers exported more transformers above 10 MVA than the EU imported in 2025, by value.",
+    "holder": "Makers in Europe, China, Türkiye, South Korea, India, Japan and the United States; China supplied 55% and Türkiye 36% of EU import value above 10 MVA in 2025",
     "share": "Order backlogs of 2.9 to 3.7 years of segment revenue at four large makers",
     "control": "—"
   },
@@ -1630,5 +1630,104 @@
       2.8686449871031505,
       3.68637459237204
     ]
+  },
+  "records_2026_12_13": {
+    "eu_imports_above_10mva_eur": {
+      "2022": 113739560,
+      "2023": 312089034,
+      "2024": 591667497,
+      "2025": 935107749
+    },
+    "eu_exports_above_10mva_eur": {
+      "2022": 1020510157,
+      "2023": 1529247365,
+      "2024": 1650143833,
+      "2025": 1318847245
+    },
+    "china_share_value_2025": 0.5458319242310118,
+    "turkiye_share_value_2025": 0.3643474127600241,
+    "declared_items_2025": 50124,
+    "prodcom_units_2025": 3733,
+    "us_above_100mva_items": {
+      "2019": 617,
+      "2020": 729,
+      "2021": 539,
+      "2022": 771,
+      "2023": 1372,
+      "2024": 1806,
+      "2025": 2268,
+      "2026": 1823
+    },
+    "us_above_100mva_usd": {
+      "2019": 619724748,
+      "2020": 715542719,
+      "2021": 717895238,
+      "2022": 827136662,
+      "2023": 1300581296,
+      "2024": 2074440604,
+      "2025": 2774253927,
+      "2026": 1875244637
+    },
+    "exposure_2025": {
+      "transformers": {
+        "share_imports": 0.46126478622343386,
+        "share_supply": 0.11307521541697418,
+        "share_supply_2024": 0.0913,
+        "share_imports_2024": 0.3421
+      },
+      "goes": {
+        "share_imports": 0.5697168002283625,
+        "share_supply": 0.3199489090319863,
+        "share_supply_2024": 0.2416,
+        "share_imports_2024": 0.5187
+      },
+      "cables": {
+        "share_imports": 0.1948980080292817,
+        "share_supply": 0.03406978877779705,
+        "share_supply_2024": 0.0267,
+        "share_imports_2024": 0.1783
+      },
+      "switchgear": {
+        "share_imports": 0.23876983612039293,
+        "share_supply": 0.055206518209354016,
+        "share_supply_2024": 0.0446,
+        "share_imports_2024": 0.2239
+      },
+      "switchboards": {
+        "share_imports": 0.3196519142496251,
+        "share_supply": 0.06401053008553145,
+        "share_supply_2024": 0.0564,
+        "share_imports_2024": 0.2862
+      },
+      "inverters": {
+        "missing": [
+          "27904155"
+        ],
+        "share_imports": 0.8253719667302651,
+        "share_imports_2024": 0.8226
+      },
+      "meters": {
+        "share_imports": 0.6078810201638416,
+        "share_supply": 0.25548526087974965,
+        "share_supply_2024": 0.2382,
+        "share_imports_2024": 0.6129
+      }
+    },
+    "goes_unit_value_2025_eur_t": {
+      "CN": 2151.916721086542,
+      "JP": 3053.055982453049,
+      "KR": 2463.9866473235925
+    },
+    "embedded_goes_2025_t_modelled": {
+      "central": 17610.933131439793,
+      "kg_per_mva_range": [
+        11740.622087626529,
+        23481.244175253058
+      ],
+      "price_range": [
+        15095.085541234108,
+        21133.119757727753
+      ]
+    }
   }
 }

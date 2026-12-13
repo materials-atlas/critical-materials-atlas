@@ -10,14 +10,22 @@
 <style>
   :root { --acc: #56713f; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
-  .table-wrap table { min-width: 29rem; }
+  .table-wrap table { min-width: 36rem; }
+  .table-wrap th[scope="row"] { min-width: 10rem; }
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
-  th[scope="row"] { font-weight: 600; }
+  th[scope="row"] { font-weight: 600; text-align: left; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  td { vertical-align: top; }
   article figure { margin: 1.2rem 0; }
-  article figure img { display: block; width: min(100%, 43rem); height: auto; }
-  article figure figcaption { margin-top: .4rem; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 32rem; max-width: 44rem; height: auto; }
+  ul.plain { padding-left: 1.1rem; } ul.plain li { margin: .4rem 0; }
+  .filed { border-top: 1px solid var(--line, #d9dee0); margin-top: 2.5rem; padding-top: 1rem; }
+  .filed details { margin: .6rem 0 1.2rem; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style>
 </head>
 <body>
@@ -29,92 +37,145 @@
   <div class="eyebrow">Food security · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">25 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · revised <time datetime="$date">$date_text</time> · first filed 25 November 2026 · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p><strong>Finding.</strong> Morocco held $ma_reserve of the phosphate-rock reserves reported by USGS and supplied $ma_mine of 2025 mine production. By net product mass, Moroccan origin accounted for $ma_rock of EU-27 external imports of natural phosphates and $ma_dap of imports of diammonium phosphate (DAP) in 2024. Reserves, mine output and import origins describe different dependencies. <a href="$usgs">USGS, Phosphate Rock</a>. <a href="$comext">Eurostat Comext</a>.</p>
-  <p>Phosphorus is essential to plants. Phosphate rock is the principal primary input for mineral phosphate fertilizers. Plants can also draw on phosphorus already in the soil, and on manure and recycled materials. The amount available varies with local conditions. One study finds that soil stocks and domestic rock reserves could soften the effect of a fertilizer trade disruption. <a href="$barbieri">Barbieri et al. (2022)</a>.</p>
+  <p>Phosphorus is essential to plants. Phosphate rock is mined and mostly turned into phosphoric acid by dissolving it in sulphuric acid; the acid is made into fertilisers such as diammonium phosphate (DAP), monoammonium phosphate (MAP) and compound NPK fertilisers, and superphosphates are made by treating rock with sulphuric or phosphoric acid. The EU buys at all three stages. This note puts the three stages on one basis, the tonnes of phosphorus pentoxide (P₂O₅) they carry, and sets out what the customs lines hold, what Europe's own mine and plants make, what happened to trade, prices and farm use from 2021 to 2023, and what the customs lines miss. Figures marked Modelled are computed beyond a division and carry a range. Plants also draw on phosphorus already in the soil, on manure and on recovered materials; one study finds that soil stocks and domestic rock reserves could soften the effect of a fertiliser trade disruption. <a href="$u_barbieri">Barbieri et al. (2022)</a>.</p>
 
-  <h2>Reserve geography differs from mine output</h2>
-  <p>USGS reports 73 billion tonnes of reserves and estimates 250 million tonnes of 2025 production. China accounted for $cn_mine of mine output and $cn_reserve of reported reserves. Its production figure covers large mines. USGS reports no imminent global shortage of phosphate rock. Reserves estimate what can be extracted economically under current conditions and change with prices, knowledge and technology. <a href="$usgs">USGS, Phosphate Rock</a>.</p>
-  <p>The 2026 table labels the reserve entry “Morocco” and gives no separate Western Sahara figure. A USGS yearbook previously reported the two together. The comparison uses the 2026 table as published. USGS editions up to 2021 labelled the same 50 billion tonnes “Morocco and Western Sahara”. The 2026 table does not allocate the estimate between territories; the yearbook puts the Bou Craa deposit at 800 million tonnes, about 2% of the total. <a href="$usgs_geography">USGS Minerals Yearbook, Morocco and Western Sahara</a>.</p>
-  <figure>
-    <a href="out/phosphate_reserves.png"><img src="out/phosphate_reserves.png" width="1078" height="644" loading="lazy" alt="Morocco leads reported reserves and China leads 2025 mining. Shares for all named countries are in the table."></a>
-    <figcaption class="note">Shares use the rounded USGS world totals. The figure shows selected countries.</figcaption>
-  </figure>
-  <p>The reserve Herfindahl–Hirschman Index (HHI) is $reserve_hhi points. The mining HHI is $mine_hhi points. HHI sums squared shares on a scale from zero to 10,000. These bounds use summed table entries and vary the allocation of the grouped “other countries” row. Shares in the table use the published world totals.</p>
-  <details>
-    <summary>All individually reported countries</summary>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="USGS phosphate reserves and mine production">
-    <table>
-      <caption>Million tonnes of phosphate rock. USGS 2026 edition, 2025 production estimates.</caption>
-      <thead><tr><th scope="col">Country</th><th scope="col">Reserves</th><th scope="col">World reserve share</th><th scope="col">Mine output</th><th scope="col">World output share</th></tr></thead>
-      <tbody>$mine_rows</tbody>
-    </table>
-    </div>
-  </details>
+<h2 id="findings">Findings</h2>
+<ul class="plain">
+<li><strong>Where the new phosphorus comes from (Modelled, on official statistics).</strong> On a P₂O₅ basis, in each year from 2019 to 2023, between $out_min and $out_max of the new phosphorus entering the EU economy came from mines outside the EU: it arrived as rock, as phosphoric acid or as finished fertiliser. The EU's one operating mine supplied the rest, $mine_min to $mine_max thousand tonnes of P₂O₅ a year (USGS estimate). In P₂O₅, rock imports converted at the grade of each origin were $rockdep_19 of the rock available to EU plants in 2019 and $rockdep_23 in 2023.</li>
+<li><strong>Why FAOSTAT gives 38.8% (official estimate).</strong> In FAOSTAT's balance for 2024, net imports of finished fertiliser were $fao24_ratio of apparent supply. That ratio counts fertiliser made in EU plants from imported rock and acid as EU production. Finished fertiliser was only $fs_min to $fs_max of the P₂O₅ the EU imported in 2019 to 2025; the rest came as rock and acid.</li>
+<li><strong>Imports by stage (official statistic).</strong> In 2024 the EU imported $rk24 thousand tonnes of phosphate rock ($rk24_u unground, $rk24_g ground), $acid24_kg thousand tonnes of phosphoric acid carrying $acid24_p thousand tonnes of P₂O₅ as declared to customs, and $dap24 thousand tonnes of DAP. Across the three stages, Morocco was the declared origin of $ma25 of imported P₂O₅ in 2025 and Russia of $ru25 (Modelled conversion).</li>
+<li><strong>The filed "Other finished" row (official statistic).</strong> The $of_kg thousand tonnes filed as one row in 2024 are six customs lines. NPK with more than 10% nitrogen is $npk_hi_kg thousand tonnes of them ($npk_hi_share). Russia's share of the six together is $of_ru; by line it runs from $of_ru_min to $of_ru_max. Their P₂O₅ content is about $of_p2o5 thousand tonnes (Modelled; one line measured).</li>
+<li><strong>The plants (official statistic and company statements).</strong> Lithuania's sold production of DAP was $lt_dap19 thousand tonnes in 2019, $lt_dap23 in 2023 and $lt_dap25 in 2025, against a capacity of 1 million tonnes a year of DAP, MAP and NPS reported for the Lifosa plant (press). The EU's sold production of phosphoric acid was $eu_acid19 thousand tonnes of P₂O₅ in 2019 and $eu_acid25 ± $eu_acid25_base in 2025, a total Eurostat rounds to a base of $eu_acid25_base. Of the $bref_n acid plants listed by the Commission in 2007, $bref_closed were already marked closed; the status today could be established for $bref_status_known of the other $bref_rest.</li>
+<li><strong>The record of 2021 to 2023 (official statistics and legal texts).</strong> DAP rose from $dap_jan21 USD a tonne in January 2021 to $dap_peak in April 2022. P₂O₅ imported at the three stages fell from $imp21 thousand tonnes in 2021 to $imp23 in 2023 (Modelled conversion), and DAP imports from $dap21 to $dap22 thousand tonnes between 2021 and 2022. FAOSTAT's farm use fell from $fu21 thousand tonnes of P₂O₅ in 2021 to $fu22 in 2022. No EU measure restricted imports of rock, acid, superphosphates, DAP or MAP until Regulation (EU) 2025/1227, which from 1 July 2025 put duties on DAP, MAP, NP and NPK from Russia and Belarus; rock, acid, superphosphates and PK remain outside it.</li>
+<li><strong>Outside fertiliser and outside these lines (EU-funded study, consultancy).</strong> In the EU, 86% of phosphate rock went to fertilisers, about 10% to animal feed supplements and about 4% to detergents and other chemicals (P₂O₅, average of 2012 to 2016). Phosphorus imported inside animal feed and food, put at nearly 800 thousand tonnes of P a year in a study cited by a consultancy, is not in these customs lines.</li>
+<li><strong>Not known.</strong> The P₂O₅ content of DAP, MAP, NPK and rock as shipped, the output of acid plants other than Finland's, stocks, and the P₂O₅ output of Finland's mine after 2023. <a href="#unknown">The list is below</a>.</li>
+</ul>
+<p class="note">Customs figures are EU-27 imports from outside the EU, declared net mass by declared origin, from $s_comext, update of 13 November 2026. Origin is the declared origin of the good, not of the rock inside it. Production is Eurostat sold production. <a href="data/README.md">Data tables and how they were made</a>.</p>
 
-  <h2>EU import origins vary by product</h2>
-  <p>Phosphate rock is processed into intermediates such as phosphoric acid and into finished fertilizers. Buyers can import either material for domestic processing or buy finished fertilizer. External trade in each product has a separate origin distribution. The customs origin of a finished fertilizer cannot identify the source of its rock.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="EU fertilizer import concentration by product">
+<h2 id="balance">Where the EU's new phosphorus comes from, 2019 to 2025</h2>
+<p>The balance below adds the EU's own mine output to imports at the three stages, each in tonnes of P₂O₅. It answers one question: of the phosphorus that entered the EU economy in a year, how much was mined in the EU? Phosphoric acid and the superphosphate and other phosphatic fertiliser lines carry a measured P₂O₅ quantity in the customs record. Rock is converted at the national P₂O₅ grade that USGS reports for the declared origin; with FAO's flat 30% instead, rock P₂O₅ in 2024 would be $rock24_p_fao rather than $rock24_p_usgs thousand tonnes. DAP, MAP, NPK, NP and PK are converted at FAO's default factors, with a range for one factor at a time. Exports are shown but not subtracted: the share counts what came in. Stocks are not measured.</p>
+$chart_inflow
+$balance_table
+<p>On this basis the share mined outside the EU was between $out_min and $out_max in each year from 2019 to 2023 (Modelled). For 2024 and 2025 the USGS table saved does not give Finland's P₂O₅ output; if it stayed within its 2019 to 2023 range of $mine_min to $mine_max thousand tonnes, the 2024 share would be $out24_lo to $out24_hi (Modelled). Rock alone, set against the rock available to EU plants (mine output plus rock imports less rock exports), gives an import dependence of $rockdep_19 in 2019 and $rockdep_23 in 2023. An EU-funded factsheet gives $scrreen_rel for phosphate rock as the 2016 to 2020 average, computed from Comext and PRODCOM. <a href="$u_scrreen">SCRREEN2 factsheet (2024), Table 1</a>.</p>
+<h3>How this differs from the net-import ratio of 38.8%</h3>
+<p>The filed note printed FAOSTAT's net imports over apparent supply as its measure of dependence: $fao24_ratio in 2024 and $fao23_ratio in 2023. FAOSTAT counts nutrients in finished fertilisers only. Its production line, $fao24_prod thousand tonnes of P₂O₅ in 2024, includes fertiliser made in EU plants from imported rock and imported acid; the EU's mine supplied $mine23 thousand tonnes in 2023, when FAOSTAT production was $fao23_prod. So the ratio measures dependence on imported finished fertiliser, not on phosphorus mined abroad. Both numbers are correct for their own question. FAOSTAT flags every EU production, import and export value as an estimate. $s_fao · $s_faonote.</p>
+$fao_table
+
+<h2 id="imports">Imports by stage, customs line and origin</h2>
+$lines_table
+<p>DAP imports fell from $dap21 thousand tonnes in 2021 to $dap22 in 2022 and recovered to $dap24 in 2024. Phosphoric acid varied least of the large lines. The rock lines have the lowest unit value in the chain, so a share of the chain by value differs from a share by mass; the table gives the 2024 euro per tonne beside the tonnes.</p>
+<h3>Ground and unground rock come from different places</h3>
+<p>The world trade table of the filed note showed the unground line alone. The EU imports more ground than unground rock, and the two lines have different origins: in 2021 the unground line ($rk21_u thousand tonnes) was led by $r21u_lead with $r21u_share, and the ground line ($rk21_g thousand tonnes) by $r21g_lead with $r21g_share. Lithuania was the largest importer of ground rock in 2021 and took no unground rock in any year from 2019 to 2025. From 2022 to 2024, $lb_lo to $lb_hi of the unground line was declared as of Lebanese origin; Lebanon has no entry in the USGS production table, and the rock may be Syrian (a consultancy chart labels it “Syria (reported as Lebanon)”; not verified).</p>
+$rock_table
+<h3>Origins in tonnes of P₂O₅</h3>
+<p>Russian rock is richer than Moroccan rock (USGS national grades of $ru_grade P₂O₅ against $ma_grade in 2019 to 2023), so Russia's share of imported rock is higher in P₂O₅ than in tonnes: in 2024, $ru_rock_kg of the rock tonnes and $ru_rock_p of its P₂O₅ (Modelled, at USGS national grades). Across the three stages, Morocco was the declared origin of $ma19 of imported P₂O₅ in 2019, $ma22 in 2022 and $ma25 in 2025; Russia of $ru19, $ru22 and $ru25. The European Commission wrote in November 2022: $q_com_origins <a href="$u_com2022_590">COM(2022) 590</a>.</p>
+$origin_p_table
+<h3>Which member states import</h3>
+$rock_members_table
+<p>Rock goes to a few member states. Lithuania's rock imports were $lt_rock21 thousand tonnes in 2021, $lt_rock22 in 2022, $lt_rock23 in 2023 and $lt_rock25 in 2025. Poland's fell from $pl_rock19 thousand tonnes in 2019 to $pl_rock21 in 2021; no source opened explains this. The largest importers of phosphoric acid in 2024 were, in thousand tonnes of P₂O₅ as declared: $acid_members. The largest importers of DAP in 2024 were, in thousand tonnes: $dap_members. $s_comext.</p>
+
+<h2 id="lines">What the customs lines hold</h2>
+<ul class="plain">
+<li><strong>Rock.</strong> Heading 2510 covers “Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk”, split only into unground and ground. It has no unit for P₂O₅ content, so the grade of what was shipped is not in the record.</li>
+<li><strong>Acid.</strong> Line 2809 20 00, “Phosphoric acid; polyphosphoric acids, whether or not chemically defined”, holds fertiliser-grade acid and purified acid of every strength in one line. It carries a second quantity in kilograms of P₂O₅. Fertiliser-grade and purified acid cannot be told apart in the EU record.</li>
+<li><strong>Superphosphates and other phosphatic fertilisers.</strong> Heading 3103 is split at 35% P₂O₅ since 1 January 2017, and its lines carry kilograms of P₂O₅.</li>
+<li><strong>DAP, MAP, NPK, NP and PK.</strong> Heading 3105 has no P₂O₅ quantity on any line. Line 3105 40 00 holds MAP “whether or not mixed with” DAP. NPK is split only into more than 10% nitrogen and 10% or less.</li>
+</ul>
+<p>The P₂O₅ quantity exists for four lines only (unit N, “KG OF DIPOSPHORUS [sic] PENTAOXIDE (P2O5)”). $s_su.</p>
+<h3>The six lines inside "Other finished"</h3>
+$of_table
+<p>The six lines add to the filed $of_kg thousand tonnes and Russia's $of_ru. They are different products with different origins: in 2024 NPK above 10% nitrogen came first from Russia, Norway and Morocco, while NP with nitrates was led by Saudi Arabia and PK by Serbia. Only other phosphatic fertilisers carry a measured P₂O₅ content ($of_measured thousand tonnes in 2024).</p>
+
+<h2 id="parameters">Nutrient content in practice</h2>
+<p>Where customs measures content, the default factors can be tested. FAO's 46% for superphosphates of 35% or more sits inside the EU average range, but superphosphates of Moroccan origin carried $ssp_ma in 2024 against $ssp_il from Israel. FAO's 20% for other phosphatic fertilisers is below every measured year ($op_min to $op_max). FAO writes: $q_fao $s_faonote.</p>
+$meas_table
+<p>DAP at 46% and MAP at 52% are FAO defaults, not measurements; the record has no content for them. For rock, the two official sources below give grades from $grade_lo to $grade_hi depending on origin; the conversion above uses the USGS national grade, which is the grade of a country's output and not of the cargo shipped to the EU. $usgs_note</p>
+$grade_table
+<p>$s_usgs_myb · <a href="$u_bref">European Commission BREF (2007), Table 5.2, p. 217</a>.</p>
+
+<h2 id="plants">Europe's own mine and plants</h2>
+<p>Finland has the EU's one phosphate mine in the sources opened. The operator describes Siilinjärvi in its 2026 site newsletter $q_yara_only ($q_yara_only_en); a consultancy wrote in 2025 that $q_fertecon_mine. Eurostat records sold production under the rock heading in Finland ($pc_rock_fi19 thousand tonnes in 2019) and, as confidential figures, in member states with no mine in the sources opened; the EU total was $pc_rock19 thousand tonnes in 2019 and about $pc_rock24 in 2024. Finland's sold production of rock is far below the mine's output of apatite concentrate (USGS), which is consistent with the concentrate going to the acid plant on the same site; sold production leaves out such use. What the sold quantities in other member states are, for instance ground imported rock, is not established.</p>
+$register_table
+<h3>What the plants sold</h3>
+$prodcom_table
+$chart_lt
+<p>Lithuania's DAP output and its rock imports rose and fell together from 2021 to 2025. Sold production fell from $lt_dap19 thousand tonnes in 2019 to $lt_dap23 in 2023 and returned to $lt_dap25 in 2025, while rock imports went from $lt_rock21 thousand tonnes in 2021, $lt_ru21 of them Russian, to $lt_rock23 in 2023, none Russian, and back to $lt_rock25 in 2025, $lt_ru25 Russian. A consultancy wrote in 2025 that $q_fertecon_idle. <a href="$u_fertecon">Fertecon (2025), p. 3</a>. Lithuania's DAP output alone was below the plant's stated capacity for DAP, MAP and NPS together in every year; capacity is a statement of what the plant could make, not of what it made.</p>
+<details>
+<summary>The 17 phosphoric acid plants listed by the Commission in 2007</summary>
+<p>The 2007 reference document is the only official list of EU acid plants found. It printed $bref_n plants with $bref_total thousand tonnes of P₂O₅ capacity a year, $bref_closed of them already marked closed ($bref_open_total thousand tonnes in the rest). It also wrote: $q_bref For $bref_unknown of the plants, no source opened states whether they still make acid. $s_bref.</p>
+$bref_table
+</details>
+
+<h2 id="record">The record of 2021 to 2023</h2>
+<p>The filed note modelled a cut in Moroccan DAP with assumed replacement rates. The record of 2021 to 2023 shows what happened when supply was disturbed. It shows timing and amounts; it does not show causes, and no causal claim is made beyond what a source states.</p>
+<h3>Prices</h3>
+$chart_prices
+<p>DAP f.o.b. US Gulf rose from $dap_jan21 USD a tonne in January 2021 to $dap_peak in April 2022, fell to $dap_jun23 in June 2023 and stood at $dap_last in $last_month. Rock f.o.b. North Africa rose from $rock_jan21 in January 2021 to $rock_peak in September 2023 and was $rock_dec23 in December 2023. The rock series then shows the same value, 152.5, in every month from $flat_from to $flat_to, $flat_n months; the World Bank notes that it corrected the rock series for 2023 and 2024 in March 2026. The Commission wrote in November 2022 that fertiliser prices were, in September 2022, $q_com_dap against the 2016 to 2020 average. $s_wb · <a href="$u_com2022_590">COM(2022) 590</a>.</p>
+<h3>Measures: which lines each one covered</h3>
+$measures_table
+<p>The Belarus measures of 2021 and 2022 listed NPK, PK and some other compound fertilisers among “potash” products; the Russia measure of April 2022 set yearly quotas for potash and for compound fertilisers under 3105 20, 3105 60 and 3105 90. DAP and MAP appear in the 2022 Russia regulation only in the list of goods for which port access was allowed (Annex XXIV). No EU text opened restricted imports of rock, acid, superphosphates, DAP or MAP before Regulation (EU) 2025/1227; this was checked against the consolidated sanctions regulation as of 27 November 2026 (<a href="$u_reg_2014_833">Regulation 833/2014, consolidated</a>). The 2025 duties rise in steps to $q_2025_last Exporters acted too. Russia set an export quota for compound fertilisers including DAP and MAP from December 2021 to May 2022: $q_ru_1910 (5.35 million tonnes). For China no official text was obtained; press reports said producers had agreed to $china1 ($s_china1), and an analyst said in July 2022 that $china2 ($s_china2).</p>
+<h3>Trade</h3>
+$dap_half_table
+<p>P₂O₅ imported at the three stages fell from $imp21 thousand tonnes in 2021 to $imp22 in 2022 and $imp23 in 2023, and was $imp24 in 2024 (Modelled conversion; $imp19 in 2019). DAP imports were lowest in $dap_half_lo. Belarus shipped $by_npk_21h1 thousand tonnes of NPK with 10% nitrogen or less to the EU in the first half of 2021, $by_npk_22h1 in the first half of 2022 and none from the second half of 2022. Belarusian NP of the line not named in the bans (3105 59) rose from $by_np_21 thousand tonnes in 2021 to $by_np_22 in 2022 and was $by_np_23 in 2023. Russian NPK with more than 10% nitrogen was $ru_npk_jun25 thousand tonnes in June 2025 and $ru_npk_jul25 in July 2025, the month the 2025 duties began; Russian DAP was $ru_dap25 thousand tonnes in 2025 and $ru_dap26h1 in the first half of 2026. The record gives the timing; it does not state the cause. $s_comext.</p>
+<h3>Farm use</h3>
+$use_table
+<p>FAOSTAT's agricultural use for the EU fell from $fu21 thousand tonnes of P₂O₅ in 2021 to $fu22 in 2022, then rose to $fu23 in 2023 and $fu24 in 2024. Eurostat's national data, summed over $n_use member states, give $eu21 thousand tonnes of P in 2021, $eu22 in 2022, $eu23 in 2023 and $eu24 in 2024, with several values for 2022 to 2024 flagged provisional or estimated. The largest falls from 2021 to 2023 were $use_falls. The two series differ in level; both fell. $s_fao · $s_use.</p>
+<p>The Commission wrote in November 2022: $q_com_imports <a href="$u_com2022_590">COM(2022) 590</a>. Its 68% for phosphate is a share of consumption with its own method, and is not comparable with the balance above.</p>
+
+<h2 id="beyond">Phosphorus outside fertiliser and outside these lines</h2>
+<ul class="plain">
+<li><strong>Uses (EU-funded study).</strong> $q_scrreen_fert $q_scrreen_feed. $q_scrreen_chem The shares are of phosphate rock in P₂O₅, averages of 2012 to 2016 drawn from the European Sustainable Phosphorus Platform. <a href="$u_scrreen">SCRREEN2 factsheet (2024)</a>.</li>
+<li><strong>Feed phosphates.</strong> The EU imported $feed_list thousand tonnes of calcium phosphates (lines 2835 25 and 2835 26, used mostly in feed) from outside the EU. These lines have no P₂O₅ quantity and are not in the balance above.</li>
+<li><strong>Phosphorus inside traded feed and food.</strong> A consultancy paper of 2025, citing a 2016 study, writes: $q_fertecon_embedded. That phosphorus is declared under the lines of the feed and food, not under these lines. <a href="$u_fertecon">Fertecon (2025)</a>.</li>
+<li><strong>Batteries.</strong> The IEA writes of purified phosphoric acid for lithium iron phosphate cathodes: $q_iea_ppa, with China at $q_iea_china. The Joint Research Centre writes: $q_jrc No official tonnage of EU phosphorus going to batteries was found. <a href="$u_iea">IEA (2025)</a> · <a href="$u_jrc">JRC (2023), p. 28</a>.</li>
+</ul>
+<h3>What the conversion leaves open (Modelled)</h3>
+<p>Changing one factor at a time for the lines without a measured content (MAP 46% to 52%, NPK 10% to 20%, NP 15% to 25%, PK 10% to 30%) puts finished-fertiliser imports at $fr21 thousand tonnes of P₂O₅ in 2021 and $fr24 in 2024. Using FAO's flat 30% for rock in place of the grade of each origin lowers rock P₂O₅ by $fao_rock_lo to $fao_rock_hi depending on the year. The share mined outside the EU moves by at most $out_move percentage points either way; the range is in the balance table.</p>
+
+<h2 id="unknown">What is not known</h2>
+<ul class="plain">
+<li>The P₂O₅ content of rock, DAP, MAP, NPK, NP and PK as shipped: the customs record has none, and IFASTAT, which holds industry data, needs a membership.</li>
+<li>The output and status of most acid plants: Eurostat keeps most member states confidential, and of the $bref_rest plants listed in 2007 and not then marked closed, the status today is established for $bref_status_known.</li>
+<li>The P₂O₅ output of Finland's mine in 2024 and 2025, and how long the 2026 wall collapse halted the mine.</li>
+<li>Stocks at ports, plants and farms in 2021 to 2023.</li>
+<li>Whether rock declared as Lebanese is Syrian, and why Poland's rock imports fell between 2019 and 2021.</li>
+<li>Official Chinese texts on fertiliser export inspections and quotas; only press reports were obtained.</li>
+</ul>
+
+<h2 id="world">Reserves and mine output worldwide</h2>
+<p>Morocco held $ma_reserve of the phosphate-rock reserves reported by USGS and supplied $ma_mine of 2025 mine production. USGS reports 73 billion tonnes of reserves and estimates 250 million tonnes of 2025 production. China accounted for $cn_mine of mine output and $cn_reserve of reported reserves. Its production figure covers large mines. USGS reports no imminent global shortage of phosphate rock. Reserves estimate what can be extracted economically under current conditions and change with prices, knowledge and technology. Reserves, mine output and import origins describe different dependencies. <a href="$u_usgs">USGS, Phosphate Rock</a>.</p>
+<p>The 2026 table labels the reserve entry “Morocco” and gives no separate Western Sahara figure. USGS editions up to 2021 labelled the same 50 billion tonnes “Morocco and Western Sahara”. The 2026 table does not allocate the estimate between territories; the yearbook puts the Bou Craa deposit at 800 million tonnes, 1.6% of the 50 billion tonnes. <a href="$u_usgs_geography">USGS Minerals Yearbook, Morocco and Western Sahara</a>.</p>
+$chart_reserves
+<p>The reserve Herfindahl–Hirschman Index (HHI) is $reserve_hhi points. The mining HHI is $mine_hhi points. HHI sums squared shares on a scale from zero to 10,000. These bounds use summed table entries and vary the allocation of the grouped “other countries” row. Shares in the table use the published world totals.</p>
+<details>
+  <summary>All individually reported countries</summary>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="USGS phosphate reserves and mine production">
   <table>
-    <caption>EU-27 extra-EU imports. Net tonnes of product. HHI uses origin shares by mass.</caption>
-    <thead><tr><th scope="col">Product group</th><th scope="col">2024 tonnes</th><th scope="col">Top named origin</th><th scope="col">2024 share</th><th scope="col">2024 HHI</th><th scope="col">2023 HHI</th><th scope="col">2024 unnamed share</th></tr></thead>
-    <tbody>$eu_rows</tbody>
+    <caption>Million tonnes of phosphate rock. USGS 2026 edition, 2025 production estimates.</caption>
+    <thead><tr><th scope="col">Country</th><th scope="col" class="n">Reserves</th><th scope="col" class="n">World reserve share</th><th scope="col" class="n">Mine output</th><th scope="col" class="n">World output share</th></tr></thead>
+    <tbody>$mine_rows</tbody>
   </table>
   </div>
-  <figure>
-    <a href="out/phosphate_origins.png"><img src="out/phosphate_origins.png" width="1078" height="644" loading="lazy" alt="EU supplier concentration varies by product group in both 2023 and 2024. DAP and acid are more concentrated than natural phosphates. The table gives the values."></a>
-    <figcaption class="note">Eurostat concentration uses net product mass within each group. The values do not measure production capacity.</figcaption>
-  </figure>
-  <p>Named and unnamed origin quantities and values reconcile to the official extra-EU totals for the selected codes. HHI ranges show how unknown origin mass could affect the result. The code list covers selected raw materials, intermediates and fertilizers. It omits residual and small-package headings with ambiguous composition. In HS 2017, the old superphosphate code 310310 splits into 310311 and 310319. <a href="$hs2017">World Customs Organization classification change</a>. <a href="products.csv">Product classification</a>. <a href="out/phosphate_comext.json">Comext observations and query</a>.</p>
-  <p>Product tonnes do not measure nutrient tonnes. A tonne of 18-46-0 DAP contains about 201 kg of elemental phosphorus. Applying a 46% P₂O₅ grade to DAP and either 46% (the DAP grade, for the mixtures in that heading) or 52% (the most common MAP grade) to the MAP and mixtures heading gives $grade_low or $grade_high tonnes of elemental phosphorus across these two 2024 import categories. These are grade illustrations. Customs records do not identify actual grades, and the assumptions are not uncertainty limits. Rock, acid and other mixtures need their own conversion factors. Adding flows across stages can count the same phosphorus twice. <a href="$dap_grade">DAP product specification</a>. <a href="$map_grade">MAP product specification</a>.</p>
+</details>
 
-  <h2>Fertilizer use and apparent supply</h2>
-  <p>FAOSTAT reports production, trade and agricultural use in nutrient tonnes. For the EU-27, outside imports minus outside exports measure net trade across the bloc boundary. Production plus net trade gives apparent supply. The gap between apparent supply and reported agricultural use remains unallocated. Stocks, non-agricultural use, estimation and reporting differences could contribute to it. The ratio below uses apparent supply as its denominator. <a href="$faostat_method">FAOSTAT Fertilizers by Nutrient methodology</a>.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="FAOSTAT EU phosphate nutrient indicators">
-  <table>
-    <caption>EU-27, million tonnes P₂O₅. Trade excludes intra-EU flows.</caption>
-    <thead><tr><th scope="col">Year</th><th scope="col">Production</th><th scope="col">Imports</th><th scope="col">Exports</th><th scope="col">Apparent supply</th><th scope="col">Agricultural use</th><th scope="col">Unallocated gap</th><th scope="col">Net imports / apparent supply</th></tr></thead>
-    <tbody>$fao_rows</tbody>
-  </table>
-  </div>
-  <figure>
-    <a href="out/phosphate_balance.png"><img src="out/phosphate_balance.png" width="1078" height="644" loading="lazy" alt="Apparent P2O5 supply exceeds reported EU agricultural use in both years. The gap widened in 2024."></a>
-    <figcaption class="note">The FAOSTAT series count nutrients in finished fertilizers and leave out rock and intermediates such as phosphoric acid, so their coverage differs from the selected Comext codes. FAOSTAT flags the EU production and trade figures as estimates. The difference between the two bars is unallocated.</figcaption>
-  </figure>
+<h2>Appendix: world trade by value</h2>
+<p>This table, kept from the filed note, answers a narrower question: which country led world exports of five products by value. It does not measure any importer's exposure; the sections above do that for the EU. The BACI extract uses nominal US dollars and reconciled bilateral trade. Potassium chloride and elemental phosphorus are comparators outside the phosphorus fertiliser balance. <a href="$u_baci">CEPII BACI V202601</a>.</p>
+<div id="static-trade" class="control" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$trade_year</b></div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="World trade value by product">
+<table>
+  <caption>World BACI exports. Values remain separate by customs heading. The evidence JSON includes export HHI.</caption>
+  <thead><tr><th scope="col">Product</th><th scope="col">Export value</th><th scope="col">Leading exporter</th><th scope="col">Boundary</th></tr></thead>
+  <tbody id="trade-body">$trade_rows</tbody>
+</table>
+</div>
 
-  <h2>A DAP import interruption</h2>
-  <p><strong>Modelled.</strong> The 2024 baseline is $scenario_baseline tonnes of external DAP imports. Cutting the largest named origin’s deliveries ($scenario_origin) by half removes $scenario_lost tonnes over the model year. The table varies replacement of the lost imports. Replacement rates are assumptions. The model covers one product and does not estimate plant capacity, inventories, demand response, unmet farm demand or crop effects.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Modelled DAP import gap">
-  <table>
-    <caption>Hypothetical full-year DAP import gaps, at the 2024 baseline.</caption>
-    <thead><tr><th scope="col">Lost flow replaced</th><th scope="col">Remaining gap in DAP tonnes</th><th scope="col">Share of baseline external DAP imports</th></tr></thead>
-    <tbody>$scenario_rows</tbody>
-  </table>
-  </div>
-  <figure>
-    <a href="out/phosphate_dap_scenario.png"><img src="out/phosphate_dap_scenario.png" width="1078" height="644" loading="lazy" alt="Under the stated DAP import shock, the gross import gap falls as the assumed replacement increases. The three scenarios are tabulated above."></a>
-    <figcaption class="note">The scenarios illustrate how reallocation changes one customs-flow gap.</figcaption>
-  </figure>
+<h2>Evidence and reproduction</h2>
+<p>The <a href="PRODUCTION.md">claim register</a> records every claim of the filed note and its disposition. The <a href="README.md">methods and reproduction commands</a> explain each calculation. The tables behind this page are in <a href="data/README.md">data/</a>, with the transcribed quotations, factors and plant entries in <a href="evidence_inputs.json">evidence_inputs.json</a>. Download the <a href="usgs_2025.csv">USGS table</a>, <a href="out/phosphate_comext.json">Comext snapshot</a> and <a href="out/phosphate_faostat.json">FAOSTAT snapshot</a> of the filed note, the <a href="out/phosphate_chain.json">derived tables</a> or the <a href="out/phosphate_trade.json">original BACI extract</a>. Earlier research reconstructed national phosphate flows, mapped product-level trade networks and traced phosphorus in food exports. <a href="$u_raddant">Raddant et al. (2025)</a> · <a href="$u_hirner">Hirner et al. (2026)</a> · <a href="$u_barbieri">Barbieri et al. (2022)</a>.</p>
 
-  <h2>Worldwide trade context</h2>
-  <p>The original BACI extract covers five products. The 2024 snapshot below uses nominal US dollars and reconciled bilateral trade. HHI measures the concentration of exporters by trade value. Potassium chloride and elemental phosphorus are comparators outside the phosphorus fertilizer balance. The broader EU quantity table uses a different geography, product scope and measure. <a href="$baci">CEPII BACI V202601</a>.</p>
-  <div id="static-trade" class="control" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$trade_year</b></div>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="World trade value by product">
-  <table>
-    <caption>World BACI exports. Values remain separate by customs heading. The evidence JSON includes export HHI.</caption>
-    <thead><tr><th scope="col">Product</th><th scope="col">Export value</th><th scope="col">Leading exporter</th><th scope="col">Boundary</th></tr></thead>
-    <tbody id="trade-body">$trade_rows</tbody>
-  </table>
-  </div>
-
-  <h2>What remains unresolved</h2>
-  <p>Earlier research reconstructed national phosphate flows, mapped global product-level trade networks and estimated the phosphorus associated with food exports. This note shows how the answer changes across specific public series for one importing bloc. A global flow account would need matched bilateral quantities, grade data, conversion yields, re-exports and changes in inventories. Processing capacity and spare supply would need independent evidence to identify a binding stage. <a href="$raddant">Raddant et al. (2025)</a>. <a href="$hirner">Hirner et al. (2026)</a>. <a href="$barbieri">Barbieri et al. (2022)</a>.</p>
-  <p>Each policy acts on a different part of the chain. Source diversification changes the origin mix. Inventory can bridge a temporary gap if stocks are available where they are needed. Recovery and nutrient-use efficiency can reduce demand for newly mined rock. Their relative effects remain open for testing.</p>
-
-  <h2>Evidence and reproduction</h2>
-  <p>The <a href="PRODUCTION.md">claim register</a> records corrections and remaining gaps. The <a href="README.md">methods and reproduction commands</a> explain the raw and derived data. Download the <a href="usgs_2025.csv">USGS table</a>, <a href="out/phosphate_comext.json">Comext snapshot</a>, <a href="out/phosphate_faostat.json">FAOSTAT snapshot</a>, <a href="out/phosphate_chain.json">derived tables</a> or <a href="out/phosphate_trade.json">original BACI extract</a>.</p>
+$filed
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../ammonia-chain/ammonia-chain">Ammonia chain</a></div><div><h4>Evidence</h4><a href="out/phosphate_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

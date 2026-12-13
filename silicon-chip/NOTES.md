@@ -1,5 +1,14 @@
 # Semiconductor-chain interpretation notes
 
+## Rebuild of 13 December 2026
+
+The interpretation below, of 24 November 2026, read the chain from world estimates and left the second question (how
+easily a buyer could replace a supplier) unanswered; it is superseded where the page now shows Europe's own trade,
+production and plants, the published statements on qualification, spare capacity and replacement times, and the
+record of the gallium and germanium controls. The reasons for refusing a price filter on mixed customs lines still
+hold; what changed is that the EU split its doped-silicon line on 1 January 2026, so photovoltaic wafers can now be
+taken out of the wafer line, and the page uses that split, with a Modelled estimate for 2025.
+
 ## Why the first silicon-to-chip story was rejected
 
 The original draft tried to use two customs codes as downstream production
@@ -26,40 +35,21 @@ The study follows four physically distinct stages:
 4. front-end wafer fabrication.
 
 For each stage it asks separately: where is it physically made, which firms
-control supply, and what—if anything—can customs data show?
-
-## What the longer view changes
-
-The chain does not have one permanent geographic centre.
-
-- In 1990, the United States and Europe held most reported commercial capacity
-  among fabs using 200 mm and larger wafers. By the 2020s, most capacity was in
-  East Asia.
-- The 2025 leader depends on the chip: Taiwan leads advanced logic, Korea leads
-  commodity memory, and China leads power/discrete, analog, and mature logic.
-- Worldwide blank-wafer shipment area grew over 2007–2025 but moved through the
-  2009 contraction, the 2019 slowdown, the 2022 peak, and a 2023–2024 correction.
-- Upstream snapshots tell a different story again: China dominates ordinary
-  silicon metal, the United States and Germany lead in electronic-grade
-  polysilicon, and Japanese firms lead blank semiconductor wafers.
-
-Concentration varies by stage, by company and by chip type. Assessing whether
-a supplier can be replaced requires customer qualification, available capacity
-and lead-time evidence.
+control supply, and what, if anything, can customs data show?
 
 ## Evidence gaps kept visible
 
 No comparable open annual country series was found for electronic-grade
-polysilicon or blank semiconductor-wafer production. The page uses dated
-snapshots for those stages and says so. This is preferable to manufacturing a
-long series from mixed trade lines.
+polysilicon or blank semiconductor-wafer production. Japan's production
+statistics published both, wafers by diameter, for 2017 and 2018 only.
 
 ## Rules to reuse for solar, magnets, batteries, and other product chains
 
 1. Define the physical transformation before choosing a dataset.
-2. Prefer production or capacity for “who makes it.”
+2. Prefer production or capacity for "who makes it."
 3. Show ownership separately when company concentration matters.
-4. Use customs data only at the specificity actually present in the code.
+4. Use customs data only at the specificity actually present in the code, and look for finer national lines and
+   recent splits before calling a line a basket.
 5. Put years, units, scope, and forecast status beside every measure.
 6. Extend the period as far as comparable evidence permits; show gaps rather
    than splicing incompatible measures into a false history.

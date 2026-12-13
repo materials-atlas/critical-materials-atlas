@@ -1,5 +1,7 @@
 # Aerospace-chain interpretation notes
 
+13 December 2026. The interpretation below, from the original pilot, is superseded by the [study of 13 December 2026](aerospace-chain.html): concentration is now measured on sponge output, the "qualified base" is shown to be a list of countries in the sources rather than a measured grade, and the risk is read from the record of the Russian episode rather than from scenarios. The [claim register](PRODUCTION.md) gives each claim's disposition.
+
 25 November 2026. These notes preserve the original pilot's interpretation. The [claim register](PRODUCTION.md) records the later withdrawals and corrections. See the [civil aero-engine study](aerospace-chain.html#second-review) for the follow-up on access and disruption.
 
 ## The claim the pilot makes

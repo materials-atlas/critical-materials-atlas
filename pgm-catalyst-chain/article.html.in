@@ -9,12 +9,22 @@
 <style>
   :root { --acc: #15323a; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
-  .table-wrap table { min-width: 30rem; }
+  .table-wrap table { min-width: 34rem; }
+  .table-wrap th[scope="row"] { min-width: 9rem; }
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
   th[scope="row"] { font-weight: 600; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  td.n { white-space: nowrap; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 32rem; max-width: 44rem; height: auto; }
+  ul.plain { padding-left: 1.1rem; } ul.plain li { margin: .35rem 0; }
+  .filed { border-top: 1px solid var(--line, #d9dee0); margin-top: 2.5rem; padding-top: 1rem; }
+  .filed details { margin: .6rem 0 1.2rem; }
+  .cls { font-size: .8rem; color: var(--mut); }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style>
 </head>
 <body>
@@ -26,14 +36,86 @@
   <div class="eyebrow">Platinum-group metals · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">25 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · revised <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Platinum, palladium and rhodium are mined together, refined together and used mainly in vehicle exhaust catalysts. They are often treated as one material. This note sets out what public sources show for each metal separately: where it is mined, how much comes back from recycling, how much of its demand is automotive, and what the customs records can and cannot show.</p>
-  <p><strong>Finding.</strong> In 2025 South Africa supplied $pt_sa_share of primary platinum and $rh_sa_share of primary rhodium, but $pd_sa_share of primary palladium, where Russia led with $pd_ru_share. Vehicles took $pt_auto_share of platinum demand, $pd_auto_share of palladium demand and $rh_auto_share of rhodium demand. All three markets drew down stocks in 2025. A single figure for the group hides these differences. $jm</p>
+  <p>Platinum, palladium and rhodium are mined together and refined together, and vehicle exhaust catalysts are their largest use: $pt_auto_share of platinum demand in 2025, $pd_auto_share of palladium and $rh_auto_share of rhodium. This note gives each metal's figures separately and then follows them into Europe: what the EU imports and exports under each customs line, what its own plants sell, who refines and recycles the metals and how much they say they process, what the producers' mine plans imply to 2035, how many cars without an engine are already sold, how much metal comes back from scrapped vehicles, and what the records show for Russian palladium and for prices since 2022. Figures marked Modelled are computed from stated assumptions and given with a range that moves one assumption at a time.</p>
 
-  <h2>Mine production differs by metal</h2>
-  <p>USGS publishes mine production for platinum and palladium by country, and reserves for the group as a whole. South Africa mined $usgs_pt_sa of the world's platinum in 2024 and Russia $usgs_pt_ru. For palladium the order is reversed: Russia $usgs_pd_ru, South Africa $usgs_pd_sa. Zimbabwe, Canada and the United States supplied most of the rest. USGS gives no mine production by country for rhodium. $mcs2026</p>
+  <h2 id="findings">Findings</h2>
+  <ul class="plain">
+    <li><strong>Supply by metal.</strong> In 2025 South Africa supplied $pt_sa_share of primary platinum and $rh_sa_share of primary rhodium, but $pd_sa_share of primary palladium, where Russia led with $pd_ru_share. Vehicles took $pt_auto_share of platinum demand, $pd_auto_share of palladium demand and $rh_auto_share of rhodium demand. <span class="cls">Company estimate (Johnson Matthey).</span></li>
+    <li><strong>Russian palladium in Europe.</strong> EU imports of palladium declared as of Russian origin fell from $ru_2019 tonnes of metal in 2019 ($ru_share_2019 of imports from outside the EU) to $ru_2025 tonnes in 2025 ($ru_share_2025). Germany's imports from Russia were $de_ru_2021 tonnes in 2021, close to 480 kg in $de_months_480 of the $de_window_months months from April 2022 to December 2024 in which it recorded any, and nil from January 2025. Italy took all $it_ru_2025 tonnes of the 2025 Russian-origin palladium and $it_2026 tonnes in the months of 2026 published so far. <span class="cls">Official statistic (Eurostat Comext), grams of metal.</span></li>
+    <li><strong>The measures.</strong> The London Platinum and Palladium Market suspended the two Russian refiners on 8 April 2022; the United Kingdom's 35 percentage point additional duty on platinum-group metals from Russia took effect on 20 July 2022; the United States set a final dumping margin of 132.83% on 1 May 2026, after a petition of 30 July 2025. The EU's sanctions regulation could not be opened by script (the site refused automated requests); EU customs records show Russian-origin palladium imported in every year to 2025. <span class="cls">Official status and industry body notices.</span></li>
+    <li><strong>Prices.</strong> The monthly average palladium price peaked at $$$pd_peak per troy ounce in $pd_peak_month and fell $pd_fall to $$$pd_low in $pd_low_month. Rhodium fell $rh_fall from $$$rh_peak ($rh_peak_month) to $$$rh_low ($rh_low_month). Platinum's monthly average stayed between $$$pt_low_to_2024 and $$$pt_high_to_2024 from July 2017 to the end of 2024, then rose to $$$pt_peak in $pt_peak_month. <span class="cls">Official statistic (USGS, relaying dealer quotes).</span></li>
+    <li><strong>Converters and scrap.</strong> The EU imported $cv_imp_2025 tonnes of catalytic converters and particulate filters in 2025, $cv_za_share_2025 of it from South Africa by mass, and exported $cv_exp_2025 tonnes. Germany took $cv_de_2025 tonnes, $cv_de_za_2025 of them from South Africa. Belgium imported $sc_be_2025 tonnes of platinum-group-metal waste and scrap, $sc_be_za_2025 from South Africa. These are masses of the whole goods: the metal inside is not recorded. <span class="cls">Official statistic.</span></li>
+    <li><strong>Europe's own output.</strong> EU plants sold $pc_pd_2024 tonnes of palladium (a Eurostat estimate), $pc_pt_2024 of platinum and $pc_rh_2024 of rhodium (an estimate) in 2024, and the EU exported more platinum and rhodium than it imported in 2025. <span class="cls">Official statistic (PRODCOM estimate; Comext).</span></li>
+    <li><strong>Refiners.</strong> USGS gives the annual capacity of the four South African precious-metal refineries it lists as $cap_pt tonnes of platinum and $cap_pd of palladium (2022), against the country's mine output of $sa_mine_pt_2024 and $sa_mine_pd_2024 tonnes in 2024. Valterra Platinum's precious metals refinery produced $vt_incl_toll million ounces of refined platinum-group metals in 2025, including toll refining and counting gold as the company does; Impala's refineries at Springs produced $im_impala million 6E ounces for Impala and $im_irs million for group companies and third parties in its 2025 financial year. Northam's metal is toll-refined by Heraeus in Germany and Johnson Matthey in the United Kingdom. $lppm_pd_eu of the $lppm_pd_total refiners on the London palladium list are in the EU. <span class="cls">Official estimate (USGS); company statements; industry body list.</span></li>
+    <li><strong>Mine plans to 2035.</strong> <span class="conf estimate">Modelled</span> Holding each mine to its published plan, world primary supply in 2035 is $sp_pt_change for platinum and $sp_pd_change for palladium than in 2025 ($sp_pt_range and $sp_pd_range when one assumption moves). The World Platinum Investment Council's guidance-based outlook, an industry body's, has both close to flat to 2030.</li>
+    <li><strong>Autocatalyst demand.</strong> Battery-electric cars were $bev_2021 of new cars registered in the EU in 2021 and $bev_2025 in 2025. <span class="conf estimate">Modelled</span> On the IEA's statement of about half of global car sales electric in 2035, automotive demand for each metal would be about $dm_central_2035 lower in 2035 than in 2025 ($dm_lo to $dm_hi), a fall of about $dm_pd_2035_t tonnes of palladium, more than the $sp_pd_change_t tonnes by which the mine plans lower palladium supply.</li>
+    <li><strong>Recycling.</strong> Recovered palladium from vehicle scrap fell $rec_pd_fall from 2019 to 2023 and recovered part of the fall in 2025; the EU's count of end-of-life vehicles fell from $elv_2019 million (2019) to $elv_2023 million (2023). <span class="cls">Company estimate; official statistic.</span></li>
+    <li><strong>Not known.</strong> Refining capacity outside South Africa, the metal inside traded converters and scrap, recyclers' tonnages in Europe, and global car sales by powertrain in a downloadable form. <a href="#unknown">The list is below</a>.</li>
+  </ul>
+  <p class="note">Customs figures are Eurostat Comext, EU-27 trade with countries outside the EU, update of 13 November 2026. For the three metal lines the quantity is the supplementary unit, grams of metal; other lines are net mass of the whole article. Declared origin is the origin of the good, not of its inputs. $comext <a href="data/README.md">Data tables and scripts</a>.</p>
+
+  <h2 id="europe">What Europe imports, exports and makes</h2>
+  <p>The table answers which platinum-group goods cross the EU border and in which direction. In 2025 the EU imported $pt_imp_2025 tonnes of platinum and exported $pt_exp_2025; imported $rh_imp_2025 tonnes of rhodium and exported $rh_exp_2025; and imported $pd_imp_2025 tonnes of palladium against exports of $pd_exp_2025. By mass of metal it was a net exporter of platinum and rhodium and a net importer of palladium. The trade records do not show where the exported metal was refined or from what.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU trade by customs line">
+    <table>
+      <caption>EU-27 trade with countries outside the EU. Tonnes (metal for the first three lines, net mass for the others); value of 2025 imports in million euros; leading origin by mass with its share of the line's 2025 imports. Net is imports minus exports. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Customs line</th><th scope="col" class="n">Imports 2022</th><th scope="col" class="n">Imports 2025</th><th scope="col" class="n">€ million 2025</th><th scope="col">Leading origin 2025</th><th scope="col" class="n">Exports 2025</th><th scope="col" class="n">Net 2025</th></tr></thead>
+      <tbody>
+$eu_trade_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Which member states receive these goods from outside the EU, with each one's largest declared origin, is in the next table. Trade between member states is left out of both tables.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Importing member states">
+    <table>
+      <caption>The three largest importing member states by mass in 2025, imports from outside the EU: tonnes, share of the EU's extra-EU imports, and the member's largest declared origin with its tonnes. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Customs line</th><th scope="col">First</th><th scope="col">Second</th><th scope="col">Third</th></tr></thead>
+      <tbody>
+$member_rows
+      </tbody>
+    </table>
+  </div>
+  <p>EU plants report what they sell. PRODCOM sold production, a national survey compiled by Eurostat, puts EU output in 2024 at $pc_pd_2024 tonnes of palladium (an Eurostat estimate; Italy $pc_pd_it_2024 and Germany $pc_pd_de_2024 tonnes as published), $pc_pt_2024 tonnes of platinum and $pc_rh_2024 tonnes of rhodium, and $pc_conv_2024 million catalytic converters and particulate filters, of which Germany $pc_conv_de_2024 million. The 2025 converter figure is printed as $pc_conv_2025 million, rounded by Eurostat to the nearest 0.9 million; the jump from 2024 is in the source and is not explained there. Several member states' figures are confidential in every year, so the national rows do not add to the EU total. $prodcom</p>
+
+  <h2 id="customs">What the customs lines hold</h2>
+  <p>The three metal lines each hold one metal, unwrought or in powder form, and count it in grams: platinum (7110 11), palladium (7110 21) and rhodium (7110 31). Alloys go to the metal that predominates by weight. The gauze line, 7115 10, holds catalysts in the form of wire cloth or grill of any platinum-group metal. Vehicle catalytic converters and particulate filters have had their own line, CN 8421 32 00, only since 1 January 2022; before that they were in a wider line for gas-filtering equipment. Supported catalysts with a precious metal as the active substance are CN 3815 12 00, and spent catalysts and other platinum-bearing waste for recovery are CN 7112 92 00. None of these four lines records the metal inside. $wco_ch71 $wco_2022</p>
+  <ul class="plain">
+    <li><strong>Converters.</strong> Imports were valued at about €$cv_eur_kg_imp per kilogram in 2025. South Africa's share of EU imports by mass fell from $cv_za_share_2022 in 2022 to $cv_za_share_2025 in 2025, while North Macedonia rose to $cv_mk_2025 tonnes. The EU exported $cv_exp_2025 tonnes in 2025, to $cv_exp_dest and other destinations, a net export of $cv_net_exp_2025 tonnes. The record names countries, not plants.</li>
+    <li><strong>Supported catalysts.</strong> The EU imported $sk_imp_2025 tonnes in 2025, $sk_mk_share of it from North Macedonia by mass at about €$sk_eur_kg per kilogram; Germany alone took $sk_de_mk_2025 tonnes from there. The line covers vehicle and industrial catalysts alike.</li>
+    <li><strong>Waste and scrap.</strong> The EU imported $sc_imp_2025 tonnes in 2025 ($sc_za_share from South Africa and $sc_us_share from the United States by mass) and exported $sc_exp_2025. Belgium took $sc_be_2025 tonnes at about €$sc_be_eur_kg per kilogram. Sweden took $sc_se_2025 tonnes, $sc_se_us_2025 of them from the United States at €$sc_se_eur_kg per kilogram, and Germany $sc_de_2025 tonnes at €$sc_de_eur_kg per kilogram. Values per kilogram this far apart suggest materials of very different metal content; the record does not say what they are.</li>
+    <li><strong>Records to read with care.</strong> Two monthly records of 2024 put $tr_flag_t tonnes of palladium into Germany from Türkiye at about $tr_cents euro cents per gram, when the EU's other palladium imports of 2024 averaged €$pd_eur_g_2024 per gram; they are shown but left out of the shares. For platinum, net mass and grams differ by more than 5% in $pt_kg_issue_years; the page uses grams.</li>
+  </ul>
+
+  <h2 id="refiners">Who refines and recycles</h2>
+  <p>The previous version of this page said that public sources do not give refining capacity by country. They do, for South Africa: the USGS country chapter lists each refinery with an annual capacity, and the refiners' own reports give output. Capacity and output are kept in separate tables.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Refinery capacity in South Africa">
+    <table>
+      <caption>Annual capacity of South Africa's precious-metal refineries in 2022, tonnes of metal. USGS Minerals Yearbook, country chapter, table 2. Capacity is what the plant can treat, not what it produced.</caption>
+      <thead><tr><th scope="col">Refinery</th><th scope="col">Operator</th><th scope="col" class="n">Platinum</th><th scope="col" class="n">Palladium</th><th scope="col" class="n">Rhodium</th></tr></thead>
+      <tbody>
+$capacity_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The four refineries listed can treat $cap_pt tonnes of platinum a year, while South Africa's mines produced $sa_mine_pt_2024 tonnes in 2024 by USGS's count; the refineries also treat Zimbabwean concentrate, purchased material and toll feed. For one plant both figures exist for the same year: Sibanye-Stillwater's Brakpan refinery produced $brak_pt tonnes of refined platinum in 2022 against a stated capacity of $brak_cap tonnes, $brak_use of it. For Russia, USGS prints refinery output in 2022, $ru_ref_pd tonnes of palladium and $ru_ref_pt of platinum, and gives the capacity of the refineries as not available. $usgs_za $usgs_ru</p>
+  <p>The register answers which plants turn mine concentrate and scrap into metal, and what each publishes about how much: output, toll volumes or statements of share.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Register of refiners and recyclers">
+    <table>
+      <caption>Refiners and recyclers named in the sources opened, with what each publishes. Output is not capacity. Ounces are troy ounces; 4E, 6E and 3E are the companies' own baskets of metals.</caption>
+      <thead><tr><th scope="col">Operator</th><th scope="col">Plant and country</th><th scope="col">Stage</th><th scope="col">Status</th><th scope="col">Published measure</th><th scope="col">What the source says</th><th scope="col">Class and source</th></tr></thead>
+      <tbody>
+$refiner_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Valterra Platinum's refined output including toll material, $vt_incl_toll million ounces of platinum, palladium, rhodium, ruthenium, iridium and gold in 2025 by the company's definition, compares with $vt_vs_jm of the 2025 world primary supply of platinum, palladium and rhodium in Johnson Matthey's balance; the two are not the same basket, so the ratio is a scale, not a share. Its output excluding toll-treated metal was $vt_excl_toll thousand ounces, and it tolled $vt_toll thousand 4E ounces for others. Zimbabwe's metal is shipped to South Africa for refining at Impala's refineries, and Sibanye-Stillwater sends the filter cake from its Montana refinery to a third party for final refining. $valterra_iar $valterra_q4 $implats_ir $sibanye_rr $northam_air $sibanye_ir $umicore $jm_ar2026 $amplats_fy24</p>
+  <p>The London Platinum and Palladium Market keeps lists of refiners whose bars and sponge it accepts. On 13 December 2026 the palladium list held $lppm_pd_total refiners: $lppm_pd_countries. Those in the EU are in $lppm_pd_eu_names. The rhodium sponge list holds $lppm_rh_eu_n EU refiners ($lppm_rh_eu); Umicore in Belgium is on it and not on the platinum or palladium lists. No Russian refiner is on any of the lists. $lppm_lists</p>
+
+  <h2 id="mines">Mine production differs by metal</h2>
+  <p>USGS publishes mine production for platinum and palladium by country, and reserves for the group as a whole. In 2024, by USGS mine output, South Africa accounted for $usgs_pt_sa of world platinum and Russia for $usgs_pt_ru. For palladium the order is reversed: Russia $usgs_pd_ru, South Africa $usgs_pd_sa. Zimbabwe, Canada and the United States supplied most of the rest. USGS gives no mine production by country for rhodium. $mcs2026</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Mine production and reserves by country">
     <table>
       <caption>Mine production in tonnes of metal, and reserves of all platinum-group metals. USGS, 2026 edition. The 2025 column is an estimate.</caption>
@@ -43,10 +125,9 @@ $usgs_rows
       </tbody>
     </table>
   </div>
-  <p class="note">Shares for 2024 use the published world totals. USGS rounds the 2025 world totals to two figures, so no 2025 shares are shown. The Russian figures are USGS estimates in both years. The world reserve figure is published as “more than 76,000 tonnes”; reserve shares are of the countries listed, which sum to $reserve_sum tonnes. The country concentration index (HHI, zero to 10,000) for 2024 mine output is $hhi_pt for platinum and $hhi_pd for palladium. $mcs2026</p>
-  <p>Reserves are an estimate of what can be mined economically under current conditions, and they are revised. Between the 2025 and 2026 editions USGS cut its Russian reserve figure from 16,000 to 11,000 tonnes and its world figure from “more than 81,000” to “more than 76,000” tonnes. It also revised 2024 mine production upward for both leading producers: palladium from an estimated $rev_pd_old to $rev_pd_new tonnes worldwide, and platinum from $rev_pt_old to $rev_pt_new tonnes. $mcs2025 $mcs2026</p>
-
-  <h2>The shares have been stable since 2000</h2>
+  <p class="note">Shares for 2024 use the published world totals. USGS rounds the 2025 world totals to two figures, so no 2025 shares are shown. The Russian figures are USGS estimates in both years. The United States row falls from $us_pt_2024 to $us_pt_2025 tonnes of platinum and from $us_pd_2024 to $us_pd_2025 tonnes of palladium; the Montana restructuring announced in November 2024 is described below. The world reserve figure is published as “more than 76,000 tonnes”; reserve shares are of the countries listed, which sum to $reserve_sum tonnes. The country concentration index (HHI, zero to 10,000) for 2024 mine output is $hhi_pt for platinum and $hhi_pd for palladium. $mcs2026</p>
+  <p>Reserves are an estimate of what can be mined economically under current conditions, and they are revised. Between the 2025 and 2026 editions USGS cut its Russian reserve figure from 16,000 to 11,000 tonnes and its world figure from “more than 81,000” to “more than 76,000” tonnes. It also revised 2024 world mine production upward: palladium from an estimated $rev_pd_old to $rev_pd_new tonnes, and platinum from $rev_pt_old to $rev_pt_new tonnes. $mcs2025 $mcs2026</p>
+  <h3>The shares have been stable since 2000</h3>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Mine production shares since 2000">
     <table>
       <caption>Share of world mine production. Each year is taken from the USGS edition published two years later, where it is no longer an estimate.</caption>
@@ -56,11 +137,44 @@ $history_rows
       </tbody>
     </table>
   </div>
-  <p>South Africa's share of platinum stayed between $pt_sa_min and $pt_sa_max over the period. Russia's share of palladium fell from $pd_ru_first in 2000 to $pd_ru_last in 2024, and South Africa's rose from $pd_sa_first to $pd_sa_last. The two countries together mined $pt_two of platinum and $pd_two of palladium in 2024, so other producers supply about a fifth. $history_sources</p>
+  <p>South Africa's share of platinum stayed between $pt_sa_min and $pt_sa_max over the period. Russia's share of palladium fell from $pd_ru_first in 2000 to $pd_ru_last in 2024, and South Africa's rose from $pd_sa_first to $pd_sa_last. The two countries together mined $pt_two of platinum and $pd_two of palladium in 2024. $history_sources</p>
   <p><strong>Correction, 25 November 2026.</strong> The previous version of this page showed a chart titled “Platinum mine production” with South Africa at 47% in 2000 and 57% in 2024. That series is the British Geological Survey line for all six platinum-group metals added together, not platinum. It remains a valid measure of the group: $bgs_summary. The text beside it said South Africa held “57–60% throughout”, which did not match its own first value. $bgs</p>
 
-  <h2>Supply and demand in 2025, metal by metal</h2>
-  <p>Johnson Matthey publishes a yearly balance for each metal. Its supply figures are producer sales, allocated to the region where the metal was mined, so they differ from USGS mine output. Its recycling figures count only metal that returns to the open market. Metal that an industrial user recycles and keeps is netted out of demand instead. $jm</p>
+  <h2 id="plans">What the producers' plans imply to 2035</h2>
+  <p>The previous version held supply at its 2025 value. Producers publish the output of each mine, its remaining life in their reserve statements, and some guidance. Carried forward mine by mine, those statements give the following. <span class="conf estimate">Modelled</span> A mine keeps its latest reported output until the last year of its stated life and then stops; Sibanye-Stillwater's South African output follows its guidance, from $sib_g25 to about $sib_g30 thousand 6E ounces by 2030 ($sp_sib_rate lower), and then stays flat; everything without a plan, including Russia and the producers not named, stays at its 2025 level. On Johnson Matthey's 2025 basis, the units named in the inputs supply $sp_sa_named_share of South Africa's platinum; the rest of each region is Johnson Matthey's 2025 figure less the named units. Nothing here is a forecast by any producer.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Plan-based primary supply">
+    <table>
+      <caption>Modelled. Primary supply of platinum and palladium by region, tonnes of metal, 2025 and on the producers' plans in 2030 and 2035. 2025 equals Johnson Matthey's producer sales.</caption>
+      <thead><tr><th scope="col">Region</th><th scope="col" class="n">Pt 2025</th><th scope="col" class="n">Pt 2030</th><th scope="col" class="n">Pt 2035</th><th scope="col" class="n">Pd 2025</th><th scope="col" class="n">Pd 2030</th><th scope="col" class="n">Pd 2035</th></tr></thead>
+      <tbody>
+$supply_plan_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Plan-based supply, one assumption at a time">
+    <table>
+      <caption>Modelled. World primary supply in 2035, tonnes, and change from 2025, moving one assumption at a time.</caption>
+      <thead><tr><th scope="col">Case</th><th scope="col" class="n">Platinum 2035</th><th scope="col" class="n">Change</th><th scope="col" class="n">Palladium 2035</th><th scope="col" class="n">Change</th></tr></thead>
+      <tbody>
+$supply_case_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The plans lower platinum by $sp_pt_change_t tonnes and palladium by $sp_pd_change_t tonnes between 2025 and 2035 in the central case. Most of the palladium fall is Impala Canada's Lac des Iles mine, whose reserve statement is “aligned with the scheduled mine closure in July 2027”. The World Platinum Investment Council, an industry body set up by South African producers, publishes an outlook built from company guidance: world mine supply of platinum $wpic_pt_2025 tonnes in 2025 and $wpic_pt_2030 in 2030, and of palladium $wpic_pd_2025 and $wpic_pd_2030, with North American palladium falling from $wpic_na_pd_2025 to $wpic_na_pd_2030 tonnes. The model leaves out new mines and expansions, for which no volume was found in a saved file, and the yearly life-of-mine profiles that the companies print only as charts. $wpic $implats_mrmr $valterra_q4 $valterra_ormr $northam_11</p>
+  <details><summary>Inputs by mine</summary>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Plan inputs by mine">
+    <table>
+      <caption>Base output in thousand troy ounces and the plan statement used, by mine. The Sibanye-Stillwater row is Modelled from its 4E output and the published prill split.</caption>
+      <thead><tr><th scope="col">Mine</th><th scope="col">Region</th><th scope="col" class="n">Platinum koz</th><th scope="col" class="n">Palladium koz</th><th scope="col">Basis</th><th scope="col">Plan</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$unit_rows
+      </tbody>
+    </table>
+  </div>
+  </details>
+
+  <h2 id="balance">Supply and demand in 2025, metal by metal</h2>
+  <p>Johnson Matthey publishes a yearly balance for each metal. Its supply figures are producer sales, allocated to the region where the metal was mined, so they differ from USGS mine output. Its recycling figures count only metal that returns to the open market. Metal that an industrial user recycles and keeps is netted out of demand instead, while vehicle scrap is counted as supply; the automotive share of demand therefore sets a gross use against partly net ones. Johnson Matthey is a refiner and catalyst maker, so these are a market participant's estimates. $jm</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Supply and demand by metal in 2025">
     <table>
       <caption>Tonnes of metal, 2025. Johnson Matthey, May 2026. Converted from thousand troy ounces, so a figure can differ by 0.1 from the tonnes printed in the report.</caption>
@@ -70,38 +184,102 @@ $balance_rows
       </tbody>
     </table>
   </div>
-  <p>All three markets were in deficit in 2025: demand exceeded supply and stocks fell. The automotive share of demand is the main difference between the metals. Platinum has large jewellery, industrial and investment uses. Palladium and rhodium depend on vehicles for more than four-fifths of demand. $jm</p>
+  <p>Johnson Matthey's balance shows demand above supply for all three metals in 2025, by $pt_deficit_t tonnes of platinum, $pd_deficit_t of palladium and $rh_deficit_t of rhodium. Its stock movement is a residual that stands for stocks held by fabricators, dealers, banks and depositories, not a count of any inventory. $jm</p>
 
-  <h2>What recycling adds, and when</h2>
-  <p>Recycling supplied $pt_sec_share of platinum, $pd_sec_share of palladium and $rh_sec_share of rhodium reaching the market in 2025. Most of it is scrap from vehicles: $pt_sec_auto of recycled platinum, $pd_sec_auto of recycled palladium and all of the recycled rhodium that Johnson Matthey reports. $jm</p>
-  <p>Metal inside vehicles on the road is not a stock that can be drawn on in a supply interruption. It returns when vehicles are scrapped, which the industry association puts at 15 to 18 years after sale, and only where converters are collected and processed. Johnson Matthey reports that recycling in Europe, North America and Japan was unusually weak in 2023 and 2024 because owners kept vehicles longer. The amount recycled in a year therefore follows past vehicle sales and scrappage, not the current price or a current shortage. $ipa_recycling $jm</p>
-
-  <h2>Two screens of exposure</h2>
-  <p><strong class="note">Modelled.</strong> The first screen removes $cut_pct of one country's primary sales for a year and holds everything else at its 2025 value. It gives the lost metal as a share of 2025 demand, before any use of stocks or extra recycling. It carries no probability.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Supply interruption screen">
+  <h2 id="demand">Autocatalyst demand: what the vehicle records show</h2>
+  <p>The previous version cut automotive demand by 10%, 25% and 50% without saying how large or how early a fall could be. The records of cars sold give a start. In the EU, battery-electric cars, which carry no exhaust catalyst, went from $bev_2021 of new registrations in 2021 to $bev_2025 in 2025, out of $cars_2025 million cars. Johnson Matthey's estimate of gross automotive demand in Europe (which in its definition includes the United Kingdom and Türkiye) fell from $eu_pd_auto_2019 to $eu_pd_auto_2025 tonnes of palladium between 2019 and 2025, and for platinum from $eu_pt_auto_2019 to $eu_pt_auto_2025 tonnes ($eu_pt_auto_2015 in 2015, when diesel cars took more). $cars $jm_history</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="New cars in the EU by powertrain">
     <table>
-      <caption>Modelled. Metal lost if $cut_pct of a country's 2025 primary sales did not arrive, as a share of 2025 demand.</caption>
-      <thead><tr><th scope="col">Interruption</th><th scope="col" class="n">Platinum</th><th scope="col" class="n">Palladium</th><th scope="col" class="n">Rhodium</th></tr></thead>
+      <caption>New passenger cars registered in the EU-27, millions. Eurostat. Hybrid and plug-in hybrid rows are petrol hybrids; diesel hybrids are small and not shown. Eurostat has not published every category for every year.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">All new cars</th><th scope="col" class="n">Battery electric</th><th scope="col" class="n">Share</th><th scope="col" class="n">Hybrid (petrol)</th><th scope="col" class="n">Plug-in hybrid (petrol)</th></tr></thead>
       <tbody>
-$cut_rows
+$car_rows
       </tbody>
     </table>
   </div>
-  <p>A South African interruption weighs most on platinum and rhodium. A Russian interruption weighs most on palladium. For comparison, the 2025 deficits were $pt_deficit_share of demand for platinum, $pd_deficit_share for palladium and $rh_deficit_share for rhodium.</p>
-  <p><strong class="note">Modelled.</strong> The second screen lowers automotive demand and holds supply and all other demand at their 2025 values. It shows the resulting market balance. Battery-electric vehicles need no exhaust catalyst, so this is the direction of the long-run change, but the size and timing of any fall are not estimated here.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Automotive demand screen">
+  <p>For the world, the IEA wrote in May 2026 that electric cars were one quarter of new car sales in 2025, expects 28% in 2026, and gives “around 50% in 2035 in the IEA's exploratory scenarios”; battery-electric cars were nearly 70% of electric car sales in Europe and in China in 2025. Plug-in hybrids keep an engine and a catalyst; Johnson Matthey wrote in 2024: $q_phev The IEA's year-by-year data by powertrain sit behind an account wall and were not used. $iea</p>
+  <p><span class="conf estimate">Modelled</span> Automotive demand for each metal is moved in proportion to the share of new cars that have an engine: one minus the electric share times the battery-electric share of electric cars. The central case uses the IEA's figures above, a straight line from 28% in 2026 to 50% in 2035 for 2030, and holds loadings per car and the number of cars sold at 2025. Each case below changes one input.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Modelled automotive demand">
     <table>
-      <caption>Modelled. Market balance in tonnes if automotive demand were lower and nothing else changed. A negative value is a deficit.</caption>
-      <thead><tr><th scope="col">Automotive demand</th><th scope="col" class="n">Platinum</th><th scope="col" class="n">Palladium</th><th scope="col" class="n">Rhodium</th></tr></thead>
+      <caption>Modelled. Automotive demand in tonnes of metal: Johnson Matthey's 2025 estimate, the central case for 2030 and 2035, the 2035 range across the cases, and the 2025 market deficit for scale.</caption>
+      <thead><tr><th scope="col">Metal</th><th scope="col" class="n">2025</th><th scope="col" class="n">2030 central</th><th scope="col" class="n">2035 central</th><th scope="col" class="n">2035 range</th><th scope="col" class="n">2025 deficit</th></tr></thead>
       <tbody>
 $demand_rows
       </tbody>
     </table>
   </div>
-  <p>With automotive demand a quarter lower, palladium and rhodium would move into surplus and platinum would stay close to balance. The screen leaves out two effects that work in the other direction. The three metals come out of the same ore, so a mine that cut output because palladium was in surplus would also produce less platinum and rhodium. And vehicle scrap is most of the recycled supply, so fewer combustion vehicles would later mean less recycled metal. Neither effect is measured here. $ipa_rhodium $usgs_pp1802</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Modelled demand cases">
+    <table>
+      <caption>Modelled. Change in automotive demand from 2025, the same for each metal, one assumption moved at a time.</caption>
+      <thead><tr><th scope="col">Case</th><th scope="col" class="n">2030</th><th scope="col" class="n">2035</th></tr></thead>
+      <tbody>
+$demand_case_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The central case lowers automotive demand by about $dm_central_2030 by 2030 and $dm_central_2035 by 2035: about $dm_pd_2035_t tonnes of palladium, $dm_pt_2035_t of platinum and $dm_rh_2035_t of rhodium in 2035. The fall in palladium is larger than the $sp_pd_change_t tonnes by which the mine plans lower palladium supply over the same years. The model applies car shares to all of Johnson Matthey's automotive demand, which also covers trucks, so it overstates the fall where trucks keep their engines; it does not model prices, substitution between the metals, or recycling, which follows the cars sold fifteen or more years earlier. Johnson Matthey, a catalyst maker, wrote in its 2026 annual report: $q_ice</p>
 
-  <h2>What the customs records cover</h2>
-  <p>The trade table uses four customs codes. Three cover unwrought metal or powder, one each for platinum, palladium and rhodium. The fourth, 711510, covers catalysts in the form of wire cloth or grill of any platinum-group metal, which are industrial gauzes. Vehicle catalytic converters are not in any of the four. Before 2022 they were classified with other gas-filtering equipment under 842139, and a separate code, 842132, exists only from the 2022 nomenclature. Catalysts on a support are classified under 3815. The table therefore shows trade in refined metal, much of it passing through refining and trading hubs, and says nothing about where converters are made. $wco_ch71 $wco_2022</p>
+  <h2 id="recycling">What recycling returns, as recorded</h2>
+  <p>Metal inside vehicles on the road returns only when they are scrapped and their converters are collected. The industry association puts that at 15 to 18 years after sale. The records below answer how much came back in recent years. Johnson Matthey's recycled figures are estimates of metal recovered from scrapped vehicles worldwide; the EU count of end-of-life vehicles is an official statistic of the vehicles that went through authorised treatment. $ipa_recycling</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Recycling and end-of-life vehicles">
+    <table>
+      <caption>Metal recovered from vehicle scrap worldwide, tonnes (Johnson Matthey, May 2026), and end-of-life vehicles treated in the EU-27, millions (Eurostat; 2025 not yet published).</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Platinum</th><th scope="col" class="n">Palladium</th><th scope="col" class="n">Rhodium</th><th scope="col" class="n">EU end-of-life vehicles</th></tr></thead>
+      <tbody>
+$recycling_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Recovered palladium fell from $rec_pd_2019 tonnes in 2019 to $rec_pd_2023 in 2023 and was $rec_pd_2025 in 2025; platinum from $rec_pt_2019 to $rec_pt_2023 and $rec_pt_2025. The EU treated $elv_2019 million end-of-life vehicles in 2019, $elv_2023 million in 2023 and $elv_2024 million in 2024. Johnson Matthey wrote in 2024: $q_scrap_weak and in 2026: $q_recovery The fall in recovered metal came while palladium and rhodium prices were falling, and the vehicle count fell in the same years; the records do not separate the two. $jm_history $elv $jm2024 $jm2026pdf</p>
+  <p>Member states also report the tonnes of catalysts removed from end-of-life vehicles and sent to recycling. The $cat_panel_n member states that reported in every year from 2019 to 2024 recorded $cat_2019 tonnes in 2019 and $cat_2024 in 2024; Germany $cat_de_2019 and $cat_de_2024. France's figure went from $cat_fr_2022 tonnes in 2022 to $cat_fr_2023 in 2023, a change the release does not explain. $cat_members_missing report no figure for this item, so there is no EU total. Among recyclers, Sibanye-Stillwater reports $sib_rec thousand ounces of platinum, palladium and rhodium from its US recycling in 2025; Umicore reports only that its intake of spent automotive catalysts rose; Johnson Matthey calls itself the largest recycler by volume without a figure. $elv</p>
+
+  <h2 id="episode">The record since 2022: Russian palladium, prices and closures</h2>
+  <p>In place of an assumed interruption, this section sets out the measures taken since 2022 and what happened to EU imports of Russian-origin palladium. The chronology gives the measures in the words of the bodies that took them.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Chronology">
+    <table>
+      <caption>Dated measures and statements, 2022 to 2026, as published. Quotations are exact.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">What</th><th scope="col">In their words</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$episode_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The UK product list places heading 7110, “Platinum, including palladium, rhodium, iridium, osmium and ruthenium”, in the package in force from 20 July 2022. In the US case the petition was filed on behalf of Stillwater Mining Company, trading as Sibanye-Stillwater, and the United Steelworkers union; the Department of Commerce applied adverse facts available because no Russian company took part. $uk_list $us_init $us_prelim_ad $us_prelim_cvd $us_final_ad $reuters $lppm_2022 $uk_2022</p>
+  <h3>What EU imports from Russia did</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU palladium imports by origin">
+    <table>
+      <caption>EU-27 imports of palladium from outside the EU by declared origin, tonnes of metal (grams reported, divided by a million). Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Origin</th>$pd_origin_head</tr></thead>
+      <tbody>
+$pd_origin_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot"><div class="plot-wrap">
+$chart_russia
+  </div><figcaption class="note">Palladium declared as of Russian origin, imported by Germany and Italy, tonnes of metal per year. No other member state recorded any after 2022. Eurostat Comext; monthly cells in <a href="data/palladium_russia_by_member.csv">palladium_russia_by_member.csv</a>.</figcaption></figure>
+  <p>Russian-origin palladium was $ru_2019 tonnes in 2019 and $ru_2021 in 2021, $ru_share_2019 and $ru_share_2021 of EU imports from outside the EU. Germany recorded $de_mar22 kg from Russia in March 2022, the month after the invasion, then between 480 and $de_window_max kg in each month that has a record until December 2024, and none from January 2025. Italy's imports from Russia continued at a similar yearly level throughout: $it_ru_2019 tonnes in 2019 and $it_ru_2025 in 2025. South Africa's palladium to the EU rose from $za_2019 tonnes in 2019 to $za_2025 in 2025. The records name the importing country, not the company, and do not show why any flow changed. Johnson Matthey wrote in May 2026: $q_importers $comext</p>
+  <p>Johnson Matthey estimates that Russian sales fell in 2022 and rose in 2023 as stocks built up in 2022 were sold: platinum $ru_pt_2021, $ru_pt_2022 and $ru_pt_2023 tonnes and palladium $ru_pd_2021, $ru_pd_2022 and $ru_pd_2023 tonnes in 2021, 2022 and 2023. It also wrote in 2025: $q_good_delivery and in 2026: $q_us_duties $jm_history</p>
+  <h3>Prices</h3>
+  <figure class="plot"><div class="plot-wrap">
+$chart_prices
+  </div><figcaption class="note">Monthly average prices, US dollars per troy ounce: Engelhard quotes relayed by the USGS from S&amp;P Global Platts Metals Week. Rhodium is in the text because its scale is ten times larger. <a href="data/prices_monthly.csv">prices_monthly.csv</a>.</figcaption></figure>
+  <p>Palladium averaged $$$pd_mar22 per ounce in March 2022, below its peak of $$$pd_peak in $pd_peak_month, and fell to $$$pd_low in $pd_low_month. Rhodium fell from $$$rh_peak to $$$rh_low. Platinum stayed below $$$pt_high_to_2024 until the end of 2024. In $px_last_month the averages were $$$pd_last for palladium, $$$pt_last for platinum and $$$rh_last for rhodium. $usgs_mis</p>
+  <p>While prices fell, carmakers used more platinum and less palladium, by Johnson Matthey's estimates: automotive platinum went from $pt_auto_2020 tonnes in 2020 to $pt_auto_2024 in 2024, and automotive palladium from $pd_auto_2019 tonnes in 2019 to $pd_auto_2025 in 2025. Johnson Matthey's May 2024 report named $q_substitution $jm_history</p>
+  <h3>Closures and cuts at the mines</h3>
+  <p>Johnson Matthey wrote in May 2024: $q_restructuring In North America the record is a cut: $q_stillwater Sibanye-Stillwater's reserve report states that the Stillwater West section is on care and maintenance after restructuring in the fourth quarter of 2024, and USGS shows US mine output of palladium falling from $us_pd_2024 tonnes in 2024 to an estimated $us_pd_2025 in 2025. Valterra placed its Mortimer smelter on care and maintenance in the first half of 2024. Impala's Lac des Iles mine in Canada is scheduled to close in July 2027. $jm2024 $jm2025 $sibanye_rr $amplats_fy24 $implats_mrmr</p>
+
+  <h2 id="unknown">What is not known</h2>
+  <ul class="plain">
+    <li><strong>Refining capacity outside South Africa.</strong> USGS gives capacities for South Africa's refineries; for Russia it prints them as not available, and the European refiners' capacities were not found. Umicore's and Heraeus's tonnages of spent catalyst are not published; Umicore's annual report could not be downloaded.</li>
+    <li><strong>Metal content of traded goods.</strong> No customs record gives the metal inside converters, supported catalysts or scrap. Johnson Matthey's automotive demand for its Europe region is the only estimate found of the metal going into converters made in Europe.</li>
+    <li><strong>Car sales by powertrain worldwide.</strong> The IEA's data download needs an account; the page uses the shares stated in the IEA's report text.</li>
+    <li><strong>Mine supply beyond the plans.</strong> New mines and expansions, Russia's plans and yearly life-of-mine profiles are not in the model.</li>
+    <li><strong>Who imports.</strong> Customs records name member states, not companies; which refiner or carmaker received the Russian-origin palladium is not shown.</li>
+  </ul>
+
+  <h2 id="trade">Trade appendix: world exports by customs code</h2>
+  <p>The table below, from the previous version, shows world trade by value in the four metal and gauze codes. It shows trade in refined metal, much of it passing through refining and trading hubs, and is kept as a reference; the EU tables above answer what Europe itself buys. $baci</p>
   <div class="panel">
     <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$trade_year</b></div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
@@ -114,19 +292,23 @@ $trade_rows
       </table>
     </div>
   </div>
-  <p><strong>Tonnage check.</strong> The extract records $anomaly_2002 tonnes of palladium trade in 2002 and $anomaly_2009 tonnes in 2009, against $typical_low to $typical_high tonnes in the other years. Six bilateral records explain the difference: five imports into Canada in 2002 and one shipment from the United Kingdom to Cyprus in 2009. Each carries a weight about a thousand times what its value implies, at around one US cent per gram when palladium traded at several dollars per gram. Without them the totals are $clean_2002 tonnes for 2002 and $clean_2009 tonnes for 2009. This page uses trade values only. The tonnage series should not be used for those two years. $baci</p>
+  <p><strong>Tonnage check.</strong> The extract records $anomaly_2002 tonnes of palladium trade in 2002 and $anomaly_2009 tonnes in 2009, against $typical_low to $typical_high tonnes in the other years. Six bilateral records explain the difference: five imports into Canada in 2002 and one shipment from the United Kingdom to Cyprus in 2009. Each carries a weight about a thousand times what its value implies, at around one US cent per gram when palladium traded at several dollars per gram. Without them the totals are $clean_2002 tonnes for 2002 and $clean_2009 tonnes for 2009. The appendix uses trade values only. $baci</p>
 
-  <h2>What remains open</h2>
-  <p>Mine shares, recycling shares and automotive shares are measured. Three questions that matter for supply security are not. The first is how mine economics link the metals: whether lower palladium demand would cut platinum and rhodium output. The second is refining capacity by country, which the public sources do not give. The third is how recycled supply will change as the vehicle fleet changes. Rhodium, iridium and ruthenium have no published mine production by country in the USGS series, so their supply geography rests on producer-sales estimates.</p>
-
+  <section class="filed">
+  <h2>Revision note · 13 December 2026</h2>
+  <p>This revision adds the EU's own trade and production records, the refiners' published output, a plan-based model of mine supply, a model of automotive demand tied to recorded car sales, recorded recycling and end-of-life vehicles, and the record of Russian palladium and prices since 2022. It replaces the two screens of 25 November 2026, which held supply and all other demand at their 2025 values, and withdraws the statement that public sources do not give refining by country. The screens are kept below as filed. The <a href="PRODUCTION.md">claim register</a> gives every disposition.</p>
+  <details><summary>Filed text of 25 November 2026: the two screens and the open questions</summary>
+$filed_2026_11_25
+  </details>
   <h2>Revision note · 25 November 2026</h2>
   <p>The previous overview treated the three metals as one material. It said that two countries were “essentially the only” mine sources, that recycled metal supplied “a quarter or more” of supply and cushioned supply shocks as a hidden reserve, and that the real threat was a collapse in vehicle demand. This revision gives each metal's figures, corrects the mislabelled history chart, replaces the reserve-cushion claim with what the recycling figures measure, and replaces the demand claim with a labelled screen. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+  </section>
 
   <h2>Sources and downloads</h2>
   <ul>
 $references
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/pgm_chain.json">evidence and calculations</a> and the <a href="out/pgm_trade.json">frozen trade extract</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records each claim and its disposition. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="data/README.md">data tables</a>, the <a href="out/pgm_chain.json">evidence and calculations</a> and the <a href="out/pgm_trade.json">frozen trade extract</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../electrolyser-chain/electrolyser-chain">Electrolyser chain</a><br><a href="../profile-platinum">Platinum profile</a><br><a href="../profile-palladium">Palladium profile</a></div><div><h4>Evidence</h4><a href="out/pgm_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

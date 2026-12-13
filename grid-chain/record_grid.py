@@ -1,4 +1,12 @@
-"""Build the electricity-grid working paper from the dated research inputs."""
+"""Build the electricity-grid working paper from the dated research inputs.
+
+Reads only files inside grid-chain/: market_inputs.json and firm_inputs.json (with market.py), evidence_inputs.json
+and the tables in data/ (with evidence.py), out/goes.json, out/transformer_replication.json and out/grid_trade.json.
+Writes out/grid_chain.json and grid-chain.html. No network access. Run from the repository root:
+    python grid-chain/record_grid.py
+The tables in data/ are refreshed by fetch_grid_records.py (Eurostat), pull_filed_inputs.py (other folders of the
+repository) and pull_records.py (registers of saved documents); none of those runs during the build.
+"""
 
 from __future__ import annotations
 
@@ -11,7 +19,7 @@ from string import Template
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-VERSION = "2026-11-25"
+VERSION = "2026-12-13"
 TITLE = "When does transformer procurement delay the grid?"
 DECK = ("Procurement is slow and trade in transformer core steel is concentrated. "
         "Which constraint delays a project depends on the equipment it needs and when the site is ready.")
@@ -87,6 +95,7 @@ EXPOSURE_LABELS = {
 
 
 MARKET_MODULE = run_path(str(HERE / "market.py"))
+EVIDENCE = run_path(str(HERE / "evidence.py"))
 
 
 def read(path):
@@ -114,15 +123,14 @@ def relative(coefficient):
 
 
 def combine():
-    published = read("out/eu_grid_supply.json")
-    audit = read("eu-grid-supply/eurostat_audit.json")
-    exposure = run_path(str(ROOT / "eu-grid-supply/exposure.py"))["analyze"](published, audit)
+    filed = read("grid-chain/data/filed_inputs.json")
+    exposure = filed["exposure_2024"]
 
     concentration = read("grid-chain/out/goes.json")
     groups = concentration["groups"]
     goes = groups["goes"]
     series = {}
-    for y, eu in audit["goes_imports"].items():
+    for y, eu in filed["goes_imports"].items():
         val = goes["by_year"].get(y)
         mass = goes["mass_by_year"].get(y)
 
@@ -139,19 +147,15 @@ def combine():
             "eu_china_mass": eu["hundred_kg"]["china"] / eu["hundred_kg"]["all"],
         }
 
-    filed = read("out/buildout_study.json")
     replication = read("grid-chain/out/transformer_replication.json")
-    regressions = {
-        "heavy_machinery": filed["designs"]["B_transformers"]["price"]["coefs"]["TxP2"],
-        "electrical_machinery": filed["checks"]["contaminated_controls"]["price"]["coefs"]["TxP2"],
-    }
-    us_imports = read("out/buildout_us.json")["checks"]
+    regressions = {k: filed["trade_models"][k] for k in ("heavy_machinery", "electrical_machinery")}
     model_table = {
         k: {"estimate": relative(v["beta"]), "interval": [relative(i) for i in v["ci95_wild_line"]],
             "p": v["p_wild_line"]}
         for k, v in regressions.items()
     }
     firms = MARKET_MODULE["evaluate_firms"](read("grid-chain/firm_inputs.json"))
+    added = EVIDENCE["evaluate"]()
     return {
         "title": "Electricity-grid chain", "published": True, "version": VERSION, "h1": TITLE, "deck": DECK,
         "sources": {k: {"title": title, "url": url} for k, (title, url) in SOURCES.items()},
@@ -160,27 +164,30 @@ def combine():
             "mechanism": "capability", "conf": "estimate", "research": True,
             "physics": ("Large units are built to order in a small number of plants, and order backlogs have grown to several years of revenue. "
                         "Deliverable capacity by rating is not published. In the EU there was no shortage of electrical steel in total tonnage in 2025; "
-                        "the highest grades come from imports and are not measured separately."),
-            "holder": "A small group of makers in Europe, Japan, South Korea and the United States",
+                        "the highest grades come from imports and are not measured separately. EU makers exported more transformers above 10 MVA "
+                        "than the EU imported in 2025, by value."),
+            "holder": ("Makers in Europe, China, Türkiye, South Korea, India, Japan and the United States; China supplied {:.0%} and Türkiye {:.0%} "
+                       "of EU import value above 10 MVA in 2025").format(added["china_large_2025"], added["turkiye_large_2025"]),
             "share": "Order backlogs of {:.1f} to {:.1f} years of segment revenue at four large makers".format(*firms["latest_ratio_range"]),
             "control": "—",
         },
         "goes_series": series,
         "pooled_export_value_hhi": {k: v["window"]["hhi"] for k, v in groups.items()},
         "goes_widths_2024": goes["value_and_mass_by_code"]["2024"],
-        "eurostat_source_dates": {k: audit[k]["updated"] for k in ("trade", "sold_production")},
+        "eurostat_source_dates": filed["eurostat_source_dates"],
         "exposure": exposure,
         "us_imports_2024": {
-            "goes": us_imports["goes_us_imports"]["2024"],
-            "transformers": us_imports["transformer_import_origins"]["2024"],
+            "goes": filed["us_2024"]["goes"],
+            "transformers": filed["us_2024"]["transformers"],
             "source": "US Census Bureau, as extracted for the September trade note, section 4.7",
         },
         "filed_models": model_table,
         "replication": replication,
-        "filed_pretrend": filed["checks"]["pretrend_rule"]["B_price"],
+        "filed_pretrend": filed["trade_models"]["pretrend"],
         "market_evidence": MARKET, "modelled_projects": project_results(PROJECTS),
         "order_books_and_output": MARKET_MODULE["evaluate"](read("grid-chain/market_inputs.json")),
         "manufacturers": firms,
+        "records_2026_12_13": added["summary"],
     }
 
 
@@ -307,7 +314,26 @@ def render(data, trade):
         "trade_year": trade["years"][-1], "trade_rows": table_rows(trade_rows(trade)),
     }
     values.update(MARKET_MODULE["template_values"](read("grid-chain/market_inputs.json"), read("grid-chain/firm_inputs.json")))
-    return Template((HERE / "article.html.in").read_text(encoding="utf-8")).substitute(values)
+    added = EVIDENCE["evaluate"]()
+    values.update(EVIDENCE["template_values"](added))
+    ev = added["ev"]["sources"]
+
+    def src(key, label=None):
+        return f'<a href="{escape(ev[key]["url"], quote=True)}">{escape(label or ev[key]["title"])}</a>.'
+    values.update({
+        "src_comext": src("comext", "Eurostat Comext, DS-045409"),
+        "src_prodcom": src("prodcom_old", "Eurostat PRODCOM, DS-059358") + " " + src("prodcom_new", "DS-059367"),
+        "src_census": src("census", "US Census Bureau, imports by HTS ten-digit line") + " " + src("hts", "HTS 8504.23"),
+        "src_reg": src("reg_2133", "Implementing Regulation (EU) 2026/2133"),
+        "src_taric": src("taric_quota", "TARIC quota consultation"),
+        "src_steel_plants": src("reg_2133", "Regulation (EU) 2026/2133, recital 15") + " Company figures in <a href=\"evidence_inputs.json\">evidence_inputs.json</a> and <a href=\"data/steel_plants.csv\">data/steel_plants.csv</a>.",
+        "added_sources": "\n".join(f'<li id="source-{escape(k)}"><a href="{escape(v["url"], quote=True)}">{escape(v["title"])}</a> ({escape(v["vintage"])})</li>'
+                                    for k, v in ev.items()),
+    })
+    html = Template((HERE / "article.html.in").read_text(encoding="utf-8")).substitute(values)
+    if "${" in html:
+        raise SystemExit("an unfilled template field remains on the page")
+    return html
 
 
 def main():

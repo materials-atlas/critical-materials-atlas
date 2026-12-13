@@ -1,50 +1,59 @@
 # From silicon to chips
 
 This Critical Materials Atlas study compares silicon metal, electronic-grade
-polysilicon, blank silicon wafers and front-end chip fabrication. The article
-and evidence were reviewed on 24 November 2026. The [claim and source
+polysilicon, blank silicon wafers and front-end chip fabrication. The first
+edition is of 24 November 2026; it was rebuilt on 13 December 2026 around
+Europe's own trade, production and plants. The [claim and source
 register](PRODUCTION.md) records the definitions, calculations and limits.
 
-## Reading the study
+## What the builder reads and writes
 
-Physical production, supplier market share, fab capacity and customs trade
-answer different questions. HS 280461 combines solar and semiconductor grades.
-HS 381800 includes other doped elements and compounds alongside silicon wafers.
-The four stages describe the production sequence. The available statistics
-cover each stage separately.
+`record_semiconductor.py` runs offline from files in this folder:
 
-| Evidence layer | Coverage |
+| Reads | Writes |
 |---|---|
-| Commercial fab-capacity geography | Reported snapshots from 1990 to 2022 and forecasts for 2025, 2030 and 2032, from SIA/BCG's 2024 report |
-| Blank semiconductor-wafer shipments | Annual worldwide shipment area and nominal revenue from 2007 to 2025 |
-| BACI silicon and mixed downstream trade | Annual trade from 2002 to 2024 |
-| Electronic-grade polysilicon | Reported 2023 production, forecast 2025 demand and dated market estimates |
-| Operating fab capacity by chip type | September 2025 OECD snapshot |
+| `article.html.in` (the page as a `string.Template`) | `silicon-chain.html` |
+| `data/eu_trade.json`, `data/prodcom.json` (Eurostat) | `out/semiconductor_chain.json` |
+| `data/plant_register.csv`, `data/usgs_silicon_metal.csv` | `out/semiconductor_tables.zip` |
+| `evidence_inputs.json` (sources, quotations, transcribed figures) | |
+| `out/silicon_stages.json` (archived world customs extract) | |
+
+It stops with a plain message when a sentence would no longer match the numbers
+(for example if the EU stopped being a net exporter of polysilicon, if Japan were
+no longer the leading origin of non-solar doped silicon, or if the Modelled range
+were out of order).
+
+## Calculations, one line each
+
+- Shares: an origin's mass (or value) divided by the line's extra-EU imports in the same period.
+- Value per kg: statistical value divided by net mass.
+- Net exporter: extra-EU exports minus extra-EU imports under the same line.
+- 2026 split: CN 3818 00 11 and CN 3818 00 19, January to September 2026, summed over months.
+- Modelled photovoltaic share of 2025 doped silicon: for each origin, its 2026 ratio of CN 3818 00 11 mass to the mass of both lines, times its 2025 mass under CN 3818 00 10; origins with no 2026 trade take the EU-wide ratio. Range, one assumption at a time: only Italy's China-origin mass; all China-origin mass; one EU-wide ratio.
+- Twelve-month windows around 1 August 2023: August 2022 to July 2023 and August 2023 to July 2024.
+- METI stock in days: year-end stock of 300 mm and larger wafers divided by the year's production, times 365.
+- IEA PVPS remainder: total polysilicon production minus production for solar cells, both as published (rounded).
+- Fab-capacity changes: sums and differences of the SIA/BCG Exhibit 7 shares.
 
 ## Rebuild and view
 
-From the repository root, regenerate the semiconductor evidence and serve the
-study over local HTTP:
-
 ```text
 python silicon-chip/record_semiconductor.py
+python -m pytest silicon-chip -q
 python -m http.server 8765
 ```
 
 Open [the local study](http://localhost:8765/silicon-chip/silicon-chain.html).
-The page uses the checked-in [semiconductor evidence](out/semiconductor_chain.json)
-and [BACI trade extract](out/silicon_stages.json). With the original BACI
-archives available, `python silicon-chip/extract_baci.py` rebuilds the trade
-context. `record_iea_pv.py` maintains the separate solar evidence.
-[Interpretation notes](NOTES.md) document the discarded trade proxies.
+The trade tables are refreshed by `fetch_comext_silicon.py` and
+`pull_comext_tables.py` (see [data/README.md](data/README.md)); the site build
+runs neither. With the original BACI archives available,
+`python silicon-chip/extract_baci.py` rebuilds the world trade context.
+`record_iea_pv.py` maintains the separate solar evidence.
 
-## Download the evidence tables, 24 November 2026
+## Download the evidence tables
 
-The [CSV bundle](out/semiconductor_tables.zip) contains commercial fab
-capacity shares, operating fab capacity by chip type, global wafer
-shipments, the polysilicon supplier list and the three customs categories
-used in the article. A source index and a readme give dates, units and
-scope. The same rebuild command generates the bundle and populates the
-article’s operating-capacity, supplier and latest-year trade tables from
-the evidence and the checked-in BACI extract. The initial HTML contains
-those rows. JavaScript enables the trade year control and the charts.
+The [CSV bundle](out/semiconductor_tables.zip) contains the fab-capacity
+shares, operating capacity by chip type, world wafer shipments, the polysilicon
+supplier list, the world customs context, EU trade by origin for every line the
+page reads, the 2026 doped-silicon lines by origin and member state, and the
+plant register, with a source index and a readme.

@@ -1,0 +1,939 @@
+{
+ "note": "Frozen copies of results filed elsewhere on the site. Do not edit; rerun pull_filed_inputs.py.",
+ "sources": {
+  "exposure": "out/eu_grid_supply.json and eu-grid-supply/eurostat_audit.json, analysed with eu-grid-supply/exposure.py",
+  "trade_models": "out/buildout_study.json (September 2026 transformer trade study)",
+  "us_2024": "out/buildout_us.json, section 4.7 of the September 2026 trade study (US Census Bureau)"
+ },
+ "eurostat_source_dates": {
+  "trade": "2026-11-13T11:00:00+0100",
+  "sold_production": "2026-10-20T11:00:00+0200"
+ },
+ "exposure_2024": {
+  "headline_year": 2024,
+  "components": {
+   "transformers": {
+    "label": "Liquid-dielectric transformers",
+    "recorded_2024_meur": {
+     "production_meur": 6160.0,
+     "production_missing_codes": [],
+     "imports_meur": 1576.3,
+     "imports_from_china_meur": 539.2,
+     "exports_meur": 1829.6,
+     "apparent_supply_meur": 5906.7,
+     "china_share_of_imports": 0.3421,
+     "china_share_of_supply": 0.0913,
+     "china_share_of_supply_upper_bound": null
+    },
+    "prodcom": [
+     "27114120",
+     "27114150",
+     "27114180"
+    ],
+    "cn8_2024": [
+     "85042100",
+     "85042210",
+     "85042290",
+     "85042300"
+    ],
+    "recalculated_share": 0.09128616655662214,
+    "published_share": 0.0913,
+    "share_of_imports": 0.3421,
+    "exposure_band": "Below 10%",
+    "crosscheck_value_share": 0.09130229672370098,
+    "crosscheck_import_share": 0.34210796603690746,
+    "crosscheck_delta_meur": {
+     "production": 0.0,
+     "imports": 0.13795100000015736,
+     "exports": -0.04501199999981509,
+     "imports_from_china": 0.11198099999990063
+    },
+    "production_flags": {
+     "27114120": ":R",
+     "27114150": ":R",
+     "27114180": ":R"
+    },
+    "published_production_rounding": {
+     "base_eur": 820000000,
+     "apparent_supply_eur": [
+      5086882963,
+      6726882963
+     ],
+     "share_from_production_rounding_alone": [
+      0.08017264221280312,
+      0.10602012763469196
+     ]
+    },
+    "sensitivity": {
+     "production": {
+      "range": [
+       0.0826651540006439,
+       0.10191468047706354
+      ],
+      "exposure_bands": [
+       "Below 10%",
+       "10% to below 25%"
+      ]
+     },
+     "trade_valuation": {
+      "range": [
+       0.08653630921559999,
+       0.09605643671949693
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "exports": {
+      "range": [
+       0.08854353116594359,
+       0.09420413925160823
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "product_scope": {
+      "range": [
+       0.0,
+       0.10142907395180238
+      ],
+      "exposure_bands": [
+       "Below 10%",
+       "10% to below 25%"
+      ]
+     },
+     "reexport": {
+      "range": [
+       0.06846462491746662,
+       0.09128616655662215
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "combined_excluding_scope": {
+      "range": [
+       0.05726186684298238,
+       0.11131893949716544
+      ],
+      "exposure_bands": [
+       "Below 10%",
+       "10% to below 25%"
+      ]
+     }
+    }
+   },
+   "goes": {
+    "label": "Grain-oriented electrical steel",
+    "recorded_2024_meur": {
+     "production_meur": 796.5,
+     "production_missing_codes": [],
+     "imports_meur": 418.2,
+     "imports_from_china_meur": 216.9,
+     "exports_meur": 316.9,
+     "apparent_supply_meur": 897.7,
+     "china_share_of_imports": 0.5187,
+     "china_share_of_supply": 0.2416,
+     "china_share_of_supply_upper_bound": null
+    },
+    "prodcom": [
+     "24105310",
+     "24105410"
+    ],
+    "cn8_2024": [
+     "72251100",
+     "72261100"
+    ],
+    "recalculated_share": 0.24159055468924034,
+    "published_share": 0.2416,
+    "share_of_imports": 0.5187,
+    "exposure_band": "10% to below 25%",
+    "crosscheck_value_share": 0.24164903218702893,
+    "crosscheck_import_share": 0.5187441271750524,
+    "crosscheck_delta_meur": {
+     "production": -0.04932399999995596,
+     "imports": -0.02603399999998146,
+     "exports": 0.0372520000000236,
+     "imports_from_china": 0.025288999999986572
+    },
+    "production_flags": {
+     "24105410": ":R"
+    },
+    "published_production_rounding": {
+     "base_eur": 40000000,
+     "apparent_supply_eur": [
+      857687390,
+      937687390
+     ],
+     "share_from_production_rounding_alone": [
+      0.23134073393052668,
+      0.2529188274529721
+     ]
+    },
+    "sensitivity": {
+     "production": {
+      "range": [
+       0.22190393370504885,
+       0.26511030984538286
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     },
+     "trade_valuation": {
+      "range": [
+       0.23081317524237316,
+       0.2522470136731405
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     },
+     "exports": {
+      "range": [
+       0.23335377465061485,
+       0.2504300839385297
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     },
+     "product_scope": {
+      "range": [
+       0.15732283854360038,
+       0.2684339496547115
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     },
+     "reexport": {
+      "range": [
+       0.1811929160169303,
+       0.24159055468924037
+      ],
+      "exposure_bands": [
+       "10% to below 25%"
+      ]
+     },
+     "combined_excluding_scope": {
+      "range": [
+       0.15415732119157236,
+       0.28830652435215054
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     }
+    }
+   },
+   "cables": {
+    "label": "Insulated conductors above 1,000 V",
+    "recorded_2024_meur": {
+     "production_meur": 7758.2,
+     "production_missing_codes": [],
+     "imports_meur": 1048.7,
+     "imports_from_china_meur": 187.0,
+     "exports_meur": 1795.3,
+     "apparent_supply_meur": 7011.7,
+     "china_share_of_imports": 0.1783,
+     "china_share_of_supply": 0.0267,
+     "china_share_of_supply_upper_bound": null
+    },
+    "prodcom": [
+     "27321400"
+    ],
+    "cn8_2024": [
+     "85446010",
+     "85446090"
+    ],
+    "recalculated_share": 0.02667008956586229,
+    "published_share": 0.0267,
+    "share_of_imports": 0.1783,
+    "exposure_band": "Below 10%",
+    "crosscheck_value_share": 0.026663842886978328,
+    "crosscheck_import_share": 0.17827285967498033,
+    "crosscheck_delta_meur": {
+     "production": 0.042277999999896565,
+     "imports": 0.020137999999860767,
+     "exports": -0.01773800000000847,
+     "imports_from_china": -0.04166200000000231
+    },
+    "production_flags": {
+     "27321400": ":E"
+    },
+    "published_production_rounding": {
+     "base_eur": 0,
+     "apparent_supply_eur": [
+      7011680154,
+      7011680154
+     ],
+     "share_from_production_rounding_alone": [
+      0.026663842886978328,
+      0.026663842886978328
+     ]
+    },
+    "sensitivity": {
+     "production": {
+      "range": [
+       0.02401308777489849,
+       0.029988229219119335
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "trade_valuation": {
+      "range": [
+       0.02520240660639274,
+       0.028153484163934005
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "exports": {
+      "range": [
+       0.026004258023426083,
+       0.027370913939699097
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "product_scope": {
+      "range": [
+       0.0,
+       0.029633432850958097
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "reexport": {
+      "range": [
+       0.020002567174396715,
+       0.026670089565862285
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "combined_excluding_scope": {
+      "range": [
+       0.016664470585763255,
+       0.032670856223523566
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     }
+    }
+   },
+   "switchgear": {
+    "label": "Switchgear above 1,000 V",
+    "recorded_2024_meur": {
+     "production_meur": 5455.1,
+     "production_missing_codes": [],
+     "imports_meur": 744.8,
+     "imports_from_china_meur": 166.7,
+     "exports_meur": 2459.5,
+     "apparent_supply_meur": 3740.3,
+     "china_share_of_imports": 0.2239,
+     "china_share_of_supply": 0.0446,
+     "china_share_of_supply_upper_bound": null
+    },
+    "prodcom": [
+     "27121010",
+     "27121020",
+     "27121030",
+     "27121041",
+     "27121090"
+    ],
+    "cn8_2024": [
+     "85351000",
+     "85352100",
+     "85352900",
+     "85353010",
+     "85353090",
+     "85354000",
+     "85359000"
+    ],
+    "recalculated_share": 0.04456742594374932,
+    "published_share": 0.0446,
+    "share_of_imports": 0.2239,
+    "exposure_band": "Below 10%",
+    "crosscheck_value_share": 0.0445762615536095,
+    "crosscheck_import_share": 0.22385071184660463,
+    "crosscheck_delta_meur": {
+     "production": -0.04991100000006554,
+     "imports": 0.02711099999999078,
+     "exports": 0.04382100000020728,
+     "imports_from_china": 0.030079000000000633
+    },
+    "production_flags": {
+     "27121020": ":E",
+     "27121030": ":E"
+    },
+    "published_production_rounding": {
+     "base_eur": 0,
+     "apparent_supply_eur": [
+      3740333379,
+      3740333379
+     ],
+     "share_from_production_rounding_alone": [
+      0.0445762615536095,
+      0.0445762615536095
+     ]
+    },
+    "sensitivity": {
+     "production": {
+      "range": [
+       0.03889489046666868,
+       0.052177070259069945
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "trade_valuation": {
+      "range": [
+       0.041390332541847055,
+       0.047893582585544776
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "exports": {
+      "range": [
+       0.04181770291118441,
+       0.04770421668645996
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "product_scope": {
+      "range": [
+       0.0,
+       0.04951936215972147
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "reexport": {
+      "range": [
+       0.03342556945781199,
+       0.04456742594374932
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "combined_excluding_scope": {
+      "range": [
+       0.02579067910379296,
+       0.06139623961843729
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     }
+    }
+   },
+   "switchboards": {
+    "label": "Switchboards above 1,000 V",
+    "recorded_2024_meur": {
+     "production_meur": 4592.9,
+     "production_missing_codes": [],
+     "imports_meur": 691.8,
+     "imports_from_china_meur": 198.0,
+     "exports_meur": 1771.1,
+     "apparent_supply_meur": 3513.6,
+     "china_share_of_imports": 0.2862,
+     "china_share_of_supply": 0.0564,
+     "china_share_of_supply_upper_bound": null
+    },
+    "prodcom": [
+     "27123203",
+     "27123205"
+    ],
+    "cn8_2024": [
+     "85372091",
+     "85372099"
+    ],
+    "recalculated_share": 0.05635245901639344,
+    "published_share": 0.0564,
+    "share_of_imports": 0.2862,
+    "exposure_band": "Below 10%",
+    "crosscheck_value_share": 0.05635351521289395,
+    "crosscheck_import_share": 0.2862005990847191,
+    "crosscheck_delta_meur": {
+     "production": -0.027494999999362335,
+     "imports": 0.0413819999999987,
+     "exports": -0.016402999999854728,
+     "imports_from_china": 0.005417999999991707
+    },
+    "production_flags": {},
+    "published_production_rounding": {
+     "base_eur": 0,
+     "apparent_supply_eur": [
+      3513630290,
+      3513630290
+     ],
+     "share_from_production_rounding_alone": [
+      0.05635351521289395,
+      0.05635351521289395
+     ]
+    },
+    "sensitivity": {
+     "production": {
+      "range": [
+       0.04983777552361128,
+       0.06482642560840256
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "trade_valuation": {
+      "range": [
+       0.05272503794605004,
+       0.060093044497468676
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "exports": {
+      "range": [
+       0.053648214029278926,
+       0.059343801420055214
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "product_scope": {
+      "range": [
+       0.0,
+       0.06261384335154828
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "reexport": {
+      "range": [
+       0.04226434426229509,
+       0.05635245901639345
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     },
+     "combined_excluding_scope": {
+      "range": [
+       0.0336284428332562,
+       0.07387063471717302
+      ],
+      "exposure_bands": [
+       "Below 10%"
+      ]
+     }
+    }
+   },
+   "inverters": {
+    "label": "Inverters above 7.5 kVA",
+    "recorded_2024_meur": {
+     "production_meur": 3000.0,
+     "production_missing_codes": [],
+     "imports_meur": 2323.9,
+     "imports_from_china_meur": 1911.7,
+     "exports_meur": 2706.8,
+     "apparent_supply_meur": 2617.1,
+     "china_share_of_imports": 0.8226,
+     "china_share_of_supply": 0.7305,
+     "china_share_of_supply_upper_bound": null
+    },
+    "prodcom": [
+     "27904155"
+    ],
+    "cn8_2024": [
+     "85044086"
+    ],
+    "recalculated_share": 0.730465018531963,
+    "published_share": 0.7305,
+    "share_of_imports": 0.8226,
+    "exposure_band": "50% and above",
+    "crosscheck_value_share": 0.7304611009572823,
+    "crosscheck_import_share": 0.82260605340757,
+    "crosscheck_delta_meur": {
+     "production": 0.0,
+     "imports": 0.02992499999982101,
+     "exports": 0.044879000000037195,
+     "imports_from_china": -0.021175999999968553
+    },
+    "production_flags": {
+     "27904155": ":R"
+    },
+    "published_production_rounding": {
+     "base_eur": 3000000000,
+     "apparent_supply_eur": [
+      -382914954,
+      5617085046
+     ],
+     "share_from_production_rounding_alone": [
+      0.3403328965726327,
+      null
+     ]
+    },
+    "sensitivity": {
+     "production": {
+      "range": [
+       0.6553426348085427,
+       0.8250399205903932
+      ],
+      "exposure_bands": [
+       "50% and above"
+      ]
+     },
+     "trade_valuation": {
+      "range": [
+       0.688902207495889,
+       0.7726404037021427
+      ],
+      "exposure_bands": [
+       "50% and above"
+      ]
+     },
+     "exports": {
+      "range": [
+       0.661996412469094,
+       0.8147305256518442
+      ],
+      "exposure_bands": [
+       "50% and above"
+      ]
+     },
+     "product_scope": {
+      "range": [
+       0.7005166872577366,
+       0.8116277983688478
+      ],
+      "exposure_bands": [
+       "50% and above"
+      ]
+     },
+     "reexport": {
+      "range": [
+       0.5478487638989722,
+       0.7304650185319629
+      ],
+      "exposure_bands": [
+       "50% and above"
+      ]
+     },
+     "combined_excluding_scope": {
+      "range": [
+       0.42653287680713076,
+       0.9967940266399704
+      ],
+      "exposure_bands": [
+       "25% to below 50%",
+       "50% and above"
+      ]
+     }
+    }
+   },
+   "meters": {
+    "label": "Electricity meters (incl. household smart meters)",
+    "recorded_2024_meur": {
+     "production_meur": 1033.4,
+     "production_missing_codes": [],
+     "imports_meur": 527.6,
+     "imports_from_china_meur": 323.4,
+     "exports_meur": 203.4,
+     "apparent_supply_meur": 1357.7,
+     "china_share_of_imports": 0.6129,
+     "china_share_of_supply": 0.2382,
+     "china_share_of_supply_upper_bound": null
+    },
+    "prodcom": [
+     "26516370"
+    ],
+    "cn8_2024": [
+     "90283011",
+     "90283019",
+     "90283090"
+    ],
+    "recalculated_share": 0.23821449616971124,
+    "published_share": 0.2382,
+    "share_of_imports": 0.6129,
+    "exposure_band": "10% to below 25%",
+    "crosscheck_value_share": 0.2381849767334322,
+    "crosscheck_import_share": 0.6129246786330819,
+    "crosscheck_delta_meur": {
+     "production": 0.02296200000000681,
+     "imports": -0.005791000000044733,
+     "exports": -0.048268000000007305,
+     "imports_from_china": -0.024488999999960015
+    },
+    "production_flags": {},
+    "published_production_rounding": {
+     "base_eur": 0,
+     "apparent_supply_eur": [
+      1357665439,
+      1357665439
+     ],
+     "share_from_production_rounding_alone": [
+      0.2381849767334322,
+      0.2381849767334322
+     ]
+    },
+    "sensitivity": {
+     "production": {
+      "range": [
+       0.2213643270770873,
+       0.25784127692822856
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     },
+     "trade_valuation": {
+      "range": [
+       0.22903853465435103,
+       0.24717391779066972
+      ],
+      "exposure_bands": [
+       "10% to below 25%"
+      ]
+     },
+     "exports": {
+      "range": [
+       0.23469817263451237,
+       0.24183778771517875
+      ],
+      "exposure_bands": [
+       "10% to below 25%"
+      ]
+     },
+     "product_scope": {
+      "range": [
+       0.1535716624107903,
+       0.2646827735219014
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     },
+     "reexport": {
+      "range": [
+       0.1786608721272834,
+       0.23821449616971122
+      ],
+      "exposure_bands": [
+       "10% to below 25%"
+      ]
+     },
+     "combined_excluding_scope": {
+      "range": [
+       0.15738672028949766,
+       0.2718489039822658
+      ],
+      "exposure_bands": [
+       "10% to below 25%",
+       "25% to below 50%"
+      ]
+     }
+    }
+   }
+  },
+  "goes_mass_check_2024": {
+   "production_kg": 364522320,
+   "imports_kg": 171983011.0,
+   "exports_kg": 167261319.0,
+   "imports_from_china_kg": 97092373.0,
+   "china_import_share": 0.5645463027740572,
+   "china_apparent_supply_share": 0.2629490793204793,
+   "production_flags": {
+    "24105410": ":R"
+   }
+  }
+ },
+ "goes_imports": {
+  "2019": {
+   "eur": {
+    "all": 162008525,
+    "china": 14978303
+   },
+   "hundred_kg": {
+    "all": 933624.94,
+    "china": 74201.92
+   }
+  },
+  "2020": {
+   "eur": {
+    "all": 150110014,
+    "china": 24842656
+   },
+   "hundred_kg": {
+    "all": 919173.82,
+    "china": 129246.33
+   }
+  },
+  "2021": {
+   "eur": {
+    "all": 193420894,
+    "china": 51952428
+   },
+   "hundred_kg": {
+    "all": 1015910.0499999999,
+    "china": 237056.33
+   }
+  },
+  "2022": {
+   "eur": {
+    "all": 409327015,
+    "china": 111517460
+   },
+   "hundred_kg": {
+    "all": 1343928.5699999998,
+    "china": 330526.45
+   }
+  },
+  "2023": {
+   "eur": {
+    "all": 457522414,
+    "china": 165554439
+   },
+   "hundred_kg": {
+    "all": 1326775.8399999999,
+    "china": 484560.56999999995
+   }
+  },
+  "2024": {
+   "eur": {
+    "all": 418173966,
+    "china": 216925289
+   },
+   "hundred_kg": {
+    "all": 1719830.1099999999,
+    "china": 970923.73
+   }
+  },
+  "2025": {
+   "eur": {
+    "all": 547200300,
+    "china": 311749204
+   },
+   "hundred_kg": {
+    "all": 2275080.42,
+    "china": 1448704.78
+   }
+  }
+ },
+ "trade_models": {
+  "heavy_machinery": {
+   "beta": 0.1778,
+   "pct": 19.46,
+   "p_wild_line": 0.0112,
+   "se_wild_line": 0.078,
+   "ci95_wild_line": [
+    0.0254,
+    0.3302
+   ],
+   "mde_80": 0.2183,
+   "se_cluster_exporter": 0.0206,
+   "lines_in_bootstrap": 9
+  },
+  "electrical_machinery": {
+   "beta": 0.0953,
+   "pct": 10.0,
+   "p_wild_line": 0.0549,
+   "se_wild_line": 0.05,
+   "ci95_wild_line": [
+    -0.0018,
+    0.1924
+   ],
+   "mde_80": 0.1401,
+   "se_cluster_exporter": 0.0257,
+   "lines_in_bootstrap": 7
+  },
+  "pretrend": {
+   "years_outside_0.05": [
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "did_language_allowed": false
+  }
+ },
+ "us_2024": {
+  "goes": {
+   "value_musd": 117.8,
+   "tonnes": 36065.0,
+   "top3_value": [
+    [
+     "KOREA, SOUTH",
+     0.4442
+    ],
+    [
+     "JAPAN",
+     0.4197
+    ],
+    [
+     "CZECH REPUBLIC",
+     0.0421
+    ]
+   ],
+   "top3_value_share": 0.906,
+   "top3_kg": [
+    [
+     "JAPAN",
+     0.4387
+    ],
+    [
+     "KOREA, SOUTH",
+     0.4204
+    ],
+    [
+     "CZECH REPUBLIC",
+     0.055
+    ]
+   ],
+   "china_value_share": 0.006,
+   "china_kg_share": 0.0107
+  },
+  "transformers": {
+   "value_musd": 5922.4,
+   "top3": [
+    [
+     "MEXICO",
+     0.3126
+    ],
+    [
+     "KOREA, SOUTH",
+     0.1992
+    ],
+    [
+     "BRAZIL",
+     0.0736
+    ]
+   ],
+   "china_share": 0.0336
+  }
+ }
+}

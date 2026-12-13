@@ -21,14 +21,25 @@
   <style>
     :root{--acc:#5a7d4a}
     .study-nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:1rem 0}
-    .table-wrap{overflow-x:auto}
+    .table-wrap{overflow-x:auto;margin-bottom:1rem}
+    .table-wrap table{min-width:35rem}
+    .table-wrap th[scope="row"]{min-width:9rem}
+    caption{text-align:left;padding:.35rem .5rem}
+    td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+    td.n{white-space:nowrap}
     #static-trade[hidden]{display:none}
-    details.panel summary{cursor:pointer;font-weight:700;color:var(--navy)}
+    details.panel summary,.filed summary{cursor:pointer;font-weight:700;color:var(--navy)}
     details.panel table{margin-top:.7rem}
     figure.panel{margin-inline:0}
     figure.panel figcaption{margin-top:.8rem}
+    figure.plot{margin:1.2rem 0}
+    .plot-wrap{overflow-x:auto}
+    .plot-wrap svg{display:block;width:100%;min-width:32rem;max-width:46rem;height:auto}
+    ul.plain{padding-left:1.1rem}ul.plain li{margin:.35rem 0}
+    .filed{border-top:1px solid var(--line,#d9dee0);margin-top:2.5rem;padding-top:1rem}
     .barrow{grid-template-columns:minmax(8rem,16rem) minmax(2rem,1fr) 4.4rem}
     .barrow .num{font-variant-numeric:tabular-nums}
+    .tag{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;vertical-align:.12em;background:#efe9f6;color:#5b3a85}
     @media(max-width:420px){.barrow{grid-template-columns:7.2rem 1fr 3.4rem;gap:.4rem}}
   </style>
 </head>
@@ -41,162 +52,198 @@
   <div class="eyebrow">Nuclear fuel supply</div>
   <h1>${title}</h1>
   <p class="deck">${deck}</p>
-  <p class="byline">Evidence release · <time datetime="${version}">24 November 2026</time></p>
+  <p class="byline">Evidence review · <time datetime="${built}">${built_long}</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
 <nav class="study-nav" aria-label="On this page">
-  <a href="#stages">Fuel-cycle stages</a>
-  <a href="#exposure">EU and US exposure</a>
-  <a href="#scenarios">Supply disruptions</a>
-  <a href="#methods">Methods</a>
+  <a href="#findings">Findings</a>
+  <a href="#europe">Europe at each stage</a>
+  <a href="#lines">What the customs lines hold</a>
+  <a href="#plants">Plants in Europe</a>
+  <a href="#practice">Parameters in practice</a>
+  <a href="#episode">Restrictions, 2024 to 2026</a>
+  <a href="#stocks">Stocks</a>
+  <a href="#misses">What customs misses</a>
+  <a href="#unknown">Not known</a>
   <a href="#sources">Sources</a>
 </nav>
+<p>This page sets the Euratom Supply Agency's survey of EU utilities, which records conversion and enrichment services that no customs declaration shows, beside Eurostat's customs records of the material itself, the register of plants in Europe and the dated measures on Russian enriched uranium. Figures marked Modelled are computed from stated assumptions; the customs estimates of separative work carry a range. The world capacity tables and the scenario filed on 24 November 2026 are kept further down.</p>
 
-<h2 id="summary">Executive summary</h2>
-<p>Global enrichment capacity is more concentrated by operator than conversion capacity in the public tables used here. Russia’s share of enrichment capacity worldwide is considerably larger than its share of enrichment services purchased by US utilities or delivered to EU utilities. The two disruption scenarios calculate how much qualified replacement supply would have to arrive, and how much stock would have to cover the wait. Aggregate public data leave actual shortages and reactor impacts unresolved.</p>
+<h2 id="findings">Findings</h2>
+<ul class="plain">
+<li><strong>Enrichment (official statistic).</strong> Russian enrichment made up ${enr_ru_25} of the ${enr_total_25} thousand SWU delivered to EU utilities in 2025, after ${enr_ru_22} in 2022, ${enr_ru_23} in 2023 and ${enr_ru_24} in 2024. EU enrichers delivered ${enr_eu_25} in 2025.</li>
+<li><strong>Conversion (official statistic).</strong> Rosatom delivered ${conv_ru_25} of conversion services to EU utilities in 2025 (${conv_ru_24} in 2024); Orano, the EU's converter, ${conv_orano_25}.</li>
+<li><strong>Natural uranium (official statistic).</strong> Uranium of Russian origin was ${nat_ru_25} of the ${nat_total_25} tU delivered in 2025. The Supply Agency counts the natural uranium inside Russian enriched product as Russian. In customs, natural uranium of Russian declared origin was below 1% of the uranium imported in each year from 2022 to 2025.</li>
+<li><strong>What the customs lines hold (official statistic; reading of the ratio computed).</strong> Comext records kilograms of uranium with each natural-uranium declaration. Material from Canada and the United States under the line "natural uranium, worked" carries uranium at ${uf6_fraction} of its mass, the share in hexafluoride. In 2025 ${nat_hex_25} tU of the ${nat_kgU_25} tU imported (${nat_hex_share}) reads as hexafluoride, most of it recorded by the Netherlands.</li>
+<li><strong>Enriched uranium by content (official statistic).</strong> On grams of fissile isotopes, the line's own unit, Russia was ${ru_su_share_25} of extra-EU imports in 2025, against ${ru_kg_share_25} of the mass and ${ru_eur_share_25} of the value. The Netherlands' 2025 entry from Russia, ${nl_kg} t, carries ${nl_g_per_kg} g of fissile isotopes per kg against ${eu_g_per_kg} g for all imports, while its value per fissile gram is close to the average: the declared mass is what stands out.</li>
+<li><strong>Fuel elements (official statistic).</strong> ${fuel_ru_share_25} of the ${fuel_total_25} t of fuel elements imported from outside the EU in 2025 was of Russian origin. In 2025 Czechia, Slovakia, Hungary and Finland imported fuel elements from outside the EU from Russia alone, and Bulgaria did in 2023.</li>
+<li><strong>The episode (official statistic and official status).</strong> The US ban took effect on 11 August 2024; on 15 November 2024 the Russian government announced a resolution restricting exports of enriched uranium to the United States. The EU sanctions regulation, consolidated to 27 November 2026, contains no measure on uranium. The trade measures on enriched uranium that the Commission’s roadmap of 6 May 2025 announced for the following month were not in its June 2025 proposal, which covers gas and oil, and its phase-out page, read on 13 December 2026, names no nuclear measure adopted or proposed. Russian-origin enriched uranium entering the EU held ${ru_fissile_js26} kg of fissile isotopes in January to September 2026, against ${ru_fissile_25} kg in the whole of 2025.</li>
+<li><strong>Stocks (official statistic).</strong> EU utilities held ${inv_25} tU of natural-uranium equivalent at the end of 2025, ${stock_enr_25} tU of it already enriched or in fresh fuel. That enriched part equals ${stock_years_feed} years of the feed behind all 2025 enrichment deliveries. It replaces the assumed stocks of the filed scenario.</li>
+<li><strong>What customs misses (Modelled).</strong> Russian-origin enriched uranium and fuel elements entering the EU in 2025 carried about ${swu_central_25} thousand SWU (${swu_low_25} to ${swu_high_25}), ${swu_ratio_25} of the ${enr_ru_tsw_25} thousand SWU of Russian enrichment the Supply Agency records as delivered.</li>
+</ul>
 
-<h2 id="stages">The fuel cycle has different measures at each stage</h2>
-<div class="chain">
-  <div class="hop"><div class="n">Mine and mill</div><div class="t">Uranium recovered in concentrate, measured in tonnes of uranium (tU).</div></div>
-  <div class="hop"><div class="n">Conversion</div><div class="t">Primary conversion capacity for enrichment feed, measured in tU per year.</div></div>
-  <div class="hop"><div class="n">Enrichment</div><div class="t">Annual service capacity in separative work units (SWU).</div></div>
-  <div class="hop"><div class="n">Fabrication</div><div class="t">Fuel production capacity in tonnes of heavy metal per year. The assembly must be qualified for the reactor.</div></div>
-</div>
-<div class="table-wrap"><table>
-  <thead><tr><th scope="col">Stage</th><th scope="col">Published benchmark</th><th scope="col">What affects replacement</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">Mine and mill</th><td>60,213 tU of 2024 mine output in the World Nuclear Association (WNA) series, including country estimates. Kazakhstan supplied about 39%.</td><td>Route access, purchase commitments and stocks. The 2026 Red Book gives 61,924 tU worldwide for the same year. Each series keeps its own denominator.</td></tr>
-    <tr><th scope="row">Conversion</th><td>62,000 tU/year of reported 2024 primary conversion capacity, with estimates for CNNC and Rosatom. WNA and Euratom Supply Agency (ESA) Table 7 agree on the rows and use overlapping sources.</td><td>Usable output, eligible converters, accessible contracts and feed stocks at the right stage.</td></tr>
-    <tr><th scope="row">Enrichment</th><td>68.076 million SWU/year published by WNA for 2025. ESA reports 62.200 million SWU/year of operational capacity for 2025.</td><td>Uncommitted services, import eligibility, delivery timing and the fuel specification.</td></tr>
-    <tr><th scope="row">Fabrication</th><td>WNA 2025 edition tables list 14,912 tonnes of heavy metal per year for rods and assemblies in the light-water reactor (LWR) table, including some other reactor types. The heavy-water table lists 4,946 separately.</td><td>Reactor-specific design, fuel licensing and delivery slots. The public table gives no common observation year or qualified capacity by design.</td></tr>
-  </tbody>
-</table></div>
-<p class="note">Sources are the <a href="#source-mining">WNA mine series</a>, the <a href="#source-red_book">2026 Red Book</a>, the <a href="#source-conversion">WNA conversion table</a>, the <a href="#source-enrichment">WNA enrichment table</a>, the <a href="#source-esa">ESA annual report</a> and the <a href="#source-fabrication">WNA fabrication tables</a>.</p>
+<h2 id="europe">Europe at each stage, 2019 to 2025</h2>
+<p>The Supply Agency surveys EU utilities every year on the natural uranium, conversion and enrichment delivered to them under their contracts. These are deliveries, wherever they take place, not imports: conversion and enrichment are services performed on uranium the utility often owns, and customs records only the material when it crosses a border. Origin of natural uranium is the mining origin; ESA notes: “${esa_origin_quote}” <a href="#source-esa_series">ESA Annual Reports 2019 to 2025</a>.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Deliveries to EU utilities by stage">
+<table><caption>Question: how much of each stage did EU utilities receive, and how much of it was Russian? Deliveries to EU utilities, Supply Agency survey. 2019 covers the EU and the United Kingdom as 28 members, 2020 the EU-27 and the United Kingdom, 2021 onwards the EU-27. Natural uranium from the revised back series of the 2025 report (Annex 4); conversion and enrichment from each year's own report. Russian enrichment includes Russian down-blended material in 2019.</caption>
+<thead><tr><th scope="col">Measure</th>${esa_head}</tr></thead>
+<tbody>${esa_body}</tbody></table></div>
+<figure class="plot">
+  <div class="plot-wrap">${stage_chart}</div>
+  <figcaption class="note">Russian share of deliveries to EU utilities by stage, 2021 to 2025 (EU-27 basis). Natural uranium: share of tU of Russian mining origin. Conversion: share of tU converted by Rosatom. Enrichment: share of thousand SWU of Russian origin. Source: Supply Agency annual reports.</figcaption>
+</figure>
+<p>Russian enrichment rose to ${enr_ru_23} of deliveries in 2023 and fell to ${enr_ru_25} in 2025, while EU enrichers' share went to ${enr_eu_25}. Rosatom's conversion share moved much less: ${conv_ru_23} in 2023, ${conv_ru_24} in 2024 and ${conv_ru_25} in 2025. The Supply Agency reported in 2022: “${esa_vver_2022}” Utility inventories fell to ${inv_22} tU at the end of 2022 and rose to ${inv_25} tU at the end of 2025.</p>
 
+<h2 id="lines">What the customs lines hold</h2>
+<p>Six Combined Nomenclature lines carry the fuel cycle's goods. Ores (2612 10) hardly enter the EU. Natural uranium is split between “natural uranium, worked” (2844 10 30) and “compounds of natural uranium” (2844 10 90); enriched uranium in every form but ferro-uranium is 2844 20 35; depleted uranium 2844 30 19; finished fuel elements 8401 30 00. Each declaration also carries a content unit: kilograms of uranium for natural uranium, grams of fissile isotopes for enriched uranium and fuel elements. The text of each line is in the <a href="#source-cn_2025">Combined Nomenclature</a>; the cells are in <a href="data/comext_fuel_cycle.json">the data file</a>.</p>
+
+<h3>Natural uranium: oxide goes to France, hexafluoride to the Netherlands</h3>
+<p>Uranium is ${uf6_fraction} of the mass of uranium hexafluoride and ${u3o8_fraction} of the mass of the oxide U<sub>3</sub>O<sub>8</sub> (standard atomic weights, <a href="#source-ciaaw">CIAAW</a>). Dividing the declared kilograms of uranium by the declared mass therefore shows what a declaration holds. In 2025 the EU imported ${nat_kg_25} t of product under the two lines holding ${nat_kgU_25} tU. France recorded ${fr_90_25} t under 2844 10 90, Germany ${de_90_25} t, and the Netherlands ${nl_30_25} t under 2844 10 30.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Natural uranium imports by declared origin, 2025">
+<table><caption>Question: what form does imported natural uranium take? EU-27 imports from outside the EU under CN 2844 10 30 and 2844 10 90 together, 2025, by declared origin; tonnes of product and tonnes of uranium from the declared supplementary unit. The reading is computed: a ratio within 0.004 of ${uf6_fraction} reads as hexafluoride, a ratio of 0.80 or more as oxide concentrate (U<sub>3</sub>O<sub>8</sub> and other concentrate forms differ), anything else is not determined. Origins under 50 t omitted from the rows, included in the total.</caption>
+<thead><tr><th scope="col">Declared origin</th><th scope="col" class="n">Product, t</th><th scope="col" class="n">Uranium, t</th><th scope="col" class="n">Uranium per kg</th><th scope="col">By line: ratio and reading</th></tr></thead>
+<tbody>${natural_rows}</tbody></table></div>
+<p>Read this way, ${nat_hex_25} tU (${nat_hex_share} of the uranium) entered as hexafluoride in 2025, nearly all from Canada and the United States into the Netherlands. A further ${nat_open_25} tU has a ratio between the two forms; if all of it were hexafluoride the share would be ${nat_hex_upper_share}. Russia is absent as a declared origin of natural uranium except for ${nat_ru_customs_24} tU of hexafluoride in 2024. That does not contradict the Supply Agency's ${nat_ru_25}: Russian uranium reaches EU utilities inside enriched product and fuel, and Russian conversion is a service performed in Russia.</p>
+
+<h3>Enriched uranium on three bases</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Enriched uranium imports by origin on three bases">
+<table><caption>Question: how large is each origin once the line is measured by its fissile content rather than its mass? Share of EU-27 imports from outside the EU under CN 2844 20 35 by declared origin, 2022 to 2025: by net mass, by value and by grams of fissile isotopes (the line's supplementary unit). Imports with no declared origin (Eurostat code QW) are part of each total.</caption>
+<thead><tr><th scope="col" rowspan="2">Declared origin</th><th scope="colgroup" colspan="4">Mass</th><th scope="colgroup" colspan="4">Value</th><th scope="colgroup" colspan="4">Fissile content</th></tr><tr>${enr_years_heads}</tr></thead>
+<tbody>${enriched_basis_rows}</tbody></table></div>
+<p>Fissile content is the measure closest to the enrichment a declaration carries. On it, Russia's share was ${ru_su_share_22} in 2022, ${ru_su_share_24} in 2024 and ${ru_su_share_25} in 2025; the United Kingdom, where Urenco's Capenhurst plant is, was ${gb_su_share_25} in 2025. Extra-EU imports in 2025 held ${eu_fissile_25} kg of fissile isotopes.</p>
+<p><strong>The Netherlands' 2025 entry.</strong> The Netherlands recorded ${nl_kg} t of enriched uranium of Russian origin in 2025, for EUR ${nl_eur_m} million, in two months (${nl_months}). The declarations carry ${nl_fissile} kg of fissile isotopes, ${nl_g_per_kg} g per kg of declared mass, against ${eu_g_per_kg} g for all extra-EU imports and ${rest_ru_g_per_kg} g for the other ${rest_ru_kg} t of Russian origin. Uranium hexafluoride at natural assay holds about ${nat_g_per_kg_uf6} g of U-235 per kg (${nat_assay_pct} of the ${uf6_fraction} kg of uranium; <a href="#source-ciaaw">CIAAW</a>), so the declared mass would make this material poorer in U-235 than natural uranium. Its value, EUR ${nl_eur_per_g} per gram of fissile isotopes, is close to the EUR ${eu_eur_per_g} of all imports, while its value per kg of mass, EUR ${nl_eur_per_kg}, is a small fraction of the EUR ${eu_eur_per_kg} average. At the average fissile content the same grams would weigh about ${nl_mass_at_avg} t. A further consignment in April 2026 carries similar value and fissile content with a declared mass of 181 kg. The records are consistent with ordinary low-enriched uranium declared with an outsized mass; they do not say which field is wrong, and Eurostat has not revised them. The page therefore measures Russian enriched uranium by fissile content.</p>
+<p>The EU exports more enriched uranium than it imports: ${exp_kg_25} t in 2025 against ${imp_kg_25} t imported; ${exp_us_kg_25} t of the exports (EUR ${exp_us_eur_25} million) went to the United States. France recorded exports to Russia under the line of ${exp_ru_kg_23} t in 2023, at EUR ${exp_ru_eur_per_kg_23} per kg and ${exp_ru_g_per_kg_23} g of fissile isotopes per kg, and ${exp_ru_kg_25} t in 2025. The record does not say what that material was.</p>
+
+<h3>Fuel elements by member state</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Fuel element imports by member state">
+<table><caption>Question: which member states import finished fuel from outside the EU, and from whom? EU-27 imports from outside the EU under CN 8401 30 00, tonnes of declared mass (fuel assemblies with their structure), by importing member state; Russian share of the member state's 2025 mass and its main 2025 origin. Member states under 5 t in every year omitted.</caption>
+<thead><tr><th scope="col">Importing member state</th>${fuel_years_heads}<th scope="col" class="n">Russian share, 2025</th><th scope="col">Main origin, 2025</th></tr></thead>
+<tbody>${fuel_rows}</tbody></table></div>
+<p>Russia was the declared origin of ${fuel_ru_25} t of the ${fuel_total_25} t (${fuel_ru_share_25}) in 2025. Finland also received ${fi_arrivals_25} t from other member states in 2025. Westinghouse states that it delivered the first VVER reloads made in Västerås to Temelín and Dukovany in 2025 (<a href="#source-westinghouse_2025">company statement</a>), but no arrivals of fuel elements above one tonne from other member states into Czechia, Slovakia or Bulgaria are published under 8401 30 00 for any year from 2019 to 2025. Eurostat keeps a confidential code for part of heading 8401; whether those deliveries sit there is not shown.</p>
+<p>The Supply Agency: “${esa_vver_contracts}” and “${esa_loviisa}” Contracts and a first reload are not yet a fleet supplied without Russian fuel: the customs record shows Russian-origin fuel elements still entering Czechia, Slovakia and Hungary in 2025 and in January to September 2026, and Finland in 2025.</p>
+
+<h2 id="plants">Plants in Europe</h2>
+<p>The register lists every conversion, enrichment and fuel-fabrication plant in the EU found in company reports, regulator reports and the industry association's tables, with the United Kingdom's two plants beside them. Capacity and output are in separate columns; where no output is published the column says so.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Fuel-cycle plants in Europe">
+<table><caption>Question: where is Europe's own front-end capacity, and how much does it produce? Plant, operator and stage; status with dates; capacity as licensed, nameplate or company-stated; output in the latest year published; expansions announced with their dates. Company figures are company statements. Sources are in <a href="data/plants_europe.json">the plant file</a>.</caption>
+<thead><tr><th scope="col">Plant</th><th scope="col">Status</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Expansion announced</th></tr></thead>
+<tbody>${plant_rows}</tbody></table></div>
+<p>Output beside capacity, where both exist: the French regulator reports ${orano_out_25} t of uranium converted to hexafluoride at Tricastin in 2025, ${orano_out_share} of the 15,000 tU licensed rate and more than the approximately 10,500 tU installed that the Supply Agency's 2025 table gives for the same plant; the two sources do not agree. The Supply Agency's survey records ${orano_conv_tU_25} tU of Orano conversion delivered to EU utilities in 2025, against ${orano_out_25} t converted at the plant that year: most of the plant's output is not in that survey's deliveries. In 2024 the Agency wrote: “${esa_conversion_2024}” For the world, the industry association reports: “${world_conv_quote}” Neither Orano nor Urenco publishes enrichment output in SWU by plant.</p>
+
+<h2 id="practice">Parameters in practice</h2>
+<ul class="plain">
+<li><strong>Assays (official statistic).</strong> Enrichment delivered to EU utilities in 2025 was at an average product assay of ${assay_del} and tails of ${tails_del}. Fuel loaded averaged ${assay_loaded}, with 86% between 3.59% and 4.726%, and tails of ${tails_loaded}.</li>
+<li><strong>Fuel loaded (official statistic).</strong> ${fuel_loaded_25} tU of fresh fuel was loaded in 2025, made from ${natfeed_25} tU of natural uranium and ${repu_25} tU of reprocessed uranium with ${sw_loaded_25} thousand SWU; MOX fuel held ${mox_pu_25} kg of plutonium.</li>
+<li><strong>Requirements (utility forecasts).</strong> Average gross requirements for 2026 to 2035 are ${gross_req} tU of natural uranium and ${sw_gross_req} thousand SWU a year.</li>
+<li><strong>Separative work (physics, checked).</strong> The standard value function gives ${swu_bench_25} SWU and ${feed_bench_25} kg of feed per kg of 5% product at 0.25% tails, and ${swu_bench_20} SWU and ${feed_bench_20} kg at 0.20%; the industry association prints 7.9 and 10.4, and 8.9 and 9.4.</li>
+</ul>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Contract coverage of future requirements">
+<table><caption>Question: how much of future need is already under contract? Maximum and minimum deliveries under contracts signed by the end of 2025 as a share of utilities' estimated net requirements, by year. Supply Agency, Annual Report 2025, Figures 10 and 11 (chart labels).</caption>
+<thead><tr><th scope="col">Stage</th>${cov_head}</tr></thead>
+<tbody>${cov_body}</tbody></table></div>
+
+<h2 id="episode">Restrictions on Russian enriched uranium, 2024 to 2026</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Dated measures">
+<table><caption>Question: what did each government decide, and when? Dated measures with exact quotations. The Russian announcement is quoted from the government's English version.</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">Document and words</th></tr></thead>
+<tbody>${timeline_rows}</tbody></table></div>
+<figure class="plot">
+  <div class="plot-wrap">${monthly_chart}</div>
+  <figcaption class="note">Monthly EU imports under CN 2844 20 35 with Russia as declared origin, kilograms of fissile isotopes, by importing member state, January 2022 to September 2026. Dashed lines mark the dates in the table. Eurostat Comext, data updated 13 November 2026.</figcaption>
+</figure>
+<p>Russian-origin enriched uranium entering the EU held ${ru_fissile_22} kg of fissile isotopes in 2022, ${ru_fissile_23} kg in 2023, ${ru_fissile_24} kg in 2024 and ${ru_fissile_25} kg in 2025; ${ru_fissile_js26} kg arrived in January to September 2026 against ${ru_fissile_js25} kg in the same months of 2025, with arrivals in 7 of those 9 months. France recorded ${fr_ru_25} kg in 2025, Germany ${de_ru_25} kg and Spain ${es_ru_25} kg. Russian-origin fuel elements were ${ru_fuel_js26} t in January to September 2026 against ${ru_fuel_js25} t a year earlier. The Supply Agency's survey shows Russian enrichment deliveries falling from ${enr_ru_23} of the total in 2023 to ${enr_ru_24} in 2024 and ${enr_ru_25} in 2025. These records show what followed the measures; they do not show why. The Supply Agency's 2024 report mentions Russia's restriction in one undated sentence: “In response, Russia announced similar restrictions on enriched uranium exports to the USA.”</p>
+
+<h2 id="stocks">Stocks in place of assumptions</h2>
+<p>The scenario filed on 24 November 2026 assumed zero, three or nine months of usable stock. The Supply Agency publishes what utilities held at the end of each year, by chemical form, in tonnes of natural-uranium equivalent.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Utility inventories by form">
+<table><caption>Question: what do EU utilities hold, and at which stage? Inventories owned by EU utilities at year end, tU of natural-uranium equivalent, by chemical form. Supply Agency, Annual Reports 2024 and 2025, Figure 9 (chart labels; the forms add to the published totals).</caption>
+<thead><tr><th scope="col">Form</th>${stock_years_heads}</tr></thead>
+<tbody>${stock_rows}</tbody></table></div>
+<p>At the end of 2025 the ${inv_25} tU equalled ${stock_years_gross} years of the ${gross_req} tU average gross requirement; the Agency's own wording is “more than three reloads on average”. The ${stock_enr_25} tU already enriched or in fresh fuel equalled ${stock_years_feed} years of the ${feed_all} tU of feed behind all 2025 enrichment deliveries, and ${stock_years_ru} years of the ${feed_ru} tU behind Russian enrichment. These are divisions of aggregates. The Agency adds: “${esa_inventory_range}” In 2024 it wrote: “${esa_inventory_two_years}” Fresh fuel is made for one reactor design, and the stocks of VVER operators are not published separately. ESA in 2025: “${esa_vver_vulnerability}”</p>
+
+<h2 id="misses">What the customs line misses</h2>
+<p><span class="tag">Modelled</span> Customs records the enriched product and the fuel when they cross the border, not the service bought. Dividing the declared grams of fissile isotopes by an assay gives the uranium in the product, and the separative-work function gives the work it embodies. Central case: product at ${assay_del} and tails at ${tails_del}, the averages of 2025 deliveries. Each range moves one input at a time: assay 3.59% to 4.726%, tails 0.16% to 0.25%, the bands the Supply Agency reports for fuel loaded. Fuel-element cells declaring more than 100 g of fissile isotopes per kg are left out (Bulgaria, 2023).</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Separative work in Russian-origin goods">
+<table><caption>Question: how much of the Russian enrichment EU utilities receive crosses EU customs as Russian goods? Modelled. Fissile isotopes in EU imports of Russian declared origin, kg, under CN 2844 20 35 and 8401 30 00; separative work they embody, thousand SWU; beside the Russian enrichment delivered to EU utilities in the Supply Agency's survey.</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">Enriched uranium, kg fissile</th><th scope="col" class="n">Fuel elements, kg fissile</th><th scope="col" class="n">Modelled, thousand SWU</th><th scope="col" class="n">Range</th><th scope="col" class="n">Supply Agency, thousand SWU</th><th scope="col" class="n">Modelled as share of Agency</th></tr></thead>
+<tbody>${swu_rows}</tbody></table></div>
+<p>Customs and the survey measure different things: a utility can take delivery at the enricher and ship later, swap material, or receive Russian enrichment inside product declared under another origin. The gap between the two columns in a year is therefore not a quantity of evasion or of hidden trade. What customs does not see at all is conversion: Rosatom supplied ${conv_ru_25} of the ${conv_total_25} tU of conversion delivered to EU utilities in 2025, and no Russian-origin hexafluoride of that size crosses EU customs.</p>
+
+<h2 id="unknown">What is not known</h2>
+<ul class="plain">
+<li>Russian enrichment and stocks by utility and reactor design. The Supply Agency publishes aggregates only.</li>
+<li>Enrichment output in SWU by plant (Orano, Urenco) and fabrication output at Lingen, Västerås and Springfields.</li>
+<li>Where fuel from Västerås to Czechia and Bulgaria is recorded in intra-EU trade.</li>
+<li>Which field of the Netherlands' 2025 declarations is wrong.</li>
+<li>The end date of Russia's export restriction: the resolution states none and no primary source for an end date was found. The US Department of Energy publishes no list of waivers.</li>
+</ul>
+
+<h2 id="world">World capacity by operator (context)</h2>
+<p>The world tables below are kept from the release of 24 November 2026 with their correction. They describe operators' licensed or nameplate capacity, not what any buyer receives.</p>
 <figure class="panel" aria-labelledby="capacity-figure">
   <h3 id="capacity-figure">Global operator concentration in conversion and enrichment</h3>
   <div class="bars">${hhi_bars}</div>
-  <figcaption class="note">Herfindahl–Hirschman Index (HHI), from zero to 10,000. Bars use the full scale. Calculated from reported operator capacity rows. The NEA comparison uses its published installed-capacity shares. The later comparison uses licensed conversion capacity and WNA or ESA enrichment capacity. These measures describe industrial concentration.</figcaption>
+  <figcaption class="note">Herfindahl–Hirschman Index (HHI), from zero to 10,000. Calculated from reported operator capacity rows. The NEA comparison uses its published installed-capacity shares.</figcaption>
 </figure>
-<p>The largest operators account for ${conversion_top_three} of WNA’s 2024 conversion capacity and ${enrichment_top_three} of its 2025 enrichment capacity when the three largest rows in each table are added. ESA’s lower operational enrichment total still gives a higher HHI than WNA’s conversion table. In a sensitivity check at 75%, 100% and 125% of WNA’s CNNC entries, conversion HHI spans ${conversion_hhi_low} to ${conversion_hhi_high} and enrichment spans ${enrichment_hhi_low} to ${enrichment_hhi_high}. The range tests those assumptions only. A same-year check using both 2022 distributions from the OECD Nuclear Energy Agency (NEA) gives the same ordering. The HHI normalizes the agency’s rounded shares to sum to 100%. <a href="#source-nea_2022">NEA, 2024, Figures 5.2–5.3.</a></p>
-<p>The IEA groups capacity by geography or project ownership and reports that its leading three countries account for about 70% in each stage. Urenco spans several countries and is one row in the operator calculation. Treat the two concentration results on their stated bases. The IEA identifies conversion as a tight near-term market, an example of why the largest HHI alone cannot rank near-term constraints. <a href="#source-iea">IEA, Global Critical Minerals Outlook 2026, pp. 224–227 and executive summary.</a></p>
-
-<p class="note"><b>Correction, 24 November 2026.</b> The previous Atlas chart listed Orano at 11.0% of global conversion capacity in 2022. The cited NEA chart gives 21.2%. The 2022 comparison above uses the source value. The original page also dated Kazakhstan’s 43% share of mine output to 2023. The cited Red Book’s Table 1.18 gives Kazakhstan 21,112 of 54,345 tU for 2023, about 39%, and its Figure 1.5 shows 43% for 2022. <a href="#source-nea_2022">NEA, Figure 5.2</a> and <a href="#source-red_book_previous">Red Book, Table 1.18 and Figure 1.5.</a></p>
-
-<details class="panel"><summary>Mine production by country</summary>
-<div class="table-wrap"><table><thead><tr><th scope="col">Country</th><th scope="col">2024 output (tU)</th><th scope="col">Share of WNA world output</th></tr></thead>
+<p>The three largest operators hold ${conversion_top_three} of WNA's 2024 conversion capacity and ${enrichment_top_three} of its 2025 enrichment capacity. At 75%, 100% and 125% of WNA's CNNC entries, conversion HHI spans ${conversion_hhi_low} to ${conversion_hhi_high} and enrichment ${enrichment_hhi_low} to ${enrichment_hhi_high}. <a href="#source-nea_2022">NEA, 2024, Figures 5.2–5.3.</a></p>
+<p>The IEA groups capacity by geography or project ownership and reports that its leading three countries account for about 70% in each stage. Urenco spans several countries and is one row in the operator calculation. The IEA identifies conversion as a tight near-term market. <a href="#source-iea">IEA, Global Critical Minerals Outlook 2026, pp. 224–227 and executive summary.</a> The <a href="../n1">Atlas supplier-removal comparison</a> uses the IEA's 2025 screen, which removes Russia and China from both capacity and demand and puts remaining enrichment capacity at around 90% of remaining requirements. <a href="#source-iea">IEA, p. 226.</a></p>
+<p class="note"><b>Correction, 24 November 2026.</b> The previous Atlas chart listed Orano at 11.0% of global conversion capacity in 2022. The cited NEA chart gives 21.2%. The original page also dated Kazakhstan's 43% share of mine output to 2023. The cited Red Book's Table 1.18 gives Kazakhstan 21,112 of 54,345 tU for 2023, about 39%, and its Figure 1.5 shows 43% for 2022. <a href="#source-nea_2022">NEA, Figure 5.2</a> and <a href="#source-red_book_previous">Red Book, Table 1.18 and Figure 1.5.</a></p>
+<details class="panel"><summary>Mine production by country, 2024</summary>
+<div class="table-wrap"><table><thead><tr><th scope="col">Country</th><th scope="col" class="n">2024 output (tU)</th><th scope="col" class="n">Share of WNA world output</th></tr></thead>
 <tbody>${mine_rows}</tbody></table></div></details>
-<details class="panel"><summary>Conversion capacity by operator</summary>
-<div class="table-wrap"><table><thead><tr><th scope="col">Operator</th><th scope="col">2024 capacity (tU/year)</th><th scope="col">Share</th></tr></thead>
+<details class="panel"><summary>Conversion capacity by operator, 2024</summary>
+<div class="table-wrap"><table><thead><tr><th scope="col">Operator</th><th scope="col" class="n">2024 capacity (tU/year)</th><th scope="col" class="n">Share</th></tr></thead>
 <tbody>${conversion_rows}</tbody></table></div>
-<p class="note">Cameco confirms its licensed rate of 12,500 tU/year. It calls its 2025 output of 11,200 tU a facility record; its 2024 report gives 10,781 tU for 2024. WNA’s production column shows 11,375 tU for Cameco in 2024, the same figure as its Rosatom row, so it reads as an estimate. The study uses licensed rates for concentration, not output. <a href="#source-cameco">Cameco, 2025 Annual Report, pp. 98–99.</a></p></details>
-<details class="panel"><summary>Enrichment capacity by operator</summary>
-<div class="table-wrap"><table><thead><tr><th scope="col">Operator</th><th scope="col">WNA capacity (thousand SWU/year)</th><th scope="col">WNA share</th><th scope="col">ESA operational capacity (thousand SWU/year)</th><th scope="col">ESA share</th></tr></thead>
+<p class="note">Cameco confirms its licensed rate of 12,500 tU/year. It calls its 2025 output of 11,200 tU a facility record; its 2024 report gives 10,781 tU for 2024. <a href="#source-cameco">Cameco, 2025 Annual Report, pp. 98–99.</a></p></details>
+<details class="panel"><summary>Enrichment capacity by operator, 2025</summary>
+<div class="table-wrap"><table><thead><tr><th scope="col">Operator</th><th scope="col" class="n">WNA capacity (thousand SWU/year)</th><th scope="col" class="n">WNA share</th><th scope="col" class="n">ESA operational capacity (thousand SWU/year)</th><th scope="col" class="n">ESA share</th></tr></thead>
 <tbody>${enrichment_rows}</tbody></table></div>
-<p class="note">Both columns refer to 2025. The WNA rows total 68,077 thousand SWU/year, one thousand SWU above the printed total. Calculated shares use the row sum. WNA estimates CNNC capacity using domestic fleet requirements. ESA’s Urenco entry of 17.2 million SWU/year matches the group’s year-end disclosure. The remaining differences lack a public facility-by-facility reconciliation. <a href="#source-urenco">Urenco, 2025 Annual Report, p. 7.</a></p></details>
+<p class="note">The WNA rows total 68,077 thousand SWU/year, one thousand SWU above the printed total. WNA estimates CNNC capacity using domestic fleet requirements. ESA's Urenco entry of 17.2 million SWU/year matches the group's year-end disclosure. <a href="#source-urenco">Urenco, 2025 Annual Report, p. 7.</a></p></details>
 <details class="panel"><summary>Fabrication capacity by plant country</summary>
-<div class="table-wrap"><table><thead><tr><th scope="col">Country</th><th scope="col">Listed rods and assemblies (tonnes of heavy metal/year)</th></tr></thead>
+<div class="table-wrap"><table><thead><tr><th scope="col">Country</th><th scope="col" class="n">Listed rods and assemblies (tonnes of heavy metal/year)</th></tr></thead>
 <tbody>${fabrication_rows}</tbody></table></div>
-<p class="note">Sums of plant rows in WNA Table 1. The Russian and UK entries include about 220 tonnes for RBMK reactors and 200 tonnes for AGRs respectively. Heavy-water fabrication is available separately in the evidence download. Aggregating for a global fabrication HHI would hide the design constraints this study examines.</p></details>
+<p class="note">Sums of plant rows in WNA Table 1, no common observation year. The Russian and UK entries include about 220 tonnes for RBMK reactors and 200 tonnes for AGRs respectively.</p></details>
 
-<h2 id="exposure">EU and US exposure follows procurement</h2>
+<section class="filed" id="filed" aria-labelledby="filed-heading">
+<h2 id="filed-heading">Filed on 24 November 2026: summary, exposure and replacement scenarios</h2>
+<p class="note"><b>Superseded on 13 December 2026.</b> The text and tables below are kept as filed. Their stocks were assumptions (“a hypothetical quantity”); the Supply Agency's inventory record in <a href="#stocks">Stocks</a> replaces them, and the record of deliveries and imports in <a href="#episode">Restrictions</a> replaces the invented interruption. The arithmetic is unchanged and still runs in the builder.</p>
+<details><summary>Open the filed text</summary>
+<h3>Executive summary</h3>
+<p>Global enrichment capacity is more concentrated by operator than conversion capacity in the public tables used here. Russia’s share of enrichment capacity worldwide is considerably larger than its share of enrichment services purchased by US utilities or delivered to EU utilities. The two disruption scenarios calculate how much qualified replacement supply would have to arrive, and how much stock would have to cover the wait. Aggregate public data leave actual shortages and reactor impacts unresolved.</p>
 <figure class="panel" aria-labelledby="exposure-figure">
-  <h3 id="exposure-figure">Russian enrichment share across different reporting bases</h3>
+  <h4 id="exposure-figure">Russian enrichment share across different reporting bases</h4>
   <div class="bars">${exposure_bars}</div>
-  <figcaption class="note">All reference years are 2025. The global bar uses WNA capacity by operator. The buyer bars use all EU utility enrichment service deliveries (ESA Table 5) and all US civilian utility enrichment service purchases by delivery year (EIA Table 16). The bars share a percentage scale. Their denominators measure different things.</figcaption>
+  <figcaption class="note">All reference years are 2025. The global bar uses WNA capacity by operator. The buyer bars use all EU utility enrichment service deliveries (ESA Table 5) and all US civilian utility enrichment service purchases by delivery year (EIA Table 16).</figcaption>
 </figure>
-
-<h3>European Union</h3>
-<p>Canada supplied 36.68% of the natural uranium delivered to EU utilities in 2025, Kazakhstan 20.31% and Russia 15.98%. Russian conversion services accounted for 24.40% of conversion deliveries. EU enrichers supplied 72.91% of enrichment services. ESA reports 42,522 tU of natural uranium equivalent in utility inventories at year end, including several forms of material and fresh fuel. Stage-specific stocks available to each affected utility depend on form, ownership and the reload schedule. <a href="#source-esa">ESA, 2025 Annual Report, Tables 3–5 and section 1.5.</a></p>
-<p>By the end of 2025 all EU operators of Russian-designed VVER reactors had contracted an alternative fuel supplier. ESA still identified dependence on one fuel design and supplier at some utilities. Finland offers an observed substitution case. ESA reports that alternative fuel was loaded at Loviisa in 2025. The realised switch at that plant and the continuing qualification work elsewhere show why fleet-wide fabrication capacity gives an incomplete picture. <a href="#source-esa">ESA, 2025 Annual Report, section 2.1.3 and Finland country profile.</a></p>
-
-<h3>United States</h3>
-<p>Canada and Kazakhstan accounted for about 32% and 28% of all uranium purchased by US utilities for 2025 delivery, measured in pounds of uranium oxide equivalent. EIA withholds the 2025 Russia-origin amount in that table. EIA’s feed series identifies the destination enrichers and the uranium origin. A comparable volume by converter remains unavailable in this evidence. US-origin enrichment services made up 23.05% of purchases, with Russia at 25.84%. The EIA’s preliminary year-end inventory held by reactor owners and operators was 118.256 million pounds of uranium oxide equivalent across material types, out of 169.986 million pounds of total commercial inventories. The mass figure cannot establish what enrichment services utilities can replace. <a href="#source-eia_uranium">EIA Table 3</a>, <a href="#source-eia_feed">Table 13</a>, <a href="#source-eia_enrichment">Table 16</a> and <a href="#source-eia_inventory">Table 22.</a></p>
-<p>US law restricts imports of covered Russian low-enriched uranium, with time-limited waivers ending no later than 1 January 2028. The 2025 purchase figures describe an observed delivery year within that transition. They give a historical basis for the scenario. <a href="#source-law">Public Law 118–62, section 2.</a></p>
-
-<h2 id="scenarios">What would it take to replace disrupted supply?</h2>
-<p class="note">Figures in this section: <a href="../how-it-works#evidence" title="Modelled: depends on a model with assumptions or settings" style="display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;vertical-align:.12em;text-decoration:none;white-space:nowrap;background:#efe9f6;color:#5b3a85">modelled</a> The baselines are observed 2025 and 2024 procurement; the outages, waiting times and stocks are assumptions.</p>
-<p>Each scenario holds other deliveries fixed and uses observed 2025 procurements as an annual service baseline. A repeat using 2024 gives a historical sensitivity check. The model spreads supplies across each year and counts replacements only when they are eligible, incremental to existing commitments and able to arrive on time. Stock means a compatible opening reserve measured against the lost flow. The tables show assumptions for times and quantities with no probability attached. The modeled interruptions end at their stated horizons. If the disruption lasts longer and the stock has been used, maintaining service requires a continuing replacement rate equal to the lost flow.</p>
+<p>Canada supplied 36.68% of the natural uranium delivered to EU utilities in 2025, Kazakhstan 20.31% and Russia 15.98%. Russian conversion services accounted for 24.40% of conversion deliveries. EU enrichers supplied 72.91% of enrichment services. ESA reports 42,522 tU of natural uranium equivalent in utility inventories at year end. <a href="#source-esa">ESA, 2025 Annual Report, Tables 3–5 and section 1.5.</a></p>
+<p>Canada and Kazakhstan accounted for about 32% and 28% of all uranium purchased by US utilities for 2025 delivery. US-origin enrichment services made up 23.05% of purchases, with Russia at 25.84%. The EIA’s preliminary year-end inventory held by reactor owners and operators was 118.256 million pounds of uranium oxide equivalent, out of 169.986 million pounds of total commercial inventories. <a href="#source-eia_enrichment">EIA Table 16</a> and <a href="#source-eia_inventory">Table 22.</a> US law restricts imports of covered Russian low-enriched uranium, with time-limited waivers ending no later than 1 January 2028. <a href="#source-law">Public Law 118–62, section 2.</a></p>
+<h3>What would it take to replace disrupted supply? <span class="tag">Modelled</span></h3>
+<p>Each scenario holds other deliveries fixed and uses observed 2025 procurements as an annual service baseline. Stock means a compatible opening reserve measured against the lost flow. The tables show assumptions for times and quantities with no probability attached.</p>
 <div class="table-wrap"><table><caption>Historical procurement used for the scenarios</caption>
 <thead><tr><th scope="col">Market and stage</th><th scope="col">Year</th><th scope="col">Unit</th><th scope="col">Baseline</th><th scope="col">Exposed supplier or origin</th><th scope="col">Exposed flow</th><th scope="col">Share of baseline</th></tr></thead>
 <tbody>${historical_rows}</tbody></table></div>
-<p class="note">EU figures are delivered services. US figures are purchases by delivery year. Sources are <a href="#source-esa">ESA Tables 4–5</a> and <a href="#source-eia_enrichment">EIA Table 16</a>.</p>
-
-<h3>Russian enrichment unavailable to the EU and US</h3>
-<p>The scenario removes Russian-origin enrichment services for 12 months. With no available stock, the two markets would jointly need ${joint_enrichment} million SWU/year from immediate new deliveries on the 2025 baseline, compared with ${joint_enrichment_previous} million on the 2024 baseline. The joint hurdle counts each replacement delivery once. Shared suppliers such as Urenco and Orano would have to allocate incremental services across buyers. Their global rated capacity includes existing commitments. The analysis assigns no spare rate from any supplier, including suppliers focused on domestic markets.</p>
-<figure class="panel" aria-labelledby="enrichment-figure">
-  <h4 id="enrichment-figure">Replacement threshold for the enrichment disruption</h4>
-  <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Timing and usable opening stock</th><th scope="col">EU</th><th scope="col">US</th></tr></thead>
-    <tbody>${enrichment_threshold_rows}</tbody>
-  </table></div>
-  <figcaption class="note">Minimum qualified supply in thousand SWU/year once replacements begin. Early gaps show thousand SWU already missing before new deliveries can start. Calculated on 2025 procurement.</figcaption>
-</figure>
-
-<h3>A Western conversion facility is offline</h3>
-<p>The scenario assumes the EU loses the equivalent of its reported ConverDyn deliveries for 18 months, with the US facility serving those deliveries unavailable throughout. The gross EU loss is ${conversion_loss_recent} tU on the 2025 baseline and ${conversion_loss_previous} tU on 2024. The scenario covers the EU delivery lane. Other customers draw on the same pool of alternative converters. Any replacement from eligible suppliers requires available conversion slots and compatible input. A usable stock draw could bridge some demand if affected buyers can access material at the right stage. The model does not assign observed levels to either option. <a href="#source-esa">ESA Table 4</a> and <a href="#source-converdyn">ConverDyn’s facility relationship.</a></p>
-<figure class="panel" aria-labelledby="conversion-figure">
-  <h4 id="conversion-figure">Replacement threshold for the conversion disruption</h4>
-  <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Timing and usable opening stock</th><th scope="col">EU</th></tr></thead>
-    <tbody>${conversion_threshold_rows}</tbody>
-  </table></div>
-  <figcaption class="note">Minimum qualified supply in tU/year once replacements begin. Early gaps are quantities in tU. Calculated on 2025 procurement.</figcaption>
-</figure>
-
-<h3>When does a simple ranking work?</h3>
-<p>Under zero replacement and equally absent stocks, the EU loses a larger fraction of its baseline enrichment services in the first example than of its conversion services in the second. In that comparison, the ranking agrees with the HHI ordering. The order reverses if enrichment losses can all be replaced immediately and conversion has no replacements and three months of usable opening stock. The EU would then have no enrichment service gap and a conversion service gap of ${reversal_share} of baseline conversion deliveries over the scenario period. This is a conditional counterexample to the ranking. Public capacity and procurement tables are insufficient to determine which case maps to real contracts.</p>
-
-
-<section id="scenario-addendum" aria-labelledby="scenario-addendum-heading">
-<h2 id="scenario-addendum-heading">Scenario methods addendum · 24 November 2026</h2>
-<p>These modelled thresholds measure how much replacement service each buyer would need under a specified interruption. The reported procurement flows set the baseline. Opening stocks and dates for replacement are assumptions. The tables below account for the original opening reserve only.</p>
-
-<div class="table-wrap"><table><caption>Feasibility of replacement in each scenario</caption>
-<thead><tr><th scope="col">Outcome</th><th scope="col">EU–US enrichment disruption</th><th scope="col">EU ConverDyn-associated conversion disruption</th></tr></thead>
-<tbody>
-<tr><th scope="row">Replacement requirement</th><td>Calculated from 2025 EU deliveries and US purchases of Russian services</td><td>Calculated from 2025 reported EU deliveries associated with ConverDyn</td></tr>
-<tr><th scope="row">Qualified, uncommitted supply</th><td>Available amount undetermined</td><td>Available amount undetermined</td></tr>
-<tr><th scope="row">Inventory protection</th><td>Assumed compatible reserve in thousand SWU-equivalent</td><td>Assumed compatible reserve in tU-equivalent</td></tr>
-<tr><th scope="row">Actual shortage</th><td>Undetermined</td><td>Undetermined</td></tr>
-<tr><th scope="row">Reactor-level consequences</th><td>Outside the study scope</td><td>Outside the study scope</td></tr>
-</tbody>
-</table></div>
-
-<h3>EU and US exposure to interrupted Russian enrichment deliveries</h3>
-<div class="table-wrap"><table><caption>Modelled inventory and replacement requirements · 2025 procurement · thousand SWU, with replacement rate in thousand SWU per year</caption>
+<p>The scenario removes Russian-origin enrichment services for 12 months. With no available stock, the two markets would jointly need ${joint_enrichment} million SWU/year from immediate new deliveries on the 2025 baseline, compared with ${joint_enrichment_previous} million on the 2024 baseline.</p>
+<div class="table-wrap"><table><caption>Replacement threshold for the enrichment disruption, thousand SWU/year</caption>
+<thead><tr><th scope="col">Timing and usable opening stock</th><th scope="col">EU</th><th scope="col">US</th></tr></thead>
+<tbody>${enrichment_threshold_rows}</tbody></table></div>
+<p>The scenario assumes the EU loses the equivalent of its reported ConverDyn deliveries for 18 months. The gross EU loss is ${conversion_loss_recent} tU on the 2025 baseline and ${conversion_loss_previous} tU on 2024.</p>
+<div class="table-wrap"><table><caption>Replacement threshold for the conversion disruption, tU/year</caption>
+<thead><tr><th scope="col">Timing and usable opening stock</th><th scope="col">EU</th></tr></thead>
+<tbody>${conversion_threshold_rows}</tbody></table></div>
+<p>The order reverses if enrichment losses can all be replaced immediately and conversion has no replacements and three months of usable opening stock: the EU would then have a conversion service gap of ${reversal_share} of baseline conversion deliveries over the scenario period.</p>
+<h3>Scenario methods addendum · 24 November 2026</h3>
+<div class="table-wrap"><table><caption>Modelled inventory and replacement requirements, Russian enrichment · 2025 procurement · thousand SWU</caption>
 <thead><tr><th scope="col">Market and stock assumption</th><th scope="col">Months until replacement arrives</th><th scope="col">Gross lost service</th><th scope="col">Equivalent compatible inventory assumed available</th><th scope="col">Drawn before arrival</th><th scope="col">Drawn by scenario end</th><th scope="col">Opening reserve left at end</th><th scope="col">Early service gap</th><th scope="col">Minimum annual replacement rate</th></tr></thead>
-<tbody>${enrichment_account_rows}</tbody>
-</table></div>
-
-<h3>EU procurement exposure to a hypothetical ConverDyn-associated conversion outage</h3>
-<p>The lost flow is the EU procurement lane. Facility-wide consequences and competition for alternatives from other affected customers require additional delivery and contract data. <a href="#source-esa">ESA, 2025 Annual Report, Table 4</a>.</p>
-<div class="table-wrap"><table><caption>Modelled inventory and replacement requirements · 2025 procurement · tU, with replacement rate in tU per year</caption>
+<tbody>${enrichment_account_rows}</tbody></table></div>
+<div class="table-wrap"><table><caption>Modelled inventory and replacement requirements, ConverDyn-associated conversion · 2025 procurement · tU</caption>
 <thead><tr><th scope="col">Market and stock assumption</th><th scope="col">Months until replacement arrives</th><th scope="col">Gross lost service</th><th scope="col">Equivalent compatible inventory assumed available</th><th scope="col">Drawn before arrival</th><th scope="col">Drawn by scenario end</th><th scope="col">Opening reserve left at end</th><th scope="col">Early service gap</th><th scope="col">Minimum annual replacement rate</th></tr></thead>
-<tbody>${conversion_account_rows}</tbody>
-</table></div>
-
-<p>For exposed annual flow <var>L</var>, a horizon of <var>T</var> months and replacement delay <var>d</var> months, gross loss is <var>L</var> × <var>T</var> ÷ 12. The reserve must first cover lost service through the earlier of replacement arrival and the scenario end. If it falls short, the table gives the early gap and no rate can prevent that gap once deliveries begin. If the reserve covers the whole interruption, the required rate is zero. In the remaining cases, if <var>S</var> is the opening reserve, the required annual rate is (gross loss − <var>S</var>) ÷ ((<var>T</var> − <var>d</var>) ÷ 12). At that minimum rate the model uses the opening reserve by the end. After an early gap, post-arrival deliveries remain unspecified.</p>
-<p>Inventory here means a hypothetical quantity usable in place of the interrupted service from the first month. Reported inventories combine natural uranium, material at later processing stages and fabricated fuel. The calculation uses no conversion of those reported tonnes into SWU availability. Operational use depends on material form, ownership, processing and qualification. <a href="#source-esa">ESA, 2025 Annual Report, section 1.5</a> · <a href="#source-eia_inventory">EIA, Table 22</a>.</p>
-
-<h3>How much of the reported enrichment capacity would be needed?</h3>
-<p>If Urenco and Orano alone met the joint EU–US replacement requirement with immediate delivery and no stock, they would jointly need ${addendum_requirement} million SWU per year of eligible incremental supply. That is ${addendum_capacity_share} of the ${addendum_reported_capacity} million SWU per year of combined operational capacity listed by ESA for those operators in 2025. Their existing commitments and usable delivery slots are unavailable at the needed detail. Orano’s planned Georges Besse II addition is scheduled to start production in 2028, with full commissioning planned for 2030. The screen assigns no immediate capacity to that expansion. <a href="#source-esa">ESA, Table 8</a> · <a href="https://www.orano.group/finance-raa/2025/en/39/">Orano’s 2025 activity report</a>.</p>
-
-<h3>What the ranking reversal demonstrates</h3>
-<p>The reversal above is a constructed counterexample. It shows that the concentration ranking alone leaves the supply-gap ranking undetermined. Whether a real market would reverse the ordering depends on supplier availability, inventory usability, qualification and delivery times. The NEA comparison checks operator capacity in the same reference year for both stages. Figures 5.2 and 5.3 use the NEA’s presentation of WNA 2023 data. The installed conversion shares and enrichment capacity shares give a concentration comparison, with no buyer-level availability measure. <a href="#source-nea_2022">NEA, Figures 5.2–5.3, pp. 44–45</a>.</p>
-<p><a href="record_nuclear.py">Executable calculations</a> · <a href="test_record_nuclear.py">Calculation tests</a> · <a href="README.md#scenario-addendum-reproduction">Reproduction instructions</a>.</p>
+<tbody>${conversion_account_rows}</tbody></table></div>
+<p>Inventory here means a hypothetical quantity usable in place of the interrupted service from the first month. If Urenco and Orano alone met the joint EU–US replacement requirement with immediate delivery and no stock, they would jointly need ${addendum_requirement} million SWU per year of eligible incremental supply, ${addendum_capacity_share} of the ${addendum_reported_capacity} million SWU per year of combined operational capacity listed by ESA for those operators in 2025. Orano’s planned Georges Besse II addition is scheduled to start production in 2028, with full commissioning planned for 2030. <a href="https://www.orano.group/finance-raa/2025/en/39/">Orano’s 2025 activity report</a>.</p>
+</details>
 </section>
 
-<h2 id="methods">Methods and uncertainty</h2>
-<ul>
-  <li>HHI sums the squares of percentage shares. Each row is an operator or the source’s small grouped residual. The top-three share uses the largest rows. Mining is reported as output by country and fabrication as listed capacity by plant location.</li>
-  <li>If an exposed annual flow is <var>L</var> and the scenario lasts <var>T</var> months, gross loss is <var>L</var> × <var>T</var> ÷ 12. If qualified new deliveries take <var>d</var> months to start, opening stock must first cover the loss through the earlier of arrival and scenario end. After that, the minimum annual rate is the remaining loss divided by the time left in the scenario expressed in years. If stock already covers the horizon, the rate is zero.</li>
-  <li>The calculation assumes steady service flows, fully fungible eligible replacements within each market and stock that is available when needed. It cannot resolve timing of individual refuelling cycles, price responses, shared transport, competing load schedules or qualification status by buyer. The scenarios stop at the supply of conversion or enrichment services. Reactor shutdown, generation and risk probability require further evidence.</li>
-</ul>
-<p class="note">The <a href="../n1">Atlas supplier-removal comparison</a> uses the IEA’s 2025 screen. It removes Russia and China from both capacity and demand and puts remaining enrichment capacity at around 90% of remaining requirements (91% on its chart). The IEA estimates about 80% coverage for conversion on its corresponding basis. Here demand stays in the affected buyer markets and replacement is incremental to their remaining supply. <a href="#source-iea">IEA, p. 226.</a></p>
-
-<h2 id="trade">Customs trade in ores and natural uranium compounds</h2>
-<p>BACI reports cross-border goods values, including ores and concentrates and natural uranium compounds. With these product codes, trade values cannot identify conversion or enrichment services, spare capacity or compatible fabrication slots.</p>
+<h2 id="trade">Customs trade appendix: world trade in ores and natural uranium compounds</h2>
+<p>BACI reports cross-border goods values at six digits. The world exporter shares below answer no question about what Europe buys; the EU's own records are in <a href="#lines">What the customs lines hold</a>.</p>
 <div class="panel">
   <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">${trade_year}</b></div>
   <div class="table-wrap"><table>
@@ -206,10 +253,21 @@
   </table></div>
   <p class="note">Trade source is <a href="#source-baci">CEPII BACI V202601</a>. HS02 through 2016 and HS17 from 2017.</p>
 </div>
+<p class="note"><b>Correction, 12 December 2026.</b> Until this date the table above said that conversion and enrichment were “traded as services, invisible in customs data” and that enrichment was “a service, not a traded good”. That was wrong about the goods. The services are sold under contracts that customs data do not record, but the material crosses borders as a good: enriched uranium has its own customs code (HS 2844.20, CN 2844 20 35) and natural uranium hexafluoride is part of code 2844.10. The coverage notes in the table were corrected and the table of EU imports below was added.</p>
+
+<h3 id="enriched-trade">Enriched uranium in EU customs records</h3>
+<p>Enrichment is sold as a service, and the enriched product is also recorded as a good when it crosses a border. The Harmonized System places it in subheading 2844.20. The EU’s Combined Nomenclature gives it the line 2844 20 35, which covers uranium enriched in U 235 and its compounds, with alloys, dispersions, ceramic products and mixtures containing them, other than ferro-uranium. Finished fuel elements are recorded under another line, 8401 30 00. The record gives the weight, the value and the declared origin of the material. It does not show who owned the material, how much separative work was bought or under which contract it moved. <a href="#source-wco_ch28">WCO, HS 2022, Chapter 28</a> · <a href="#source-cn_2025">Combined Nomenclature for 2025</a>.</p>
+<p>In ${enriched_year} the member states imported ${enriched_tonnes} tonnes under this line from outside the EU, with a declared value of EUR ${enriched_value} billion. The United Kingdom and Russia were the two largest declared origins in each year from 2022 to 2025. France, Spain, Sweden, Germany and the Netherlands received more than 99% of the tonnage in each year.</p>
+<div class="table-wrap"><table>
+  <caption>EU imports of enriched uranium (CN 2844 20 35) from outside the EU, by declared origin and by importing member state. Eurostat Comext, data updated ${enriched_updated}.</caption>
+  <thead><tr><th scope="col">Origin or importer</th>${enriched_year_heads}</tr></thead>
+  ${enriched_rows}
+</table></div>
+<p class="note">Tonnes are the net mass of the product as declared, in whatever chemical form and at whatever enrichment. They are not tonnes of uranium and cannot be converted to separative work. Values are statistical values in euros. Origin is the country of origin declared for imports from outside the EU. The record does not say where the uranium was mined or converted. Arrivals from other member states are recorded by member state of consignment and are shown outside the total. A dash means that no record was published. Origins and member states that stay under one tonne in every year are pooled. The Netherlands’ entry for ${enriched_year} is ${enriched_nl_tonnes} tonnes with a value of EUR ${enriched_nl_value} million, a far lower value per tonne than the other rows. <b>Update, 13 December 2026:</b> the fissile content declared with that entry is examined in <a href="#lines">What the customs lines hold</a>; it points to an outsized declared mass. The lines for natural uranium are now tabulated there with their uranium content. <a href="#source-comext_enriched">Eurostat Comext</a> · <a href="#source-hts_2844">US tariff schedule, heading 2844</a> · <a href="comext_enriched_uranium.json">Table as data (JSON)</a>.</p>
 
 <h2 id="sources">Sources and downloads</h2>
 <ul class="source-list">${sources}</ul>
-<p><a href="out/nuclear_chain.json">Evidence and results JSON</a> · <a href="out/nuclear_trade.json">Trade JSON</a> · <a href="library">Research library</a></p>
+<p><a href="out/nuclear_chain.json">Evidence and results JSON</a> · <a href="data/README.md">Data tables</a> · <a href="out/nuclear_trade.json">Trade JSON</a> · <a href="record_nuclear.py">Builder</a> · <a href="test_record_nuclear.py">Tests</a> · <a href="README.md">Reproduction</a> · <a href="library">Research library</a></p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Research based on public aggregate evidence.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../chokepoint-map">Chokepoint Map</a></div><div class="fineprint">Send corrections to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

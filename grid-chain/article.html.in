@@ -23,11 +23,20 @@
     .study-nav{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem;margin:1rem 0}
     .table-wrap{overflow-x:auto}
     .table-wrap table{margin:0}
+    .table-wrap th[scope="row"]{min-width:9rem}
+    .table-wrap td{min-width:5.5rem}
+    .table-wrap td.wide,.wide-table td:last-child{min-width:16rem}
+    tr.total th,tr.total td{font-weight:700}
     #static-trade[hidden]{display:none}
     details.panel summary{cursor:pointer;font-weight:700;color:var(--navy)}
     details.panel .table-wrap{margin-top:.8rem}
     figure.panel{margin-inline:0}
     figure.panel figcaption{margin-top:.8rem}
+    figure.plot{margin:1.2rem 0}
+    .plot-wrap{overflow-x:auto}
+    .plot-wrap svg{display:block;width:100%;min-width:26rem;max-width:42rem;height:auto}
+    ol.findings li{margin:.45rem 0}
+    .cls{font-size:.78rem;color:var(--mut)}
     .branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:.7rem 0}
     .branches .hop{min-height:0}
     .network-join{margin:.45rem 0;padding:.55rem .7rem;background:var(--bg-soft);border-left:3px solid var(--acc)}
@@ -44,7 +53,8 @@
     .forest-track .interval{position:absolute;top:50%;height:3px;background:var(--acc)}
     .forest-track .point{position:absolute;top:calc(50% - 4px);width:10px;height:10px;border-radius:50%;background:var(--acc);transform:translateX(-50%)}
     @media(max-width:550px){.branches,.pairs{grid-template-columns:1fr}}
-  </style>
+  .table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -55,23 +65,297 @@
   <div class="eyebrow">Electricity grid · Research working paper</div>
   <h1>${title}</h1>
   <p class="deck">${deck}</p>
-  <p class="byline">Evidence release · <time datetime="${version}">25 November 2026</time> · first released 24 November 2026</p>
+  <p class="byline">Evidence release · <time datetime="${version}">13 December 2026</time> · first released 24 November 2026 · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
 <nav class="study-nav" aria-label="On this page">
-  <a href="#manufacturing">Manufacturing network</a>
-  <a href="#trade-evidence">Trade evidence</a>
-  <a href="#procurement">Procurement</a>
+  <a href="#findings">Findings</a>
+  <a href="#europe">Europe’s imports and output</a>
+  <a href="#steel-lines">Electrical steel</a>
+  <a href="#plants">Plants</a>
+  <a href="#makers">Makers</a>
+  <a href="#procurement">Lead times</a>
+  <a href="#episode">What happened</a>
+  <a href="#embedded">Steel inside transformers</a>
   <a href="#orders">Order books and output</a>
-  <a href="#project">Project timing</a>
-  <a href="#methods">Methods</a>
+  <a href="#trade-evidence">Trade concentration</a>
+  <a href="#unknown">Not known</a>
   <a href="#sources">Sources</a>
 </nav>
 
+<h2 id="findings">Findings, 13 December 2026</h2>
+<ol class="findings">
+  <li>EU imports of liquid-dielectric transformers above 10 MVA rose from EUR ${large_2022} million in 2022 to EUR ${large_2025} million in 2025. China supplied ${large_cn} of the 2025 value and Türkiye ${large_tr}. <span class="cls">Official statistic</span></li>
+  <li>The EU still exported more of these transformers than it imported: EUR ${large_exp_2025} million of exports in 2025. Net exports fell from EUR ${net_2024} million in 2024 to EUR ${net_2025} million in 2025. EU member states shipped ${us_eu_share_2025} of the value of US imports of transformers above 100 MVA in 2025, against ${us_eu_share_2019} in 2019. <span class="cls">Official statistic</span></li>
+  <li>EU sold production of transformers above 10 MVA was EUR ${pc_value_2025} billion and ${pc_units_2025} units in 2025. Germany and Croatia account for ${pc_dehr} of that value; ${pc_withheld_n} member states’ figures are withheld. <span class="cls">Official statistic</span></li>
+  <li>The customs count of “items” is not a count of transformers: EU imports above 10 MVA declared ${items_eu} items in 2025, ${items_kg} tonnes each on average, against ${pc_units_2025} units of EU sold production. Value and mass are the usable measures. <span class="cls">Official statistic and its reading</span></li>
+  <li>The EU tariff has split grain-oriented electrical steel by core loss since 25 September 2026, but no import statistic by grade is published. Japanese steel entered in 2025 at EUR ${goes_uv_jp} a tonne and Chinese at EUR ${goes_uv_cn}. <span class="cls">Official act; official statistic</span></li>
+  <li>EU imports of grain-oriented steel reached ${june_kt} thousand tonnes in June 2026, the highest month in the series shown (from January 2024), between the opening of the safeguard investigation and the provisional measure. China’s quota for laminations and cores was used up on 30 November 2026. <span class="cls">Official statistic; customs administration record</span></li>
+  <li>thyssenkrupp announced that its Isbergues plant in France would be closed from June to September 2026; the safeguard regulation of 18 September records that one Union producer had temporarily stopped production at one plant. No record of a restart, extension or permanent closure was found up to 13 December 2026. <span class="cls">Company statement; official act</span></li>
+  <li>China’s share of EU apparent supply of liquid-dielectric transformers, by value, rose from ${ex_tr_sup24} in 2024 to ${ex_tr_sup} in 2025; for grain-oriented steel from ${ex_goes_sup24} to ${ex_goes_sup}. <span class="cls">Official statistics, computed</span></li>
+  <li>Dated records name transformer delivery as one cause of specific grid delays in the Netherlands (2025) and Germany (2026). Where the whole Dutch portfolio is assessed, permits and siting come first. A Finnish 400 kV order signed on 14 April 2026 has its first unit due on 31 March 2029. <span class="cls">Operator statements, two as reported by the press; regulator statements; a procurement notice</span></li>
+  <li>Order books equal ${india_lo} to ${india_hi} years of revenue at five Indian makers. None of the four Chinese makers checked prints a transformer order backlog. <span class="cls">Company statements</span></li>
+  <li>Steel inside the transformers above 10 MVA that the EU imported in 2025 is estimated at ${emb_central} thousand tonnes (range ${emb_kg_lo} to ${emb_kg_hi}). That is about ${emb_share_direct} of the grain-oriented steel the EU imported directly in 2025. <span class="cls">Modelled</span></li>
+</ol>
+
 <h2 id="summary">Executive summary</h2>
+<p class="note"><b>Filed text of 24 and 25 November 2026</b>, kept as filed. The findings above add to it; a note dated 13 December 2026 follows.</p>
 <p>Large power transformers are slow to procure. The evidence points to pressure on manufacturing and on several qualified inputs, including core steel, bushings and tap changers. A global ranking of those constraints would require data on deliverable output and orders for comparable specifications. Customs evidence measures a different kind of exposure. In the EU, China’s share of imported transformers was much larger than its share on a value-based apparent-supply calculation. The transformer trade premium also depends on which equipment serves as the comparison group. These results support tracking supplier exposure, procurement pressure and project timing directly.</p>
 <p><b>Added 25 November 2026.</b> Official statistics and company accounts now quantify part of that pressure. The order backlog of the German branch that makes motors, generators and transformers covers ${de_2711_latest} months of sales, against ${de_2711_2019} at the end of 2019. The order books of four large makers equal ${ratio_lo} to ${ratio_hi} years of segment revenue. Where transformer output is counted in units, in Japan and the EU, the counts show no rise. Electrical steel is a different case: in the EU there was no shortage in total tonnage in 2025, with mills at ${steel_util_2025} of capacity while imports rose, but the highest grades come from imports and the figures do not show whether those were tight.</p>
+<p class="note"><b>Note, 13 December 2026.</b> A backlog divided by a year’s revenue is not a waiting time: it says how many years of current sales a maker’s order book represents, and the order books include multi-year projects. The four makers are the ones whose results print a backlog and revenue on the same basis (see <a href="#makers">Makers</a>). The EU unit count used above comes from production statistics; the customs count of items is not usable as a unit count (see <a href="#items">below</a>). The illustrative project schedule of 24 November is now at the foot of the page, replaced by dated records.</p>
 <p>This paper considers large power transformers used in transmission, with European and US procurement evidence. The <a href="../grid-exposure">companion paper on supplier exposure</a> compares wider customs baskets. Their ratings and end uses are broader than the transmission equipment discussed here.</p>
+
+<h2 id="europe">Europe’s imports and output of transformers</h2>
+<h3>Imports grew in every size band, fastest above 10 MVA</h3>
+<figure class="panel" aria-labelledby="bands-figure">
+  <h4 id="bands-figure">Which size bands does the EU import, and from whom? EUR million, 2022 to 2025</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Liquid-dielectric transformers, rating</th><th scope="col">Imports</th><th scope="col">Exports</th><th scope="col">China’s share of import value</th><th scope="col">Türkiye’s share of import value</th></tr></thead>
+    <tbody>${band_rows}</tbody>
+  </table></div>
+  <figcaption class="note">EU27 trade with countries outside the EU, by declared origin of the good (not of its steel or copper). Shares of the band’s extra-EU import value. CN 8504 21 00; 8504 22 10 and 8504 22 90; 8504 23 00. The top band has no upper limit: it runs from 10 MVA to the largest transmission units. ${src_comext}</figcaption>
+</figure>
+<p>In the band above 10 MVA, China’s share of EU import value went from ${large_cn_2022} in 2022 to ${large_cn} in 2025, and Türkiye’s from ${large_tr_2022} to ${large_tr}. The band of 650 kVA to 10 MVA, which holds distribution and smaller substation units, took EUR ${medium_2025} million of imports in 2025, ${medium_cn} from China and ${medium_tr} from Türkiye.</p>
+<figure class="panel" aria-labelledby="origins-figure">
+  <h4 id="origins-figure">Who supplies the EU’s imports above 10 MVA? 2025</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Declared origin</th><th scope="col">EUR million, 2022</th><th scope="col">EUR million, 2025</th><th scope="col">Share of 2025 value</th><th scope="col">Tonnes, 2025</th><th scope="col">EUR per kg</th><th scope="col">Items declared</th><th scope="col">Tonnes per item</th></tr></thead>
+    <tbody>${large_origin_rows}</tbody>
+  </table></div>
+  <figcaption class="note">CN 8504 23 00, imports from outside the EU. Origins with more than EUR 5 million in 2025. “Items” is the line’s supplementary unit, the number declared by importers. ${src_comext}</figcaption>
+</figure>
+<figure class="panel" aria-labelledby="members-figure">
+  <h4 id="members-figure">Which member states import them? 2025, the ten largest by value</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Importing member state</th><th scope="col">EUR million</th><th scope="col">From China</th><th scope="col">From Türkiye</th><th scope="col">Tonnes</th><th scope="col">Items declared</th></tr></thead>
+    <tbody>${large_member_rows}</tbody>
+  </table></div>
+  <figcaption class="note">Shares of each member state’s extra-EU import value under CN 8504 23 00. ${src_comext}</figcaption>
+</figure>
+<p>Spain is the largest importer, EUR ${es_large} million in 2025, ${es_cn} of it from China. Imports into Greece and Romania were ${gr_cn} and ${ro_cn} Chinese by value; Poland’s were ${pl_tr_large} from Türkiye. The member-state tables do not say which projects or buyers took the units.</p>
+
+<h3 id="items">What the customs count of items can and cannot show</h3>
+<p>The line’s supplementary unit is the number of items, so the customs data look like a count of transformers. They are not usable as one. Importers declared ${items_eu} items above 10 MVA in 2025, an average of ${items_kg} tonnes each, while the EU itself sold ${pc_units_2025} units of its own production in the same year. Items declared as Chinese averaged ${items_cn_kg} tonnes; the ${items_es_n} Chinese items declared into Spain averaged ${items_es_kg} kg. Korean items averaged ${items_kr_kg} tonnes. In US customs records the band of 10 to 60 MVA averaged ${us41_kg} tonnes per item from January to ${us_last_month}. The US Department of Energy writes that “${lpt_weight_quote}” for large power transformers. The record does not show why the EU declarations are so light per item; parts shipped separately and miscoded smaller units would both produce it. The value and the mass of the line are usable; the count of items is not.</p>
+
+<h3 id="output">EU output by member state</h3>
+<figure class="panel" aria-labelledby="prodcom-figure">
+  <h4 id="prodcom-figure">Where in the EU are transformers above 10 MVA made? Sold production, EUR million and units</h4>
+  <div class="table-wrap wide-table"><table>
+    <thead><tr><th scope="col">Member state</th><th scope="col">2019</th><th scope="col">2021</th><th scope="col">2023</th><th scope="col">2024</th><th scope="col">2025</th></tr></thead>
+    <tbody>${pc_rows}</tbody>
+  </table></div>
+  <figcaption class="note">PRODCOM 27114180, liquid-dielectric transformers above 10,000 kVA, value of sold production with units sold. Eurostat rounds some counts; the EU unit counts for 2019 and 2020 carry rounding bases of 20,000 and 7,000 units and are not usable. “Withheld” is Eurostat’s confidentiality flag. 2019 to 2024 from DS-059358, 2025 from the newer list DS-059367 (the code is unchanged). Sold production is not the same as output: units made for a company’s own use are left out. ${src_prodcom}</figcaption>
+</figure>
+<p>In 2025 the published member states account for ${pc_published_share} of the EU value; ${pc_withheld} are withheld. Value per unit differs widely: EUR ${pc_de_per_unit} million in Germany, ${pc_hr_per_unit} million in Croatia and ${pc_it_per_unit} million in Italy. Units of different ratings are counted alike, so value per unit mixes size and price. The <a href="#plants">plant register</a> names the factories behind these totals.</p>
+
+<h3 id="us-imports">European makers ship large units to the United States</h3>
+<p>The US tariff isolates the largest class: HTS 8504.23.00.80 covers liquid-dielectric transformers “exceeding 100,000 kVA”, counted in items and kilograms. US imports under it rose from ${us_2019} items worth USD ${us_usd_2019} billion in 2019 to ${us_2025} items worth USD ${us_usd_2025} billion in 2025. In 2025 the origins with most items were ${us_top}. EU member states shipped ${us_eu_items_2025} items worth USD ${us_eu_usd_2025} billion; the five largest were ${us_eu_top}.</p>
+<figure class="plot" aria-labelledby="us-figure">
+  <h4 id="us-figure">How many large units did the United States import, and how many came from the EU? Items under HTS 8504.23.00.80</h4>
+  <div class="plot-wrap">${us_chart}</div>
+  <figcaption class="note">General imports, declared items and customs value. Country rows add to the published total in every year. Extract of the US Census Bureau trade data made on 18 September 2026. ${src_census}</figcaption>
+</figure>
+<p>The US item count has the same limit as the EU one, to a smaller degree. Value per item was USD ${us_per_item_2025} million in 2025, and items declared from January to ${us_last_month} weighed ${us80_kg} tonnes on average. A national laboratory’s price range gives roughly USD ${lpt_usd_lo} to ${lpt_usd_hi} million for a single 100 MVA unit, and the Department of Energy ${lpt_t_lo} to ${lpt_t_hi} tons for large units. So some items are likely parts of a unit, and the counts are read as declared items.</p>
+
+<h2 id="steel-lines">Electrical steel: what the customs lines hold</h2>
+<h3>The tariff splits grain-oriented steel by grade; the statistics do not</h3>
+<p>Grain-oriented electrical steel (GOES) is sold by grade, measured as core loss in watts per kilogram. The Commission’s safeguard regulation of 18 September 2026 defines the grades: “${reg_grade_quote}” Its TARIC descriptions, in the table below, put exactly 0.7 W/kg in the best band. It created TARIC codes for the two better bands and set a price threshold for each. It also records that “${reg_price_quote}” The regulation prints no import figure by grade, and Eurostat publishes trade only at eight digits, where all grades share one line for each width. The tariff quotas of the measure are set by country, not by grade. No public import statistic by grade was found.</p>
+<figure class="panel" aria-labelledby="threshold-figure">
+  <h4 id="threshold-figure">What price threshold does each grade face under the safeguard? EUR per tonne</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Grade or product</th><th scope="col">TARIC code</th><th scope="col">Threshold within quota</th><th scope="col">Threshold outside quota</th></tr></thead>
+    <tbody>${threshold_rows}</tbody>
+  </table></div>
+  <figcaption class="note">A duty equal to the gap is due when the import price is below the threshold. Annex I.1 and Annex II of Implementing Regulation (EU) 2026/2133, in force 25 September 2026 to 26 February 2027. ${src_reg}</figcaption>
+</figure>
+<figure class="panel" aria-labelledby="goes-origin-figure">
+  <h4 id="goes-origin-figure">Who supplies the EU’s grain-oriented steel, and at what price? 2025</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Declared origin</th><th scope="col">Tonnes</th><th scope="col">Share of tonnes</th><th scope="col">EUR million</th><th scope="col">EUR per tonne</th></tr></thead>
+    <tbody>${goes_origin_rows}</tbody>
+  </table></div>
+  <figcaption class="note">CN 7225 11 00 and 7226 11 00, imports from outside the EU. ${src_comext}</figcaption>
+</figure>
+<p>Steel from Japan entered at EUR ${goes_uv_jp} a tonne in 2025, from South Korea at ${goes_uv_kr} and from China at ${goes_uv_cn}; China supplied ${goes_cn_kg_share} of the tonnes and Japan ${goes_jp_kg_share}. The regulation’s threshold within quota is EUR ${th_mid} a tonne for the middle band and ${th_high} for the best. The gap between origins is consistent with a difference in grade and also with price competition within grades; customs values do not separate the two. The Commission found: “${steel_q49}” It also found that “${reg_supply_quote}” Italy took ${it_goes_share} of the EU’s imported tonnes in 2025, ${it_goes_cn} of them from China.</p>
+<figure class="panel" aria-labelledby="goes-member-figure">
+  <h4 id="goes-member-figure">Which member states import the steel? 2025, thousand tonnes</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Importing member state</th><th scope="col">Thousand tonnes</th><th scope="col">From China</th></tr></thead>
+    <tbody>${goes_member_rows}</tbody>
+  </table></div>
+  <figcaption class="note">Shares of each member state’s extra-EU imported tonnes. ${src_comext}</figcaption>
+</figure>
+
+<h3 id="cores">Steel that arrives already cut: laminations and cores</h3>
+<p>Since 2021, CN 8504 90 13 has recorded steel laminations and cores for transformers and inductors, the steel after slitting and stacking. The EU imported ${cores_kt_2025} thousand tonnes in 2025. Türkiye supplied ${cores_tr} of the tonnes (${cores_tr_2022} in 2022), the United Arab Emirates ${cores_ae} (${cores_ae_2022} in 2022) and China ${cores_cn}. The regulation records that some Union core makers “${reg_slc_quote}”. The line does not record which steel or which grade the cores are made from.</p>
+<div class="table-wrap"><table>
+  <caption>Who supplies the EU’s imported laminations and cores? Thousand tonnes, 2025</caption>
+  <thead><tr><th scope="col">Declared origin</th><th scope="col">Thousand tonnes, 2025</th><th scope="col">Share of tonnes, 2022</th><th scope="col">Share of tonnes, 2025</th></tr></thead>
+  <tbody>${cores_rows}</tbody>
+</table></div>
+<div class="table-wrap"><table>
+  <caption>Which member states import them? 2025</caption>
+  <thead><tr><th scope="col">Importing member state</th><th scope="col">Thousand tonnes</th><th scope="col">From Türkiye</th><th scope="col">From China</th></tr></thead>
+  <tbody>${cores_member_rows}</tbody>
+</table></div>
+<p class="note">${src_comext} Poland’s imported cores were ${pl_cores_tr} Turkish by mass.</p>
+
+<h3 id="steel-supply">Electrical steel in the EU: imports rose while mills ran below capacity</h3>
+<div class="table-wrap"><table>
+  <thead><tr><th scope="col">Year</th><th scope="col">Union production, tonnes</th><th scope="col">Union capacity, tonnes</th><th scope="col">Capacity use</th><th scope="col">Imports of electrical steel, tonnes</th><th scope="col">Union producers’ share of consumption</th></tr></thead>
+  <tbody>${steel_rows}</tbody>
+</table></div>
+<p class="note">Grain-oriented electrical steel. Union figures are from the questionnaire replies of the two Union producers. The share of consumption counts imports of steel laminations and cores as well as steel. ${steel_link}</p>
+<p>The European Commission adopted a provisional safeguard measure on imports of grain-oriented electrical steel, and of laminations and cores made from it, on 18 September 2026. It entered into force on ${steel_in_force}. Its preliminary investigation found that Union mills used ${steel_util_2025} of their capacity in 2025, down from ${steel_util_2021} in 2021, while imports of the steel grew ${steel_imports_multiple} times and the Union producers’ share of consumption fell from ${steel_share_2021} to ${steel_share_2025}. China’s share of the tonnage imported, of the steel and of laminations and cores made from it, rose from ${steel_cn_2021} in 2021 to ${steel_cn_2025} in 2025. The Commission estimates existing world overcapacity at more than ${steel_overcapacity} tonnes. One of the two Union producers closed both its plants for the second half of December 2025, ran its French plant at half capacity from January 2026, and announced a further closure for June to September 2026. ${steel_shutdown_link} <i>(Filed 25 November 2026. The outcome of that closure is in <a href="#episode">What happened</a>.)</i></p>
+<p>These figures show no shortage of electrical steel in total tonnage in the EU in 2025: imports more than doubled from 2021 and Union mills ran at ${steel_util_2025} of capacity. The same regulation is specific about grades. It records that “${steel_q49}” It also found that Union producers could not make the highest quality needed for the most efficient transformers, and the producers agreed. So the idle capacity is in grades the mills make. The figures do not show whether the highest grades, which come from imports, were tight. The concentration of this trade, set out above, is an exposure to particular suppliers, most of all for those grades.</p>
+<p>The regulation names the plants: “${reg_producers_quote}” The Polish group stated a capacity of ${sp_cap} tonnes a year for transformer sheet after it bought the Czech plant in 2018, and sold ${sp_s25} tonnes in 2025, against ${sp_s24} tonnes in 2024; high-permeability grades were ${sp_hib} of its Bochnia output in the first half of 2026. thyssenkrupp does not publish capacity or output by plant; its product range runs down to ${tk_grade}, and it states: “${tk_quote}” ${src_steel_plants} <span class="cls">Company statements</span></p>
+
+<h2 id="exposure">Supplier exposure measure, extended to 2025</h2>
+<figure class="panel" aria-labelledby="exposure-figure">
+  <h4 id="exposure-figure">China’s share of EU imports and estimated apparent supply, 2024 as filed</h4>
+  <div class="pairs">${pairs}</div>
+  <figcaption class="note">2024, by value. Both measures use gross imports from China in the numerator. Supply adds EU sold production to extra-EU imports and subtracts extra-EU exports. The <a href="../grid-exposure">companion paper on supplier exposure</a> gives the method, product definitions and sensitivity ranges.</figcaption>
+</figure>
+<p>In 2024, China supplied 34.2% of liquid-dielectric transformer imports and 9.1% on the value-based apparent-supply measure. For GOES the corresponding value shares were 51.9% and 24.2%. China’s share of EU GOES import value rose from ${eu_start} in 2019 to ${eu_end} in 2025. These customs baskets are wider than transmission equipment: the transformer lines run from small distribution units to large power transformers. The aggregates leave the geography of qualified substitutes and the origin of steel in imported transformers unresolved. Supplier exposure and scarcity are separate questions, and the <a href="../grid-exposure">companion paper</a> treats the first. <a href="#source-prodcom">Eurostat Prodcom</a> and <a href="#source-comext">Comext.</a></p>
+<figure class="panel" aria-labelledby="exposure25-figure">
+  <h4 id="exposure25-figure">Did China’s share rise in 2025? Same measure, same customs lines and PRODCOM codes</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Basket</th><th scope="col">Share of imports, 2024</th><th scope="col">Share of imports, 2025</th><th scope="col">Share of apparent supply, 2024</th><th scope="col">Share of apparent supply, 2025</th></tr></thead>
+    <tbody>${exposure_rows}</tbody>
+  </table></div>
+  <figcaption class="note">Added 13 December 2026. Value basis, EU27, trade with the United Kingdom left out as in the filed measure. The 2024 trade figures pulled again on 13 December reproduce the filed ones. 2025 production comes from PRODCOM DS-059367, published 27 November 2026; several of its figures are Eurostat estimates, and the narrow-strip steel code is rounded to a base of EUR ${ex_goes_base} million. ${src_comext} ${src_prodcom}</figcaption>
+</figure>
+<p>On this measure China’s share of EU transformer supply rose from ${ex_tr_sup24} to ${ex_tr_sup}, and of grain-oriented steel supply from ${ex_goes_sup24} to ${ex_goes_sup}. The inverter share cannot be formed for 2025: PRODCOM code ${ex_inv_missing} has no 2025 figure in the new list. The filed sensitivity ranges for 2024 are in the companion paper; they were not recomputed for 2025.</p>
+
+<h2 id="plants">The plants that make large transformers in the EU</h2>
+<p>The register lists the EU plants found to make liquid-dielectric power transformers above 10 MVA, from the operators’ own documents where they exist. Capacity is kept apart from output. An announced expansion is listed with its completion record, or “not found”. Search rule: the groups that make large transformers in Europe, and every member state with PRODCOM sold production or US shipments above 100 MVA, in company releases, annual reports and plant pages first. The register is not complete: France has withheld production and no plant was identified there, and no figures could be read for ETD in Czechia.</p>
+<div class="table-wrap wide-table"><table>
+  <thead><tr><th scope="col">Operator and place</th><th scope="col">Largest rating stated</th><th scope="col">Status</th><th scope="col">Capacity as stated</th><th scope="col">Output as published</th><th scope="col">Expansion</th><th scope="col">Source</th></tr></thead>
+  <tbody>${plant_rows}</tbody>
+</table></div>
+<p class="note">Company statements unless the source column says otherwise. Capacity figures are the operators’ statements of what a plant can make, not what it made. KONČAR – Power Transformers is owned 51% by Siemens Energy and 49% by KONČAR. Siemens Energy units are listed under that name, used by all the sources. Full register: <a href="data/plants_transformers.csv">data/plants_transformers.csv</a>.</p>
+<p>No plant in the register publishes the MVA it actually delivered in a year. The nearest output figures are revenue (KONČAR – Power Transformers, Zagreb: EUR ${kpt_rev} million in 2025, in its parent’s accounts) and a unit average (Siemens Energy, Linz: ${linz_units}, stated in 2020). Several expansions have dates and amounts but no stated base, so “50% more” or “double” cannot be converted into MVA. Completions recorded so far: ${completions}.</p>
+
+<h2 id="makers">Makers’ order books</h2>
+<h3>The six makers on the filed page</h3>
+<div class="table-wrap wide-table"><table>
+  <thead><tr><th scope="col">Company and reporting segment</th><th scope="col">Unit</th><th scope="col">Backlog, first year shown</th><th scope="col">Backlog in years of revenue</th><th scope="col">Backlog, latest full year</th><th scope="col">Backlog in years of revenue</th><th scope="col">Backlog growth</th><th scope="col">What the segment contains</th></tr></thead>
+  <tbody>${firm_rows}</tbody>
+</table></div>
+<p class="note">Year-end order backlog and annual revenue as printed in each company’s results documents, linked in the <a href="firm_inputs.json">company figures file</a>. Every segment is wider than transformers. Segment definitions differ between companies, so the rows are not comparable with each other. A ratio is formed only where backlog and revenue are printed on the same basis.</p>
+<p><b>Selection rule, stated 13 December 2026.</b> Listed makers of power transformers whose own results print a period-end order backlog for a segment that contains power transformers. The filed table holds the European, US, Japanese and Korean groups that meet it. The table below applies the same rule to the countries that supply most EU imports: China, Türkiye and India.</p>
+<p>At the latest full-year close, the order backlog of the four segments with a comparable ratio equalled ${ratio_lo} to ${ratio_hi} years of segment revenue. For the two with figures back to 2021 it was about one and a half years then. HD Hyundai Electric’s backlog reached USD ${hd_backlog_latest} million at ${hd_backlog_latest_date}. Backlogs printed by the companies in round billions are marked “about”. Two makers describe parts of their order books in their own words. ${statements}</p>
+<h3>Makers in the countries that supply EU imports</h3>
+<div class="table-wrap wide-table"><table>
+  <caption>Indian makers whose filings print backlog and revenue on the same basis</caption>
+  <thead><tr><th scope="col">Company and basis</th><th scope="col">Fiscal year</th><th scope="col">Backlog at year end</th><th scope="col">Revenue of the year</th><th scope="col">Backlog in years of revenue</th><th scope="col">Capacity as stated</th><th scope="col">Source</th></tr></thead>
+  <tbody>${india_rows}</tbody>
+</table></div>
+<p>Indian makers’ order books equalled ${india_lo} to ${india_hi} years of revenue at their 2025-26 year end. India supplied ${large_in} of EU import value above 10 MVA in 2025. <span class="cls">Company statements</span></p>
+<p><b>China.</b> None of the four listed makers checked (TBEA, China XD Electric, Baobian Electric, Sieyuan Electric) prints an order backlog for transformers, a capacity in MVA, or a figure for Europe. They print revenue and output. TBEA’s transformer line earned RMB ${tbea_2021} billion in 2021 and RMB ${tbea_2025} billion in 2025, and it reports: “${tbea_out_quote}” (${tbea_out_tr}) China XD Electric’s transformers earned RMB ${xd_2021} billion in 2021 and RMB ${xd_2025} billion in 2025, with output of ${xd_out} million kVA in 2025. Output is not capacity. Three other makers searched (${china_unlisted}) are not listed on those exchanges and print no results. <a href="${tbea_url}">TBEA annual report 2025</a>, <a href="${xd_url}">China XD Electric annual report 2025</a>. <span class="cls">Company statements, translated here</span></p>
+<p><b>Türkiye.</b> Astor Enerji prints a whole-company backlog in US dollars from the end of 2024: USD ${astor_2024} million then, USD ${astor_2025} million at the end of 2025 and USD ${astor_9m} billion on 30 September 2026. Its power-transformer revenue was TL ${astor_rev_2025} million in 2025, on an inflation-adjusted basis, so no ratio is formed. It states a capacity of ${astor_cap} MVA a year. EU countries took ${astor_eu} of its exports in 2025. Europower Enerji publishes no segment figures. <a href="${astor_url}">Astor Enerji</a>. <span class="cls">Company statements</span></p>
+<p><b>South Korea, sales to Europe.</b> HD Hyundai Electric’s revenue from Europe rose from KRW ${hd_eu_2021} billion in 2021 to ${hd_eu_2025} billion in 2025; Hyosung Heavy Industries’ heavy-industries segment from ${hy_eu_2021} to ${hy_eu_2025} billion; LS Electric’s from ${ls_eu_2021} to ${ls_eu_2025} billion (whole company). <a href="${hd_url}">HD Hyundai Electric</a>, <a href="${hy_url}">Hyosung</a>, <a href="${ls_url}">LS Electric</a>. <span class="cls">Company statements</span></p>
+<p>So a backlog-to-revenue measure covers India but not China, which supplied ${large_cn} of EU import value above 10 MVA, and Türkiye only through one company on a different basis. The full register is in <a href="data/makers_added.csv">data/makers_added.csv</a>.</p>
+<p>The same companies have announced new capacity. Most announcements state an investment or a number of jobs and give no capacity figure; Hitachi Energy, for example, announced USD 1.5 billion and then a further USD 4.5 billion of investment in 2024 without one. Those that state a capacity figure are listed here.</p>
+<ul>
+${announcements}
+</ul>
+<p>One study has counted capacity plant by plant. It covers ${pc_facilities} factories in ${pc_countries} countries making transformers above 10 MVA, and reports that demand grew by ${pc_demand} from 2019 while nameplate capacity grew by less than ${pc_capacity}, with ${pc_additions} GVA of additions identified for 2024 to 2027. It also reports that total nameplate capacity is above estimated demand, and offers two explanations: plants run below nameplate, or its model overestimates plant capacity. It is an industry analyst’s article in a trade journal. ${pc_link}</p>
+
+<h2 id="procurement">Lead times, as recorded</h2>
+<figure class="panel" aria-labelledby="lead-time-figure">
+  <h3 id="lead-time-figure">Large transformer procurement evidence (filed 25 November 2026)</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Market</th><th scope="col">Survey or reporting scope</th><th scope="col">Lead time</th><th scope="col">Related observations</th></tr></thead>
+    <tbody>${market}</tbody>
+  </table></div>
+  <figcaption class="note">These observations use different dates, equipment definitions and summary statistics. The IEA surveyed industry stakeholders in 2024 and reported record manufacturer backlogs for that year. The published charts do not provide an item-level survey dataset. The ENTSO-E 2026 pipeline survey received data from 27 European transmission operators. The IEA identifies permitting as the primary reported source of transmission delays, especially in advanced economies.</figcaption>
+</figure>
+<figure class="panel" aria-labelledby="lead-records-figure">
+  <h3 id="lead-records-figure">How long do buyers wait? Dated statements, with the words used</h3>
+  <div class="table-wrap wide-table"><table>
+    <thead><tr><th scope="col">Region and date</th><th scope="col">Equipment</th><th scope="col">Stated time</th><th scope="col">Statement</th></tr></thead>
+    <tbody>${lead_rows}</tbody>
+  </table></div>
+  <figcaption class="note">Added 13 December 2026. Official reports, an operator association and a national laboratory, each quoted from the saved document. The national laboratory’s 30-month average cites a market-research firm. Bushings and tap changers are parts of the transformer bought from other makers.</figcaption>
+</figure>
+<p>Two European orders give dated contracts and scheduled delivery rather than a survey answer. Amprion ordered twelve 400 kV transformers from GE Vernova in September 2023 for delivery from 2025 to 2027. Fingrid concluded a contract for 400 kV, 400 MVA transformers with Hitachi Energy on 14 April 2026, with the first unit due on 31 March 2029, about 35 months later. No delivery record was found for either. Demand growth, existing orders and availability of qualified inputs can jointly lengthen lead times. The public benchmarks do not allocate the order delays to one stage.</p>
+
+<h2 id="episode">What happened: records in place of an illustrative schedule</h2>
+<h3>The electrical-steel safeguard, 2026</h3>
+<p>The Commission opened a safeguard investigation on grain-oriented steel and on laminations and cores on ${reg_opened} and imposed a provisional measure from 25 September 2026: tariff quotas by country, and a duty where the import price falls below the threshold for the grade. Imports in the months between were the highest of the period shown, from January 2024.</p>
+<figure class="plot" aria-labelledby="goes-q-figure">
+  <h4 id="goes-q-figure">How much grain-oriented steel did the EU import each quarter? Thousand tonnes</h4>
+  <div class="plot-wrap">${goes_chart}</div>
+  <figcaption class="note">CN 7225 11 00 and 7226 11 00, imports from outside the EU, by declared origin. Latest month ${monthly_last}. ${src_comext}</figcaption>
+</figure>
+<figure class="plot" aria-labelledby="cores-q-figure">
+  <h4 id="cores-q-figure">And laminations and cores? Thousand tonnes</h4>
+  <div class="plot-wrap">${cores_chart}</div>
+  <figcaption class="note">CN 8504 90 13, imports from outside the EU, by declared origin. ${src_comext}</figcaption>
+</figure>
+<p>EU imports of the steel were ${h1_kt} thousand tonnes in the first half of 2026 and ${june_kt} thousand tonnes in June alone, ${june_cn_kt} thousand of it from China, against ${may_kt} thousand in May. A Union producer gave nearly the same first-half figure, ${sp_h1} thousand tonnes, and wrote: “${sp_quote}” (${sp_translation}) <span class="cls">Official statistic; company statement</span> The record does not show why imports peaked in June; the timing falls between the opening of the investigation and the measure.</p>
+<div class="table-wrap"><table>
+  <caption>How fast were the quotas used? From 25 September to 11 December 2026, tonnes</caption>
+  <thead><tr><th scope="col">Quota</th><th scope="col">Volume to 26 February 2027</th><th scope="col">Drawn</th><th scope="col">Share drawn</th><th scope="col">Status</th></tr></thead>
+  <tbody>${quota_rows}</tbody>
+</table></div>
+<p class="note">European Commission, TARIC quota consultation, order numbers 09.0535 to 09.0542, last update 11 December 2026. Each grain-oriented steel quota covers every grade, so the drawings are by country, not by grade. Imports outside the quota are not shown. ${src_taric}</p>
+<p>China’s quota of ${cores_cn_quota} tonnes for laminations and cores was used up on 30 November 2026, about two months into a measure that runs to 26 February 2027. By 11 December, ${goes_cn_used} of China’s steel quota and ${goes_jp_used} of Japan’s had been drawn, and ${tr_used} of Türkiye’s core quota. The measure also charges EUR ${reg_core_duty} per tonne on cores that arrive inside imported transformers, and requires that “${reg_core_quote}”</p>
+<h4 id="isbergues">The Isbergues closure: what the record shows</h4>
+<ul>
+${isbergues_timeline}
+</ul>
+<p>The closure announced for June to September 2026 is reported by the Polish competitor, and the regulation records a temporary stop at one Union plant without naming it. No thyssenkrupp release after 21 September 2026 mentions a restart, an extension, a sale or a permanent closure, and the group’s annual report of 8 December 2026 names neither plant. The regional press could not be read (it refused automated access). So the outcome after September is not on record.</p>
+
+<h3 id="delays">Grid projects: delays and their stated causes</h3>
+<div class="table-wrap wide-table"><table>
+  <caption>Which projects slipped, and what did the operator or regulator say caused it?</caption>
+  <thead><tr><th scope="col">Date and country</th><th scope="col">Body and project</th><th scope="col">What happened</th><th scope="col">Delay stated, months</th><th scope="col">Words of the source</th></tr></thead>
+  <tbody>${episode_rows}</tbody>
+</table></div>
+<p class="note">Translations from Dutch and German are ours. GB rows are outside the EU and kept for comparison. Full register with 46 dated records: <a href="data/episodes.csv">data/episodes.csv</a>.</p>
+<p>The records support a narrow statement. Transformer delivery is named as one cause of specific delays: TenneT in Brabant and Limburg in 2025, a municipal utility in Oranienburg in 2026, and in Great Britain transformer lead times in a replacement portfolio and bushing lead times in a refurbishment. Where the whole Dutch portfolio is assessed, the causes named first are permits, siting and land: TenneT gives lengthy procedures as the cause for the 60% of its expansions it expects to be late, and the government’s progress report puts about three quarters of a new substation’s lead time on permits and spatial integration, with staff and material also setting the pace. The Dutch regulator says the causes are poorly documented. ACER’s 2026 project sheets name no supply-chain cause. No record measures how much European grid delay comes from transformers.</p>
+<div class="table-wrap wide-table"><table>
+  <caption>How do operators buy transformers now? Framework contracts and reserved slots</caption>
+  <thead><tr><th scope="col">Date and country</th><th scope="col">Buyer and scope</th><th scope="col">What was agreed</th><th scope="col">Months</th><th scope="col">Words of the source</th></tr></thead>
+  <tbody>${procurement_rows}</tbody>
+</table></div>
+<p class="note">Contracts and announcements. None has a published delivery record yet. Translations from German and French are ours.</p>
+
+<h2 id="embedded">What the customs line misses: steel inside imported transformers</h2>
+<p><span class="conf snapshot">Modelled</span> The grain-oriented steel figures above count steel that crosses the border as steel or as cores. Steel inside imported transformers is counted only as transformers. The safeguard now taxes it and requires operators to declare the core weight, but those declarations are not published. An estimate for the transformers above 10 MVA imported in 2025 uses two published factors. A national laboratory gives US prices of USD ${f_p_lo} to ${f_p_hi} per MVA for new large transformers, and writes that “${f_kg_quote}” Dividing the EU import value of EUR ${emb_value} million by the midpoint price (converted at the ECB’s 2025 average of ${f_rate} dollars per euro) gives about ${emb_mva} MVA. At 300 kg per MVA that is ${emb_central} thousand tonnes of steel.</p>
+<div class="table-wrap"><table>
+  <caption>Steel inside EU imports of transformers above 10 MVA, 2025, thousand tonnes: one input moved at a time</caption>
+  <thead><tr><th scope="col">Input moved</th><th scope="col">Low</th><th scope="col">Central</th><th scope="col">High</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Steel per MVA, ${f_kg_lo} to ${f_kg_hi} kg</th><td>${emb_kg_lo}</td><td>${emb_central}</td><td>${emb_kg_hi}</td></tr>
+    <tr><th scope="row">Price per MVA, USD ${f_p_hi} to ${f_p_lo}</th><td>${emb_p_lo}</td><td>${emb_central}</td><td>${emb_p_hi}</td></tr>
+  </tbody>
+</table></div>
+<p>The central figure is about ${emb_share_direct} of the steel the EU imported directly in 2025 (${goes_kt_2025} thousand tonnes), and about ${emb_china} thousand tonnes of it would come with Chinese transformers if steel follows value. The assumptions: US prices per MVA apply to EU imports (if Chinese units are cheaper per MVA, the MVA and the steel are higher); steel per MVA does not vary with rating; the implied mass of ${emb_mass_per_mva} tonnes of imports per estimated MVA is shown as a check only, since no source here gives mass per MVA. It does not cover the band below 10 MVA. It is not a measurement.</p>
+
+<h2 id="orders">Order books and prices rose faster than output</h2>
+<p><b>Added 25 November 2026.</b> No public statistic measures deliverable transformer capacity by rating. Several do measure order backlogs, prices and output for the industries and companies that make transformers. Only the US price index, the Japanese series and the EU production series are specific to transformers. The German and US backlog figures cover a wider group of electrical equipment.</p>
+<figure class="panel" aria-labelledby="backlog-figure">
+  <h3 id="backlog-figure">Order backlogs and prices in official statistics</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Measure</th><th scope="col">Industry covered</th><th scope="col">End of 2019</th><th scope="col">Latest</th><th scope="col">Comparison, same dates</th></tr></thead>
+    <tbody>${backlog_rows}</tbody>
+  </table></div>
+  <figcaption class="note">The German figure is the order backlog divided by a twelve-month average of the branch’s sales. The US figure is unfilled orders divided by average monthly shipments over the previous twelve months, calculated here from the published series. Price indices are rebased here to their 2019 average. The latest German figures are provisional and the latest US price figures are preliminary. ${src_de} ${src_us} ${src_ppi}</figcaption>
+</figure>
+<p>In Germany the order backlog of the branch that makes motors, generators and transformers covered ${de_2711_latest} months of sales in ${de_latest_label}, against ${de_2711_2019} months at the end of 2019. All manufacturing stood at ${de_c_latest} months. In the United States, unfilled orders for electrical equipment rose from ${us_mos_2019} months of shipments at the end of 2019 to ${us_peak} months at the end of 2022 and were ${us_latest} months in ${us_latest_label}, ${us_change} above the end of 2019. For all manufacturing industries that report unfilled orders the same measure went from ${us_mfg_2019} to ${us_mfg_latest} months, a rise of ${us_mfg_change}. Electrical equipment has a shorter order book than that average, and it has lengthened more. The US producer price index for transformer manufacturing was ${ppi_latest} in ${ppi_latest_label} on a 2019 base of 100, against ${ppi_mfg} for all manufacturing, a relative rise of ${ppi_relative}.</p>
+<figure class="panel" aria-labelledby="output-figure">
+  <h3 id="output-figure">Orders and output of transformers</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Measure</th><th scope="col">Earlier period</th><th scope="col">Value</th><th scope="col">Later period</th><th scope="col">Value</th><th scope="col">Change</th></tr></thead>
+    <tbody>${output_rows}</tbody>
+  </table></div>
+  <figcaption class="note">Japanese fiscal years start in April. Japanese orders are a survey of 13 manufacturers, by value, for all made-to-order transformers; the published workbooks start in fiscal 2020. The Japanese unit count covers one class, oil-immersed units of 100 MVA and above. The EU 2025 figures come from a newer Prodcom dataset than the 2021 figures, and the unit counts for 2018 to 2020 are not usable. The US index covers electrical equipment as a group. ${src_jp} ${src_eu} ${src_fed}</figcaption>
+</figure>
+<p>In Japan the value of transformer orders rose by ${jp_orders_change} between fiscal 2020 and fiscal 2025. Units of 100 MVA and above produced averaged ${jp_large_late} a year in fiscal 2022 to 2025, against ${jp_large_early} a year in fiscal 2015 to 2018. Over the years with order data they went from ${jp_large_2020} in fiscal 2020 to ${jp_large_2025} in fiscal 2025, after a low of ${jp_large_2024} in fiscal 2024. In the EU, the value of sold production of transformers above 10 MVA rose by ${eu_value_change} between 2021 and 2025 while the number of units was almost unchanged, at ${eu_units_2021} and ${eu_units_2025}. Value per unit went from EUR ${eu_value_per_unit_2021} million to EUR ${eu_value_per_unit_2025} million. A unit count does not show size, so larger units can explain part of that rise, and so can higher prices. Neither series shows unit output rising. Large units take years to build, so recent orders would not yet appear in output.</p>
+<p>The European Commission’s business survey asks manufacturers of electrical equipment what limits their production. The share naming a shortage of material or equipment was ${sv_first} at the start of 2015, peaked at ${sv_peak} in ${sv_peak_q}, and was ${sv_latest} in ${sv_latest_q}. In that quarter ${sv_labour} named labour, ${sv_demand} named demand and ${sv_none} named no limit. Capacity utilisation in the same industry was ${sv_util}, close to its level at the start of 2015. The survey covers all electrical equipment, and on it weak demand is still named more often than supply limits. ${src_sv}</p>
 
 <h2 id="manufacturing">Several input routes converge at assembly</h2>
 <figure class="panel" aria-labelledby="network-figure">
@@ -85,7 +369,7 @@
   <p class="network-join"><b>Project site.</b> Heavy transport, installation and commissioning proceed when equipment, site and network work are ready.</p>
   <figcaption class="note">The branches supply the same assembly process. The product specification determines which designs, grades and suppliers can serve an order. <a href="#source-entso">ENTSO-E, pp. 15–16</a> and <a href="#source-nlr">National Laboratory of the Rockies, Table 3.</a></figcaption>
 </figure>
-<p>Public trade data distinguish some finished products and inputs. They leave the grade, specification, approved supplier, factory slot and input origin inside imported equipment unresolved. Copper and aluminium are both relevant to this network, with substitution depending on equipment design and qualification. A broad measure of metal production leaves their deliverability to a particular project unknown.</p>
+<p>Public trade data distinguish some finished products and inputs. They leave the grade, specification, approved supplier, factory slot and input origin inside imported equipment unresolved. Copper and aluminium are both relevant to this network, with substitution depending on equipment design and qualification. A broad measure of metal production leaves their deliverability to a particular project unknown. The Commission’s regulation states that “${reg_cost_quote}”.</p>
 
 <h2 id="trade-evidence">Core-steel trade is concentrated</h2>
 <p>Grain-oriented electrical steel (GOES) is the magnetic steel used in conventional transformer cores. From 2019 to 2024, China’s share of world GOES export value rose from ${global_start} to ${global_end}. It supplied ${global_mass_end} of recorded tonnes in 2024. The 2022–2024 pooled exporter HHI was ${pooled_hhi} for GOES and ${transformer_hhi} for liquid-dielectric transformers. HHI runs from zero to one in this comparison. The global calculation uses the same source, time window and value basis for both products. <a href="#source-baci">CEPII BACI, HS17 V202601.</a></p>
@@ -99,16 +383,7 @@
 </figure>
 <p>Both value and tonnage show rising Chinese shares. Value and mass give different rankings for some exporters because prices vary and the basket combines grades and widths. The 2024 value HHI is ${wide_hhi} for sheet at least 600 mm wide and ${narrow_hhi} for narrower strip. Customs records also combine original sale and re-export channels. Domestic sales, product mix and re-exports can push production concentration above or below export concentration.</p>
 <p class="note"><b>Correction, 24 November 2026.</b> The previous Grid Chain called its export HHI a lower bound on production concentration. The trade data support no directional bound. The 2022–2024 HHI is calculated after pooling annual export amounts. The published value uses pooled shares.</p>
-
-<h3 id="exposure">EU production changes the supplier exposure estimate</h3>
-<figure class="panel" aria-labelledby="exposure-figure">
-  <h4 id="exposure-figure">China’s share of EU imports and estimated apparent supply</h4>
-  <div class="pairs">${pairs}</div>
-  <figcaption class="note">2024, by value. Both measures use gross imports from China in the numerator. Supply adds EU sold production to extra-EU imports and subtracts extra-EU exports. The <a href="../grid-exposure">companion paper on supplier exposure</a> gives the method, product definitions and sensitivity ranges.</figcaption>
-</figure>
-<p>China supplied 34.2% of liquid-dielectric transformer imports and 9.1% on the value-based apparent-supply measure. For GOES the corresponding value shares were 51.9% and 24.2%. China’s share of EU GOES import value rose from ${eu_start} in 2019 to ${eu_end} in 2025. These customs baskets are wider than transmission equipment: the transformer lines run from small distribution units to large power transformers. The aggregates leave the geography of qualified substitutes and the origin of steel in imported transformers unresolved. Supplier exposure and scarcity are separate questions, and the <a href="../grid-exposure">companion paper</a> treats the first. <a href="#source-prodcom">Eurostat Prodcom</a> and <a href="#source-comext">Comext.</a></p>
 <p>Direct US exposure to the same exporting country is much smaller. In the September study’s 2024 US customs data, China accounted for ${us_goes_china} of GOES import value and ${us_transformer_china} of liquid-dielectric transformer import value. Japan and South Korea supplied most US GOES imports. The national laboratory’s US study identifies heavy reliance on imported high-grade steel for large power transformers. A low share from China can coexist with substantial import reliance on other origins. <a href="#source-trade">September trade study, section 4.7</a> and <a href="#source-nlr">National Laboratory of the Rockies, Table 4.</a></p>
-
 <h3>The trade comparison depends on the equipment selected</h3>
 <figure class="panel" aria-labelledby="unit-value-figure">
   <h4 id="unit-value-figure">Relative transformer customs value per tonne</h4>
@@ -117,62 +392,30 @@
 </figure>
 <p>The larger premium appears against the heavy-machinery basket. The interval against motors, pumps and compressors includes zero. A separate transformer-specific shock remains unresolved. Re-estimating both from the original BACI flows reproduced the September estimates and intervals. The filed pre-trend rule also fails, so the estimates remain descriptive. Changes in the type and rating of equipment traded can move value per tonne independently of contract prices. The IEA survey and customs estimates can therefore report different changes for different baskets.</p>
 
-<h2 id="procurement">Long waits are documented across markets</h2>
-<figure class="panel" aria-labelledby="lead-time-figure">
-  <h3 id="lead-time-figure">Large transformer procurement evidence</h3>
-  <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Market</th><th scope="col">Survey or reporting scope</th><th scope="col">Lead time</th><th scope="col">Related observations</th></tr></thead>
-    <tbody>${market}</tbody>
-  </table></div>
-  <figcaption class="note">These observations use different dates, equipment definitions and summary statistics. The IEA surveyed industry stakeholders in 2024 and reported record manufacturer backlogs for that year. The published charts do not provide an item-level survey dataset. The ENTSO-E 2026 pipeline survey received data from 27 European transmission operators. The IEA identifies permitting as the primary reported source of transmission delays, especially in advanced economies.</figcaption>
-</figure>
-<p>Demand growth, existing orders and availability of qualified inputs can jointly lengthen lead times. ENTSO-E’s planned additions help define the European demand calendar and it reports limited visibility into manufacturing capacity. The US laboratory report identifies long component lead times from manufacturer interviews. Investment announcements report planned expansion. Deliverable capacity requires a dated picture of operational output, staffing, testing slots, key inputs, uncommitted orders, transport and eligible suppliers. The public benchmarks do not allocate the order delays to one stage.</p>
-
-<h2 id="orders">Order books and prices rose faster than output</h2>
-<p><b>Added 25 November 2026.</b> No public statistic measures deliverable transformer capacity by rating. Several do measure order backlogs, prices and output for the industries and companies that make transformers. Only the US price index, the Japanese series and the EU production series are specific to transformers. The German and US backlog figures cover a wider group of electrical equipment.</p>
-<figure class="panel" aria-labelledby="backlog-figure">
-  <h3 id="backlog-figure">Order backlogs and prices in official statistics</h3>
-  <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Measure</th><th scope="col">Industry covered</th><th scope="col">End of 2019</th><th scope="col">Latest</th><th scope="col">Comparison, same dates</th></tr></thead>
-    <tbody>${backlog_rows}</tbody>
-  </table></div>
-  <figcaption class="note">The German figure is the order backlog divided by a twelve-month average of the branch’s sales. The US figure is unfilled orders divided by average monthly shipments over the previous twelve months, calculated here from the published series. Price indices are rebased here to their 2019 average. The latest German figures are provisional and the latest US price figures are preliminary. ${src_de} ${src_us} ${src_ppi}</figcaption>
-</figure>
-<p>In Germany the order backlog of the branch that makes motors, generators and transformers covered ${de_2711_latest} months of sales in ${de_latest_label}, against ${de_2711_2019} months at the end of 2019. All manufacturing stood at ${de_c_latest} months. In the United States, unfilled orders for electrical equipment rose from ${us_2019} months of shipments at the end of 2019 to ${us_peak} months at the end of 2022 and were ${us_latest} months in ${us_latest_label}, a rise of ${us_change}. For all manufacturing industries that report unfilled orders the same measure went from ${us_mfg_2019} to ${us_mfg_latest} months, a rise of ${us_mfg_change}. Electrical equipment has a shorter order book than that average, and it has lengthened more. The US producer price index for transformer manufacturing was ${ppi_latest} in ${ppi_latest_label} on a 2019 base of 100, against ${ppi_mfg} for all manufacturing, a relative rise of ${ppi_relative}.</p>
-<figure class="panel" aria-labelledby="output-figure">
-  <h3 id="output-figure">Orders and output of transformers</h3>
-  <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Measure</th><th scope="col">Earlier period</th><th scope="col">Value</th><th scope="col">Later period</th><th scope="col">Value</th><th scope="col">Change</th></tr></thead>
-    <tbody>${output_rows}</tbody>
-  </table></div>
-  <figcaption class="note">Japanese fiscal years start in April. Japanese orders are a survey of 13 manufacturers, by value, for all made-to-order transformers; the published workbooks start in fiscal 2020. The Japanese unit count covers one class, oil-immersed units of 100 MVA and above. The EU 2025 figures come from a newer Prodcom dataset than the 2021 figures, and the unit counts for 2018 to 2020 are not usable. The US index covers electrical equipment as a group. ${src_jp} ${src_eu} ${src_fed}</figcaption>
-</figure>
-<p>In Japan the value of transformer orders rose by ${jp_orders_change} between fiscal 2020 and fiscal 2025. Units of 100 MVA and above produced averaged ${jp_large_late} a year in fiscal 2022 to 2025, against ${jp_large_early} a year in fiscal 2015 to 2018. Over the years with order data they went from ${jp_large_2020} in fiscal 2020 to ${jp_large_2025} in fiscal 2025, after a low of ${jp_large_2024} in fiscal 2024. In the EU, the value of sold production of transformers above 10 MVA rose by ${eu_value_change} between 2021 and 2025 while the number of units was almost unchanged, at ${eu_units_2021} and ${eu_units_2025}. Value per unit went from EUR ${eu_value_per_unit_2021} million to EUR ${eu_value_per_unit_2025} million. A unit count does not show size, so larger units can explain part of that rise, and so can higher prices. Neither series shows unit output rising. Large units take years to build, so recent orders would not yet appear in output.</p>
-<p>The European Commission’s business survey asks manufacturers of electrical equipment what limits their production. The share naming a shortage of material or equipment was ${sv_first} at the start of 2015, peaked at ${sv_peak} in ${sv_peak_q}, and was ${sv_latest} in ${sv_latest_q}. In that quarter ${sv_labour} named labour, ${sv_demand} named demand and ${sv_none} named no limit. Capacity utilisation in the same industry was ${sv_util}, close to its level at the start of 2015. The survey covers all electrical equipment, and on it weak demand is still named more often than supply limits. ${src_sv}</p>
-
-<h3 id="makers">Manufacturers’ order books</h3>
+<h2 id="methods">Evidence needed to identify a bottleneck</h2>
 <div class="table-wrap"><table>
-  <thead><tr><th scope="col">Company and reporting segment</th><th scope="col">Unit</th><th scope="col">Backlog, first year shown</th><th scope="col">Backlog in years of revenue</th><th scope="col">Backlog, latest full year</th><th scope="col">Backlog in years of revenue</th><th scope="col">Backlog growth</th><th scope="col">What the segment contains</th></tr></thead>
-  <tbody>${firm_rows}</tbody>
+<thead><tr><th scope="col">Question</th><th scope="col">Test</th><th scope="col">Finding here</th></tr></thead>
+<tbody>
+<tr><th scope="row">Is trade concentrated?</th><td>Compare exporter shares across the same period and basis. Recompute by value and tonnes.</td><td>Observed for GOES. Its pooled value HHI exceeds that of the transformer basket.</td></tr>
+<tr><th scope="row">Are buyers facing procurement pressure?</th><td>Check lead times, backlogs, quoted prices and buyer access using defined equipment categories.</td><td>Documented for large transformers. Some specialised inputs also have long waits. Order backlogs at four large makers equal ${ratio_lo} to ${ratio_hi} years of segment revenue, and one maker reports filled production slots for one region.</td></tr>
+<tr><th scope="row">Is qualified output short?</th><td>For a specification, market and period, divide positive unmet demand by demand. Count only deliverable, eligible production after existing commitments and constraints.</td><td>Partly answered. For electrical steel in the EU there was no shortage in total tonnage in 2025: mills used ${steel_util_2025} of capacity. The highest grades come from imports and are not measured separately. For transformers, unit counts in the EU (above 10 MVA) and Japan (100 MVA and above) show no rise while order values and prices rose. That is consistent with constrained output, and also with larger units, higher prices and the lag between order and delivery. Demand and available capacity by grade and rating remain unpublished.</td></tr>
+<tr><th scope="row">Would another unit or earlier delivery speed up the project?</th><td>Relax the candidate limit with other dependencies fixed, then recalculate output or completion.</td><td>Demonstrated only in the stated model (filed 24 November 2026). <i>13 December 2026:</i> dated records now show transformer delivery named as one cause of specific delays, and permits and siting named first across the Dutch portfolio; how often the transformer is the last item remains unmeasured.</td></tr>
+</tbody>
 </table></div>
-<p class="note">Year-end order backlog and annual revenue as printed in each company’s results documents, linked in the <a href="firm_inputs.json">company figures file</a>. Every segment is wider than transformers. Segment definitions differ between companies, so the rows are not comparable with each other. A ratio is formed only where backlog and revenue are printed on the same basis.</p>
-<p>At the latest full-year close, the order backlog of the four segments with a comparable ratio equalled ${ratio_lo} to ${ratio_hi} years of segment revenue. For the two with figures back to 2021 it was about one and a half years then. HD Hyundai Electric’s backlog reached USD ${hd_backlog_latest} million at ${hd_backlog_latest_date}. Backlogs printed by the companies in round billions are marked “about”. Two makers describe parts of their order books in their own words. ${statements}</p>
-<p>The same companies have announced new capacity. Most announcements state an investment or a number of jobs and give no capacity figure; Hitachi Energy, for example, announced USD 1.5 billion and then a further USD 4.5 billion of investment in 2024 without one. Those that state a capacity figure are listed here.</p>
+<p>Agreement on delivery dates is the relevant test for a project. Evidence on tooling, skilled labor, acceptance testing, finished transformer inventory and qualified components is needed before attributing the industry’s waits to any single stage. For the EU exposure measure, sold production omits internal use, and the customs and factory-gate values differ. Inventories, changes in the product mix and re-exports matter. The share covers direct gross exposure and cannot identify final absorption or upstream materials embedded in equipment.</p>
+<p class="note"><strong>Correction, <time datetime="2026-12-13">13 December 2026</time>.</strong> The first sentence above does not match the table. For a project the test is the one in the table's last row: bring the transformer's delivery forward with the other dependencies fixed, and see whether completion moves. Agreed delivery dates are an input to that test, not the test itself. The paragraph is kept as filed.</p>
+
+<h2 id="unknown">What is not known</h2>
 <ul>
-${announcements}
+  <li>Imports of grain-oriented steel by grade. The TARIC codes exist; no statistic at that level is published. The regulation says import prices by grade exist and does not print them.</li>
+  <li>The number of transformers imported into the EU, and their ratings. The customs item count is not usable, and CN does not split the band above 10 MVA.</li>
+  <li>The MVA any EU plant delivered in a year; the order backlogs of Chinese makers; the outcome at Isbergues after September 2026.</li>
+  <li>How much European grid delay is due to transformers. The records name causes case by case.</li>
 </ul>
-<p>One study has counted capacity plant by plant. It covers ${pc_facilities} factories in ${pc_countries} countries making transformers above 10 MVA, and reports that demand grew by ${pc_demand} from 2019 while nameplate capacity grew by less than ${pc_capacity}, with ${pc_additions} GVA of additions identified for 2024 to 2027. It also reports that total nameplate capacity is above estimated demand, and offers two explanations: plants run below nameplate, or its model overestimates plant capacity. It is an industry analyst’s article in a trade journal. ${pc_link}</p>
 
-<h3 id="steel-supply">Electrical steel in the EU: imports rose while mills ran below capacity</h3>
-<div class="table-wrap"><table>
-  <thead><tr><th scope="col">Year</th><th scope="col">Union production, tonnes</th><th scope="col">Union capacity, tonnes</th><th scope="col">Capacity use</th><th scope="col">Imports of electrical steel, tonnes</th><th scope="col">Union producers’ share of consumption</th></tr></thead>
-  <tbody>${steel_rows}</tbody>
-</table></div>
-<p class="note">Grain-oriented electrical steel. Union figures are from the questionnaire replies of the two Union producers. The share of consumption counts imports of steel laminations and cores as well as steel. ${steel_link}</p>
-<p>The European Commission adopted a provisional safeguard measure on imports of grain-oriented electrical steel, and of laminations and cores made from it, on 18 September 2026. It entered into force on ${steel_in_force}. Its preliminary investigation found that Union mills used ${steel_util_2025} of their capacity in 2025, down from ${steel_util_2021} in 2021, while imports of the steel grew ${steel_imports_multiple} times and the Union producers’ share of consumption fell from ${steel_share_2021} to ${steel_share_2025}. China’s share of imports of the steel and of cores made from it rose from ${steel_cn_2021} to ${steel_cn_2025}. The Commission estimates existing world overcapacity at more than ${steel_overcapacity} tonnes. One of the two Union producers closed both its plants for the second half of December 2025, ran its French plant at half capacity from January 2026, and announced a further closure for June to September 2026. ${steel_shutdown_link}</p>
-<p>These figures show no shortage of electrical steel in total tonnage in the EU in 2025: imports more than doubled from 2021 and Union mills ran at ${steel_util_2025} of capacity. The same regulation is specific about grades. It records that “${steel_q49}” It also found that Union producers could not make the highest quality needed for the most efficient transformers, and the producers agreed. So the idle capacity is in grades the mills make. The figures do not show whether the highest grades, which come from imports, were tight. The concentration of this trade, set out above, is an exposure to particular suppliers, most of all for those grades.</p>
-
-<h2 id="project">A faster transformer helps when it changes the finish date</h2>
+<details class="panel" id="illustration">
+<summary>Illustration filed 24 November 2026, superseded 13 December 2026</summary>
+<p class="note">This schedule used invented months. It is kept because it was filed; the dated records in <a href="#episode">What happened</a> replace it. Reasons are in the claim register.</p>
 <figure class="panel" aria-labelledby="project-figure">
   <h3 id="project-figure">Completion under earlier equipment delivery</h3>
   <p class="note"><span class="conf snapshot">Modelled</span> All times are illustrative months from project start.</p>
@@ -183,21 +426,10 @@ ${announcements}
   <figcaption class="note">Site work starts after permitting. Procurement and linked network work can proceed in parallel. Installation and commissioning take four months after all prerequisites are ready. The model moves the same qualified transformer’s arrival six months earlier and calculates the change in energization time.</figcaption>
 </figure>
 <p>Earlier equipment delivery shortens the transformer-led schedule. It leaves the permit-led schedule unchanged, and has no effect when site work shares the last completion date. Faster delivery can still reduce risk from unexpected equipment delay. An actual project schedule would need dates for the permit, transport, construction, installation and network dependencies.</p>
-
-<h2 id="methods">Evidence needed to identify a bottleneck</h2>
-<div class="table-wrap"><table>
-<thead><tr><th scope="col">Question</th><th scope="col">Test</th><th scope="col">Finding here</th></tr></thead>
-<tbody>
-<tr><th scope="row">Is trade concentrated?</th><td>Compare exporter shares across the same period and basis. Recompute by value and tonnes.</td><td>Observed for GOES. Its pooled value HHI exceeds that of the transformer basket.</td></tr>
-<tr><th scope="row">Are buyers facing procurement pressure?</th><td>Check lead times, backlogs, quoted prices and buyer access using defined equipment categories.</td><td>Documented for large transformers. Some specialised inputs also have long waits. Order backlogs at four large makers equal ${ratio_lo} to ${ratio_hi} years of segment revenue, and one maker reports filled production slots for one region.</td></tr>
-<tr><th scope="row">Is qualified output short?</th><td>For a specification, market and period, divide positive unmet demand by demand. Count only deliverable, eligible production after existing commitments and constraints.</td><td>Partly answered. For electrical steel in the EU there was no shortage in total tonnage in 2025: mills used ${steel_util_2025} of capacity. The highest grades come from imports and are not measured separately. For transformers, unit counts in the EU (above 10 MVA) and Japan (100 MVA and above) show no rise while order values and prices rose. That is consistent with constrained output, and also with larger units, higher prices and the lag between order and delivery. Demand and available capacity by grade and rating remain unpublished.</td></tr>
-<tr><th scope="row">Would another unit or earlier delivery speed up the project?</th><td>Relax the candidate limit with other dependencies fixed, then recalculate output or completion.</td><td>Demonstrated only in the stated model. It does not assign the frequency of transformer-led projects.</td></tr>
-</tbody>
-</table></div>
-<p>Agreement on delivery dates is the relevant test for a project. Evidence on tooling, skilled labor, acceptance testing, finished transformer inventory and qualified components is needed before attributing the industry’s waits to any single stage. For the EU exposure measure, sold production omits internal use, and the customs and factory-gate values differ. Inventories, changes in the product mix and re-exports matter. The share covers direct gross exposure and cannot identify final absorption or upstream materials embedded in equipment.</p>
+</details>
 
 <h2 id="trade">Customs context for conductors and transformers</h2>
-<p>The Atlas slider covers the frozen codes for liquid-dielectric transformers above 650 and up to 10,000 kVA and copper wire above 6 mm. The dedicated GOES and transformer studies above use their separately documented baskets. The slider provides goods-trade context.</p>
+<p>The Atlas slider covers the frozen codes for liquid-dielectric transformers above 650 and up to 10,000 kVA and copper wire above 6 mm. Copper wire above 6 mm is the thick wire from which finer wire is drawn, not a grid product. The dedicated GOES and transformer tables above use their separately documented baskets. The slider provides goods-trade context.</p>
 <div class="panel">
   <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">${trade_year}</b></div>
   <div class="table-wrap"><table>
@@ -209,8 +441,9 @@ ${announcements}
 
 <h2 id="sources">Sources and downloads</h2>
 <ul class="source-list">${sources}
-${market_sources}</ul>
-<p><a href="out/grid_chain.json">Evidence and model calculations</a> · <a href="out/goes.json">GOES values and tonnes</a> · <a href="out/transformer_replication.json">Transformer model replication</a> · <a href="out/grid_trade.json">Trade JSON</a> · <a href="library">Research library</a></p>
+${market_sources}
+${added_sources}</ul>
+<p><a href="out/grid_chain.json">Evidence and model calculations</a> · <a href="out/goes.json">GOES values and tonnes</a> · <a href="out/transformer_replication.json">Transformer model replication</a> · <a href="out/grid_trade.json">Trade JSON</a> · <a href="evidence_inputs.json">Transcribed figures and quotations</a> · <a href="data/README.md">Data tables</a> · <a href="library">Research library</a></p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Research based on public aggregate evidence.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../chokepoint-map">Chokepoint Map</a></div><div class="fineprint">Send corrections to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

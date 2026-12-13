@@ -134,3 +134,59 @@ screen remains a first-order calculation.
 - No aluminium embedded in finished goods.
 - The exact day of the Indonesian ban (10 June 2023 in the USGS yearbook) was not read in an Indonesian
   official text; the page gives the month.
+
+## Rebuild of 13 December 2026
+
+The study was extended, not rewritten. Every section of 25 November stays; the additions are built on records
+saved on 13 December 2026 and transcribed into `data/` (see `data/README.md`). Sources: Eurostat Comext DS-045409
+(data of 13 November 2026) and nrg_pc_205 (19 October 2026); Eurostat's `CN.txt`; TARIC and Council Regulations
+(EU) 2021/2278 and 2025/2605; Canada's Customs Tariff; USGS 2024 Minerals Yearbook country chapters; company
+reports and releases of Alcoa, Hydro, Speira, TRIMET, Alro, Alum, Talum, Metlen, Rusal and Dadco; Dutch and
+North Rhine-Westphalian government documents; the Slovene environmental permit of Talum; European Aluminium
+(industry association) statements of 2021 to 2025; the International Aluminium Institute's alumina series by grade
+(page as served on 25 November 2026); Guinea's mining statistics bulletins no. 22, 27 and 29.
+
+### Added
+
+| Addition | Evidence | Limit |
+| --- | --- | --- |
+| Findings in brief, each with its class. | The sections below. | Shares of capacity are this note's division of plant records. |
+| EU imports, exports and net imports by product, origin and importing member state, 2019 to 2025. | Comext, CN8 lines summed by product with the 2023 renumbering. | Declared origin; the importing member state is where the import was declared. |
+| Output of EU smelters by member state, 2021 to 2024, beside extra-EU imports of unwrought metal; chart. | USGS country tables where the country is its listed plants; Alro, Talum and Metlen figures. | Romania 2021 not published as smelter output; French 2023-2024 and Spanish 2021 are USGS estimates. |
+| Register of the thirteen EU smelters that ran since 2021: capacity, dated status, kind of record. | Company releases and reports, Dutch minister, industry association annex (September 2022), press agency for Dunkerque. | No plant-level output for TRIMET or Aluminium Dunkerque; TRIMET's German plants in March 2025 bracketed at full and at half output. |
+| EU alumina refineries with capacity, output 2021 to 2024 and status. | Rusal, Metlen, Alro, Alum, Dadco, USGS. | Stade's figures are Germany's national series; 2024 left blank because USGS gives two values. |
+| What the alumina, unwrought and scrap lines hold. | TARIC, Official Journal, `CN.txt` (validity dates), Canada's tariff, the industry association's split by grade (2019, 2020), Comext unit values by member state and origin. | The unit-value split is Modelled with a threshold moved one value at a time. |
+| The 2021 to 2023 energy-price episode: half-year prices, half-year imports and their value, twelve dated statements quoted exactly. | nrg_pc_205 band of 150 GWh or more; Comext monthly; company and association documents. | No causal claim beyond the companies' stated reasons; the price each smelter paid is not published. |
+| Grade and moisture of Guinea's exports by company, 2023 and two quarters of 2025. | Bulletins no. 22, 27, 29. | Grade basis and tonnage basis not stated; 2024 bulletins not found. |
+| Alumina contained in the EU's bauxite imports from Guinea, with a one-at-a-time range. | Comext; bulletin no. 22. | Modelled; the company mix of the EU's Guinean ore is not published. |
+
+### Disposition of the earlier statements affected
+
+| Statement of 25 November 2026 | Check | Disposition |
+| --- | --- | --- |
+| Commission, March 2025: “around 50% of primary production capacity remains curtailed since 2021”. | Plant records: 1,004 thousand of 2,281 thousand tonnes offline in March 2025 (44%), up to 53% with TRIMET's German plants at half; 345 thousand tonnes of it at two plants that closed. The same document also says “more than 50% … idled since 2021”. | **Supported, qualified.** Both sentences quoted; the register shows what is curtailed and what is closed. |
+| “Alumina of every grade is one code, so smelter-grade and chemical-grade alumina cannot be separated”. | TARIC has one subdivision, for activated alumina, not published in trade statistics; no EU line or relief for smelter-grade alumina at any date checked; Canada has a smelter-feed line. | **Qualified.** Now reads “cannot be separated in the trade statistics”, with the tariff line named and the mix sized two ways. |
+| “Neither is the same as primary metal: remelted metal can be unalloyed and primary metal can be sold as alloy.” | `CN.txt`: the nomenclature separated primary from secondary alloys until 31 December 2012. | **Supported**, with the history added. |
+| The Guinea screen (a quarter and a half of shipments to China). | Its cut fractions are assumptions; its ratios are derived from statistics and a survey. | **Kept as an illustration**, labelled so; the episodes (Brazil 2018, Europe 2021 to 2023) are the record. |
+| Guinean export quality, first quarter of 2025 (bulletin no. 27). | Re-read; bulletins no. 22 and 29 add 2023 and the third quarter of 2025. | **Supported, extended.** The page now weights by company tonnage. |
+| “Looked for and not found: … EU curtailed or restarted tonnage”; “a complete list of idle plants with their condition”. | Register built. | **Replaced** for the EU; still not found for the rest of the world. |
+| San Ciprián: completion “moved from 2025 to the middle of 2026”. | Alcoa, second-quarter 2026 results: restart completed on 7 April 2026. | **Updated** in the restart table. |
+| Indonesia: smelter “due to start by the end of 2025”. | No later status found. | **Qualified**: the page says so. |
+| “What remains open”, first item (content of shipped bauxite). | Guinea's bulletins answer it in part. | **Updated.** |
+| All other statements of 25 November 2026. | Not affected by the new evidence. | **Supported** as before. |
+
+### Not found or not opened (13 December 2026)
+
+- Smelter output by plant for TRIMET (four plants) and Aluminium Dunkerque; Alro's smelter output before 2022.
+- A company document on Aluminium Dunkerque's 2021-22 cuts; TRIMET's own releases on its 2021-22 cuts.
+- Guinea's bulletins for 2024 (no. 23 to 26) and the second quarter of 2025 (no. 28).
+- The industry association's split of alumina by grade for Europe after 2020 (published only with Russia).
+- Shipment grades for Australian, Brazilian or Indonesian bauxite.
+- A sourced factor for aluminium inside finished goods imported into the EU.
+- Some documents could not be fetched by script (the SEC's filing server, EUR-Lex, the industry association's data
+  pages); copies from the issuers' own sites, the Publications Office or, for Regulation (EU) 2025/2605, a copy of the Official Journal PDF held by a trade body were used.
+
+### Not done
+
+- Monthly trade by member state and origin together (only one at a time is published in the tables here).
+- The flow model was not re-run with the European data; it still uses 2022 world tables.

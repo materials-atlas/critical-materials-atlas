@@ -1,4 +1,4 @@
-# Solar manufacturing evidence audit
+# Solar manufacturing: claim register
 
 Review dated 24 November 2026. The previous article rendered its claims,
 charts, source list and trade table from the checked-in evidence and trade
@@ -132,3 +132,93 @@ last update 08/2025; Meyer Burger 16 Aug 2022 binding wafer agreement with Norwe
 Meyer Burger release is linked through a third-party copy; the company's own page was not found. The follow-up's change
 to the chokepoint-map row (share "About 87% of global wafer capacity (2024)", mechanism "capability") was NOT applied:
 the row "87–98% (wafers)" was chosen on 24 November and stays until that choice is revisited.
+
+## Rebuild of 13 December 2026
+
+The page was rebuilt on the record. Every figure below was re-read in the saved source before it reached the page;
+trade, production and installation figures are computed by `record_solar.py` from the tables in `data/`.
+
+### What was added, and from which evidence
+
+- **EU imports by stage, origin and year** (Eurostat Comext DS-045409, update of 13 November 2026): modules
+  85414300 and cells 85414200 for 2022 to 2025, polysilicon 28046100, doped silicon 38180010, the new PV-wafer line
+  38180011 and its remainder 38180019 for January to September 2026; mass, value, value per kilogram, China's share
+  of mass and of value. Exports of modules and polysilicon with destinations.
+- **Member states** (Comext, each member state's declarations): module imports from outside the EU, China's share,
+  arrivals from and dispatches to other member states, 2025; China-origin polysilicon and bare cells by member state.
+- **What the lines hold** (Combined Nomenclature legal texts and supplementary units, Eurostat metadata): no watt
+  unit for cells or modules; the 2026 wafer split; the reused number 85044084; solar glass inside 70071980; the
+  polysilicon grade gap in unit values by origin.
+- **Watts, Modelled** (factors from Fraunhofer ISE slides 33 and 40, IEA PVPS Trends 2026 p. 47, InfoLink): net
+  module imports in GW 2022 to 2025 with one-at-a-time ranges, against installations (SolarPower Europe via
+  Fraunhofer ISE slide 4; IEA PVPS; Eurostat nrg_inf_epcrw); cross-checks of customs EUR per watt against pvXchange
+  and InfoLink.
+- **Plants** (Fraunhofer ISE slides 14 to 16; IEA PVPS national survey reports for Italy, France, Austria, Spain,
+  Sweden, Belgium; Wacker Annual Report 2025; Eurofound events 203365 and 203523; pv magazine; Commission
+  Implementing Regulation 2026/2314): the EU-27 inventory by stage (nominal, operating, idle, closed, announced,
+  2030), published output against capacity, a register of 43 EU-27 entries, and dated closures.
+- **Parameters as practised** (IEA PVPS Trends 2026; Fraunhofer ISE; IEA PVPS Italy 2025): silicon per watt, wafer
+  thickness, module efficiency and mass, utilisation, with class and year. Line yields: not found.
+- **The episode** (Comext monthly; Bernreuter Research; IEA PVPS; pvXchange; Rystad Energy via pv magazine; ESMC;
+  SMM; EUR-Lex texts of 2024/1735, 2025/1178, 2024/3015, 2026/2314, 2026/2310; Henan provincial government and China
+  Daily reports of China's rebate notices; statements of the Commission, SolarPower Europe and Meyer Burger): monthly
+  module imports with value per kilogram, prices, stock estimates as dated ranges, measures with dates. No causal
+  claim is made.
+- **What the lines miss, Modelled**: silicon inside imported modules; PV-wafer imports in GW against the assumed lane.
+
+### Disposition of the claims of the text of 24 November 2026
+
+| Claim (as filed) | Disposition |
+|---|---|
+| "Calculated ceiling": at most 1.5 GW a year of module-equivalent output, about 4.5% of module nameplate | **Withdrawn from the page's lead; kept in the archive.** It was the minimum of rounded IEA "Europe" nameplate figures with no imports. The lead is now what the EU imports and what EU plants made. |
+| Europe had about 33 GW a year of module capacity (IEA, 2025) | **Qualified.** Kept as the IEA's nameplate figure for a region with no published country list; set beside the EU-27 inventory (12.2 GWp nominal, 6.7 operating) and published output (Italy 2025: 203 MW of modules). |
+| Europe had much less wafer capacity (IEA 1.5 GW) | **Supported and qualified.** The EU-27 inventory lists no active ingot or wafer production. |
+| Capacity measures rating, production measures output | **Supported.** Output is now shown where published. |
+| IEA Europe capacity table 27 / 1.5 / 10 / 33 GW, ingots unreported | **Supported**, moved into the inventory table as its last column. |
+| Fraunhofer EU-27: no active ingot or wafer production; 0.4 GWp ingot closed; 2.9 and 6.7 GWp operating cells and modules | **Supported and extended** (nominal, idle, closed, announced). **Qualified** for cells: Thalheim stopped at the beginning of September 2025, after the inventory. |
+| Inverters: about 95 GW a year of capacity in Europe | **Supported**, with the IEA's 90 GW of shipments and PRODCOM's sold production. |
+| China's shares: 2023 output 92 / 98 / 91.8 / 84.6%, 2024 capacity 87 / 87 / 82 / 75% | **Supported**, kept with the 83.3% discrepancy flagged. |
+| ETP 2026 and the July 2026 commentary cite about 95% for wafers | **Not carried forward** to the main text (no new evidence; the chokepoint row keeps its own figures); kept in the archive. |
+| Silicon intensity 16 g/Wp (2004) to 2 g/Wp (2024), wafers 300 and 140 µm | **Supported**, moved to the parameters section beside IEA PVPS's 2.0 g/W for 2025. |
+| Wafer stress test: assumed 8.5 GW-equivalent a year of wafer imports, China-origin share 0 to 100%, unit yields, stocks 0 to 0.5 GW | **Replaced.** The PV-wafer line records 972 tonnes in January to September 2026, about 1.1 GW a year (Modelled, 0.9 to 1.3). The model is kept in the archive and in `solar_flow.py`. |
+| Sensitivity grid and EU-27 cases (1.45 GW in six months with 2.9 GW a year of wafers) | **Replaced** by the record; kept in the archive. |
+| Ways to preserve 80% of output: 3.25 GW of wafers, 6.5 GW a year of capacity, stocks | **Withdrawn.** The target and every input were assumptions; kept in the archive. |
+| IEA: EU modules with North African wafers almost 20% cheaper | **Supported**, kept as a model result. |
+| Meyer Burger's 2022 wafer agreement with Norwegian Crystals; Norwegian Crystals ceased in 2023 | **Supported; kept in the archive.** The buyer's status is now on the page: Freiberg modules closed March 2024, Thalheim cells stopped September 2025, German subsidiaries insolvent end of May 2025. |
+| Sunwafe ingot and wafer project, commercial operation targeted for early 2029 | **Supported**, in the register (20 GW a year planned according to IEA PVPS; 2027 on Fraunhofer's map). |
+| BACI world exports: HS 280461 USD 3.6 billion, Germany 32%; HS 854140 USD 78.0 billion, China 47% | **Qualified and moved to an appendix.** HS 854140 includes LEDs and other devices; the EU lines 85414200 and 85414300 replace it in the main text. |
+| "These categories cannot establish direct wafer sourcing" | **Corrected.** Since 1 January 2026 CN 38180011 records PV wafers by origin and member state. |
+| Chokepoint block (product, stage, mechanism "thermodynamic", physics, holder, share) | **Kept unchanged.** The new data do not contradict the mechanism. |
+
+In the archived text one link was repointed: "source data and scenario inputs" now opens
+`data/filed_2026-11-24_inputs.json`, where those inputs moved. Nothing else in it was changed. The heading of this
+register was renamed; its earlier sections are unchanged.
+
+### Records left out or flagged
+
+- Intra-EU arrivals of bare cells (15,544 tonnes in 2025 against 2,790 tonnes from outside the EU): treated as
+  misdeclared, not used.
+- Cells, November 2024: 3,910 tonnes at a module-like unit value; kept in totals, flagged on the page.
+- Eurostat installed capacity for Germany in 2022 (1.15 GW): a series break; the 2022 EU comparison is not made.
+- PRODCOM module pieces and polysilicon tonnage are rounded to bases as large as the values: shown with their bases,
+  not used as output.
+- The solar-glass basket (63.6% Chinese mass in 2025) and the Commission's "about 3 %" Chinese share of the Union
+  solar-glass market are on different bases; not reconciled.
+- China-origin polysilicon declared at EUR 2.39 a kilogram in 2025, below the Chinese solar-grade spot price; grade
+  or form unknown.
+
+### Not found or not opened
+
+- JRC CETO "Photovoltaics in the European Union, 2025 status report": the repository refused the automated
+  download.
+- ITRPV 2026 (line yields, kerf, cell-to-module ratio): not obtained.
+- The capacity of Meyer Burger's Thalheim cell line; any buyer of its assets.
+- China's MOF-STA notice of 9 January 2026 itself (read through a provincial government report and state media).
+- pvXchange monthly tables for 2022 to 2025 (only the November 2026 table was obtained; earlier years via the
+  French survey report).
+- SolarPower Europe's EU Market Outlook by member state.
+- A trade-press analysis of stockpiling estimates (HTTP 403).
+
+### Not done
+
+No disruption model; no attribution of imported wafers to a plant; no conversion of polysilicon capacity to tonnes.

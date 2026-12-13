@@ -1,0 +1,116 @@
+{
+  "version": "2026-12-13",
+  "note": "Every figure and quotation the page uses that is not computed from the tables in data/. Quotations are copied exactly from the saved document. Shares and indices are computed by record_aerospace.py, not typed here.",
+  "sources": {
+    "usgs_ti_2026": {"title": "USGS, Mineral Commodity Summaries 2026, Titanium and titanium dioxide", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium.pdf", "vintage": "February 2026; sponge output 2024 and 2025, year-end capacity 2025, US sponge imports"},
+    "usgs_ti_editions": {"title": "USGS, Mineral Commodity Summaries 2021 to 2025, Titanium and titanium dioxide (one chapter per year)", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-titanium.pdf", "vintage": "Each year's sponge output is taken from the latest edition printing it: 2021 for 2019, 2022 for 2020, 2023 for 2021, 2024 for 2022, 2025 for 2023; year-end capacity 2023 from the 2024 edition"},
+    "usgs_re_2026": {"title": "USGS, Mineral Commodity Summaries 2026, Rhenium", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf", "vintage": "February 2026"},
+    "jrc": {"title": "European Commission, Joint Research Centre, Titanium metal in the EU: strategic relevance and circularity potential (JRC137082, EUR 40174)", "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC137082/JRC137082_01.pdf", "vintage": "Published 2025; text states measures 'at present (July 2024)'"},
+    "comext": {"title": "Eurostat, Comext DS-045409, EU trade since 1988 by CN8", "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409", "vintage": "Dataset updated 13 November 2026; read 13 December 2026; monthly data to September 2026"},
+    "prodcom": {"title": "Eurostat, PRODCOM DS-059358 (to 2024) and DS-059367 (2025), sold production", "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059358", "vintage": "Updated 20 October 2026 (DS-059358) and 27 November 2026 (DS-059367)"},
+    "s232": {"title": "US Department of Commerce, Publication of a Report on the Effect of Imports of Titanium Sponge on the National Security (Section 232), 86 FR 59115", "url": "https://www.federalregister.gov/d/2021-23301", "vintage": "26 October 2021"},
+    "tswg": {"title": "US Department of Commerce, Bureau of Industry and Security, Titanium Sponge Working Group: Ensuring Access to Titanium Sponge in the United States (redacted report and appendices)", "url": "https://www.bis.gov/", "vintage": "2023; the document's own page address was not logged when it was saved"},
+    "fr_meu_add": {"title": "US Bureau of Industry and Security, Addition to the Military End-User List, 85 FR 83793", "url": "https://www.federalregister.gov/d/2020-28052", "vintage": "23 December 2020"},
+    "fr_meu_remove": {"title": "US Bureau of Industry and Security, Removal of entries from the Military End-User List, 86 FR 4862", "url": "https://www.federalregister.gov/d/2021-00995", "vintage": "15 January 2021"},
+    "fr_entity": {"title": "US Bureau of Industry and Security, Additions to the Entity List, 88 FR 66271", "url": "https://www.federalregister.gov/d/2023-21080", "vintage": "27 September 2023"},
+    "canada": {"title": "Canada Gazette Part II, SOR/2024-32, Regulations Amending the Special Economic Measures (Russia) Regulations", "url": "https://gazette.gc.ca/rp-pr/p2/2024/2024-03-13/html/sor-dors32-eng.html", "vintage": "21 February 2024"},
+    "eu_833": {"title": "Council Regulation (EU) No 833/2014, consolidated text of 27 November 2026", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0833-20261127", "vintage": "27 November 2026"},
+    "eu_2022_576": {"title": "Council Regulation (EU) 2022/576 of 8 April 2022", "url": "https://eur-lex.europa.eu/eli/reg/2022/576/oj", "vintage": "8 April 2022"},
+    "eu_2022_1904": {"title": "Council Regulation (EU) 2022/1904 of 6 October 2022", "url": "https://eur-lex.europa.eu/eli/reg/2022/1904/oj", "vintage": "6 October 2022"},
+    "eu_269": {"title": "Council Regulation (EU) No 269/2014, consolidated text of 16 November 2026 (asset freeze list)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0269-20261116", "vintage": "16 November 2026"},
+    "boeing_fy2021": {"title": "Boeing, Form 10-K for 2021", "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000010/ba-20211231.htm", "vintage": "Filed 31 January 2022"},
+    "boeing_fy2022": {"title": "Boeing, Form 10-K for 2022", "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm", "vintage": "Filed 27 January 2023"},
+    "boeing_fy2025": {"title": "Boeing, Form 10-K for 2025 (deliveries table and raw materials)", "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm", "vintage": "Filed 30 January 2026"},
+    "boeing_fy2023": {"title": "Boeing, Form 10-K for 2023 (deliveries table)", "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292724000010/ba-20231231.htm", "vintage": "Filed 31 January 2024"},
+    "airbus_ar2022": {"title": "Airbus, Annual Report 2022, risk factors (copy held by a university library)", "url": "https://ddd.uab.cat/pub/infanu/137343/iaAIRBUSa2022ieng.pdf", "vintage": "2023"},
+    "airbus_od": {"title": "Airbus, Orders and deliveries workbook, to 30 November 2026", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/orders-and-deliveries", "vintage": "Read 13 December 2026"},
+    "embraer_fy2022": {"title": "Embraer, Form 20-F for 2022", "url": "https://www.sec.gov/Archives/edgar/data/1355444/000119312523085895/d439126d20f.htm", "vintage": "Filed 31 March 2023"},
+    "ati_fy2022": {"title": "ATI, Form 10-K for 2022", "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828023005017/ati-20221231.htm", "vintage": "Filed 24 February 2023"},
+    "ati_fy2025": {"title": "ATI, Form 10-K for 2025", "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm", "vintage": "Filed 20 February 2026"},
+    "ge_fy2025": {"title": "GE Aerospace, Form 10-K for 2025 (and the 10-Ks for 2021, 2023 and 2024 for earlier years)", "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm", "vintage": "Filed 29 January 2026"},
+    "timet_fy2010": {"title": "Titanium Metals Corporation (TIMET), Form 10-K for 2010", "url": "https://www.sec.gov/Archives/edgar/data/1011657/000119312511049208/", "vintage": "Filed 2011"},
+    "eib_ecotitanium": {"title": "European Investment Bank, release 2017-244 on EcoTitanium", "url": "https://www.eib.org/en/press/all/2017-244-feis-la-bei-finance-la-premiere-usine-de-titane-aeronautique-par-recyclage-en-europe", "vintage": "14 September 2017"},
+    "astana_uktmp": {"title": "The Astana Times, Kazakh titanium accounts for 20% of global aerospace market, officials say (press report of a government meeting with UKTMP)", "url": "https://astanatimes.com/?p=116116", "vintage": "12 June 2026"},
+    "faa_quality": {"title": "FAA Advisory Circular 21-43A, sections 3.3 to 3.5, supplier control", "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_21-43A.pdf", "vintage": "2015"},
+    "faa_ad": {"title": "FAA Airworthiness Directive 2024-05-11 (PW1100G and PW1400G engines)", "url": "https://www.federalregister.gov/d/2024-06419", "vintage": "2024"},
+    "jetblue": {"title": "JetBlue Form 10-Q, quarter ended 30 June 2025, Recent Developments: Pratt & Whitney", "url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846325000089/jblu-20250630.htm", "vintage": "2025"},
+    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "V202601"}
+  },
+  "jrc_capacity_2023": {
+    "source": "jrc", "locator": "Figure 5, p.17, and Annex (Figure 5 note); values as read from the chart labels and carried on the page of 25 November 2026",
+    "all_qualities_kt": 414, "aviation_grade_kt": 157,
+    "aviation_grade_shares_pct": {"Japan": 41, "Russia": 30, "Kazakhstan": 17, "China": 12},
+    "all_quality_shares_pct": {"China": 63, "Japan": 16, "Russia": 11, "Kazakhstan": 6, "Saudi Arabia": 3.8},
+    "china_rule": "The aerospace-grade sponge capacity of China is estimated on the assumption that 30% of the Chinese demand for aerospace applications is covered by domestic production in accordance with Hu et al. (2022).",
+    "aviation_share_text": "In 2023, the production capacity for aviation-quality sponge is estimated at between 35% and 40% of global capacity (Figure 6)."
+  },
+  "jrc_melting": {
+    "source": "jrc", "locator": "section 2.3, p.19 and note 5",
+    "world_melting_2020_kt": 510, "aerospace_melting_2020_kt": 260, "aerospace_solid_products_kt": 100,
+    "note5": "The melting capacity is used in double and triple melting to reduce impurities in titanium metal, so actual available capacity is much lower."
+  },
+  "jrc_eu_products": {
+    "source": "jrc", "locator": "p.44", "eu_all_products_2019_kt": 17, "eu_all_products_2021_kt": 8,
+    "quote": "The EU's production of all titanium products is estimated to have decreased to about 8 kt in 2021, down from the record level of 17 kt in 2019"
+  },
+  "us_sponge": {
+    "source": "usgs_ti_2026",
+    "us_imports_2025_t": 44000, "us_imports_2023_t": 40300, "us_sponge_customs_value_2025_musd": 460,
+    "us_import_shares_2025_jan_jul_pct": {"Japan": 73, "Kazakhstan": 13, "Saudi Arabia": 13},
+    "us_import_shares_2021_24_pct": {"Japan": 77, "Saudi Arabia": 13, "Kazakhstan": 8, "Other": 2},
+    "henderson_capacity_t": 12600, "henderson_idle_since": 2020,
+    "revision_note": "Significant revisions were made to the 2024 sponge production for Kazakhstan and Russia based on company, Government, and news reports."
+  },
+  "rhenium": {
+    "source": "usgs_re_2026", "year": 2025, "world_t": 81, "chile_t": 30, "secondary_t_range": [20, 25],
+    "metal_price_usd_kg_2022": 1120, "metal_price_usd_kg_2025": 2600
+  },
+  "quotes": {
+    "s232_certified": {"source": "s232", "text": "Only the United States, Japan, Russia, and Kazakhstan have titanium sponge plants certified to produce aerospace rotating-quality sponge that can be used for aerospace engine parts and other sensitive aerospace applications. While Chinese producers have not yet been certified in the U.S. to supply this type of aerospace-grade sponge, it is expected that they will develop the capability to do so in the near future."},
+    "tswg_qualified": {"source": "tswg", "text": "China, Japan, Russia, and Kazakhstan have been the top four producers since 2010, and all but China are qualified by commercial consumers of sponge to make premium quality sponge."},
+    "tswg_lead_time": {"source": "tswg", "text": "The process of qualifying a producer to supply premium quality sponge would also add to the lead time for establishing domestic production."},
+    "jrc_qualified": {"source": "jrc", "locator": "p.17", "text": "qualified producers for aviation-grade sponge are Japanese, Russian and Kazakh; some Chinese producers also provide sponge to the domestic market for aerospace applications"},
+    "jrc_saudi": {"source": "jrc", "locator": "p.16", "text": "aims to become a supplier of aeronautical titanium sponge"},
+    "jrc_no_sponge": {"source": "jrc", "locator": "p.16", "text": "The EU does not produce titanium sponge and is 100% reliant on imports."},
+    "jrc_box1": {"source": "jrc", "locator": "Box 1, p.18", "text": "PQ sponge is suited for critical rotating parts of aircraft engines. Some end users in the aerospace industry require a lengthy certification process for producers of premium-grade titanium sponge"},
+    "jrc_box3": {"source": "jrc", "locator": "Box 3, p.45", "text": "While the raw materials, such as titanium sponge, are typically imported from abroad (e.g. Kazakhstan), they are processed into ingots by two key players: Timet Savoie, situated in Ugine (Savoie), and EcoTitanium, based in Saint-Georges-de-Mons (Puy-de-Dôme)"},
+    "jrc_buyback": {"source": "jrc", "locator": "p.40", "text": "In some cases, these producers retain ownership of the material, merely \"leasing\" its use for EU production, with the scrap being exported after manufacturing."},
+    "jrc_stocks": {"source": "jrc", "locator": "Box 5, p.67", "text": "Stocks accumulated by aircraft manufacturers before the invasion of Ukraine were reported to have 6 to 12 months of titanium supply on hand, whereas the inventory in the aero-engine supply chain was estimated to be tighter."},
+    "jrc_certification_months": {"source": "jrc", "locator": "Box 5, p.67; the numbers are missing from the PDF's text layer and were read from the rendered page", "text": "which can take between 18 and 24 months"},
+    "jrc_exempt": {"source": "jrc", "locator": "p.68", "text": "At present (July 2024), titanium remains exempt from restrictions on trade with Russia."},
+    "jrc_ukraine": {"source": "jrc", "locator": "p.68", "text": "Ukraine's sponge plant is situated in Zaporizhzhia, close to the front line, and has been inactive since Russia's invasion with no clear signs of reopening"},
+    "jrc_unabated": {"source": "jrc", "locator": "p.71", "text": "Russian exports of mill products continued unabated after the 2022 invasion of Ukraine"},
+    "boeing_qualification_2021": {"source": "boeing_fy2021", "text": "Although alternative sources generally exist for these raw materials, qualification of the sources could take a year or more."},
+    "boeing_suspended": {"source": "boeing_fy2022", "text": "During 2022, as a result of the Russia Ukraine war, we suspended purchasing titanium from Russia. This has not disrupted our operations as we have been able to use inventory on hand and identify alternative sources."},
+    "boeing_qualification_2025": {"source": "boeing_fy2025", "text": "Although alternative sources generally exist for these raw materials, qualification of the sources could take a year or more."},
+    "airbus_russia": {"source": "airbus_ar2022", "text": "Part of the titanium used by the Company is sourced from Russia, both directly and indirectly through the Company's suppliers."},
+    "embraer": {"source": "embraer_fy2022", "text": "Although there is no concern over the availability of titanium in our supply chain, considering our current inventory position and the existing alternative sources in other countries, we will continue to monitor our supply chain"},
+    "ati_2022": {"source": "ati_fy2022", "text": "our titanium sponge comes from sources in Japan and Kazakhstan."},
+    "ati_2025": {"source": "ati_fy2025", "text": "Titanium sponge: Japan, Kazakhstan, Saudi Arabia, and China"},
+    "eu_derogation_2022": {"source": "eu_2022_1904", "text": "necessary for the production of titanium goods required in the aeronautic industry, for which no alternative supply is available"},
+    "eu_transactions": {"source": "eu_833", "text": "the purchase, import or transport of natural gas and oil, including refined petroleum products, as well as titanium, aluminium, copper, nickel, palladium and iron ore from or through Russia into the Union"},
+    "fr_entity": {"source": "fr_entity", "text": "VSMPO-AVISMA is directly involved in producing and manufacturing titanium and metal products for the Russian military and security services."},
+    "timet_maturity": {"source": "timet_fy2010", "text": "In early years of the manufacturing cycle for the 787 and A350 XWB, or with any aircraft model, additional titanium is required to produce each aircraft, and as the program reaches maturity, less titanium is required for each aircraft manufactured."},
+    "timet_weights": {"source": "timet_fy2010", "text": "All estimated titanium purchase weights include both the airframes and engines, and purchase weights are subject to change as manufacturers and other industry sources revise their estimates."},
+    "uktmp_sales": {"source": "astana_uktmp", "text": "the company sold approximately 12,000 tons of titanium products in 2025, generating nearly 87 billion tenge (US$179 million) in revenue"},
+    "uktmp_new_plant": {"source": "astana_uktmp", "text": "the construction of a new sponge titanium production facility, which is expected to increase the plant's annual production capacity by 10,000 tons"},
+    "eib_ecotitanium": {"source": "eib_ecotitanium", "text": "At full capacity, EcoTitanium will produce several thousand tonnes of titanium alloy ingots each year"}
+  },
+  "jetblue_case": {"source": "jetblue", "aircraft_grounded_reported": 8, "projected_shop_visit_days": 300, "date": "30 June 2025"},
+  "titanium_buy_weight_t": {
+    "source": "timet_fy2010", "basis": "Titanium purchased per aircraft, approximate metric tons, airframe and engines, company estimate printed in 2011",
+    "weights": {"Boeing 737": 18, "Boeing 777": 59, "Boeing 747": 76, "Boeing 787": 116, "Airbus A320": 12, "Airbus A330": 18, "Airbus A340": 32, "Airbus A350 XWB": 127, "Airbus A380": 146},
+    "model_map": {"Boeing|737": "Boeing 737", "Boeing|747": "Boeing 747", "Boeing|777": "Boeing 777", "Boeing|787": "Boeing 787", "Airbus|A320Family": "Airbus A320", "Airbus|A330": "Airbus A330", "Airbus|A340": "Airbus A340", "Airbus|A350": "Airbus A350 XWB", "Airbus|A380": "Airbus A380"},
+    "one_at_a_time": [
+      {"label": "787 at the 777 weight (a mature programme needing less metal)", "model": "Boeing|787", "weight_of": "Boeing 777"},
+      {"label": "A350 at the A330 weight", "model": "Airbus|A350", "weight_of": "Airbus A330"}
+    ]
+  },
+  "plants_eu": [
+    {"operator": "EcoTitanium", "place": "Saint-Georges-de-Mons, France", "owners": "UKAD (joint venture of UKTMP and Aubert & Duval, the latter owned by Airbus, Safran and Tikehau Capital) 44.8%; ADEME (French state) 42.6%; Crédit Agricole 12.6%", "status": "Operating since September 2017", "capacity_kt": 4.0, "output": "Not published", "inputs": "80% titanium scrap in the feedstock (JRC); new scrap from aircraft makers and subcontractors", "source": "jrc"},
+    {"operator": "Timet Savoie", "place": "Ugine, France", "owners": "Timet Europe (Berkshire Hathaway group) 70%; Framatome 30%", "status": "Operating", "capacity_kt": 3.2, "output": "Not published", "inputs": "Imported sponge, for example from Kazakhstan (JRC Box 3), and scrap", "source": "jrc"},
+    {"operator": "TiFast", "place": "Narni, Italy", "owners": "Smartora Trading (Cyprus) 64.5%; BC Titanium 29.4%; others 6.2%", "status": "Operating", "capacity_kt": 3.0, "output": "Not published", "inputs": "Scrap and sponge", "source": "jrc"},
+    {"operator": "Zirom", "place": "Giurgiu, Romania", "owners": "Fondul Proprietatea 100%", "status": "Operating", "capacity_kt": 1.5, "output": "Not published", "inputs": "Sponge and scrap", "source": "jrc"},
+    {"operator": "VDM Metals (titanium ingot)", "place": "Germany", "owners": "", "status": "Closed in 2016", "capacity_kt": null, "output": "None", "inputs": "", "source": "jrc"}
+  ]
+}

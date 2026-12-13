@@ -1,5 +1,29 @@
 # Methods and uncertainty
 
+## Added 13 December 2026
+
+The illustrative project timing below is superseded by the dated delay and procurement records on the page; it is kept
+because it was filed. The statement that steel grade is not present in the customs headings holds for the CN and HS
+lines; since 25 September 2026 the EU TARIC splits grain-oriented steel by core loss, but no statistic at that level is
+published.
+
+- Customs items. CN 8504 23 00 carries a supplementary unit (number of items). Mass per declared item is net mass over
+  items. Items are read as declared items, not as transformers, because their mass per item is far below the mass of a
+  unit above 10 MVA in US records and in the US Department of Energy report, and because their number is a multiple of
+  EU sold production.
+- US imports above 100,000 kVA. Sums of country rows (summary level DET, country code not "-") of HTS 8504.23.00.80;
+  every year is checked against the published total row. Mass is in the extract only from 2026; mean mass per item uses
+  only rows with a mass.
+- Exposure 2025. The filed formula (gross imports from China over sold production plus extra-EU imports minus extra-EU
+  exports, value basis, trade with the United Kingdom and Northern Ireland subtracted) with the same CN and PRODCOM
+  codes. The 2024 trade sums pulled on 13 December 2026 reproduce the filed ones to EUR 0.2 million. 2025 production
+  comes from the newer PRODCOM list (DS-059367); the inverter code has no 2025 figure there.
+- Steel inside imported transformers (Modelled). MVA = import value / (USD per MVA / ECB 2025 USD per EUR); steel =
+  MVA x kg per MVA. Central inputs are the midpoints of the national laboratory ranges (USD 18,000 per MVA; 300 kg per
+  MVA); each input is moved alone to the ends of its range. US prices may not fit EU import prices, and steel per MVA
+  varies with rating; the estimate is not a measurement.
+- Quarterly imports and quota drawings are sums and differences of published figures.
+
 ## Concentration
 
 BACI V202601 HS17 records cross-border flows by product. The GOES basket

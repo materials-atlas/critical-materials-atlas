@@ -1,0 +1,126 @@
+<h2 id="europe">A European cell plant can rely on imported materials</h2>
+<p>The European Union accounted for almost 15% of global EV battery deployment in 2025. LFP supplied more than 10% of EU EV battery demand, and the IEA finds that almost all of that LFP came from China. 30% arrived as batteries and nearly 70% inside imported EVs. These shares track EU demand and direct or embedded imports of finished batteries. The example below traces potential lost input supply to domestic factories, which requires a different set of data. <a href="#source-iea_batteries">IEA, Global EV Outlook 2026, Electric vehicle batteries.</a></p>
+<p>A company's headquarters and the geographic location of its plants answer different questions. The IEA's 2025 capacity breakdown distinguishes the two. An installed cell line also needs enough qualified cathode active material, graphite and other supplies to run. A supplier's mass-production qualification sample is one milestone. In June 2026, NOVONIX reported delivering such a sample of synthetic graphite anode material to Panasonic Energy, with formal validation subject to the customer's assessment over the following months. This example establishes the existence of a qualification step and gives no generic approval time for European plants. <a href="#source-iea_batteries">IEA, Global EV Outlook 2026</a> and <a href="#source-qualification">NOVONIX disclosure, June 2026.</a></p>
+
+<h3>What existing studies already measure</h3>
+<p>The IEA tested how much lithium-ion battery deployment outside China could be met by manufacturing capacity located outside China, by stage and chemistry, at 85% nameplate utilisation. Its 2025 denominator covers electric vehicles and battery energy storage, and its nickel-based group includes NMC and nickel cobalt aluminium. Published research has also traced indirect exposure through upstream inputs, bounded uncertainty with network flows, and evaluated how chemistry shifts and recycling affect prices after disruptions. The question tested here is narrower. Given fixed recipes and assigned input contracts, how do usable stocks and supplier approval change the monthly production loss? The cases illustrate outcomes under stated assumptions. <a href="#source-iea_potential">IEA, Figure 7.15</a>, <a href="#source-upstream">2024 network-flow study</a>, <a href="#source-policy">2024 policy study</a> and <a href="#source-prices">2026 disruption study.</a></p>
+
+<h2 id="disruption">The input that limits production can change over time</h2>
+<p><span class="conf snapshot">Modelled</span> The example runs for 8 months and starts with a hypothetical NMC811 line and an LFP line, each rated at 1 GWh per month. For both, pre-disruption shipments meet full needs. A disruption removes specified deliveries from China and, in the traced case, the portion of other deliveries that requires disrupted Chinese upstream supply. A delivery already counted as direct exposure is counted once. Stocks start ready for use, and qualified replacement begins only after the stated delay. Production uses the current month's available materials and carries unused stocks into the next month.</p>
+
+<figure class="panel" aria-labelledby="monthly-output-figure">
+  <h3 id="monthly-output-figure">Monthly output with direct and upstream disruption</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Month</th><th scope="col">NMC811 (GWh)</th><th scope="col">NMC811 loss</th><th scope="col">NMC811 limit</th><th scope="col">LFP (GWh)</th><th scope="col">LFP loss</th><th scope="col">LFP limit</th></tr></thead>
+    <tbody><tr><th scope="row">1</th><td>0.800</td><td>20.0%</td><td>Graphite for the anode</td><td>1.000</td><td>0.0%</td><td>Cell limit</td></tr>
+<tr><th scope="row">2</th><td>0.300</td><td>70.0%</td><td>Graphite for the anode</td><td>1.000</td><td>0.0%</td><td>Graphite for the anode</td></tr>
+<tr><th scope="row">3</th><td>0.300</td><td>70.0%</td><td>Graphite for the anode</td><td>0.300</td><td>70.0%</td><td>Cathode active material, Graphite for the anode</td></tr>
+<tr><th scope="row">4</th><td>0.948</td><td>5.2%</td><td>Graphite for the anode</td><td>0.100</td><td>90.0%</td><td>Cathode active material</td></tr>
+<tr><th scope="row">5</th><td>0.948</td><td>5.2%</td><td>Graphite for the anode</td><td>0.100</td><td>90.0%</td><td>Cathode active material</td></tr>
+<tr><th scope="row">6</th><td>0.948</td><td>5.2%</td><td>Graphite for the anode</td><td>0.820</td><td>18.0%</td><td>Cathode active material</td></tr>
+<tr><th scope="row">7</th><td>0.948</td><td>5.2%</td><td>Graphite for the anode</td><td>0.820</td><td>18.0%</td><td>Cathode active material</td></tr>
+<tr><th scope="row">8</th><td>0.948</td><td>5.2%</td><td>Graphite for the anode</td><td>0.820</td><td>18.0%</td><td>Cathode active material</td></tr></tbody>
+  </table></div>
+  <figcaption class="note"><span class="conf snapshot">Modelled</span> Loss is relative to each line’s 1 GWh monthly baseline. Inputs that reach their constraint together are both shown. Cathode and anode inventories are assigned to individual lines.</figcaption>
+</figure>
+<p>The NMC811 line loses 20% of its baseline in the first month because its graphite stock runs low, while the LFP line loses 0%. Across the full period, NMC811 loses 23.25% and LFP loses 38%. Once the LFP inventory runs down, its cathode becomes the continuing constraint. In this example, the shorter and longer comparisons rank the lines differently.</p>
+
+<figure class="panel" aria-labelledby="case-summary">
+  <h3 id="case-summary">Cumulative output loss under different sourcing assumptions</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Case</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
+    <tbody><tr><th scope="row">No disruption</th><td>0.00%</td><td>0.00%</td></tr>
+<tr><th scope="row">Direct origin only</th><td>12.50%</td><td>28.00%</td></tr>
+<tr><th scope="row">Direct and upstream exposure</th><td>23.25%</td><td>38.00%</td></tr>
+<tr><th scope="row">Alternatives qualified at the start</th><td>0.00%</td><td>0.00%</td></tr>
+<tr><th scope="row">No eligible replacement deliveries</th><td>63.75%</td><td>65.00%</td></tr></tbody>
+  </table></div>
+  <figcaption class="note"><span class="conf snapshot">Modelled</span> Each loss uses the same 8-month undisturbed output for its denominator. The prequalified case advances the same available alternative volumes to the first month. Existing stock bridges the remaining gap through the stated horizon.</figcaption>
+</figure>
+
+<details class="panel"><summary>Recipe coefficients and model assumptions</summary>
+<div class="table-wrap"><table>
+  <thead><tr><th scope="col">Line and input</th><th scope="col">Design intensity (t/GWh)</th><th scope="col">Directly exposed</th><th scope="col">Additionally exposed upstream</th><th scope="col">Opening stock at full demand (months)</th><th scope="col">First replacement month</th><th scope="col">Qualified replacement (t/month)</th></tr></thead>
+  <tbody><tr><th scope="row">NMC811 · Cathode active material</th><td>1,272.1</td><td>20%</td><td>30%</td><td>1.0</td><td>5</td><td>636</td></tr>
+<tr><th scope="row">NMC811 · Graphite for the anode</th><td>915.0</td><td>50%</td><td>20%</td><td>0.5</td><td>4</td><td>593</td></tr>
+<tr><th scope="row">LFP · Cathode active material</th><td>2,064.9</td><td>80%</td><td>10%</td><td>2.0</td><td>6</td><td>1,487</td></tr>
+<tr><th scope="row">LFP · Graphite for the anode</th><td>1,054.4</td><td>50%</td><td>20%</td><td>1.4</td><td>4</td><td>683</td></tr></tbody>
+</table></div>
+<p class="note">The material intensities come from Argonne’s 70.6 kWh battery-electric vehicle pack examples. They are design values for active cathode material and graphite, with no allowance for factory scrap. The model treats them as recipe intensities per nominal energy produced on the line. Exposure, stocks, lead times and alternative quantities are illustrative. The additional upstream share is a fraction of the full input requirement after multiplying the share of other deliveries by their assumed dependency. <a href="#source-recipe">Argonne National Laboratory, GREET 2020, Tables 1 and 8.</a></p></details>
+
+<details class="panel"><summary>Stock thresholds and sensitivity</summary>
+<div class="table-wrap"><table>
+  <caption>Conditions for maintaining full output in the traced case</caption>
+  <thead><tr><th scope="col">Line and input</th><th scope="col">Usable stock needed until qualification (tonnes)</th><th scope="col">Sustained replacement required (t/month)</th><th scope="col">Replacement assumed (t/month)</th></tr></thead>
+  <tbody><tr><th scope="row">NMC811 · Cathode active material</th><td>2,544</td><td>636</td><td>636</td></tr>
+<tr><th scope="row">NMC811 · Graphite for the anode</th><td>1,922</td><td>641</td><td>593</td></tr>
+<tr><th scope="row">LFP · Cathode active material</th><td>9,292</td><td>1,858</td><td>1,487</td></tr>
+<tr><th scope="row">LFP · Graphite for the anode</th><td>2,214</td><td>738</td><td>683</td></tr></tbody>
+</table></div>
+<p class="note">The stock threshold sums missing deliveries through the wait for qualification at full production. With stocks drawn down, all missing flows must be replaced to maintain the undisturbed output indefinitely. Eligible alternative volume is rated capacity multiplied by its operational and commercially uncommitted fractions, capped at the lost delivery volume.</p>
+<div class="table-wrap"><table>
+  <caption>Eight-month loss across selected assumptions</caption>
+  <thead><tr><th scope="col">Line</th><th scope="col">Cumulative output loss</th></tr></thead>
+  <tbody><tr><th scope="row">NMC811</th><td>17.0% to 58.8%</td></tr>
+<tr><th scope="row">LFP</th><td>13.0% to 77.5%</td></tr></tbody>
+</table></div>
+<p class="note"><span class="conf snapshot">Modelled</span> The range crosses half or twice the opening stock, zero or three extra months of delay and half or all the replacement volume. With double the opening stock and the original qualification schedule and supply volumes, the full-period losses are 17% for NMC811 and 13% for LFP. The selected ranges carry no probabilities.</p></details>
+
+<h3>What it takes to estimate a real disruption</h3>
+<p>For a plant-specific result, each material needs a supplier and upstream origin, usable inventory, dated commitments, compatible specifications and a firm qualification schedule. Equipment, power and the other cell inputs are assumed available here. The model holds the chemistry and cell rating fixed, allocates stocks and contracts separately to the lines, and leaves prices and downstream demand outside the calculation. The reviewed public evidence provides no validated EU-wide schedule of qualified alternatives, orders and inventories. The reported thresholds apply to the specified lines and sourcing assumptions.</p>
+
+
+<section id="replacement-followup" aria-labelledby="replacement-followup-heading">
+<h2 id="replacement-followup-heading">Qualification and replacement timing · 24 November 2026</h2>
+<p>This addendum tests two selected input constraints on hypothetical NMC811 and LFP lines. The model varies cathode active material and graphite flows. Separators, electrolyte, current collectors, electricity and the other requirements for producing cells are assumed available.</p>
+
+<h3>What a graphite qualification case says about timing</h3>
+<p>Panasonic Energy and NOVONIX announced a binding graphite offtake in February 2024. NOVONIX reported commissioning the equipment for mass-production qualification in October 2025 and delivering a qualification sample in June 2026. In September the supplier reported that two specification items remained open after customer testing. Its October update still put expected mass-production sales in the second half of 2027, subject to customer qualification. The published milestones distinguish a supply contract, equipment readiness, a customer sample, approval and commercial deliveries. <a href="https://news.panasonic.com/uploads/tmg_block_page_image/file/22011/en240209-6-1.pdf">Panasonic, February 2024</a> · <a href="https://ir.novonixgroup.com/static-files/66471fda-c635-4312-9ffc-102338ae8e56">NOVONIX, January 2026</a> · <a href="https://ir.novonixgroup.com/news-releases/news-release-details/novonix-delivers-mass-production-aam-sample-panasonic-0">June sample announcement</a> · <a href="https://ir.novonixgroup.com/news-releases/news-release-details/lead-customer-feedback-marks-progress-qualification-0">September customer feedback</a> · <a href="https://ir.novonixgroup.com/static-files/1a8f8ac8-1660-4a76-b13a-54262191331c">October quarterly report</a>.</p>
+<p>As a timing check, set month one to the calendar month of the June sample. The earliest month in the reported sales window, July 2027, corresponds to model month 14. A hypothetical graphite alternative on that timetable provides zero new graphite over the eight months shown here. The original cathode lanes and all other assumptions carry over. This uses one North American supplier’s commercial timetable for a conditional scenario. Customer approval dates, uncommitted volumes and inventories for European buyers remain unknown.</p>
+
+<h3>What changes when first deliveries are small?</h3>
+<p><span class="conf estimate">Modelled</span> The gradual case holds the original first qualified month and full eligible quantity fixed. Deliveries arrive at 25% of that quantity in the first eligible month, 50% in the second and 100% from the third. The profile is hypothetical. Each month uses that month’s deliveries and carries any remaining stock forward.</p>
+<div class="table-wrap" role="region" aria-label="Cumulative losses with gradual or later replacement" tabindex="0">
+<table><caption>Eight-month loss under the published and follow-up assumptions</caption>
+<thead><tr><th scope="col">Case</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
+<tbody><tr><th scope="row">Published traced case</th><td>23.25%</td><td>38.00%</td></tr>
+<tr><th scope="row">Gradual replacement ramp</th><td>33.38%</td><td>49.25%</td></tr>
+<tr><th scope="row">Graphite timing based on supplier guidance</th><td>63.75%</td><td>52.50%</td></tr></tbody></table>
+</div>
+<p>The gradual ramp raises the modelled loss for both lines. Applying the published graphite calendar reverses their eight-month ranking because the traced NMC811 example relies on qualified graphite arriving early.</p>
+
+<h3>Which assumption matters most in these cases?</h3>
+<p>Change one input at a time from the traced case. Opening stock and eligible volume multipliers apply to both active-material lanes, and extra delay is added to their own dates. Among the ranges tested, qualification delay produces the largest loss swing for NMC811 at 24.3 percentage points. Opening stock produces the largest swing for LFP at 37.5 points. These comparisons depend on the chosen changes and contain no intervention costs.</p>
+<div class="table-wrap" role="region" aria-label="One-at-a-time sensitivity estimates" tabindex="0">
+<table><caption>Eight-month loss with each change made independently</caption>
+<thead><tr><th scope="col">Changed assumption</th><th scope="col">Setting</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
+<tbody><tr><th scope="row">Opening stock</th><td>0.5× baseline</td><td>26.38%</td><td>50.50%</td></tr>
+<tr><th scope="row">Opening stock</th><td>1× baseline</td><td>23.25%</td><td>38.00%</td></tr>
+<tr><th scope="row">Opening stock</th><td>2× baseline</td><td>17.00%</td><td>13.00%</td></tr>
+<tr><th scope="row">Additional qualification delay</th><td>+0 months</td><td>23.25%</td><td>38.00%</td></tr>
+<tr><th scope="row">Additional qualification delay</th><td>+1 months</td><td>31.35%</td><td>47.00%</td></tr>
+<tr><th scope="row">Additional qualification delay</th><td>+2 months</td><td>39.45%</td><td>56.00%</td></tr>
+<tr><th scope="row">Additional qualification delay</th><td>+3 months</td><td>47.55%</td><td>65.00%</td></tr>
+<tr><th scope="row">Eligible replacement volume</th><td>0.5× baseline</td><td>43.50%</td><td>51.50%</td></tr>
+<tr><th scope="row">Eligible replacement volume</th><td>0.75× baseline</td><td>33.38%</td><td>44.75%</td></tr>
+<tr><th scope="row">Eligible replacement volume</th><td>1× baseline</td><td>23.25%</td><td>38.00%</td></tr></tbody></table>
+</div>
+<details class="panel"><summary>Combined changes to qualification and supply</summary>
+<div class="table-wrap" role="region" aria-label="Combined effect of timing and inventory or volume" tabindex="0">
+<table><caption>Eight-month loss as qualification timing changes with stock or eligible volume</caption>
+<thead><tr><th scope="col">Settings</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
+<tbody><tr><th scope="row">Opening stock 0.5× baseline · Additional qualification delay +0 months</th><td>26.38%</td><td>50.50%</td></tr>
+<tr><th scope="row">Opening stock 0.5× baseline · Additional qualification delay +3 months</th><td>50.68%</td><td>77.50%</td></tr>
+<tr><th scope="row">Opening stock 2× baseline · Additional qualification delay +0 months</th><td>17.00%</td><td>13.00%</td></tr>
+<tr><th scope="row">Opening stock 2× baseline · Additional qualification delay +3 months</th><td>41.30%</td><td>40.00%</td></tr>
+<tr><th scope="row">Eligible replacement volume 0.5× baseline · Additional qualification delay +0 months</th><td>43.50%</td><td>51.50%</td></tr>
+<tr><th scope="row">Eligible replacement volume 0.5× baseline · Additional qualification delay +3 months</th><td>55.65%</td><td>65.00%</td></tr>
+<tr><th scope="row">Eligible replacement volume 1× baseline · Additional qualification delay +0 months</th><td>23.25%</td><td>38.00%</td></tr>
+<tr><th scope="row">Eligible replacement volume 1× baseline · Additional qualification delay +3 months</th><td>47.55%</td><td>65.00%</td></tr></tbody></table>
+</div>
+<p>At the stock settings shown here, three extra months of delay add the same loss at either stock level for each chemistry. The penalty from delaying qualification changes if eligible replacement volume changes. The tested settings can illuminate mechanisms within the model. Choosing an investment would also require its cost, implementation date and effect on procurement.</p>
+</details>
+
+<h3>Evidence and reproduction</h3>
+<p>The supplier milestones are observed as reported in public disclosures. Argonne’s pack masses are external design estimates and the first commercial sales window is company guidance. Stocks, exposures, eligibility and replacement ramps remain hypothetical. The evidence download links these input classes to their sources and identifies calculated outputs. <a href="followup_inputs.json">Follow-up inputs and provenance</a> · <a href="replacement_model.py">Replacement model</a> · <a href="test_replacement_model.py">Reproduction tests</a> · <a href="README.md#qualification-follow-up">Build instructions</a>.</p>
+</section>

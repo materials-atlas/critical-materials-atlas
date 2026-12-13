@@ -1,150 +1,873 @@
 {
-  "version": "2026-11-25",
+  "version": "2026-12-13",
   "sources": {
-    "mcs2026_bauxite": {"title": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf", "vintage": "February 2026"},
-    "mcs2026_aluminum": {"title": "USGS Mineral Commodity Summaries 2026, Aluminum", "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf", "vintage": "February 2026"},
-    "mcs2025_bauxite": {"title": "USGS Mineral Commodity Summaries 2025, Bauxite and Alumina", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf", "vintage": "January 2025"},
-    "mcs2025_aluminum": {"title": "USGS Mineral Commodity Summaries 2025, Aluminum", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-aluminum.pdf", "vintage": "January 2025"},
-    "alcoa_alumar_2021": {"title": "Alcoa release, 20 September 2021, restart of smelting capacity at Alumar", "url": "https://news.alcoa.com/press-releases/press-release-details/2021/Alcoa-Plans-Restart-of-Aluminum-Smelting-Capacity-at-Alumar-in-Brazil/default.aspx", "vintage": "September 2021"},
-    "alcoa_10k_2025": {"title": "Alcoa Corporation, 2025 annual report with Form 10-K", "url": "https://announcements.asx.com.au/asxpdf/20260320/pdf/06xmjt3phj2tz4.pdf", "vintage": "March 2026"},
-    "century_2025": {"title": "Century Aluminum release, 7 August 2025, restart at Mt. Holly", "url": "https://finviz.com/news/132684/citing-benefits-of-232-tariffs-century-aluminum-announces-restart-to-bring-mt-holly-sc-plant-to-full-production-increasing-us-aluminum-prod", "vintage": "August 2025, as republished"},
-    "century_q3_2026": {"title": "Century Aluminum, third-quarter 2026 results release", "url": "https://s25.q4cdn.com/716080898/files/content_files/2026-09-30-Q3-Exhibit-99-1-Earnings-Release-Final.pdf", "vintage": "5 November 2026"},
-    "myb2022_aluminum": {"title": "USGS Minerals Yearbook 2022, Aluminum, tables", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2022-alumi-ERT.xlsx", "vintage": "advance release, February 2025"},
-    "myb2022_bauxite": {"title": "USGS Minerals Yearbook 2022, Bauxite and Alumina, tables", "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-bauxite-alumina.xlsx", "vintage": "advance release, August 2025"},
-    "kastner": {"title": "Kastner, Kastner and Nonhebel (2011), Tracing distant environmental impacts of agricultural products from a consumer perspective, Ecological Economics 70", "url": "https://doi.org/10.1016/j.ecolecon.2011.01.012", "vintage": "2011"},
-    "ec_metals_plan": {"title": "European Commission, COM(2025) 125 final, A European Steel and Metals Action Plan", "url": "https://data.consilium.europa.eu/doc/document/ST-7288-2025-INIT/en/pdf", "vintage": "19 March 2025"},
-    "miit_plan": {"title": "China, Ministry of Industry and Information Technology and nine other departments, implementation plan for the aluminium industry, 2025 to 2027", "url": "https://www.gov.cn/zhengce/zhengceku/202503/P020250328468744908316.pdf", "vintage": "March 2025"},
-    "xinhua_2026": {"title": "Xinhua, 9 May 2026, on the capacity ceiling for electrolytic aluminium", "url": "https://www.news.cn/finance/20260509/4b081decc2f64978bb5cddcfe0c4641d/c.html", "vintage": "May 2026"},
-    "mysteel_bauxite": {"title": "Mysteel Global, weekly bauxite analysis, early November 2026", "url": "https://www.mysteel.net/analysis/5147227-weekly-bauxite-prices-steady-as-weak-alumina-demand-meets-ample-arrivals-lower-freight", "vintage": "November 2026"},
-    "mysteel_alumina": {"title": "Mysteel Global, weekly alumina inventory, 27 March 2026", "url": "https://www.mysteel.net/analysis/5117623-weekly-chinas-alumina-inventory-build-slows", "vintage": "March 2026"},
-    "shfe": {"title": "Shanghai Futures Exchange, weekly inventory report, 20 November 2026", "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261120/EN/all.html", "vintage": "20 November 2026"},
-    "westmetall": {"title": "Westmetall, London Metal Exchange aluminium stock table", "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash", "vintage": "read 25 November 2026"},
-    "reuters_2015": {"title": "Reuters column, 3 February 2015, on the end of the producer inventory series", "url": "https://uk.finance.yahoo.com/news/column-another-light-goes-aluminium-010000136.html", "vintage": "February 2015, as republished"},
-    "riotinto_ar": {"title": "Rio Tinto, Annual Report 2025, ore reserves", "url": "https://www.riotinto.com/-/media/content/documents/invest/reports/annual-reports/2025-annual-report.pdf", "vintage": "reserves at 31 December 2025"},
-    "south32_ar": {"title": "South32, Annual Report 2026, resources and reserves", "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/07390zpmcvxsm3.pdf", "vintage": "reserves at 30 June 2026"},
-    "gn_bulletin": {"title": "Guinea, Ministry of Mines and Geology, mining statistics bulletin no. 27, first quarter of 2025", "url": "https://www.stat-guinee.org/images/Documents/Publications/SSN/mmg/Bulletin_statistiques_N_27_T2_2025.pdf", "vintage": "first quarter of 2025"},
-    "ibm_2022": {"title": "Indian Bureau of Mines, Indian Minerals Yearbook 2022, Bauxite", "url": "https://ibm.gov.in/writereaddata/files/170987945265eab09cd2f82Bauxite_2022.pdf", "vintage": "2022 edition"},
-    "mcs2020_bauxite": {"title": "USGS Mineral Commodity Summaries 2020, Bauxite and Alumina", "url": "https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-bauxite-alumina.pdf", "vintage": "January 2020"},
-    "mcs2020_aluminum": {"title": "USGS Mineral Commodity Summaries 2020, Aluminum", "url": "https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-aluminum.pdf", "vintage": "January 2020"},
-    "mcs2019_bauxite": {"title": "USGS Mineral Commodity Summaries 2019, Bauxite and Alumina", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/mcs-2019-bauxi.pdf", "vintage": "February 2019"},
-    "mcs2019_aluminum": {"title": "USGS Mineral Commodity Summaries 2019, Aluminum", "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/mcs-2019-alumi.pdf", "vintage": "February 2019"},
-    "myb_guinea": {"title": "USGS 2024 Minerals Yearbook, Guinea", "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-guinea.pdf", "vintage": "August 2026"},
-    "myb_indonesia_2023": {"title": "USGS 2023 Minerals Yearbook, Indonesia", "url": "https://pubs.usgs.gov/myb/vol3/2023/myb3-2023-indonesia.pdf", "vintage": "June 2025"},
-    "myb_indonesia_2024": {"title": "USGS 2024 Minerals Yearbook, Indonesia", "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-indonesia.pdf", "vintage": "August 2026"},
-    "ins_guinea": {"title": "Institut National de la Statistique (Guinea), Annuaire statistique du commerce extérieur 2024", "url": "https://www.stat-guinee.org/images/Documents/Publications/INS/annuelles/CE/NOTE_ANALYSE_STATISTIQUE_COMMERCE_EXTERIEUR_2024.pdf", "vintage": "2025"},
-    "smm": {"title": "Shanghai Metals Market, China's bauxite imports rose 12.3% in 2024", "url": "https://news.metal.com/newscontent/103146652-Chinas-Bauxite-Imports-Rose-123-YoY-in-2024-Led-by-Guinea-and-Australia", "vintage": "20 January 2025"},
-    "iai_primary": {"title": "International Aluminium Institute, Primary aluminium production", "url": "https://international-aluminium.org/statistics/primary-aluminium-production/", "vintage": "read 25 November 2026"},
-    "iai_alumina": {"title": "International Aluminium Institute, Alumina production", "url": "https://international-aluminium.org/statistics/alumina-production/", "vintage": "read 25 November 2026"},
-    "iai_energy": {"title": "International Aluminium Institute, Primary aluminium smelting energy intensity", "url": "https://international-aluminium.org/statistics/primary-aluminium-smelting-energy-intensity/", "vintage": "annual series to 2025"},
-    "iai_power": {"title": "International Aluminium Institute, Primary aluminium smelting power consumption", "url": "https://international-aluminium.org/statistics/primary-aluminium-smelting-power-consumption/", "vintage": "annual series to 2025"},
-    "iai_lci": {"title": "International Aluminium Institute, 2019 Life Cycle Inventory data and environmental metrics", "url": "https://international-aluminium.org/resource/2019-life-cycle-inventory-lci-data-and-environmental-metrics/", "vintage": "November 2022"},
-    "iai_cycle": {"title": "International Aluminium Institute, Global Aluminium Cycle", "url": "https://alucycle.international-aluminium.org/public-access/public-global-cycle/", "vintage": "2025 reference scenario; data updated 12 January 2026"},
-    "oecd2019": {"title": "OECD (2019), Measuring distortions in international markets: The aluminium value chain, OECD Trade Policy Papers No. 218", "url": "https://doi.org/10.1787/c82911ab-en", "vintage": "January 2019"},
-    "wco_ch26": {"title": "World Customs Organization, HS 2017, Chapter 26", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf", "vintage": "HS 2017"},
-    "wco_ch28": {"title": "World Customs Organization, HS 2017, Chapter 28", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf", "vintage": "HS 2017"},
-    "wco_ch76": {"title": "World Customs Organization, HS 2017, Chapter 76", "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1576_2017e.pdf", "vintage": "HS 2017"},
-    "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "vintage": "January 2026"}
+    "mcs2026_bauxite": {
+      "title": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "vintage": "February 2026"
+    },
+    "mcs2026_aluminum": {
+      "title": "USGS Mineral Commodity Summaries 2026, Aluminum",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf",
+      "vintage": "February 2026"
+    },
+    "mcs2025_bauxite": {
+      "title": "USGS Mineral Commodity Summaries 2025, Bauxite and Alumina",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
+      "vintage": "January 2025"
+    },
+    "mcs2025_aluminum": {
+      "title": "USGS Mineral Commodity Summaries 2025, Aluminum",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-aluminum.pdf",
+      "vintage": "January 2025"
+    },
+    "alcoa_alumar_2021": {
+      "title": "Alcoa release, 20 September 2021, restart of smelting capacity at Alumar",
+      "url": "https://news.alcoa.com/press-releases/press-release-details/2021/Alcoa-Plans-Restart-of-Aluminum-Smelting-Capacity-at-Alumar-in-Brazil/default.aspx",
+      "vintage": "September 2021"
+    },
+    "alcoa_10k_2025": {
+      "title": "Alcoa Corporation, 2025 annual report with Form 10-K",
+      "url": "https://announcements.asx.com.au/asxpdf/20260320/pdf/06xmjt3phj2tz4.pdf",
+      "vintage": "March 2026"
+    },
+    "century_2025": {
+      "title": "Century Aluminum release, 7 August 2025, restart at Mt. Holly",
+      "url": "https://finviz.com/news/132684/citing-benefits-of-232-tariffs-century-aluminum-announces-restart-to-bring-mt-holly-sc-plant-to-full-production-increasing-us-aluminum-prod",
+      "vintage": "August 2025, as republished"
+    },
+    "century_q3_2026": {
+      "title": "Century Aluminum, third-quarter 2026 results release",
+      "url": "https://s25.q4cdn.com/716080898/files/content_files/2026-09-30-Q3-Exhibit-99-1-Earnings-Release-Final.pdf",
+      "vintage": "5 November 2026"
+    },
+    "myb2022_aluminum": {
+      "title": "USGS Minerals Yearbook 2022, Aluminum, tables",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2022-alumi-ERT.xlsx",
+      "vintage": "advance release, February 2025"
+    },
+    "myb2022_bauxite": {
+      "title": "USGS Minerals Yearbook 2022, Bauxite and Alumina, tables",
+      "url": "https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-bauxite-alumina.xlsx",
+      "vintage": "advance release, August 2025"
+    },
+    "kastner": {
+      "title": "Kastner, Kastner and Nonhebel (2011), Tracing distant environmental impacts of agricultural products from a consumer perspective, Ecological Economics 70",
+      "url": "https://doi.org/10.1016/j.ecolecon.2011.01.012",
+      "vintage": "2011"
+    },
+    "ec_metals_plan": {
+      "title": "European Commission, COM(2025) 125 final, A European Steel and Metals Action Plan",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-7288-2025-INIT/en/pdf",
+      "vintage": "19 March 2025"
+    },
+    "miit_plan": {
+      "title": "China, Ministry of Industry and Information Technology and nine other departments, implementation plan for the aluminium industry, 2025 to 2027",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202503/P020250328468744908316.pdf",
+      "vintage": "March 2025"
+    },
+    "xinhua_2026": {
+      "title": "Xinhua, 9 May 2026, on the capacity ceiling for electrolytic aluminium",
+      "url": "https://www.news.cn/finance/20260509/4b081decc2f64978bb5cddcfe0c4641d/c.html",
+      "vintage": "May 2026"
+    },
+    "mysteel_bauxite": {
+      "title": "Mysteel Global, weekly bauxite analysis, early November 2026",
+      "url": "https://www.mysteel.net/analysis/5147227-weekly-bauxite-prices-steady-as-weak-alumina-demand-meets-ample-arrivals-lower-freight",
+      "vintage": "November 2026"
+    },
+    "mysteel_alumina": {
+      "title": "Mysteel Global, weekly alumina inventory, 27 March 2026",
+      "url": "https://www.mysteel.net/analysis/5117623-weekly-chinas-alumina-inventory-build-slows",
+      "vintage": "March 2026"
+    },
+    "shfe": {
+      "title": "Shanghai Futures Exchange, weekly inventory report, 20 November 2026",
+      "url": "https://www.shfe.com.cn/data/tradedata/future/stockdata/weeklystock_20261120/EN/all.html",
+      "vintage": "20 November 2026"
+    },
+    "westmetall": {
+      "title": "Westmetall, London Metal Exchange aluminium stock table",
+      "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
+      "vintage": "read 25 November 2026"
+    },
+    "reuters_2015": {
+      "title": "Reuters column, 3 February 2015, on the end of the producer inventory series",
+      "url": "https://uk.finance.yahoo.com/news/column-another-light-goes-aluminium-010000136.html",
+      "vintage": "February 2015, as republished"
+    },
+    "riotinto_ar": {
+      "title": "Rio Tinto, Annual Report 2025, ore reserves",
+      "url": "https://www.riotinto.com/-/media/content/documents/invest/reports/annual-reports/2025-annual-report.pdf",
+      "vintage": "reserves at 31 December 2025"
+    },
+    "south32_ar": {
+      "title": "South32, Annual Report 2026, resources and reserves",
+      "url": "https://announcements.asx.com.au/asxpdf/20260827/pdf/07390zpmcvxsm3.pdf",
+      "vintage": "reserves at 30 June 2026"
+    },
+    "gn_bulletin": {
+      "title": "Guinea, Ministry of Mines and Geology, mining statistics bulletin no. 27, first quarter of 2025",
+      "url": "https://www.stat-guinee.org/images/Documents/Publications/SSN/mmg/Bulletin_statistiques_N_27_T2_2025.pdf",
+      "vintage": "first quarter of 2025"
+    },
+    "ibm_2022": {
+      "title": "Indian Bureau of Mines, Indian Minerals Yearbook 2022, Bauxite",
+      "url": "https://ibm.gov.in/writereaddata/files/170987945265eab09cd2f82Bauxite_2022.pdf",
+      "vintage": "2022 edition"
+    },
+    "mcs2020_bauxite": {
+      "title": "USGS Mineral Commodity Summaries 2020, Bauxite and Alumina",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-bauxite-alumina.pdf",
+      "vintage": "January 2020"
+    },
+    "mcs2020_aluminum": {
+      "title": "USGS Mineral Commodity Summaries 2020, Aluminum",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-aluminum.pdf",
+      "vintage": "January 2020"
+    },
+    "mcs2019_bauxite": {
+      "title": "USGS Mineral Commodity Summaries 2019, Bauxite and Alumina",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/mcs-2019-bauxi.pdf",
+      "vintage": "February 2019"
+    },
+    "mcs2019_aluminum": {
+      "title": "USGS Mineral Commodity Summaries 2019, Aluminum",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/mcs-2019-alumi.pdf",
+      "vintage": "February 2019"
+    },
+    "myb_guinea": {
+      "title": "USGS 2024 Minerals Yearbook, Guinea",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-guinea.pdf",
+      "vintage": "August 2026"
+    },
+    "myb_indonesia_2023": {
+      "title": "USGS 2023 Minerals Yearbook, Indonesia",
+      "url": "https://pubs.usgs.gov/myb/vol3/2023/myb3-2023-indonesia.pdf",
+      "vintage": "June 2025"
+    },
+    "myb_indonesia_2024": {
+      "title": "USGS 2024 Minerals Yearbook, Indonesia",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-indonesia.pdf",
+      "vintage": "August 2026"
+    },
+    "ins_guinea": {
+      "title": "Institut National de la Statistique (Guinea), Annuaire statistique du commerce extérieur 2024",
+      "url": "https://www.stat-guinee.org/images/Documents/Publications/INS/annuelles/CE/NOTE_ANALYSE_STATISTIQUE_COMMERCE_EXTERIEUR_2024.pdf",
+      "vintage": "2025"
+    },
+    "smm": {
+      "title": "Shanghai Metals Market, China's bauxite imports rose 12.3% in 2024",
+      "url": "https://news.metal.com/newscontent/103146652-Chinas-Bauxite-Imports-Rose-123-YoY-in-2024-Led-by-Guinea-and-Australia",
+      "vintage": "20 January 2025"
+    },
+    "iai_primary": {
+      "title": "International Aluminium Institute, Primary aluminium production",
+      "url": "https://international-aluminium.org/statistics/primary-aluminium-production/",
+      "vintage": "read 25 November 2026"
+    },
+    "iai_alumina": {
+      "title": "International Aluminium Institute, Alumina production",
+      "url": "https://international-aluminium.org/statistics/alumina-production/",
+      "vintage": "read 25 November 2026"
+    },
+    "iai_energy": {
+      "title": "International Aluminium Institute, Primary aluminium smelting energy intensity",
+      "url": "https://international-aluminium.org/statistics/primary-aluminium-smelting-energy-intensity/",
+      "vintage": "annual series to 2025"
+    },
+    "iai_power": {
+      "title": "International Aluminium Institute, Primary aluminium smelting power consumption",
+      "url": "https://international-aluminium.org/statistics/primary-aluminium-smelting-power-consumption/",
+      "vintage": "annual series to 2025"
+    },
+    "iai_lci": {
+      "title": "International Aluminium Institute, 2019 Life Cycle Inventory data and environmental metrics",
+      "url": "https://international-aluminium.org/resource/2019-life-cycle-inventory-lci-data-and-environmental-metrics/",
+      "vintage": "November 2022"
+    },
+    "iai_cycle": {
+      "title": "International Aluminium Institute, Global Aluminium Cycle",
+      "url": "https://alucycle.international-aluminium.org/public-access/public-global-cycle/",
+      "vintage": "2025 reference scenario; data updated 12 January 2026"
+    },
+    "oecd2019": {
+      "title": "OECD (2019), Measuring distortions in international markets: The aluminium value chain, OECD Trade Policy Papers No. 218",
+      "url": "https://doi.org/10.1787/c82911ab-en",
+      "vintage": "January 2019"
+    },
+    "wco_ch26": {
+      "title": "World Customs Organization, HS 2017, Chapter 26",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0526_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch28": {
+      "title": "World Customs Organization, HS 2017, Chapter 28",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "wco_ch76": {
+      "title": "World Customs Organization, HS 2017, Chapter 76",
+      "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1576_2017e.pdf",
+      "vintage": "HS 2017"
+    },
+    "baci": {
+      "title": "CEPII BACI V202601, based on UN Comtrade",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "vintage": "January 2026"
+    },
+    "comext": {
+      "title": "Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+      "vintage": "updated 13 November 2026; read 13 December 2026"
+    },
+    "nrg_pc_205": {
+      "title": "Eurostat nrg_pc_205, electricity prices for non-household consumers, half-yearly",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table",
+      "vintage": "updated 19 October 2026"
+    },
+    "cn_txt": {
+      "title": "Eurostat, Combined Nomenclature with validity dates (Comext metadata, CN.txt)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_METADATA/CLASSIFICATIONS_AND_RELATIONS/CLASSIFICATIONS/ENGLISH/CN.txt",
+      "vintage": "read 13 December 2026"
+    },
+    "taric": {
+      "title": "European Commission, TARIC consultation, 2818 20 00",
+      "url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&Taric=2818200000",
+      "vintage": "reference date 13 December 2026"
+    },
+    "oj_2021_2278": {
+      "title": "Council Regulation (EU) 2021/2278 suspending Common Customs Tariff duties",
+      "url": "https://eur-lex.europa.eu/eli/reg/2021/2278/oj",
+      "vintage": "20 December 2021"
+    },
+    "oj_2025_2605": {
+      "title": "Council Regulation (EU) 2025/2605 amending Regulation (EU) 2021/2278",
+      "url": "https://eur-lex.europa.eu/eli/reg/2025/2605/oj",
+      "vintage": "12 December 2025"
+    },
+    "canada_tariff": {
+      "title": "Canada Border Services Agency, Customs Tariff, Chapter 28",
+      "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/ch28-2026-eng.pdf",
+      "vintage": "2026 schedule"
+    },
+    "myb24_germany": {
+      "title": "USGS 2024 Minerals Yearbook, Germany",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-germany.pdf",
+      "vintage": "2026"
+    },
+    "myb24_france": {
+      "title": "USGS 2024 Minerals Yearbook, France",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-france.pdf",
+      "vintage": "2026"
+    },
+    "myb24_spain": {
+      "title": "USGS 2024 Minerals Yearbook, Spain",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-spain.pdf",
+      "vintage": "2026"
+    },
+    "myb24_netherlands": {
+      "title": "USGS 2024 Minerals Yearbook, Netherlands",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-netherlands.pdf",
+      "vintage": "2026"
+    },
+    "myb24_slovakia": {
+      "title": "USGS 2024 Minerals Yearbook, Slovakia",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-slovakia.pdf",
+      "vintage": "2026"
+    },
+    "myb24_sweden": {
+      "title": "USGS 2024 Minerals Yearbook, Sweden",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-sweden.pdf",
+      "vintage": "2026"
+    },
+    "myb24_greece": {
+      "title": "USGS 2024 Minerals Yearbook, Greece",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-greece.pdf",
+      "vintage": "2026"
+    },
+    "myb24_romania": {
+      "title": "USGS 2024 Minerals Yearbook, Romania",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-romania.pdf",
+      "vintage": "2026"
+    },
+    "myb24_ireland": {
+      "title": "USGS 2024 Minerals Yearbook, Ireland",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-ireland.pdf",
+      "vintage": "2026"
+    },
+    "myb24_iceland": {
+      "title": "USGS 2024 Minerals Yearbook, Iceland",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-iceland.pdf",
+      "vintage": "2026"
+    },
+    "alcoa_2021_sanciprian": {
+      "title": "Alcoa release, 29 December 2021, San Ciprián agreement",
+      "url": "https://s29.q4cdn.com/844074237/files/doc_news/2021/12/20211229_SanCiprianAgreementReached-VF.pdf",
+      "vintage": "29 December 2021"
+    },
+    "alcoa_q1_2026": {
+      "title": "Alcoa, first-quarter 2026 results",
+      "url": "https://s29.q4cdn.com/844074237/files/doc_news/2026/04/1Q26-Alcoa-Financial-Results.pdf",
+      "vintage": "16 April 2026"
+    },
+    "hydro_2021_slovalco": {
+      "title": "Hydro release, 30 December 2021, further curtailment at Slovalco",
+      "url": "https://integration.hydro.com/en/global/media/news/2021/further-curtailment-of-production-at-slovalco/",
+      "vintage": "30 December 2021"
+    },
+    "hydro_2022_slovalco": {
+      "title": "Hydro release, 17 August 2022, Slovalco will stop primary aluminium production",
+      "url": "https://www.hydro.com/en/global/media/news/2022/slovalco-will-stop-primary-aluminium-production/",
+      "vintage": "17 August 2022"
+    },
+    "hydro_2026_restart": {
+      "title": "Hydro release, 1 July 2026, Slovalco to restart 75,000 tonnes",
+      "url": "https://www.hydro.com/en/global/media/news/2026/slovalco-to-restart-75000-tonnes-of-curtailed-aluminium-capacity-supplying-a-critical-raw-material-for-europe/",
+      "vintage": "1 July 2026"
+    },
+    "hydro_q3_2026": {
+      "title": "Hydro, third-quarter 2026 results release",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15242944/norsk-hydro?publisherId=90446",
+      "vintage": "23 October 2026, as distributed"
+    },
+    "hydro_ar_2025": {
+      "title": "Norsk Hydro, Integrated Annual Report 2025",
+      "url": "https://integration.hydro.com/globalassets/06-investors/reports-and-presentations/annual-report/nhy-2025/hydro-integrated-annual-report-2025.pdf",
+      "vintage": "2026"
+    },
+    "speira_2022": {
+      "title": "Speira release, 7 September 2022, curtailment of 50% at Rheinwerk",
+      "url": "https://www.speira.com/newsroom/press/speira-to-curtail-50-of-rheinwerk-smelter-production/",
+      "vintage": "7 September 2022"
+    },
+    "speira_2023": {
+      "title": "Speira release, 9 March 2023, full ramp-down of smelting at Rheinwerk",
+      "url": "https://www.speira.com/newsroom/press/speira-accelerates-the-transformation-of-its-operations/",
+      "vintage": "9 March 2023"
+    },
+    "speira_2026": {
+      "title": "Digital Realty and Speira release, 8 December 2026, land of the former electrolysis",
+      "url": "https://www.speira.com/newsroom/press/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus/",
+      "vintage": "8 December 2026"
+    },
+    "trimet_2024": {
+      "title": "TRIMET release, 16 May 2024, TRIMET increases aluminium production",
+      "url": "https://www.trimet.eu/en/press/whats-new/news-detail/trimet-increases-aluminium-production",
+      "vintage": "16 May 2024"
+    },
+    "trimet_france_2024": {
+      "title": "TRIMET France, slides to the site monitoring commission, published by the regional environment directorate",
+      "url": "https://www.auvergne-rhone-alpes.developpement-durable.gouv.fr/IMG/pdf/20240923_presentation_css_trimet.pdf",
+      "vintage": "23 September 2024"
+    },
+    "alro_2022_july": {
+      "title": "Alro, current report of 21 July 2022 on the energy crisis",
+      "url": "https://www.bvb.ro/infocont/infocont22/ALR_20220721080338_ALRO-Group-Press-release-energy-crisis-IRIS.pdf",
+      "vintage": "21 July 2022"
+    },
+    "alro_ar_2025": {
+      "title": "Alro Group, Annual Report 2025",
+      "url": "https://www.alro.ro/storage/2026/4/6058/Alro-Group-Annual-Report-2025.pdf",
+      "vintage": "April 2026"
+    },
+    "alro_q3_2026": {
+      "title": "Alro Group, quarterly report at 30 September 2026",
+      "url": "https://www.alro.ro/storage/2026/12/6255/Alro-Group-Quarterly-Report-30-September-2026.pdf",
+      "vintage": "November 2026"
+    },
+    "alum_h1_2026": {
+      "title": "Alum S.A., half-year report 2026",
+      "url": "https://www.bvb.ro/info/Raportari/BBGA/BBGA_20260831113709_H1-2026-Report.pdf",
+      "vintage": "31 August 2026"
+    },
+    "talum_ar_2021": {
+      "title": "Talum group, annual report 2021",
+      "url": "https://www.talum.si/porocila.html",
+      "vintage": "2022"
+    },
+    "talum_ar_2022": {
+      "title": "Talum group, annual report 2022",
+      "url": "https://www.talum.si/porocila.html",
+      "vintage": "2023"
+    },
+    "talum_ar_2023": {
+      "title": "Talum group, annual report 2023",
+      "url": "https://www.talum.si/porocila.html",
+      "vintage": "2024"
+    },
+    "talum_permit_2023": {
+      "title": "Slovenia, environmental permit change for Talum, 18 January 2023",
+      "url": "https://gov.si/assets/seznami/register-upravljavcev-in-izdanih-ied-okoljevarstvenih-dovoljenj/Talum_sprememba_OVD-IP_18jan23_podpisan.pdf",
+      "vintage": "18 January 2023"
+    },
+    "metlen_2024": {
+      "title": "Metlen Energy & Metals, annual financial report 2024",
+      "url": "https://www.metlen.com/assets/htmlFiles/annual-financial-report_2024-12-31_en-iXBRL-viewer.html",
+      "vintage": "2025"
+    },
+    "metlen_fy2025": {
+      "title": "Metlen Energy & Metals, results for the year ended 31 December 2025",
+      "url": "https://www.investegate.co.uk/announcement/rns/metlen-energy-metals-plc--mtln/financial-results-for-year-ended-31-december-2025/9511312",
+      "vintage": "9 April 2026"
+    },
+    "rusal_ar_2024": {
+      "title": "UC RUSAL, Annual Report 2024",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042904964.pdf",
+      "vintage": "29 April 2025"
+    },
+    "dadco": {
+      "title": "Dadco Alumina and Chemicals, production at Stade",
+      "url": "https://dadcoalumina.com/production/",
+      "vintage": "read 13 December 2026"
+    },
+    "icsoba_alteo": {
+      "title": "Alteo, Gardanne refinery: 130 years of adaptation, ICSOBA 2024 conference paper",
+      "url": "https://icsoba.org/assets/files/publications/2024/Papers/KN03%20-%20Alteo%20Gardanne%20Refinery%20-%20130%20Years%20of%20Adaptation%20to%20Meet%20the%20Dual%20Challenges%20of%20Environmental%20Protection%20and%20Added%20Value.pdf",
+      "vintage": "October 2024"
+    },
+    "nl_minister_2022": {
+      "title": "Netherlands, Minister of Economic Affairs and Climate, answers on the Aldel bankruptcy",
+      "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20222023-810.pdf",
+      "vintage": "22 November 2022"
+    },
+    "ea_2021_toolbox": {
+      "title": "European Aluminium (industry association), statement on the Commission's energy prices toolbox",
+      "url": "https://european-aluminium.eu/wp-content/uploads/2022/08/13-10-2021-european-aluminium-statement-on-ec-energy-prices-tool-box-communication_final-1.pdf",
+      "vintage": "13 October 2021"
+    },
+    "ea_2022_sept": {
+      "title": "European Aluminium (industry association), measures to address high energy prices",
+      "url": "https://european-aluminium.eu/wp-content/uploads/2022/10/2022-09-05-european-aluminium-on-measures-to-adress-high-energy-prices.pdf",
+      "vintage": "5 September 2022"
+    },
+    "ea_ceo_letter_2022": {
+      "title": "Non-ferrous metals industry CEO letter on the energy crisis, with annex of curtailments (co-signed by European Aluminium, industry association)",
+      "url": "https://european-aluminium.eu/wp-content/uploads/2022/10/non-ferrous-metals-ceo-letter-on-energy-crisis-06092022.pdf",
+      "vintage": "September 2022"
+    },
+    "ea_2025_letter": {
+      "title": "European Aluminium (industry association), letter welcoming the Polish Presidency",
+      "url": "https://european-aluminium.eu/wp-content/uploads/2025/01/2025-01-07-European-Aluminium-letter-welcoming-the-Polish-Presidency-to-the-Council-of-the-EU.pdf",
+      "vintage": "7 January 2025"
+    },
+    "afp_2022_dunkerque": {
+      "title": "AFP dispatch of 22 September 2022 on state aid to Aluminium Dunkerque, as republished",
+      "url": "https://www.connaissancedesenergies.org/afp/letat-va-apporter-40-50-millions-deuros-daide-aluminium-dunkerque-face-la-hausse-des-prix-de-lenergie-220922",
+      "vintage": "22 September 2022"
+    },
+    "gn_bulletin_22": {
+      "title": "Guinea, Ministry of Mines and Geology, mining statistics bulletin no. 22, year 2023",
+      "url": "https://www.stat-guinee.org/images/Documents/Publications/SSN/mmg/Bulletin_Annuel_2023-1.pdf",
+      "vintage": "March 2024"
+    },
+    "gn_bulletin_29": {
+      "title": "Guinea, Ministry of Mines and Geology, mining statistics bulletin no. 29, third quarter of 2025",
+      "url": "https://www.stat-guinee.org/images/Documents/Publications/SSN/mmg/Bulletin_Statistique_Minieres_Carrieres_N29.pdf",
+      "vintage": "February 2026"
+    },
+    "alcoa_q2_2026": {
+      "title": "Alcoa, second-quarter 2026 results",
+      "url": "https://s29.q4cdn.com/844074237/files/doc_news/2026/Jul/16/2Q26_Alcoa-Financial-Results.pdf",
+      "vintage": "16 July 2026"
+    }
   },
   "usgs_mcs2026": {
     "unit": "thousand metric tons; bauxite in dry tons, alumina in calcined equivalent weight",
     "note": "The 2024 column is used for shares. Every 2025 figure is a USGS estimate. The world bauxite total excludes US production, which is withheld. Values marked estimated by USGS for 2024: alumina for the United States, Brazil, Germany, India, Indonesia, Kazakhstan, Spain and Turkey; bauxite for Brazil, China, Greece, Indonesia, Saudi Arabia and Vietnam; aluminium for Brazil, India, Malaysia and Norway.",
     "bauxite": {
-      "Guinea": {"y2024": 142000, "y2025": 150000, "reserves": 7400000},
-      "Australia": {"y2024": 100000, "y2025": 97000, "reserves": 3700000},
-      "China": {"y2024": 80500, "y2025": 87000, "reserves": 710000},
-      "Brazil": {"y2024": 33000, "y2025": 33000, "reserves": 1700000},
-      "India": {"y2024": 25000, "y2025": 25000, "reserves": 650000},
-      "Indonesia": {"y2024": 9900, "y2025": 10000, "reserves": 2900000},
-      "Jamaica": {"y2024": 5890, "y2025": 6200, "reserves": 2000000},
-      "Saudi Arabia": {"y2024": 5500, "y2025": 5700, "reserves": 180000},
-      "Russia": {"y2024": 5470, "y2025": 5700, "reserves": 650000},
-      "Kazakhstan": {"y2024": 4780, "y2025": 4800, "reserves": 160000},
-      "Vietnam": {"y2024": 3710, "y2025": 3800, "reserves": 3100000},
-      "Turkey": {"y2024": 3660, "y2025": 3800, "reserves": 69000},
-      "Greece": {"y2024": 970, "y2025": 960, "reserves": null},
-      "Other countries": {"y2024": 7780, "y2025": 8000, "reserves": 5300000},
-      "World": {"y2024": 428000, "y2025": 440000, "reserves": 29000000}
+      "Guinea": {
+        "y2024": 142000,
+        "y2025": 150000,
+        "reserves": 7400000
+      },
+      "Australia": {
+        "y2024": 100000,
+        "y2025": 97000,
+        "reserves": 3700000
+      },
+      "China": {
+        "y2024": 80500,
+        "y2025": 87000,
+        "reserves": 710000
+      },
+      "Brazil": {
+        "y2024": 33000,
+        "y2025": 33000,
+        "reserves": 1700000
+      },
+      "India": {
+        "y2024": 25000,
+        "y2025": 25000,
+        "reserves": 650000
+      },
+      "Indonesia": {
+        "y2024": 9900,
+        "y2025": 10000,
+        "reserves": 2900000
+      },
+      "Jamaica": {
+        "y2024": 5890,
+        "y2025": 6200,
+        "reserves": 2000000
+      },
+      "Saudi Arabia": {
+        "y2024": 5500,
+        "y2025": 5700,
+        "reserves": 180000
+      },
+      "Russia": {
+        "y2024": 5470,
+        "y2025": 5700,
+        "reserves": 650000
+      },
+      "Kazakhstan": {
+        "y2024": 4780,
+        "y2025": 4800,
+        "reserves": 160000
+      },
+      "Vietnam": {
+        "y2024": 3710,
+        "y2025": 3800,
+        "reserves": 3100000
+      },
+      "Turkey": {
+        "y2024": 3660,
+        "y2025": 3800,
+        "reserves": 69000
+      },
+      "Greece": {
+        "y2024": 970,
+        "y2025": 960,
+        "reserves": null
+      },
+      "Other countries": {
+        "y2024": 7780,
+        "y2025": 8000,
+        "reserves": 5300000
+      },
+      "World": {
+        "y2024": 428000,
+        "y2025": 440000,
+        "reserves": 29000000
+      }
     },
     "alumina": {
-      "China": {"y2024": 85500, "y2025": 93000},
-      "Australia": {"y2024": 17100, "y2025": 17000},
-      "Brazil": {"y2024": 10600, "y2025": 11000},
-      "India": {"y2024": 8000, "y2025": 8200},
-      "Russia": {"y2024": 2840, "y2025": 2900},
-      "United Arab Emirates": {"y2024": 2540, "y2025": 2300},
-      "Saudi Arabia": {"y2024": 1870, "y2025": 1900},
-      "Ireland": {"y2024": 1720, "y2025": 1700},
-      "Jamaica": {"y2024": 1480, "y2025": 1500},
-      "Canada": {"y2024": 1460, "y2025": 1500},
-      "Vietnam": {"y2024": 1410, "y2025": 1500},
-      "Kazakhstan": {"y2024": 1400, "y2025": 1500},
-      "Indonesia": {"y2024": 1200, "y2025": 1500},
-      "Greece": {"y2024": 865, "y2025": 850},
-      "Spain": {"y2024": 800, "y2025": 810},
-      "United States": {"y2024": 700, "y2025": 710},
-      "Germany": {"y2024": 450, "y2025": 460},
-      "Guinea": {"y2024": 351, "y2025": 360},
-      "Turkey": {"y2024": 300, "y2025": 310},
-      "Other countries": {"y2024": 1260, "y2025": 1300},
-      "World": {"y2024": 142000, "y2025": 150000}
+      "China": {
+        "y2024": 85500,
+        "y2025": 93000
+      },
+      "Australia": {
+        "y2024": 17100,
+        "y2025": 17000
+      },
+      "Brazil": {
+        "y2024": 10600,
+        "y2025": 11000
+      },
+      "India": {
+        "y2024": 8000,
+        "y2025": 8200
+      },
+      "Russia": {
+        "y2024": 2840,
+        "y2025": 2900
+      },
+      "United Arab Emirates": {
+        "y2024": 2540,
+        "y2025": 2300
+      },
+      "Saudi Arabia": {
+        "y2024": 1870,
+        "y2025": 1900
+      },
+      "Ireland": {
+        "y2024": 1720,
+        "y2025": 1700
+      },
+      "Jamaica": {
+        "y2024": 1480,
+        "y2025": 1500
+      },
+      "Canada": {
+        "y2024": 1460,
+        "y2025": 1500
+      },
+      "Vietnam": {
+        "y2024": 1410,
+        "y2025": 1500
+      },
+      "Kazakhstan": {
+        "y2024": 1400,
+        "y2025": 1500
+      },
+      "Indonesia": {
+        "y2024": 1200,
+        "y2025": 1500
+      },
+      "Greece": {
+        "y2024": 865,
+        "y2025": 850
+      },
+      "Spain": {
+        "y2024": 800,
+        "y2025": 810
+      },
+      "United States": {
+        "y2024": 700,
+        "y2025": 710
+      },
+      "Germany": {
+        "y2024": 450,
+        "y2025": 460
+      },
+      "Guinea": {
+        "y2024": 351,
+        "y2025": 360
+      },
+      "Turkey": {
+        "y2024": 300,
+        "y2025": 310
+      },
+      "Other countries": {
+        "y2024": 1260,
+        "y2025": 1300
+      },
+      "World": {
+        "y2024": 142000,
+        "y2025": 150000
+      }
     },
     "aluminium": {
-      "China": {"y2024": 44000, "y2025": 45000, "capacity_2024": 44600, "capacity_2025": 45000},
-      "India": {"y2024": 4200, "y2025": 4200, "capacity_2024": 4200, "capacity_2025": 4200},
-      "Russia": {"y2024": 3880, "y2025": 3900, "capacity_2024": 4080, "capacity_2025": 4080},
-      "Canada": {"y2024": 3320, "y2025": 3300, "capacity_2024": 3310, "capacity_2025": 3310},
-      "United Arab Emirates": {"y2024": 2690, "y2025": 2700, "capacity_2024": 2790, "capacity_2025": 2790},
-      "Bahrain": {"y2024": 1620, "y2025": 1600, "capacity_2024": 1620, "capacity_2025": 1620},
-      "Australia": {"y2024": 1570, "y2025": 1500, "capacity_2024": 1730, "capacity_2025": 1730},
-      "Norway": {"y2024": 1300, "y2025": 1300, "capacity_2024": 1460, "capacity_2025": 1460},
-      "Brazil": {"y2024": 1100, "y2025": 1200, "capacity_2024": 1280, "capacity_2025": 1280},
-      "Malaysia": {"y2024": 1050, "y2025": 1100, "capacity_2024": 1080, "capacity_2025": 1080},
-      "Iceland": {"y2024": 742, "y2025": 750, "capacity_2024": 880, "capacity_2025": 880},
-      "United States": {"y2024": 676, "y2025": 660, "capacity_2024": 1310, "capacity_2025": 1310},
-      "Other countries": {"y2024": 6680, "y2025": 7000, "capacity_2024": 10500, "capacity_2025": 11000},
-      "World": {"y2024": 72800, "y2025": 74000, "capacity_2024": 78800, "capacity_2025": 79700}
+      "China": {
+        "y2024": 44000,
+        "y2025": 45000,
+        "capacity_2024": 44600,
+        "capacity_2025": 45000
+      },
+      "India": {
+        "y2024": 4200,
+        "y2025": 4200,
+        "capacity_2024": 4200,
+        "capacity_2025": 4200
+      },
+      "Russia": {
+        "y2024": 3880,
+        "y2025": 3900,
+        "capacity_2024": 4080,
+        "capacity_2025": 4080
+      },
+      "Canada": {
+        "y2024": 3320,
+        "y2025": 3300,
+        "capacity_2024": 3310,
+        "capacity_2025": 3310
+      },
+      "United Arab Emirates": {
+        "y2024": 2690,
+        "y2025": 2700,
+        "capacity_2024": 2790,
+        "capacity_2025": 2790
+      },
+      "Bahrain": {
+        "y2024": 1620,
+        "y2025": 1600,
+        "capacity_2024": 1620,
+        "capacity_2025": 1620
+      },
+      "Australia": {
+        "y2024": 1570,
+        "y2025": 1500,
+        "capacity_2024": 1730,
+        "capacity_2025": 1730
+      },
+      "Norway": {
+        "y2024": 1300,
+        "y2025": 1300,
+        "capacity_2024": 1460,
+        "capacity_2025": 1460
+      },
+      "Brazil": {
+        "y2024": 1100,
+        "y2025": 1200,
+        "capacity_2024": 1280,
+        "capacity_2025": 1280
+      },
+      "Malaysia": {
+        "y2024": 1050,
+        "y2025": 1100,
+        "capacity_2024": 1080,
+        "capacity_2025": 1080
+      },
+      "Iceland": {
+        "y2024": 742,
+        "y2025": 750,
+        "capacity_2024": 880,
+        "capacity_2025": 880
+      },
+      "United States": {
+        "y2024": 676,
+        "y2025": 660,
+        "capacity_2024": 1310,
+        "capacity_2025": 1310
+      },
+      "Other countries": {
+        "y2024": 6680,
+        "y2025": 7000,
+        "capacity_2024": 10500,
+        "capacity_2025": 11000
+      },
+      "World": {
+        "y2024": 72800,
+        "y2025": 74000,
+        "capacity_2024": 78800,
+        "capacity_2025": 79700
+      }
     },
-    "us_2025": {"alumina_imports_2024_kt": 1340, "old_scrap_share_of_apparent_consumption": 0.28, "net_import_reliance_percent": 60,
-                "alumina_share_to_smelters": 0.70, "bauxite_share_refined_by_bayer_process": 0.63},
-    "rule_of_thumb": {"bauxite_per_alumina": 2.0, "alumina_per_aluminium": 2.0,
-                      "text": "As a general rule, 4 tons of dried bauxite is required to produce 2 tons of alumina, which, in turn, can be used to produce 1 ton of aluminum."}
+    "us_2025": {
+      "alumina_imports_2024_kt": 1340,
+      "old_scrap_share_of_apparent_consumption": 0.28,
+      "net_import_reliance_percent": 60,
+      "alumina_share_to_smelters": 0.7,
+      "bauxite_share_refined_by_bayer_process": 0.63
+    },
+    "rule_of_thumb": {
+      "bauxite_per_alumina": 2.0,
+      "alumina_per_aluminium": 2.0,
+      "text": "As a general rule, 4 tons of dried bauxite is required to produce 2 tons of alumina, which, in turn, can be used to produce 1 ton of aluminum."
+    }
   },
   "usgs_mcs2025_estimates_for_2024": {
     "note": "What the January 2025 edition estimated for 2024, before the revision.",
-    "bauxite": {"Guinea": 130000, "Australia": 100000, "China": 93000, "Indonesia": 32000, "World": 450000},
-    "alumina": {"China": 84000, "World": 142000},
-    "aluminium": {"China": 43000, "World": 72000}
+    "bauxite": {
+      "Guinea": 130000,
+      "Australia": 100000,
+      "China": 93000,
+      "Indonesia": 32000,
+      "World": 450000
+    },
+    "alumina": {
+      "China": 84000,
+      "World": 142000
+    },
+    "aluminium": {
+      "China": 43000,
+      "World": 72000
+    }
   },
   "iai": {
-    "primary_aluminium_kt": {"2024": {"China": 43396, "World": 73009}, "2025": {"China": 44219, "World": 74032}},
+    "primary_aluminium_kt": {
+      "2024": {
+        "China": 43396,
+        "World": 73009
+      },
+      "2025": {
+        "China": 44219,
+        "World": 74032
+      }
+    },
     "alumina_kt": {
-      "2024": {"metallurgical_world": 137879, "total_world": 146728},
-      "2025": {"metallurgical_world": 145945, "chemical_world": 9302, "total_world": 155247, "metallurgical_china": 88296}
+      "2024": {
+        "metallurgical_world": 137879,
+        "total_world": 146728
+      },
+      "2025": {
+        "metallurgical_world": 145945,
+        "chemical_world": 9302,
+        "total_world": 155247,
+        "metallurgical_china": 88296
+      }
     },
-    "smelting_energy_kwh_per_tonne_ac_2025": {"World": 13880, "China": 13203, "Africa": 13866, "Asia (ex China)": 14586, "Oceania": 14633, "North America": 14721, "Gulf Cooperation Council": 14891, "Europe": 15482, "South America": 15746},
-    "smelting_power_coverage_2025_mt": {"reported": 69.48, "world": 73.79, "note": "The power figures are the association's World Reported total. Output that does not report, all outside China, has no power figure. The China figures are estimates from sources outside the industry."},
+    "smelting_energy_kwh_per_tonne_ac_2025": {
+      "World": 13880,
+      "China": 13203,
+      "Africa": 13866,
+      "Asia (ex China)": 14586,
+      "Oceania": 14633,
+      "North America": 14721,
+      "Gulf Cooperation Council": 14891,
+      "Europe": 15482,
+      "South America": 15746
+    },
+    "smelting_power_coverage_2025_mt": {
+      "reported": 69.48,
+      "world": 73.79,
+      "note": "The power figures are the association's World Reported total. Output that does not report, all outside China, has no power figure. The China figures are estimates from sources outside the industry."
+    },
     "smelting_power_gwh_2025": {
-      "World": {"Coal": 493492, "Hydro": 307336, "Natural gas": 96882, "Other renewable": 80219, "Nuclear": 7537, "Oil": 5235, "Other non-renewable": 588, "Total": 991288},
-      "China": {"Coal": 409269, "Hydro": 112931, "Natural gas": 0, "Other renewable": 64837, "Nuclear": 6708, "Oil": 0, "Other non-renewable": 0, "Total": 593745}
+      "World": {
+        "Coal": 493492,
+        "Hydro": 307336,
+        "Natural gas": 96882,
+        "Other renewable": 80219,
+        "Nuclear": 7537,
+        "Oil": 5235,
+        "Other non-renewable": 588,
+        "Total": 991288
+      },
+      "China": {
+        "Coal": 409269,
+        "Hydro": 112931,
+        "Natural gas": 0,
+        "Other renewable": 64837,
+        "Nuclear": 6708,
+        "Oil": 0,
+        "Other non-renewable": 0,
+        "Total": 593745
+      }
     },
-    "lci_2019": {"bauxite_per_alumina_wet": 2.685, "alumina_per_aluminium": 1.909, "bauxite_water_note": "The bauxite input typically includes a water component of around 10 to 20%. 35% of world alumina production reported. No Chinese plants reported these flows."},
-    "cycle_model_2024_kt": {"primary": 73009, "recycled": 40674}
+    "lci_2019": {
+      "bauxite_per_alumina_wet": 2.685,
+      "alumina_per_aluminium": 1.909,
+      "bauxite_water_note": "The bauxite input typically includes a water component of around 10 to 20%. 35% of world alumina production reported. No Chinese plants reported these flows."
+    },
+    "cycle_model_2024_kt": {
+      "primary": 73009,
+      "recycled": 40674
+    }
   },
   "oecd2019": {
-    "bauxite_per_alumina_range": [2, 4],
-    "energy_share_of_cost_up_to": 0.40,
-    "support_usd_billion_2013_2017": [20, 70],
+    "bauxite_per_alumina_range": [
+      2,
+      4
+    ],
+    "energy_share_of_cost_up_to": 0.4,
+    "support_usd_billion_2013_2017": [
+      20,
+      70
+    ],
     "firms_studied": 17,
     "recycling_energy_saving_up_to": 0.95
   },
   "guinea": {
-    "usgs_yearbook_2024_dry_tonnes": 141708931, "usgs_yearbook_2024_wet_kt": 155000,
+    "usgs_yearbook_2024_dry_tonnes": 141708931,
+    "usgs_yearbook_2024_wet_kt": 155000,
     "usgs_share_of_world_2024": 0.332,
-    "ins_exports_mt": {"2022": 65.5, "2023": 107.4, "2024": 138.3},
+    "ins_exports_mt": {
+      "2022": 65.5,
+      "2023": 107.4,
+      "2024": 138.3
+    },
     "ins_share_to_china_2024": 0.867
   },
-  "indonesia": {"ban_month": "June 2023", "usgs_production_mt": {"2022": 30.36, "2023": 9.89, "2024": 9.9}, "usgs_production_note": "USGS 2024 Minerals Yearbook, production table, wet basis; 2024 is an estimate. The 2023 Yearbook had estimated 30 million tonnes for 2023.", "usgs_exports_mt": {"2022": 18, "2023": 2}},
-  "smm_china_imports_2024": {"imports_mt": 158.767, "from_guinea_mt": 110.207, "note": "A trade publication's figures. The article does not name its source."},
+  "indonesia": {
+    "ban_month": "June 2023",
+    "usgs_production_mt": {
+      "2022": 30.36,
+      "2023": 9.89,
+      "2024": 9.9
+    },
+    "usgs_production_note": "USGS 2024 Minerals Yearbook, production table, wet basis; 2024 is an estimate. The 2023 Yearbook had estimated 30 million tonnes for 2023.",
+    "usgs_exports_mt": {
+      "2022": 18,
+      "2023": 2
+    }
+  },
+  "smm_china_imports_2024": {
+    "imports_mt": 158.767,
+    "from_guinea_mt": 110.207,
+    "note": "A trade publication's figures. The article does not name its source."
+  },
   "brazil_2018": {
     "ordered": "In February, the Government of Brazil ordered a 6.3-million-ton-per-year alumina refinery and a nearby 10-million-ton-per-year bauxite mine to shut down one-half of their capacities, citing concerns that leaks from disposal areas may have taken place after heavy rainfall in the area.",
     "ordered_source": "USGS Mineral Commodity Summaries 2019, Bauxite and Alumina, events of 2018",
@@ -152,8 +875,19 @@
     "lifted_source": "USGS Mineral Commodity Summaries 2020, Bauxite and Alumina, events of 2019",
     "refinery_capacity_mt": 6.3,
     "note": "2017 figures are from the 2019 edition of the Mineral Commodity Summaries. 2018 figures are the later, final figures of the Minerals Yearbook 2022 (table 12 for alumina, table 13 for primary aluminium).",
-    "usgs_alumina_kt": {"brazil_2017": 10900, "brazil_2018": 8258, "world_2017": 129000},
-    "usgs_primary_aluminium_kt": {"brazil_2017": 801, "brazil_2018": 659, "norway_2017": 1230, "norway_2018": 1295, "canada_2017": 3210, "canada_2018": 2923}
+    "usgs_alumina_kt": {
+      "brazil_2017": 10900,
+      "brazil_2018": 8258,
+      "world_2017": 129000
+    },
+    "usgs_primary_aluminium_kt": {
+      "brazil_2017": 801,
+      "brazil_2018": 659,
+      "norway_2017": 1230,
+      "norway_2018": 1295,
+      "canada_2017": 3210,
+      "canada_2018": 2923
+    }
   },
   "emirates": {
     "usgs_2020": "In April, a new 2-million-ton-per-year alumina refinery in the United Arab Emirates was commissioned. In August, a new 12-million-ton-per-year bauxite mine in Guinea was commissioned and started exporting bauxite to the alumina refinery in the United Arab Emirates for which it would be the principal bauxite source.",
@@ -162,14 +896,72 @@
   "restarts": {
     "note": "Company statements, except where USGS is named. Capacity in tonnes a year.",
     "rows": [
-      {"plant": "Alumar", "country": "Brazil", "capacity_t": 268000, "capacity_note": "268,000, one owner's share of a 447,000-tonne plant", "announced": "September 2021", "planned": "Full capacity in the fourth quarter of 2022", "cost": "About USD 75 million", "later": "About 91% of that share at 31 December 2025. The other owner reports pot outages and power disruptions in December 2025", "sources": ["alcoa_alumar_2021", "alcoa_10k_2025", "south32_ar"],
-       "quotes": ["The first molten metal is expected in the second quarter of 2022, and the full 268,000 mtpy of capacity is expected to be operational in the fourth quarter of 2022", "The cost of the restart is anticipated to be approximately $75 million, including approximately $10 million in capital expenses.", "operating at approximately 91 percent of the site's total annual capacity of 268,000 mtpy"]},
-      {"plant": "San Ciprián", "country": "Spain", "capacity_t": 228000, "announced": "Stopped in 2022; restart from March 2024", "planned": "Completion moved from 2025 to the middle of 2026", "cost": "Not stated", "later": "About 65% of capacity at 31 December 2025. The restart was paused from April to July 2025 after a power outage across Spain", "sources": ["mcs2026_aluminum", "alcoa_10k_2025"],
-       "quotes": ["In San Ciprian, Spain, a 228,000-ton-per-year primary aluminum smelter restarted after stopping production in 2022, with full production expected by mid-2026."]},
-      {"plant": "Mt. Holly", "country": "United States", "capacity_t": 50000, "capacity_note": "more than 50,000 tonnes of idle capacity at a 229,000-tonne plant", "announced": "August 2025", "planned": "Full production by 30 June 2026", "cost": "About USD 50 million", "later": "Not confirmed in the documents read", "sources": ["century_2025", "mcs2026_aluminum"],
-       "quotes": ["plans were announced to restart more than 50,000 tons per year of idled capacity at a 229,000-ton-per-year primary aluminum smelter in South Carolina"]}
+      {
+        "plant": "Alumar",
+        "country": "Brazil",
+        "capacity_t": 268000,
+        "capacity_note": "268,000, one owner's share of a 447,000-tonne plant",
+        "announced": "September 2021",
+        "planned": "Full capacity in the fourth quarter of 2022",
+        "cost": "About USD 75 million",
+        "later": "About 91% of that share at 31 December 2025. The other owner reports pot outages and power disruptions in December 2025",
+        "sources": [
+          "alcoa_alumar_2021",
+          "alcoa_10k_2025",
+          "south32_ar"
+        ],
+        "quotes": [
+          "The first molten metal is expected in the second quarter of 2022, and the full 268,000 mtpy of capacity is expected to be operational in the fourth quarter of 2022",
+          "The cost of the restart is anticipated to be approximately $75 million, including approximately $10 million in capital expenses.",
+          "operating at approximately 91 percent of the site's total annual capacity of 268,000 mtpy"
+        ]
+      },
+      {
+        "plant": "San Ciprián",
+        "country": "Spain",
+        "capacity_t": 228000,
+        "announced": "Stopped in 2022; restart from March 2024",
+        "planned": "Completion moved from 2025 to the middle of 2026",
+        "cost": "Not stated",
+        "later": "About 65% of capacity at 31 December 2025. The restart was paused from April to July 2025 after a power outage across Spain. Restart completed on 7 April 2026 (added 13 December 2026)",
+        "sources": [
+          "mcs2026_aluminum",
+          "alcoa_10k_2025",
+          "alcoa_q2_2026"
+        ],
+        "quotes": [
+          "In San Ciprian, Spain, a 228,000-ton-per-year primary aluminum smelter restarted after stopping production in 2022, with full production expected by mid-2026.",
+          "primarily due the completion of the San Ciprián, Spain smelter restart on April 7, 2026"
+        ]
+      },
+      {
+        "plant": "Mt. Holly",
+        "country": "United States",
+        "capacity_t": 50000,
+        "capacity_note": "more than 50,000 tonnes of idle capacity at a 229,000-tonne plant",
+        "announced": "August 2025",
+        "planned": "Full production by 30 June 2026",
+        "cost": "About USD 50 million",
+        "later": "Not confirmed in the documents read",
+        "sources": [
+          "century_2025",
+          "mcs2026_aluminum"
+        ],
+        "quotes": [
+          "plans were announced to restart more than 50,000 tons per year of idled capacity at a 229,000-ton-per-year primary aluminum smelter in South Carolina"
+        ]
+      }
     ],
-    "lista": {"plant": "Lista", "country": "Norway", "potline_t": 31000, "site_t": 95000, "stopped": "August 2022", "restart_began": "the second quarter of 2025", "site_share_end_2025": 0.92, "source": "alcoa_10k_2025"},
+    "lista": {
+      "plant": "Lista",
+      "country": "Norway",
+      "potline_t": 31000,
+      "site_t": 95000,
+      "stopped": "August 2022",
+      "restart_began": "the second quarter of 2025",
+      "site_share_end_2025": 0.92,
+      "source": "alcoa_10k_2025"
+    },
     "hawesville_sold": "Proceeds from the sale of Hawesville",
     "us_shutdowns": "Two smelters located in Hawesville, KY, and New Madrid, MO, have been temporarily shut down since 2022 and 2024, respectively.",
     "eu_curtailed": "around 50% of primary production capacity remains curtailed since 2021",
@@ -180,42 +972,163 @@
   },
   "stocks": {
     "note": "The two Chinese figures are trade-press surveys. The exchange figures are warehouse stocks only.",
-    "china_bauxite_ports": {"mt": 32.35, "date": "30 October 2026", "source": "mysteel_bauxite", "quote": "As of October 30, 2026, inventories at major Chinese ports stood at 32.35 million tonnes"},
-    "china_alumina_total": {"mt": 5.85, "date": "26 March 2026", "source": "mysteel_alumina", "scope": "10 major ports, 44 alumina producers, 89 primary aluminium smelters and material in transit"},
-    "shfe_aluminium": {"t": 119223, "date": "20 November 2026", "source": "shfe", "scope": "deliverable stocks, all warehouses"},
-    "lme_aluminium": {"t": 220350, "date": "24 November 2026", "source": "westmetall", "scope": "London Metal Exchange stock as republished by a metal trader"},
-    "us_industry_aluminium": {"kt": 1800, "date": "end of 2025, USGS estimate", "source": "mcs2026_aluminum", "scope": "ingot, mill products and scrap held by producers in the United States and Canada"},
-    "guinea_exports_q1_t": {"2024": 34926707, "2025": 48622358, "source": "gn_bulletin"},
-    "producer_series_ended": {"date": "February 2015", "source": "reuters_2015", "quote": "The International Aluminium Institute (IAI) has announced it will no longer publish its monthly producer inventory figures"}
+    "china_bauxite_ports": {
+      "mt": 32.35,
+      "date": "30 October 2026",
+      "source": "mysteel_bauxite",
+      "quote": "As of October 30, 2026, inventories at major Chinese ports stood at 32.35 million tonnes"
+    },
+    "china_alumina_total": {
+      "mt": 5.85,
+      "date": "26 March 2026",
+      "source": "mysteel_alumina",
+      "scope": "10 major ports, 44 alumina producers, 89 primary aluminium smelters and material in transit"
+    },
+    "shfe_aluminium": {
+      "t": 119223,
+      "date": "20 November 2026",
+      "source": "shfe",
+      "scope": "deliverable stocks, all warehouses"
+    },
+    "lme_aluminium": {
+      "t": 220350,
+      "date": "24 November 2026",
+      "source": "westmetall",
+      "scope": "London Metal Exchange stock as republished by a metal trader"
+    },
+    "us_industry_aluminium": {
+      "kt": 1800,
+      "date": "end of 2025, USGS estimate",
+      "source": "mcs2026_aluminum",
+      "scope": "ingot, mill products and scrap held by producers in the United States and Canada"
+    },
+    "guinea_exports_q1_t": {
+      "2024": 34926707,
+      "2025": 48622358,
+      "source": "gn_bulletin"
+    },
+    "producer_series_ended": {
+      "date": "February 2015",
+      "source": "reuters_2015",
+      "quote": "The International Aluminium Institute (IAI) has announced it will no longer publish its monthly producer inventory figures"
+    }
   },
   "grades": {
     "note": "Reserve grades stated by companies. Total alumina counts all the alumina in the ore; available alumina is the part a refinery can extract.",
     "rows": [
-      {"deposit": "Amrun, Weipa", "country": "Australia", "reserves_mt": 1076, "al2o3_pct": 54.2, "basis": "total", "source": "riotinto_ar"},
-      {"deposit": "Sangaredi", "country": "Guinea", "reserves_mt": 358, "al2o3_pct": 46.3, "basis": "total", "source": "riotinto_ar"},
-      {"deposit": "Porto Trombetas", "country": "Brazil", "reserves_mt": 200, "al2o3_pct": 48.8, "basis": "available", "source": "riotinto_ar"},
-      {"deposit": "Juruti", "country": "Brazil", "reserves_mt": 70.0, "al2o3_pct": 47.0, "basis": "available", "source": "alcoa_10k_2025"},
-      {"deposit": "Darling Range", "country": "Australia", "reserves_mt": 392.9, "al2o3_pct": 31.2, "basis": "available", "source": "alcoa_10k_2025"},
-      {"deposit": "Worsley", "country": "Australia", "reserves_mt": 164, "al2o3_pct": 28.3, "basis": "available", "source": "south32_ar"}
+      {
+        "deposit": "Amrun, Weipa",
+        "country": "Australia",
+        "reserves_mt": 1076,
+        "al2o3_pct": 54.2,
+        "basis": "total",
+        "source": "riotinto_ar"
+      },
+      {
+        "deposit": "Sangaredi",
+        "country": "Guinea",
+        "reserves_mt": 358,
+        "al2o3_pct": 46.3,
+        "basis": "total",
+        "source": "riotinto_ar"
+      },
+      {
+        "deposit": "Porto Trombetas",
+        "country": "Brazil",
+        "reserves_mt": 200,
+        "al2o3_pct": 48.8,
+        "basis": "available",
+        "source": "riotinto_ar"
+      },
+      {
+        "deposit": "Juruti",
+        "country": "Brazil",
+        "reserves_mt": 70.0,
+        "al2o3_pct": 47.0,
+        "basis": "available",
+        "source": "alcoa_10k_2025"
+      },
+      {
+        "deposit": "Darling Range",
+        "country": "Australia",
+        "reserves_mt": 392.9,
+        "al2o3_pct": 31.2,
+        "basis": "available",
+        "source": "alcoa_10k_2025"
+      },
+      {
+        "deposit": "Worsley",
+        "country": "Australia",
+        "reserves_mt": 164,
+        "al2o3_pct": 28.3,
+        "basis": "available",
+        "source": "south32_ar"
+      }
     ],
-    "india": {"quote": "About 80% of the total production of bauxite was of 40 - 45% Al2O3 grade", "source": "ibm_2022"},
+    "india": {
+      "quote": "About 80% of the total production of bauxite was of 40 - 45% Al2O3 grade",
+      "source": "ibm_2022"
+    },
     "guinea_exports_q1_2025": {
       "note": "Table 3 of the bulletin: alumina content and moisture of bauxite at export, by company. The table does not say whether alumina is total or available. One of thirteen companies reports no alumina figure; the printed average of 40.13% counts it as zero and is not used.",
-      "alumina_pct": {"BAM": 45.20, "AGB2A SDM": 43.00, "Ashapura Boffa": 41.25, "Ashapura Minex": 44.00, "Chalco": 42.65, "CDM Chine": 44.16, "Dynamic Mining": 41.27, "CBG": 46.46, "Elite Mining": 41.83, "SMB": 43.69, "SPIC": 43.07, "CBK": 45.07},
-      "moisture_pct": {"BAM": 8.32, "AGB2A SDM": 7.50, "Ashapura Boffa": 8.75, "Ashapura Minex": 6.00, "Chalco": 7.03, "CDM Chine": 6.41, "Dynamic Mining": 8.16, "CBG": 6.73, "Elite Mining": 9.84, "SMB": 7.66, "COBAD": 7.80, "SPIC": 7.94, "CBK": 7.28},
-      "moisture_average_printed_pct": 7.65, "source": "gn_bulletin"
+      "alumina_pct": {
+        "BAM": 45.2,
+        "AGB2A SDM": 43.0,
+        "Ashapura Boffa": 41.25,
+        "Ashapura Minex": 44.0,
+        "Chalco": 42.65,
+        "CDM Chine": 44.16,
+        "Dynamic Mining": 41.27,
+        "CBG": 46.46,
+        "Elite Mining": 41.83,
+        "SMB": 43.69,
+        "SPIC": 43.07,
+        "CBK": 45.07
+      },
+      "moisture_pct": {
+        "BAM": 8.32,
+        "AGB2A SDM": 7.5,
+        "Ashapura Boffa": 8.75,
+        "Ashapura Minex": 6.0,
+        "Chalco": 7.03,
+        "CDM Chine": 6.41,
+        "Dynamic Mining": 8.16,
+        "CBG": 6.73,
+        "Elite Mining": 9.84,
+        "SMB": 7.66,
+        "COBAD": 7.8,
+        "SPIC": 7.94,
+        "CBK": 7.28
+      },
+      "moisture_average_printed_pct": 7.65,
+      "source": "gn_bulletin"
     }
   },
   "trade_checks": {
-    "code": "260600", "checked": "2026-11-25",
+    "code": "260600",
+    "checked": "2026-11-25",
     "note": "The BACI record for Australia to China in 2023 carries a weight well below the neighbouring years at about three times the unit value. Its value is in line with them.",
     "australia_to_china": {
-      "2022": {"tonnes": 34410000, "usd_per_tonne": 30.5},
-      "2023": {"tonnes": 14350000, "usd_per_tonne": 90.0},
-      "2024": {"tonnes": 40280000, "usd_per_tonne": 45.5}
+      "2022": {
+        "tonnes": 34410000,
+        "usd_per_tonne": 30.5
+      },
+      "2023": {
+        "tonnes": 14350000,
+        "usd_per_tonne": 90.0
+      },
+      "2024": {
+        "tonnes": 40280000,
+        "usd_per_tonne": 45.5
+      }
     }
   },
-  "scenarios": {"guinea_to_china_cut_fractions": [0.25, 0.5]},
+  "scenarios": {
+    "guinea_to_china_cut_fractions": [
+      0.25,
+      0.5
+    ]
+  },
   "trade_boundaries": {
     "260600": "Aluminium ores and concentrates of every grade. Customs weight, which can include moisture; USGS production is in dry tonnes.",
     "281820": "Aluminium oxide of every grade except artificial corundum. Smelter-grade and chemical-grade alumina are not separated. Aluminium hydroxide is a different code.",

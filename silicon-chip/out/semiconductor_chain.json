@@ -1,14 +1,16 @@
 {
   "title": "Semiconductor chain evidence",
   "status": "evidence review",
-  "updated": "2026-11-24",
+  "updated": "2026-12-13",
   "principle": "Production, ownership and trade are separate measures. Mixed customs codes are never allocated to chips by price.",
   "coverage": {
     "fab_capacity": "1990–2022 reported; 2025, 2030 and 2032 forecast by SIA/BCG in 2024",
     "semiconductor_wafer_shipments": "2007-2025 annual",
     "electronic_grade_polysilicon": "2023 reported production, 2025 forecast demand and dated market estimates",
     "blank_wafer_geography": "dated market estimates by economy and supplier",
-    "baci_trade_context": "2002-2024 annual; mixed-code context only"
+    "baci_trade_context": "2002-2024 annual; mixed-code context only",
+    "eu_trade": "Eurostat Comext CN8, 2017-2025 annual and January 2021 to September 2026 monthly",
+    "eu_production": "Eurostat PRODCOM 2019-2025"
   },
   "silicon_metal": {
     "snapshot": {
@@ -33,12 +35,14 @@
         "year": 2025,
         "tonnes": 33500,
         "measure": "global semiconductor-grade polysilicon demand forecast",
-        "source": "sia_poly_2025"
+        "source": "sia_poly_2025",
+        "forecast_by": "TECHCET"
       }
     ],
     "snapshot_2025": {
       "semiconductor_share_of_all_polysilicon_demand": 0.024,
-      "demand_share_basis": "share by weight of 2025 global demand forecast by SIA in 2025",
+      "solar_grade_demand_forecast_tonnes": 1379400,
+      "demand_share_basis": "share by weight of 2025 global demand, a TECHCET forecast reported in the SIA filing (Figure 1; photovoltaic estimates based on BloombergNEF installation forecasts)",
       "germany_us_combined_share": 0.65,
       "china_share_upper_bound": 0.1,
       "economy_share_basis": "OECD estimates citing a 2025 industry report; exact reference period unspecified",
@@ -460,6 +464,54 @@
       "United States"
     ],
     "source": "oecd_fabs_2025"
+  },
+  "europe_2026_rebuild": {
+    "polysilicon_2025": {
+      "imports_kg": 9730584,
+      "exports_kg": 26073407,
+      "china_origin_eur_per_kg": 2.39,
+      "us_origin_eur_per_kg": 41.9
+    },
+    "silicon_metal_2025": {
+      "imports_kg": 328050374,
+      "norway_share_of_mass": 0.5172,
+      "china_share_of_mass": 0.1844
+    },
+    "doped_silicon_2026_jan_sep": {
+      "pv_wafers_kg": 972455,
+      "other_kg": 1713979,
+      "other_japan_share_of_mass": 0.4511,
+      "other_china_share_of_mass": 0.0961
+    },
+    "modelled_pv_share_of_2025_doped_silicon_mass": {
+      "central_share": 0.2203,
+      "low_share": 0.1028,
+      "high_share": 0.2487,
+      "flat_share": 0.362
+    },
+    "germanium_china_share_of_mass": {
+      "2017": 0.5186,
+      "2018": 0.7965,
+      "2019": 0.725,
+      "2020": 0.7854,
+      "2021": 0.9323,
+      "2022": 0.8736,
+      "2023": 0.9408,
+      "2024": 0.8921,
+      "2025": 0.5304
+    },
+    "gallium_china_share_of_mass": {
+      "2017": 0.5749,
+      "2018": 0.7091,
+      "2019": 0.792,
+      "2020": 0.8932,
+      "2021": 0.839,
+      "2022": 0.957,
+      "2023": 0.7919,
+      "2024": 0.775,
+      "2025": 0.7736
+    },
+    "sources": "data/eu_trade.json, data/prodcom.json, data/plant_register.csv, evidence_inputs.json"
   },
   "sources": {
     "iea_pvps_2024": {

@@ -1,4 +1,9 @@
-"""Maximum manufacturing throughput for one compatible crystalline-silicon route."""
+"""Maximum manufacturing throughput for one compatible crystalline-silicon route.
+
+The model of the text filed on 24 November 2026, kept so that the archived figures can be reproduced.
+Its inputs are assumptions (import rate, exposure, yields, stocks); the page of 13 December 2026 does
+not use it. It reads data/filed_2026-11-24_inputs.json.
+"""
 from __future__ import annotations
 
 from itertools import product
@@ -6,7 +11,7 @@ import json
 from math import inf, isclose, isfinite, prod
 from pathlib import Path
 
-INPUTS = Path(__file__).with_name("evidence_inputs.json")
+INPUTS = Path(__file__).resolve().parent / "data" / "filed_2026-11-24_inputs.json"
 STAGES = ("polysilicon", "ingots", "wafers", "cells", "modules")
 
 

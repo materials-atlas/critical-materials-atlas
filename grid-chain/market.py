@@ -234,7 +234,7 @@ def template_values(market_inputs, firm_inputs):
         "backlog_rows": "\n".join(backlog_rows), "output_rows": "\n".join(output_rows), "firm_rows": "\n".join(firm_rows), "steel_rows": "\n".join(steel_rows),
         "de_2711_2019": f'{rng["WZ08-2711"]["2019-12"]:.1f}', "de_2711_latest": f'{rng["WZ08-2711"][de_l]:.1f}', "de_latest_label": month_label(de_l),
         "de_c_latest": f'{rng["WZ08-C"][de_l]:.1f}', "de_vol_271": f'{g["volume_index_latest"]["WZ08-271"] / g["volume_index_start"]["WZ08-271"]:.1f}',
-        "us_2019": f'{mos["35C"]["2019-12"]:.1f}', "us_latest": f'{mos["35C"][us_l]:.1f}', "us_peak": f'{mos["35C"]["2022-12"]:.1f}', "us_latest_label": month_label(us_l),
+        "us_mos_2019": f'{mos["35C"]["2019-12"]:.1f}', "us_latest": f'{mos["35C"][us_l]:.1f}', "us_peak": f'{mos["35C"]["2022-12"]:.1f}', "us_latest_label": month_label(us_l),
         "us_change": f'{mos["35C"][us_l] / mos["35C"]["2019-12"] - 1:.0%}', "us_mfg_change": f'{mos["MTU"][us_l] / mos["MTU"]["2019-12"] - 1:.0%}',
         "us_mfg_2019": f'{mos["MTU"]["2019-12"]:.1f}', "us_mfg_latest": f'{mos["MTU"][us_l]:.1f}',
         "jp_large_2020": f'{jp["large_units"]["FY2020"]:.0f}', "jp_large_2024": f'{jp["large_units"]["FY2024"]:.0f}',

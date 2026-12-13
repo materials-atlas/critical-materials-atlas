@@ -1,4 +1,4 @@
-"""Reproduce battery scenarios and check physical balances from the pinned inputs."""
+"""Reproduce the filed scenarios of 24 November 2026 and check physical balances from their pinned inputs."""
 
 import json
 import math
@@ -19,15 +19,16 @@ def read(name):
 class ReplacementModelTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.inputs = read("evidence_inputs.json")
+        cls.inputs = read("filed_2026-11-24_inputs.json")
         cls.assumptions = read("followup_inputs.json")
         cls.released = read("out/battery_chain.json")
+        cls.filed = cls.released["filed_2026_11_24"]
         cls.model = calculate(cls.inputs)
         cls.followup = calculate_followup(cls.inputs, cls.model, cls.assumptions)
 
     def test_reproduce_released_results(self):
-        self.assertEqual(self.model, self.released["model"])
-        self.assertEqual(self.followup, self.released["review_addendum"])
+        self.assertEqual(self.model, self.filed["model"])
+        self.assertEqual(self.followup, self.filed["review_addendum"])
         for key, expected in {
             "direct": (0.125, 0.28),
             "traced": (0.2325, 0.38),

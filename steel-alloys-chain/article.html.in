@@ -18,6 +18,7 @@
   figure.plot { margin: 1.2rem 0; }
   .plot-wrap { overflow-x: auto; }
   .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style>
 </head>
 <body>
@@ -29,13 +30,205 @@
   <div class="eyebrow">Steel alloying metals · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">25 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · revised <time datetime="$date">13 December 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
   <p>Steel is iron with a little carbon and additions of other metals. Chromium makes it stainless, nickel and molybdenum improve its resistance to corrosion and heat, and manganese, niobium and vanadium add strength. This note sets out where six of these metals are mined, where the alloys are made, and where six large importing markets buy them. It then reports what the sources say about how much is used, what can replace it, and how concentrated the main inputs of steel itself are.</p>
-  <p><strong>Finding.</strong> A world share does not tell an importer its own exposure. In $trade_year Indonesia shipped $ni_trade of traded ferronickel. China took $ni_cn_take of that trade, and Indonesia supplied $ni_cn of China's imports, $ni_eu of the EU's, none of the United States' and almost none of Japan's. Niobium is the clearest case of a single source among the six metals. Brazil mined $nb_mine of it in 2024, and in that year it was the largest supplier of ferroniobium to each of the six markets, with between $nb_low and $nb_high of their imports. $s_mcs_niobium $s_baci</p>
+  <p class="note">Rebuilt on 13 December 2026 around Europe's own records: imports by customs line, declared origin and member state; production statistics; a register of plants; four dated episodes; and what the customs lines miss. The world sections of 25 and 26 November follow, unchanged in substance. Figures marked Modelled are computed from stated assumptions and carry a range that moves one input at a time.</p>
 
-  <h2>Where each metal is mined</h2>
+  <h2 id="findings">Findings</h2>
+  <ul class="plain">
+    <li><strong>Imports (official statistic).</strong> In $eu_year the EU-27 imported $hc_kt thousand tonnes of high-carbon ferrochromium, $hc_sa of it of declared South African origin, and $lc_kt thousand tonnes of the low-carbon kinds; $fn_kt thousand tonnes under the ferronickel line ($fn_br Brazil, $fn_id Indonesia); $fm_kt thousand tonnes of ferromanganese, $sm_kt thousand of ferro-silico-manganese and $fs_kt thousand of ferrosilicon, with Norway first or second in all three; and $nb_t tonnes of ferroniobium, $nb_br_eu of it from Brazil. The Netherlands recorded the largest share of imports for $eu_count_nl of the eleven products: that is where the goods were declared, not necessarily where they are used.</li>
+    <li><strong>What the lines hold (official statistic; Modelled).</strong> The EU's lines split ferrochromium by carbon, not by chromium. With the contents measured in US imports from each origin, the $eu_year high-carbon imports held about $fc_c thousand tonnes of chromium (Modelled, $fc_lo to $fc_hi). Chromium ore imports of $cro_kt thousand tonnes held about $ore_c thousand tonnes of chromium (Modelled, $ore_lo to $ore_hi).</li>
+    <li><strong>Nickel pig iron (official statistic; Modelled).</strong> Indonesian goods under the ferronickel line went from $fn22 of EU tonnage in 2022 to $fn24 in 2024 and $fn25 in $eu_year. In 2024 they entered at EUR $fn_uv_id a kilogram, $fn_uv_ratio of the Brazilian value, which at an equal price per tonne of nickel implies about $fn_impl nickel (Modelled). The line itself records no grade.</li>
+    <li><strong>Europe's own plants (company statements; official statistics).</strong> Finland's Tornio works made about 382,000 tonnes of ferrochromium in 2025 (company) against 515,000 in 2021 (USGS). USGS records no output at Greece's ferronickel plant in 2023 and 2024, and Greek sales are confidential in the production statistics; the Commission wrote in 2020 that ferroniobium is not produced in Europe. Norway's three Eramet plants made 519,000 tonnes of manganese alloys in 2025. Most EU production of these alloys is confidential in the production statistics.</li>
+    <li><strong>Energy prices, 2021 to 2023 (company statements; official statistic).</strong> Plants in Slovakia, Spain, Finland and Norway were curtailed with energy or power prices given as a reason, from October 2021 in Slovakia to February 2023 in Norway. The Slovak plant's output fell from 117,800 tonnes in 2021 to 4,700 in 2023. EU import tonnage of ferrosilicon and high-carbon ferrochromium changed little from 2021 to 2022 while their value per kilogram rose by $en_fs_uv and $en_hc_uv.</li>
+    <li><strong>Russia (official status; official statistic).</strong> The EU banned imports of Russian ferro-alloys from 19 December 2023, with existing contracts allowed until 20 December 2024. Russia supplied $ru_lc22 of the EU's low-carbon ferrochromium in 2022 and $ru_lc24 in 2024; from December 2024 to $eu_last_month, $ru_after_tot tonnes of ferrochromium in all were declared of Russian origin. In $eu_year Türkiye supplied $ru_tr25 of the EU's low-carbon ferrochromium.</li>
+    <li><strong>South Africa and Zimbabwe (association figure; official statistic).</strong> The chromium industry association reports output there down 48% in 2025. EU imports of high-carbon ferrochromium from the two countries rose by $so_ch, from $so24 to $so25 thousand tonnes, most of the rise recorded in the Netherlands. The record does not show why the two series differ.</li>
+    <li><strong>The 2025 safeguard (official status; official statistic).</strong> Tariff quotas on ferromanganese, ferrosilicon and ferro-silico-manganese apply from 18 November 2025, to Norway and Iceland as well. In the ten months to $eu_last_month, imports of ferrosilicon were $sg_fs and of ferromanganese $sg_fm than in the same months a year earlier; imports of ferro-silico-manganese were $sg_sm, while those from Norway were $sg_sm_no. The record does not show the cause.</li>
+    <li><strong>Inside other goods (Modelled).</strong> The EU imported $st_imp million tonnes of stainless steel in $eu_year. At the legal minimum of 10.5% chromium and at the 18% upper limit of two common grades, that steel held $st_lo to $st_hi thousand tonnes of chromium, a quantity of the same order as the chromium in ferrochromium imports. Stainless steel of Indonesian origin rose from $st_id23 to $st_id thousand tonnes between 2023 and $eu_year.</li>
+    <li><strong>Recycling (Commission estimate).</strong> The EU end-of-life recycling input rate in the 2023 study is 21% for chromium, 16% for nickel, 9% for manganese, 30% for molybdenum, 0% for niobium and 6% (or 1%) for vanadium. It counts old scrap only and is not the measure USGS gives for the United States.</li>
+    <li><strong>Not known.</strong> The chromium content of EU ferrochromium imports by origin, the nickel content of the ferronickel line, output by plant for most of Europe's ferroalloy works, stocks, and what alloys enter inside steel. <a href="#unknown">The list is below</a>.</li>
+  </ul>
+  <p class="note">EU figures are imports from outside the EU-27 by declared origin, net mass and value, from $se_comext. Production figures are $se_prodcom. <a href="data/README.md">Data tables and their sources</a>.</p>
+
+  <h2 id="imports">Europe's imports, by product, origin and member state</h2>
+  <p>The table answers one question: what the EU-27 bought from outside the EU in $eu_year, from whom, and which member state recorded it. Shares of origin are of mass; value shares differ where grades differ, and the leading origin of high-carbon ferrochromium had $hc_sa of the mass and $hc_sa_v of the value. The member state is the one whose statistics record the import, often a port. Trade between member states is left out.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU-27 imports of ferro-alloys and ores, $eu_year">
+    <table>
+      <caption>EU-27 imports from outside the EU in $eu_year: net mass in tonnes, value in million euros, euros per kilogram, the three leading declared origins and the three leading importing member states, each with its share of the product's mass. Eurostat Comext, update of 13 November 2026.</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col">Customs line</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">EUR per kg</th><th scope="col">Leading origins</th><th scope="col">Leading member states</th></tr></thead>
+      <tbody>
+$eu_imports_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Three origins outside the EU and close to it carry much of the trade. Norway supplied $fs_no of the ferrosilicon, $fm_no of the ferromanganese and $sm_no of the ferro-silico-manganese, and Iceland $fs_is of the ferrosilicon; both are in the European Economic Area and outside the customs union. Türkiye and Albania supply ferrochromium and chromium ore. Imports of chromium ore were $cro_kt thousand tonnes, $cro_sa of it from South Africa and $cro_tr from Türkiye, and of manganese ore $mno_kt thousand tonnes, $mno_fr of it recorded by France, where the register below lists manganese-alloy plants at Dunkirk. Ferrovanadium imports were $fv_t tonnes, against exports of $fv_exp tonnes, so the EU was a net exporter in $eu_year; ferromolybdenum imports were $mo_t tonnes. Ferrochromium exports, all carbon classes, were $fc_exp thousand tonnes. $se_comext.</p>
+
+  <h2 id="lines">What the customs lines hold</h2>
+  <h3>Ferrochromium: carbon classes, not chromium</h3>
+  <p>The Combined Nomenclature splits ferrochromium into five lines by carbon content. None records chromium content, and no line separates charge chrome, the lower-grade kind, from high-carbon ferrochromium proper. In $eu_year the line above 6% carbon held $hc6 of high-carbon tonnage and entered at EUR $fc6_uv a kilogram, against EUR $fc4_uv for the line at 4% to 6% carbon. $se_comext.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU ferrochromium imports by carbon line, $eu_year">
+    <table>
+      <caption>EU-27 imports of ferrochromium in $eu_year by Combined Nomenclature line: the carbon class the line defines, tonnes, euros per kilogram and the two leading origins with their share of the line's mass.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Carbon class</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR per kg</th><th scope="col">Leading origins</th></tr></thead>
+      <tbody>
+$eu_fc_rows
+      </tbody>
+    </table>
+  </div>
+  <p><span class="conf estimate">Modelled</span> Chromium in the $eu_year high-carbon imports. Each origin's tonnage is multiplied by the chromium content measured in US imports from that origin (the contents behind the world section below), which covers $fc_meas of the EU tonnage; the rest takes the middle of the US measurements. The central figure is $fc_c thousand tonnes of chromium. Setting every origin at the lower or upper edge of the industry association's range for the kind of alloy its content indicates gives $fc_lo to $fc_hi thousand tonnes. The association writes: “$q_icda_fc” The result rests on the assumption that each origin ships the EU the grade it ships the United States; EU customs records no content that could test it.</p>
+
+  <h3>Ferronickel: a line that also holds nickel pig iron</h3>
+  <p>The heading reads “Ferro-nickel”. Chapter 72 makes a ferro-alloy of an alloy in pigs, blocks, lumps or similar primary forms with at least 4% iron that meets one of its element tests, among them “a total of more than 10 % of other elements, excluding carbon”, and makes pig iron of an iron-carbon alloy with more than 2% carbon and “a total of not more than 10 % of other elements”. Nickel pig iron above 10% nickel is therefore declared under the ferronickel line, and the EU line has no split by grade. $s_wco_ch72</p>
+  <p>Indonesia's ore policy is dated in its own records. The ministry announced on 2 September 2019: $l_id_announce The regulation states: $l_id_force A WTO panel report on the European Union's complaint was circulated on 30 November 2022; $l_wto_appeal</p>
+  <p>In EU trade, Indonesian goods under the ferronickel line were $fn22 of tonnage in 2022, $fn24 in 2024 ($fn24_t tonnes, of which $fn_nl recorded by the Netherlands and $fn_it by Italy) and $fn25 in $eu_year ($fn25_t tonnes). They entered at EUR $fn_uv_id a kilogram in 2024, $fn_uv_ratio of the value of Brazilian ferronickel. <span class="conf estimate">Modelled</span> If both were priced at the same value per tonne of nickel, the Indonesian goods would hold about $fn_impl nickel, against 25.5% measured in US imports of Brazilian ferronickel. Payment terms for iron and for grade differ between products, so this is a cross-check and not a measurement. It lies between the 12.2% one Indonesian producer reports for its nickel pig iron and the 14.6% implied by USGS output estimates, which the world section uses. $se_comext</p>
+  <p>Japan's schedule splits the same heading at 33% nickel: code 010 reads “$q_jp_split”. In 2019 to 2024 between $jp_min and $jp_max of Japan's ferronickel tonnage entered under that code, and $jp_25 in 2025. Japan's imports come mostly from New Caledonia and Colombia, so the split shows how much of Japan's ferronickel imports is below 33% nickel, not of world trade; it does not isolate nickel pig iron. $se_japan_tariff · $se_japan_trade.</p>
+
+  <h3>Chromium ore: a grade the United States records and the EU does not</h3>
+  <p>The EU line for chromium ore has no grade. The US schedule splits it by chromic oxide (Cr<sub>2</sub>O<sub>3</sub>) content into lines 2610.00.0020 (not over 40%), 2610.00.0040 (over 40% and under 46%) and 2610.00.0060 (46% or more) and records the Cr<sub>2</sub>O<sub>3</sub> tonnage on each. The data now sit behind a key; the figures here were read on 25 November 2026. In 2024 US imports of South African ore under the middle line, $us_40_t tonnes, carried $us_40 Cr<sub>2</sub>O<sub>3</sub>. The upper line implies $us_46 for $us_46_t tonnes, above the 46% to 63% USGS calls typical of imported chromite, so that record cannot be used. $se_census_hts</p>
+  <p><span class="conf estimate">Modelled</span> At the $ore_g Cr<sub>2</sub>O<sub>3</sub> average grade USGS assumes, and with chromium 68.42% of Cr<sub>2</sub>O<sub>3</sub> by atomic mass, the EU's $cro_kt thousand tonnes of chromium ore imported in $eu_year held about $ore_c thousand tonnes of chromium. At the lowest and highest edges of the grade bands USGS gives for the two main suppliers' output, $ore_glo and $ore_ghi, the figure is $ore_lo to $ore_hi thousand tonnes. $se_usgs_myb_chromium_2023</p>
+
+  <h3>Metal contents in practice</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Metal contents used on this page and their class">
+    <table>
+      <caption>The contents used on this page, what each rests on, and its class.</caption>
+      <thead><tr><th scope="col">Content</th><th scope="col">Value</th><th scope="col">What it is</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Chromium in South African ferrochromium</th><td>48.9%</td><td>US imports, 2024, gross and contained weight</td><td>measurement (US customs)</td></tr>
+        <tr><th scope="row">Chromium in charge chrome; in high-carbon ferrochromium</th><td>45% to 56%; 60% to 70%</td><td>“typically”, industry association</td><td>association statement</td></tr>
+        <tr><th scope="row">Nickel in Indonesian goods under the ferronickel line</th><td>12.2%; 14.6%; about $fn_impl</td><td>one producer's report; USGS output estimates; EU unit values</td><td>company statement; estimate; Modelled</td></tr>
+        <tr><th scope="row">Nickel in Brazilian ferronickel</th><td>25.5%</td><td>US imports, 2024</td><td>measurement (US customs)</td></tr>
+        <tr><th scope="row">Cr<sub>2</sub>O<sub>3</sub> in South African chromium ore</th><td>$us_40</td><td>US imports, 2024, line over 40% and under 46%</td><td>measurement (US customs)</td></tr>
+        <tr><th scope="row">Cr<sub>2</sub>O<sub>3</sub> in chromite, average</th><td>$ore_g</td><td>conversion assumption in the USGS yearbook</td><td>assumption</td></tr>
+        <tr><th scope="row">Niobium in ferroniobium</th><td>65% (60% to 70%)</td><td>USGS</td><td>assumption</td></tr>
+        <tr><th scope="row">Chromium in stainless steel</th><td>at least 10.5%</td><td>customs definition and industry association</td><td>legal definition</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="production">Europe's own production and plants</h2>
+  <p>Production statistics answer how much each member state sold; most cells are confidential because one or two plants make each alloy. The table gives the EU-27 total as Eurostat publishes it, with its flag, and the member states published or withheld in 2025. Rounded totals carry a rounding base as large as the figure in some years, so year-to-year changes in them are not trends.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU-27 sold production of ferro-alloys, 2021 to 2025">
+    <table>
+      <caption>EU-27 sold production, tonnes, 2021 to 2025, with Eurostat's flags and rounding bases; the countries with a published quantity in 2025 (tonnes) and those whose 2025 figure is confidential, Norway and Iceland included where Eurostat reports them. PRODCOM lists DS-059358 (to 2024) and DS-059367 (2025).</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col">Published, 2025</th><th scope="col">Confidential, 2025</th></tr></thead>
+      <tbody>
+$eu_pc_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Two cells need a reader's care. Finland's ferrochromium sales are published: $fi_pc25 tonnes in 2025. For 2024 Eurostat prints $fi_pc24_kg kilograms, a thousandth of the neighbouring years; read as tonnes, about 374,000, close to the company's 398,000 tonnes and USGS's 389,000 for 2024; the EU total for 2024 is rounded to 100,000 tonnes and is lower than Finland alone in the other years. The record does not say why. Production statistics also cover Iceland: its ferrosilicon sales were 104,082 tonnes in 2024 and 98,743 tonnes in 2025. Norway's figures are confidential. $se_prodcom</p>
+  <p>USGS compiles output by country and alloy, partly from estimates. Its 2022 edition gives the following for the European producers.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Ferro-alloy output by country, 2019 to 2022">
+    <table>
+      <caption>Ferro-alloy output by country and alloy, tonnes gross weight, 2019 to 2022, and the years USGS marks as estimated. EU members, Norway and Iceland, and the neighbours that supply EU imports. USGS Minerals Yearbook 2022, ferroalloys, table 8. Later editions revise some figures: Greece's 2022 ferronickel is 6,881 tonnes in the 2024 edition.</caption>
+      <thead><tr><th scope="col">Country and alloy</th><th scope="col" class="n">2019</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">Estimated</th></tr></thead>
+      <tbody>
+$eu_usgs_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">$se_usgs_feall_2022.</p>
+  <h3>Plant register</h3>
+  <p>The register lists the plants that make these alloys in the EU, Norway and Iceland, and the neighbouring plants whose output appears in EU imports. Capacity and output are in separate columns; capacity is never output. Where a plant publishes nothing, the cell says so.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Ferro-alloy plants in and around the EU">
+    <table style="min-width:64rem">
+      <caption>Plants, status with dates, nameplate capacity (tonnes a year) and its basis, latest published output (tonnes) and its basis, feed, and class of the evidence. Numbered links go to the sources.</caption>
+      <thead><tr><th scope="col" style="min-width:12rem">Operator, plant</th><th scope="col">Alloys</th><th scope="col" style="min-width:16rem">Status</th><th scope="col" class="n">Capacity</th><th scope="col">Capacity basis</th><th scope="col" class="n">Latest output</th><th scope="col">Output basis</th><th scope="col">Feed</th><th scope="col">Class and sources</th></tr></thead>
+      <tbody>
+$eu_plant_rows
+      </tbody>
+    </table>
+  </div>
+  <p>No ferroniobium plant appears in the register. The Commission's 2020 factsheet states: “$q_fenb_eu” Production statistics nevertheless record ferro-niobium sales in 2025: confidential for France and Sweden, and 487 tonnes for Slovakia with the value withheld. No source read explains them. $se_crm2020_factsheets</p>
+
+  <h2 id="episodes">Four dated episodes</h2>
+  <h3>Energy prices, October 2021 to February 2023</h3>
+  <p>The dated statements come first, then what the records show. On 26 November 2021 Ferroglobe wrote: $q_ferroglobe21 In September 2022 a group of associations wrote that $q_eurometaux On 6 September 2022 Outokumpu announced: $q_outokumpu A month later it said that $q_outokumpu_b Elkem announced on 19 December 2022: $q_elkem22 and on 2 February 2023: $q_elkem23 Ferroglobe announced on 9 May 2023: $q_ferroglobe23 The Commission's crisis framework for state aid of March 2022 lists the sector by name: $l_crisis</p>
+  <p>These published series fell. Tornio's ferrochromium went from 515,000 tonnes in 2021 to 430,000 in 2022 and 390,000 in 2023. The Slovak plant of OFZ made 117,800 tonnes of ferro-alloys in 2021, 37,100 in 2022 and 4,700 in 2023, and its report for 2022 states that it temporarily interrupted production in the second half of the year because of electricity prices. USGS has Spain's ferro-silico-manganese at 78,000 tonnes in 2021 and 53,000 in 2022, and Slovakia's at 48,590 and 4,000.</p>
+  <p>The import record for the same years: from 2021 to 2022 EU import tonnage of ferrosilicon $en_fs_kg, of ferro-silico-manganese $en_sm_kg, of high-carbon ferrochromium $en_hc_kg and of ferromanganese $en_fm_kg, while value per kilogram rose by $en_fs_uv, $en_sm_uv, $en_hc_uv and $en_fm_uv. The record shows the two movements together and does not show what EU steelmakers used in place of the lost output. $se_comext</p>
+
+  <h3>Russia: the import ban on ferro-alloys</h3>
+  <p>The EU's 2022 ban on Russian iron and steel products did not list heading 7202. Ferro-alloys were added on 18 December 2023 by Council Regulation (EU) 2023/2878: $l_ban It entered into force on 19 December 2023, and $l_winddown The United Kingdom banned Russian ferro-alloys from 15 December 2023; the United States raised its duty on seven ferro-alloy lines of Russian origin to 35% from 27 July 2022, and on these and ferrovanadium to 70% from 1 April 2023. $l_us70</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports of ferrochromium of Russian origin, 2021 to $eu_year">
+    <table>
+      <caption>EU-27 imports of ferrochromium of declared Russian origin: tonnes and share of each kind's mass, 2021 to $eu_year.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Low-carbon, tonnes</th><th scope="col" class="n">Share</th><th scope="col" class="n">High-carbon, tonnes</th><th scope="col" class="n">Share</th></tr></thead>
+      <tbody>
+$eu_ru_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_russia</div>
+    <figcaption class="note">Ferrochromium of declared Russian origin entering the EU-27, thousand tonnes by quarter, January 2022 to $eu_last_month. The ban was adopted on 18 December 2023; contracts concluded before 19 December 2023 could be executed until 20 December 2024. Eurostat Comext.</figcaption>
+  </figure>
+  <p>In March 2022 alone $ru_mar22 tonnes of Russian ferrochromium entered. In 2024, the wind-down year, the Netherlands recorded $ru_nl24 of the Russian low-carbon tonnage. From December 2024 to $eu_last_month, $ru_after_tot tonnes of ferrochromium were declared of Russian origin, in $ru_after_m months, at most $ru_after_max tonnes in a month. In $eu_year Türkiye supplied $ru_tr25 of the EU's low-carbon ferrochromium, Kazakhstan $ru_kz25 and Brazil $ru_br25. $se_comext</p>
+
+  <h3>South Africa and Zimbabwe, 2024 to 2025</h3>
+  <p>The industry association's regional figures for 2025 put ferrochromium output in South Africa and Zimbabwe at $icda_sz thousand tonnes, 48% less than in 2024 (an association figure, read on 25 November 2026). The EU's imports from the two countries moved the other way: $so24 thousand tonnes of high-carbon ferrochromium in 2024 and $so25 thousand in $eu_year, $so_sh25 of the year's high-carbon imports. The Netherlands recorded $so_nl24 tonnes from them in 2024 and $so_nl25 in $eu_year; Belgium $so_be24 and $so_be25. The records read do not show why the two series differ. $se_icda · $se_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="High-carbon ferrochromium from South Africa and Zimbabwe by member state">
+    <table>
+      <caption>EU imports of high-carbon ferrochromium of South African or Zimbabwean origin by importing member state, tonnes, 2024 and $eu_year.</caption>
+      <thead><tr><th scope="col">Member state</th><th scope="col" class="n">2024</th><th scope="col" class="n">$eu_year</th></tr></thead>
+      <tbody>
+$eu_so_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h3>The ferro-alloy safeguard of 18 November 2025</h3>
+  <p>The Commission opened an investigation on 19 December 2024: $q_commission24 The measure was adopted and entered into force on 18 November 2025: $l_sg The Commission explains the level: $l_sg_level On Norway and Iceland it records that $l_sg_eea On the day of adoption it wrote: $q_commission25 The measure expires on 17 November 2028; a review was opened on 13 November 2026. Ferrochromium, ferronickel, ferrovanadium, ferromolybdenum and ferroniobium are outside it.</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_safeguard</div>
+    <figcaption class="note">EU-27 imports by declared origin, thousand tonnes, December 2024 to September 2025 (grey) and December 2025 to $eu_last_month (teal), the first ten full months of the measure against the same months a year earlier. Eurostat Comext.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Imports before and after the safeguard">
+    <table>
+      <caption>EU-27 imports, tonnes, December 2024 to September 2025 and December 2025 to $eu_last_month, and the change.</caption>
+      <thead><tr><th scope="col">Product and origin</th><th scope="col" class="n">Dec 2024 to Sep 2025</th><th scope="col" class="n">Dec 2025 to Sep 2026</th><th scope="col" class="n">Change</th></tr></thead>
+      <tbody>
+$eu_sg_rows
+      </tbody>
+    </table>
+  </div>
+  <p>In the ten months, imports of ferrosilicon were $sg_fs than a year earlier, those from Iceland $sg_fs_is and from Norway $sg_fs_no; of ferromanganese $sg_fm, from Norway $sg_fm_no; of ferro-silico-manganese $sg_sm, from Norway $sg_sm_no and from other origins $sg_sm_oth. Norwegian ferromanganese entered at EUR $sg_fm_uva a kilogram against EUR $sg_fm_uvb a year earlier, and Norwegian ferro-silico-manganese at EUR $sg_sm_uva against EUR $sg_sm_uvb. In 2024 Norway and Iceland had $sg_eea24 of EU imports of the three alloys by mass; the Commission gives 47.4% for the wider product scope of the measure. Companies wrote about the period: Elkem on 20 October 2025, $q_elkem25; Ferroglobe on 17 February 2026, $q_ferroglobe26; Elkem on 10 February 2026, $q_elkem26; Eramet, of silicomanganese prices in Europe, $q_eramet_price and $q_eramet The record shows the timing; it does not separate the measure from demand, prices or curtailments.</p>
+
+  <h3>Dated statements</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Dated statements quoted on this page">
+    <table>
+      <caption>Every company, association and official statement quoted on this page, by date, with its class.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Body</th><th scope="col">Class</th><th scope="col" style="min-width:20rem">Words</th></tr></thead>
+      <tbody>
+$eu_stm_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="misses">What the customs lines miss</h2>
+  <p>Alloying metals also enter inside steel. Stainless steel is defined in the customs chapter by its chromium: “$q_stainless_def” The EU imported $st_imp million tonnes of stainless steel under headings 7218 to 7223 in $eu_year, against $st_imp23 million in 2023, and exported $st_exp million. Stainless steel of Indonesian origin went from $st_id23 to $st_id thousand tonnes over the same years. $s_wco_ch72 $se_comext</p>
+  <p><span class="conf estimate">Modelled</span> At the legal minimum of 10.5% chromium the $eu_year imports held $st_lo thousand tonnes of chromium; at 16%, the lower limit of the two stainless grades in the grade table below, $st_c thousand; at their upper limit of 18%, $st_hi thousand. That range brackets the $fc_c thousand tonnes of chromium Modelled for high-carbon ferrochromium imports. Nickel cannot be estimated the same way: the grades range from under 1% nickel to 14%, and no record gives the mix of imports. Alloy steels, tools, machinery and vehicles carry further metal that no line records.</p>
+
+  <h2 id="recycling">Recycling in the EU</h2>
+  <p>The Commission's criticality studies give an end-of-life recycling input rate for each material. Its definition: “$q_crm_def” It counts old scrap only, functionally recycled, against all EU supply of the material. USGS gives, for the United States, recycled metal as a share of apparent consumption or supply. The two are different ratios, so the two 21% figures for chromium measure different things.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU end-of-life recycling input rates">
+    <table>
+      <caption>EU end-of-life recycling input rate in the Commission's 2023 and 2020 studies, and the US figure USGS gives for 2025, per cent. The data years behind the EU rates are not stated in the reports.</caption>
+      <thead><tr><th scope="col">Material</th><th scope="col" class="n">EU, 2023 study</th><th scope="col" class="n">EU, 2020 study</th><th scope="col" class="n">US, 2025</th><th scope="col">Note</th></tr></thead>
+      <tbody>
+$eu_rec_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">$se_crm2023 · $se_crm2020.</p>
+
+
+  <h2 id="world">The world picture: mines, alloy trade and six markets</h2>
+  <p class="note">The sections from here to the trade table are those of 25 and 26 November 2026. They answer where each metal is mined and how much of six markets' imports came from the leading exporter. The contained-metal restatement in them applies US-measured contents to world exports where they exist, and USGS or assumed contents for Indonesian ferronickel, manganese ore and ferroniobium; the EU sections above use EU records where they exist.</p>
+  <p><strong>Finding of 25 November 2026.</strong> A world share does not tell an importer its own exposure. In $trade_year Indonesia shipped $ni_trade of traded ferronickel. China took $ni_cn_take of that trade, and Indonesia supplied $ni_cn of China's imports, $ni_eu of the EU's, none of the United States' and almost none of Japan's. Niobium is the clearest case of a single source among the six metals. Brazil mined $nb_mine of it in 2024, and in that year it was the largest supplier of ferroniobium to each of the six markets, with between $nb_low and $nb_high of their imports. $s_mcs_niobium $s_baci</p>
+
+  <h3>Where each metal is mined</h3>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Mine production of six alloying metals, 2024">
     <table>
       <caption>Mine production in 2024: the two largest producers and the world total. USGS, 2026 edition. Units differ by metal and are given in the last column.</caption>
@@ -45,10 +238,10 @@ $mine_rows
       </tbody>
     </table>
   </div>
-  <p>Niobium is the most concentrated at the mine, followed by vanadium. For chromium, manganese and molybdenum the largest producer has between $mo_mine and $cr_mine of output. These are mine shares. For chromium the alloy is mostly made in a different country from the mine. For vanadium, manganese and molybdenum the leading exporters of the alloy are not the leading miners, though export shares do not show where an alloy is made. For nickel, Indonesia leads at both stages. $s_mcs_niobium $s_mcs_vanadium $s_mcs_chromium $s_mcs_manganese $s_mcs_nickel $s_mcs_molybdenum</p>
+  <p>Niobium is the most concentrated at the mine, followed by vanadium. For chromium, manganese and molybdenum the largest producer has between $mo_mine and $cr_mine of output. These are mine shares. For chromium the leading alloy maker is not the leading miner: China made $cr_cn_fe of the world's ferrochromium in 2023 and took $cr_cn_ore of traded ore. For vanadium, manganese and molybdenum the leading exporters of the alloy are not the leading miners, though export shares do not show where an alloy is made. For nickel, Indonesia leads at both stages. $s_mcs_niobium $s_mcs_vanadium $s_mcs_chromium $s_mcs_manganese $s_mcs_nickel $s_mcs_molybdenum</p>
   <p class="note">The figures are estimates and are revised. For 2024, USGS first estimated China's vanadium output at $rev_v_old_t tonnes and a year later at $rev_v_new_t tonnes. For South Africa's chromium ore the two editions give $rev_cr_old_t and $rev_cr_new_t million tonnes. $s_mcs2025_vanadium $s_mcs2025_chromium</p>
 
-  <h2>Where each market buys its alloys</h2>
+  <h3>Where each market buys its alloys</h3>
   <p>The table sets the leading exporter's share of world trade beside the share that each of six markets bought from that exporter. Trade is by weight. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets.</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
     <table>
@@ -66,7 +259,7 @@ $exposure_rows
   <p>Three patterns appear. Ferroniobium has one pattern for everyone: Brazil was the largest supplier of all six markets in $trade_year. South Africa comes close for two other products, as the largest supplier of five of the six markets for both ferrochromium and manganese ore. Ferronickel has the highest world share in the table and the widest spread between buyers, from none to $ni_cn. For ferrovanadium and ferromolybdenum the leading exporter has $v_trade and $mo_trade of trade. $s_baci</p>
   <p class="note">Trade shares include re-exports. The Netherlands, China, Malaysia and Singapore, which mine little or no niobium, together appear with $nb_hubs of recorded ferroniobium exports, and that tonnage is counted a second time in the world total. India shows the effect: its imports were $in_t tonnes in $trade_year, $in_hubs of them through Singapore and Malaysia, and in $base_year Singapore was its largest recorded supplier with $in_base.</p>
 
-  <h2 id="content">The same trade in contained metal</h2>
+  <h3 id="content">The same trade in contained metal</h3>
   <p class="byline">Added 25 November 2026</p>
   <p>The tables above count tonnes of alloy. Alloys from different countries do not carry the same amount of metal, so a share of tonnage is not a share of metal. US customs records both the gross weight and the contained metal of ferroalloy imports, by country of origin, for every alloy here except ferroniobium. This section takes the content of US imports from each origin in $trade_year, or in the nearest year from 2022 to 2025 where the $trade_year flow was under 1,000 tonnes, and applies it to everything that origin exported in $trade_year. An origin with no usable US record takes the lowest and highest measured contents for the product, which gives a range. $s_census</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Trade restated in contained metal, 2024">
@@ -83,12 +276,13 @@ $content_rows
   <p>For the other alloys the conversion settles less. The leading shares of ferromanganese and ferromolybdenum barely move: India has $c_fm_lead of the tonnage and $c_fm_cont of the manganese, and South Korea $c_mo_lead of the tonnage and $c_mo_cont of the molybdenum. For ferroniobium the conversion cannot change a share, because one assumed content is applied to every origin. For ferrovanadium the content of most traded tonnage is unknown and the leading exporter's share could be anywhere from $c_fv_cont.</p>
   <p>Contained metal also allows a rough comparison with mining. The ferronickel traded in $trade_year carried about $c_ni_t million tonnes of nickel, about $c_ni_mine of the nickel mined that year. Ferrovanadium in trade carried $c_v_t thousand tonnes of vanadium, $c_v_mine of output, so most vanadium does not cross a border as ferrovanadium. Manganese ore in trade carried roughly $c_mn_ore_mine of the manganese mined. That figure is rough because the sources conflict: at USGS grades, South Africa's recorded ore exports carry $c_mn_sa times the manganese that USGS has it mining. Ore grade shifts shares there too: Gabon's higher-grade ore is $c_ga_gross of traded tonnage and $c_ga_cont of the manganese, and Ghana's lower-grade ore is $c_gh_gross of tonnage and $c_gh_cont. Ferroniobium in trade carried about $c_nb_t thousand tonnes of niobium at the 65% USGS assumes, or $c_nb_range thousand at the 60% to 70% it gives as the range, a figure inflated by the re-exports described above. $s_usgs_manganese $s_pp1802m</p>
   <p class="note">Limits. The content of an origin's exports to the United States is assumed to hold for its exports to everyone. Contents are for $trade_year where the flow was large enough and otherwise for 2022, 2023 or 2025, and the manganese ore grades are for 2023. US customs records no content for ferroniobium. Ferrovanadium is sold in several grades, from about 40% to 80% vanadium, and unmeasured origins take 45% to 80%. About half of traded ferromolybdenum comes from origins with no measurement. Chromium ore is not converted, because no reliable grade by origin was found. A record more than 15 points from the middle value for its code is treated as a reporting anomaly and left out.</p>
+  <p class="note">Added 13 December 2026: the EU section above converts the EU's chromium ore imports at the USGS average grade, with a range from the USGS grade bands, shows beside it the grade US customs records on its middle Cr<sub>2</sub>O<sub>3</sub> line, and gives the chromium in EU ferrochromium imports as a Modelled range.</p>
 
-  <h2>Niobium: two companies in Brazil and one in Canada</h2>
-  <p>USGS puts Brazil's share of 2024 mine output at $nb_mine. In its November 2026 outlook it writes: “$nb_producers” It estimates world mine capacity in 2025 at $nb_capacity tonnes a year, $nb_cap_br of it in Brazil and $nb_cap_ca in Canada. So the old description of niobium as one mine was not accurate: there are two main producing companies in Brazil, and USGS records a third that made $taboca_t tonnes of niobium and tantalum alloys in 2022. One of the two is much the larger. It reports sales of $cbmm_sales tonnes of ferroniobium equivalent in 2025 and a capacity of $cbmm_cap tonnes a year in the same unit, and writes that “$cbmm_quote”. The other reports $cmoc_t tonnes of niobium in 2025. Ferroniobium is about 65% niobium, so the company figures and the USGS figures, which are in tonnes of niobium, are in different units, and no source read gives the companies' shares on one basis. The level of world output is also less firm than the share: the USGS yearbook for 2022 gives $nb_myb_world tonnes of niobium worldwide and $nb_myb_brazil in Brazil, well below its annual summaries. Both series put Brazil at about nine-tenths. $s_outlook $s_myb_niobium $s_cbmm $s_cmoc</p>
+  <h3>Niobium: two companies in Brazil and one in Canada</h3>
+  <p>USGS puts Brazil's share of 2024 mine output at $nb_mine. In its November 2026 outlook it writes: “$nb_producers” It estimates world mine capacity in 2025 at $nb_capacity tonnes a year, $nb_cap_br of it in Brazil and $nb_cap_ca in Canada. So the old description of niobium as one mine was not accurate: there are two main producing companies in Brazil, and USGS records a third that made $taboca_t tonnes of niobium and tantalum alloys in 2022. One of the two is much the larger. It reports sales of $cbmm_sales tonnes of ferroniobium equivalent in 2025 and a capacity of $cbmm_cap tonnes a year in the same unit, and writes that “$cbmm_quote”. The other reports $cmoc_t tonnes of niobium in 2025. Ferroniobium is about 65% niobium, so the larger company's figures, in ferroniobium equivalent, and the other company's and USGS's, in tonnes of niobium, are in different units, and no source read gives the companies' shares on one basis. The level of world output is also less firm than the share: the USGS yearbook for 2022 gives $nb_myb_world tonnes of niobium worldwide and $nb_myb_brazil in Brazil, well below its annual summaries. Both series put Brazil at about nine-tenths. $s_outlook $s_myb_niobium $s_cbmm $s_cmoc</p>
   <p>Brazil's share of recorded ferroniobium trade, $nb_trade in $trade_year and $nb_trade_base in $base_year, is lower than its share of mining. One reason is the re-exports described above. China took $nb_cn_take of recorded ferroniobium trade in $trade_year and bought $nb_cn of it from Brazil. The United States bought $nb_us from Brazil and the rest almost wholly from Canada. $s_baci</p>
 
-  <h2>Chromium: the ore is mined in one place and the alloy made in another</h2>
+  <h3>Chromium: the leading miner and the leading alloy maker differ</h3>
   <p>South Africa mined $cr_mine of the world's chromium ore in 2024 and shipped $cr_ore_trade of the ore that was traded. China took $cr_cn_ore of traded ore and smelts it into ferrochromium. USGS estimates that China made $cr_cn_fe of the world's ferrochromium in 2023.</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Ferrochromium production, 2023">
     <table>
@@ -102,18 +296,18 @@ $ferrochrome_rows
   <p>Later figures are higher. The OECD, publishing the industry association's figures, puts China at $cr_oecd_cn of 2024 output, which it estimates at about $cr_oecd_total million tonnes. The association's regional figures for 2025, added up here, put China at about $cr_cn_fe_2025 and show output in South Africa and Zimbabwe falling by $cr_sa_change% in the year. The 2025 share is this note's own sum, because the association prints no total. The three figures come from two sources with different world totals, so they show a direction and are not one series. China also imported $cr_cn_fe_imports million tonnes of ferrochromium in $trade_year. South Africa is the largest exporter of ferrochromium as well, with $cr_fe_trade of trade, and Kazakhstan is the largest supplier of Japan ($cr_jp). $s_myb_chromium $s_oecd_raw $s_icda $s_baci</p>
   <p>The sources do not agree on every figure. South Africa's ore exports in the trade record for $trade_year, $cr_sa_x million tonnes, are larger than the USGS figure for its mine output, $cr_sa_out million. The industry association's figures give South Africa $cr_oecd_sa_ore of chrome ore output in 2024 and, added up here, $cr_icda_sa of about $cr_icda_total million tonnes in 2025, both well above the USGS share. The OECD report prints the association's figure and the USGS one side by side. On policy, the OECD writes that “$cr_restrictions” and that “$cr_exports” USGS, in February 2026, speaks of “$cr_potential” The OECD also writes: “$cr_use”. USGS writes: “$cr_sub” Stainless steel is defined by its chromium: “$cr_stainless” $s_oecd_outlook $s_mcs_chromium $s_worldstainless</p>
 
-  <h2>Vanadium: a co-product of steelmaking</h2>
+  <h3>Vanadium: a co-product of steelmaking</h3>
   <p>China produced $v_mine of the world's vanadium in 2024 on the USGS figures, which leave out secondary supply. Most vanadium is not mined for itself. USGS writes: “$v_coproduct” The industry association puts steelmaking slag at about $v_slag of world vanadium supply, mines worked for vanadium at about $v_primary and secondary sources at about $v_secondary. Supply therefore follows the output of particular steelworks. In ferrovanadium trade $fv_1 and $fv_3, which mine no vanadium, are first and third, and $fv_2 is second. In the United States, “$v_us_use” No world figure for the share of vanadium used in steel was found. $s_mcs_vanadium $s_vanitec</p>
 
-  <h2>Nickel: Indonesia's alloy goes to China</h2>
+  <h3>Nickel: Indonesia's alloy goes to China</h3>
   <p>Indonesia mined $ni_mine of the world's nickel in 2024. The OECD writes that “$ni_ban” and that “$ni_refined”, citing a newspaper for the second figure. The trade record shows what followed. World trade under the ferronickel code rose from $ni_world_base million tonnes in $base_year to $ni_world million in $trade_year, by weight of alloy. Indonesia's share of it went from $ni_trade_base to $ni_trade, and China took $ni_cn_take of the total. The other five markets bought much smaller tonnages. India and South Korea also bought mainly from Indonesia, the EU bought $ni_eu of its imports there, and the United States and Japan almost nothing. $s_mcs_nickel $s_oecd_outlook $s_baci</p>
   <p>Stainless steel took $ni_stainless of nickel in first use in 2024 and batteries $ni_batteries, on the industry association's figures. USGS gives a figure for the United States only: “$ni_us_use” $s_nickel_institute $s_mcs_nickel</p>
 
-  <h2>How much is used, and what can replace it</h2>
+  <h3>How much is used, and what can replace it</h3>
   <p>World and US figures differ. For niobium, USGS gives the US split: “$nb_us_use” For the world it reports, from market consultancies, that “$nb_world_use” in 2022. The previous version of this page gave the US figure as if it were the world's. $s_mcs_niobium $s_myb_niobium</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Alloy content of four steel grades">
     <table>
-      <caption>Content of five alloying metals in common steel grades, per cent by weight. Limits from producer data sheets, an alloy database and, for A572, the standard's own page as shown for its 2012 edition. A dash means no limit for that metal was read in the source. Manganese, not shown, is limited to 2% or less in the first three grades.</caption>
+      <caption>Content of five alloying metals in common steel grades, per cent by weight. Limits from producer data sheets, an alloy database and, for A572, the standard's own page as shown for its 2012 edition. A dash means no limit for that metal was read in the source. Manganese, not shown, is limited to 2% or less in the first three grades. The table answers how much of each metal these grades may contain; it does not say what steel shipped in Europe contains.</caption>
       <thead><tr><th scope="col">Grade</th><th scope="col" class="n">Chromium</th><th scope="col" class="n">Nickel</th><th scope="col" class="n">Molybdenum</th><th scope="col" class="n">Vanadium</th><th scope="col" class="n">Niobium</th><th scope="col">Source</th></tr></thead>
       <tbody>
 $grade_rows
@@ -124,11 +318,11 @@ $grade_rows
   <p>Substitution is possible for some metals and not for others. For chromium in stainless steel and for manganese USGS states that there is none: “$mn_sub” For molybdenum: “$mo_sub” Niobium and vanadium can partly replace each other. USGS lists “$nb_sub” among substitutes for niobium and warns that “$nb_sub_caveat”. The standard for one common structural steel leaves the choice to the steelmaker: “$a572_scope” The change is not quick. A USGS paper on vanadium says: “$v_sub” It adds that “$v_sub_time”. $s_mcs_manganese $s_mcs_molybdenum $s_mcs_niobium $s_astm_a572 $s_pp1802u</p>
   <p>USGS gives recycling shares for the United States only. In 2025 recycled chromium was 21% of apparent consumption there and nickel from scrap about 60%. Of the niobium recycled, USGS writes that “$nb_recycling”, and of molybdenum that the amount “$mo_recycling”. These metals are recovered inside steel scrap and not as separate metals. $s_mcs_chromium $s_mcs_nickel $s_mcs_niobium $s_mcs_molybdenum</p>
 
-  <h2>The main inputs of steel are concentrated in trade as well</h2>
+  <h3>The main inputs of steel are concentrated in trade as well</h3>
   <p>The previous version of this page said that iron ore and coking coal “are everywhere”. Iron ore is mined in many countries: Australia had $ore_au of 2024 output and Brazil $ore_br. Trade is narrower. In 2025 Australia shipped $ore_x_au of the iron ore that crossed a border and Brazil $ore_x_br, together $ore_two, and China took $ore_m_cn of imports. For coking coal, Canadian government figures give Australia $coal_au_mt of the $coal_total million tonnes exported in 2024, or $coal_au, followed by Russia ($coal_ru), the United States ($coal_us) and Mongolia ($coal_mn). The Australian government's own table for the same year differs: a world total of $coal2_world million tonnes, with Mongolia second at $coal2_mn and Russia fourth at $coal2_ru. For scrap, the OECD reports that “$scrap”. $s_mcs_iron_ore $s_req $s_nrcan $s_oecd_outlook</p>
 
-  <h2>What the customs records cover</h2>
-  <p>Customs records ferroalloys by gross weight, and their metal content varies. Ferroniobium is about 65% niobium. Ferrovanadium is sold in grades from about 40% to 80% vanadium. The ferronickel code is headed “Ferro-nickel”. Under the chapter's definition an iron alloy with more than 10% of alloying elements is a ferro-alloy, so nickel pig iron above that grade is recorded there and lower grades count as pig iron. The tonnage under the code is therefore far larger than the nickel it carries. Two things cannot be separated at this level of the classification: ores of niobium, tantalum and vanadium share one code, and coking coal shares a code with other bituminous coal. The table below shows trade by value for four codes. $s_wco_ch72 $s_wco_ch26 $s_wco_ch27</p>
+  <h3>What the customs records cover</h3>
+  <p>Customs records the weight of the whole alloy, and its metal content varies. Ferroniobium is about 65% niobium. Ferrovanadium is sold in grades from about 40% to 80% vanadium. The ferronickel code is headed “Ferro-nickel”. Under the chapter's definition a primary-form alloy with at least 4% iron and more than 10% of other elements, such as nickel, is a ferro-alloy, so nickel pig iron above that grade is recorded there, and lower grades with more than 2% carbon count as pig iron. The tonnage under the code is therefore far larger than the nickel it carries. Two things cannot be separated at this level of the classification: ores of niobium, tantalum and vanadium share one code, and coking coal shares a code with other bituminous coal. (Added 13 December 2026: the Combined Nomenclature has a coking-coal line of its own, 2701 12 10.) The table below shows trade by value for four codes. $s_wco_ch72 $s_wco_ch26 $s_wco_ch27</p>
   <div class="panel">
     <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
@@ -142,19 +336,27 @@ $trade_rows
     </div>
   </div>
 
-  <h2>What remains open</h2>
-  <p>Mine shares and trade shares are measured. Several things are not. The share of each company in niobium supply is not published on one basis. No world figure was found for the share of vanadium, manganese or molybdenum that goes into steel. Stocks of ferroalloys held by steelmakers and traders are not published, so this note says nothing about how long an interruption could be absorbed. It makes no estimate of the effect of an interruption on steel output. The metal content of Indonesian ferronickel exports, of ferroniobium, of most traded ferrovanadium and of about half of traded ferromolybdenum is not measured.</p>
+  <h2 id="unknown">What is not known</h2>
+  <ul class="plain">
+    <li><strong>Content.</strong> EU customs records no chromium content for ferrochromium and no nickel content for ferronickel; the contained-metal figures above are Modelled. The US records content, behind a key since late 2026; Japan's records split ferronickel at 33% nickel only.</li>
+    <li><strong>Plant output.</strong> Output by plant is published for Tornio, Weisweiler, Vargön, Czech Vanadium, OFZ and Eramet's Norwegian plants taken together. For Ferroglobe's Spanish and French plants, Elkem's Norwegian plants, Treibacher and Molymet Belgium no plant output was found, and production statistics are confidential for most of them.</li>
+    <li><strong>Stocks and use.</strong> Stocks of ferro-alloys held by steelmakers and traders are not published, nor is consumption by member state, so the page says nothing about how long an interruption could be absorbed and makes no estimate of its effect on steel output.</li>
+    <li><strong>Origins behind the hubs.</strong> The Netherlands and Belgium record most imports; where the goods are used is not in the trade record.</li>
+    <li><strong>World.</strong> The share of each company in niobium supply is not published on one basis. No world figure was found for the share of vanadium, manganese or molybdenum that goes into steel.</li>
+  </ul>
+  <p class="note">The paragraph this list replaces, as published on 25 November 2026: “Mine shares and trade shares are measured. Several things are not. The share of each company in niobium supply is not published on one basis. No world figure was found for the share of vanadium, manganese or molybdenum that goes into steel. Stocks of ferroalloys held by steelmakers and traders are not published, so this note says nothing about how long an interruption could be absorbed. It makes no estimate of the effect of an interruption on steel output. The metal content of Indonesian ferronickel exports, of ferroniobium, of most traded ferrovanadium and of about half of traded ferromolybdenum is not measured.”</p>
 
   <h2>Revision note · 25 November 2026</h2>
   <p>The previous overview was headed “Steel is abundant; the metals that make it strong are not”. It described niobium as coming from essentially one Brazilian mine and one company, gave 77% as the share of niobium used in steel, which is the US figure, showed China at 60% of ferrochromium without a source, left out nickel, and said iron ore and coking coal were everywhere. This revision uses the published tables for six metals, adds trade by weight for six importing markets, and separates world figures from US ones. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
   <p>Later the same day a section was added that restates the trade in contained metal. It uses the content of each origin's alloys as measured in US import records where such records exist, and USGS figures elsewhere.</p>
   <p>On 26 November 2026 the OECD report on steelmaking raw materials, which had not opened the day before, was read, and its 2024 shares of ferrochromium and chrome ore output were added.</p>
+  <p>On 13 December 2026 the page was rebuilt around Europe's own records. Added: EU imports by customs line, origin and member state for 2019 to 2025 and by month to September 2026; the ferrochromium carbon lines and the ferronickel line read with Japan's and the United States' finer lines; Modelled chromium in EU ferrochromium and chromium ore imports; EU production statistics and USGS output by country; a plant register; four dated episodes (energy prices from 2021, the Russian import ban, the South African and Zimbabwean output fall, the 2025 safeguard); chromium inside imported stainless steel; and the EU recycling rates. The title and the world sections are unchanged. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
 
   <h2>Sources and downloads</h2>
   <ul>
 $references
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/steel_chain.json">evidence and calculations</a>, the <a href="content_inputs.json">metal content by origin</a>, the <a href="out/steel_exposure.json">trade by weight and by market</a> and the <a href="out/steel_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/steel_chain.json">evidence and calculations</a>, the <a href="content_inputs.json">metal content by origin</a>, the <a href="out/steel_exposure.json">trade by weight and by market</a> and the <a href="out/steel_trade.json">frozen trade extract by value</a> give the underlying data. The tables of 13 December 2026 are in <a href="data/README.md">data/</a>, written by <code>pull_europe_steel.py</code> from Eurostat downloads or transcribed from the sources named in each file. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../chromium-chain/chromium-chain">Chromium chain</a><br><a href="../vanadium-chain/vanadium-chain">Vanadium chain</a><br><a href="../steel-chain/steel-chain">Steel chain</a></div><div><h4>Evidence</h4><a href="out/steel_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

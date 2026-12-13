@@ -1,71 +1,56 @@
 # Data-centre deployment study
 
-Evidence and model version dated 24 November 2026. The
-[claim register](PRODUCTION.md) audits the previous article, records the
-sources and grades each use of evidence. The [article](data-centre-chain.html)
-includes its findings and tables in the initial HTML. The trade controls
-let readers explore older years after the data load.
+Evidence review dated 13 December 2026. The [claim register](PRODUCTION.md) gives the
+disposition of every claim of the earlier versions and lists the sources opened. The
+[article](data-centre-chain.html) carries all findings and tables in its HTML.
 
 ## Reproduce the article
 
-From the repository root:
+From the repository root, offline:
 
 ```text
 python data-centre-chain/record_data_centre.py
-python -m http.server 8765
+python -m pytest data-centre-chain -q
 ```
 
-Open [the local study](http://localhost:8765/data-centre-chain/data-centre-chain.html).
-The builder uses [article.html.in](article.html.in), the checked-in transformer
-study and the published [customs extract](out/data_centre_trade.json). It writes
-the static article and [machine-readable evidence](out/data_centre_chain.json).
-The customs extract uses CEPII BACI V202601, HS02 through 2016 and HS17 from
-2017. The central `build_chain_trade.py` regenerates the customs data with the
-original archives available.
+`record_data_centre.py` reads, all inside this folder or the repository:
 
-## Commissioning model
+- `evidence_inputs.json`: sources, transcribed figures and exact quotations (translations marked);
+- `data/lines.json`: the 32 CN lines with legal text, validity dates and basket verdict;
+- `data/eu_imports.json`: EU-27 imports from outside the EU by line, origin and member state;
+- `data/ireland_cso.csv`, `data/eurostat_dc_electricity.csv`, `data/prodcom.json`, `data/lead_times.csv`;
+- `out/data_centre_trade.json` (world exports, BACI) and `../out/buildout_study.json` (the Atlas transformer study);
+- `deployment_assumptions.json` through `project_readiness.py`, only to keep the superseded schedule on record.
 
-The [assumptions](deployment_assumptions.json) give the activity IDs, durations,
-prerequisites, capacity assumptions and scenario changes. Every duration is
-illustrative and measured in whole months from the assumed project start.
-The records from Memphis and Iver document individual milestones and do not
-supply those durations.
+It writes `data-centre-chain.html` and `out/data_centre_chain.json`. It stops with a plain
+message when a sentence would no longer match the numbers (for example if the CSO series stops
+rising every year, if the Netherlands stops being the largest importer of processing units, or
+if a quoted figure changes in `evidence_inputs.json`).
+
+## Calculations, one line each
+
+- Irish share: data-centre GWh divided by all metered GWh, checked against the CSO's rounded share.
+- Eurostat sum: member states with a 2024 value, added; called a partial sum, never an EU total.
+- Shares of imports: an origin's or member state's euros divided by the EU-27 extra-EU total for the year.
+- Value per item: euros divided by the supplementary quantity (number of items) of CN 8471 50 00.
+- Twelve-month sums: the latest twelve published months against the twelve before.
+- Lead times in weeks: converted to months at 52.18 weeks a year.
+- Illustration (Modelled): months from the date of a grid operator's statement to 1 January of the year it names.
+
+## Refreshing the data (network, run by hand; not part of the build)
 
 ```text
-python data-centre-chain/project_readiness.py
+python data-centre-chain/fetch_comext_lines.py --cache <folder outside the repository>
+python data-centre-chain/pull_comext_tables.py --cache <same folder>
+python data-centre-chain/pull_records.py --raw <folder of saved downloads>
 ```
 
-The script prints each activity's start and finish, the commissioning month,
-its calendar equivalent, critical activities, usable IT MW and the change
-relative to the indicated comparator. Its inputs and schedule algorithm
-are independent of the article renderer.
+`fetch_comext_lines.py` asks Eurostat's Comext API (no key) for each line in `data/lines.json`.
+`pull_comext_tables.py` checks that declared origins add up to the published extra-EU totals
+and that member states add up to the EU-27 total. `pull_records.py` copies the CSO, Eurostat,
+PRODCOM (from `../europe-own/data/data-centre-chain.json`) and lead-time records into `data/`.
 
-- **Boundary.** An accelerator-heavy data-centre phase with 100 MW of planned
-  IT load in an unspecified region. Accelerator logic and high-bandwidth
-  memory enter packaging before server delivery. The model allows work on
-  the facility, equipment and utility connection to overlap. It assumes
-  qualifying conditions for electrical and integrated acceptance.
-- **Power.** A design PUE of 1.25 approximates facility overhead at design load,
-  giving a requirement of 125 MW of facility power for 100 MW of IT load.
-  Usable IT capacity at commissioning is the minimum of installed IT power,
-  cooling capacity, target IT load and deliverable firm power divided by
-  design PUE. This simplifies how facility overhead varies with load. The
-  capacity calculation does not estimate annual electricity consumption.
-- **Schedule.** A task starts at the latest finish among its prerequisites,
-  or month zero when it has none. Its finish is that start plus its duration.
-  Integrated commissioning waits for electrical acceptance, cooling and
-  server and network installation. Tasks on tied longest paths all count as
-  critical. The model assumes permits and equipment specifications stay
-  compatible with the build and has no resource-sharing or financing model.
-- **Reliability.** Uninterruptible and backup power are assumed and tested as
-  part of the phase. Firm power denotes service deliverable under the assumed
-  utility agreement. The model does not assign an uptime target or a
-  redundancy class and gives no workload throughput forecast.
-- **Sensitivity.** The schedule tests all combinations of the input grid,
-  transformer and memory duration values. The displayed range is the minimum
-  and maximum across combinations. There is no statistical weighting. The
-  PUE comparison varies facility overhead independently. The reduced-power
-  example assumes approval at the reduced capacity on the same schedule.
+## Superseded
 
-See [research notes](NOTES.md) for boundaries when interpreting the trade
-and demand evidence.
+`project_readiness.py` and `deployment_assumptions.json` are the schedule model of
+24 November 2026. Its durations had no source; it is kept for the record and is no longer a finding.

@@ -18,7 +18,7 @@ BATCHES = [
 CODES = {
     "900110": {"title": "Optical fibres, bundles and cables (bare fibre)", "boundary": "Bare optical fibre; excludes finished telecom/subsea cable systems and repeaters."},
     "854470": {"title": "Optical fibre cables (sheathed)", "boundary": "Made-up optical fibre cables; routes through integrators; not subsea-system builders."},
-    "811292": {"title": "Germanium/gallium etc. (unwrought basket)", "boundary": "Shared 811292 basket — germanium (the fibre dopant) not separable; upstream context only."},
+    "811292": {"title": "Germanium/gallium etc. (unwrought basket)", "boundary": "Shared 811292 basket of minor metals; the six-digit code does not separate germanium (national tariff lines do); upstream context only."},
 }
 FORCE_ISO = {"490": "TW", "516": "NA"}
 FORCE_NAME = {"TW": "Taiwan", "NA": "Namibia",

@@ -4,11 +4,21 @@
   :root { --acc: #5a5a9c; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
   .table-wrap table { min-width: 34rem; }
-  .table-wrap th[scope="row"] { font-weight: 600; }
+  .table-wrap th[scope="row"] { font-weight: 600; min-width: 10rem; }
+  .table-wrap th[scope="rowgroup"] { text-align: left; background: rgba(14,124,116,.07); font-weight: 700; }
   .table-wrap caption { text-align: left; font-size: .8rem; color: var(--mut); padding: .3rem .5rem; }
+  .table-wrap td { vertical-align: top; }
   .case-grid h3 { margin-bottom: .45rem; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 32rem; max-width: 44rem; height: auto; }
+  ul.findings { padding-left: 1.1rem; }
+  ul.findings li { margin: .45rem 0; }
+  .cls { font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #15323a; white-space: nowrap; }
+  .badge { display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;vertical-align:.12em;text-decoration:none;white-space:nowrap;background:#efe9f6;color:#5b3a85 }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="draftbar" id="draftbar">Value Chains — a research layer of the Critical Materials Atlas</div>
@@ -18,11 +28,24 @@
   <div class="eyebrow">AI infrastructure · Deployment</div>
   <h1>What delays AI data-centre deployment?</h1>
   <p class="deck">An operating data centre needs compatible servers, electrical equipment, firm power and a completed facility. Which dependency sets the commissioning date varies by project.</p>
-  <p class="byline">Evidence review · <time datetime="2026-11-24">24 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="2026-12-13">13 December 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
   <p><strong>Research question.</strong> When do hardware, electrical equipment, utility service or construction determine when computing capacity can go into operation?</p>
-  <p>Electricity use is growing, and the IEA identifies grid access and semiconductor supply as risks. The Atlas found that transformers gained relative to heavy machinery. Against motors, pumps and compressors, the uncertainty was wide enough to include no difference. Public project records show individual gates, including firm power approval and planning permission.</p>
+  <p>This review replaces an earlier version whose own content was an assumed schedule and two project anecdotes. It now rests on records: the decisions by which European regulators, municipalities and grid operators ration new data-centre connections, official statistics of data-centre electricity use, the energy performance that data centres report to the EU, lead times published by grid operators, official bodies and manufacturers, and EU customs and production statistics for the equipment a data centre is built from.</p>
+
+  <h2>Findings</h2>
+  <ul class="findings">
+    <li>Data centres in Ireland used 7,663 GWh of metered electricity in 2025, 23% of all metered electricity in the state, against 1,240 GWh and 5% in 2015. <span class="cls">Official statistic</span></li>
+    <li>From 23 November 2021 a data centre seeking a connection in Ireland was assessed on its ability to bring on-site dispatchable generation or storage equal to or greater than its demand; since 12 December 2025 a new connection cannot be operational or reach its full import capacity without associated on-site or nearby generation. On 20 May 2026 the system operator wrote that “the greater Dublin region is considered fully constrained.” <span class="cls">Regulatory decision; system-operator statement</span></li>
+    <li>Amsterdam capped the growth of data-centre connections at 67 MW a year (670 MVA to 2030, as the policy writes it) in December 2020, and its revised policy states that there is now no room left for growth. Since 1 January 2024 a national rule allows data centres of 70 MW or more on over 10 ha in parts of two municipalities only. <span class="cls">Municipal and national decisions</span></li>
+    <li>Svenska kraftnät listed 8,200 MW of data-centre demand in its connection queue on 1 December 2026, 29% of all demand queued, and on 3 December 2026 paused decisions on new large connections until 30 June 2027. Energinet stated on 30 November 2026 that it cannot now sign connection agreements with new data centres in Denmark. <span class="cls">Grid-operator statements</span></li>
+    <li>The 681 data centres whose reports to the EU scheme the Commission considers reliable had an energy-weighted power usage effectiveness (PUE) of 1.36 in the first reporting period; member states with three or more reporters ranged from 1.15 to 1.66. The earlier version of this page assumed a design value of 1.25. <span class="cls">Reported data (European Commission)</span></li>
+    <li>European transmission operators put the lead time for power transformers of 245 to 420 kV at “at least 36 months” (30 October 2026). The earlier schedule on this page assumed 16 months for a transformer of unstated rating. <span class="cls">Grid-operator statement; assumption</span></li>
+    <li>EU imports of processing units, the customs line that holds servers, were worth EUR 19.9 billion in 2025 against EUR 8.8 billion in 2022, and EUR 33.0 billion in the twelve months to September 2026. The value per item rose from EUR 505 to EUR 1,263. <span class="cls">Official statistic</span></li>
+    <li>EU imports declared as liquid-dielectric transformers above 10 MVA were worth EUR 935 million in 2025, 55% of it of Chinese declared origin; the declared item counts do not fit the line's rating. EU sold production in the same size class was EUR 5,138 million. <span class="cls">Official statistics</span></li>
+    <li>The 27-case schedule of 24 November 2026 is withdrawn as a finding. An illustration now sets published equipment lead times beside grid-connection waits computed from operators' statements. <span class="cls">Modelled</span></li>
+  </ul>
 
   <h2>What must be ready for compute to operate</h2>
   <div class="chain">
@@ -31,9 +54,329 @@
     <div class="hop"><div class="n">Electrical equipment</div><div class="t">Transformers, switchgear, uninterruptible power and backup must be installed and tested.</div></div>
     <div class="hop"><div class="n">Facility and acceptance</div><div class="t">Permits, construction, cooling, hardware installation and integrated commissioning complete the phase.</div></div>
   </div>
-  <p>Manufacturing concentration describes where capability sits. Scarcity concerns whether equipment can be delivered on time. A project constraint is a dependency that delays commissioning or limits usable IT capacity at a particular site. Cooling designs can require different amounts of water and equipment.</p>
 
-  <h2>Electricity demand and connection risk</h2>
+  <h2>Where grid access is rationed: the records</h2>
+  <p>The question this section answers: where in Europe has a public body limited new data-centre connections, from what date, and on what stated grounds? Each text is quoted from the decision or statement, or from the later document that recalls it where the table says so; the Dutch national decree is summarised.</p>
+
+  <h3>Ireland</h3>
+  <p>The Central Statistics Office measures data-centre electricity from meter data. It examined about 2.6 million meters to find those used mainly for data-centre activity, and notes: “There is no agreed definition of a data centre.” Consumption rose every year from 2015 to 2025, by a factor of 6.2. <a href="https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/">Central Statistics Office (Ireland), Data Centres Metered Electricity Consumption 2025, and PxStat table MEC02</a>.</p>
+  <figure class="plot">
+    <div class="plot-wrap"><svg viewBox="0 0 640 320" role="img" aria-label="Metered electricity used by data centres in Ireland, 2015 to 2025, GWh" style="font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;font-size:12px"><text x="52" y="21" text-anchor="end" fill="#1a1f24">2015</text><rect x="60" y="8" width="76.1" height="18" rx="3" fill="#0e7c74"><title>2015: 1,240 GWh, 5% of metered electricity</title></rect><text x="142.1" y="21" fill="#1a1f24">1,240 GWh (5%)</text><text x="52" y="49" text-anchor="end" fill="#1a1f24">2016</text><rect x="60" y="36" width="90.9" height="18" rx="3" fill="#0e7c74"><title>2016: 1,482 GWh, 6% of metered electricity</title></rect><text x="156.9" y="49" fill="#1a1f24">1,482 GWh (6%)</text><text x="52" y="77" text-anchor="end" fill="#1a1f24">2017</text><rect x="60" y="64" width="108.1" height="18" rx="3" fill="#0e7c74"><title>2017: 1,762 GWh, 7% of metered electricity</title></rect><text x="174.1" y="77" fill="#1a1f24">1,762 GWh (7%)</text><text x="52" y="105" text-anchor="end" fill="#1a1f24">2018</text><rect x="60" y="92" width="133.8" height="18" rx="3" fill="#0e7c74"><title>2018: 2,182 GWh, 8% of metered electricity</title></rect><text x="199.8" y="105" fill="#1a1f24">2,182 GWh (8%)</text><text x="52" y="133" text-anchor="end" fill="#1a1f24">2019</text><rect x="60" y="120" width="152.7" height="18" rx="3" fill="#0e7c74"><title>2019: 2,490 GWh, 9% of metered electricity</title></rect><text x="218.7" y="133" fill="#1a1f24">2,490 GWh (9%)</text><text x="52" y="161" text-anchor="end" fill="#1a1f24">2020</text><rect x="60" y="148" width="185.8" height="18" rx="3" fill="#0e7c74"><title>2020: 3,030 GWh, 11% of metered electricity</title></rect><text x="251.8" y="161" fill="#1a1f24">3,030 GWh (11%)</text><text x="52" y="189" text-anchor="end" fill="#1a1f24">2021</text><rect x="60" y="176" width="246.1" height="18" rx="3" fill="#0e7c74"><title>2021: 4,012 GWh, 14% of metered electricity</title></rect><text x="312.1" y="189" fill="#1a1f24">4,012 GWh (14%)</text><text x="52" y="217" text-anchor="end" fill="#1a1f24">2022</text><rect x="60" y="204" width="323.4" height="18" rx="3" fill="#0e7c74"><title>2022: 5,273 GWh, 18% of metered electricity</title></rect><text x="389.4" y="217" fill="#1a1f24">5,273 GWh (18%)</text><text x="52" y="245" text-anchor="end" fill="#1a1f24">2023</text><rect x="60" y="232" width="388.8" height="18" rx="3" fill="#0e7c74"><title>2023: 6,339 GWh, 21% of metered electricity</title></rect><text x="454.8" y="245" fill="#1a1f24">6,339 GWh (21%)</text><text x="52" y="273" text-anchor="end" fill="#1a1f24">2024</text><rect x="60" y="260" width="427.7" height="18" rx="3" fill="#0e7c74"><title>2024: 6,973 GWh, 22% of metered electricity</title></rect><text x="493.7" y="273" fill="#1a1f24">6,973 GWh (22%)</text><text x="52" y="301" text-anchor="end" fill="#1a1f24">2025</text><rect x="60" y="288" width="470.0" height="18" rx="3" fill="#15323a"><title>2025: 7,663 GWh, 23% of metered electricity</title></rect><text x="536.0" y="301" fill="#1a1f24">7,663 GWh (23%)</text></svg></div>
+    <figcaption class="note">Metered electricity used by data centres in Ireland, GWh a year, with the share of all metered electricity in brackets as the CSO rounds it. Central Statistics Office, release of 7 July 2026 (table MEC02). Official statistic.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Irish decisions on data-centre connections">
+    <table>
+      <caption>Dated texts on data-centre connections in Ireland</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Body</th><th scope="col">Text</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">23 November 2021</th><td>Commission for Regulation of Utilities, CRU/21/124, p. 5</td><td>Criterion for every application: “The ability of the data centre applicant to bring onsite dispatchable generation (and/or storage) equivalent to or greater than their demand”. On p. 29: “the CRU remains of the view that it is not currently appropriate to impose a moratorium on data centre connections”.</td><td>Regulatory decision</td></tr>
+        <tr><th scope="row">July 2022</th><td>Government of Ireland, statement on data centres, p. 2</td><td>“However, in the short term, there is only limited capacity for further data centre development”.</td><td>Government statement</td></tr>
+        <tr><th scope="row">12 December 2025</th><td>CRU, decision CRU2025236 (replaces CRU/21/124 for new applications)</td><td>“The connection cannot be operational or ramp up to its full MIC without achieving delivery of associated onsite or proximate generation.” “Data centres with MIC equal to or above the de-minimis level are required to meet at least 80% of their annual demand with additional renewable electricity generated in the Republic of Ireland.”</td><td>Regulatory decision</td></tr>
+        <tr><th scope="row">26 February 2026</th><td>EirGrid, resource adequacy assessment 2026-2035, p. 13</td><td>“As of the freeze date for this study, there was only one new data centre contracted as it had met the requirements of the CRU/21/124 direction for data centres.”</td><td>System-operator statement</td></tr>
+        <tr><th scope="row">20 May 2026</th><td>EirGrid, Data Centre Constrained Area Overview, p. 11</td><td>“The greater Dublin region is considered fully constrained.” On the west of the system: “It is prudent to assume that these areas will only be able to facilitate new connections from the mid-2030s.”</td><td>System-operator statement</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>What the operators had already connected and contracted when the 2021 decision was taken, in MVA of maximum import capacity (the regulator's tables, with figures from EirGrid and ESB Networks):</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Irish data-centre connections in November 2021">
+    <table>
+      <caption>Data-centre grid connections in Ireland, November 2021, MVA. CRU/21/124, p. 17</caption>
+      <thead><tr><th scope="col">Network and region</th><th scope="col">Connected</th><th scope="col">Contracted</th><th scope="col">Application stage</th><th scope="col">On hold</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Transmission, Greater Dublin</th><td>427.5</td><td>839.4</td><td>1,199.21</td><td>55.5</td></tr>
+<tr><th scope="row">Transmission, Outside Dublin</th><td>0</td><td>57</td><td>788.2</td><td>225</td></tr>
+<tr><th scope="row">Distribution, Greater Dublin</th><td>496.8</td><td>120.65</td><td>86.1</td><td>72.3</td></tr>
+<tr><th scope="row">Distribution, Outside Dublin</th><td>7</td><td>0</td><td>40</td><td>10</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>In the greater Dublin region, 924 MVA were connected and a further 960 MVA contracted. The system operator's later statements give the total contracted to data centres and other new large users and, in two years, the share of it actually drawn:</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Contracted data-centre demand in Ireland">
+    <table>
+      <caption>Demand capacity contracted to data centres and other new large users in Ireland, MVA</caption>
+      <thead><tr><th scope="col">As of</th><th scope="col">Transmission</th><th scope="col">Distribution</th><th scope="col">Average load drawn, share of contracted</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+<tr><th scope="row">2021</th><td>1,700</td><td>not stated</td><td>30%</td><td><a href="https://www.eirgridgroup.com/site-files/library/EirGrid/208281-All-Island-Generation-Capacity-Statement-LR13A.pdf">All-Island Generation Capacity Statement 2021-2030, PDF p. 26</a></td></tr>
+<tr><th scope="row">2022</th><td>1,700</td><td>600</td><td>34%</td><td><a href="https://cms.eirgrid.ie/sites/default/files/publications/EirGrid_SONI_Ireland_Capacity_Outlook_2022-2031.pdf">Ireland Capacity Outlook 2022-2031, p. 8</a></td></tr>
+<tr><th scope="row">30 June 2025 (freeze date)</th><td>2,100</td><td>300</td><td>not stated</td><td><a href="https://cms.eirgrid.ie/sites/default/files/publications/AIRAA-2026-2035_Ireland.pdf">All-Island Resource Adequacy Assessment 2026-2035 (Ireland), p. 49</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>In May 2026 EirGrid gave 2 GW of contracted data-centre demand, interest in a further 6 GW, and an all-island peak of about 7.5 GW. It named 150 to 300 MW of possible new data-centre capacity on the 220 kV network around Galway, Limerick and Cork. <a href="https://cms.eirgrid.ie/sites/default/files/publications/Data-Centre-Constrained-Area-Overview-May-2026.pdf">EirGrid, Data Centre Constrained Area Overview, R1</a>.</p>
+
+  <h3>The Netherlands</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Dutch decisions on data centres">
+    <table>
+      <caption>Dated texts on data centres and grid capacity in the Netherlands. Translations are made for this page.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Body</th><th scope="col">Text</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">11 July 2019</th><td>Haarlemmermeer council (the same day as Amsterdam's council, as the notice states)</td><td>“Het voorbereidingsbesluit heeft tot doel om vooruitlopend op beleid voor datacenters de bestaande situatie met betrekking tot datacenters ‘on hold’ te zetten.” (translation: “The purpose of the preparatory decision is to put the existing situation regarding data centres &#x27;on hold&#x27; ahead of a data-centre policy.”)</td><td>Municipal decision</td></tr>
+        <tr><th scope="row">22 October 2020</th><td>Haarlemmermeer, data-centre policy, p. 14 (750 MVA to 2030)</td><td>“Om de groei te borgen zetten wij in op een maximaal jaarlijkse groei van 70 MVA (gemiddelde groei van 10% per jaar) voor Haarlemmermeer.” (translation: “To safeguard growth we aim for a maximum annual growth of 70 MVA (average growth of 10% a year) for Haarlemmermeer.”)</td><td>Municipal decision</td></tr>
+        <tr><th scope="row">December 2020</th><td>Amsterdam, siting policy 2020-2030, as recalled in its revision, p. 5</td><td>“maximale groei van het aansluitvermogen 67 MW/jaar (670 MVA tot 2030)” (translation: “maximum growth of connected capacity of 67 MW a year (670 MVA to 2030)”)</td><td>Municipal decision</td></tr>
+        <tr><th scope="row">1 January 2024</th><td>National decree (Staatsblad 2023, 492)</td><td>Data centres of more than 10 ha and 70 MW or more are excluded from the whole country except locations in Het Hogeland and Hollands Kroon.</td><td>National decision</td></tr>
+        <tr><th scope="row">19 December 2024</th><td>TenneT, on North Holland</td><td>“Dit betekent dat op veel plaatsen in de provincie ten minste de komende tien jaar wachtlijsten zijn voor grootverbruikers van elektriciteit, zoals bedrijven, datacenters, supermarkten en zwembaden.” (translation: “This means that in many places in the province there will be waiting lists for large electricity users, such as businesses, data centres, supermarkets and swimming pools, for at least the next ten years.”)</td><td>Transmission-operator statement</td></tr>
+        <tr><th scope="row">2025</th><td>Amsterdam, revised siting policy, p. 6</td><td>“er is thans geen ruimte meer voor groei” (translation: “there is now no room left for growth”)</td><td>Municipal decision</td></tr>
+        <tr><th scope="row">15 January 2026</th><td>Liander, on the Vijfhuizen sub-grid that supplies parts of Amsterdam</td><td>“Het verwachte aansluitmoment schuift in dit deelnet op van 2031 naar 2036.” (translation: “The expected connection date in this sub-grid moves from 2031 to 2036.”)</td><td>Distribution-operator statement</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Statistics Netherlands reports, provisionally, that data centres took 5,664 GWh in 2025, 5.0% of national electricity use, against 4.6% in 2024. <a href="https://www.cbs.nl/nl-nl/nieuws/2026/47/datacenters-verbruiken-5-0-procent-van-de-elektriciteit">CBS (Statistics Netherlands), Datacenters verbruiken 5,0 procent van de elektriciteit</a>. The transmission operator's waiting list for new offtake held 205 requests on 30 June 2026, about 34.2 GW by the chart label of the national progress report; the list is not split by sector. <a href="https://www.eerstekamer.nl/overig/20261005/actualisatie_van_de_voortgang_lan/document">Landelijk Actieprogramma Netcongestie, Actualisatie van de voortgang, najaar 2026</a>.</p>
+
+  <h3>Germany</h3>
+  <p>Frankfurt's distribution operator, NRM Netzdienste Rhein-Main, handles requests of 3.5 MW and above by pro-rata allocation and states: “Nach aktueller Einschätzung ist bis Mitte der 2030er Jahre mit Einschränkungen bei der Vergabe von Netzanschlussleistungen zu rechnen.” (translation: “On current assessment, restrictions on the allocation of connection capacity are to be expected until the mid-2030s.”) <a href="https://www.nrm-netzdienste.de/de/netzanschluss/pro-rata-verfahren-strom">NRM Netzdienste Rhein-Main, Pro-Rata-Verfahren Strom (web page, retrieved 13 December 2026)</a>. The federal register of data centres was published on 14 August 2026. The Federal Environment Agency wrote on 21 September 2026: “Für das aktuelle Berichtsjahr sind Daten von nur 319 Rechenzentren veröffentlicht.” (translation: “For the current reporting year, data from only 319 data centres have been published.”) and “Die Rechenzentren sind bezogen auf ihre elektrische Anschlussleistung durchschnittlich nur zu rund 35 Prozent ausgelastet.” (translation: “Relative to their electrical connected load, the data centres are on average only about 35 percent utilised.”) <a href="https://www.umweltbundesamt.de/themen/rechenzentrumsregister-daten-widerlegen-hohe">Umweltbundesamt, Rechenzentrumsregister: Daten widerlegen hohe Auslastung</a>. No federal figure for data-centre connection requests was found.</p>
+
+  <h3>Connection queues that grid operators publish</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Connection queues">
+    <table>
+      <caption>Large-demand connection queues as published, with the data-centre part where the operator gives it</caption>
+      <thead><tr><th scope="col">Operator</th><th scope="col">Date</th><th scope="col">What is published</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Svenska kraftnät (Sweden)</th><td>1 December 2026</td><td>8,200 MW of data-centre demand of 28,250 MW of demand in the queue, rounded to 50 MW. On 3 December 2026: “Mot denna bakgrund lämnar Svenska kraftnät inga besked fram till den 30 juni 2027.” (translation: “Against this background, Svenska kraftnät will give no decisions until 30 June 2027.”) <a href="https://www.svk.se/aktorsportalen/anslut-till-transmissionsnatet/information-om-pagaende-anslutningsarenden/">Svenska kraftnät, Information om pågående anslutningsärenden (statistics at 1 December 2026)</a></td><td>Transmission-operator statistics and decision</td></tr>
+        <tr><th scope="row">Energinet (Denmark)</th><td>30 November 2026</td><td>“Det er ikke muligt her-og-nu at indgå nettilslutningsaftaler med nye datacentre eller nye batterianlæg.” (translation: “It is not possible right now to enter into grid connection agreements with new data centres or new battery plants.”) Room for a further 17 GW of consumption including agreements already signed, against 12 GW of current consumption capacity. <a href="https://www.energinet.dk/om-nyheder/nyheder/2026/11/29/ingen-kapacitet-til-fordeling-i-kategori-3-og-4-alle-nye-veje-skal-afsoges-for-at-batterier-kan-tilsluttes-og-datacentre-fa-strom/">Energinet, Ingen kapacitet til fordeling i kategori 3 og 4</a></td><td>Transmission-operator statement</td></tr>
+        <tr><th scope="row">Fingrid (Finland)</th><td>3 March 2026</td><td>Consumption enquiries: “the total amount of enquiries reaching over 100 gigawatts, more than half of which is related to data centre projects”. No project list.</td><td>Transmission-operator statement</td></tr>
+        <tr><th scope="row">TenneT (Netherlands)</th><td>30 June 2026</td><td>205 offtake requests, not split by sector.</td><td>Transmission-operator figures</td></tr>
+        <tr><th scope="row">EirGrid (Ireland)</th><td>20 May 2026</td><td>2 GW contracted, 6 GW of further interest; no queue list.</td><td>System-operator statement</td></tr>
+        <tr><th scope="row">Ofgem (Great Britain, outside the EU)</th><td>7 December 2026</td><td>“The identified data centre connections queue comprises 75.8GW across 373 projects”; 8.2 GW of it scheduled to connect by 2030.</td><td>Regulator</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">What these records do not give: no EU operator reached here publishes data-centre projects one by one with request, offer and energisation dates, so the time each project waits cannot be measured from them. Elia's (Belgium) hosting-capacity page refused automated requests and was not read. ERCOT (Texas) refused automated requests earlier.</p>
+
+  <h2>Capacity and electricity use by member state</h2>
+  <p>The question this table answers: how much electricity do data centres use in each member state, how much capacity is estimated, and what energy performance do they report? The three columns come from different sources and years and are not to be divided into each other.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Data centres by member state">
+    <table>
+      <caption>Data centres by member state. Electricity: Eurostat isoc_env_ict_nrg, 2024, GWh (official statistic). Capacity: impact assessment of the Cloud and AI Development Act, 2025, MW, chart labels (estimate from a model of commercial sites). PUE: European Commission, first reporting period, chart labels (reported data).</caption>
+      <thead><tr><th scope="col">Member state</th><th scope="col">Electricity 2024, GWh</th><th scope="col">Capacity 2025, MW (estimate)</th><th scope="col">Reported PUE</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Germany</th><td>20,000</td><td>2,309</td><td>1.39</td></tr>
+<tr><th scope="row">Ireland</th><td>6,969</td><td>1,638</td><td>1.18</td></tr>
+<tr><th scope="row">Netherlands</th><td>5,093</td><td>1,873</td><td>1.39</td></tr>
+<tr><th scope="row">France</th><td>4,348</td><td>1,893</td><td>1.55</td></tr>
+<tr><th scope="row">Sweden</th><td>2,640</td><td>652</td><td>1.17</td></tr>
+<tr><th scope="row">Finland</th><td>2,347</td><td>272</td><td>1.17</td></tr>
+<tr><th scope="row">Belgium</th><td>1,562</td><td>141</td><td>1.15</td></tr>
+<tr><th scope="row">Spain</th><td>716</td><td>881</td><td>1.66</td></tr>
+<tr><th scope="row">Poland</th><td>459</td><td>382</td><td>1.55</td></tr>
+<tr><th scope="row">Czechia</th><td>330</td><td>69</td><td>none reported</td></tr>
+<tr><th scope="row">Austria</th><td>207</td><td>81</td><td>1.50</td></tr>
+<tr><th scope="row">Hungary</th><td>93</td><td>4</td><td>2.00 (fewer than 3 reporters)</td></tr>
+<tr><th scope="row">Portugal</th><td>80</td><td>36</td><td>1.58</td></tr>
+<tr><th scope="row">Slovakia</th><td>42 (estimated)</td><td>30</td><td>none reported</td></tr>
+<tr><th scope="row">Greece</th><td>40</td><td>36</td><td>1.63</td></tr>
+<tr><th scope="row">Lithuania</th><td>17</td><td>7</td><td>1.28</td></tr>
+<tr><th scope="row">Slovenia</th><td>12</td><td>41</td><td>none reported</td></tr>
+<tr><th scope="row">Latvia</th><td>8</td><td>9</td><td>1.40 (fewer than 3 reporters)</td></tr>
+<tr><th scope="row">Cyprus</th><td>3</td><td>5</td><td>none reported</td></tr>
+<tr><th scope="row">Romania</th><td>2 (estimated)</td><td>134</td><td>none reported</td></tr>
+<tr><th scope="row">Croatia</th><td>no value</td><td>18</td><td>1.38 (fewer than 3 reporters)</td></tr>
+<tr><th scope="row">Italy</th><td>confidential</td><td>1,069</td><td>1.46</td></tr>
+<tr><th scope="row">Estonia</th><td>0</td><td>38</td><td>none reported</td></tr>
+<tr><th scope="row">Bulgaria</th><td>confidential</td><td>12</td><td>1.46 (fewer than 3 reporters)</td></tr>
+<tr><th scope="row">Malta</th><td>confidential</td><td>13</td><td>1.40 (fewer than 3 reporters)</td></tr>
+<tr><th scope="row">Luxembourg</th><td>no value</td><td>32</td><td>1.37 (fewer than 3 reporters)</td></tr>
+<tr><th scope="row">Denmark</th><td>no value</td><td>463</td><td>1.21</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Eurostat publishes a 2024 value for 21 member states; they sum to 45.0 TWh, which is not an EU total, since Bulgaria, Italy and Malta are confidential and Croatia, Denmark and Luxembourg have no value. A zero in the table is as Eurostat publishes it. The impact assessment's member-state capacities sum to 12,138 MW; its text gives 12.4 GW. <a href="https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table">Eurostat, Data centres&#x27; electricity consumption (isoc_env_ict_nrg)</a> · <a href="https://ec.europa.eu/newsroom/dae/redirection/document/129113">European Commission, impact assessment accompanying the Cloud and AI Development Act, SWD(2026) 502, part 1</a>.</p>
+  <p>Totals for the EU differ by source and scope. The Commission's report on the reporting scheme states: “In 2024, data centres in the EU consumed 68 TWh of electricity”, citing the IEA. The IEA's table gives 68 TWh for its region “Europe”, which it defines as “Europe: European Union regional grouping and Albania, Belarus, Bosnia and Herzegovina,” and thirteen further economies, the United Kingdom, Norway, Switzerland and Türkiye among them.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU totals by source">
+    <table>
+      <caption>Data-centre electricity use for Europe and the EU, by source, TWh</caption>
+      <thead><tr><th scope="col">Scope</th><th scope="col">Year</th><th scope="col">TWh</th><th scope="col">Class</th><th scope="col">Note</th></tr></thead>
+      <tbody>
+<tr><th scope="row">IEA region &#x27;Europe&#x27; (EU and 16 other economies)</th><td>2024</td><td>68</td><td>estimate</td><td>COM(2026) 500 cites this figure as the EU&#x27;s · <a href="https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf">source</a></td></tr>
+<tr><th scope="row">European Union</th><td>2025</td><td>57.3</td><td>estimate</td><td>IEA Energy and AI Observatory chart · <a href="https://www.iea.org/data-and-statistics/data-tools/energy-and-ai-observatory">source</a></td></tr>
+<tr><th scope="row">European Union</th><td>2025</td><td>99</td><td>projection</td><td>model of a study for the Commission; 12.4 GW · <a href="https://ec.europa.eu/newsroom/dae/redirection/document/129113">source</a></td></tr>
+<tr><th scope="row">Data centres reporting to the EU scheme</th><td>2025 reporting set</td><td>not read</td><td>reported data</td><td>the dashboard could not be read by machine; not used · <a href="https://link.europa.eu/q7x39t">source</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The Commission's dashboard of the reporting scheme is, in the Commission's words, “updated monthly to include any data that has been submitted and validated by EU countries.” It is an interactive application whose data connection refused automated requests; its figures are not used here and are listed under what to open by hand in the claim register. <a href="https://link.europa.eu/q7x39t">European Commission, dashboard of the European database on data centres</a>.</p>
+
+  <h2>Parameters as practice</h2>
+  <h3>Power usage effectiveness and utilisation</h3>
+  <p>The question: what overhead and load do data centres show in practice, against the values the earlier schedule assumed? “770 data centres reported their data in the first reporting period, representing around 36% of” the estimated total obliged to report. 681 of them reported PUE values the Commission considers reliable. Of the 15 member states with three or more reporters, 5 report a PUE below the 1.25 the earlier schedule assumed: Belgium, Denmark, Finland, Ireland and Sweden. <a href="https://build-up.ec.europa.eu/system/files/2026-10/39-2026-48_Report%20on%20the%20energy%20efficiency%20of%20data%20centres%20in%20the%20EU.pdf">European Commission, Report on the energy efficiency of data centres in the EU, COM(2026) 500</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="PUE in practice">
+    <table>
+      <caption>Power usage effectiveness: total facility energy divided by IT energy</caption>
+      <thead><tr><th scope="col">Measure</th><th scope="col">PUE</th><th scope="col">Scope</th><th scope="col">Class</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Reported EU average, energy-weighted</th><td>1.36</td><td>EU, 681 data centres with reliable values, first reporting period</td><td>reported data</td><td><a href="https://build-up.ec.europa.eu/system/files/2026-10/39-2026-48_Report%20on%20the%20energy%20efficiency%20of%20data%20centres%20in%20the%20EU.pdf">source</a></td></tr>
+<tr><th scope="row">Estimated average</th><td>1.45</td><td>IEA region Europe, 2024</td><td>estimate</td><td><a href="https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf">source</a></td></tr>
+<tr><th scope="row">Survey weighted average</th><td>1.54</td><td>worldwide, survey respondents, 2025</td><td>industry survey</td><td><a href="https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf?version=0">source</a></td></tr>
+<tr><th scope="row">Design value assumed on the page of 24 November 2026</th><td>1.25</td><td>one hypothetical phase</td><td>assumption</td><td>this page, 24 November 2026</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Capacity is not use. The Federal Environment Agency found German registered data centres loaded at about 35% of their connected load on average in the register's current reporting year. EirGrid reported that Irish data centres and other large new users drew on average about 30% (2021) and 34% (2022) of their contracted capacity. The IEA's table puts the capacity factor of data centres in its Europe region at 48% in 2024 (estimate). The earlier schedule treated the full 100 MW as usable on the commissioning day.</p>
+
+  <h3>Lead times as published</h3>
+  <p>The question: how long, by the statement of grid operators, official bodies and manufacturers, does each piece of electrical and facility equipment take from order to delivery? Each row gives the date and the body. A manufacturer's backlog horizon is not a lead time and is marked as the maker's statement.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Published lead times">
+    <table>
+      <caption>Published lead times and delivery horizons, by equipment</caption>
+      <thead><tr><th scope="col">Equipment</th><th scope="col">Lead time</th><th scope="col">Region</th><th scope="col">Stated</th><th scope="col">Body</th><th scope="col">Page</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Power transformers, 245 to 420 kV</th><td>at least 36 months</td><td>Europe</td><td>30 October 2026</td><td>ENTSO-E (grid operator)</td><td><a href="https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/Position%20papers%20and%20reports/2026/entso-e_report_investment_supply_chain_assessment_2026_261030.pdf">p. 16</a></td></tr>
+<tr><th scope="row">High-voltage circuit breakers, 245 to 420 kV</th><td>18 to 24 months</td><td>Europe</td><td>30 October 2026</td><td>ENTSO-E (grid operator)</td><td><a href="https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/Position%20papers%20and%20reports/2026/entso-e_report_investment_supply_chain_assessment_2026_261030.pdf">p. 13</a></td></tr>
+<tr><th scope="row">Large power transformers</th><td>up to 48 months</td><td>global</td><td>7 February 2025</td><td>International Energy Agency (official)</td><td><a href="https://www.iea.org/files/744ff0bb-905a-4f9f-83e3-2d04ce99e09c/BuildingtheFutureTransmissionGrid.pdf">p. 8</a></td></tr>
+<tr><th scope="row">Large power transformers, 100 MVA and above</th><td>36 to 60 months</td><td>US</td><td>July 2024</td><td>US Department of Energy (official)</td><td><a href="https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%207-10-24.pdf">p. 2 (PDF p. 8)</a></td></tr>
+<tr><th scope="row">Distribution transformers, 2024</th><td>12 to 24 months</td><td>US</td><td>5 March 2026</td><td>US DOE Office of Electricity (official)</td><td><a href="https://www.energy.gov/sites/default/files/2026-03/Distribution-Transformer-Convening-Webinar-Transcript.pdf">p. 3 (00:03:00-00:03:32)</a></td></tr>
+<tr><th scope="row">Distribution transformers, 2019</th><td>3 to 6 months</td><td>US</td><td>5 March 2026</td><td>US DOE Office of Electricity (official)</td><td><a href="https://www.energy.gov/sites/default/files/2026-03/Distribution-Transformer-Convening-Webinar-Transcript.pdf">p. 3 (00:03:00-00:03:32)</a></td></tr>
+<tr><th scope="row">Bushings and on-load tap changers for large transformers</th><td>80 to 90 weeks</td><td>US</td><td>May 2026</td><td>National Laboratory of the Rockies (official)</td><td><a href="https://docs.nlr.gov/docs/fy26osti/96742.pdf">p. 11 (PDF p. 22)</a></td></tr>
+<tr><th scope="row">Power transformers, average, second quarter of 2025</th><td>128 weeks</td><td>US</td><td>September 2025</td><td>Wood Mackenzie with American Clean Power (consultancy)</td><td><a href="https://www.powermag.com/wp-content/uploads/2026/01/making-the-connection-executive-summary-september-2025.pdf">p. 5</a></td></tr>
+<tr><th scope="row">Switchgear, average, second quarter of 2025</th><td>44.3 weeks</td><td>US</td><td>September 2025</td><td>Wood Mackenzie with American Clean Power (consultancy)</td><td><a href="https://www.powermag.com/wp-content/uploads/2026/01/making-the-connection-executive-summary-september-2025.pdf">p. 5</a></td></tr>
+<tr><th scope="row">Uninterruptible power, power distribution and cooling: window in which most of the backlog is to ship (maker&#x27;s statement)</th><td>12 to 18 months</td><td>global</td><td>February 2026 (10-K FY2025)</td><td>Vertiv (manufacturer)</td><td><a href="https://s205.q4cdn.com/554782763/files/doc_financials/2025/ar/Vertiv-2025-Annual-Report.pdf">10-K p. 7 (PDF p. 21); also p. 15</a></td></tr>
+<tr><th scope="row">Data-centre generator sets: demand horizon (maker&#x27;s statement)</th><td>18 to 24 months</td><td>global</td><td>February 2026 (10-K FY2025)</td><td>Cummins (manufacturer)</td><td><a href="https://investor.cummins.com/sec-filings/all-sec-filings/content/0000026172-26-000009/0000026172-26-000009.pdf">10-K p. 12</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The shortest of the four power-transformer figures above converts to about 29 months (128 weeks at 52.18 weeks a year, Wood Mackenzie's US average for the second quarter of 2025, a consultancy figure). The earlier schedule's 16 months lies inside the US Department of Energy's one to two years for distribution transformers in 2024 and below every published figure for power transformers. The page did not say which a data centre would need, and a large site can need both. The European Commission wrote in its grid action plan of 28 November 2023: “Waiting times for new products can reach 2032.” <a href="https://data.consilium.europa.eu/doc/document/ST-16137-2023-INIT/en/pdf">European Commission, Grids, the missing link: an EU Action Plan for Grids, COM(2023) 757</a>. No published lead time for chillers or cooling units was found.</p>
+
+  <h2>What Europe imports for a data centre</h2>
+  <p>The question: what does the EU buy from outside the EU, under the customs lines that carry data-centre equipment, from whom, and through which member state? Most lines below are baskets; the verdict and legal text of each are in <a href="data/lines.json">data/lines.json</a>. None records what share went into data centres. Value in EUR million, net mass in thousand tonnes. Imports by member state are declarations of goods from outside the EU; a member state where goods are declared need not be where they are installed.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports by customs line">
+    <table>
+      <caption>EU-27 imports from outside the EU, 2025, by CN line. Eurostat Comext DS-045409, update of 13 November 2026. Official statistic.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">EUR million</th><th scope="col">Against 2022</th><th scope="col">Thousand tonnes</th><th scope="col">Leading origin (share of value)</th><th scope="col">China (share of value)</th><th scope="col">Leading importing member state</th></tr></thead>
+      <tbody>
+<tr><th scope="rowgroup" colspan="7">Servers and computer boards</th></tr>
+<tr><th scope="row">Processing units, servers among them <span class="note">(8471 50 00)</span></th><td>19,862</td><td>2.3×</td><td>57.2</td><td>United States 25%</td><td>21%</td><td>Netherlands 59%</td></tr>
+<tr><th scope="row">Electronic assemblies for computers <span class="note">(8473 30 20)</span></th><td>13,049</td><td>1.5×</td><td>36.8</td><td>China 25%</td><td>25%</td><td>Netherlands 32%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Processors</th></tr>
+<tr><th scope="row">Processors and controllers, multi-component <span class="note">(8542 31 11)</span></th><td>1,172</td><td>1.7×</td><td>2.7</td><td>China 25%</td><td>25%</td><td>Germany 29%</td></tr>
+<tr><th scope="row">Processors and controllers, multichip <span class="note">(8542 31 19)</span></th><td>332</td><td>0.6×</td><td>0.3</td><td>Malaysia 29%</td><td>15%</td><td>Germany 27%</td></tr>
+<tr><th scope="row">Processors and controllers, other <span class="note">(8542 31 90)</span></th><td>20,723</td><td>0.8×</td><td>7.2</td><td>Malaysia 25%</td><td>11%</td><td>Netherlands 34%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Memory</th></tr>
+<tr><th scope="row">DRAM above 512 Mbit <span class="note">(8542 32 39)</span></th><td>1,327</td><td>1.3×</td><td>0.5</td><td>Korea, Republic of 41%</td><td>11%</td><td>Czechia 36%</td></tr>
+<tr><th scope="row">Memories in combined forms: stacked DRAM, modules <span class="note">(8542 32 90)</span></th><td>664</td><td>0.7×</td><td>0.2</td><td>Taiwan 40%</td><td>7%</td><td>France 47%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Storage</th></tr>
+<tr><th scope="row">Central storage units <span class="note">(8471 70 20)</span></th><td>351</td><td>1.0×</td><td>1.5</td><td>Viet Nam 34%</td><td>5%</td><td>Netherlands 74%</td></tr>
+<tr><th scope="row">Hard disk drives <span class="note">(8471 70 50)</span></th><td>4,595</td><td>1.3×</td><td>13.2</td><td>Thailand 64%</td><td>11%</td><td>Netherlands 47%</td></tr>
+<tr><th scope="row">Other disk storage units <span class="note">(8471 70 70)</span></th><td>137</td><td>1.0×</td><td>0.6</td><td>Mexico 57%</td><td>14%</td><td>Netherlands 73%</td></tr>
+<tr><th scope="row">Magnetic tape storage units <span class="note">(8471 70 80)</span></th><td>95</td><td>0.9×</td><td>0.3</td><td>China 61%</td><td>61%</td><td>Netherlands 49%</td></tr>
+<tr><th scope="row">Other storage units <span class="note">(8471 70 98)</span></th><td>4,658</td><td>1.1×</td><td>3.3</td><td>Korea, Republic of 19%</td><td>18%</td><td>Germany 21%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Network equipment</th></tr>
+<tr><th scope="row">Switching, routing and data transmission machines <span class="note">(8517 62 00)</span></th><td>32,448</td><td>1.0×</td><td>171.8</td><td>China 32%</td><td>32%</td><td>Netherlands 53%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Transformers</th></tr>
+<tr><th scope="row">Liquid-dielectric transformers up to 650 kVA <span class="note">(8504 21 00)</span></th><td>318</td><td>1.8×</td><td>51.8</td><td>Türkiye 29%</td><td>25%</td><td>Greece 17%</td></tr>
+<tr><th scope="row">Liquid-dielectric transformers 650 to 1,600 kVA <span class="note">(8504 22 10)</span></th><td>102</td><td>1.5×</td><td>16.0</td><td>Türkiye 49%</td><td>12%</td><td>Germany 23%</td></tr>
+<tr><th scope="row">Liquid-dielectric transformers 1,600 to 10,000 kVA <span class="note">(8504 22 90)</span></th><td>747</td><td>3.3×</td><td>105.7</td><td>China 48%</td><td>48%</td><td>Spain 28%</td></tr>
+<tr><th scope="row">Liquid-dielectric transformers above 10,000 kVA <span class="note">(8504 23 00)</span></th><td>935</td><td>8.2×</td><td>78.1</td><td>China 55%</td><td>55%</td><td>Spain 20%</td></tr>
+<tr><th scope="row">Dry-type transformers above 500 kVA <span class="note">(8504 34 00)</span></th><td>182</td><td>1.1×</td><td>22.4</td><td>China 43%</td><td>43%</td><td>Denmark 21%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Switchgear and boards</th></tr>
+<tr><th scope="row">Circuit breakers 1 kV to 72.5 kV <span class="note">(8535 21 00)</span></th><td>104</td><td>1.3×</td><td>3.8</td><td>Türkiye 24%</td><td>19%</td><td>France 35%</td></tr>
+<tr><th scope="row">Switchboards and cabinets 1 kV to 72.5 kV <span class="note">(8537 20 91)</span></th><td>615</td><td>2.1×</td><td>34.6</td><td>Türkiye 38%</td><td>30%</td><td>Germany 15%</td></tr>
+<tr><th scope="row">Circuit breakers up to 1 kV, above 63 A <span class="note">(8536 20 90)</span></th><td>204</td><td>1.0×</td><td>6.0</td><td>China 29%</td><td>29%</td><td>France 17%</td></tr>
+<tr><th scope="row">Switchboards and cabinets up to 1 kV <span class="note">(8537 10 98)</span></th><td>5,203</td><td>1.2×</td><td>76.7</td><td>China 28%</td><td>28%</td><td>Germany 34%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Power conversion (uninterruptible power has no line)</th></tr>
+<tr><th scope="row">Static converters for telecommunication and computers, to 2022 <span class="note">(8504 40 30)</span></th><td>closed 31 Dec 2022; 2022: 3,106</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">Other static converters, from 2023 <span class="note">(8504 40 95)</span></th><td>6,214</td><td>new line</td><td>163.4</td><td>China 50%</td><td>50%</td><td>Netherlands 24%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Batteries</th></tr>
+<tr><th scope="row">Lead-acid batteries, non-liquid electrolyte <span class="note">(8507 20 80)</span></th><td>684</td><td>0.8×</td><td>207.1</td><td>China 38%</td><td>38%</td><td>Netherlands 29%</td></tr>
+<tr><th scope="row">Lithium-ion batteries <span class="note">(8507 60 00)</span></th><td>28,580</td><td>1.3×</td><td>1,623.3</td><td>China 90%</td><td>90%</td><td>Germany 36%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Diesel generating sets</th></tr>
+<tr><th scope="row">Diesel generating sets 375 to 750 kVA <span class="note">(8502 13 20)</span></th><td>55</td><td>0.7×</td><td>6.3</td><td>China 43%</td><td>43%</td><td>Netherlands 15%</td></tr>
+<tr><th scope="row">Diesel generating sets 750 to 2,000 kVA <span class="note">(8502 13 40)</span></th><td>125</td><td>1.3×</td><td>11.2</td><td>United Kingdom 30%</td><td>17%</td><td>Romania 15%</td></tr>
+<tr><th scope="row">Diesel generating sets above 2,000 kVA <span class="note">(8502 13 80)</span></th><td>260</td><td>2.3×</td><td>13.8</td><td>China 36%</td><td>36%</td><td>Netherlands 42%</td></tr>
+<tr><th scope="rowgroup" colspan="7">Cooling</th></tr>
+<tr><th scope="row">Air conditioning machines with a refrigerating unit, non-reversible <span class="note">(8415 82 00)</span></th><td>381</td><td>1.1×</td><td>51.6</td><td>China 69%</td><td>69%</td><td>Netherlands 19%</td></tr>
+<tr><th scope="row">Air conditioning machines without a refrigerating unit <span class="note">(8415 83 00)</span></th><td>262</td><td>1.1×</td><td>25.5</td><td>China 53%</td><td>53%</td><td>Italy 29%</td></tr>
+<tr><th scope="row">Other refrigerating equipment, chillers among them <span class="note">(8418 69 00)</span></th><td>747</td><td>1.0×</td><td>49.1</td><td>China 45%</td><td>45%</td><td>Germany 27%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Processing units.</strong> The line CN 8471 50 00 holds servers with workstations and desktop units; no EU line isolates servers. Imports rose from EUR 8.8 billion in 2022 to EUR 19.9 billion in 2025 while the number of items fell from 17.4 million to 15.7 million, so the value per item went from EUR 505 to EUR 1,263. The record shows the rise in value per item; it does not show whether mix or price drove it, or which buyers. The leading declared origins in 2025 by value were United States 25%, Mexico 22%, China 21%, Taiwan 15%; China had 51% in 2022. The Netherlands declared 59% of the 2025 value. The EU exported EUR 16.5 billion under the same line in 2025, and EU sold production (PRODCOM 26.20.15) was EUR 5.2 billion, most of it in Hungary (EUR 4.2 billion).</p>
+  <figure class="plot">
+    <div class="plot-wrap"><svg viewBox="0 0 640 260" role="img" aria-label="EU imports from outside the EU under CN 8471 50 00 by month, EUR billion" style="font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;font-size:11.5px"><line x1="54" y1="226.0" x2="590" y2="226.0" stroke="#aab5ba" stroke-width="0.6"/><text x="48" y="230.0" text-anchor="end" fill="#1a1f24">0.0</text><line x1="54" y1="175.5" x2="590" y2="175.5" stroke="#aab5ba" stroke-width="0.6"/><text x="48" y="179.5" text-anchor="end" fill="#1a1f24">1.0</text><line x1="54" y1="125.0" x2="590" y2="125.0" stroke="#aab5ba" stroke-width="0.6"/><text x="48" y="129.0" text-anchor="end" fill="#1a1f24">2.0</text><line x1="54" y1="74.5" x2="590" y2="74.5" stroke="#aab5ba" stroke-width="0.6"/><text x="48" y="78.5" text-anchor="end" fill="#1a1f24">3.0</text><line x1="54" y1="24.0" x2="590" y2="24.0" stroke="#aab5ba" stroke-width="0.6"/><text x="48" y="28.0" text-anchor="end" fill="#1a1f24">4.0</text><text x="4" y="14" fill="#1a1f24">EUR billion a month</text><line x1="54.0" y1="226" x2="54.0" y2="231" stroke="#1a1f24" stroke-width="0.8"/><text x="57.0" y="246" fill="#1a1f24">2024</text><line x1="251.2" y1="226" x2="251.2" y2="231" stroke="#1a1f24" stroke-width="0.8"/><text x="254.2" y="246" fill="#1a1f24">2025</text><line x1="448.5" y1="226" x2="448.5" y2="231" stroke="#1a1f24" stroke-width="0.8"/><text x="451.5" y="246" fill="#1a1f24">2026</text><polyline points="54.0,190.5 70.4,189.4 86.9,187.0 103.3,177.6 119.8,159.7 136.2,177.1 152.6,162.5 169.1,184.5 185.5,181.2 201.9,174.4 218.4,154.9 234.8,180.7 251.2,161.6 267.7,183.4 284.1,179.0 300.6,149.2 317.0,162.6 333.4,139.7 349.9,132.9 366.3,159.3 382.8,138.2 399.2,109.1 415.6,128.5 432.1,65.5 448.5,102.9 464.9,152.7 481.4,70.8 497.8,105.1 514.2,62.0 530.7,48.2 547.1,73.6 563.6,58.8 580.0,68.0" fill="none" stroke="#0e7c74" stroke-width="1.8"/><circle cx="54.0" cy="190.5" r="2.2" fill="#0e7c74"><title>Jan 2024: EUR 0.70 billion</title></circle><circle cx="70.4" cy="189.4" r="2.2" fill="#0e7c74"><title>Feb 2024: EUR 0.73 billion</title></circle><circle cx="86.9" cy="187.0" r="2.2" fill="#0e7c74"><title>Mar 2024: EUR 0.77 billion</title></circle><circle cx="103.3" cy="177.6" r="2.2" fill="#0e7c74"><title>Apr 2024: EUR 0.96 billion</title></circle><circle cx="119.8" cy="159.7" r="2.2" fill="#0e7c74"><title>May 2024: EUR 1.31 billion</title></circle><circle cx="136.2" cy="177.1" r="2.2" fill="#0e7c74"><title>Jun 2024: EUR 0.97 billion</title></circle><circle cx="152.6" cy="162.5" r="2.2" fill="#0e7c74"><title>Jul 2024: EUR 1.26 billion</title></circle><circle cx="169.1" cy="184.5" r="2.2" fill="#0e7c74"><title>Aug 2024: EUR 0.82 billion</title></circle><circle cx="185.5" cy="181.2" r="2.2" fill="#0e7c74"><title>Sep 2024: EUR 0.89 billion</title></circle><circle cx="201.9" cy="174.4" r="2.2" fill="#0e7c74"><title>Oct 2024: EUR 1.02 billion</title></circle><circle cx="218.4" cy="154.9" r="2.2" fill="#0e7c74"><title>Nov 2024: EUR 1.41 billion</title></circle><circle cx="234.8" cy="180.7" r="2.2" fill="#0e7c74"><title>Dec 2024: EUR 0.90 billion</title></circle><circle cx="251.2" cy="161.6" r="2.2" fill="#0e7c74"><title>Jan 2025: EUR 1.27 billion</title></circle><circle cx="267.7" cy="183.4" r="2.2" fill="#0e7c74"><title>Feb 2025: EUR 0.84 billion</title></circle><circle cx="284.1" cy="179.0" r="2.2" fill="#0e7c74"><title>Mar 2025: EUR 0.93 billion</title></circle><circle cx="300.6" cy="149.2" r="2.2" fill="#0e7c74"><title>Apr 2025: EUR 1.52 billion</title></circle><circle cx="317.0" cy="162.6" r="2.2" fill="#0e7c74"><title>May 2025: EUR 1.26 billion</title></circle><circle cx="333.4" cy="139.7" r="2.2" fill="#0e7c74"><title>Jun 2025: EUR 1.71 billion</title></circle><circle cx="349.9" cy="132.9" r="2.2" fill="#0e7c74"><title>Jul 2025: EUR 1.84 billion</title></circle><circle cx="366.3" cy="159.3" r="2.2" fill="#0e7c74"><title>Aug 2025: EUR 1.32 billion</title></circle><circle cx="382.8" cy="138.2" r="2.2" fill="#0e7c74"><title>Sep 2025: EUR 1.74 billion</title></circle><circle cx="399.2" cy="109.1" r="2.2" fill="#0e7c74"><title>Oct 2025: EUR 2.32 billion</title></circle><circle cx="415.6" cy="128.5" r="2.2" fill="#0e7c74"><title>Nov 2025: EUR 1.93 billion</title></circle><circle cx="432.1" cy="65.5" r="2.2" fill="#0e7c74"><title>Dec 2025: EUR 3.18 billion</title></circle><circle cx="448.5" cy="102.9" r="2.2" fill="#0e7c74"><title>Jan 2026: EUR 2.44 billion</title></circle><circle cx="464.9" cy="152.7" r="2.2" fill="#0e7c74"><title>Feb 2026: EUR 1.45 billion</title></circle><circle cx="481.4" cy="70.8" r="2.2" fill="#0e7c74"><title>Mar 2026: EUR 3.07 billion</title></circle><circle cx="497.8" cy="105.1" r="2.2" fill="#0e7c74"><title>Apr 2026: EUR 2.39 billion</title></circle><circle cx="514.2" cy="62.0" r="2.2" fill="#0e7c74"><title>May 2026: EUR 3.25 billion</title></circle><circle cx="530.7" cy="48.2" r="2.2" fill="#0e7c74"><title>Jun 2026: EUR 3.52 billion</title></circle><circle cx="547.1" cy="73.6" r="2.2" fill="#0e7c74"><title>Jul 2026: EUR 3.02 billion</title></circle><circle cx="563.6" cy="58.8" r="2.2" fill="#0e7c74"><title>Aug 2026: EUR 3.31 billion</title></circle><circle cx="580.0" cy="68.0" r="2.2" fill="#0e7c74"><title>Sep 2026: EUR 3.13 billion</title></circle><text x="586.0" y="72.0" fill="#0e7c74">3.13</text></svg></div>
+    <figcaption class="note">EU-27 imports from outside the EU under CN 8471 50 00 by month, EUR billion, January 2024 to September 2026. EUR 33.0 billion in the latest twelve months against EUR 15.8 billion in the twelve before. Eurostat Comext. Official statistic.</figcaption>
+  </figure>
+  <p><strong>Accelerators.</strong> Graphics and AI accelerators have no EU line of their own. As chips they are declared in the processor lines, which held EUR 22.2 billion of processors and controllers of every kind in 2025; as boards, in electronic assemblies for computers (EUR 13.0 billion, every kind of board); inside servers, in processing units. What customs codes can isolate depends on the schedule. The six-digit code for processors and controllers does not separate accelerators from other processors, and the EU's Combined Nomenclature divides it by the form of the circuit, not by type of processor. The United States tariff schedule has had a statistical line for graphics processing units, 8542.31.00.40, since 1 July 2024, so US imports of GPUs entered as integrated circuits can be counted from that date. The line counts GPUs of every kind and use, not AI accelerators as such. Accelerators that arrive already built into servers are recorded with the servers, where no line identifies them. The US figures are not shown on this page. <a href="https://hts.usitc.gov/search?query=8542.31">US tariff schedule, subheading 8542.31.00</a> · <a href="https://hts.usitc.gov/reststop/file?release=2024HTSRev4&amp;filename=Change%20Record">Change Record, 2024 Revision 4</a> · <a href="https://eur-lex.europa.eu/eli/reg_impl/2024/2522/oj">Combined Nomenclature for 2025</a>.</p>
+  <p><strong>Uninterruptible power.</strong> No EU line names uninterruptible power supplies. Until 31 December 2022, CN 8504 40 30 held static converters used with telecommunication and computer equipment (EUR 3,106 million of imports in 2022). From 2023 the Combined Nomenclature lists accumulator chargers, rectifiers, inverters and a residual line, CN 8504 40 95, for other static converters, which took EUR 6,214 million in 2025. Whether uninterruptible power supplies are declared under the residual line or as inverters was not established. Batteries are in their own lines: lithium-ion imports were EUR 28.6 billion in 2025, 90% of the value of Chinese declared origin, for every use from vehicles to backup.</p>
+  <h3>Transformers by size: imports beside EU output</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Transformers by size">
+    <table>
+      <caption>Liquid-dielectric transformers by power rating, EU-27, EUR million. Imports and exports: Comext, extra-EU. Production: PRODCOM sold production, 2025 (codes 27.11.41.20, .50, .80). Official statistics.</caption>
+      <thead><tr><th scope="col">Rating</th><th scope="col">Imports 2022</th><th scope="col">Imports 2025</th><th scope="col">Chinese declared origin, 2025</th><th scope="col">Items declared 2025</th><th scope="col">EUR per declared item</th><th scope="col">Exports 2025</th><th scope="col">Sold production 2025</th><th scope="col">Units produced 2025</th><th scope="col">EUR per unit produced</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Up to 650 kVA</th><td>181</td><td>318</td><td>25%</td><td>360,923</td><td>882</td><td>163</td><td>1,165 (estimated)</td><td>114,645</td><td>10,161</td></tr>
+<tr><th scope="row">650 kVA to 10 MVA</th><td>297</td><td>849</td><td>43%</td><td>111,695</td><td>7,604</td><td>387</td><td>1,656 (estimated)</td><td>29,951</td><td>55,293</td></tr>
+<tr><th scope="row">Above 10 MVA</th><td>114</td><td>935</td><td>55%</td><td>50,124</td><td>18,656</td><td>1,319</td><td>5,138</td><td>3,733</td><td>1,376,440</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Above 10 MVA, imports rose from EUR 114 million in 2022 to EUR 935 million in 2025, while EU plants sold EUR 5,138 million (3,733 units) and the EU exported EUR 1,319 million. The top line has no upper limit; no EU line separates the large units for which the lead times above are stated (100 MVA and more in the US figures, 245 to 420 kV in the European ones).</p>
+  <p><strong>The item counts do not fit the lines.</strong> Under the top line, 50,124 items were declared in 2025 at EUR 18,656 and 1.6 tonnes each on average, while EU plants' units in the same class sold for EUR 1,376,440 each. In every band the declared imported item is far cheaper than the EU-made unit. Either many small units are declared under these lines or the item counts are unreliable; the record does not settle which. Values are therefore used rather than counts, and the Chinese share of value above 10 MVA may include goods of lower rating declared under that line.</p>
+  <p class="note"><strong>What the customs lines miss.</strong> Equipment that arrives inside other goods (accelerators in servers, batteries in uninterruptible power units, transformers in prefabricated power modules) is declared as those goods. Computing bought as a service from data centres outside the EU is not goods trade at all. No published factor gives the data-centre share of any line above, so no estimate is made; the size of each basket is the value in the table.</p>
+
+  <h2>What the transformer trade comparison shows</h2>
+  <p>The Atlas compares liquid-dielectric transformer trade across three rating bands, split at 650 and 10,000 kVA. It compares 2023–2024 against 2012–2020. The transformer gaps against motors, pumps and compressors are smaller than those against heavy machinery, and both electrical-equipment intervals include zero. The pre-trend test filed with that study before estimation also failed, so the comparison is descriptive. <a href="../grid-trade">September 2026 Atlas transformer study, §4.2</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Transformer trade comparisons">
+    <table>
+      <caption>Transformer trade estimates. Gaps are percentages. Intervals are in log points.</caption>
+      <thead><tr><th scope="col">Comparison</th><th scope="col">Measure</th><th scope="col">Gap</th><th scope="col">95% interval</th><th scope="col">p-value</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Filed comparison: heavy machinery</th><td>Unit value</td><td>+19%</td><td>+0.025 to +0.330</td><td>0.011</td></tr>
+<tr><th scope="row">Filed comparison: heavy machinery</th><td>Tonnes</td><td>+17%</td><td>+0.019 to +0.301</td><td>0.011</td></tr>
+<tr><th scope="row">Electrical equipment: motors, pumps and compressors</th><td>Unit value</td><td>+10%</td><td>-0.002 to +0.192</td><td>0.055</td></tr>
+<tr><th scope="row">Electrical equipment: motors, pumps and compressors</th><td>Tonnes</td><td>+9%</td><td>-0.014 to +0.189</td><td>0.144</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The same Atlas study reports China's share of world export value for grain-oriented electrical steel rising from 12% in 2019 to 32% in 2024. This tracks sourcing of traded steel; manufacturing capacity and access to qualified grades need other evidence. <a href="../ai-buildout">Atlas AI build-out analysis</a>. A July 2024 US Department of Energy report found that 36-month lead times were commonly quoted for large power transformers, defined there as units rated at 100 MVA or more, with some quotes up to 60 months. <a href="https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%207-10-24.pdf">US DOE (2024), p. 2</a>.</p>
+
+  <h2>Illustration: published waits side by side</h2>
+  <p class="note">Figures in this section: <a class="badge" href="../how-it-works#evidence" title="Modelled: depends on a model with assumptions or settings">modelled</a> Each bar is a published figure, except the grid waits, which are the months from the date of the statement (for Frankfurt's undated page, the date it was read) to 1 January of the year it names (2035 where it says the mid-2030s). The figures come from different places and years and describe no single project.</p>
+  <figure class="plot">
+    <div class="plot-wrap"><svg viewBox="0 0 640 236" role="img" aria-label="Published lead times and published grid-connection waits, months" style="font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;font-size:11.5px"><rect x="250" y="8" width="93.0" height="18" rx="3" fill="#0e7c74"><title>Power transformer, 245 to 420 kV (European grid operators): at least 36 months, lead time, &quot;at least&quot;</title></rect><text x="242" y="21" text-anchor="end" fill="#1a1f24">Power transformer 245-420 kV, Europe</text><text x="349.0" y="21" fill="#1a1f24">at least 36 months</text><rect x="250" y="36" width="93.0" height="18" rx="3" fill="#0e7c74"><title>Large power transformer (US, 100 MVA and above): 36 to 60 months, lead time</title></rect><line x1="343.0" y1="45" x2="405.0" y2="45" stroke="#b7791f" stroke-width="2"><title>Large power transformer (US, 100 MVA and above): 36 to 60 months, lead time</title></line><text x="242" y="49" text-anchor="end" fill="#1a1f24">Large power transformer, US</text><text x="411.0" y="49" fill="#1a1f24">36 to 60 months</text><rect x="250" y="64" width="46.5" height="18" rx="3" fill="#0e7c74"><title>Circuit breakers, 245 to 420 kV (European grid operators): 18 to 24 months, lead time</title></rect><line x1="296.5" y1="73" x2="312.0" y2="73" stroke="#b7791f" stroke-width="2"><title>Circuit breakers, 245 to 420 kV (European grid operators): 18 to 24 months, lead time</title></line><text x="242" y="77" text-anchor="end" fill="#1a1f24">HV circuit breakers 245-420 kV, Europe</text><text x="318.0" y="77" fill="#1a1f24">18 to 24 months</text><rect x="250" y="92" width="31.0" height="18" rx="3" fill="#0e7c74"><title>Uninterruptible power, distribution and cooling (one maker&#x27;s backlog): 12 to 18 months, backlog horizon</title></rect><line x1="281.0" y1="101" x2="296.5" y2="101" stroke="#b7791f" stroke-width="2"><title>Uninterruptible power, distribution and cooling (one maker&#x27;s backlog): 12 to 18 months, backlog horizon</title></line><text x="242" y="105" text-anchor="end" fill="#1a1f24">UPS, power and cooling (one maker)</text><text x="302.5" y="105" fill="#1a1f24">12 to 18 months</text><rect x="250" y="120" width="46.5" height="18" rx="3" fill="#0e7c74"><title>Data-centre generator sets (one maker&#x27;s demand horizon): 18 to 24 months, demand horizon</title></rect><line x1="296.5" y1="129" x2="312.0" y2="129" stroke="#b7791f" stroke-width="2"><title>Data-centre generator sets (one maker&#x27;s demand horizon): 18 to 24 months, demand horizon</title></line><text x="242" y="133" text-anchor="end" fill="#1a1f24">Generator sets (one maker)</text><text x="318.0" y="133" fill="#1a1f24">18 to 24 months</text><rect x="250" y="148" width="310.0" height="18" rx="3" fill="#15323a"><title>Grid connection, Vijfhuizen sub-grid, Amsterdam: 120 months from January 2026 to 1 January 2036 (Modelled)</title></rect><text x="242" y="161" text-anchor="end" fill="#1a1f24">Grid: Vijfhuizen, Amsterdam</text><text x="566.0" y="161" fill="#1a1f24">120 months</text><rect x="250" y="176" width="268.7" height="18" rx="3" fill="#15323a"><title>Grid connection, west of Ireland (220 kV): 104 months from May 2026 to 1 January 2035 (Modelled)</title></rect><text x="242" y="189" text-anchor="end" fill="#1a1f24">Grid: west of Ireland, 220 kV</text><text x="524.7" y="189" fill="#1a1f24">104 months</text><rect x="250" y="204" width="250.6" height="18" rx="3" fill="#15323a"><title>Grid connection, Frankfurt (requests of 3.5 MW and above): 97 months from December 2026 to 1 January 2035 (Modelled)</title></rect><text x="242" y="217" text-anchor="end" fill="#1a1f24">Grid: Frankfurt, 3.5 MW and above</text><text x="506.6" y="217" fill="#1a1f24">97 months</text></svg></div>
+    <figcaption class="note">Published lead times and horizons (teal, with the amber line to the upper end of a range) and grid-connection waits computed from operators' statements (navy), in months. Modelled illustration.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Inputs of the illustration">
+    <table>
+      <caption>Inputs of the illustration, months</caption>
+      <thead><tr><th scope="col">Gate</th><th scope="col">Months</th><th scope="col">What the figure is</th><th scope="col">Stated</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Power transformer, 245 to 420 kV (European grid operators)</th><td>36</td><td>lead time, &quot;at least&quot;</td><td>30 October 2026</td><td><a href="https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/Position%20papers%20and%20reports/2026/entso-e_report_investment_supply_chain_assessment_2026_261030.pdf">source</a></td></tr>
+<tr><th scope="row">Large power transformer (US, 100 MVA and above)</th><td>36 to 60</td><td>lead time</td><td>July 2024</td><td>lead-time table above</td></tr>
+<tr><th scope="row">Circuit breakers, 245 to 420 kV (European grid operators)</th><td>18 to 24</td><td>lead time</td><td>30 October 2026</td><td><a href="https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/Position%20papers%20and%20reports/2026/entso-e_report_investment_supply_chain_assessment_2026_261030.pdf">source</a></td></tr>
+<tr><th scope="row">Uninterruptible power, distribution and cooling (one maker&#x27;s backlog)</th><td>12 to 18</td><td>backlog horizon</td><td>February 2026</td><td>lead-time table above</td></tr>
+<tr><th scope="row">Data-centre generator sets (one maker&#x27;s demand horizon)</th><td>18 to 24</td><td>demand horizon</td><td>February 2026</td><td>lead-time table above</td></tr>
+<tr><th scope="row">Grid connection, Vijfhuizen sub-grid, Amsterdam</th><td>120</td><td>expected connection year (Modelled: months to 1 January of that year)</td><td>15 January 2026</td><td><a href="https://www.liander.nl/over-ons/nieuws/2026/langere-wachttijden-in-noord-holland-maar-ook-eerder-ruimte-voor-deel-amsterdamse-klanten">source</a></td></tr>
+<tr><th scope="row">Grid connection, west of Ireland (220 kV)</th><td>104</td><td>&quot;from the mid-2030s&quot;, taken as 2035 (Modelled: months to 1 January of that year)</td><td>20 May 2026</td><td><a href="https://cms.eirgrid.ie/sites/default/files/publications/Data-Centre-Constrained-Area-Overview-May-2026.pdf">source</a></td></tr>
+<tr><th scope="row">Grid connection, Frankfurt (requests of 3.5 MW and above)</th><td>97</td><td>&quot;until the mid-2030s&quot;, taken as 2035; undated page, read on the date shown (Modelled: months to 1 January of that year)</td><td>13 December 2026</td><td><a href="https://www.nrm-netzdienste.de/de/netzanschluss/pro-rata-verfahren-strom">source</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Read together: where an operator has stated a connection year, the wait to that year is longer than every published equipment lead time on this page. Whether equipment or the grid sets a given project's date depends on when the project ordered and where it sits; no record reached here gives that for a sample of projects.</p>
+  <p class="note"><strong>Superseded, 13 December 2026.</strong> The version of 24 November 2026 timed one hypothetical 100 MW phase from assumed durations (baseline commissioning 2029-10, 33 months; 27 combinations from month 29 to month 42). None of its durations had a source, and its transformer duration sat below every published power-transformer lead time. The inputs and results are kept in <a href="deployment_assumptions.json">deployment_assumptions.json</a> and in the <a href="out/data_centre_chain.json">evidence JSON</a>; they are no longer findings.</p>
+
+  <h2>Earlier project cases</h2>
+  <details>
+    <summary>Two cases from the version of 24 November 2026, kept for the record</summary>
+    <div class="split case-grid">
+      <section class="panel">
+        <h3>Firm power in Memphis</h3>
+        <p>On 11 February 2026, the Tennessee Valley Authority board authorised 150 MW of additional firm power for CTC Property, LLC, a customer served through Memphis Light, Gas and Water, subject to contractual, financial and operating requirements. The minutes do not say what the load is. The minutes give no commissioning date. <a href="https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/about-tva/board-of-directors/february-11--2026/february-11-2026-board-meeting-minutes.pdf?sfvrsn=1658d52d_1#page=8">TVA board minutes, 11 February 2026, pp. 8–9</a>.</p>
+      </section>
+      <section class="panel">
+        <h3>Planning permission at Woodlands Park</h3>
+        <p>In Iver, England, the inspector recorded that the data-centre provider agreeing to buy the site had already secured a grid connection. The council had refused permission, and the Secretary of State granted it on appeal on 9 July 2025. The decision gives no operational date. <a href="https://acp.planninginspectorate.gov.uk/ViewDocument.aspx?fileid=63029892">Planning decision and inspector report, ¶5.3</a>.</p>
+      </section>
+    </div>
+    <p class="note">Replaced as evidence on 13 December 2026 by the Irish, Dutch, German and Nordic records above. The first case is not shown to be a data centre; neither was followed to energisation.</p>
+  </details>
+
+  <h2>What is not known</h2>
+  <ul>
+    <li>The time individual data-centre projects wait for a connection: no EU operator reached here publishes a project-level queue with dates.</li>
+    <li>The data-centre share of any customs line, and the number of accelerators the EU imports inside servers.</li>
+    <li>Lead times for the transformer ratings data centres use (tens of MVA) in Europe, and any published lead time for cooling equipment.</li>
+    <li>The figures of the Commission's dashboard for the 2025 reporting period, and capacity and energy by member state from the reporting scheme.</li>
+  </ul>
+
+  <h2>World and US electricity estimates</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Electricity estimates and projections">
     <table>
       <caption>Annual electricity use by all data centres, in terawatt-hours</caption>
@@ -47,91 +390,10 @@
       </tbody>
     </table>
   </div>
-  <p>Berkeley Lab estimated the US historical values from equipment and shipment data. The IEA’s 2026 projection puts global data centres at about 3% of world electricity use in 2030. In a separate 2025 analysis, the IEA estimated that grid constraints could delay around one-fifth of the global data-centre capacity planned for construction by 2030. The result refers to capacity at risk. <a href="https://www.iea.org/reports/energy-and-ai/ai-and-energy-security">IEA (2025), Figure 2.27</a>.</p>
-  <p>The IEA’s 2026 report also identified shortages of high-bandwidth memory, which it expected to persist through at least the end of 2027. It identified constraints in advanced chip manufacturing alongside pressure on electricity infrastructure. <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA (2026), executive summary</a>.</p>
-  <details>
-    <summary>Global demand scenarios for 2035</summary>
-    <table>
-      <caption>IEA 2025 report, annual global data-centre electricity in TWh</caption>
-      <thead><tr><th scope="col">Scenario</th><th scope="col">TWh</th></tr></thead>
-      <tbody>
-<tr><th scope="row">Headwinds</th><td>About 700</td></tr>
-<tr><th scope="row">High Efficiency</th><td>About 970</td></tr>
-<tr><th scope="row">Base</th><td>About 1,200</td></tr>
-<tr><th scope="row">Lift-Off</th><td>Above 1,700</td></tr>
-      </tbody>
-    </table>
-    <p class="note">These cases vary adoption, efficiency and supply constraints. They show conditional outcomes. <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">IEA (2025), 2035 scenarios</a>.</p>
-  </details>
+  <p>Berkeley Lab estimated the US historical values from equipment and shipment data. In a separate 2025 analysis, the IEA estimated that grid constraints could delay around one-fifth of the global data-centre capacity planned for construction by 2030; the result refers to capacity at risk. <a href="https://www.iea.org/reports/energy-and-ai/ai-and-energy-security">IEA (2025), Figure 2.27</a>. The IEA's 2026 report identified shortages of high-bandwidth memory, which it expected to persist through at least the end of 2027. <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA (2026), executive summary</a>.</p>
 
-  <h2>What the transformer evidence shows</h2>
-  <p>A July 2024 US Department of Energy report found that 36-month lead times were commonly quoted for large power transformers, defined there as units rated at 100 MVA or more, with some quotes up to 60 months. Orders, delivery, installation and electrical acceptance are separate milestones. <a href="https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%207-10-24.pdf">US DOE (2024), p. 2</a>.</p>
-  <p>The Atlas compares liquid-dielectric transformer trade across three rating bands, split at 650 and 10,000 kVA. It compares 2023–2024 against 2012–2020. The transformer gaps against motors, pumps and compressors are smaller than those against heavy machinery, and both electrical-equipment intervals include zero. The filed pre-trend rule also failed, so the comparison is descriptive. <a href="../grid-trade">September 2026 Atlas transformer study, §4.2</a>.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Transformer trade comparisons">
-    <table>
-      <caption>Transformer trade estimates. Gaps are percentages. Intervals are in log points.</caption>
-      <thead><tr><th scope="col">Comparison</th><th scope="col">Measure</th><th scope="col">Gap</th><th scope="col">95% interval</th><th scope="col">p-value</th></tr></thead>
-      <tbody>
-<tr><td>Filed comparison: heavy machinery</td><td>Unit value</td><td>+19%</td><td>+0.025 to +0.330</td><td>0.011</td></tr>
-<tr><td>Filed comparison: heavy machinery</td><td>Tonnes</td><td>+17%</td><td>+0.019 to +0.301</td><td>0.011</td></tr>
-<tr><td>Electrical equipment: motors, pumps and compressors</td><td>Unit value</td><td>+10%</td><td>-0.002 to +0.192</td><td>0.055</td></tr>
-<tr><td>Electrical equipment: motors, pumps and compressors</td><td>Tonnes</td><td>+9%</td><td>-0.014 to +0.189</td><td>0.144</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>Wider electrification may be pulling on shared manufacturing and installation capacity. The trade evidence alone leaves this hypothesis open. Testing it would require order books, capacity and delivery times by equipment class and buyer sector. The same Atlas study reports China’s share of world export value for grain-oriented electrical steel rising from 12% in 2019 to 32% in 2024. This tracks sourcing of traded steel, while manufacturing capacity and access to qualified grades need other evidence. <a href="../ai-buildout">Atlas AI build-out analysis</a>.</p>
-  <p class="note">The transformer study’s worldwide BACI data run through 2024. Its separate EU and US monthly evidence runs through July 2026. Those later records are importer data with different geographic coverage.</p>
-
-  <h2>Documented project gates</h2>
-  <div class="split case-grid">
-    <section class="panel">
-      <h3>Firm power in Memphis</h3>
-      <p>On 11 February 2026, the Tennessee Valley Authority board authorized 150 MW of additional firm power for CTC Property, LLC, a customer served through Memphis Light, Gas and Water, subject to contractual, financial and operating requirements. The minutes do not say what the load is. The approval shows a utility milestone of the kind a large new load must pass. The minutes give no commissioning date. <a href="https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/about-tva/board-of-directors/february-11--2026/february-11-2026-board-meeting-minutes.pdf?sfvrsn=1658d52d_1#page=8">TVA board minutes, 11 February 2026, pp. 8–9</a>.</p>
-    </section>
-    <section class="panel">
-      <h3>Planning permission at Woodlands Park</h3>
-      <p>In Iver, England, the inspector recorded that the data-centre provider agreeing to buy the site had already secured a grid connection. The council had refused permission, and the Secretary of State granted it on appeal on 9 July 2025. This identifies a separate permission gate. The decision gives no operational date. <a href="https://acp.planninginspectorate.gov.uk/ViewDocument.aspx?fileid=63029892">Planning decision and inspector report, ¶5.3</a>.</p>
-    </section>
-  </div>
-
-  <h2>How the limiting activity can change</h2>
-  <p class="note">Figures in this section: <a href="../how-it-works#evidence" title="Modelled: depends on a model with assumptions or settings" style="display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;vertical-align:.12em;text-decoration:none;white-space:nowrap;background:#efe9f6;color:#5b3a85">modelled</a> The durations are assumptions, not surveyed project data.</p>
-  <p><strong>Illustrative schedule.</strong> The model starts one hypothetical phase in <time datetime="2027-01">2027-01</time>, with 100 MW of planned IT load. At an assumed design power usage effectiveness (PUE) of 1.25, that requires 125 MW of facility power. The baseline assumes 125 MW of firm power. The project uses accelerator-heavy computing with uninterruptible and backup power, and the calculation treats the phase as available after integrated tests.</p>
-  <p>Each task starts when its prerequisites finish. Procurement, utility work and construction can run in parallel. Commissioning follows electrical acceptance, installation of computing hardware and installation of cooling. The model gives the same date when a faster delivery leaves another task controlling the schedule.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Illustrative commissioning schedules">
-    <table>
-      <caption>Assumed schedules. Changes use the baseline except for accelerating a late transformer, which uses the late-transformer case.</caption>
-      <thead><tr><th scope="col">Scenario</th><th scope="col">Earliest month</th><th scope="col">Elapsed months</th><th scope="col">Activities on the critical path</th><th scope="col">Usable IT MW</th><th scope="col">Change</th></tr></thead>
-      <tbody>
-<tr><th scope="row">Baseline</th><td>2029-10</td><td>33</td><td>Utility connection works</td><td>100</td><td>—</td></tr>
-<tr><th scope="row">Faster utility works</th><td>2029-06</td><td>29</td><td>Electrical and backup installation, Shell and site construction</td><td>100</td><td>4 months earlier</td></tr>
-<tr><th scope="row">Faster transformer</th><td>2029-10</td><td>33</td><td>Utility connection works</td><td>100</td><td>On the same date</td></tr>
-<tr><th scope="row">Late transformer</th><td>2030-03</td><td>38</td><td>Transformer procurement, Electrical and backup installation</td><td>100</td><td>—</td></tr>
-<tr><th scope="row">Accelerate the late transformer</th><td>2029-10</td><td>33</td><td>Utility connection works</td><td>100</td><td>5 months earlier</td></tr>
-<tr><th scope="row">Late memory</th><td>2030-07</td><td>42</td><td>Server and network installation, High-bandwidth memory supply</td><td>100</td><td>9 months later</td></tr>
-<tr><th scope="row">Reduced firm power</th><td>2029-10</td><td>33</td><td>Utility connection works</td><td>88</td><td>On the same date</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>With faster utility work, commissioning falls 4 months earlier relative to the baseline. With faster transformer delivery, commissioning falls on the same date relative to the baseline. With faster delivery in the late-transformer case, commissioning falls 5 months earlier relative to the late-transformer case.</p>
-  <p>Across 27 combinations of assumed utility, transformer and memory durations, commissioning ranges from month 29 to month 42. These combinations have no assigned probabilities. The cases describe what happens under different assumptions and use no surveyed project durations.</p>
-  <details>
-    <summary>How facility overhead changes usable power</summary>
-    <table>
-      <caption>Baseline firm power, varying the assumed design PUE</caption>
-      <thead><tr><th scope="col">Design PUE</th><th scope="col">Facility MW for target</th><th scope="col">Usable IT MW</th></tr></thead>
-      <tbody>
-<tr><th scope="row">1.15</th><td>115</td><td>100</td></tr>
-<tr><th scope="row">1.25</th><td>125</td><td>100</td></tr>
-<tr><th scope="row">1.40</th><td>140</td><td>89.29</td></tr>
-      </tbody>
-    </table>
-    <p class="note">Usable IT power is capped by installed equipment, cooling and firm service after facility overhead. MW measures power. Annual TWh would also require operating hours and utilization. Useful computing output depends on the hardware and workload.</p>
-  </details>
-  <p>See the <a href="README.md">methods and reproduction instructions</a>, <a href="deployment_assumptions.json">model inputs</a>, and <a href="out/data_centre_chain.json">scenario results and evidence</a>.</p>
-
-  <h2>Electronics in customs records</h2>
-  <p>The table shows nominal world export values and leading exporters. The worldwide series ends in 2024 in this release. The categories include multiple end uses, and exporting economies can re-export goods. The older nomenclature used for 2002–2016 lacks the selected processor line, so its historical value is unavailable there.</p>
+  <h2>Appendix: electronics in world customs records</h2>
+  <p>The table shows nominal world export values and leading exporters, kept from the earlier version. The worldwide series ends in 2024 in this release. The categories include multiple end uses, and exporting economies can re-export goods. A world exporter's share is not the EU's sourcing, which is in the import table above.</p>
   <div class="panel">
     <div class="control" id="static-trade" hidden>
       <label for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0">
@@ -141,17 +403,53 @@
         <caption>CEPII BACI V202601 world exports, <span id="trade-year" aria-live="polite">2024</span></caption>
         <thead><tr><th scope="col">Traded good</th><th scope="col">Nominal export value</th><th scope="col">Leading exporter</th><th scope="col">Scope</th></tr></thead>
         <tbody id="trade-body">
-<tr><th scope="row">Automatic data-processing units (847150)</th><td>$150.4 billion</td><td>Mexico · 30%</td><td>Includes servers and other processing units. Customs data do not identify data-centre buyers.</td></tr>
-<tr><th scope="row">Integrated circuit processors and controllers (854231)</th><td>$389.4 billion</td><td>Taiwan · 21%</td><td>Broad chip category. Coverage starts in 2017 in this extract, and the line cannot isolate AI accelerators.</td></tr>
+<tr data-trade-code="847150"><th scope="row">Automatic data-processing units (847150)</th><td>$150.4 billion</td><td>Mexico · 30%</td><td>Includes servers and other processing units. Customs data do not identify data-centre buyers.</td></tr>
+<tr data-trade-code="854231"><th scope="row">Integrated circuit processors and controllers (854231)</th><td>$389.4 billion</td><td>Taiwan · 21%</td><td>Broad chip category. Coverage starts in 2017 in this extract. The six-digit code does not separate AI accelerators from other processors and controllers.</td></tr>
         </tbody>
       </table>
     </div>
     <a href="out/data_centre_trade.json">Download yearly trade data</a>
   </div>
+  <p class="note"><strong>Correction, 12 December 2026.</strong> The table said that the processor line “cannot isolate AI accelerators”. That holds for the six-digit code and for the EU's lines. For US imports it needed qualifying: the United States tariff schedule has had a statistical line for graphics processing units, 8542.31.00.40, since 1 July 2024, which counts GPUs of every kind and use, AI accelerators among them. The coverage note and the paragraph above were corrected. No US figures were added.</p>
 
   <h2>Sources and interpretation</h2>
-  <p>The <a href="PRODUCTION.md">dated claim register</a> grades direct evidence and auditable calculations A, reported estimates B, indirect indicators C, and hypotheses or assumptions D. The public cases give examples of project gates. A representative estimate of delays would need matched project records with permit, equipment, utility and commissioning dates.</p>
+  <p>The <a href="PRODUCTION.md">dated claim register</a> lists every claim of the earlier versions with its disposition, and the sources opened for this review. See the <a href="README.md">methods and reproduction notes</a>, the <a href="evidence_inputs.json">transcribed figures and quotations</a>, the <a href="data/README.md">data tables</a> and the <a href="out/data_centre_chain.json">evidence JSON</a>.</p>
   <ul class="source-list">
+<li><a href="https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/">Central Statistics Office (Ireland), Data Centres Metered Electricity Consumption 2025, and PxStat table MEC02 (7 July 2026)</a></li>
+<li><a href="https://api.cru.ie/documents/27097/CRU21124-CRU-Direction-to-the-System-Operators-related-to-Data-Centre-grid-connection-.pdf">Commission for Regulation of Utilities, CRU Direction to the System Operators related to Data Centre grid connection processing, CRU/21/124 (23 November 2021)</a></li>
+<li><a href="https://www.cru.ie/publications/28573/">Commission for Regulation of Utilities, Large Energy Users connection policy, decision paper CRU2025236 (12 December 2025)</a></li>
+<li><a href="https://www.eirgridgroup.com/site-files/library/EirGrid/208281-All-Island-Generation-Capacity-Statement-LR13A.pdf">EirGrid and SONI, All-Island Generation Capacity Statement 2021-2030 (October 2021)</a></li>
+<li><a href="https://cms.eirgrid.ie/sites/default/files/publications/EirGrid_SONI_Ireland_Capacity_Outlook_2022-2031.pdf">EirGrid and SONI, Ireland Capacity Outlook 2022-2031 (October 2022)</a></li>
+<li><a href="https://cms.eirgrid.ie/sites/default/files/publications/AIRAA-2026-2035_Ireland.pdf">EirGrid, All-Island Resource Adequacy Assessment 2026-2035 (Ireland) (26 February 2026)</a></li>
+<li><a href="https://cms.eirgrid.ie/sites/default/files/publications/Data-Centre-Constrained-Area-Overview-May-2026.pdf">EirGrid, Data Centre Constrained Area Overview, R1 (20 May 2026)</a></li>
+<li><a href="https://enterprise.gov.ie/en/publications/publication-files/government-statement-on-the-role-of-data-centres-in-irelands-enterprise-strategy.pdf">Government of Ireland, Government Statement on the Role of Data Centres in Ireland&#x27;s Enterprise Strategy (July 2022)</a></li>
+<li><a href="https://zoek.officielebekendmakingen.nl/gmb-2019-181101.pdf">Gemeente Haarlemmermeer, Voorbereidingsbesluit Datacenters, Gemeenteblad 2019 nr. 181101 (22 July 2019)</a></li>
+<li><a href="https://zoek.officielebekendmakingen.nl/gmb-2020-306084.pdf">Gemeente Haarlemmermeer, Datacenterbeleid, Gemeenteblad 2020 nr. 306084 (23 November 2020)</a></li>
+<li><a href="https://odnzkg.nl/wp-content/uploads/2026/07/Vestigingsbeleid-datacenters-2020-2030-Amsterdam-Duurzaam-Digitaal-eerste-herziening.pdf">Gemeente Amsterdam, Vestigingsbeleid datacenters 2020-2030, eerste herziening (2025)</a></li>
+<li><a href="https://zoek.officielebekendmakingen.nl/stb-2023-492.pdf">Besluit van 20 december 2023 (hyperscale datacentra), Staatsblad 2023, 492 (20 December 2023)</a></li>
+<li><a href="https://www.tennet.eu/nl/nieuws/komende-tien-jaar-groot-deel-noord-holland-geen-extra-ruimte-op-elektriciteitsnet">TenneT, Komende tien jaar groot deel Noord-Holland geen extra ruimte op elektriciteitsnet (19 December 2024)</a></li>
+<li><a href="https://www.liander.nl/over-ons/nieuws/2026/langere-wachttijden-in-noord-holland-maar-ook-eerder-ruimte-voor-deel-amsterdamse-klanten">Liander, Langere wachttijden in Noord-Holland, maar ook eerder ruimte voor deel Amsterdamse klanten (15 January 2026)</a></li>
+<li><a href="https://www.cbs.nl/nl-nl/nieuws/2026/47/datacenters-verbruiken-5-0-procent-van-de-elektriciteit">CBS (Statistics Netherlands), Datacenters verbruiken 5,0 procent van de elektriciteit (18 November 2026)</a></li>
+<li><a href="https://www.eerstekamer.nl/overig/20261005/actualisatie_van_de_voortgang_lan/document">Landelijk Actieprogramma Netcongestie, Actualisatie van de voortgang, najaar 2026 (5 October 2026)</a></li>
+<li><a href="https://www.nrm-netzdienste.de/de/netzanschluss/pro-rata-verfahren-strom">NRM Netzdienste Rhein-Main, Pro-Rata-Verfahren Strom (web page, retrieved 13 December 2026) (13 December 2026)</a></li>
+<li><a href="https://www.umweltbundesamt.de/themen/rechenzentrumsregister-daten-widerlegen-hohe">Umweltbundesamt, Rechenzentrumsregister: Daten widerlegen hohe Auslastung (21 September 2026)</a></li>
+<li><a href="https://www.svk.se/aktorsportalen/anslut-till-transmissionsnatet/information-om-pagaende-anslutningsarenden/">Svenska kraftnät, Information om pågående anslutningsärenden (statistics at 1 December 2026) (8 December 2026)</a></li>
+<li><a href="https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/">Svenska kraftnät, Besked om nya stora elanslutningar pausas (3 December 2026)</a></li>
+<li><a href="https://www.energinet.dk/om-nyheder/nyheder/2026/11/29/ingen-kapacitet-til-fordeling-i-kategori-3-og-4-alle-nye-veje-skal-afsoges-for-at-batterier-kan-tilsluttes-og-datacentre-fa-strom/">Energinet, Ingen kapacitet til fordeling i kategori 3 og 4 (30 November 2026)</a></li>
+<li><a href="https://www.fingrid.fi/en/news/news/2026/fingrid-oyjs-financial-statements-bulletin-januarydecember-2025/">Fingrid, Financial statements bulletin January-December 2025 (3 March 2026)</a></li>
+<li><a href="https://www.ofgem.gov.uk/sites/default/files/2026-12/Queue-analysis-publication.pdf">Ofgem, Demand Connections: Data Centre Queue Analysis (7 December 2026)</a></li>
+<li><a href="https://build-up.ec.europa.eu/system/files/2026-10/39-2026-48_Report%20on%20the%20energy%20efficiency%20of%20data%20centres%20in%20the%20EU.pdf">European Commission, Report on the energy efficiency of data centres in the EU, COM(2026) 500 (21 September 2026)</a></li>
+<li><a href="https://link.europa.eu/q7x39t">European Commission, dashboard of the European database on data centres (2026)</a></li>
+<li><a href="https://ec.europa.eu/newsroom/dae/redirection/document/129113">European Commission, impact assessment accompanying the Cloud and AI Development Act, SWD(2026) 502, part 1 (2026)</a></li>
+<li><a href="https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table">Eurostat, Data centres&#x27; electricity consumption (isoc_env_ict_nrg) (8 July 2026)</a></li>
+<li><a href="https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf">IEA, Key Questions on Energy and AI, Annex A (16 April 2026)</a></li>
+<li><a href="https://www.iea.org/data-and-statistics/data-tools/energy-and-ai-observatory">IEA, Energy and AI Observatory (10 December 2026)</a></li>
+<li><a href="https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2025.Annual.Survey.Report.pdf?version=0">Uptime Institute, Global Data Center Survey 2025 (July 2025)</a></li>
+<li><a href="https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/Position%20papers%20and%20reports/2026/entso-e_report_investment_supply_chain_assessment_2026_261030.pdf">ENTSO-E, investment and supply chain assessment (30 October 2026)</a></li>
+<li><a href="https://www.iea.org/files/744ff0bb-905a-4f9f-83e3-2d04ce99e09c/BuildingtheFutureTransmissionGrid.pdf">IEA, Building the Future Transmission Grid (7 February 2025)</a></li>
+<li><a href="https://data.consilium.europa.eu/doc/document/ST-16137-2023-INIT/en/pdf">European Commission, Grids, the missing link: an EU Action Plan for Grids, COM(2023) 757 (28 November 2023)</a></li>
+<li><a href="https://ec.europa.eu/eurostat/comext/newxtweb/">Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8 (13 November 2026)</a></li>
+<li><a href="https://ec.europa.eu/eurostat/web/prodcom">Eurostat PRODCOM DS-059358 and DS-059367, sold production (2026)</a></li>
 <li><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA, Key Questions on Energy and AI (2026)</a></li>
 <li><a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">IEA, Energy and AI, energy demand (2025)</a></li>
 <li><a href="https://www.iea.org/reports/energy-and-ai/ai-and-energy-security">IEA, Energy and AI, grid connection risks (2025)</a></li>
@@ -162,6 +460,9 @@
 <li><a href="https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html">CEPII BACI V202601, based on UN Comtrade (2026)</a></li>
 <li><a href="https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/about-tva/board-of-directors/february-11--2026/february-11-2026-board-meeting-minutes.pdf?sfvrsn=1658d52d_1#page=8">TVA board minutes, additional firm power for a Memphis load (2026)</a></li>
 <li><a href="https://acp.planninginspectorate.gov.uk/ViewDocument.aspx?fileid=63029892">Woodlands Park appeal decision and inspector report (2025)</a></li>
+<li><a href="https://hts.usitc.gov/search?query=8542.31">US International Trade Commission, Harmonized Tariff Schedule, subheading 8542.31.00, 2026 Revision 24 (2026)</a></li>
+<li><a href="https://hts.usitc.gov/reststop/file?release=2024HTSRev4&amp;filename=Change%20Record">US International Trade Commission, Harmonized Tariff Schedule, 2024 Revision 4, Change Record (2024)</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg_impl/2024/2522/oj">Commission Implementing Regulation (EU) 2024/2522, Combined Nomenclature for 2025, codes 8471 50 00 and 8542 31 (2024)</a></li>
   </ul>
 </article>
 </main>

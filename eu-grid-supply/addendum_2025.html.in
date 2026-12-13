@@ -1,0 +1,119 @@
+<section id="addendum-2025" aria-labelledby="addendum-2025-title">
+<h2 id="addendum-2025-title">Addendum of 13 December 2026: the filed measure on 2025 data</h2>
+<p class="byline">Addendum · <time datetime="${date}">13 December 2026</time> · The paper above is the text of 25 November 2026, unchanged except for three dated notes</p>
+<p>The paper said that no supply share could be formed for 2025 until the production statistics were published. Eurostat now publishes sold production for 2025, in dataset DS-059367, last updated on ${prodcom_updated}. This addendum applies the filed measure to 2025 with nothing changed: the same production and customs codes, the same boundary (trade with countries outside the EU, the United Kingdom excluded on both sides), the same formula, and the same reading rule and bands. Trade for 2025 comes from the same monthly customs files, read with the same filters, as the filed run. The filed 2024 results, readings and bands stand as filed. <a href="#source-prodcom2025">Eurostat DS-059367.</a> <a href="#source-bulk">Comext monthly files.</a></p>
+
+<h3 id="addendum-findings">Findings for 2025</h3>
+<ul>
+  <li><strong>Transformers.</strong> China supplied ${tr_m25} of EU imports of liquid-dielectric transformers and ${tr_s25} of their apparent supply in 2025, against ${tr_m24} and ${tr_s24} in 2024. By the filed bands the supply share moves from low to material. Official statistics; shares computed here.</li>
+  <li><strong>Grain-oriented electrical steel.</strong> ${go_m25} of imports and ${go_s25} of supply in 2025, against ${go_m24} and ${go_s24}. The supply share moves from material to high. The ratio of the two shares rises from ${go_r24} to ${go_r25}, so by the filed rule the import share now only partly overstates dependence. Official statistics; shares computed here.</li>
+  <li><strong>Electricity meters.</strong> ${me_s25} of supply, against ${me_s24}: just above the 25% line, so the band moves from material to high. Official statistics; shares computed here.</li>
+  <li><strong>Cables, switchgear and switchboards</strong> stay in the low band, at ${ca_s25}, ${sg_s25} and ${sb_s25} of supply. Official statistics; shares computed here.</li>
+  <li><strong>Large inverters.</strong> The filed production code is not in the 2025 production statistics, and the filed rule then gives no share. Official status of the code; no figure formed.</li>
+  <li><strong>Direction.</strong> China's share of supply was higher in 2025 than in 2024 in all six components where it can be formed. The filed design reads no trend from year-to-year movements, and this addendum reads none from one more year. The record does not show why the shares rose.</li>
+</ul>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="China's shares, 2024 as filed and 2025 by the filed method">
+  <table>
+    <caption>How large was China's part in 2025, beside the filed 2024 values? EU27, by value, imports from outside the EU with the United Kingdom excluded. Import share: imports from China over all such imports. Supply share: imports from China over apparent supply (sold production plus imports minus exports). The ratio, reading and bands follow the filing. 2024 columns are the filed values.</caption>
+    <thead><tr><th scope="col">Component</th><th scope="col" class="n">Share of imports, 2024</th><th scope="col" class="n">Share of imports, 2025</th><th scope="col" class="n">Share of supply, 2024</th><th scope="col" class="n">Share of supply, 2025</th><th scope="col" class="n">Ratio, 2025</th><th scope="col">Filed reading of the import share, 2025</th><th scope="col">Band, 2024</th><th scope="col">Band, 2025</th></tr></thead>
+    <tbody>
+${main_rows}
+    </tbody>
+  </table>
+</div>
+<p>In 2025 the supply share was less than half the import share for ${n_under_half} of the six components where it can be formed. In 2024 it was for six of seven. The pre-registered test was set for 2024, and its 2024 result is unchanged.</p>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Inputs for 2025">
+  <table>
+    <caption>What the 2025 shares are made of, € million. Sold production from Eurostat DS-059367 (flags: E estimate, R rounded). Trade from the monthly customs files of the filed run. The last column repeats the supply share on Eurostat's annual trade dataset as updated on ${comext_updated}.</caption>
+    <thead><tr><th scope="col">Component</th><th scope="col" class="n">EU sold production</th><th scope="col" class="n">Production flags</th><th scope="col" class="n">Imports</th><th scope="col" class="n">from China</th><th scope="col" class="n">Exports</th><th scope="col" class="n">Apparent supply</th><th scope="col" class="n">Supply share, second extraction</th></tr></thead>
+    <tbody>
+${input_rows}
+    </tbody>
+  </table>
+</div>
+
+<h3 id="addendum-changes">What changed between the two years</h3>
+<p><strong>The production dataset.</strong> The dataset named in the filing, DS-059358, ends with 2024. Sold production for 2025 is published only in DS-059367, which is built on the 2025 Prodcom list and starts with 2025. For the six components with a 2025 share, every filed production code is in the new dataset with the same description, typography aside. The two datasets share no year, so a break between them cannot be measured here.</p>
+<p><strong>Flags.</strong> In 2024 Eurostat rounded all three EU transformer totals. In 2025 it gives two of them as estimates and publishes the largest, above 10 MVA, without a flag, at €${top_prod25} million. EU sold production of transformers was €${tr_prod24} million in 2024 and €${tr_prod25} million in 2025. Part of that difference may come from the rounding of 2024; the record does not separate it.</p>
+<p><strong>Customs lines.</strong> No customs line of the filing changed between 2024 and 2025. The inverter line 8504 40 86 is valid to the end of 2025; the split of inverters by function begins in 2026.</p>
+<p><strong>Second extraction.</strong> Eurostat's annual trade dataset, updated after the monthly files were downloaded, gives each 2025 supply share to within ${max_diff} percentage points.</p>
+
+<h3 id="addendum-inverters">Large inverters: no 2025 share by the filed method</h3>
+<p>The filing locks one production code for inverters above 7.5 kVA, Prodcom 27904155. DS-059358 carries it up to 2024. DS-059367 does not carry it: a request for the code returns no product, for any year. The filed rule for a missing production value is to add the codes that are present and report only an upper bound. Inverters have one code, so the sum is zero and apparent supply becomes imports less exports: €${inv_imp} million less €${inv_exp} million, a total of minus €${inv_sup} million. No share can be formed from a negative total, not even an upper bound. The addendum stops there for inverters.</p>
+<p>Eurostat publishes 2025 sold production under another code, 27115032, with the description “${succ_label}”, at €${succ_val} billion, rounded to a base of €${succ_base} billion. Using it would replace a code that the filing locked, and the filing makes no provision for that, so it is not used here. China's share of EU imports under the filed customs line needs no production figure: it was ${inv_m25} in 2025, against ${inv_m24} in 2024.</p>
+
+<h3 id="addendum-sensitivity">Sensitivity, 2025</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Sensitivity of the 2025 supply shares">
+  <table>
+    <caption>Modelled. The combined range of the paper's sensitivity section (production ±10%, trade valuation ±5%, exports ±10%, 75% to 100% of Chinese imports retained), applied to 2025 with the same code.</caption>
+    <thead><tr><th scope="col">Component</th><th scope="col" class="n">Combined range, 2025</th><th scope="col">Bands spanned</th></tr></thead>
+    <tbody>
+${sens_rows}
+    </tbody>
+  </table>
+</div>
+<p class="note"><span class="conf snapshot">Modelled</span> Illustrative ranges that carry no probability, as in the paper. The meter share sits close enough to the 25% line that the range covers both bands.</p>
+
+<h3 id="addendum-bands">Transformers by size band</h3>
+<p>The filing pools the transformer lines into one share. Each of its three production codes matches one size band of the customs lines, so the same formula can be applied band by band. This is not a filed result: it uses the filed codes and formula without pooling them.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Transformer shares by size band">
+  <table>
+    <caption>Which sizes of transformer carry China's share? EU27, by value, same boundary as above. The 2024 range is the one Eurostat's rounding base on production allows. Sold production in € million.</caption>
+    <thead><tr><th scope="col">Size band</th><th scope="col">Prodcom</th><th scope="col">CN8</th><th scope="col" class="n">Share of imports, 2024</th><th scope="col" class="n">Share of supply, 2024</th><th scope="col" class="n">Range from rounding, 2024</th><th scope="col" class="n">Share of imports, 2025</th><th scope="col" class="n">Share of supply, 2025</th><th scope="col" class="n">EU sold production, 2025</th></tr></thead>
+    <tbody>
+${band_rows}
+    </tbody>
+  </table>
+</div>
+<p>The band from 650 kVA to 10 MVA has the highest supply share in 2025, ${mid_s25}. Above 10 MVA, where most EU output lies, China supplied ${top_m25} of imports and ${top_s25} of supply in 2025. For 2024 the same band gives ${top_s24}, and ${top_range24} on Eurostat's rounding of production. The top band starts at 10 MVA and has no upper limit, so it still holds equipment far below a large power transformer.</p>
+<p><strong>Counts.</strong> The customs records also give a number of units. For the line above 10 MVA they record ${u_cn25} units imported from China in 2025, at an average of €${uv25} each (${u_cn24} units at €${uv24} in 2024). EU makers sold ${u_eu25} units in that band in 2025, at an average of €${uv_eu25} million each. The two cannot both be counts of the same kind of equipment, and the customs counts are not used here. Spain declared ${u_es25} of the 2025 units. The record does not show why.</p>
+
+<h3 id="addendum-member-states">Imports above 10 MVA by member state</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Imports from China above 10 MVA by member state">
+  <table>
+    <caption>Where are the transformers above 10 MVA from China declared? CN 8504 23 00, imports from China by declaring member state, € million, with each member state's imports from outside the EU (United Kingdom excluded) and its sold production on Prodcom 27114180. Eurostat DS-045409 (update of ${comext_updated}) and DS-059358, DS-059367. Member states with less than €5 million from China in 2025 are grouped.</caption>
+    <thead><tr><th scope="col">Member state</th><th scope="col" class="n">From China, 2024</th><th scope="col" class="n">From China, 2025</th><th scope="col" class="n">All imports from outside the EU, 2025</th><th scope="col" class="n">China's share, 2025</th><th scope="col" class="n">Sold production, 2024</th><th scope="col" class="n">Sold production, 2025</th></tr></thead>
+    <tbody>
+${ms_rows}
+    </tbody>
+  </table>
+</div>
+<p>Spain declared €${es24} million of these imports from China in 2024 and €${es25} million in 2025, more than any other member state in 2025; its own sold production on the code was €${es_prod25} million in 2025. Italy declared €${it24} million and €${it25} million, Germany €${de24} million and €${de25} million. The member state of declaration is where goods enter customs, not necessarily where they are installed. No supply share is formed by member state: the filed measure treats the EU as one market, and a national one would also need trade between member states.</p>
+
+<h3 id="addendum-steel">Electrical steel by width, by mass, and transformer cores</h3>
+<p>The filing covers grain-oriented electrical steel as one component: two customs lines and two production codes that split at 600 mm of width. It does not cover grades or cores. The width rows below apply the filed formula to each pair; the mass row repeats the paper's mass check for 2025.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Electrical steel by width and by mass">
+  <table>
+    <caption>How does China's share differ between wide and narrow grain-oriented steel? EU27, by value unless stated, same boundary as above.</caption>
+    <thead><tr><th scope="col">Line</th><th scope="col">Prodcom</th><th scope="col">CN8</th><th scope="col" class="n">Share of imports, 2024</th><th scope="col" class="n">Share of supply, 2024</th><th scope="col" class="n">Range from rounding, 2024</th><th scope="col" class="n">Share of imports, 2025</th><th scope="col" class="n">Share of supply, 2025</th><th scope="col" class="n">Range from rounding, 2025</th></tr></thead>
+    <tbody>
+${steel_rows}
+    </tbody>
+  </table>
+</div>
+<p>The narrow line is a small residual: in 2025 the EU exported €${nar_exp25} million of it and imported €${nar_imp25} million, so its supply total, and its share, move a great deal with the rounding of production. <strong>By grade</strong>, no public series of EU imports was found. Eurostat's trade dataset publishes eight-digit lines only, and neither eight-digit line names a grade.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Imports of steel laminations and cores">
+  <table>
+    <caption>Descriptive, outside the filed measure. CN 8504 90 13, steel laminations and cores, whether or not stacked or wound, for transformers and inductors. EU27 imports from outside the EU (United Kingdom excluded), € million and tonnes. Eurostat DS-045409. No production code is paired with this line, so no supply share is formed.</caption>
+    <thead><tr><th scope="col">Year</th><th scope="col" class="n">Imports, € million</th><th scope="col" class="n">from China</th><th scope="col" class="n">China's share by value</th><th scope="col" class="n">Imports, tonnes</th><th scope="col" class="n">from China</th><th scope="col" class="n">China's share by mass</th><th scope="col" class="n">Exports, € million</th></tr></thead>
+    <tbody>
+${core_rows}
+    </tbody>
+  </table>
+</div>
+<p class="note">The line covers laminations and cores of any electrical steel, for inductors as well as transformers. It measures cores that cross the border, not the steel inside cores made in the EU.</p>
+
+<h3 id="addendum-what-changes">What this addendum changes, and what it does not</h3>
+<p>It does not change the filed study. The 2024 figures, readings and bands, and the pre-registered test with its 2024 result, stand as filed, and the paper above is the text of 25 November 2026 word for word, with three notes of 13 December 2026 added: one beside its sentence on 2025 supply shares, and two corrections, to the opening summary and to the paragraph on steel exports.</p>
+<p>It adds one year computed the same way. In 2025 the import share still overstates dependence on China for transformers, cables, switchgear, switchboards and meters. For electrical steel it now only partly overstates it. Three supply shares crossed a band line: transformers into material, electrical steel and meters into high. For large inverters the filed method gives no 2025 share, because the production code it locked no longer exists in the statistics.</p>
+<p>It dates one sentence. The paper's statement that no 2025 supply share can be formed is out of date for six components and still holds for inverters; a dated note beside it points here.</p>
+<p>The size-band, member-state, width and core tables are additions outside the filed measure and are labelled as such.</p>
+
+<h3 id="addendum-sources">Sources and data for the addendum</h3>
+<ul>
+${sources}
+</ul>
+<p>The <a href="eu-grid-supply/addendum_2025/results.json">figures and calculations of the addendum</a>, the <a href="eu-grid-supply/addendum_2025/eurostat_api.json">annual Eurostat extract</a> and the <a href="eu-grid-supply/addendum_2025/comext_monthly_sums.json">sums from the monthly customs files</a> give the underlying data; <a href="eu-grid-supply/addendum_2025/README.md">a note</a> says how each was made.</p>
+</section>

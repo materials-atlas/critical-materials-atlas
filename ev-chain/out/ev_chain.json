@@ -1,464 +1,1022 @@
 {
-  "title": "Electric-vehicle supply depends on where cars and parts are made",
-  "revision": "2026-11-24",
-  "published": true,
-  "chokepoint": {
-    "product": "Electric vehicles",
-    "stage": "Potential assembly and component constraints",
-    "mechanism": "capability",
-    "physics": "Assembly and key components are concentrated. A binding stage depends on usable capacity, the vehicle design and the disruption.",
-    "holder": "China (output)",
-    "share": "Roughly 70% of electric-car output (2025)",
-    "control": "—",
-    "conf": "estimate",
-    "research": true
+ "title": "Electric-vehicle supply depends on where cars and parts are made",
+ "revision": "2026-12-13",
+ "published": true,
+ "chokepoint": {
+  "product": "Electric vehicles",
+  "stage": "Potential assembly and component constraints",
+  "mechanism": "capability",
+  "physics": "Assembly and key components are concentrated. A binding stage depends on usable capacity, the vehicle design and the disruption.",
+  "holder": "China (output)",
+  "share": "Roughly 70% of electric-car output (2025)",
+  "control": "—",
+  "conf": "estimate",
+  "research": true
+ },
+ "sources": {
+  "comext": {
+   "title": "Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en",
+   "vintage": "update of 2026-11-13, read 2026-12-13",
+   "kind": "official statistic"
   },
-  "sources": {
-    "iea_trade": {
-      "title": "IEA, Global EV Outlook 2026 — Manufacturing and trade",
-      "url": "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade"
-    },
-    "iea_batteries": {
-      "title": "IEA, Global EV Outlook 2026 — Electric vehicle batteries",
-      "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries"
-    },
-    "comext": {
-      "title": "Eurostat Comext, DS-045409",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en"
-    },
-    "baci": {
-      "title": "CEPII BACI V202601, based on UN Comtrade",
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
-    },
-    "renault": {
-      "title": "Renault, Mégane E-Tech production motor",
-      "url": "https://www.renaultgroup.com/en/magazine/energy-and-motorization/all-about-electric-motors-with-no-rare-earths/"
-    },
-    "volkswagen": {
-      "title": "Volkswagen, ID.4 Pro 4MOTION specifications (archived 28 March 2025)",
-      "url": "https://web.archive.org/web/20250328031332/https://www.volkswagen-newsroom.com/en/volkswagen-id4-pro-4motion-15130/specifications-of-the-id4-pro-4motion-15140"
-    },
-    "doe": {
-      "title": "US Department of Energy, Advanced Motors and Electric Drives",
-      "url": "https://www.energy.gov/cmei/vehicles/research-and-development-advanced-motors-and-electric-drives"
-    }
+  "cn_text": {
+   "title": "Eurostat Comext metadata, Combined Nomenclature texts with validity dates (CN.txt)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_METADATA/CLASSIFICATIONS_AND_RELATIONS/CLASSIFICATIONS/ENGLISH/CN.txt",
+   "vintage": "2026",
+   "kind": "legal text (self-explanatory texts)"
   },
-  "annual_customs": {
-    "evidence": "calculated from reported Eurostat imports",
-    "scope": "EU-27 extra-EU imports of new BEVs and new petrol PHEVs by declared origin",
-    "snapshot": "comext_audit.json",
-    "rows": [
-      {
-        "year": 2024,
-        "code": "87038010",
-        "from_china": 439419,
-        "extra_eu": 657732,
-        "from_china_eur": 8878076161,
-        "extra_eu_eur": 15788758934
-      },
-      {
-        "year": 2024,
-        "code": "87036010",
-        "from_china": 42587,
-        "extra_eu": 199602,
-        "from_china_eur": 1084010702,
-        "extra_eu_eur": 7919311714
-      },
-      {
-        "year": 2025,
-        "code": "87038010",
-        "from_china": 437190,
-        "extra_eu": 738789,
-        "from_china_eur": 6396214023,
-        "extra_eu_eur": 14915670980
-      },
-      {
-        "year": 2025,
-        "code": "87036010",
-        "from_china": 171431,
-        "extra_eu": 378244,
-        "from_china_eur": 3583296099,
-        "extra_eu_eur": 12158110835
-      }
-    ]
+  "carpda": {
+   "title": "Eurostat road_eqr_carpda, new passenger cars by type of motor energy",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table?lang=en",
+   "vintage": "update of 2026-12-02, read 2026-12-13",
+   "kind": "official statistic"
   },
-  "disruption": {
-    "evidence": "modelled",
-    "baseline": "Each calendar quarter of 2025 replayed separately",
-    "scope": "New cars of matching product code entering the EU from China",
-    "shock_share": 0.5,
-    "stock_or_replacement_credited": 0,
-    "rounding": "half a vehicle rounds up",
-    "rows": [
-      {
-        "quarter": 1,
-        "observed_from_china": {
-          "87038010": 88990,
-          "87036010": 29954
-        },
-        "gross_gap": {
-          "87038010": 44495,
-          "87036010": 14977
-        }
-      },
-      {
-        "quarter": 2,
-        "observed_from_china": {
-          "87038010": 102359,
-          "87036010": 33261
-        },
-        "gross_gap": {
-          "87038010": 51180,
-          "87036010": 16631
-        }
-      },
-      {
-        "quarter": 3,
-        "observed_from_china": {
-          "87038010": 122766,
-          "87036010": 58854
-        },
-        "gross_gap": {
-          "87038010": 61383,
-          "87036010": 29427
-        }
-      },
-      {
-        "quarter": 4,
-        "observed_from_china": {
-          "87038010": 123075,
-          "87036010": 49362
-        },
-        "gross_gap": {
-          "87038010": 61538,
-          "87036010": 24681
-        }
-      }
-    ]
+  "prodcom": {
+   "title": "Eurostat PRODCOM, sold production (DS-059358 to 2024; DS-059367 for 2025), as filed in the atlas layer of Europe's own imports and output",
+   "url": "https://ec.europa.eu/eurostat/web/prodcom/database",
+   "vintage": "updates of 2026-10-20 and 2026-11-27",
+   "kind": "official statistic"
   },
-  "baci_trade": {
-    "boundary": {
-      "870380": "Finished cars powered solely by an electric motor. Excludes plug-in hybrids. No origin for the parts inside the car is recorded here.",
-      "850760": "Lithium-ion accumulators across end uses. Includes cells, modules and packs. EV end use and the origin of upstream inputs cannot be isolated."
-    },
-    "snapshot": "ev_trade.json"
+  "notice_2023": {
+   "title": "Notice of initiation of an anti-subsidy proceeding concerning imports of new battery electric vehicles designed for the transport of persons originating in the People's Republic of China (C/2023/160)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52023XC00160",
+   "vintage": "4 October 2023",
+   "kind": "legal text"
   },
-  "trade_followup": {
-    "date": "2026-11-24",
-    "source_snapshot": "ev_import_context.json",
-    "product_labels": {
-      "87038010": "New BEVs",
-      "87036010": "New petrol PHEVs"
-    },
-    "import_history": {
-      "2017": {
-        "87038010": {
-          "china_origin_units": 17809,
-          "extra_eu_units": 38585,
-          "other_origin_units": 20776,
-          "china_import_share": 0.46155241674225733
-        },
-        "87036010": {
-          "china_origin_units": 630,
-          "extra_eu_units": 22658,
-          "other_origin_units": 22028,
-          "china_import_share": 0.027804748874569688
-        }
-      },
-      "2018": {
-        "87038010": {
-          "china_origin_units": 33693,
-          "extra_eu_units": 84777,
-          "other_origin_units": 51084,
-          "china_import_share": 0.39743090696769173
-        },
-        "87036010": {
-          "china_origin_units": 882,
-          "extra_eu_units": 37308,
-          "other_origin_units": 36426,
-          "china_import_share": 0.023641042135734962
-        }
-      },
-      "2019": {
-        "87038010": {
-          "china_origin_units": 37414,
-          "extra_eu_units": 199538,
-          "other_origin_units": 162124,
-          "china_import_share": 0.18750313223546392
-        },
-        "87036010": {
-          "china_origin_units": 7099,
-          "extra_eu_units": 74223,
-          "other_origin_units": 67124,
-          "china_import_share": 0.09564420732118077
-        }
-      },
-      "2020": {
-        "87038010": {
-          "china_origin_units": 57225,
-          "extra_eu_units": 224980,
-          "other_origin_units": 167755,
-          "china_import_share": 0.2543559427504667
-        },
-        "87036010": {
-          "china_origin_units": 16804,
-          "extra_eu_units": 129188,
-          "other_origin_units": 112384,
-          "china_import_share": 0.13007400068117783
-        }
-      },
-      "2021": {
-        "87038010": {
-          "china_origin_units": 208894,
-          "extra_eu_units": 400285,
-          "other_origin_units": 191391,
-          "china_import_share": 0.5218631724896011
-        },
-        "87036010": {
-          "china_origin_units": 23355,
-          "extra_eu_units": 155112,
-          "other_origin_units": 131757,
-          "china_import_share": 0.15056862138325855
-        }
-      },
-      "2022": {
-        "87038010": {
-          "china_origin_units": 343855,
-          "extra_eu_units": 535532,
-          "other_origin_units": 191677,
-          "china_import_share": 0.642081145477768
-        },
-        "87036010": {
-          "china_origin_units": 56705,
-          "extra_eu_units": 208904,
-          "other_origin_units": 152199,
-          "china_import_share": 0.27144047026385326
-        }
-      },
-      "2023": {
-        "87038010": {
-          "china_origin_units": 491165,
-          "extra_eu_units": 840610,
-          "other_origin_units": 349445,
-          "china_import_share": 0.5842959279570787
-        },
-        "87036010": {
-          "china_origin_units": 38931,
-          "extra_eu_units": 212883,
-          "other_origin_units": 173952,
-          "china_import_share": 0.18287510040726596
-        }
-      },
-      "2024": {
-        "87038010": {
-          "china_origin_units": 439419,
-          "extra_eu_units": 657732,
-          "other_origin_units": 218313,
-          "china_import_share": 0.6680821367973582
-        },
-        "87036010": {
-          "china_origin_units": 42587,
-          "extra_eu_units": 199602,
-          "other_origin_units": 157015,
-          "china_import_share": 0.21335958557529483
-        }
-      },
-      "2025": {
-        "87038010": {
-          "china_origin_units": 437190,
-          "extra_eu_units": 738789,
-          "other_origin_units": 301599,
-          "china_import_share": 0.5917657138912463
-        },
-        "87036010": {
-          "china_origin_units": 171431,
-          "extra_eu_units": 378244,
-          "other_origin_units": 206813,
-          "china_import_share": 0.4532286037584205
-        }
-      }
-    },
-    "import_changes_2024_2025": {
-      "87038010": {
-        "china_origin_units": {
-          "2024": 439419,
-          "2025": 437190,
-          "unit_change": -2229,
-          "growth_fraction": -0.00507260723819407
-        },
-        "other_origin_units": {
-          "2024": 218313,
-          "2025": 301599,
-          "unit_change": 83286,
-          "growth_fraction": 0.381498124252793
-        }
-      },
-      "87036010": {
-        "china_origin_units": {
-          "2024": 42587,
-          "2025": 171431,
-          "unit_change": 128844,
-          "growth_fraction": 3.025430295630122
-        },
-        "other_origin_units": {
-          "2024": 157015,
-          "2025": 206813,
-          "unit_change": 49798,
-          "growth_fraction": 0.31715441199885364
-        }
-      }
-    },
-    "registration_scale": {
-      "2024": {
-        "87038010": {
-          "china_origin_customs_arrivals": 439419,
-          "reported_new_registrations": 1455122,
-          "arrivals_per_100_registrations": 30.198086483470114
-        },
-        "87036010": {
-          "china_origin_customs_arrivals": 42587,
-          "reported_new_registrations": 712359,
-          "arrivals_per_100_registrations": 5.978305882286881
-        }
-      },
-      "2025": {
-        "87038010": {
-          "china_origin_customs_arrivals": 437190,
-          "reported_new_registrations": 1888016,
-          "arrivals_per_100_registrations": 23.156053762256253
-        },
-        "87036010": {
-          "china_origin_customs_arrivals": 171431,
-          "reported_new_registrations": 965501,
-          "arrivals_per_100_registrations": 17.75565224686458
-        }
-      }
-    },
-    "gross_interruption_sensitivity": [
-      {
-        "code": "87038010",
-        "shock_percent": 10,
-        "quarterly_gross_gaps": [
-          8899,
-          10236,
-          12277,
-          12308
-        ],
-        "sum_of_separately_rounded_quarters": 43720,
-        "largest_quarter": 12308
-      },
-      {
-        "code": "87038010",
-        "shock_percent": 25,
-        "quarterly_gross_gaps": [
-          22248,
-          25590,
-          30692,
-          30769
-        ],
-        "sum_of_separately_rounded_quarters": 109299,
-        "largest_quarter": 30769
-      },
-      {
-        "code": "87038010",
-        "shock_percent": 50,
-        "quarterly_gross_gaps": [
-          44495,
-          51180,
-          61383,
-          61538
-        ],
-        "sum_of_separately_rounded_quarters": 218596,
-        "largest_quarter": 61538
-      },
-      {
-        "code": "87038010",
-        "shock_percent": 75,
-        "quarterly_gross_gaps": [
-          66743,
-          76769,
-          92075,
-          92306
-        ],
-        "sum_of_separately_rounded_quarters": 327893,
-        "largest_quarter": 92306
-      },
-      {
-        "code": "87038010",
-        "shock_percent": 100,
-        "quarterly_gross_gaps": [
-          88990,
-          102359,
-          122766,
-          123075
-        ],
-        "sum_of_separately_rounded_quarters": 437190,
-        "largest_quarter": 123075
-      },
-      {
-        "code": "87036010",
-        "shock_percent": 10,
-        "quarterly_gross_gaps": [
-          2995,
-          3326,
-          5885,
-          4936
-        ],
-        "sum_of_separately_rounded_quarters": 17142,
-        "largest_quarter": 5885
-      },
-      {
-        "code": "87036010",
-        "shock_percent": 25,
-        "quarterly_gross_gaps": [
-          7489,
-          8315,
-          14714,
-          12341
-        ],
-        "sum_of_separately_rounded_quarters": 42859,
-        "largest_quarter": 14714
-      },
-      {
-        "code": "87036010",
-        "shock_percent": 50,
-        "quarterly_gross_gaps": [
-          14977,
-          16631,
-          29427,
-          24681
-        ],
-        "sum_of_separately_rounded_quarters": 85716,
-        "largest_quarter": 29427
-      },
-      {
-        "code": "87036010",
-        "shock_percent": 75,
-        "quarterly_gross_gaps": [
-          22466,
-          24946,
-          44141,
-          37022
-        ],
-        "sum_of_separately_rounded_quarters": 128575,
-        "largest_quarter": 44141
-      },
-      {
-        "code": "87036010",
-        "shock_percent": 100,
-        "quarterly_gross_gaps": [
-          29954,
-          33261,
-          58854,
-          49362
-        ],
-        "sum_of_separately_rounded_quarters": 171431,
-        "largest_quarter": 58854
-      }
-    ],
-    "interruption_basis": "Independent quarterly baselines for 2025",
-    "compatible_inventory": null,
-    "qualified_incremental_replacement": null,
-    "residual_gap": null
+  "reg_2024_1866": {
+   "title": "Commission Implementing Regulation (EU) 2024/1866 (provisional countervailing duty)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1866",
+   "vintage": "3 July 2024",
+   "kind": "legal text"
+  },
+  "reg_2024_2754": {
+   "title": "Commission Implementing Regulation (EU) 2024/2754 (definitive countervailing duty)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2754",
+   "vintage": "29 October 2024",
+   "kind": "legal text"
+  },
+  "notice_2025_review": {
+   "title": "Notice of initiation of a partial interim review (C/2025/6545)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025XC06545",
+   "vintage": "4 December 2025",
+   "kind": "legal text"
+  },
+  "dec_2026_328": {
+   "title": "Commission Implementing Decision (EU) 2026/328 accepting an undertaking (Volkswagen (Anhui))",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026D0328",
+   "vintage": "9 February 2026",
+   "kind": "legal text"
+  },
+  "reg_2026_330": {
+   "title": "Commission Implementing Regulation (EU) 2026/330 amending Implementing Regulation (EU) 2024/2754",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0330",
+   "vintage": "9 February 2026",
+   "kind": "legal text"
+  },
+  "notice_2026_safeguard": {
+   "title": "Notice of initiation of a safeguard investigation concerning imports of certain new hybrid vehicles (C/2026/5780)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026XC05780",
+   "vintage": "30 October 2026",
+   "kind": "legal text"
+  },
+  "reg_2026_2614": {
+   "title": "Commission Implementing Regulation (EU) 2026/2614 (provisional safeguard on certain new hybrid vehicles)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R2614",
+   "vintage": "23 November 2026",
+   "kind": "legal text"
+  },
+  "notices_2026_newcomers": {
+   "title": "Notices of initiation of accelerated reviews (C/2026/6272, Xiaomi EV Technology; C/2026/6273, Beijing Automotive Group)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026XC06272",
+   "vintage": "1 December 2026",
+   "kind": "legal text"
+  },
+  "wto_ds630": {
+   "title": "WTO, DS630: European Union - Definitive countervailing duties on new battery electric vehicles from China",
+   "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds630_e.htm",
+   "vintage": "read 13 December 2026",
+   "kind": "official record"
+  },
+  "wto_ds626": {
+   "title": "WTO, DS626: European Union - Provisional countervailing duties on new battery electric vehicles from China",
+   "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds626_e.htm",
+   "vintage": "read 13 December 2026",
+   "kind": "official record"
+  },
+  "iea_trade": {
+   "title": "IEA, Global EV Outlook 2026, Manufacturing and trade",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade",
+   "vintage": "2026",
+   "kind": "published estimate"
+  },
+  "iea_batteries": {
+   "title": "IEA, Global EV Outlook 2026, Electric vehicle batteries",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "vintage": "2026",
+   "kind": "published estimate"
+  },
+  "magnet_study": {
+   "title": "Critical Materials Atlas, rare-earth magnet study (factors and ranges)",
+   "url": "../magnet-chain/magnet-chain",
+   "vintage": "11 December 2026",
+   "kind": "atlas study"
+  },
+  "battery_study": {
+   "title": "Critical Materials Atlas, battery study",
+   "url": "../battery-chain/battery-chain",
+   "vintage": "2026",
+   "kind": "atlas study"
+  },
+  "vw_zwickau": {
+   "title": "Volkswagen Newsroom, Volkswagen Sachsen Zwickau plant",
+   "url": "https://www.volkswagen-newsroom.com/en/volkswagen-sachsen-gmbh-zwickau-plant-5901",
+   "vintage": "data as of December 2025",
+   "kind": "company statement"
+  },
+  "vw_emden": {
+   "title": "Volkswagen Newsroom, Emden plant",
+   "url": "https://www.volkswagen-newsroom.com/en/volkswagen-ag-emden-plant-5913",
+   "vintage": "as of 7 September 2026",
+   "kind": "company statement"
+  },
+  "vw_dresden": {
+   "title": "Volkswagen Newsroom, Transparent Factory Dresden",
+   "url": "https://www.volkswagen-newsroom.com/en/volkswagen-sachsen-gmbh-transparent-factory-dresden-5906",
+   "vintage": "data as of December 2025",
+   "kind": "company statement"
+  },
+  "vw_app550": {
+   "title": "Volkswagen, the new APP550 electric drive (2023) and the five-millionth electric drive (9 February 2026)",
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-achieves-global-milestone-with-5-million-electric-drives-produced-app550-sets-the-benchmark-20166",
+   "vintage": "2023 and 2026",
+   "kind": "company statement"
+  },
+  "audi_report_2025": {
+   "title": "Audi Report 2025 (production by site, p.36)",
+   "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:25710b00-81c9-4faf-885e-8e7fb5b9cf5e/original/as/audi-report-2025-en.pdf",
+   "vintage": "17 March 2026",
+   "kind": "company statement"
+  },
+  "skoda_report_2025": {
+   "title": "Skoda Auto, Annual Report 2025 (production by model, pp.52-53)",
+   "url": "https://cdn.skoda-storyboard.com/2026/03/Skoda_Auto-Annual_Report-2025_EN_e4de3be2.pdf",
+   "vintage": "March 2026",
+   "kind": "company statement"
+  },
+  "porsche_report_2025": {
+   "title": "Porsche AG, Combined Management Report 2025 (production, p.101)",
+   "url": "https://newsroom.porsche.com/assets/uploads/documents/Combined_Management_Report_2025_Porsche_AG.pdf",
+   "vintage": "11 March 2026",
+   "kind": "company statement"
+  },
+  "seat_martorell": {
+   "title": "SEAT and CUPRA plant in Martorell starts production of CUPRA Raval and Volkswagen ID. Polo",
+   "url": "https://www.volkswagen-newsroom.com/en/press-releases/seat-and-cupra-plant-in-martorell-starts-production-of-cupra-raval-and-volkswagen-id-polo-leading-a-new-era-of-mobility-in-europe-20459",
+   "vintage": "3 June 2026",
+   "kind": "company statement"
+  },
+  "bmw_report_2025": {
+   "title": "BMW Group Report 2025, combined management report (automobile production by plant, p.61)",
+   "url": "https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Management-Report-2025-en.pdf",
+   "vintage": "March 2026",
+   "kind": "company statement"
+  },
+  "bmw_edrive": {
+   "title": "BMW Group, e-drive train production for the BMW iX and BMW i4 begins",
+   "url": "https://www.press.bmwgroup.com/global/article/detail/T0333489EN/e-drive-train-production-for-the-fully-electric-models-bmw-ix-and-bmw-i4-begins",
+   "vintage": "26 May 2021",
+   "kind": "company statement"
+  },
+  "bmw_ix3": {
+   "title": "BMW press kit, the all-new BMW iX3",
+   "url": "https://www.press.bmwgroup.com/usa/article/detail/T0452316EN_US/the-all-new-bmw-ix3",
+   "vintage": "5 September 2025",
+   "kind": "company statement"
+  },
+  "mercedes_production": {
+   "title": "Mercedes-Benz Group, production network",
+   "url": "https://group.mercedes-benz.com/company/production/",
+   "vintage": "2026",
+   "kind": "company statement"
+  },
+  "tesla_berlin": {
+   "title": "Teslarati, report of the Gruenheide plant manager's statement on 2025 output (trade press)",
+   "url": "https://www.teslarati.com/tesla-giga-berlin-head-handelsblatt-false-production-figures/",
+   "vintage": "3 March 2026",
+   "kind": "trade press report"
+  },
+  "ford_cologne": {
+   "title": "Ford Europe media release: Ford to end vehicle production at Cologne Niehl in June 2028",
+   "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2026/december-1-announcement-/261201_Ford_Europe_Media_Release.pdf",
+   "vintage": "1 December 2026",
+   "kind": "company statement"
+  },
+  "renault_urd_2025": {
+   "title": "Renault Group, 2025 universal registration document (ESEF filing, French), production by plant",
+   "url": "https://filings.xbrl.org/969500F7JLTX36OUI695/2025-12-31/ESEF/FR/0/renault-2025-12-31-0-fr/reports/renault-2025-12-31-0-fr.xhtml",
+   "vintage": "2026",
+   "kind": "company statement"
+  },
+  "stellantis_tychy": {
+   "title": "Stellantis, half a million B-SUVs produced at Tychy",
+   "url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/half-a-million-european-mass-market-b-suvs-produced-at-stellantis-tychy-plant-a-milestone-marked-by-an-alfa-romeo-junior",
+   "vintage": "30 June 2026",
+   "kind": "company statement"
+  },
+  "stellantis_opel": {
+   "title": "Opel, Made in Germany: Grandland Electric, Astra Electric",
+   "url": "https://www.media.stellantis.com/em-en/opel/press/made-in-germany-the-new-opel-grandland-electric-astra-electric-and-astra-sports-tourer-electric",
+   "vintage": "8 April 2025",
+   "kind": "company statement"
+  },
+  "stellantis_b10": {
+   "title": "Stellantis and Leapmotor officially start B10 production in Zaragoza",
+   "url": "https://www.media.stellantis.com/em-en/leapmotor/press/stellantis-and-leapmotor-officially-start-b10-production-in-zaragoza-turning-their-alliance-into-a-european-industrial-reality",
+   "vintage": "16 October 2026",
+   "kind": "company statement"
+  },
+  "volvo_ghent": {
+   "title": "Volvo Cars starts production of EX30 in Europe (Ghent)",
+   "url": "https://mb.cision.com/Main/23620/4194008/3560761.pdf",
+   "vintage": "25 April 2025",
+   "kind": "company statement"
+  },
+  "hyundai_nosovice": {
+   "title": "Hyundai Motor Europe, HMMC five-millionth car (2025 output)",
+   "url": "https://www.hyundai.news/eu/articles/press-releases/hmmc-five-millionth-car.html",
+   "vintage": "January 2026",
+   "kind": "company statement"
+  },
+  "kia_zilina": {
+   "title": "Kia starts EV2 production in Slovakia (2025 output of the plant)",
+   "url": "https://www.kia.com/ie/about-kia/news-and-events/kia-starts-ev2-production-in-slovakia/",
+   "vintage": "26 March 2026",
+   "kind": "company statement"
+  },
+  "mintur_chery": {
+   "title": "Spanish Ministry of Industry and Tourism, press release on the Chery and Ebro plant in Barcelona",
+   "url": "https://www.mintur.gob.es/es-es/gabineteprensa/notasprensa/2025/documents/20250313%20np%20reuni%C3%B3n%20chery.pdf",
+   "vintage": "13 March 2025",
+   "kind": "official statement"
+  },
+  "magna_xpeng": {
+   "title": "Automotive Logistics, Magna starts contract assembly of XPeng EVs in Graz (trade press)",
+   "url": "https://www.automotivelogistics.media/nearshoring/magna-starts-contract-assembly-of-xpeng-evs-in-graz/668244",
+   "vintage": "22 September 2025",
+   "kind": "trade press report"
+  },
+  "byd_szeged": {
+   "title": "CnEVPost, BYD's Hungary plant to begin production in 2027 (trade press)",
+   "url": "https://cnevpost.com/2026/12/03/byd-ev-plant-hungary-begin-operations-2027/",
+   "vintage": "3 December 2026",
+   "kind": "trade press report"
+  },
+  "citroen_ami": {
+   "title": "Citroen France, Ami technical sheet",
+   "url": "https://www.citroen.fr/content/dam/citroen/france/showroom/b2c/ami/0617_2_2206151_CT_AMI_FR.pdf",
+   "vintage": "June 2022",
+   "kind": "company statement"
+  },
+  "stellantis_kenitra": {
+   "title": "Stellantis, extension of the Kenitra plant (Morocco)",
+   "url": "https://www.media.stellantis.com/me-fr/corporate/press/maroc-stellantis-et-le-gouvernement-marocain-consolident-leur-partenariat-industriel-a-kenitra-inauguration-de-l-extension-de-l-usine-de-kenitra-et-lancement-de-nouveaux-projets",
+   "vintage": "16 July 2025",
+   "kind": "company statement"
+  },
+  "microlino": {
+   "title": "Micro Mobility Systems, Microlino specifications",
+   "url": "https://www.microlino-car.com/en/microlino",
+   "vintage": "read 13 December 2026",
+   "kind": "company statement"
+  },
+  "baci": {
+   "title": "CEPII BACI V202601, based on UN Comtrade",
+   "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+   "vintage": "V202601",
+   "kind": "reconciled trade statistic"
+  },
+  "renault": {
+   "title": "Renault, Megane E-Tech production motor",
+   "url": "https://www.renaultgroup.com/en/magazine/energy-and-motorization/all-about-electric-motors-with-no-rare-earths/",
+   "vintage": "filed 24 November 2026",
+   "kind": "company statement"
+  },
+  "volkswagen": {
+   "title": "Volkswagen, ID.4 Pro 4MOTION specifications (archived 28 March 2025)",
+   "url": "https://web.archive.org/web/20250328031332/https://www.volkswagen-newsroom.com/en/volkswagen-id4-pro-4motion-15130/specifications-of-the-id4-pro-4motion-15140",
+   "vintage": "filed 24 November 2026",
+   "kind": "company statement"
+  },
+  "doe": {
+   "title": "US Department of Energy, Advanced Motors and Electric Drives",
+   "url": "https://www.energy.gov/cmei/vehicles/research-and-development-advanced-motors-and-electric-drives",
+   "vintage": "filed 24 November 2026",
+   "kind": "official"
   }
+ },
+ "line_content": {
+  "basis": "CN 8703 80 10, EU-27 imports from outside the EU; member-state monthly cells classified by mean net mass per unit",
+  "light_below_kg": 700,
+  "car_from_kg": 1200,
+  "cell": "[units (supplementary quantity), net mass in kg, statistical value in euros]",
+  "china": {
+   "2022": {
+    "light": [
+     27805,
+     7877467,
+     88897379
+    ],
+    "mixed": [
+     36301,
+     34826958,
+     463247857
+    ],
+    "car": [
+     279749,
+     485029256,
+     7581973787
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     343855,
+     527733681,
+     8134119023
+    ]
+   },
+   "2023": {
+    "light": [
+     31456,
+     6867620,
+     79775120
+    ],
+    "mixed": [
+     42144,
+     41860394,
+     527341568
+    ],
+    "car": [
+     417565,
+     714753600,
+     10420619324
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     491165,
+     763481614,
+     11027736012
+    ]
+   },
+   "2024": {
+    "light": [
+     44800,
+     13102812,
+     136071273
+    ],
+    "mixed": [
+     39403,
+     38164803,
+     439168841
+    ],
+    "car": [
+     355216,
+     621539373,
+     8302836047
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     439419,
+     672806988,
+     8878076161
+    ]
+   },
+   "2025": {
+    "light": [
+     90487,
+     17483669,
+     144643511
+    ],
+    "mixed": [
+     18540,
+     18809450,
+     199691862
+    ],
+    "car": [
+     328163,
+     538268842,
+     6051878649
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     437190,
+     574561961,
+     6396214022
+    ]
+   },
+   "2026": {
+    "light": [
+     102650,
+     14525670,
+     111784210
+    ],
+    "mixed": [
+     33739,
+     34436608,
+     226157477
+    ],
+    "car": [
+     428700,
+     712887105,
+     7397804566
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     565089,
+     761849383,
+     7735746253
+    ]
+   }
+  },
+  "other_origins": {
+   "2022": {
+    "light": [
+     15725,
+     7586229,
+     88300031
+    ],
+    "mixed": [
+     103,
+     109122,
+     4163258
+    ],
+    "car": [
+     175897,
+     317558121,
+     5701619217
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     191725,
+     325253472,
+     5794082506
+    ]
+   },
+   "2023": {
+    "light": [
+     30492,
+     14056027,
+     167869094
+    ],
+    "mixed": [
+     118,
+     106964,
+     2589449
+    ],
+    "car": [
+     319064,
+     577772635,
+     11397812641
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     349674,
+     591935626,
+     11568271184
+    ]
+   },
+   "2024": {
+    "light": [
+     29801,
+     14053143,
+     163562111
+    ],
+    "mixed": [
+     952,
+     782386,
+     12235498
+    ],
+    "car": [
+     187575,
+     343073719,
+     6735169116
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     218328,
+     357909248,
+     6910966725
+    ]
+   },
+   "2025": {
+    "light": [
+     34994,
+     16972016,
+     201994631
+    ],
+    "mixed": [
+     1451,
+     1242914,
+     18561874
+    ],
+    "car": [
+     265181,
+     483368991,
+     8299784271
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     301626,
+     501583921,
+     8520340776
+    ]
+   },
+   "2026": {
+    "light": [
+     22576,
+     10586264,
+     121967489
+    ],
+    "mixed": [
+     14388,
+     12792598,
+     206502606
+    ],
+    "car": [
+     289330,
+     535614203,
+     8489695028
+    ],
+    "no_units": [
+     0,
+     0,
+     0
+    ],
+    "total": [
+     326294,
+     558993065,
+     8818165123
+    ]
+   }
+  },
+  "threshold_tests": {
+   "600-1400": {
+    "2025": {
+     "light": [
+      87735,
+      15725783,
+      125285319
+     ],
+     "mixed": [
+      58510,
+      69067660,
+      697904623
+     ],
+     "car": [
+      290945,
+      489768518,
+      5573024080
+     ],
+     "no_units": [
+      0,
+      0,
+      0
+     ],
+     "total": [
+      437190,
+      574561961,
+      6396214022
+     ]
+    },
+    "2026": {
+     "light": [
+      97731,
+      11393704,
+      84146105
+     ],
+     "mixed": [
+      85153,
+      96735795,
+      737557440
+     ],
+     "car": [
+      382205,
+      653719884,
+      6914042708
+     ],
+     "no_units": [
+      0,
+      0,
+      0
+     ],
+     "total": [
+      565089,
+      761849383,
+      7735746253
+     ]
+    }
+   },
+   "800-1000": {
+    "2025": {
+     "light": [
+      91796,
+      18413631,
+      154708886
+     ],
+     "mixed": [
+      6801,
+      6275543,
+      66029265
+     ],
+     "car": [
+      338593,
+      549872787,
+      6175475871
+     ],
+     "no_units": [
+      0,
+      0,
+      0
+     ],
+     "total": [
+      437190,
+      574561961,
+      6396214022
+     ]
+    },
+    "2026": {
+     "light": [
+      103304,
+      15007168,
+      116554212
+     ],
+     "mixed": [
+      14378,
+      13543750,
+      120923833
+     ],
+     "car": [
+      447407,
+      733298465,
+      7498268208
+     ],
+     "no_units": [
+      0,
+      0,
+      0
+     ],
+     "total": [
+      565089,
+      761849383,
+      7735746253
+     ]
+    }
+   }
+  }
+ },
+ "units_and_value": {
+  "2022": {
+   "cn": [
+    279749,
+    485029256,
+    7581973787
+   ],
+   "other": [
+    175897,
+    317558121,
+    5701619217
+   ],
+   "share_units": 0.6139612769562336,
+   "share_value": 0.5707773329638217,
+   "line_share_units": 0.642081145477768,
+   "line_share_value": 0.5840703735535403
+  },
+  "2023": {
+   "cn": [
+    417565,
+    714753600,
+    10420619324
+   ],
+   "other": [
+    319064,
+    577772635,
+    11397812641
+   ],
+   "share_units": 0.566859300950682,
+   "share_value": 0.4776062432312376,
+   "line_share_units": 0.5842959279570787,
+   "line_share_value": 0.4880742309143937
+  },
+  "2024": {
+   "cn": [
+    355216,
+    621539373,
+    8302836047
+   ],
+   "other": [
+    187575,
+    343073719,
+    6735169116
+   ],
+   "share_units": 0.6544249996775923,
+   "share_value": 0.5521235002251874,
+   "line_share_units": 0.6680821367973582,
+   "line_share_value": 0.5623036109139252
+  },
+  "2025": {
+   "cn": [
+    328163,
+    538268842,
+    6051878649
+   ],
+   "other": [
+    265181,
+    483368991,
+    8299784271
+   ],
+   "share_units": 0.5530737649660231,
+   "share_value": 0.4216848376898752,
+   "line_share_units": 0.5917657138912463,
+   "line_share_value": 0.4288250948859744
+  },
+  "2026": {
+   "cn": [
+    428700,
+    712887105,
+    7397804566
+   ],
+   "other": [
+    289330,
+    535614203,
+    8489695028
+   ],
+   "share_units": 0.59705026252385,
+   "share_value": 0.4656368059825991,
+   "line_share_units": 0.6339555964414328,
+   "line_share_value": 0.4673178782376688
+  }
+ },
+ "registrations_per_100": {
+  "2022": {
+   "car": 24.761237968960494,
+   "car_mixed": 27.974324341069902,
+   "line": 30.435409891784815
+  },
+  "2023": {
+   "car": 26.980130208131417,
+   "car_mixed": 29.703180769101543,
+   "line": 31.735647512786915
+  },
+  "2024": {
+   "car": 24.411423921842978,
+   "car_mixed": 27.119306834753374,
+   "line": 30.198086483470114
+  },
+  "2025": {
+   "car": 17.29595117374851,
+   "car_mixed": 18.273108667924568,
+   "line": 23.04225916282796
+  }
+ },
+ "windows": {
+  "ip": {
+   "cn_car": [
+    402484,
+    692627970,
+    10409822457
+   ],
+   "other_car": [
+    301355,
+    545645896,
+    10608718397
+   ],
+   "share": 0.5718410034112915,
+   "cn_light": [
+    29877,
+    5722516,
+    65892252
+   ],
+   "cn_total": [
+    477774,
+    741676346,
+    11020135502
+   ],
+   "phev_cn": [
+    55877,
+    105979242,
+    1478876013
+   ],
+   "hev_cn": null
+  },
+  "pre": {
+   "cn_car": [
+    382818,
+    652562197,
+    8992560329
+   ],
+   "other_car": [
+    259083,
+    471841827,
+    9427891136
+   ],
+   "share": 0.5963816850261956,
+   "cn_light": [
+    40206,
+    10344796,
+    105989275
+   ],
+   "cn_total": [
+    461708,
+    703956159,
+    9612326003
+   ],
+   "phev_cn": [
+    20518,
+    39352105,
+    572868721
+   ],
+   "hev_cn": [
+    25838,
+    41097432,
+    612978306
+   ]
+  },
+  "post1": {
+   "cn_car": [
+    291445,
+    479019054,
+    5513105042
+   ],
+   "other_car": [
+    250143,
+    455473700,
+    8018486606
+   ],
+   "share": 0.5381304607930751,
+   "cn_light": [
+    79541,
+    18452926,
+    159745548
+   ],
+   "cn_total": [
+    394126,
+    520687011,
+    5924193880
+   ],
+   "phev_cn": [
+    153573,
+    293147064,
+    3236708152
+   ],
+   "hev_cn": [
+    110292,
+    155454387,
+    1519521009
+   ]
+  },
+  "post2": {
+   "cn_car": [
+    522579,
+    865570288,
+    9023727905
+   ],
+   "other_car": [
+    360326,
+    667731883,
+    10656943741
+   ],
+   "share": 0.5918858767364552,
+   "cn_light": [
+    129694,
+    18782333,
+    145668786
+   ],
+   "cn_total": [
+    688164,
+    920973160,
+    9418742431
+   ],
+   "phev_cn": [
+    386348,
+    709654930,
+    7650258433
+   ],
+   "hev_cn": [
+    264988,
+    393504432,
+    3866176936
+   ]
+  }
+ },
+ "window_definitions": {
+  "ip": "October 2022 to September 2023 (the Commission's investigation period)",
+  "pre": "July 2023 to June 2024 (the 12 months before the provisional duty)",
+  "post1": "November 2024 to October 2025 (the first 12 months of the definitive duty)",
+  "post2": "October 2025 to September 2026 (the latest 12 months)"
+ },
+ "quota": {
+  "quarters": [
+   [
+    "1 December 2026 to 28 February 2027",
+    86301
+   ],
+   [
+    "1 March 2027 to 31 May 2027",
+    88219
+   ],
+   [
+    "1 June 2027 to 18 June 2027",
+    17260
+   ]
+  ],
+  "recent_months": [
+   "2026-07",
+   "2026-08",
+   "2026-09"
+  ],
+  "lines": {
+   "87034010": [
+    32800,
+    30654,
+    26167
+   ],
+   "87036010": [
+    52824,
+    61003,
+    53789
+   ],
+   "87035000": [
+    86,
+    21,
+    37
+   ],
+   "87037000": [
+    1,
+    1,
+    45
+   ]
+  },
+  "petrol_sum": 257237,
+  "diesel_sum": 191
+ },
+ "modelled": {
+  "units_bev": 328163,
+  "units_phev": 170510,
+  "gwh": {
+   "low": 18.048965,
+   "central": 19.68978,
+   "high": 22.97141
+  },
+  "gwh_phev": {
+   "low": 3.4102,
+   "central": 4.26275
+  },
+  "magnets_central": 634.793265,
+  "magnets_kg_low": 423.19551,
+  "magnets_kg_high": 1692.78204,
+  "magnets_share_high": 748.0095
+ },
+ "filed_record": "out/ev_chain_filed_2026-11-24.json",
+ "baci_trade": {
+  "boundary": {
+   "870380": "Finished cars powered solely by an electric motor. Excludes plug-in hybrids. No origin for the parts inside the car is recorded here.",
+   "850760": "Lithium-ion accumulators across end uses. Includes cells, modules and packs. EV end use and the origin of upstream inputs cannot be isolated."
+  },
+  "snapshot": "ev_trade.json"
+ }
 }

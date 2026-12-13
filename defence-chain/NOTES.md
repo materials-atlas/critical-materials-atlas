@@ -2,6 +2,8 @@
 
 25 November 2026. These notes preserve the earlier pilot. The [claim register](PRODUCTION.md) records the review and the [revised study](defence-chain.html) gives the current evidence.
 
+13 December 2026. The rejected claim below that gallium and germanium "share one basket (811292)" holds only at six digits: the EU and US lines separate them, and the study now shows each by origin, member state and month. The study also now shows antimony by form, magnets by chemistry where a line exists, Europe's own plants and the EU's measures.
+
 ## The claim
 For defence, a critical-minerals list read at the mine understates the problem: the
 same materials are (a) China-dominated upstream and (b) already used as export levers.

@@ -1,6 +1,103 @@
 # Aerospace claim register
 
-Evidence review · 25 November 2026
+Evidence review · 13 December 2026
+
+## Rebuild of 13 December 2026
+
+The note of 25 November 2026 rested on one published chart of 2023 capacity by grade and on assumed scenarios.
+This rebuild replaces both with records: titanium sponge output by country (USGS, 2019 to 2025), EU trade by CN line,
+origin and member state (Eurostat Comext, annual and monthly to September 2026), EU sold production (Eurostat PRODCOM),
+the EU melting plants (JRC Table 3), the legal record of sanctions and listings, company filings, aircraft deliveries,
+and one Modelled figure for the titanium purchased for the aircraft delivered in 2025. Every number on the page is
+computed by `record_aerospace.py` from `data/` and `evidence_inputs.json`; the builder stops when a sentence would no
+longer match.
+
+### What was added, and from which evidence
+
+| Added | Evidence | Class |
+| --- | --- | --- |
+| Sponge output by country 2019-2025, output HHI, output over year-end capacity (2023, 2025) | USGS Mineral Commodity Summaries 2021-2026, titanium chapters (latest edition printing each year) | Official statistic; calculated |
+| Rebuild of the JRC aviation-grade split from USGS capacity: Japan, Russia and Kazakhstan whole, China the remainder | JRC Figure 5 and Annex; USGS MCS 2024 capacity table | Calculated |
+| Which countries the sources call qualified, in their words | Section 232 report (86 FR 59115, 26 October 2021); Titanium Sponge Working Group report (2023); JRC pp.16-18 | Official report |
+| Output of the three countries with certified plants, all grades, as an upper bound | USGS | Calculated |
+| EU customs lines for titanium and rhenium, with imports, exports and unit values | Eurostat Comext DS-045409 | Official statistic |
+| Unwrought and mill-product imports by origin, with unit values; importing member states | Comext | Official statistic |
+| Scrap exports by destination and the buy-back passage | Comext; JRC p.40 | Official statistic; official report |
+| EU melting plants with owners, status, capacity, feed; output not published | JRC Table 3 (p.43); EIB release 2017 | Official report; company statement |
+| PRODCOM wrought and unwrought titanium by member state, and the 2019 disagreement with the JRC | PRODCOM DS-059358/DS-059367; JRC p.44 | Official statistic |
+| Titanium purchased per aircraft | TIMET Form 10-K for 2010 | Company statement |
+| Qualification time and stocks | Boeing 10-Ks 2021-2025; JRC Box 5 (p.67); TSWG | Company filing; official report relaying media |
+| Russian-origin imports by line and period, the March 2022 peak, replacement origins, member states | Comext monthly and annual | Official statistic |
+| Legal record: EU carve-outs and derogations, US listings, Canada | Reg. 833/2014 consolidated 27.11.2026; Reg. 2022/576, 2022/1904; 85 FR 83793; 86 FR 4862; 88 FR 66271; SOR/2024-32; Reg. 269/2014 consolidated | Legal text |
+| Buyers' statements (Boeing, Airbus, Embraer, ATI) | Company filings | Company statement |
+| Deliveries 2021-2025 and GE engine units 2019-2025 | Airbus workbook to 30 November 2026; Boeing 10-Ks; GE 10-Ks | Company records |
+| Modelled titanium purchased for 2025 deliveries, with a one-at-a-time range | Deliveries x TIMET weights | Modelled |
+| Rhenium customs line, export ban to Russia, PRODCOM figure flagged | Comext; Reg. 833/2014 Annex VII; PRODCOM | Official statistic; legal text |
+| Estonia's titanium flows, flagged and not interpreted | Comext; PRODCOM | Official statistic |
+
+### Disposition of every claim of the page of 25 November 2026
+
+| ID | Claim on the old page | Disposition |
+| --- | --- | --- |
+| B01 | Abstract: country HHI 4,396 for all sponge capacity and 3,014 for aviation-grade capacity, "a 31.4% reduction" | **Replaced.** The headline is now output by country (HHI 2,902 in 2019, 5,324 in 2025). The arithmetic of 4,396 and 3,014 is correct on JRC's rounded labels, but the aviation-grade column is each certified country's whole capacity plus an assumed remainder for China, so the reduction measures a country split, not a grade split. Kept in the filed text and in the "Which plants" section. |
+| B02 | "The leading country shifts from China to Japan" | **Qualified.** True of JRC's chart; it follows from counting all Japanese capacity as aviation grade. The sources name Japan, Russia and Kazakhstan as qualified without plant tonnages. |
+| B03 | Capacity table: China 63/12, Japan 16/41, Russia 11/30, Kazakhstan 6/17, Saudi Arabia 3.8, Other 0.2; 414 and 157 kt | **Supported and rebuilt.** USGS end-2023 capacity sums to 414.3 kt; 65.2, 46.5 and 26.0 kt over 157 kt give 41.5%, 29.6% and 16.6%. The table is replaced by the rebuild table. |
+| B04 | "Aviation grade represents about 38% of total sponge capacity"; top-two shares 79% and 71% | **Not carried forward.** 157/414 = 37.9% is consistent with JRC's text (35% to 40%), which the page now quotes. |
+| B05 | JRC assumption that Chinese output met 30% of Chinese aerospace demand | **Supported.** Quoted from the JRC Annex. |
+| B06 | "USGS estimates China produced 260 kt of about 370 kt ... in 2025, or 70%" | **Corrected.** 260 of the 366.3 kt sum of countries is 71.0%; USGS's rounded world total is 370 kt. |
+| B07 | US sponge imports 2021-24: Japan 77%, Saudi Arabia 13%, Kazakhstan 8% | **Supported.** Kept, with January-July 2025 shares and the 2025 import tonnage (USGS). |
+| B08 | Stage table "What each stage can tell us" | **Replaced** by the sections on lines, output, qualification, plants and the episode, and by "What is not known". |
+| B09 | Paragraph on a programme-specific test and FAA supplier control | **Supported, shortened.** The FAA sentence is kept in the engine-shop section. |
+| B10 | Rhenium: 81 t world, 30 t Chile (37%), secondary 20-25 t | **Supported.** Kept with the USGS basis stated first; price added. |
+| B11 | Boeing suspended Russian titanium in 2022 with inventory and alternative sources; qualification "a year or more" | **Supported.** Quoted exactly; the qualification sentence is found in the 10-Ks for 2021 and 2025 as well. |
+| B12 | JetBlue: 8 aircraft grounded, about 300 days per shop visit; FAA directive 2024-05-11 | **Supported.** Kept as the engine-shop case. |
+| B13 | Stock model: 100 units a month, 25 lost, 12 months, stocks 0/75, lags 3/9, replacement 10/25; eight-row table | **Withdrawn.** The inputs were illustrative and uncalibrated. Replaced by the record of what happened after 2022 (Russian-origin imports by line and period, replacement origins, buyers' statements). The monthly paths remain in `out/aerospace_supply_scenarios.csv` as filed. |
+| B14 | BACI trade table (HS 810820, 750210, 841112, 841122, 841191) | **Kept in the appendix.** A world exporter's share is not the EU's exposure; the EU's own imports by origin are in the body. |
+| B15 | US import/export value ratios 3.1 (810820) and 0.43 (841112) | **Not carried forward.** A trade balance of a basket by value answers no question of the note. |
+| B16 | Exporter HHI 1,345 for HS 841112 | **Not carried forward.** Same reason. |
+| B17 | China's export share of HS 810820 by value, 2002-2024 (23 rows) | **Withdrawn from the page.** A basket by value that identifies no grade; the series stays in `out/aerospace_trade.json`. |
+| B18 | "What would establish a binding constraint?" | **Replaced** by "What is not known". |
+| B19 | Follow-up: access cases on JRC aviation-grade shares (HHI 3,014 to 5,856; 157.0 to 91.1 kt) | **Withdrawn**, kept as filed. Access fractions were assumed on top of a split that is by country. |
+| B20 | Follow-up: matched effects of stock, lag and replacement (105, 90, 75 units) | **Withdrawn**, kept as filed. Model outputs on assumed inputs. |
+| B21 | Follow-up table "What each source establishes" | **Superseded**, kept as filed. |
+| A01-A25 | The register of 25 November 2026, below | **Kept as filed.** A05 is corrected by B06; A20 is qualified by B01; A23-A25 are withdrawn by B13, B19 and B20. |
+
+### Findings of the rebuild
+
+- The concentration that matters for engines is not measured by capacity by grade. On output, China's share of sponge
+  rose from 42.0% (2019) to 71.0% (2025); the three countries the sources call qualified produced 109.0 kt in 2019 and
+  94.0 kt in 2025, all grades.
+- The EU makes no sponge; it melts in four plants (11.7 kt a year of capacity, output unpublished) and imports most of
+  its unwrought metal and mill products, while exporting more scrap than it imports.
+- After February 2022 Russian unwrought metal fell 81%, but Russian mill products continued and articles rose; France's
+  Russian-origin plate rose. Titanium entered no EU import ban.
+
+### Not found or not opened
+
+- Plant tonnages of premium-grade sponge and buyers' lists of qualified plants: not public.
+- Output of the four EU melting plants: not published. UKTMP annual reports on the Kazakhstan exchange: the text layer
+  is unreadable and the 2024 and 2025 reports are images; to be opened by hand.
+- The Titanium Sponge Working Group report's own page address was not logged when it was saved.
+- The official airbus.com copy of the Airbus annual report for 2022 was not fetched; the quotation is from a copy held by
+  a university library.
+- The marker for the rhenium entry in Annex VII (Regulation 2025/2033) was read in the consolidated text, not in the
+  amending act.
+- The JRC's "18 and 24 months" (Box 5) is missing from the PDF's text layer and was read from the rendered page.
+- Refused or unreachable: the MOFCOM announcement page (HTTP 403), metal-am.com (403), zirom.ro and vsmpo-tirus.de
+  (host not found), ecotitanium.com (TLS error).
+- No statement from Safran, Rolls-Royce or VSMPO-AVISMA was found.
+
+### Not done
+
+- No split of CN 8108 20 00 by form: the EU has none; unit values are shown as a reading only.
+- No EU figure for titanium inside imported aircraft, engines and parts.
+- The Estonian flows and the PRODCOM rhenium figure are flagged, not explained.
+
+---
+
+## Register of 25 November 2026 (kept as filed)
+
+The register below is the text filed on 25 November 2026, unchanged except that its section headings are one level lower.
 
 This register audits the previously published, undated pilot. Its
 [evidence record][old-evidence], [page shell][old-page] and [trade extract][old-trade]
@@ -30,7 +127,7 @@ refer to that version unless otherwise specified.
 | A18 | “Rhenium … scores the LOWEST supply risk” and “the index underrates the real chokepoint” | EU 2023 criticality categories and scores | **Inference withdrawn.** The EU's economy-wide measure has a different scope from civil engine programme availability. Its reported scores do not demonstrate understatement absent a programme-level outcome and comparison. [Original source record][old-evidence] |
 | A19 | “Qualified casting and engines are not” stockable and “the only lever … is to start now” | Hypothesis about mitigation | **Withdrawn.** The relevant question is what stock of approved material, components or spares can be accessed and at what cost. Inventory, production, shop availability and delay can be assessed separately with buyer records. [Boeing] · [JetBlue] |
 
-## Added evidence and calculations
+### Added evidence and calculations
 
 | ID | Result and class | Underlying evidence and limits |
 | --- | --- | --- |
@@ -55,7 +152,7 @@ bilateral trade aggregation needs the underlying CEPII files.
 [FAA directive]: https://www.federalregister.gov/d/2024-06419
 [JetBlue]: https://www.sec.gov/Archives/edgar/data/1158463/000115846325000089/jblu-20250630.htm
 
-## Review corrections, 25 November 2026
+### Review corrections, 25 November 2026
 
 A second reading before publication compared the claims on the page with the cited sources and found no discrepancy other than the two locators below. It did not rebuild the customs aggregates from the bilateral trade files. The titanium sponge concentration was recomputed
 from JRC Figure 5 (2023 capacity): all qualities 4,396, aviation grade 3,014, lead shifting from China (63%) to Japan (41%).
@@ -64,7 +161,7 @@ Two locators fixed:
 - FAA Airworthiness Directive 2024-05-11 covers PW1100G and PW1400G engines only; other variants fall under separate directives.
 - The JetBlue text is under "Recent Developments: Pratt & Whitney" in the 10-Q, not an "Operational Update" section.
 
-## Follow-up on capacity and disruption, 25 November 2026
+### Follow-up on capacity and disruption, 25 November 2026
 
 The study and evidence reviewed here are pinned at [the prior release][reviewed-release]. The source check described above
 covered the country shares and capacity in JRC Figure 5 and the Annex 1 assumption for China. The follow-up recalculates
@@ -84,7 +181,7 @@ for particular engine programmes are still unavailable.
 
 [reviewed-release]: https://github.com/materials-atlas/critical-materials-atlas/blob/ac6f0abb4eda3305332ea307b64f378b5a4dc43d/aerospace-chain/aerospace-chain.html
 
-## Review of the follow-up, 25 November 2026
+### Review of the follow-up, 25 November 2026
 
 All six access cases recomputed by hand from the JRC aviation-grade shares (12, 41, 30, 17): HHI 3,014; 3,014; 2,774; 3,706;
 4,314; 5,856, and included capacity 157.0 to 91.1 kt a year. No new outside source was added.

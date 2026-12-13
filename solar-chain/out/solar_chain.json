@@ -1,214 +1,8 @@
 {
-  "version": "2026-11-24",
-  "sources": {
-    "pvps": {
-      "title": "IEA PVPS, Trends in Photovoltaic Applications 2024, Figures 4.2–4.5",
-      "url": "https://iea-pvps.org/wp-content/uploads/2024/10/IEA-PVPS-Task-1-Trends-Report-2024.pdf#page=53",
-      "vintage": "October 2024"
-    },
-    "policy": {
-      "title": "IEA, State of Energy Policy 2026, p. 52",
-      "url": "https://www.iea.org/files/b3912b14-b276-4729-8f94-3d6f17b84226/StateofEnergyPolicy2026.pdf#page=53",
-      "vintage": "2026"
-    },
-    "etp": {
-      "title": "IEA, Energy Technology Perspectives 2026, supply chain risks",
-      "url": "https://www.iea.org/reports/energy-technology-perspectives-2026/supply-chain-risks-and-industrial-competitiveness",
-      "vintage": "26 March 2026"
-    },
-    "europe": {
-      "title": "IEA, Inverter supply chains and cybersecurity",
-      "url": "https://www.iea.org/commentaries/inverter-supply-chains-and-cybersecurity/",
-      "vintage": "29 July 2026"
-    },
-    "europe_chart": {
-      "title": "IEA, 2025 geographic distribution chart and notes",
-      "url": "https://www.iea.org/data-and-statistics/charts/geographic-distribution-of-global-manufacturing-capacity-and-demand-for-inverters-solar-pv-modules-and-battery-energy-storage-system-cells-2025",
-      "vintage": "July 2026"
-    },
-    "fraunhofer": {
-      "title": "Fraunhofer ISE, Photovoltaics Report, pp. 8 and 36",
-      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf#page=8",
-      "vintage": "14 July 2026"
-    },
-    "fraunhofer_eu": {
-      "title": "Fraunhofer ISE, EU-27 manufacturing status, p. 14",
-      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf#page=14",
-      "vintage": "14 July 2026, inventory updated August 2025"
-    },
-    "etp_cost": {
-      "title": "IEA, Energy Technology Perspectives 2026, executive summary",
-      "url": "https://www.iea.org/reports/energy-technology-perspectives-2026/executive-summary",
-      "vintage": "26 March 2026"
-    },
-    "renewables": {
-      "title": "IEA, Renewables 2026, executive summary",
-      "url": "https://www.iea.org/reports/renewables-2026/executive-summary",
-      "vintage": "2026"
-    },
-    "supply": {
-      "title": "IEA, Solar PV Global Supply Chains, executive summary",
-      "url": "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary",
-      "vintage": "2022"
-    },
-    "baci": {
-      "title": "CEPII BACI V202601, based on UN Comtrade",
-      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html",
-      "vintage": "January 2026"
-    }
-  },
-  "concentration": {
-    "production_2023": {
-      "observation_year": 2023,
-      "metric": "Reported share of world output",
-      "geography": "China",
-      "source": "pvps",
-      "stage_shares_pct": {
-        "polysilicon": 92,
-        "wafers": 98,
-        "cells": 91.8,
-        "modules": 84.6
-      },
-      "stage_notes": {
-        "polysilicon": "Figure 4.2 includes semiconductor polysilicon.",
-        "wafers": "Figure 4.3 reports approximately 98%.",
-        "cells": "Figure 4.4 reports 91.8%.",
-        "modules": "Figure 4.5 includes thin film. The total and China volumes in the text do not reproduce its 84.6% share."
-      }
-    },
-    "capacity_2024": {
-      "observation_year": 2024,
-      "metric": "Share of world manufacturing capacity",
-      "underlying_source": "IEA, World Energy Outlook 2025, as credited on the chart",
-      "geography": "China",
-      "source": "policy",
-      "stage_shares_pct": {
-        "polysilicon": 87,
-        "wafers": 87,
-        "cells": 82,
-        "modules": 75
-      }
-    },
-    "different_vintage_wafers": [
-      {
-        "observation_year": 2024,
-        "metric": "Manufacturing capacity context",
-        "share_pct": 95,
-        "source": "etp"
-      },
-      {
-        "observation_year": 2025,
-        "metric": "Wafer production in manufacturing-capacity discussion, wafer denominator unspecified",
-        "share_pct": 95,
-        "source": "europe"
-      }
-    ]
-  },
-  "silicon_intensity": {
-    "source": "fraunhofer",
-    "metric": "Polysilicon input in grams per watt-peak of crystalline-silicon cell output",
-    "values": [
-      {
-        "year": 2004,
-        "grams_per_wp": 16,
-        "wafer_thickness_um": 300
-      },
-      {
-        "year": 2024,
-        "grams_per_wp": 2,
-        "wafer_thickness_um": 140
-      }
-    ],
-    "limitations": "Rounded endpoints. The chart includes silicon recycling from 2017. Sources and accounting change across the series. Process-loss and efficiency contributions are not separately quantified."
-  },
-  "europe_capacity": {
-    "source": "europe",
-    "observation_year": 2025,
-    "region": "Europe as published by IEA",
-    "annual_gw_equivalent": {
-      "polysilicon": 27,
-      "ingots": null,
-      "wafers": 1.5,
-      "cells": 10,
-      "modules": 33
-    },
-    "inverter_gw_per_year": 95,
-    "limitations": "The commentary gives rounded stage capacities in GW. It does not define country membership, upstream conversions, factory availability or compatibility. Its companion chart has no upstream rows or download."
-  },
-  "eu27_inventory": {
-    "source": "fraunhofer_eu",
-    "reference_month": "2025-08",
-    "scope": "EU-27",
-    "operating_gwp_per_year": {
-      "polysilicon": 9,
-      "ingots": 0,
-      "wafers": 0,
-      "cells": 2.9,
-      "modules": 6.7
-    },
-    "ingot_capacity_closed_2024_25_gwp_per_year": 0.4,
-    "limitations": "Source reports no active ingot or wafer production. This inventory is separate from the wider IEA Europe estimates."
-  },
-  "cost_case": {
-    "source": "etp_cost",
-    "region": "EU",
-    "partner": "North Africa",
-    "modeled_saving_pct": "almost 20",
-    "measure": "levelised cost of producing modules in same-size facilities, compared with a fully EU-made module"
-  },
-  "illustration": {
-    "status": "Hypothetical six-month wafer procurement stress test. All procurement, compatibility, yields, utilization and inventory quantities are assumptions; neither exposure nor import volume is measured.",
-    "months": 6,
-    "normal_wafer_import_rate_gw_per_year": 8.5,
-    "point": {
-      "exposed_import_share": 1,
-      "operable_ingots_gw_per_year": 1.5
-    },
-    "exposed_share_range": [
-      0,
-      1
-    ],
-    "operable_ingots_range_gw_per_year": [
-      0,
-      1.5
-    ],
-    "yields": {
-      "ingots": 1,
-      "wafers": 1,
-      "cells": 1,
-      "modules": 1
-    },
-    "scenarios": {
-      "open": {
-        "label": "Open wafer sourcing",
-        "loss_fraction": 0,
-        "replace_fraction_of_lost": 0,
-        "opening_wafer_stock_gw": 0
-      },
-      "partial": {
-        "label": "Half of exposed wafer supply lost",
-        "loss_fraction": 0.5,
-        "replace_fraction_of_lost": 0,
-        "opening_wafer_stock_gw": 0
-      },
-      "severe": {
-        "label": "All exposed wafer supply lost",
-        "loss_fraction": 1,
-        "replace_fraction_of_lost": 0,
-        "opening_wafer_stock_gw": 0
-      },
-      "buffered": {
-        "label": "Severe case with replacement supply and stock",
-        "loss_fraction": 1,
-        "replace_fraction_of_lost": 0.5,
-        "opening_wafer_stock_gw": 0.5
-      }
-    },
-    "policy_target_fraction": 0.8
-  },
+  "version": "2026-12-13",
   "title": "Solar-PV chain",
   "h1": "What limits solar module manufacturing?",
-  "deck": "Factories that assemble modules need compatible upstream inputs. Europe’s capacity estimates and a wafer supply stress test show where those limits can arise.",
+  "deck": "EU customs record about 4.5 million tonnes of imported solar modules a year, 99% of the 2025 mass of Chinese origin, and no watts. This review sets the customs lines, by stage, member state and origin, beside the European plants that run, what they produced, and the record of the price episode of 2023 to 2026.",
   "published": true,
   "chokepoint": {
     "product": "Solar modules",
@@ -221,166 +15,1684 @@
     "conf": "estimate",
     "research": true
   },
-  "flow_results": {
-    "closed_route": {
-      "upper_bound_gw_per_year": 1.5,
-      "share_of_module_nameplate": 0.045454545454545456
+  "sources": {
+    "comext": {
+      "title": "Eurostat Comext, dataset DS-045409 (EU trade by CN8)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en",
+      "vintage": "update of 13 November 2026"
     },
-    "scenario_months": 6,
-    "scenarios": {
-      "open": {
-        "label": "Open wafer sourcing",
-        "point_output_gw": 5.0,
-        "point_change_from_open_gw": 0.0,
-        "point_limiting_stage_capacities": [
-          "ingots",
-          "wafers",
-          "cells"
+    "cn2026": {
+      "title": "Commission Implementing Regulation (EU) 2025/1926, Combined Nomenclature for 2026",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1926/oj",
+      "vintage": "in force 1 January 2026"
+    },
+    "cn2022": {
+      "title": "Commission Implementing Regulation (EU) 2021/1832, Combined Nomenclature for 2022",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/1832/oj",
+      "vintage": "in force 1 January 2022"
+    },
+    "prodcom": {
+      "title": "Eurostat PRODCOM, datasets DS-059358 and DS-059367, sold production",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-059367/default/table?lang=en",
+      "vintage": "update of 27 November 2026"
+    },
+    "prodcom_meta": {
+      "title": "Eurostat, PRODCOM reference metadata (flags and rounding)",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/prom_esms.htm",
+      "vintage": "2026"
+    },
+    "eurostat_capacity": {
+      "title": "Eurostat, electricity production capacities for renewables (nrg_inf_epcrw), solar photovoltaic",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table?lang=en",
+      "vintage": "update of 9 October 2026"
+    },
+    "fraunhofer_report": {
+      "title": "Fraunhofer ISE, Photovoltaics Report (slides 4, 14 to 16, 33, 40)",
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "vintage": "updated 1 December 2026; EU-27 inventory last updated August 2025; German table November 2024"
+    },
+    "iea_commentary": {
+      "title": "IEA, Inverter supply chains and cybersecurity (commentary)",
+      "url": "https://www.iea.org/commentaries/inverter-supply-chains-and-cybersecurity",
+      "vintage": "29 July 2026"
+    },
+    "pvps_trends_2026": {
+      "title": "IEA PVPS, Trends in Photovoltaic Applications 2026",
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/09/Trends-In-PV-Applications-2026.pdf",
+      "vintage": "2026"
+    },
+    "nsr_italy": {
+      "title": "IEA PVPS, National Survey Report of PV Power Applications in Italy 2025 (RSE)",
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/11/IEA-PVPS-NSR-Italy-2025.pdf",
+      "vintage": "November 2026"
+    },
+    "nsr_france": {
+      "title": "IEA PVPS, National Survey Report of PV Power Applications in France 2025",
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/08/National-Survey-Report-of-PV-Power-Applications-in-France-2025.pdf",
+      "vintage": "2026"
+    },
+    "nsr_austria": {
+      "title": "IEA PVPS, National Survey Report of PV Power Applications in Austria 2024",
+      "url": "https://iea-pvps.org/wp-content/uploads/2025/10/IEA-PVPS-Task-1-NSR-Austria-2024.pdf",
+      "vintage": "October 2025"
+    },
+    "nsr_spain": {
+      "title": "IEA PVPS, National Survey Report of PV Power Applications in Spain 2023",
+      "url": "https://iea-pvps.org/wp-content/uploads/2024/12/IEA-PVPS-2023-National-Survey-Report-Spain.pdf",
+      "vintage": "December 2024 (data for 2022)"
+    },
+    "nsr_sweden": {
+      "title": "IEA PVPS, National Survey Report of PV Power Applications in Sweden 2025",
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/11/IEA-PVPS-NSR-Sweden-2025.pdf",
+      "vintage": "November 2026"
+    },
+    "nsr_belgium": {
+      "title": "IEA PVPS, National Survey Report of PV Power Applications in Belgium 2024",
+      "url": "https://iea-pvps.org/wp-content/uploads/2025/12/IEA-PVPS-Task-1-NSR-Belgium-2024.pdf",
+      "vintage": "December 2025"
+    },
+    "nsr_switzerland": {
+      "title": "IEA PVPS, National Survey Report of PV Power Applications in Switzerland 2024",
+      "url": "https://iea-pvps.org/wp-content/uploads/2025/09/NSR-Switzerland-2024.pdf",
+      "vintage": "September 2025"
+    },
+    "wacker": {
+      "title": "Wacker Chemie AG, Annual Report 2025 (company report)",
+      "url": "https://reports.wacker.com/2025/annual-report/management-report/segments/polysilicon.html",
+      "vintage": "2026"
+    },
+    "eurofound_203365": {
+      "title": "Eurofound, European Restructuring Monitor, event 203365 (Meyer Burger Industries)",
+      "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/203365",
+      "vintage": "September 2025"
+    },
+    "eurofound_203523": {
+      "title": "Eurofound, European Restructuring Monitor, event 203523 (Meyer Burger)",
+      "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/203523",
+      "vintage": "September 2025"
+    },
+    "pvmag_2024_01_17": {
+      "title": "pv magazine, Meyer Burger to cease PV module production in Germany",
+      "url": "https://www.pv-magazine.com/2024/01/17/meyer-burger-to-cease-pv-module-production-in-germany/",
+      "vintage": "17 January 2024"
+    },
+    "pvmag_2024_02_23": {
+      "title": "pv magazine, Meyer Burger prepares to shut down plant in Germany",
+      "url": "https://www.pv-magazine.com/2024/02/23/meyer-burger-prepares-to-shut-down-plant-in-germany/",
+      "vintage": "23 February 2024"
+    },
+    "pvmag_2025_06_02": {
+      "title": "pv magazine, Meyer Burger's German subsidiaries file for insolvency",
+      "url": "https://www.pv-magazine.com/2025/06/02/meyer-burgers-german-subsidiaries-file-for-insolvency/",
+      "vintage": "2 June 2025"
+    },
+    "glass_ad_repeal": {
+      "title": "Commission Implementing Regulation (EU) 2026/2314 repealing the anti-dumping duty on solar glass from China",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2314/oj/eng",
+      "vintage": "19 October 2026"
+    },
+    "glass_cvd_repeal": {
+      "title": "Commission Implementing Regulation (EU) 2026/2310 (countervailing duty on solar glass from China)",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2310/oj/eng",
+      "vintage": "October 2026"
+    },
+    "nzia": {
+      "title": "Regulation (EU) 2024/1735, Net-Zero Industry Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1735/oj/eng",
+      "vintage": "13 June 2024"
+    },
+    "nzia_list": {
+      "title": "Commission Implementing Regulation (EU) 2025/1178, list of net-zero technology products and main specific components",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1178/oj/eng",
+      "vintage": "23 May 2025"
+    },
+    "forced_labour": {
+      "title": "Regulation (EU) 2024/3015 on prohibiting products made with forced labour on the Union market",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/3015/oj/eng",
+      "vintage": "27 November 2024"
+    },
+    "solar_charter": {
+      "title": "European Commission, European Solar Charter",
+      "url": "https://energy.ec.europa.eu/topics/renewable-energy/solar-energy/european-solar-charter_en",
+      "vintage": "signed 15 April 2024"
+    },
+    "henan_rebate": {
+      "title": "Henan Provincial People's Government, China to adjust or cancel export tax rebates for photovoltaic and battery products",
+      "url": "https://english.henan.gov.cn/2026/01-10/3308135.html",
+      "vintage": "10 January 2026"
+    },
+    "chinadaily_rebate": {
+      "title": "China Daily, report of the export rebate announcement",
+      "url": "https://www.chinadaily.com.cn/a/202601/10/WS6961e299a310d6866eb330e9.html",
+      "vintage": "10 January 2026"
+    },
+    "pvxchange": {
+      "title": "pvXchange, price index for crystalline modules (commercial price index)",
+      "url": "https://www.pvxchange.com/Price-Index",
+      "vintage": "November 2026"
+    },
+    "infolink": {
+      "title": "InfoLink, spot prices (commercial price index)",
+      "url": "https://www.infolink-group.com/spot-price/",
+      "vintage": "week of 3 to 9 December 2026"
+    },
+    "bernreuter": {
+      "title": "Bernreuter Research, polysilicon price trend (consultancy)",
+      "url": "https://www.bernreuter.com/polysilicon/price-trend/",
+      "vintage": "read 13 December 2026"
+    },
+    "pvmag_2023_07_19": {
+      "title": "pv magazine, European warehouses store 40 GW of unsold solar panels (Rystad Energy figures)",
+      "url": "https://www.pv-magazine.com/2023/07/19/european-warehouses-currently-host-40-gw-of-unsold-solar-panels/",
+      "vintage": "19 July 2023"
+    },
+    "pvmag_2023_10_05": {
+      "title": "pv magazine, European warehouses now storing more than 80 GW of unsold solar panels (Rystad Energy figures)",
+      "url": "https://www.pv-magazine.com/2023/10/05/european-warehouses-now-storing-more-than-80-gw-of-unsold-solar-panels/",
+      "vintage": "5 October 2023"
+    },
+    "esmc": {
+      "title": "European Solar Manufacturing Council (industry association), letter of 30 January 2024",
+      "url": "https://esmc.solar/news/",
+      "vintage": "30 January 2024"
+    },
+    "smm": {
+      "title": "Shanghai Metals Market (commercial data provider), Beyond the peak: the structural transformation of Europe's PV market",
+      "url": "https://news.metal.com/newscontent/HFQCN4NNSD7ZIFK7F6AWZMLAFZNCLLCRIDWBPTA-smm-analysis-beyond-the-peak-the-structural-transformation-of-europes-pv-market",
+      "vintage": "23 December 2025"
+    },
+    "pvmag_2024_02_06": {
+      "title": "pv magazine, European Commission wary of trade measures to protect solar industry",
+      "url": "https://www.pv-magazine.com/2024/02/06/european-commission-wary-of-trade-measures-to-protect-solar-industry/",
+      "vintage": "6 February 2024"
+    },
+    "spe_statement": {
+      "title": "SolarPower Europe (industry association), statement of 5 February 2024",
+      "url": "https://www.solarpowereurope.org/press-releases",
+      "vintage": "5 February 2024"
+    },
+    "pvps": {
+      "title": "IEA PVPS, Trends in Photovoltaic Applications 2024, Figures 4.2 to 4.5",
+      "url": "https://iea-pvps.org/wp-content/uploads/2024/10/IEA-PVPS-Task-1-Trends-Report-2024.pdf#page=53",
+      "vintage": "October 2024"
+    },
+    "policy": {
+      "title": "IEA, State of Energy Policy 2026, p. 52",
+      "url": "https://www.iea.org/files/b3912b14-b276-4729-8f94-3d6f17b84226/StateofEnergyPolicy2026.pdf#page=53",
+      "vintage": "2026"
+    },
+    "etp_cost": {
+      "title": "IEA, Energy Technology Perspectives 2026, executive summary",
+      "url": "https://www.iea.org/reports/energy-technology-perspectives-2026/executive-summary",
+      "vintage": "26 March 2026"
+    },
+    "baci": {
+      "title": "CEPII BACI V202601, based on UN Comtrade",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html",
+      "vintage": "January 2026"
+    }
+  },
+  "results": {
+    "modules": {
+      "2022": {
+        "t": 4379184.4,
+        "eur": 22307897868.0,
+        "eur_kg": 5.09,
+        "cn_mass": 96.6,
+        "cn_value": 96.1,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            96.1
+          ],
+          [
+            "MY",
+            1.0
+          ],
+          [
+            "VN",
+            0.6
+          ]
         ],
-        "output_range_gw": [
-          4.25,
-          5.0
-        ],
-        "loss_range_gw": [
-          0.0,
-          0.0
+        "top_mass": [
+          [
+            "CN",
+            96.6
+          ],
+          [
+            "MY",
+            0.9
+          ],
+          [
+            "VN",
+            0.6
+          ]
         ]
       },
-      "partial": {
-        "label": "Half of exposed wafer supply lost",
-        "point_output_gw": 2.875,
-        "point_change_from_open_gw": 2.125,
-        "point_limiting_stage_capacities": [
-          "ingots",
-          "wafers"
+      "2023": {
+        "t": 4610554.0,
+        "eur": 19481105113.0,
+        "eur_kg": 4.23,
+        "cn_mass": 98.0,
+        "cn_value": 97.6,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            97.6
+          ],
+          [
+            "VN",
+            0.5
+          ],
+          [
+            "SG",
+            0.4
+          ]
         ],
-        "output_range_gw": [
-          2.125,
-          5.0
-        ],
-        "loss_range_gw": [
-          0.0,
-          2.125
+        "top_mass": [
+          [
+            "CN",
+            98.0
+          ],
+          [
+            "VN",
+            0.6
+          ],
+          [
+            "MY",
+            0.4
+          ]
         ]
       },
-      "severe": {
-        "label": "All exposed wafer supply lost",
-        "point_output_gw": 0.75,
-        "point_change_from_open_gw": 4.25,
-        "point_limiting_stage_capacities": [
-          "ingots",
-          "wafers"
+      "2024": {
+        "t": 4644139.2,
+        "eur": 11013298486.0,
+        "eur_kg": 2.37,
+        "cn_mass": 98.6,
+        "cn_value": 98.0,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            98.0
+          ],
+          [
+            "SG",
+            0.6
+          ],
+          [
+            "MY",
+            0.3
+          ]
         ],
-        "output_range_gw": [
-          0.0,
-          5.0
-        ],
-        "loss_range_gw": [
-          0.0,
-          4.25
+        "top_mass": [
+          [
+            "CN",
+            98.6
+          ],
+          [
+            "SG",
+            0.6
+          ],
+          [
+            "VN",
+            0.2
+          ]
         ]
       },
-      "buffered": {
-        "label": "Severe case with replacement supply and stock",
-        "point_output_gw": 3.375,
-        "point_change_from_open_gw": 1.625,
-        "point_limiting_stage_capacities": [
-          "ingots",
-          "wafers"
+      "2025": {
+        "t": 4467807.0,
+        "eur": 7978571752.0,
+        "eur_kg": 1.79,
+        "cn_mass": 99.3,
+        "cn_value": 98.6,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            98.6
+          ],
+          [
+            "VN",
+            0.3
+          ],
+          [
+            "US",
+            0.2
+          ]
         ],
-        "output_range_gw": [
-          2.625,
-          5.0
-        ],
-        "loss_range_gw": [
-          0.0,
-          1.625
+        "top_mass": [
+          [
+            "CN",
+            99.3
+          ],
+          [
+            "VN",
+            0.2
+          ],
+          [
+            "SG",
+            0.1
+          ]
         ]
       }
     },
-    "marginal_one_gw_annual_severe": {
-      "polysilicon": 0.0,
-      "ingots": 0.0,
-      "wafers": 0.0,
-      "cells": 0.0,
-      "modules": 0.0
-    },
-    "paired_ingot_wafer_one_gw_annual_gain": 0.5,
-    "policy_comparison": {
-      "target_fraction_of_open": 0.8,
-      "target_module_output_gw": 4.0,
-      "additional_qualified_wafer_supply_gw": 3.25,
-      "additional_annual_compatible_capacity_gw": 6.5
-    }
-  },
-  "review_addendum": {
-    "date": "2026-11-24",
-    "status": "Modelled",
-    "severe_shock_grid": {
-      "region": "Europe as published by IEA",
-      "months": 6,
-      "assumed_wafer_import_gw_per_year": 8.5,
-      "fixed_wafer_nameplate_gw_per_year": 1.5,
-      "exposed_share_of_assumed_wafer_imports": [
-        0.0,
-        0.25,
-        0.5,
-        0.75,
-        1.0
-      ],
-      "usable_domestic_ingot_gw_per_year": [
-        0.0,
-        0.5,
-        1.0,
-        1.5
-      ],
-      "module_output_gw": [
-        [
-          4.25,
-          3.1875,
-          2.125,
-          1.0625,
-          0.0
+    "module_exports": {
+      "2022": {
+        "t": 132623.0,
+        "eur": 765941270.0,
+        "eur_kg": 5.78,
+        "cn_mass": 0.3,
+        "cn_value": 0.4,
+        "su": null,
+        "top_value": [
+          [
+            "GB",
+            32.0
+          ],
+          [
+            "CH",
+            24.3
+          ],
+          [
+            "US",
+            7.2
+          ]
         ],
-        [
-          4.5,
-          3.4375,
-          2.375,
-          1.3125,
-          0.25
-        ],
-        [
-          4.75,
-          3.6875,
-          2.625,
-          1.5625,
-          0.5
-        ],
-        [
-          5.0,
-          3.9375,
-          2.875,
-          1.8125,
-          0.75
+        "top_mass": [
+          [
+            "GB",
+            31.4
+          ],
+          [
+            "CH",
+            19.3
+          ],
+          [
+            "TR",
+            12.1
+          ]
         ]
+      },
+      "2023": {
+        "t": 183143.6,
+        "eur": 917006702.0,
+        "eur_kg": 5.01,
+        "cn_mass": 1.2,
+        "cn_value": 1.4,
+        "su": null,
+        "top_value": [
+          [
+            "CH",
+            30.6
+          ],
+          [
+            "GB",
+            25.6
+          ],
+          [
+            "US",
+            12.3
+          ]
+        ],
+        "top_mass": [
+          [
+            "GB",
+            27.7
+          ],
+          [
+            "CH",
+            23.3
+          ],
+          [
+            "TR",
+            8.8
+          ]
+        ]
+      },
+      "2024": {
+        "t": 229725.4,
+        "eur": 713788512.0,
+        "eur_kg": 3.11,
+        "cn_mass": 0.5,
+        "cn_value": 0.8,
+        "su": null,
+        "top_value": [
+          [
+            "CH",
+            25.7
+          ],
+          [
+            "GB",
+            21.9
+          ],
+          [
+            "US",
+            11.9
+          ]
+        ],
+        "top_mass": [
+          [
+            "GB",
+            22.2
+          ],
+          [
+            "CH",
+            20.9
+          ],
+          [
+            "UA",
+            11.9
+          ]
+        ]
+      },
+      "2025": {
+        "t": 235667.6,
+        "eur": 545149842.0,
+        "eur_kg": 2.31,
+        "cn_mass": 1.8,
+        "cn_value": 0.9,
+        "su": null,
+        "top_value": [
+          [
+            "GB",
+            27.1
+          ],
+          [
+            "UA",
+            18.3
+          ],
+          [
+            "CH",
+            17.8
+          ]
+        ],
+        "top_mass": [
+          [
+            "GB",
+            26.9
+          ],
+          [
+            "UA",
+            19.4
+          ],
+          [
+            "CH",
+            12.0
+          ]
+        ]
+      }
+    },
+    "cells": {
+      "2022": {
+        "t": 15526.4,
+        "eur": 294390256.0,
+        "eur_kg": 18.96,
+        "cn_mass": 89.9,
+        "cn_value": 89.5,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            89.5
+          ],
+          [
+            "PH",
+            4.3
+          ],
+          [
+            "US",
+            2.1
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            89.9
+          ],
+          [
+            "PH",
+            8.3
+          ],
+          [
+            "MY",
+            1.2
+          ]
+        ]
+      },
+      "2023": {
+        "t": 10770.9,
+        "eur": 198827383.0,
+        "eur_kg": 18.46,
+        "cn_mass": 96.9,
+        "cn_value": 91.3,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            91.3
+          ],
+          [
+            "US",
+            3.6
+          ],
+          [
+            "TW",
+            1.7
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            96.9
+          ],
+          [
+            "TW",
+            2.3
+          ],
+          [
+            "GB",
+            0.2
+          ]
+        ]
+      },
+      "2024": {
+        "t": 7341.9,
+        "eur": 76927347.0,
+        "eur_kg": 10.48,
+        "cn_mass": 98.0,
+        "cn_value": 79.9,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            79.9
+          ],
+          [
+            "US",
+            9.9
+          ],
+          [
+            "TW",
+            2.5
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            98.0
+          ],
+          [
+            "TR",
+            0.4
+          ],
+          [
+            "JP",
+            0.3
+          ]
+        ]
+      },
+      "2025": {
+        "t": 2789.8,
+        "eur": 72079192.0,
+        "eur_kg": 25.84,
+        "cn_mass": 91.7,
+        "cn_value": 78.3,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            78.3
+          ],
+          [
+            "US",
+            9.3
+          ],
+          [
+            "JP",
+            3.5
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            91.7
+          ],
+          [
+            "GB",
+            4.1
+          ],
+          [
+            "JP",
+            2.1
+          ]
+        ]
+      }
+    },
+    "polysilicon_imports": {
+      "2022": {
+        "t": 5882.3,
+        "eur": 190741382.0,
+        "eur_kg": 32.43,
+        "cn_mass": 4.0,
+        "cn_value": 4.4,
+        "su": null,
+        "top_value": [
+          [
+            "US",
+            80.5
+          ],
+          [
+            "SG",
+            4.7
+          ],
+          [
+            "NO",
+            4.6
+          ]
+        ],
+        "top_mass": [
+          [
+            "US",
+            81.2
+          ],
+          [
+            "NO",
+            6.4
+          ],
+          [
+            "SG",
+            4.9
+          ]
+        ]
+      },
+      "2023": {
+        "t": 2712.8,
+        "eur": 109779215.0,
+        "eur_kg": 40.47,
+        "cn_mass": 1.4,
+        "cn_value": 3.4,
+        "su": null,
+        "top_value": [
+          [
+            "US",
+            77.7
+          ],
+          [
+            "SG",
+            6.5
+          ],
+          [
+            "KR",
+            3.8
+          ]
+        ],
+        "top_mass": [
+          [
+            "US",
+            78.9
+          ],
+          [
+            "SG",
+            8.0
+          ],
+          [
+            "NO",
+            6.7
+          ]
+        ]
+      },
+      "2024": {
+        "t": 3645.8,
+        "eur": 96533098.0,
+        "eur_kg": 26.48,
+        "cn_mass": 41.9,
+        "cn_value": 10.2,
+        "su": null,
+        "top_value": [
+          [
+            "US",
+            72.8
+          ],
+          [
+            "CN",
+            10.2
+          ],
+          [
+            "SG",
+            6.0
+          ]
+        ],
+        "top_mass": [
+          [
+            "US",
+            50.3
+          ],
+          [
+            "CN",
+            41.9
+          ],
+          [
+            "SG",
+            4.0
+          ]
+        ]
+      },
+      "2025": {
+        "t": 9730.6,
+        "eur": 125218637.0,
+        "eur_kg": 12.87,
+        "cn_mass": 74.7,
+        "cn_value": 13.9,
+        "su": null,
+        "top_value": [
+          [
+            "US",
+            73.3
+          ],
+          [
+            "CN",
+            13.9
+          ],
+          [
+            "SG",
+            3.3
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            74.7
+          ],
+          [
+            "US",
+            22.5
+          ],
+          [
+            "SG",
+            1.5
+          ]
+        ]
+      }
+    },
+    "polysilicon_exports": {
+      "2022": {
+        "t": 64803.6,
+        "eur": 2017641771.0,
+        "eur_kg": 31.13,
+        "cn_mass": 73.4,
+        "cn_value": 70.6,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            70.6
+          ],
+          [
+            "VN",
+            8.1
+          ],
+          [
+            "JP",
+            4.6
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            73.4
+          ],
+          [
+            "VN",
+            7.8
+          ],
+          [
+            "JP",
+            5.2
+          ]
+        ]
+      },
+      "2023": {
+        "t": 54360.6,
+        "eur": 1340433984.0,
+        "eur_kg": 24.66,
+        "cn_mass": 59.2,
+        "cn_value": 45.3,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            45.3
+          ],
+          [
+            "VN",
+            27.4
+          ],
+          [
+            "JP",
+            7.5
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            59.2
+          ],
+          [
+            "VN",
+            23.3
+          ],
+          [
+            "JP",
+            5.5
+          ]
+        ]
+      },
+      "2024": {
+        "t": 46335.9,
+        "eur": 1123396132.0,
+        "eur_kg": 24.24,
+        "cn_mass": 53.3,
+        "cn_value": 44.3,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            44.3
+          ],
+          [
+            "VN",
+            24.8
+          ],
+          [
+            "JP",
+            9.0
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            53.3
+          ],
+          [
+            "VN",
+            26.6
+          ],
+          [
+            "JP",
+            7.5
+          ]
+        ]
+      },
+      "2025": {
+        "t": 26073.4,
+        "eur": 765491296.0,
+        "eur_kg": 29.36,
+        "cn_mass": 38.3,
+        "cn_value": 31.7,
+        "su": null,
+        "top_value": [
+          [
+            "CN",
+            31.7
+          ],
+          [
+            "SG",
+            17.0
+          ],
+          [
+            "JP",
+            12.9
+          ]
+        ],
+        "top_mass": [
+          [
+            "CN",
+            38.3
+          ],
+          [
+            "VN",
+            15.0
+          ],
+          [
+            "JP",
+            12.5
+          ]
+        ]
+      }
+    },
+    "polysilicon_unit_values": {
+      "2024": {
+        "cn_eur_kg": 6.45530423972782,
+        "rest_eur_kg": 40.92883683589139,
+        "cn_t": 1528.4,
+        "t": 3645.8999999999996
+      },
+      "2025": {
+        "cn_eur_kg": 2.3914801166052477,
+        "rest_eur_kg": 43.86414490277437,
+        "cn_t": 7272.4,
+        "t": 9730.6
+      }
+    },
+    "pv_wafers_2026_jan_sep": {
+      "t": 972.5,
+      "eur": 20286133.0,
+      "cn_t": 954.9,
+      "it_t": 938.7,
+      "gw_9m": 0.8158503154209464,
+      "gw_9m_range": [
+        0.7070702733648201,
+        0.7483981239885059,
+        0.9641867364065729
+      ],
+      "gw_year": 1.087800420561262,
+      "gw_year_range": [
+        0.9427603644864267,
+        1.2855823152087638
+      ],
+      "it_gw_9m": 0.7874947980315089,
+      "other_t": 1714.1,
+      "other_eur": 688048252.0,
+      "g_per_w": 1.1920078740157483,
+      "by_member_state": {
+        "AT": 0.4,
+        "BE": 0.0,
+        "CZ": 0.0,
+        "DE": 2.4,
+        "DK": 3.5,
+        "ES": 0.0,
+        "FI": 0.0,
+        "FR": 19.1,
+        "GR": 0.0,
+        "HU": 0.0,
+        "IE": 0.1,
+        "IT": 938.7,
+        "LT": 0.0,
+        "LU": 0.0,
+        "NL": 6.7,
+        "PL": 0.0,
+        "PT": 0.0,
+        "RO": 0.0,
+        "SE": 1.4000000000000001,
+        "SI": 0.0,
+        "SK": 0.0
+      }
+    },
+    "member_states_modules_2025": {
+      "NL": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "NL",
+        "period": "2025",
+        "extra_eur": "3032762460",
+        "extra_tonnes": "1691024.0",
+        "intra_eur": "213930204",
+        "intra_tonnes": "60538.7",
+        "cn_eur": "3014831287",
+        "cn_tonnes": "1683170.8"
+      },
+      "ES": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "ES",
+        "period": "2025",
+        "extra_eur": "792199854",
+        "extra_tonnes": "460964.3",
+        "intra_eur": "347605425",
+        "intra_tonnes": "170743.6",
+        "cn_eur": "780002668",
+        "cn_tonnes": "457243.5"
+      },
+      "FR": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "FR",
+        "period": "2025",
+        "extra_eur": "781296523",
+        "extra_tonnes": "404046.8",
+        "intra_eur": "294094704",
+        "intra_tonnes": "132456.6",
+        "cn_eur": "760797062",
+        "cn_tonnes": "400931.0"
+      },
+      "GR": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "GR",
+        "period": "2025",
+        "extra_eur": "569400476",
+        "extra_tonnes": "347282.9",
+        "intra_eur": "73947026",
+        "intra_tonnes": "20344.6",
+        "cn_eur": "568966638",
+        "cn_tonnes": "347218.2"
+      },
+      "BE": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "BE",
+        "period": "2025",
+        "extra_eur": "578846648",
+        "extra_tonnes": "311862.8",
+        "intra_eur": "94857293",
+        "intra_tonnes": "28988.0",
+        "cn_eur": "573837956",
+        "cn_tonnes": "308931.7"
+      },
+      "SI": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "SI",
+        "period": "2025",
+        "extra_eur": "491285626",
+        "extra_tonnes": "305400.5",
+        "intra_eur": "31776118",
+        "intra_tonnes": "5949.3",
+        "cn_eur": "488101351",
+        "cn_tonnes": "303857.2"
+      },
+      "PT": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "PT",
+        "period": "2025",
+        "extra_eur": "401445831",
+        "extra_tonnes": "248777.5",
+        "intra_eur": "83609986",
+        "intra_tonnes": "33080.6",
+        "cn_eur": "400376119",
+        "cn_tonnes": "248306.3"
+      },
+      "IT": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "IT",
+        "period": "2025",
+        "extra_eur": "293572458",
+        "extra_tonnes": "164037.6",
+        "intra_eur": "799049718",
+        "intra_tonnes": "325759.7",
+        "cn_eur": "290488475",
+        "cn_tonnes": "163668.0"
+      },
+      "DE": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "DE",
+        "period": "2025",
+        "extra_eur": "273936861",
+        "extra_tonnes": "130042.7",
+        "intra_eur": "1526908997",
+        "intra_tonnes": "668745.6",
+        "cn_eur": "253807237",
+        "cn_tonnes": "128497.1"
+      },
+      "PL": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "PL",
+        "period": "2025",
+        "extra_eur": "192537760",
+        "extra_tonnes": "112741.6",
+        "intra_eur": "173350469",
+        "intra_tonnes": "87067.8",
+        "cn_eur": "187299151",
+        "cn_tonnes": "110871.4"
+      },
+      "LT": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "LT",
+        "period": "2025",
+        "extra_eur": "138840211",
+        "extra_tonnes": "73974.0",
+        "intra_eur": "34596918",
+        "intra_tonnes": "17453.4",
+        "cn_eur": "138621025",
+        "cn_tonnes": "73915.2"
+      },
+      "BG": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "BG",
+        "period": "2025",
+        "extra_eur": "61845666",
+        "extra_tonnes": "32829.7",
+        "intra_eur": "146655781",
+        "intra_tonnes": "73546.4",
+        "cn_eur": "61794605",
+        "cn_tonnes": "32820.9"
+      },
+      "RO": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "RO",
+        "period": "2025",
+        "extra_eur": "63618616",
+        "extra_tonnes": "32703.0",
+        "intra_eur": "373547302",
+        "intra_tonnes": "188529.1",
+        "cn_eur": "53907600",
+        "cn_tonnes": "29519.0"
+      },
+      "IE": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "IE",
+        "period": "2025",
+        "extra_eur": "59443748",
+        "extra_tonnes": "28572.3",
+        "intra_eur": "78513896",
+        "intra_tonnes": "39554.5",
+        "cn_eur": "50613404",
+        "cn_tonnes": "26722.0"
+      },
+      "DK": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "DK",
+        "period": "2025",
+        "extra_eur": "37606492",
+        "extra_tonnes": "19916.5",
+        "intra_eur": "33542449",
+        "intra_tonnes": "16531.3",
+        "cn_eur": "36972395",
+        "cn_tonnes": "19773.4"
+      },
+      "LV": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "LV",
+        "period": "2025",
+        "extra_eur": "31173683",
+        "extra_tonnes": "18822.6",
+        "intra_eur": "114363032",
+        "intra_tonnes": "51441.0",
+        "cn_eur": "31172348",
+        "cn_tonnes": "18822.6"
+      },
+      "FI": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "FI",
+        "period": "2025",
+        "extra_eur": "28543162",
+        "extra_tonnes": "15361.8",
+        "intra_eur": "23613477",
+        "intra_tonnes": "3909.5",
+        "cn_eur": "28361681",
+        "cn_tonnes": "15294.0"
+      },
+      "HR": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "HR",
+        "period": "2025",
+        "extra_eur": "26065302",
+        "extra_tonnes": "13647.1",
+        "intra_eur": "35794592",
+        "intra_tonnes": "14737.2",
+        "cn_eur": "25956470",
+        "cn_tonnes": "13611.5"
+      },
+      "CZ": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "CZ",
+        "period": "2025",
+        "extra_eur": "34595914",
+        "extra_tonnes": "12396.9",
+        "intra_eur": "117385002",
+        "intra_tonnes": "54625.2",
+        "cn_eur": "34453922",
+        "cn_tonnes": "12375.8"
+      },
+      "HU": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "HU",
+        "period": "2025",
+        "extra_eur": "23340496",
+        "extra_tonnes": "12368.4",
+        "intra_eur": "36443296",
+        "intra_tonnes": "15335.0",
+        "cn_eur": "22821550",
+        "cn_tonnes": "12293.3"
+      },
+      "EE": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "EE",
+        "period": "2025",
+        "extra_eur": "14727873",
+        "extra_tonnes": "7872.2",
+        "intra_eur": "5752126",
+        "intra_tonnes": "2628.4",
+        "cn_eur": "14677610",
+        "cn_tonnes": "7848.2"
+      },
+      "SE": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "SE",
+        "period": "2025",
+        "extra_eur": "17720904",
+        "extra_tonnes": "7739.8",
+        "intra_eur": "47002383",
+        "intra_tonnes": "19545.6",
+        "cn_eur": "15471324",
+        "cn_tonnes": "7506.9"
+      },
+      "AT": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "AT",
+        "period": "2025",
+        "extra_eur": "15296256",
+        "extra_tonnes": "6317.7",
+        "intra_eur": "186594619",
+        "intra_tonnes": "67661.9",
+        "cn_eur": "14460434",
+        "cn_tonnes": "6221.0"
+      },
+      "CY": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "CY",
+        "period": "2025",
+        "extra_eur": "12113040",
+        "extra_tonnes": "6211.4",
+        "intra_eur": "13153584",
+        "intra_tonnes": "5416.8",
+        "cn_eur": "11722320",
+        "cn_tonnes": "6004.6"
+      },
+      "SK": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "SK",
+        "period": "2025",
+        "extra_eur": "2772685",
+        "extra_tonnes": "1277.0",
+        "intra_eur": "42505253",
+        "intra_tonnes": "14264.1",
+        "cn_eur": "2029364",
+        "cn_tonnes": "959.7"
+      },
+      "LU": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "LU",
+        "period": "2025",
+        "extra_eur": "2094813",
+        "extra_tonnes": "915.6",
+        "intra_eur": "22544337",
+        "intra_tonnes": "6944.8",
+        "cn_eur": "1977177",
+        "cn_tonnes": "893.4"
+      },
+      "MT": {
+        "product": "85414300",
+        "flow": "import",
+        "member_state": "MT",
+        "period": "2025",
+        "extra_eur": "1488394",
+        "extra_tonnes": "700.3",
+        "intra_eur": "642350",
+        "intra_tonnes": "209.9",
+        "cn_eur": "1469459",
+        "cn_tonnes": "697.1"
+      }
+    },
+    "modelled_module_gw": {
+      "status": "Modelled",
+      "factors": {
+        "status": "Modelled",
+        "module_efficiency": {
+          "central": 0.227,
+          "low": 0.2,
+          "high": 0.233,
+          "source": "fraunhofer_report",
+          "basis": "Shipment-weighted efficiency of crystalline modules: 23.3% in Q4 2025 to Q3 2026, 22.7% in the previous period (slide 33). The low value of 20% is an assumption for the older modules imported in 2022."
+        },
+        "module_areal_mass_kg_m2": {
+          "central": 11.6,
+          "high": 12.6,
+          "source": "fraunhofer_report",
+          "basis": "Glass-backsheet module of 11.6 kg/m², date of data 2021 (slide 40). The high value adds 1 kg/m² for heavier glass-glass modules (assumption)."
+        },
+        "irradiance_w_m2": 1000,
+        "wafer_thickness_um": {
+          "central": 130,
+          "low": 110,
+          "high": 150,
+          "source": "pvps_trends_2026",
+          "basis": "About 150 µm on average; 130 µm for TOPCon; 110 µm for heterojunction (2025, p. 47)."
+        },
+        "silicon_density_g_cm3": 2.329,
+        "cell_efficiency": {
+          "central": 0.254,
+          "low": 0.233,
+          "source": "infolink",
+          "basis": "Price class of TOPCon cells of 25.4% or more (December 2026); the low value is the module average (slide 33)."
+        },
+        "silicon_g_per_w": {
+          "central": 2.0,
+          "high": 2.1,
+          "source": "pvps_trends_2026",
+          "quote": "Specific silicon consumption in 2025 is estimated to have declined from 2.1 g/W in 2024 to 2.0 g/W."
+        },
+        "assumed_wafer_lane_gw_per_year": 8.5
+      },
+      "by_year": {
+        "2022": {
+          "net_t": 4246561.4,
+          "central": 83.10081360344829,
+          "eff_low": 73.21657586206898,
+          "eff_high": 85.29731087931036,
+          "mass_high": 76.50551093650795,
+          "low": 73.21657586206898,
+          "high": 85.29731087931036
+        },
+        "2023": {
+          "net_t": 4427410.4,
+          "central": 86.63984144827586,
+          "eff_low": 76.33466206896553,
+          "eff_high": 88.92988131034484,
+          "mass_high": 79.76366355555555,
+          "low": 76.33466206896553,
+          "high": 88.92988131034484
+        },
+        "2024": {
+          "net_t": 4414413.8,
+          "central": 86.38551143103449,
+          "eff_low": 76.1105827586207,
+          "eff_high": 88.6688289137931,
+          "mass_high": 79.52951846031746,
+          "low": 76.1105827586207,
+          "high": 88.6688289137931
+        },
+        "2025": {
+          "net_t": 4232139.4,
+          "central": 82.81858998275864,
+          "eff_low": 72.96792068965519,
+          "eff_high": 85.00762760344828,
+          "mass_high": 76.24568601587303,
+          "low": 72.96792068965519,
+          "high": 85.00762760344828
+        }
+      },
+      "silicon_in_2025_net_imports_kt": {
+        "central": 165.63717996551728,
+        "low": 145.93584137931038,
+        "high": 170.01525520689657,
+        "si_high": 173.91903896379316
+      }
+    },
+    "episode": {
+      "peak_m": "2022-11",
+      "low_m": "2026-02",
+      "last_m": "2026-09",
+      "rise_26": 31.365740740740744,
+      "jan26": 1.728,
+      "js25": 3308034.3,
+      "js26": 3172818.0999999996,
+      "stock_min": 25,
+      "stock_max": 85,
+      "ratio": [
+        2.8,
+        3.4
       ]
     },
-    "eu27_sourcing_cases": {
-      "scope": "EU-27",
-      "reference_month": "2025-08",
-      "capacity_source": "fraunhofer_eu",
-      "months": 6,
-      "cases": [
-        {
-          "qualified_wafer_import_gw_per_year": 0,
-          "module_output_gw": 0.0
+    "checks_passed": [
+      "annual imports of 85414300 in 2022 are missing",
+      "annual imports of 85414300 in 2023 are missing",
+      "annual imports of 85414300 in 2024 are missing",
+      "annual imports of 85414300 in 2025 are missing",
+      "annual imports of 85414200 in 2022 are missing",
+      "annual imports of 85414200 in 2023 are missing",
+      "annual imports of 85414200 in 2024 are missing",
+      "annual imports of 85414200 in 2025 are missing",
+      "annual imports of 28046100 in 2022 are missing",
+      "annual imports of 28046100 in 2023 are missing",
+      "annual imports of 28046100 in 2024 are missing",
+      "annual imports of 28046100 in 2025 are missing",
+      "annual imports of 38180010 in 2022 are missing",
+      "annual imports of 38180010 in 2023 are missing",
+      "annual imports of 38180010 in 2024 are missing",
+      "annual imports of 38180010 in 2025 are missing",
+      "85414300 2022 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414300 in 2022",
+      "85414300 2023 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414300 in 2023",
+      "85414300 2024 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414300 in 2024",
+      "85414300 2025 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414300 in 2025",
+      "85414200 2022 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414200 in 2022",
+      "85414200 2023 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414200 in 2023",
+      "85414200 2024 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414200 in 2024",
+      "85414200 2025 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 85414200 in 2025",
+      "28046100 2022 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 28046100 in 2022",
+      "28046100 2023 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 28046100 in 2023",
+      "28046100 2024 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 28046100 in 2024",
+      "28046100 2025 does not have twelve months",
+      "monthly and annual Comext extracts disagree for 28046100 in 2025",
+      "the deck says 99% of the 2025 module mass is of Chinese origin",
+      "the deck says about 4.5 million tonnes a year",
+      "module import mass no longer stays within 10% of its 2022 level",
+      "bare-cell imports no longer fell by more than four fifths",
+      "module import value no longer fell by more than half",
+      "the EU no longer exports more polysilicon than it imports in every year",
+      "module exports are no longer a small fraction of imports",
+      "the United States is no longer among the top origins of polysilicon by value",
+      "the unit value of non-Chinese polysilicon is no longer ten times the Chinese one",
+      "China-origin polysilicon is no longer declared below the 2025 Chinese spot price",
+      "the PV-wafer months are not January to September 2026",
+      "member-state PV-wafer imports do not add up to the EU total",
+      "Italy no longer takes more than 90% of PV-wafer imports",
+      "Modelled PV-wafer imports are no longer below a fifth of the assumed 8.5 GW a year",
+      "member-state module imports do not add up to the EU-27 total",
+      "the Netherlands is no longer the first entry point for modules",
+      "the German 2022 series break is no longer in the Eurostat data",
+      "the Modelled 2025 net imports no longer exceed installations at the low end",
+      "the customs EUR per watt no longer sits within 25% of the pvXchange price",
+      "the inventory figure polysilicon nominal is not in the transcription",
+      "the inventory figure polysilicon operating is not in the transcription",
+      "the inventory figure cells nominal is not in the transcription",
+      "the inventory figure cells operating is not in the transcription",
+      "the inventory figure cells idle is not in the transcription",
+      "the inventory figure modules nominal is not in the transcription",
+      "the inventory figure modules operating is not in the transcription",
+      "the inventory figure modules idle is not in the transcription",
+      "the inventory now lists ingot or wafer production",
+      "the Italian utilisation in parameters.csv has changed",
+      "the register no longer carries the 3SUN output",
+      "PRODCOM module pieces are no longer rounded to a base as large as the value",
+      "the module unit value no longer fell from a peak and then rose",
+      "the early-2024 stock estimates no longer differ by a factor of about three",
+      "the episode transcription no longer contains '40 gigawatts'",
+      "the episode transcription no longer contains '70-85 GW'",
+      "the episode transcription no longer contains 'approximately 33 GW'",
+      "the episode transcription no longer contains 'April 1, 2026'",
+      "the episode transcription no longer contains '14 December 2027'",
+      "the episode transcription no longer contains '30 December 2025'"
+    ]
+  },
+  "filed_2026_11_24": {
+    "status": "Superseded on 13 December 2026; kept as filed in filed_2026-11-24.html.in",
+    "inputs": "data/filed_2026-11-24_inputs.json",
+    "flow_results": {
+      "closed_route": {
+        "upper_bound_gw_per_year": 1.5,
+        "share_of_module_nameplate": 0.045454545454545456
+      },
+      "scenario_months": 6,
+      "scenarios": {
+        "open": {
+          "label": "Open wafer sourcing",
+          "point_output_gw": 5.0,
+          "point_change_from_open_gw": 0.0,
+          "point_limiting_stage_capacities": [
+            "ingots",
+            "wafers",
+            "cells"
+          ],
+          "output_range_gw": [
+            4.25,
+            5.0
+          ],
+          "loss_range_gw": [
+            0.0,
+            0.0
+          ]
         },
-        {
-          "qualified_wafer_import_gw_per_year": 2.9,
-          "module_output_gw": 1.45
+        "partial": {
+          "label": "Half of exposed wafer supply lost",
+          "point_output_gw": 2.875,
+          "point_change_from_open_gw": 2.125,
+          "point_limiting_stage_capacities": [
+            "ingots",
+            "wafers"
+          ],
+          "output_range_gw": [
+            2.125,
+            5.0
+          ],
+          "loss_range_gw": [
+            0.0,
+            2.125
+          ]
+        },
+        "severe": {
+          "label": "All exposed wafer supply lost",
+          "point_output_gw": 0.75,
+          "point_change_from_open_gw": 4.25,
+          "point_limiting_stage_capacities": [
+            "ingots",
+            "wafers"
+          ],
+          "output_range_gw": [
+            0.0,
+            5.0
+          ],
+          "loss_range_gw": [
+            0.0,
+            4.25
+          ]
+        },
+        "buffered": {
+          "label": "Severe case with replacement supply and stock",
+          "point_output_gw": 3.375,
+          "point_change_from_open_gw": 1.625,
+          "point_limiting_stage_capacities": [
+            "ingots",
+            "wafers"
+          ],
+          "output_range_gw": [
+            2.625,
+            5.0
+          ],
+          "loss_range_gw": [
+            0.0,
+            1.625
+          ]
         }
-      ],
-      "assumptions": "Unit yields, full availability and compatibility of operating capacity, no stocks or other intermediate imports. Wafer receipts are hypothetical."
+      },
+      "marginal_one_gw_annual_severe": {
+        "polysilicon": 0.0,
+        "ingots": 0.0,
+        "wafers": 0.0,
+        "cells": 0.0,
+        "modules": 0.0
+      },
+      "paired_ingot_wafer_one_gw_annual_gain": 0.5,
+      "policy_comparison": {
+        "target_fraction_of_open": 0.8,
+        "target_module_output_gw": 4.0,
+        "additional_qualified_wafer_supply_gw": 3.25,
+        "additional_annual_compatible_capacity_gw": 6.5
+      }
+    },
+    "review_addendum": {
+      "date": "2026-11-24",
+      "status": "Modelled",
+      "severe_shock_grid": {
+        "region": "Europe as published by IEA",
+        "months": 6,
+        "assumed_wafer_import_gw_per_year": 8.5,
+        "fixed_wafer_nameplate_gw_per_year": 1.5,
+        "exposed_share_of_assumed_wafer_imports": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "usable_domestic_ingot_gw_per_year": [
+          0.0,
+          0.5,
+          1.0,
+          1.5
+        ],
+        "module_output_gw": [
+          [
+            4.25,
+            3.1875,
+            2.125,
+            1.0625,
+            0.0
+          ],
+          [
+            4.5,
+            3.4375,
+            2.375,
+            1.3125,
+            0.25
+          ],
+          [
+            4.75,
+            3.6875,
+            2.625,
+            1.5625,
+            0.5
+          ],
+          [
+            5.0,
+            3.9375,
+            2.875,
+            1.8125,
+            0.75
+          ]
+        ]
+      },
+      "eu27_sourcing_cases": {
+        "scope": "EU-27",
+        "reference_month": "2025-08",
+        "capacity_source": "fraunhofer_eu",
+        "months": 6,
+        "cases": [
+          {
+            "qualified_wafer_import_gw_per_year": 0,
+            "module_output_gw": 0.0
+          },
+          {
+            "qualified_wafer_import_gw_per_year": 2.9,
+            "module_output_gw": 1.45
+          }
+        ],
+        "assumptions": "Unit yields, full availability and compatibility of operating capacity, no stocks or other intermediate imports. Wafer receipts are hypothetical."
+      }
     }
   }
 }

@@ -11,13 +11,16 @@
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
   .table-wrap table { min-width: 30rem; }
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
-  th[scope="row"] { font-weight: 600; }
+  th[scope="row"] { font-weight: 600; min-width: 8rem; }
+  .table-wrap table.wide { min-width: 56rem; }
+  .table-wrap table.wide td { min-width: 5rem; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
   figure.plot { margin: 1.2rem 0; }
   .plot-wrap { overflow-x: auto; }
   .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style>
 </head>
 <body>
@@ -29,10 +32,22 @@
   <div class="eyebrow">Aluminium · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">25 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Aluminium is made in three steps. Bauxite is mined, refined into alumina (aluminium oxide), and the alumina is smelted into metal by electrolysis. This note sets out, for each step, where production takes place and how much of it crosses a border. It then traces where smelting countries get their alumina, checks whether the published tonnages fit together, and reports what the public sources say about electricity, unused capacity and recycling.</p>
+  <p>Aluminium is made in three steps. Bauxite is mined, refined into alumina (aluminium oxide), and the alumina is smelted into metal by electrolysis. This note sets out, for each step, where production takes place and how much of it crosses a border. It then traces where smelting countries get their alumina, checks whether the published tonnages fit together, and reports what the public sources say about electricity, unused capacity and recycling. Since 13 December 2026 it also sets out the European Union's own position: what it imports and exports at each stage, what its customs lines hold, its smelters and refineries plant by plant, and the record of the energy-price episode of 2021 to 2023.</p>
+
+  <h2 id="findings">Findings in brief</h2>
+  <ul>
+    <li>The EU's $eu_n primary smelters that ran at any time since 2021 have a combined capacity of $eu_base million tonnes a year. In March 2025, when the European Commission wrote that “around 50%” of capacity “remains curtailed since 2021”, the plants' own records show $eu_off_mar thousand tonnes offline, $eu_off_mar_share of that capacity, and up to $eu_off_mar_hi if TRIMET's German plants were still at half output. $eu_closed thousand tonnes of it belong to two plants that have closed rather than curtailed. In December 2026 the offline share is $eu_off_dec_share, and $eu_off_dec_lo once Slovalco's first phase reaches its target of 75,000 tonnes a year at the end of February 2027. <em>Company statements, official status; the shares are this note's division.</em></li>
+    <li>EU smelters produced $eu_out21 million tonnes of primary aluminium in 2021 without Romania, whose smelter output is not published for that year, and $eu_out23 million in 2023. Imports of unwrought aluminium from outside the EU were $eu_un25 million tonnes in 2025; in 2024 they were $eu_ratio24 times EU smelter output. <em>Official statistics (USGS, Eurostat) and company statements.</em></li>
+    <li>In 2022 the output of EU smelters other than Romania's fell by about $eu_out_fall_22 thousand tonnes and imports of unwrought metal rose by $eu_un_rise_22 thousand tonnes. The EU average electricity price for the largest industrial consumers, excluding taxes, went from EUR $p21 per kWh in the first half of 2021 to EUR $p22 in the second half of 2022. The records show the two at the same time; the companies that cut output and stated a reason named electricity or energy prices. <em>Official statistics; company statements.</em></li>
+    <li>The EU is a net exporter of alumina: $eu_al_exp25 thousand tonnes out and $eu_al_imp25 thousand in, 2025, with Russia the first destination. Its refineries made more alumina than its smelters need in every year from 2021 to 2023. <em>Official statistics; Modelled need.</em></li>
+    <li>The alumina customs line mixes grades. The only finer EU line is a tariff subdivision for activated alumina. The industry association's figures put chemical-grade alumina at $eu_chem19 of alumina output in its Western and Central Europe region in 2019. By unit value, $eu_uv_10 of the EU's 2025 alumina imports by weight is priced at or below EUR 1 a kilogram. <em>Legal text; industry association; Modelled split.</em></li>
+    <li>Guinea supplied $eu_bx_gn25 of the EU's bauxite imports by weight in 2025. Its ministry's bulletins give, for 2023, a grade of $gn23_al alumina and $gn23_mo moisture, weighted by company tonnage over $gn23_cov of exports: about $gn23_c tonnes of alumina in each tonne shipped. <em>Official statistic of Guinea; the weighting is this note's.</em></li>
+    <li>The customs lines for unwrought metal do not separate primary from remelted metal. The Combined Nomenclature did so for alloys until 31 December 2012. From 1 January 2027 scrap gets $cn_scrap_2027 new lines. <em>Legal text.</em></li>
+    <li>At world level, China made 60% of alumina and primary aluminium in 2024 and Guinea shipped 67% of traded bauxite by weight. These findings of 25 November 2026 stand and are set out below. <em>Official statistics; trade records.</em></li>
+  </ul>
   <p><strong>Finding.</strong> In 2024 China made $cn_al2o3 of the world's alumina and $cn_al of its primary aluminium, and mined $cn_bx of its bauxite. It supplied $cn_al2o3_ex of the alumina and $cn_al_ex of the unwrought aluminium that were traded, and took $cn_bx_im of bauxite imports. Guinea mined $gn_bx of the world's bauxite and shipped $gn_ex of the bauxite that was traded, $cn_of_gn_exports of it to China. The concentration in metal is a concentration of production inside China. The concentration in trade is at the ore stage, between one exporter and one importer. $mcs_bx $mcs_al $baci</p>
 
   <div class="table-wrap" tabindex="0" role="region" aria-label="The three questions this note asks">
@@ -46,6 +61,115 @@
       </tbody>
     </table>
   </div>
+
+  <h2 id="europe">Europe's own position: what the EU imports, exports and makes</h2>
+  <p>The table answers one question for each product: how much does the EU-27, taken as one market, bring in from outside, how much does it send out, and from and to whom. Trade between member states is left out. Origin is the declared origin of the good, not of its inputs, and the importing member state is the one whose statistics record the import, which is not necessarily where the metal is used. $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU trade by product">
+    <table class="wide">
+      <caption>EU-27 trade with countries outside the EU, thousand tonnes of net mass, and euros per kilogram of imports. Shares are of the EU's 2025 imports by weight. Eurostat Comext, data of 13 November 2026.</caption>
+      <thead><tr><th scope="col">Product (customs heading)</th><th scope="col" class="n">Imports 2021</th><th scope="col" class="n">Imports 2025</th><th scope="col" class="n">Exports 2025</th><th scope="col" class="n">Net imports 2025</th><th scope="col" class="n">EUR per kg, imports 2025</th><th scope="col">Three largest origins, 2025</th><th scope="col">Three largest importing member states, 2025</th></tr></thead>
+      <tbody>
+$eu_trade_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The EU imports ore and metal and exports alumina and scrap. Bauxite imports were $eu_bx_imp21 million tonnes in 2021, $eu_bx_imp23 million in 2023 and $eu_bx_imp25 million in 2025. Unwrought metal from outside the EU, alloyed and not, was $eu_un21 million tonnes in 2021 and $eu_un25 million in 2025. Its five largest origins by weight were $eu_un_orig21 in 2021, and $eu_un_orig25 in 2025. Russia's share fell from $eu_un_ru21 to $eu_un_ru25; this note does not examine why. The Netherlands recorded the largest part of these imports, followed by Italy, which has no operating smelter: $eu_un_ms25 of 2025 imports by weight. Scrap exports were $eu_scrap_exp25 thousand tonnes in 2025, against $eu_scrap_exp19 thousand in 2019 and imports of $eu_scrap_imp25 thousand; the largest destinations were $eu_scrap_dest25. $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Output of EU smelters by member state">
+    <table>
+      <caption>Primary aluminium made in the EU, thousand tonnes, by member state, beside imports of unwrought metal from outside the EU. USGS country tables (2024 chapters) where the country figure is the output of the plant or plants listed below, company figures where the company publishes smelter output. “e” marks a USGS estimate. Alro, the Romanian smelter, publishes smelter output only from 2022: its earlier headline figure includes remelted metal bought in, and so does the USGS figure taken from it.</caption>
+      <thead><tr><th scope="col">Member state</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$eu_output_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_eu_output</div>
+    <figcaption class="note">Output of EU smelters (sum of the rows above; 2021 without Romania) and imports of unwrought aluminium, alloyed and not, from outside the EU, million tonnes. Imports include remelted metal; output is primary metal only. USGS; company reports; Eurostat Comext.</figcaption>
+  </figure>
+  <p>On these records the EU made $eu_out21 million tonnes of primary metal in 2021 without Romania, $eu_out22 million in 2022, $eu_out23 million in 2023 and $eu_out24 million in 2024. The industry association wrote on 7 January 2025 that “our primary production fell from two to one million tonnes in the past two years”, for Europe as it defines it. Imports from outside the EU were $eu_ratio24 times EU smelter output in 2024. The comparison is of size only: imports count remelted metal and alloys, and output counts primary metal. PRODCOM, the EU's statistic of sold production, cannot stand in for these figures: unwrought non-alloy aluminium is confidential for most producing member states and its EU total is rounded with bases of 60,000 to 400,000 tonnes. $s_ea25</p>
+
+  <h2 id="customs">What the customs lines hold</h2>
+  <p><strong>Alumina.</strong> CN 2818 20 00, “aluminium oxide (excl. artificial corundum)”, is one eight-digit line, and Eurostat publishes trade at eight digits. The EU tariff has one finer subdivision, TARIC $taric_10, “$taric_10_text”, which exists for a duty suspension. Smelter-grade alumina sits in the remainder, with every calcined, reactive and tabular specialty alumina, and paid the 4% third-country duty at every date checked from 2019 to 2026. Of the tariffs opened, only Canada's names smelter feed: $canada_line, “$canada_text”. $s_taric $s_oj21 $s_oj25 $s_ca</p>
+  <p>Two measurements size the mix. The International Aluminium Institute, an industry association, splits alumina output into metallurgical and chemical grade. In its Western and Central Europe region chemical grade was $eu_chem19 of output in 2019 and $eu_chem20 in 2020; from January 2021 it publishes Europe only together with Russia. The second is price. In the EU's import records most of the tonnage is valued well under a euro a kilogram (the Netherlands' imports at EUR $eu_uv_nl25 in 2025) and small lots at several euros (Germany's at EUR $eu_uv_de25). The table classes each importing member state and origin pair by its unit value. $s_iai_al</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU alumina imports by unit value">
+    <table>
+      <caption><span class="conf estimate">Modelled</span> Share of the EU's alumina imports by weight that arrived at or below a given price, 2025. Each importing member state and origin pair is classed by its own euros per kilogram; pairs grouped as “other” in the source table are left out. The threshold is an assumption and is moved one value at a time.</caption>
+      <thead><tr><th scope="col">Threshold, EUR per kg</th><th scope="col" class="n">Share of import weight at or below it</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">0.80</th><td class="n">$eu_uv_08</td></tr>
+        <tr><th scope="row">1.00</th><td class="n">$eu_uv_10</td></tr>
+        <tr><th scope="row">1.50</th><td class="n">$eu_uv_15</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>By weight, the EU's imports are almost all priced like smelter-grade alumina ($eu_uv21_10 at or below EUR 1 a kilogram in 2021). The Netherlands recorded $eu_al_nl21 of them in 2021 and $eu_al_nl25 in 2025, although its only smelter has been idle since October 2021, so the importing member state is where the alumina was declared and not where it was smelted. The EU's own alumina output is a different matter: its exports, $eu_al_exp25 thousand tonnes in 2025, went mainly to $eu_al_dest25, and the line does not say what grade they were. $s_comext</p>
+  <p><strong>Unwrought metal.</strong> CN 7601 10 (not alloyed, split since 2023 into slabs and other shapes) and 7601 20 (alloys, split by slabs, billets and other shapes) hold primary and remelted metal together. Until 31 December 2012 the nomenclature had a line for “$cn_primary_alloy” apart from secondary alloys in ingots and other forms; since 2013 it has none. What the EU line can show is the origin. The four largest origins in 2025, $eu_un_orig4 of the EU's imports by weight, all appear as primary producers in the USGS tables, but no record says what share of their shipments was remelted. $s_cn $src_myb_al</p>
+  <p><strong>Scrap.</strong> CN 7602 has three lines until 31 December 2026, by form. From 1 January 2027 it has $cn_scrap_2027, including $cn_scrap_examples, and lines by silicon content. From that date the record will show what kind of scrap leaves the EU. $s_cn</p>
+
+  <h2 id="plants">Europe's smelters and refineries, plant by plant</h2>
+  <p>The Commission's action plan of 19 March 2025 says both that “$ec_other” and that “$eu_curtailed”. It cites no source for either. The table lists every EU smelter that produced primary aluminium at any time since 1 January 2021, with its capacity, what happened to it and when, and what kind of record says so. Capacity is nameplate or permitted capacity, not output. $s_ec</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU primary aluminium smelters">
+    <table class="wide">
+      <caption>EU primary aluminium smelters that ran at any time since 2021. Capacity in thousand tonnes a year. Status at December 2026, with dates.</caption>
+      <thead><tr><th scope="col">Plant</th><th scope="col">Place</th><th scope="col">Operator</th><th scope="col" class="n">Capacity</th><th scope="col">What happened, with dates</th><th scope="col">Kind of record</th><th scope="col">Sources</th></tr></thead>
+      <tbody>
+$eu_smelter_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The thirteen plants add to $eu_base million tonnes a year. In March 2025 the plants recorded as offline were Rheinwerk, Aldel, Slovalco and Talum in full, 180,000 tonnes at Alro and 214,000 tonnes at San Ciprián: $eu_off_mar thousand tonnes, or $eu_off_mar_share. $eu_trimet_note On that count the offline share was up to $eu_off_mar_hi. The Commission's “around 50%” lies within that range; its “more than 50%” holds if more than $eu_trimet_need thousand of TRIMET's $eu_trimet_de thousand tonnes in Germany were still offline, as at the cuts recorded for 2022 (Essen by half, Hamburg and Voerde by about 30%), which give $eu_off_mar_rec. Two of the plants, $eu_closed thousand tonnes, had closed: Rheinwerk's owner ramped smelting down fully in 2023 and has since sold the land, and Aldel went bankrupt in 2022. By December 2026 San Ciprián is back at full capacity and Slovalco has begun a restart, which leaves $eu_off_dec_share of the base offline while Slovalco is counted as offline, and $eu_off_dec_lo once its first phase of 75,000 tonnes a year reaches its target of the end of February 2027. $eu_before</p>
+  <p>Norway and Iceland, outside the EU, are the largest sources of its unwrought metal. Their smelters have $no_cap and $is_cap million tonnes of capacity (company reports for Norway, the USGS yearbook for Iceland). $eea_note</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU alumina refineries">
+    <table class="wide">
+      <caption>EU refineries that turn bauxite into alumina. Capacity and output in thousand tonnes. A dash means no figure was found.</caption>
+      <thead><tr><th scope="col">Refinery</th><th scope="col">Member state</th><th scope="col">Operator</th><th scope="col" class="n">Capacity</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col">Status and notes</th><th scope="col">Sources</th></tr></thead>
+      <tbody>
+$eu_refinery_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The refineries with a figure (for Stade, Germany's national figure) made $eu_ref21 million tonnes of alumina in 2021 and $eu_ref23 million in 2023. <span class="conf estimate">Modelled</span> At the survey ratio of $survey_ratio tonnes of alumina per tonne of metal, EU smelter output needed about $eu_need21 million tonnes in 2021 and $eu_need23 million in 2023. The EU makes more alumina than its smelters use, and is a net exporter of it. The grade of what each refinery sold is not published. $eu_refnote</p>
+
+  <h2 id="episode">The energy-price episode of 2021 to 2023, from the records</h2>
+  <p>This section sets three records side by side: the price of electricity to the largest industrial consumers, what the smelter operators said and did, with dates, and the EU's imports of unwrought metal. It makes no causal claim beyond what the companies themselves state. The price each smelter paid is not published; the Eurostat figure is the average paid by all consumers in the band, contracts included. $s_nrg</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Electricity prices and imports by half-year">
+    <table>
+      <caption>Electricity prices for non-household consumers using 150 GWh a year or more, euros per kWh excluding taxes (Eurostat nrg_pc_205; “p” provisional; a dash where Eurostat publishes no figure for the band), and EU-27 imports of unwrought aluminium from outside the EU in the half-year (thousand tonnes, euros per kg, Russia's share by weight).</caption>
+      <thead><tr><th scope="col">Half-year</th><th scope="col" class="n">EU-27</th><th scope="col" class="n">Germany</th><th scope="col" class="n">Spain</th><th scope="col" class="n">France</th><th scope="col" class="n">Romania</th><th scope="col" class="n">Slovakia</th><th scope="col" class="n">Sweden</th><th scope="col" class="n">Imports, kt</th><th scope="col" class="n">EUR per kg</th><th scope="col" class="n">From Russia</th></tr></thead>
+      <tbody>
+$eu_episode_rows
+      </tbody>
+    </table>
+  </div>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_eu_price</div>
+    <figcaption class="note">EU-27 average electricity price for non-household consumers using 150 GWh a year or more, euros per kWh excluding taxes, by half-year. Eurostat nrg_pc_205.</figcaption>
+  </figure>
+  <p>The EU average price in the band went from EUR $p19 per kWh in the first half of 2019 and $p21 in the first half of 2021 to $p22 in the second half of 2022, and was $p25 in the second half of 2025. Imports of unwrought metal rose from $imp21h1 thousand tonnes in the first half of 2021 to $imp22h1 thousand a year later, and their value per kilogram from EUR $uv21 to $uv22. The dated statements below are what the operators and their association said at the time, in their words.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Dated statements">
+    <table class="wide">
+      <caption>Dated statements by smelter operators, their industry association and the European Commission, quoted exactly.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">Words</th><th scope="col">About</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$eu_quote_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The record shows the order of events. Prices rose from the second half of 2021; Aldel stopped in October 2021; San Ciprián, Slovalco, Alro, the TRIMET plants and Talum cut in the following months; Slovalco stopped in September 2022 and Rheinwerk halved its output in October and November 2022; both later closed, Slovalco until its restart of August 2026. Imports of unwrought metal from outside the EU fell in the second half of 2021 and rose in the first half of 2022 to the largest half-year in the table; their value per kilogram rose through both. The companies that stated a reason named electricity or energy prices; at Slovalco, Hydro also cited “adverse framework conditions”. Two plants, Aluminium of Greece and Kubal in Sweden, report no curtailment. Prices have fallen since but stayed above their 2019 level; of the capacity cut, San Ciprián has returned, the TRIMET plants have reactivated pots, Slovalco has begun to restart, and Rheinwerk, Aldel, Talum and Alro's idle potrooms have not.</p>
+
+  <h2 id="customs-misses">What the customs line misses</h2>
+  <p>Bauxite is declared by its mass as shipped, moisture included, and the line does not record how much alumina the ore carries. Guinea's ministry publishes the grade and moisture of exported bauxite by company, which allows an estimate for the EU's imports from Guinea. The company mix of the ore that came to the EU is not published, so the Guinean average is applied to it, and each input is moved one at a time across the range of company values.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Alumina contained in EU bauxite imports from Guinea">
+    <table>
+      <caption><span class="conf estimate">Modelled</span> Alumina contained in the EU's $eu_gn23 million tonnes of bauxite imports from Guinea in 2023, million tonnes. Base: imports × (1 − moisture) × grade, with the 2023 company-weighted grade and moisture (see <a href="#guinea-grade">the grade of Guinea's exports</a>). Each other row changes one input.</caption>
+      <thead><tr><th scope="col">Case</th><th scope="col" class="n">Contained alumina, Mt</th></tr></thead>
+      <tbody>
+$gn_range_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On these assumptions the ore carried $eu_gn_c million tonnes of alumina, in a range of $eu_gn_lo to $eu_gn_hi million. Not all of it can be extracted at a refinery. The EU imported $eu_gn25 million tonnes from Guinea in 2025. Aluminium inside finished goods, vehicles and machinery is declared under those goods and is not counted anywhere on this page; no sourced factor was found that would size it for the EU. Alumina and metal moved between plants of one group are recorded as ordinary trade, and the record does not mark them. $s_gn22</p>
 
   <h2>Where each stage is produced</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Production by country and stage, 2024">
@@ -102,20 +226,20 @@ $series_rows
   </div>
   <p>Guinea's exports rose from $gn_first_mt million tonnes in $gn_first_year to $gn_last_mt million in $trade_year. China's share of world bauxite imports rose from $cn_first_share to $cn_last_share over the same years. USGS estimates Guinea's 2025 output at $gn_2025 million tonnes, $gn_2025_share of the world total. It also reports that in August 2025 the Guinean government revoked the mining licences of a subsidiary of a United Arab Emirates aluminium producer, after a dispute over building an alumina refinery, and gave the concessions to a state-backed company. $mcs_bx</p>
   <p><strong>Cross-checks.</strong> The trade database gives China's 2024 bauxite imports as $x_baci_cn million tonnes, of which $x_baci_gn_cn million from Guinea. Shanghai Metals Market, a trade publication, gives $x_cust_cn and $x_cust_gn_cn million. The two agree. Guinea's own figures do not match as closely. Its statistics institute reports bauxite exports of $x_ins_gn million tonnes in 2024, against $x_baci_gn million in the trade database, and gives China's share as $ins_cn_share, apparently by value. The gap changes sign: the institute's figure is $gap_2022 million tonnes below the trade database for 2022 and $gap_2023 million below for 2023, and $gap_2024 million above for 2024. A single cause such as moisture would not do that, and this note does not resolve it. USGS puts Guinea's 2024 output at $gn_dry million dry tonnes, or $gn_wet million tonnes on a wet basis. $smm $ins $myb_gn</p>
-  <p><strong class="note">Modelled.</strong> The screen below removes part of Guinea's 2024 shipments to China for a year and holds everything else fixed. It converts the lost ore to alumina at the ratio implied by China's own 2024 figures, and to metal at the industry survey ratio. It allows for no stocks, no extra supply from Australia or elsewhere, and no change in prices. It carries no probability.</p>
+  <p><strong class="note">Illustration (Modelled).</strong> This screen is kept as an illustration of size and not as a result: the cut fractions are assumptions, and the episodes on this page (Brazil 2018 below, Europe 2021 to 2023 above) are the record of what actually happened. The screen removes part of Guinea's 2024 shipments to China for a year and holds everything else fixed. It converts the lost ore to alumina at the ratio implied by China's own 2024 figures, and to metal at the industry survey ratio. It allows for no stocks, no extra supply from Australia or elsewhere, and no change in prices. It carries no probability.</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Guinea supply screen">
     <table>
-      <caption>Modelled. Ore lost if part of Guinea's 2024 shipments to China did not arrive, and what that ore would have made.</caption>
+      <caption>Illustration, Modelled. Ore lost if part of Guinea's 2024 shipments to China did not arrive, and what that ore would have made.</caption>
       <thead><tr><th scope="col">Interruption</th><th scope="col" class="n">Bauxite, Mt</th><th scope="col" class="n">Share of China's bauxite supply</th><th scope="col" class="n">Alumina equivalent, Mt</th><th scope="col" class="n">Share of world alumina</th><th scope="col" class="n">Aluminium equivalent, Mt</th><th scope="col" class="n">Share of world primary aluminium</th></tr></thead>
       <tbody>
 $screen_rows
       </tbody>
     </table>
   </div>
-  <p>Half of Guinea's shipments is about $half_cn_share of China's bauxite supply. On these assumptions it corresponds to $half_al million tonnes of metal, $half_al_share of world primary output. The screen shows the size of the link and nothing about how likely an interruption is or how long stocks would cover it.</p>
+  <p>Half of Guinea's 2024 shipments to China is about $half_cn_share of China's bauxite supply. On these assumptions it corresponds to $half_al million tonnes of metal, $half_al_share of world primary output. The screen shows the size of the link and nothing about how likely an interruption is or how long stocks would cover it.</p>
 
   <h2>Indonesia stopped exporting ore, and its alumina exports have grown</h2>
-  <p>Indonesia banned bauxite exports from $id_ban. USGS reports that its exports fell from about $id_ex_2022 million tonnes in 2022 to about $id_ex_2023 million in 2023, all to China. Its latest yearbook gives output of $id_prod_2022 million tonnes in 2022, $id_prod_2023 million in 2023 and an estimated $id_prod_2024 million in 2024, all of the 2024 output consumed at home. The trade database shows the same break, and no Indonesian bauxite exports in $trade_year. Indonesia's alumina exports were already growing before the ban and reached $id_al2o3_mt million tonnes in $trade_year, $id_al2o3_ex of world alumina trade. That is more than three times the $id_al2o3_usgs million tonnes that USGS estimates Indonesia produced in 2024. The two figures cannot both be right, and the USGS one is an estimate that has not changed since 2022. USGS reports a new one-million-tonne refinery at Mempawah shipping its first alumina in April 2025 and a 500,000-tonne smelter in North Kalimantan due to start by the end of 2025. $myb_id23 $myb_id24 $mcs_bx $mcs_al</p>
+  <p>Indonesia banned bauxite exports from $id_ban. USGS reports that its exports fell from about $id_ex_2022 million tonnes in 2022 to about $id_ex_2023 million in 2023, all to China. Its latest yearbook gives output of $id_prod_2022 million tonnes in 2022, $id_prod_2023 million in 2023 and an estimated $id_prod_2024 million in 2024, all of the 2024 output consumed at home. The trade database shows the same break, and no Indonesian bauxite exports in $trade_year. Indonesia's alumina exports were already growing before the ban and reached $id_al2o3_mt million tonnes in $trade_year, $id_al2o3_ex of world alumina trade. That is more than three times the $id_al2o3_usgs million tonnes that USGS estimates Indonesia produced in 2024. The two figures cannot both be right, and the USGS one is an estimate that has not changed since 2022. USGS reports a new one-million-tonne refinery at Mempawah shipping its first alumina in April 2025 and a 500,000-tonne smelter in North Kalimantan due to start by the end of 2025; no later status of either was found in the documents read for this note. $myb_id23 $myb_id24 $mcs_bx $mcs_al</p>
 
   <h2 id="alumina-supply">Outside China, most smelting countries rely on imported alumina</h2>
   <p>China refines the alumina its smelters use. Most other smelting countries do not. The table takes the twelve smelting countries that USGS lists by name and sets each one's metal output in 2024 beside the alumina it made and the alumina it traded in $trade_year. A tonne of metal needs about $survey_ratio tonnes of alumina. The fifth column is a check on the records: where it is far from that value, the figures for that country do not fit together.</p>
@@ -143,7 +267,7 @@ $smelter_rows
   <p>On these figures Norway's smelters replaced the Brazilian tonnage from other suppliers within the year, while metal output in Brazil itself fell. The case is a small one: half of one refinery, about $br_fall_world of world alumina output, from February 2018 to May 2019. It does not show what the replacement cost, since prices are not examined here, and it says little about a larger loss.</p>
 
   <h2 id="flows">Tracing a market's metal back to the mine</h2>
-  <p><span class="conf estimate">Modelled</span> The tables above describe one stage at a time. This section joins them. For six markets it traces the unwrought aluminium each one used in $flow_year to the countries where it was smelted, then to the countries that refined the alumina those smelters used, then to the countries that mined the bauxite. Each stage uses a published method for tracing traded goods to their origin. Joining the three stages is this note's own step. The method assumes that what a country exports has the same mix of origins as its whole supply, which is its own production plus its imports. The year is $flow_year because it is the latest for which USGS has published production by country at all three stages. $src_kastner $src_myb_bx $src_myb_al $baci</p>
+  <p><span class="conf estimate">Modelled</span> The tables above describe one stage at a time. This section joins them. For six markets it traces the unwrought aluminium each one used in $flow_year to the countries where it was smelted, then to the countries that refined the alumina those smelters used, then to the countries that mined the bauxite. Each stage uses a published method for tracing traded goods to their origin. Joining the three stages is this note's own step. The method assumes that what a country exports has the same mix of origins as its whole supply, which is its own production plus its imports. The year is $flow_year because it is the latest for which the USGS Minerals Yearbook has published production for every country at all three stages. $src_kastner $src_myb_bx $src_myb_al $baci</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Origins of the aluminium used by six markets, 2022">
     <table>
       <caption>Modelled. Unwrought aluminium used in $flow_year, million tonnes, and the three largest origins at each stage. “Home” is the market itself. The last column is the share of the bauxite behind the metal that was mined in Guinea.</caption>
@@ -209,7 +333,7 @@ $capacity_rows
     </table>
   </div>
   <p>World output of $w_out million tonnes was $util_world of a capacity of $w_cap million tonnes, which leaves $w_unused million tonnes unused. China accounts for $cn_unused million of that: its smelters produced at $util_cn of capacity. Outside China unused capacity was $out_unused million tonnes, equal to $out_unused_share of output there. Of that, $other_unused million tonnes is in countries that USGS does not list by name and $us_unused million in the United States, where output was $util_us of capacity. $mcs_al</p>
-  <p>Some of the idle capacity is named. In the United States, USGS writes that “$us_shutdowns” The owner of the Hawesville plant has since reported its sale, and a data centre is being built on the site, so that capacity will not return although it is still counted. In the EU, the European Commission wrote in March 2025 that “$eu_curtailed”. $mcs_al $src_century $src_ec</p>
+  <p>Some of the idle capacity is named. In the United States, USGS writes that “$us_shutdowns” The owner of the Hawesville plant has since reported its sale, and a data centre is being built on the site, so that capacity will not return although it is still counted. In the EU, the European Commission wrote in March 2025 that “$eu_curtailed”; the <a href="#plants">plant register above</a> checks that sentence against each smelter's record. $mcs_al $src_century $src_ec</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Documented smelter restarts">
     <table>
       <caption>Restarts of idle smelting capacity for which a plan and a later status are documented. Capacity in tonnes a year. Plans and costs are company statements.</caption>
@@ -219,7 +343,7 @@ $restart_rows
       </tbody>
     </table>
   </div>
-  <p>Both restarts in the table with a later status ran behind plan. At the first, full capacity was planned for twelve to fifteen months after the announcement, and the plant stood at about 91% more than four years after it. Whole plants that had been idle for years have taken years to return. A single production line can return faster: at Lista in Norway a line of $lista_line tonnes a year, stopped in 2022, began its restart in the second quarter of 2025 and the site was at $lista_share of capacity by the end of that year. $src_10k</p>
+  <p>Both restarts in the table with a later status ran behind plan. At the first, full capacity was planned for twelve to fifteen months after the announcement, and the owner's share stood at about 91% more than four years after it. Whole plants that had been idle for years have taken years to return. A single production line can return faster: at Lista in Norway a line of $lista_line tonnes a year, stopped in 2022, began its restart in the second quarter of 2025 and the site was at $lista_share of capacity by the end of that year. $src_10k</p>
   <p>In China the limit is a policy one. The 2025 to 2027 plan for the industry says, in translation, that it will “$cn_plan_translation”, and states no figure for the ceiling. The state news agency gives the ceiling as $cn_ceiling million tonnes a year. USGS puts China's year-end 2025 capacity at $cn_cap_2025 million tonnes and its 2025 output at an estimated $cn_out_2025 million. On these figures China's primary output has little room to rise under the ceiling. $src_miit $src_xinhua $mcs_al</p>
 
   <h2 id="stocks">Stocks</h2>
@@ -247,6 +371,18 @@ $grade_rows
     </table>
   </div>
   <p>The stated grades run from $gr_low to $gr_high. Within one company's statement, on the available basis, $gr_av_low_name is at $gr_av_low and $gr_av_high_name at $gr_av_high, so a tonne of the first carries about $gr_ratio of the extractable alumina in a tonne of the second. For India, the mines bureau reports for 2021 to 2022 that “$gr_india”. For Guinea, the mines ministry publishes the quality of bauxite at export by company. In the first quarter of 2025 the alumina content ran from $gn_al_low to $gn_al_high across the $gn_n companies that reported it, and moisture from $gn_m_low to $gn_m_high, with an average of $gn_m_avg. The table does not say whether the alumina figure is total or available. The moisture figure is of the same order as the gap of $gn_gap between the dry and wet tonnages that USGS gives for Guinea, quoted above. The USGS wet tonnage is an estimate and the ministry's average is a simple mean across companies. Apart from the Guinean table, these are reserve grades and not averages of what was shipped. The two bases cannot be compared directly, and no figure was found for Chinese domestic ore or for Indonesia. The world mined $bx_ratio tonnes of bauxite per tonne of alumina made in 2024, and grades this far below pure alumina are consistent with that. They also mean that a country's share of bauxite tonnage is not its share of contained aluminium. $src_ibm $src_gn</p>
+  <h3 id="guinea-grade">Grade and moisture of Guinea's exports, by company</h3>
+  <p>Three of the ministry's bulletins print the grade and moisture of exported bauxite for each company: the annual bulletin for 2023 and those for the first and third quarters of 2025. No bulletin from 2018 to the second quarter of 2023 has such a table, and no bulletin for 2024 was found. The table weights each company's figures by its export tonnage. The bulletins' own averages are simple means of the company rows. $gn_basis_note</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Grade of Guinea's bauxite exports">
+    <table>
+      <caption>Guinea's bauxite exports and their quality, from the Ministry of Mines and Geology's bulletins. Exports in million tonnes as declared; grade and moisture weighted by the tonnage of the companies that report both; alumina per tonne shipped = (1 − moisture) × grade, which assumes the grade is on a dry basis.</caption>
+      <thead><tr><th scope="col">Period (bulletin)</th><th scope="col" class="n">Exports, Mt</th><th scope="col" class="n">Share of tonnage with a grade</th><th scope="col" class="n">Weighted grade, alumina</th><th scope="col" class="n">Range across companies</th><th scope="col" class="n">Weighted moisture</th><th scope="col" class="n">Alumina per tonne shipped</th></tr></thead>
+      <tbody>
+$gn_grade_rows
+      </tbody>
+    </table>
+  </div>
+  <p>In 2023 the $gn23_n companies that reported both figures shipped ore at a weighted $gn23_al alumina and $gn23_mo moisture, or about $gn23_c tonnes of alumina in each tonne shipped. The 2025 quarters give $gn25_al_lo to $gn25_al_hi, and moisture of $gn25_mo3 in the third quarter. China's 2024 figures imply $gn_cn_yield tonnes of alumina made per tonne of bauxite available to its refineries, less than the alumina the Guinean ore contains. Not all the alumina in bauxite can be extracted, and China's figure also blends its domestic ore, whose grade was not found; this note does not measure either effect. No comparable shipment grade was found for Australia, Brazil or Indonesia, so the world export shares on this page stay in tonnes of ore. $s_gn22 $s_gn29</p>
 
   <h2>Recycling</h2>
   <p>The industry association's material-flow model puts recycled metal at $recycled_share of world aluminium production in 2024. This is model output and not a survey. In the United States, metal recovered from old scrap was equal to $us_old_scrap of apparent consumption in 2025. USGS changed that calculation in its 2026 edition to leave out exported scrap, so the figure cannot be compared with earlier editions. The OECD study cites an industry estimate that recycling saves as much as $recycling_saving of the energy used in smelting. $iai_cycle $mcs_al $oecd</p>
@@ -255,7 +391,7 @@ $grade_rows
   <p>USGS revised its 2024 bauxite figures heavily between editions. Indonesia went from an estimated $rev_id_old million tonnes to $rev_id_new million, China from $rev_cn_old to $rev_cn_new million, Guinea from $rev_gn_old to $rev_gn_new million, and the world total from $rev_w_old to $rev_w_new million. Guinea's share of 2024 output is $rev_gn_share_old on the earlier figures and $rev_gn_share_new on the later ones. China's share of 2024 primary aluminium is $cn_usgs in the USGS table and $cn_iai in the industry association's series, which gives $cn_iai_2025 for 2025. The association's figure for China is its own estimate from analysts' data. $mcs25_bx $mcs_bx $iai_primary</p>
 
   <h2>What the customs records cover</h2>
-  <p>The trade table below uses four customs codes and shows values. Bauxite of every grade is one code. Alumina of every grade is one code, so smelter-grade and chemical-grade alumina cannot be separated, and aluminium hydroxide is a different code that is not included. Unwrought aluminium is split into unalloyed metal of at least 99% purity and alloys. Neither is the same as primary metal: remelted metal can be unalloyed and primary metal can be sold as alloy. $wco26 $wco28 $wco76</p>
+  <p>The trade table below uses four customs codes and shows values. Bauxite of every grade is one code. Alumina of every grade is one code, so smelter-grade and chemical-grade alumina cannot be separated in the trade statistics (the one finer EU tariff line, for activated alumina, is not published in them; see <a href="#customs">what the customs lines hold</a>), and aluminium hydroxide is a different code that is not included. Unwrought aluminium is split into unalloyed metal of at least 99% purity and alloys. Neither is the same as primary metal: remelted metal can be unalloyed and primary metal can be sold as alloy. $wco26 $wco28 $wco76</p>
   <div class="panel">
     <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
@@ -271,11 +407,14 @@ $trade_rows
   <p><strong>Tonnage check.</strong> One record in the trade database is out of line. Bauxite from Australia to China is $d_2022 million tonnes in 2022, $d_2023 million in $d_year and $d_2024 million in 2024, at USD $d_p2022, $d_p2023 and $d_p2024 per tonne. The $d_year value is in line with the other years and the weight is not. It lowers the world total for $d_year and raises Guinea's share to $d_share. This page does not use $d_year tonnage shares for bauxite. The record itself is unchanged. $baci</p>
 
   <h2>What remains open</h2>
-  <p>Production shares and trade shares are measured. Four things are not, or only in part. The first is the aluminium content of bauxite as shipped, by origin and on one basis: the reserve grades above are a partial answer. The second is stocks: the figures above for China come from trade surveys with unstated coverage, and no world figure exists. The third is how much of the location of smelting is explained by power costs and how much by public support. The fourth is the carbon intensity of the metal by power source. The previous version of this page gave figures for that, and they have not been checked against a source in this review. Two further things were looked for and not found: a complete list of idle plants with their condition, and the time and cost of qualifying a different alumina or bauxite at a refinery or smelter.</p>
+  <p>Production shares and trade shares are measured. Four things are not, or only in part. The first is the aluminium content of bauxite as shipped, by origin and on one basis: Guinea's bulletins now give it for 2023 and two quarters of 2025, without saying whether the grade is total or available alumina; for other exporters only reserve grades were found. The second is stocks: the figures above for China come from trade surveys with unstated coverage, and no world figure exists. The third is how much of the location of smelting is explained by power costs and how much by public support. The fourth is the carbon intensity of the metal by power source. The previous version of this page gave figures for that, and they have not been checked against a source in this review. Two further things were looked for. A list of idle plants with their condition now exists for the EU (above) and not for the rest of the world. The time and cost of qualifying a different alumina or bauxite at a refinery or smelter was not found. For the EU, three gaps remain: the output of each TRIMET and French plant (only national totals are published), Romania's smelter output for 2021, and the grade of the alumina EU refineries sell. Smelter-grade and chemical-grade alumina cannot be separated in trade: the one TARIC subdivision covers only activated alumina, and no national statistic that splits the line was found.</p>
 
   <h2>Revision note · 25 November 2026</h2>
   <p>The previous overview was headed “Aluminium is congealed electricity”. It gave China's share as rising from about 16% at the mine to about 59% at the smelter, with a chart showing 21%, 58% and 59%, and said smelting went where power was cheapest. It attributed an energy figure of 12 to 15 megawatt-hours per tonne to USGS, whose chapter has no energy figure, and gave coal's share of smelting power as about 57% worldwide and close to 90% in China. This revision uses the published tables for each stage, adds trade by weight, corrects the power figures from the industry association's series, and says what is not established about cause. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
   <p>Later the same day, after a second assessment, the note was extended. It now states its three questions, charts the two concentration measures, traces where each smelting country's alumina comes from, records the 2018 interruption in Brazil, and adds sections on unused capacity, stocks and ore grade. A further addition traces the metal used by six markets back to the mine with a flow model. The claim register lists what was added and what was looked for and not found.</p>
+
+  <h2>Revision note · 13 December 2026</h2>
+  <p>The note was extended with the European Union's own position, built on records: EU imports and exports by customs line, origin and member state (Eurostat Comext), a register of the EU's thirteen primary smelters and its alumina refineries with dated status from company reports, national documents and USGS, the output of EU smelters by member state, what the alumina and unwrought-metal lines hold (TARIC, the Combined Nomenclature's history, the industry association's split by grade, unit values), the record of the 2021 to 2023 energy-price episode (Eurostat electricity prices, monthly imports, dated statements), and the grade and moisture of Guinea's exports by company from three ministry bulletins. The Guinea screen is now labelled an illustration. Nothing published on 25 November 2026 was withdrawn; the <a href="PRODUCTION.md">claim register</a> gives the disposition of each earlier statement.</p>
 
   <h2>Sources and downloads</h2>
   <ul>

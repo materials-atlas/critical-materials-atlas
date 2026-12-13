@@ -21,10 +21,17 @@
   <style>
     :root{--acc:#3f7d5a}
     .study-nav{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem;margin:1rem 0}
-    .table-wrap{overflow-x:auto}
-    .table-wrap table{margin:0}
-    figure.panel{margin-inline:0}
-    figure.panel figcaption{margin-top:.8rem}
+    .table-wrap{overflow-x:auto;margin:1rem 0}
+    .table-wrap table{margin:0;min-width:32rem}
+    .table-wrap th,.table-wrap td{min-width:4.5rem}
+    th[scope="row"]{font-weight:600;min-width:10rem}
+    td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    thead th.n{white-space:normal;vertical-align:bottom}
+    caption,figcaption{padding:.4rem .5rem;text-align:left;color:var(--mut);font-size:.83rem}
+    figure.panel,figure.plot{margin-inline:0}
+    figure.plot{margin:1.2rem 0}
+    .plot-wrap{overflow-x:auto}
+    .plot-wrap svg{display:block;width:100%;min-width:26rem;max-width:44rem;height:auto}
     details.panel summary{cursor:pointer;font-weight:700;color:var(--navy)}
     details.panel .table-wrap{margin-top:.8rem}
     #static-trade[hidden]{display:none}
@@ -39,34 +46,48 @@
   <div class="eyebrow">Battery manufacturing</div>
   <h1>${title}</h1>
   <p class="deck">${deck}</p>
-  <p class="byline">Evidence release · <time datetime="${version}">24 November 2026</time></p>
+  <p class="byline">Evidence review · <time datetime="${version}">13 December 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
 <nav class="study-nav" aria-label="On this page">
-  <a href="#production">Production geography</a>
-  <a href="#europe">European exposure</a>
-  <a href="#disruption">Disruption model</a>
-  <a href="#trade">Trade records</a>
+  <a href="#findings">Findings</a>
+  <a href="#production">World output</a>
+  <a href="#imports">Europe's imports</a>
+  <a href="#lines">What the lines hold</a>
+  <a href="#output">Europe's output</a>
+  <a href="#plants">Plants</a>
+  <a href="#practice">Content and qualification</a>
+  <a href="#episode">The graphite controls</a>
+  <a href="#embedded">Batteries in goods</a>
+  <a href="#filed">Filed text</a>
+  <a href="#trade">Trade appendix</a>
   <a href="#sources">Sources</a>
 </nav>
 
-<h2>Battery recipes shape supply exposure</h2>
-<p>China produces most battery cells and an even larger share of the active materials used in electric car batteries. Lithium iron phosphate (LFP) avoids nickel and cobalt in the cathode. Both designs studied here use graphite anodes, and the LFP cathode uses a different set of refined inputs. A factory can weather a lost shipment if it has compatible stock and replacement material arrives in time. The model below tests these conditions for two hypothetical EU production lines.</p>
-<div class="chain">
-  <div class="hop"><div class="n">Mines and feedstocks</div><div class="t">Lithium, nickel, cobalt, phosphate and natural graphite have different supply maps. Synthetic graphite follows a different feedstock route.</div></div>
-  <div class="hop"><div class="n">Refining and precursors</div><div class="t">Battery-grade chemicals and precursor compounds have specification and production requirements of their own.</div></div>
-  <div class="hop"><div class="n">Active materials</div><div class="t">Cathode composition sets the cell chemistry. The anode uses graphite in the designs studied here.</div></div>
-  <div class="hop"><div class="n">Cells and packs</div><div class="t">Cell factories integrate qualified electrodes, electrolyte and separator. Pack plants integrate cells with cooling and controls.</div></div>
-</div>
+<p>A battery cell is made from cathode active material, anode material (mostly graphite), electrolyte, separator and metal foils. This note sets out what the European Union imports at each of these stages, what it produces, which plants exist and how they run, how much material a kilowatt-hour holds in practice, how long a new supplier takes to qualify, and what the trade record shows around China's export controls on graphite. Each figure says what it is: an official statistic, a measurement, a company statement, trade press, an official status, a target, or Modelled, which means computed here beyond a single division with the assumptions stated. Imports are those of the EU-27 from outside the EU, by declared origin; the origin of a good is not the origin of its inputs.</p>
+
+<h2 id="findings">Findings</h2>
+<ul>
+  <li><strong>Cells and packs.</strong> In 2025 the EU imported ${li_t_2025} tonnes of lithium-ion accumulators worth EUR ${li_eur_2025} billion; ${li_cn_kg_2025} of the mass and ${li_cn_eur_2025} of the value was of Chinese origin. Mass was ${li_mass_ratio} times that of 2022 while value was ${li_value_ratio} times: the value per kilogram fell from EUR ${li_eurkg_2022} to EUR ${li_eurkg_2025}. Germany declared ${li_de_2025} of the mass and the Netherlands ${li_nl_2025}. Basis: official statistics.</li>
+  <li><strong>Europe's own cells.</strong> Sold production of lithium-ion accumulators in the EU was EUR ${pc_li_2025} billion in 2025 (rounded by Eurostat to a base of EUR ${pc_li_2025_base} billion; Hungary ${pc_hu_2025} billion, Germany ${pc_de_2025} billion, Poland confidential), against imports of EUR ${li_eur_2025} billion. No official series gives output in GWh. Basis: official statistics.</li>
+  <li><strong>Cathode material.</strong> A customs line for NMC cathode material exists since 1 January 2026. In January to September 2026 the EU imported ${nmc_t} tonnes (EUR ${nmc_eur} million): ${nmc_cn} from China, ${nmc_kr} from Korea and ${nmc_jp} from Japan by mass; Poland declared ${nmc_pl} and Hungary ${nmc_hu}. LFP cathode material, also on a line of its own since 2026, came to ${lfp_t} tonnes, ${lfp_cn} Chinese. Basis: official statistics.</li>
+  <li><strong>Anode graphite.</strong> Artificial graphite powders with 0.05% ash or less, a line of their own since 2026: ${ag10_t} tonnes in January to September 2026, ${ag10_cn} from China, ${ag10_pl} declared by Poland. The line text does not say "anode"; reading it as anode material is an inference from the purity and from the importer. In 2025 the whole artificial graphite line was ${ag_t_2025} tonnes, ${ag_cn_2025} Chinese by mass. Basis: official statistics; the anode reading is an inference.</li>
+  <li><strong>Plants.</strong> ${cells_operating_word} cell plants in the EU were producing at their latest recorded date, by their own or press accounts; ${cells_with_capacity} of them state a capacity, ${cap_sum} GWh a year in all. No plant publishes its output in GWh. Utilisation reported in trade press: Wroclaw (70 GWh) in the low-to-mid 60% range in the third quarter of 2026; Samsung SDI's plant at God at 40% or lower earlier in 2026; SK On ${skon_avg} across all its sites in January to September 2026. At Northvolt's Skelleftea plant the trustee aimed to stop cell production on 30 June 2025, and the new owner is restarting it. Basis: company statements and trade press, each labelled.</li>
+  <li><strong>Material content.</strong> The 2023 update of the Argonne design model gives ${g23_nmc_cam} kg of cathode material per kWh for an NMC811 car pack (the 2020 values used before: ${g20_nmc_cam}) and ${g23_lfp_cam} kg for LFP (before: ${g20_lfp_cam}). A measured cell from a Volkswagen ID.3 holds ${id3_cam} kg of cathode coating per kWh. Allowing for the cell yields of Argonne's cost model (${y_low} to ${y_high}) raises material per saleable kWh by ${yield_uplift_low} to ${yield_uplift_high} (Modelled). Basis: model, measurement, Modelled.</li>
+  <li><strong>Qualification.</strong> The records give years, not months: the US International Trade Commission reports that anode-material qualification "may take at least two to three years to obtain"; of two graphite suppliers with plants in the United States, one reached its mass-production sample ${novonix_months} months after its offtake and the other had no commercial sales ${syrah_months} months after its offtake. The previous release assumed 3 to 5 months; that assumption is withdrawn. Basis: official findings and company statements.</li>
+  <li><strong>The graphite controls.</strong> China's licensing of exports of artificial graphite of high purity, strength and density and of natural flake graphite applied from 1 December 2023. EU imports of Chinese artificial graphite in December 2023 to May 2024 were ${ep_decmay} than a year earlier; in September to November 2023, before the rule applied, they were already ${ep_sepnov} than a year earlier. China's share of the line's monthly mass stayed between ${ep_share_min} and ${ep_share_max} from December 2023 to August 2024. The record does not show what caused the fall. China's 2025 controls on high-energy cells, LFP and graphite anode material (Announcement 2025 No. 58) have never applied: they are suspended to 10 January 2027. Basis: official statistics and official texts; the suspension of 2026 from a newspaper report.</li>
+  <li><strong>Batteries inside cars.</strong> The EU imported ${bev_units} new battery-electric cars in 2025, ${bev_cn_units} of Chinese origin. At 55 to 70 kWh each they carry ${bev_gwh_low} to ${bev_gwh_high} GWh (${bev_cn_gwh_low} to ${bev_cn_gwh_high} GWh from China), beside ${acc_gwh_low} to ${acc_gwh_high} GWh in the accumulators imported directly. Basis: Modelled from official counts and published pack sizes.</li>
+</ul>
+<p class="note">This revision of 13 December 2026 replaces the release of 24 November 2026. That release ran a monthly model of two hypothetical EU cell lines on assumed sourcing shares, stocks and qualification times of 3 to 5 months; its text is kept below as a <a href="#filed">filed text</a>. Its world production table, its chemistry table and its correction of 24 November 2026 stand and are kept.</p>
 
 <h2 id="production">Production is concentrated at some stages more than others</h2>
+<p>This table answers where battery output is made worldwide. Each share has its own stage, year and denominator.</p>
 <div class="table-wrap"><table>
   <caption>China’s share of global output by production stage</caption>
   <thead><tr><th scope="col">Stage</th><th scope="col">Year</th><th scope="col">China’s share</th><th scope="col">Output measured</th></tr></thead>
   <tbody>${production}</tbody>
 </table></div>
-<p>IEA estimates show that Australia, Chile and China together mined about 85% of global lithium in 2023. The Democratic Republic of the Congo accounted for almost two-thirds of cobalt mining, and Indonesia for over half of nickel mining that year. These concentration figures have separate commodity denominators. The table uses physical production and reports each source’s precision. <a href="#source-iea_2025">IEA, Global EV Outlook 2025</a> and <a href="#source-iea_trade">Global EV Outlook 2026.</a></p>
-
+<p>In 2023, by IEA estimates of mine output, Australia, Chile and China together mined about 85% of global lithium. The Democratic Republic of the Congo accounted for almost two-thirds of cobalt mining, and Indonesia for over half of nickel mining that year. These concentration figures have separate commodity denominators. The table uses physical production and reports each source’s precision. <a href="#source-iea_2025">IEA, Global EV Outlook 2025</a> and <a href="#source-iea_trade">Global EV Outlook 2026.</a></p>
 <figure class="panel" aria-labelledby="chemistry-figure">
   <h3 id="chemistry-figure">China’s cathode and cell output by chemistry</h3>
   <div class="table-wrap"><table>
@@ -75,102 +96,139 @@
   </table></div>
   <figcaption class="note">Share of global production within each chemistry group in the same source and year. The nickel-based group includes chemistries other than NMC. <a href="#source-iea_chemistry">IEA, Global Critical Minerals Outlook 2025.</a></figcaption>
 </figure>
-<p>Nickel manganese cobalt (NMC) cathodes need battery-grade nickel and cobalt. LFP cathodes use lithium, iron and phosphate. Battery-grade purified phosphoric acid and coated graphite can have concentrated supply even when phosphate rock or carbon feedstocks are widely available. The IEA reported LFP at less than 10% of the global electric car market in 2020, just under 30% of light-duty EV battery capacity sold in 2022, and nearly half of the global EV battery market by capacity in 2024. These are rounded benchmarks from different editions with different scopes, so they show a direction, not a precise series. <a href="#source-iea_2023">IEA, Global EV Outlook 2023</a>, <a href="#source-iea_2025">Global EV Outlook 2025</a> and <a href="#source-iea_chemistry">Global Critical Minerals Outlook 2025.</a></p>
+<p>Nickel manganese cobalt (NMC) cathodes need battery-grade nickel and cobalt. LFP cathodes use lithium, iron and phosphate. The IEA reported LFP at less than 10% of the global electric car market in 2020, just under 30% of light-duty EV battery capacity sold in 2022, and nearly half of the global EV battery market by capacity in 2024. These are rounded benchmarks from different editions with different scopes, so they show a direction, not a precise series. <a href="#source-iea_2023">IEA, Global EV Outlook 2023</a>, <a href="#source-iea_2025">Global EV Outlook 2025</a> and <a href="#source-iea_chemistry">Global Critical Minerals Outlook 2025.</a></p>
 <p class="note"><b>Correction, 24 November 2026.</b> The previous article described refining, electrodes and cells with a single concentration range. The 2023 lithium-refining estimate is almost 65%. The 2025 active-material and cell estimates use separate output measures, as shown above.</p>
+<p>The IEA puts the European Union at ${iea_eu_share} of the ${iea_twh} TWh of EV batteries deployed worldwide in 2025. It reports that Chinese producers "accounted for over half of the market" in the EU in 2025, through local production and imports, and writes: "${iea_components_quote}" <a href="#source-iea_batteries">IEA, Global EV Outlook 2026, Electric vehicle batteries.</a></p>
 
-<h2 id="europe">A European cell plant can rely on imported materials</h2>
-<p>The European Union accounted for almost 15% of global EV battery deployment in 2025. LFP supplied more than 10% of EU EV battery demand, and the IEA finds that almost all of that LFP came from China. 30% arrived as batteries and nearly 70% inside imported EVs. These shares track EU demand and direct or embedded imports of finished batteries. The example below traces potential lost input supply to domestic factories, which requires a different set of data. <a href="#source-iea_batteries">IEA, Global EV Outlook 2026, Electric vehicle batteries.</a></p>
-<p>A company's headquarters and the geographic location of its plants answer different questions. The IEA's 2025 capacity breakdown distinguishes the two. An installed cell line also needs enough qualified cathode active material, graphite and other supplies to run. A supplier's mass-production qualification sample is one milestone. In June 2026, NOVONIX reported delivering such a sample of synthetic graphite anode material to Panasonic Energy, with formal validation subject to the customer's assessment over the following months. This example establishes the existence of a qualification step and gives no generic approval time for European plants. <a href="#source-iea_batteries">IEA, Global EV Outlook 2026</a> and <a href="#source-qualification">NOVONIX disclosure, June 2026.</a></p>
-
-<h3>What existing studies already measure</h3>
-<p>The IEA tested how much lithium-ion battery deployment outside China could be met by manufacturing capacity located outside China, by stage and chemistry, at 85% nameplate utilisation. Its 2025 denominator covers electric vehicles and battery energy storage, and its nickel-based group includes NMC and nickel cobalt aluminium. Published research has also traced indirect exposure through upstream inputs, bounded uncertainty with network flows, and evaluated how chemistry shifts and recycling affect prices after disruptions. The question tested here is narrower. Given fixed recipes and assigned input contracts, how do usable stocks and supplier approval change the monthly production loss? The cases illustrate outcomes under stated assumptions. <a href="#source-iea_potential">IEA, Figure 7.15</a>, <a href="#source-upstream">2024 network-flow study</a>, <a href="#source-policy">2024 policy study</a> and <a href="#source-prices">2026 disruption study.</a></p>
-
-<h2 id="disruption">The input that limits production can change over time</h2>
-<p><span class="conf snapshot">Modelled</span> The example runs for ${months} months and starts with a hypothetical NMC811 line and an LFP line, each rated at 1 GWh per month. For both, pre-disruption shipments meet full needs. A disruption removes specified deliveries from China and, in the traced case, the portion of other deliveries that requires disrupted Chinese upstream supply. A delivery already counted as direct exposure is counted once. Stocks start ready for use, and qualified replacement begins only after the stated delay. Production uses the current month's available materials and carries unused stocks into the next month.</p>
-
-<figure class="panel" aria-labelledby="monthly-output-figure">
-  <h3 id="monthly-output-figure">Monthly output with direct and upstream disruption</h3>
-  <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Month</th><th scope="col">NMC811 (GWh)</th><th scope="col">NMC811 loss</th><th scope="col">NMC811 limit</th><th scope="col">LFP (GWh)</th><th scope="col">LFP loss</th><th scope="col">LFP limit</th></tr></thead>
-    <tbody>${timing}</tbody>
-  </table></div>
-  <figcaption class="note"><span class="conf snapshot">Modelled</span> Loss is relative to each line’s 1 GWh monthly baseline. Inputs that reach their constraint together are both shown. Cathode and anode inventories are assigned to individual lines.</figcaption>
+<h2 id="imports">What Europe imports, line by line</h2>
+<p>This table answers what the EU bought from outside the EU in 2025 at each stage, from whom, and at what value per kilogram. Mass and value are both shown because they tell different stories: a kilogram of accumulators was declared at EUR ${li_eurkg_2025}, a kilogram from the basket that held NMC cathode material at EUR ${basket_nmc_eurkg}, and a kilogram of artificial graphite at EUR ${ag_eurkg_2025}.</p>
+<div class="table-wrap" role="region" aria-label="EU imports by customs line, 2025" tabindex="0"><table>
+  <caption>EU-27 imports from outside the EU, 2025, by CN8 line. Tonnes of net mass; EUR million; China's share of mass and of value; leading origins by mass. Source: Eurostat Comext.</caption>
+  <thead><tr><th scope="col">Line</th><th scope="col">What it holds</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">EUR per kg</th><th scope="col" class="n">China, mass</th><th scope="col" class="n">China, value</th><th scope="col">Leading origins by mass</th></tr></thead>
+  <tbody>${imports_2025}</tbody>
+</table></div>
+<figure class="plot">
+  <div class="plot-wrap">${chart_china_share}</div>
+  <figcaption class="note">Question: how much of each input came from China? China's share of the mass imported from outside the EU, 2025 (lines that existed in 2025) and January to September 2026 (lines created in 2026). Source: Eurostat Comext.</figcaption>
 </figure>
-<p>The NMC811 line loses ${nmc_month_one} of its baseline in the first month because its graphite stock runs low, while the LFP line loses ${lfp_month_one}. Across the full period, NMC811 loses ${nmc_horizon_loss} and LFP loses ${lfp_horizon_loss}. Once the LFP inventory runs down, its cathode becomes the continuing constraint. In this example, the shorter and longer comparisons rank the lines differently.</p>
-
-<figure class="panel" aria-labelledby="case-summary">
-  <h3 id="case-summary">Cumulative output loss under different sourcing assumptions</h3>
-  <div class="table-wrap"><table>
-    <thead><tr><th scope="col">Case</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
-    <tbody>${cases}</tbody>
-  </table></div>
-  <figcaption class="note"><span class="conf snapshot">Modelled</span> Each loss uses the same ${months}-month undisturbed output for its denominator. The prequalified case advances the same available alternative volumes to the first month. Existing stock bridges the remaining gap through the stated horizon.</figcaption>
+<p>The accumulator line grew in mass much faster than in value. The chart answers how the mass and the value per kilogram moved.</p>
+<figure class="plot">
+  <div class="plot-wrap">${chart_li}</div>
+  <figcaption class="note">Lithium-ion accumulators (CN 8507 60 00), EU-27 imports from outside the EU: thousand tonnes by year, with the value in EUR billion and EUR per kilogram under each bar. January to September 2026 is nine months. Source: Eurostat Comext.</figcaption>
 </figure>
-
-<details class="panel"><summary>Recipe coefficients and model assumptions</summary>
-<div class="table-wrap"><table>
-  <thead><tr><th scope="col">Line and input</th><th scope="col">Design intensity (t/GWh)</th><th scope="col">Directly exposed</th><th scope="col">Additionally exposed upstream</th><th scope="col">Opening stock at full demand (months)</th><th scope="col">First replacement month</th><th scope="col">Qualified replacement (t/month)</th></tr></thead>
-  <tbody>${inputs}</tbody>
+<p>In January to September 2026 the EU imported ${li_t_2026} tonnes of accumulators, ${li_2026_vs_2025} the same nine months of 2025; ${li_cn_kg_2026} of the mass was Chinese. Whether the rise is cells for European assembly, packs for storage or packs for consumer goods, the single line does not show: a cell line of its own starts on 1 January 2027.</p>
+<h3>Which member states declare the imports</h3>
+<p>This table answers where in the EU each input is declared. A member state of declaration is not always the member state of use: ports and distribution centres declare goods that travel on, which is why the Netherlands and Belgium appear.</p>
+<div class="table-wrap" role="region" aria-label="Importing member states" tabindex="0"><table>
+  <caption>Share of the EU's extra-EU import mass declared by each of the three leading member states, and the leading member state's share of the Chinese-origin mass. Source: Eurostat Comext.</caption>
+  <thead><tr><th scope="col">Line</th><th scope="col">Period</th><th scope="col">First</th><th scope="col">Second</th><th scope="col">Third</th><th scope="col">Of the Chinese-origin mass</th></tr></thead>
+  <tbody>${importer_rows}</tbody>
 </table></div>
-<p class="note">The material intensities come from Argonne’s 70.6 kWh battery-electric vehicle pack examples. They are design values for active cathode material and graphite, with no allowance for factory scrap. The model treats them as recipe intensities per nominal energy produced on the line. Exposure, stocks, lead times and alternative quantities are illustrative. The additional upstream share is a fraction of the full input requirement after multiplying the share of other deliveries by their assumed dependency. <a href="#source-recipe">Argonne National Laboratory, GREET 2020, Tables 1 and 8.</a></p></details>
+<p>Cathode material and the low-ash graphite powders are declared mostly in Poland and Hungary, the two member states with the largest stated operating cell capacity in the register below. The record names no plant.</p>
 
-<details class="panel"><summary>Stock thresholds and sensitivity</summary>
-<div class="table-wrap"><table>
-  <caption>Conditions for maintaining full output in the traced case</caption>
-  <thead><tr><th scope="col">Line and input</th><th scope="col">Usable stock needed until qualification (tonnes)</th><th scope="col">Sustained replacement required (t/month)</th><th scope="col">Replacement assumed (t/month)</th></tr></thead>
-  <tbody>${thresholds}</tbody>
+<h2 id="lines">What the customs lines hold</h2>
+<p>Until December 2025 neither cathode material had a line of its own: NMC sat in a residual line for salts of oxometallic acids and LFP in a residual line for salts of inorganic acids. On 1 January 2026 the Combined Nomenclature split both, and split artificial graphite by ash content. The new lines measure what the old baskets held, if the 2026 mix held before (Modelled).</p>
+<div class="table-wrap" role="region" aria-label="New lines of 2026" tabindex="0"><table>
+  <caption>The lines created on 1 January 2026: EU-27 imports from outside the EU, January to September 2026. Source: Eurostat Comext; Combined Nomenclature texts.</caption>
+  <thead><tr><th scope="col">Line</th><th scope="col">What it holds</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">EUR per kg</th><th scope="col" class="n">China, mass</th><th scope="col">Leading origins by mass</th></tr></thead>
+  <tbody>${imports_2026}</tbody>
 </table></div>
-<p class="note">The stock threshold sums missing deliveries through the wait for qualification at full production. With stocks drawn down, all missing flows must be replaced to maintain the undisturbed output indefinitely. Eligible alternative volume is rated capacity multiplied by its operational and commercially uncommitted fractions, capped at the lost delivery volume.</p>
-<div class="table-wrap"><table>
-  <caption>Eight-month loss across selected assumptions</caption>
-  <thead><tr><th scope="col">Line</th><th scope="col">Cumulative output loss</th></tr></thead>
-  <tbody>${sensitivity}</tbody>
+<ul>
+  <li><strong>NMC.</strong> The new NMC line held ${nmc_share_of_basket} of the mass of the two lines that replaced the old residual. If that held in 2025, about ${nmc_2025_est} of the ${basket_nmc_2025} tonnes in the old basket was NMC (Modelled; NCA stays in the residual, with no line of its own).</li>
+  <li><strong>LFP.</strong> The new LFP line held only ${lfp_share_of_basket} of the mass of the two lines that replaced the old residual, and ${lfp_aug_share} of its nine-month total arrived in a single month (August 2026). Direct imports of LFP cathode material are small. The IEA finds that LFP batteries were more than 10% of EU EV battery demand in 2025 and that "Nearly all of these batteries were imported from China, either directly (30%) or embedded in LFP‑equipped EVs (nearly 70%)."</li>
+  <li><strong>Graphite.</strong> The low-ash powders were ${ag10_share} of the artificial graphite imported in January to September 2026; the rest (electrode, refractory and other grades) is ${ag90_cn} Chinese. Natural graphite in powder or flakes remains one line for every grade.</li>
+</ul>
+<p><strong>No line of their own.</strong> ${no_line}</p>
+
+<h2 id="output">What Europe produces</h2>
+<p>This table answers how much the EU itself makes of each product, by value and, where Eurostat publishes it, by quantity. Many figures are rounded or confidential; a rounded total divided by a rounded quantity is not a price, and the 2025 list uses new codes, so 2025 is not always comparable with 2024.</p>
+<div class="table-wrap" role="region" aria-label="EU sold production" tabindex="0"><table>
+  <caption>EU-27 sold production (PRODCOM). R: rounded, with the base in brackets; E: estimate. The last column lists member states with a confidential figure, of quantity or value: a member state can have its value published and its quantity confidential. Source: Eurostat PRODCOM DS-059358 (to 2024) and DS-059367 (2025).</caption>
+  <thead><tr><th scope="col">Product (code)</th><th scope="col">Year</th><th scope="col" class="n">Quantity</th><th scope="col" class="n">Value, EUR million</th><th scope="col">Largest published member states (EUR million)</th><th scope="col">Confidential</th></tr></thead>
+  <tbody>${prodcom_rows}</tbody>
 </table></div>
-<p class="note"><span class="conf snapshot">Modelled</span> The range crosses half or twice the opening stock, zero or three extra months of delay and half or all the replacement volume. With double the opening stock and the original qualification schedule and supply volumes, the full-period losses are ${nmc_higher_stock} for NMC811 and ${lfp_higher_stock} for LFP. The selected ranges carry no probabilities.</p></details>
+<p>Sold production of accumulators was EUR ${pc_li_2025} billion in 2025 and imports EUR ${li_eur_2025} billion. Production quantity is counted in pieces to 2024 and not published for 2025, so no official figure converts it to GWh. LFP cathode material was produced at about ${pc_lfp_2025} thousand tonnes in 2025, rounded to a base of ${pc_lfp_2025_base} thousand.</p>
 
-<h3>What it takes to estimate a real disruption</h3>
-<p>For a plant-specific result, each material needs a supplier and upstream origin, usable inventory, dated commitments, compatible specifications and a firm qualification schedule. Equipment, power and the other cell inputs are assumed available here. The model holds the chemistry and cell rating fixed, allocates stocks and contracts separately to the lines, and leaves prices and downstream demand outside the calculation. The reviewed public evidence provides no validated EU-wide schedule of qualified alternatives, orders and inventories. The reported thresholds apply to the specified lines and sourcing assumptions.</p>
+<h2 id="plants">The plants: capacity, status and what they report</h2>
+<p>This register answers which cell and material plants exist in the EU, in what state, and what each has said about its output. Capacity is what a plant could make; utilisation and output are what it made. They are kept in separate columns, and each entry carries its class. The research institute RWTH Aachen counts more than ${rwth_announced} GWh of cell capacity projected in Europe, about ${rwth_asian} GWh of it led by Asian manufacturers, and puts plants operating or under construction at about ${rwth_low} to ${rwth_high} GWh (data as of February 2026). <a href="#source-rwth_atlas">RWTH Aachen, Battery Atlas 2026.</a></p>
+<div class="table-wrap" role="region" aria-label="Cell plants" tabindex="0"><table>
+  <caption>Lithium-ion cell plants in the EU-27, status at the date given. Sources in the last column.</caption>
+  <thead><tr><th scope="col">Operator and place</th><th scope="col">Status (date; class)</th><th scope="col">Capacity (class)</th><th scope="col">Output or utilisation (class)</th><th scope="col">Inputs</th><th scope="col">Sources</th></tr></thead>
+  <tbody>${cell_rows}</tbody>
+</table></div>
+<p>The ${cells_with_capacity} operating plants that state a capacity add up to ${cap_sum} GWh a year; ${cells_without_capacity} more operating plants state none. At Northvolt's Skelleftea plant the trustee aimed to stop production on 30 June 2025, and the new owner restarts "one production line at a time" (company statement, 27 February 2026). Tesla, which plans cells at Gruenheide from 2027, says that in Europe there is no comparable ecosystem of potential suppliers (company statement via trade press). The IEA notes that new entrants "need more time to ramp up". No scrap rate of a European plant was found; one plant states that its scrap rates are approaching its targets, without a number.</p>
+<div class="table-wrap" role="region" aria-label="Material plants" tabindex="0"><table>
+  <caption>Cathode material, precursor and battery-chemical plants in the EU-27. Capacity in tonnes where stated.</caption>
+  <thead><tr><th scope="col">Operator and place</th><th scope="col">Stage</th><th scope="col">Status (date; class)</th><th scope="col">Capacity</th><th scope="col">Output, customers, inputs</th><th scope="col">Sources</th></tr></thead>
+  <tbody>${material_rows}</tbody>
+</table></div>
+<p>Two precursor projects in Finland stopped (Harjavalta mothballed in 2026; Hamina withdrawn in 2025) and the Polish precursor project changed owner after its first investor's bankruptcy. Cathode capacity in operation or commissioning in Hungary is stated in tonnes (${hu_cam_t} tonnes a year at Debrecen and Acs together); no plant states its output except as guidance.</p>
 
+<h2 id="practice">Material content and qualification in practice</h2>
+<h3>How much cathode material and graphite a kilowatt-hour holds</h3>
+<p>This table answers how much active material a kWh of cells needs, by source class. The release of 24 November 2026 used the 2020 design values; they are compared here with the 2023 update of the same model and with a measured cell.</p>
+<div class="table-wrap" role="region" aria-label="Material per kWh" tabindex="0"><table>
+  <caption>Kilograms per kWh (equal to tonnes per GWh divided by 1,000). Pack values divide the material's mass share by the pack's specific energy; the measured cell divides coating mass by the cell's energy at C/50 and 20 °C.</caption>
+  <thead><tr><th scope="col">Source</th><th scope="col">Basis</th><th scope="col" class="n">Cathode material</th><th scope="col" class="n">Graphite</th><th scope="col">Class</th></tr></thead>
+  <tbody>${content_rows}</tbody>
+</table></div>
+<p>The 2023 update, for a different reference pack, leaves NMC811 at ${g23_nmc_cam} kg per kWh (${g23_vs_g20_nmc} on 2020) and lowers LFP to ${g23_lfp_cam} (${g23_vs_g20_lfp}). The measured ID.3 cell, with an NMC cathode in which nickel is about 65% of the transition metals, holds ${id3_cam} kg of cathode coating and ${id3_an} kg of anode coating per kWh at cell level; coatings include binder and conductive additive, so active material is somewhat lower. Design values carry no factory scrap: dividing the 2020 values by the cell yields of Argonne's cost model for 2023 and 2026 gives ${y_nmc_range} kg of NMC811 material and ${y_lfp_range} kg of LFP material per saleable kWh (Modelled). No European plant publishes a yield.</p>
+<h3>How long a new supplier takes to qualify</h3>
+<p>This table answers how long qualification has taken in recorded cases, from contract to sample, to first sales, or to rated output.</p>
+<div class="table-wrap" role="region" aria-label="Qualification records" tabindex="0"><table>
+  <caption>Dated milestones from official findings and company filings. Months are counted between the months named.</caption>
+  <thead><tr><th scope="col">Case</th><th scope="col">Date</th><th scope="col">Milestone</th><th scope="col">Class</th><th scope="col">Source</th></tr></thead>
+  <tbody>${qual_rows}</tbody>
+</table></div>
+<p>The recorded spans run from ${qual_min} months (a qualified incumbent, BASF, from framework agreement to first deliveries) to at least ${qual_max} months (Syrah, from offtake to its latest report, with no commercial sales by then). Both graphite cases are North American suppliers to North American plants; no European qualification calendar was found. Kwinana's first train, a lithium hydroxide refinery that declared commercial production in late 2022, produced at 35% of its nameplate capacity in the June quarter of 2025.</p>
 
-<section id="replacement-followup" aria-labelledby="replacement-followup-heading">
-<h2 id="replacement-followup-heading">Qualification and replacement timing · 24 November 2026</h2>
-<p>This addendum tests two selected input constraints on hypothetical NMC811 and LFP lines. The model varies cathode active material and graphite flows. Separators, electrolyte, current collectors, electricity and the other requirements for producing cells are assumed available.</p>
+<h2 id="episode">The real episode: China's graphite controls and the trade record</h2>
+<p>This section answers what the trade record shows around China's export controls. It sets dates beside months; it does not say what caused a change, because no source in hand does.</p>
+<div class="table-wrap" role="region" aria-label="Chinese measures" tabindex="0"><table>
+  <caption>Chinese export-control measures on graphite and batteries. Official texts as reprinted; the 2026 suspension from a newspaper report.</caption>
+  <thead><tr><th scope="col">Measure</th><th scope="col">Announced</th><th scope="col">Applies</th><th scope="col">Items</th><th scope="col">Status</th></tr></thead>
+  <tbody>${measure_rows}</tbody>
+</table></div>
+<figure class="plot">
+  <div class="plot-wrap">${chart_episode}</div>
+  <figcaption class="note">Question: did imports of Chinese artificial graphite change when licensing applied? EU-27 imports of artificial graphite from China by month, thousand tonnes (from January 2026 the two new lines added together), with the total from all origins in grey. Dashed lines: announcement of 20 October 2023; licensing from 1 December 2023; Announcement 2025 No. 58 of 9 October 2025. Source: Eurostat Comext.</figcaption>
+</figure>
+<div class="table-wrap" role="region" aria-label="Chinese graphite by member state" tabindex="0"><table>
+  <caption>EU-27 imports of artificial graphite (CN 3801 10 00) of Chinese origin, tonnes, by declaring member state. Change on the same months a year earlier.</caption>
+  <thead><tr><th scope="col">Declared by</th><th scope="col" class="n">Sep–Nov 2022</th><th scope="col" class="n">Sep–Nov 2023</th><th scope="col" class="n">Change</th><th scope="col" class="n">Dec 2022–May 2023</th><th scope="col" class="n">Dec 2023–May 2024</th><th scope="col" class="n">Change</th></tr></thead>
+  <tbody>${episode_rows}</tbody>
+</table></div>
+<p>Imports of Chinese artificial graphite were ${ep_sepnov} than a year earlier in September to November 2023, before licensing applied, and ${ep_decmay} in the six months after. For the whole of 2024 they were ${ep_year} than in 2023 (${ep_2024_t} tonnes against ${ep_2023_t}), while imports from all origins fell ${ep_all_year}. The value per kilogram of Chinese artificial graphite fell from EUR ${ep_uv_2023} in 2023 to EUR ${ep_uv_2024} in 2024 and EUR ${ep_uv_2025} in 2025. Chinese natural graphite in powder or flakes, the line that holds the other licensed form, was ${ep_nat_decmay} in December 2023 to May 2024 than a year earlier, with ${ep_nat_jan} tonnes in January 2024 alone, then ${ep_nat_mar} tonnes in March 2024. Each line mixes the licensed grades with grades outside the rule, so the record cannot show how much licensed material moved. Announcement 2025 No. 58 named LFP cathode material, high-energy cells and graphite anode material, and never applied; the 2026 record therefore holds no change to attribute to it.</p>
 
-<h3>What a graphite qualification case says about timing</h3>
-<p>Panasonic Energy and NOVONIX announced a binding graphite offtake in February 2024. NOVONIX reported commissioning the equipment for mass-production qualification in October 2025 and delivering a qualification sample in June 2026. In September the supplier reported that two specification items remained open after customer testing. Its October update still put expected mass-production sales in the second half of 2027, subject to customer qualification. The published milestones distinguish a supply contract, equipment readiness, a customer sample, approval and commercial deliveries. <a href="${followup_panasonic_offtake_url}">Panasonic, February 2024</a> · <a href="${followup_novonix_commissioning_url}">NOVONIX, January 2026</a> · <a href="${followup_novonix_sample_url}">June sample announcement</a> · <a href="${followup_novonix_feedback_url}">September customer feedback</a> · <a href="${followup_novonix_q3_url}">October quarterly report</a>.</p>
-<p>As a timing check, set month one to the calendar month of the June sample. The earliest month in the reported sales window, July 2027, corresponds to model month ${followup_graphite_first_month}. A hypothetical graphite alternative on that timetable provides zero new graphite over the eight months shown here. The original cathode lanes and all other assumptions carry over. This uses one North American supplier’s commercial timetable for a conditional scenario. Customer approval dates, uncommitted volumes and inventories for European buyers remain unknown.</p>
+<h2 id="embedded">What the customs lines miss: batteries inside goods</h2>
+<p>This section answers how much battery capacity enters inside cars, beside the accumulators declared on their own. Every GWh figure is Modelled: an official count multiplied by a pack size or a specific energy, each varied one at a time over a sourced range.</p>
+<div class="table-wrap" role="region" aria-label="Batteries inside imported goods" tabindex="0"><table>
+  <caption>EU-27 imports from outside the EU, 2025. Units and tonnes: official statistics. GWh: Modelled.</caption>
+  <thead><tr><th scope="col">Good</th><th scope="col" class="n">Units or tonnes</th><th scope="col" class="n">Of Chinese origin</th><th scope="col">Factor and its basis</th><th scope="col" class="n">GWh, all origins</th><th scope="col" class="n">GWh, Chinese origin</th></tr></thead>
+  <tbody>${embedded_rows}</tbody>
+</table></div>
+<p>The accumulator range is wide because the line mixes cells (light per kWh) with packs and storage containers (heavier per kWh); no sourced factor exists for containers or consumer packs, so the low end is not a floor. For scale, the IEA's ${iea_eu_share} of ${iea_twh} TWh is about ${iea_eu_gwh} GWh of EV batteries deployed in the EU in 2025 (Modelled from two rounded figures). Imported cathode material and graphite can also be sized in cells: the NMC imported in January to September 2026 would make ${nmc_gwh_low} to ${nmc_gwh_high} GWh of cells at ${id3_cam} to ${g23_nmc_cam} kg per kWh, and the low-ash graphite powders ${ag10_gwh_low} to ${ag10_gwh_high} GWh at ${id3_an} to ${g23_nmc_gr} kg per kWh if all of it is anode material (Modelled). Electric bicycles (${ebike_units} units in 2025), laptops and phones carry batteries too; no sourced factor was found to convert them.</p>
 
-<h3>What changes when first deliveries are small?</h3>
-<p><span class="conf estimate">Modelled</span> The gradual case holds the original first qualified month and full eligible quantity fixed. Deliveries arrive at 25% of that quantity in the first eligible month, 50% in the second and 100% from the third. The profile is hypothetical. Each month uses that month’s deliveries and carries any remaining stock forward.</p>
-<div class="table-wrap" role="region" aria-label="Cumulative losses with gradual or later replacement" tabindex="0">
-<table><caption>Eight-month loss under the published and follow-up assumptions</caption>
-<thead><tr><th scope="col">Case</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
-<tbody>${followup_cases}</tbody></table>
-</div>
-<p>The gradual ramp raises the modelled loss for both lines. Applying the published graphite calendar reverses their eight-month ranking because the traced NMC811 example relies on qualified graphite arriving early.</p>
+<h2 id="unknown">What is not known</h2>
+<ul>
+  <li>Any European plant's output in GWh, for any year, and any plant's scrap rate.</li>
+  <li>Which plant received which import: customs name the member state, not the buyer.</li>
+  <li>The share of anode grade in each graphite line, and the split of cells, modules and packs before 2027.</li>
+  <li>Stocks held by cell makers and the uncommitted output of qualified alternative suppliers.</li>
+  <li>Prices of graphite and lithium chemicals by month: no free series was found; the unit values above are customs values.</li>
+</ul>
 
-<h3>Which assumption matters most in these cases?</h3>
-<p>Change one input at a time from the traced case. Opening stock and eligible volume multipliers apply to both active-material lanes, and extra delay is added to their own dates. Among the ranges tested, qualification delay produces the largest loss swing for NMC811 at ${followup_nmc_delay_span} percentage points. Opening stock produces the largest swing for LFP at ${followup_lfp_stock_span} points. These comparisons depend on the chosen changes and contain no intervention costs.</p>
-<div class="table-wrap" role="region" aria-label="One-at-a-time sensitivity estimates" tabindex="0">
-<table><caption>Eight-month loss with each change made independently</caption>
-<thead><tr><th scope="col">Changed assumption</th><th scope="col">Setting</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
-<tbody>${followup_one_at_a_time}</tbody></table>
-</div>
-<details class="panel"><summary>Combined changes to qualification and supply</summary>
-<div class="table-wrap" role="region" aria-label="Combined effect of timing and inventory or volume" tabindex="0">
-<table><caption>Eight-month loss as qualification timing changes with stock or eligible volume</caption>
-<thead><tr><th scope="col">Settings</th><th scope="col">NMC811 loss</th><th scope="col">LFP loss</th></tr></thead>
-<tbody>${followup_interactions}</tbody></table>
-</div>
-<p>At the stock settings shown here, three extra months of delay add the same loss at either stock level for each chemistry. The penalty from delaying qualification changes if eligible replacement volume changes. The tested settings can illuminate mechanisms within the model. Choosing an investment would also require its cost, implementation date and effect on procurement.</p>
+<section id="filed">
+<h2>Release of 24 November 2026, superseded</h2>
+<p class="note"><time datetime="2026-12-13">13 December 2026</time>. The text below was filed on <time datetime="2026-11-24">24 November 2026</time> with its addendum of the same date. It is superseded by this revision and is kept as filed. Its two hypothetical lines of 1 GWh a month, its sourcing shares of 20%, 50% and 80%, its opening stocks and its qualification lags of 3 to 5 months had no record behind them; they are withdrawn as a description of European plants. The recorded qualification times of new anode suppliers above are 2 years and more, longer than its 8-month horizon, so on recorded lags no replacement would arrive inside the horizon and the result would rest on stocks that no plant publishes. The model's code and tests are kept for reproduction.</p>
+<details class="panel">
+<summary>Filed text of 24 November 2026</summary>
+${filed}
 </details>
-
-<h3>Evidence and reproduction</h3>
-<p>The supplier milestones are observed as reported in public disclosures. Argonne’s pack masses are external design estimates and the first commercial sales window is company guidance. Stocks, exposures, eligibility and replacement ramps remain hypothetical. The evidence download links these input classes to their sources and identifies calculated outputs. <a href="followup_inputs.json">Follow-up inputs and provenance</a> · <a href="replacement_model.py">Replacement model</a> · <a href="test_replacement_model.py">Reproduction tests</a> · <a href="README.md#qualification-follow-up">Build instructions</a>.</p>
 </section>
 
-<h2 id="trade">Trade records show goods crossing borders</h2>
-<p>The frozen extract covers lithium-ion accumulators and lithium carbonate. An accumulator can include cells, modules or packs and can be used outside vehicles. Values here are reported cross-border goods in nominal US dollars. Product-level export data give no direct measure of factory output, qualified capacity, embedded origin or battery grade.</p>
+<h2 id="trade">Customs trade appendix</h2>
+<p>This appendix keeps the world trade table of the earlier release. It answers how much of each good crossed borders worldwide and who exported most; it does not measure Europe's exposure, which the sections above take from the EU's own records. An accumulator can include cells, modules or packs and can be used outside vehicles. Values are reported cross-border goods in nominal US dollars. World trade counts a re-exported good once for each border it crosses.</p>
 <div class="panel">
   <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">${trade_year}</b></div>
   <div class="table-wrap"><table>
@@ -181,9 +239,12 @@
   <p class="note">The archive uses HS02 through 2016 and HS17 from 2017. Empty rows mark years with no recorded value for the code in this extract. <a href="#source-baci">CEPII BACI V202601.</a></p>
 </div>
 
+<h2 id="reproduction">Evidence and reproduction</h2>
+<p><a href="PRODUCTION.md">Claim register</a> · <a href="README.md">Methods and commands</a> · <a href="evidence_inputs.json">Source figures and factor ranges</a> · <a href="data/README.md">Derived tables of records</a> · <a href="record_battery.py">Builder</a> · <a href="out/battery_chain.json">Evidence and results</a> · <a href="out/battery_trade.json">Trade JSON</a>. Filed release: <a href="filed_2026-11-24_inputs.json">inputs of 24 November 2026</a> · <a href="followup_inputs.json">Follow-up inputs and provenance</a> · <a href="replacement_model.py">Replacement model</a> · <a href="test_replacement_model.py">Reproduction tests</a> · <a href="README.md#qualification-follow-up">Build instructions</a>.</p>
+
 <h2 id="sources">Sources and downloads</h2>
 <ul class="source-list">${sources}</ul>
-<p><a href="out/battery_chain.json">Evidence and model results</a> · <a href="out/battery_trade.json">Trade JSON</a> · <a href="library">Earlier research library</a></p>
+<p><a href="out/battery_chain.json">Evidence and results</a> · <a href="out/battery_trade.json">Trade JSON</a> · <a href="library">Earlier research library</a></p>
 <p><a href="../lithium-chain/lithium-chain">Lithium</a> · <a href="../cobalt-chain/cobalt-chain">Cobalt</a> · <a href="../nickel-chain/nickel-chain">Nickel</a> · <a href="../graphite-chain/graphite-chain">Graphite</a></p>
 </article>
 </main>

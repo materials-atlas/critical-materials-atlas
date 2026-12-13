@@ -3,7 +3,7 @@
   "h1": "Materials and trade in defence supply chains",
   "deck": "Production shares and trade records show where materials come from. Antimony imports show how origins and unit values changed around export controls.",
   "published": true,
-  "version": "2026-11-25",
+  "version": "2026-12-13",
   "chokepoint": {
     "product": "Defence supply chains",
     "stage": "Selected materials",
@@ -107,6 +107,11 @@
     "total_eur": 784810312
   },
   "policy_timeline": [
+    {
+      "date": "3 July 2023",
+      "measure": "Announcement 23 of 2023 was issued. It lists gallium and germanium metal, oxides and other compounds that may not be exported without a licence.",
+      "source": "licenses"
+    },
     {
       "date": "1 August 2023",
       "measure": "Licensing took effect for specified gallium and germanium items.",
@@ -663,6 +668,77 @@
     "outlook_2025": 24,
     "april_2026_spot": 12
   },
+  "antimony_eu_components": {
+    "source": "Eurostat Comext, monthly CN8 files, as held by the filed export-controls analysis",
+    "selection": "extra-EU imports of the member states; United Kingdom and Northern Ireland partner codes left out",
+    "unit": "tonnes a month, net mass of the product; ore and concentrates at the weight of the concentrate",
+    "code_texts": {
+      "81101000": "Unwrought antimony; antimony powders",
+      "26171000": "Antimony ores and concentrates",
+      "81102000": "Antimony waste and scrap",
+      "81109000": "Articles of antimony"
+    },
+    "earlier": {
+      "rows": [
+        {
+          "codes": [
+            "81101000"
+          ],
+          "label": "unwrought antimony and powders (CN 8110 10 00)",
+          "tonnes_per_month": 1504.73,
+          "china_origin_tonnes_per_month": 190.21
+        },
+        {
+          "codes": [
+            "26171000"
+          ],
+          "label": "ores and concentrates (CN 2617 10 00), weight of concentrate",
+          "tonnes_per_month": 156.23,
+          "china_origin_tonnes_per_month": 0.0
+        },
+        {
+          "codes": [
+            "81102000",
+            "81109000"
+          ],
+          "label": "waste, scrap and articles (CN 8110 20 00, 8110 90 00)",
+          "tonnes_per_month": 2.7199999999999998,
+          "china_origin_tonnes_per_month": 0.11
+        }
+      ],
+      "ore_share_of_tonnes": 0.0939062800538565
+    },
+    "later": {
+      "rows": [
+        {
+          "codes": [
+            "81101000"
+          ],
+          "label": "unwrought antimony and powders (CN 8110 10 00)",
+          "tonnes_per_month": 1564.12,
+          "china_origin_tonnes_per_month": 7.66
+        },
+        {
+          "codes": [
+            "26171000"
+          ],
+          "label": "ores and concentrates (CN 2617 10 00), weight of concentrate",
+          "tonnes_per_month": 153.18,
+          "china_origin_tonnes_per_month": 0.0
+        },
+        {
+          "codes": [
+            "81102000",
+            "81109000"
+          ],
+          "label": "waste, scrap and articles (CN 8110 20 00, 8110 90 00)",
+          "tonnes_per_month": 1.48,
+          "china_origin_tonnes_per_month": 0.79
+        }
+      ],
+      "ore_share_of_tonnes": 0.08912135351819314
+    }
+  },
   "pathways": {
     "checked": "2026-11-25",
     "grades": {
@@ -715,7 +791,7 @@
         },
         "substitutes": "USGS: in many defence-related applications “no effective substitutes exist for GaAs and GaN”.",
         "stockpile": "Not in the fiscal 2025 purchase plan.",
-        "capacity": "USGS lists primary production capacity of 120 tonnes a year outside China, 10 of it in Russia, against output of 9 tonnes. Rio Tinto says that if a trial succeeds it plans a demonstration plant in Quebec of up to 3.5 tonnes a year; it gives no start date (company statement).",
+        "capacity": "USGS lists primary production capacity of 120 tonnes a year outside China, 10 of it in Russia, against estimated output of 9 tonnes in 2025. Rio Tinto says that if a trial succeeds it plans a demonstration plant in Quebec of up to 3.5 tonnes a year; it gives no start date (company statement).",
         "replace_sources": [
           "mcs_gallium",
           "dla_plan",
@@ -1113,6 +1189,4175 @@
         "title": "MP Materials release, 10 July 2025",
         "url": "https://mpmaterials.com/news/mp-materials-announces-transformational-public-private-partnership-with-the-department-of-defense-to-accelerate-u-s-rare-earth-magnet-independence/"
       }
+    }
+  },
+  "gallium_germanium": {
+    "last_month": "202609",
+    "updated": "2026-11-13",
+    "gallium": {
+      "code": "81129289",
+      "years": {
+        "2022": {
+          "kg": 50808,
+          "eur": 15503214,
+          "china_kg": 48624,
+          "months": 12,
+          "origins": {
+            "CA": 659,
+            "CN": 48624,
+            "GB": 21,
+            "JP": 6,
+            "US": 937,
+            "RU": 561
+          },
+          "china_share": 0.9570146433632499,
+          "eur_per_kg": 305.1333254605574,
+          "others": [
+            [
+              "US",
+              937
+            ],
+            [
+              "CA",
+              659
+            ],
+            [
+              "RU",
+              561
+            ]
+          ]
+        },
+        "2023": {
+          "kg": 21869,
+          "eur": 7266502,
+          "china_kg": 17318,
+          "months": 12,
+          "origins": {
+            "CA": 1063,
+            "CN": 17318,
+            "GB": 16,
+            "JP": 382,
+            "US": 187,
+            "RU": 2740,
+            "TW": 11,
+            "UA": 2,
+            "HK": 150
+          },
+          "china_share": 0.7918972060908135,
+          "eur_per_kg": 332.2740866066121,
+          "others": [
+            [
+              "RU",
+              2740
+            ],
+            [
+              "CA",
+              1063
+            ],
+            [
+              "JP",
+              382
+            ]
+          ]
+        },
+        "2024": {
+          "kg": 31571,
+          "eur": 11255579,
+          "china_kg": 24466,
+          "months": 12,
+          "origins": {
+            "CA": 3531,
+            "CN": 24466,
+            "JP": 295,
+            "TW": 100,
+            "US": 214,
+            "DZ": 4,
+            "GB": 6,
+            "RU": 2906,
+            "IN": 45,
+            "TR": 0,
+            "CH": 4
+          },
+          "china_share": 0.7749516961768712,
+          "eur_per_kg": 356.5163916252257,
+          "others": [
+            [
+              "CA",
+              3531
+            ],
+            [
+              "RU",
+              2906
+            ],
+            [
+              "JP",
+              295
+            ]
+          ]
+        },
+        "2025": {
+          "kg": 22544,
+          "eur": 8189044,
+          "china_kg": 17441,
+          "months": 12,
+          "origins": {
+            "CA": 2877,
+            "CN": 17441,
+            "GB": 277,
+            "JP": 107,
+            "CH": 162,
+            "TW": 274,
+            "US": 167,
+            "KR": 182,
+            "MY": 1,
+            "RU": 1055,
+            "AU": 1
+          },
+          "china_share": 0.7736426543647977,
+          "eur_per_kg": 363.2471611071682,
+          "others": [
+            [
+              "CA",
+              2877
+            ],
+            [
+              "RU",
+              1055
+            ],
+            [
+              "GB",
+              277
+            ]
+          ]
+        },
+        "2026": {
+          "kg": 14256,
+          "eur": 8993990,
+          "china_kg": 8326,
+          "months": 9,
+          "origins": {
+            "CA": 1313,
+            "CN": 8326,
+            "JP": 856,
+            "TW": 1662,
+            "US": 34,
+            "GB": 43,
+            "LI": 35,
+            "RU": 1970,
+            "KR": 2,
+            "CH": 15
+          },
+          "china_share": 0.5840347923681257,
+          "eur_per_kg": 630.8915544332211,
+          "others": [
+            [
+              "RU",
+              1970
+            ],
+            [
+              "TW",
+              1662
+            ],
+            [
+              "CA",
+              1313
+            ]
+          ]
+        }
+      },
+      "windows": [
+        {
+          "label": "Twelve months before the announcement",
+          "start": "202207",
+          "end": "202306",
+          "kg": 39341,
+          "china_kg": 35613,
+          "eur_per_kg": 376.31308304313563
+        },
+        {
+          "label": "First year of licensing",
+          "start": "202308",
+          "end": "202407",
+          "kg": 28183,
+          "china_kg": 20279,
+          "eur_per_kg": 349.6873647234148
+        },
+        {
+          "label": "Second year",
+          "start": "202408",
+          "end": "202507",
+          "kg": 19526,
+          "china_kg": 15666,
+          "eur_per_kg": 360.7775786131312
+        },
+        {
+          "label": "Third year",
+          "start": "202508",
+          "end": "202607",
+          "kg": 22878,
+          "china_kg": 15740,
+          "eur_per_kg": 483.1637380889938
+        }
+      ],
+      "quarters": {
+        "2022 Q1": {
+          "kg": 12640,
+          "china_kg": 11819
+        },
+        "2022 Q2": {
+          "kg": 16336,
+          "china_kg": 16294
+        },
+        "2022 Q3": {
+          "kg": 12979,
+          "china_kg": 11693
+        },
+        "2022 Q4": {
+          "kg": 8853,
+          "china_kg": 8818
+        },
+        "2023 Q1": {
+          "kg": 8902,
+          "china_kg": 7684
+        },
+        "2023 Q2": {
+          "kg": 8607,
+          "china_kg": 7418
+        },
+        "2023 Q3": {
+          "kg": 1662,
+          "china_kg": 1587
+        },
+        "2023 Q4": {
+          "kg": 2698,
+          "china_kg": 629
+        },
+        "2024 Q1": {
+          "kg": 8997,
+          "china_kg": 5646
+        },
+        "2024 Q2": {
+          "kg": 8834,
+          "china_kg": 7745
+        },
+        "2024 Q3": {
+          "kg": 12215,
+          "china_kg": 10435
+        },
+        "2024 Q4": {
+          "kg": 1525,
+          "china_kg": 640
+        },
+        "2025 Q1": {
+          "kg": 9847,
+          "china_kg": 8370
+        },
+        "2025 Q2": {
+          "kg": 2390,
+          "china_kg": 1352
+        },
+        "2025 Q3": {
+          "kg": 7976,
+          "china_kg": 7320
+        },
+        "2025 Q4": {
+          "kg": 2331,
+          "china_kg": 399
+        },
+        "2026 Q1": {
+          "kg": 8670,
+          "china_kg": 7305
+        },
+        "2026 Q2": {
+          "kg": 2088,
+          "china_kg": 264
+        },
+        "2026 Q3": {
+          "kg": 3498,
+          "china_kg": 757
+        }
+      },
+      "members": {
+        "AT": {
+          "2022": {
+            "kg": 1,
+            "eur": 2456,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          },
+          "2024": {
+            "kg": 1,
+            "eur": 3662,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          },
+          "2026": {
+            "kg": 80,
+            "eur": 43930,
+            "china_kg": 0,
+            "origins": {
+              "RU": 80
+            }
+          }
+        },
+        "BE": {
+          "2022": {
+            "kg": 0,
+            "eur": 19,
+            "china_kg": 0,
+            "origins": {}
+          },
+          "2024": {
+            "kg": 4,
+            "eur": 1804,
+            "china_kg": 0,
+            "origins": {
+              "US": 4
+            }
+          },
+          "2025": {
+            "kg": 12,
+            "eur": 5443,
+            "china_kg": 12,
+            "origins": {
+              "CN": 12
+            }
+          }
+        },
+        "CZ": {
+          "2022": {
+            "kg": 0,
+            "eur": 288,
+            "china_kg": 0,
+            "origins": {}
+          },
+          "2024": {
+            "kg": 7,
+            "eur": 184530,
+            "china_kg": 0,
+            "origins": {
+              "US": 7
+            }
+          },
+          "2025": {
+            "kg": 4,
+            "eur": 297188,
+            "china_kg": 0,
+            "origins": {
+              "KR": 2,
+              "AU": 1,
+              "MY": 1
+            }
+          },
+          "2026": {
+            "kg": 3,
+            "eur": 357648,
+            "china_kg": 0,
+            "origins": {
+              "KR": 2,
+              "CA": 1
+            }
+          }
+        },
+        "DE": {
+          "2022": {
+            "kg": 27697,
+            "eur": 6775697,
+            "china_kg": 25605,
+            "origins": {
+              "CN": 25605,
+              "US": 913,
+              "CA": 600,
+              "RU": 561,
+              "GB": 18
+            }
+          },
+          "2023": {
+            "kg": 9402,
+            "eur": 2000343,
+            "china_kg": 6587,
+            "origins": {
+              "CN": 6587,
+              "RU": 1409,
+              "CA": 1055,
+              "US": 155,
+              "HK": 150,
+              "JP": 20,
+              "GB": 15,
+              "TW": 11
+            }
+          },
+          "2024": {
+            "kg": 25692,
+            "eur": 8849695,
+            "china_kg": 21799,
+            "origins": {
+              "CN": 21799,
+              "CA": 3526,
+              "JP": 168,
+              "US": 129,
+              "IN": 45,
+              "RU": 20,
+              "CH": 4,
+              "GB": 1
+            }
+          },
+          "2025": {
+            "kg": 22334,
+            "eur": 7721651,
+            "china_kg": 17429,
+            "origins": {
+              "CN": 17429,
+              "CA": 2802,
+              "RU": 1055,
+              "GB": 276,
+              "TW": 269,
+              "CH": 162,
+              "US": 161,
+              "KR": 110,
+              "JP": 70
+            }
+          },
+          "2026": {
+            "kg": 11262,
+            "eur": 5466082,
+            "china_kg": 7326,
+            "origins": {
+              "CN": 7326,
+              "CA": 1303,
+              "RU": 1190,
+              "TW": 868,
+              "JP": 462,
+              "GB": 43,
+              "LI": 35,
+              "US": 22,
+              "CH": 13
+            }
+          }
+        },
+        "ES": {
+          "2022": {
+            "kg": 3,
+            "eur": 1327,
+            "china_kg": 0,
+            "origins": {
+              "GB": 2,
+              "US": 1
+            }
+          },
+          "2023": {
+            "kg": 1,
+            "eur": 6,
+            "china_kg": 0,
+            "origins": {
+              "GB": 1
+            }
+          },
+          "2024": {
+            "kg": 6,
+            "eur": 6482,
+            "china_kg": 1,
+            "origins": {
+              "GB": 4,
+              "CN": 1,
+              "US": 1
+            }
+          }
+        },
+        "FR": {
+          "2022": {
+            "kg": 52,
+            "eur": 24431,
+            "china_kg": 0,
+            "origins": {
+              "CA": 24,
+              "US": 21,
+              "JP": 6,
+              "GB": 1
+            }
+          },
+          "2023": {
+            "kg": 34,
+            "eur": 25844,
+            "china_kg": 22,
+            "origins": {
+              "CN": 22,
+              "JP": 10,
+              "US": 2
+            }
+          },
+          "2024": {
+            "kg": 15,
+            "eur": 15129,
+            "china_kg": 6,
+            "origins": {
+              "CN": 6,
+              "US": 5,
+              "JP": 3,
+              "GB": 1
+            }
+          },
+          "2025": {
+            "kg": 110,
+            "eur": 117093,
+            "china_kg": 0,
+            "origins": {
+              "CA": 73,
+              "JP": 37
+            }
+          },
+          "2026": {
+            "kg": 53,
+            "eur": 97309,
+            "china_kg": 0,
+            "origins": {
+              "JP": 38,
+              "US": 8,
+              "CA": 7
+            }
+          }
+        },
+        "NL": {
+          "2022": {
+            "kg": 23019,
+            "eur": 8683031,
+            "china_kg": 23019,
+            "origins": {
+              "CN": 23019
+            }
+          },
+          "2023": {
+            "kg": 11788,
+            "eur": 5107534,
+            "china_kg": 10080,
+            "origins": {
+              "CN": 10080,
+              "RU": 1331,
+              "JP": 352,
+              "US": 25
+            }
+          },
+          "2024": {
+            "kg": 5829,
+            "eur": 2192791,
+            "china_kg": 2660,
+            "origins": {
+              "RU": 2886,
+              "CN": 2660,
+              "JP": 124,
+              "TW": 100,
+              "US": 50,
+              "CA": 5,
+              "DZ": 4
+            }
+          },
+          "2025": {
+            "kg": 2,
+            "eur": 89,
+            "china_kg": 0,
+            "origins": {
+              "US": 2
+            }
+          },
+          "2026": {
+            "kg": 1529,
+            "eur": 2369144,
+            "china_kg": 0,
+            "origins": {
+              "TW": 779,
+              "RU": 700,
+              "JP": 50
+            }
+          }
+        },
+        "PL": {
+          "2022": {
+            "kg": 35,
+            "eur": 15831,
+            "china_kg": 0,
+            "origins": {
+              "CA": 35
+            }
+          },
+          "2024": {
+            "kg": 1,
+            "eur": 718,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          },
+          "2026": {
+            "kg": 36,
+            "eur": 68002,
+            "china_kg": 0,
+            "origins": {
+              "JP": 36
+            }
+          }
+        },
+        "PT": {
+          "2022": {
+            "kg": 0,
+            "eur": 13,
+            "china_kg": 0,
+            "origins": {}
+          },
+          "2023": {
+            "kg": 0,
+            "eur": 190,
+            "china_kg": 0,
+            "origins": {}
+          }
+        },
+        "SE": {
+          "2022": {
+            "kg": 1,
+            "eur": 121,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          },
+          "2023": {
+            "kg": 1,
+            "eur": 19,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          },
+          "2025": {
+            "kg": 1,
+            "eur": 18,
+            "china_kg": 0,
+            "origins": {
+              "GB": 1
+            }
+          },
+          "2026": {
+            "kg": 2,
+            "eur": 3023,
+            "china_kg": 0,
+            "origins": {
+              "CH": 2
+            }
+          }
+        },
+        "DK": {
+          "2023": {
+            "kg": 1,
+            "eur": 46,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          }
+        },
+        "GR": {
+          "2023": {
+            "kg": 1,
+            "eur": 322,
+            "china_kg": 1,
+            "origins": {
+              "CN": 1
+            }
+          }
+        },
+        "IE": {
+          "2023": {
+            "kg": 3,
+            "eur": 110,
+            "china_kg": 0,
+            "origins": {
+              "US": 3
+            }
+          },
+          "2024": {
+            "kg": 15,
+            "eur": 570,
+            "china_kg": 0,
+            "origins": {
+              "US": 15
+            }
+          },
+          "2025": {
+            "kg": 2,
+            "eur": 88,
+            "china_kg": 0,
+            "origins": {
+              "CA": 2
+            }
+          },
+          "2026": {
+            "kg": 5,
+            "eur": 188,
+            "china_kg": 0,
+            "origins": {
+              "US": 3,
+              "CA": 2
+            }
+          }
+        },
+        "LU": {
+          "2023": {
+            "kg": 8,
+            "eur": 278,
+            "china_kg": 0,
+            "origins": {
+              "CA": 8
+            }
+          }
+        },
+        "SI": {
+          "2023": {
+            "kg": 2,
+            "eur": 818,
+            "china_kg": 0,
+            "origins": {
+              "UA": 2
+            }
+          }
+        },
+        "SK": {
+          "2023": {
+            "kg": 628,
+            "eur": 130992,
+            "china_kg": 628,
+            "origins": {
+              "CN": 628
+            }
+          },
+          "2026": {
+            "kg": 1120,
+            "eur": 335424,
+            "china_kg": 1000,
+            "origins": {
+              "CN": 1000,
+              "JP": 120
+            }
+          }
+        },
+        "CY": {
+          "2024": {
+            "kg": 1,
+            "eur": 91,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          }
+        },
+        "FI": {
+          "2024": {
+            "kg": 0,
+            "eur": 107,
+            "china_kg": 0,
+            "origins": {}
+          },
+          "2025": {
+            "kg": 2,
+            "eur": 37,
+            "china_kg": 0,
+            "origins": {
+              "US": 2
+            }
+          },
+          "2026": {
+            "kg": 1,
+            "eur": 3571,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          }
+        },
+        "EE": {
+          "2025": {
+            "kg": 70,
+            "eur": 38521,
+            "china_kg": 0,
+            "origins": {
+              "KR": 70
+            }
+          },
+          "2026": {
+            "kg": 150,
+            "eur": 214615,
+            "china_kg": 0,
+            "origins": {
+              "JP": 150
+            }
+          }
+        },
+        "HU": {
+          "2025": {
+            "kg": 0,
+            "eur": 17,
+            "china_kg": 0,
+            "origins": {}
+          }
+        },
+        "IT": {
+          "2025": {
+            "kg": 5,
+            "eur": 3019,
+            "china_kg": 0,
+            "origins": {
+              "TW": 5
+            }
+          },
+          "2026": {
+            "kg": 15,
+            "eur": 35054,
+            "china_kg": 0,
+            "origins": {
+              "TW": 15
+            }
+          }
+        },
+        "LT": {
+          "2025": {
+            "kg": 0,
+            "eur": 473,
+            "china_kg": 0,
+            "origins": {}
+          }
+        },
+        "LV": {
+          "2025": {
+            "kg": 2,
+            "eur": 5407,
+            "china_kg": 0,
+            "origins": {
+              "US": 2
+            }
+          }
+        }
+      },
+      "exports": {
+        "2022": {
+          "kg": 29359,
+          "eur": 12204170
+        },
+        "2023": {
+          "kg": 11302,
+          "eur": 4806550
+        },
+        "2024": {
+          "kg": 7354,
+          "eur": 3437486
+        },
+        "2025": {
+          "kg": 7777,
+          "eur": 5429914
+        }
+      },
+      "prodcom": [
+        {
+          "code": "24453073",
+          "dataset": "DS-059358",
+          "label": "Unwrought gallium; gallium powders",
+          "unit": "KG",
+          "years": {
+            "2019": {
+              "eu27": {
+                "quantity": null,
+                "quantity_flag": ":U",
+                "quantity_rounding_base": null,
+                "value_eur": null,
+                "value_flag": ":U",
+                "value_rounding_base": null
+              },
+              "members_published": [],
+              "members_confidential": []
+            },
+            "2020": {
+              "eu27": {
+                "quantity": null,
+                "quantity_flag": ":U",
+                "quantity_rounding_base": null,
+                "value_eur": null,
+                "value_flag": ":U",
+                "value_rounding_base": null
+              },
+              "members_published": [],
+              "members_confidential": []
+            },
+            "2021": {
+              "eu27": {
+                "quantity": null,
+                "quantity_flag": ":U",
+                "quantity_rounding_base": null,
+                "value_eur": null,
+                "value_flag": ":U",
+                "value_rounding_base": null
+              },
+              "members_published": [],
+              "members_confidential": []
+            },
+            "2022": {
+              "eu27": {
+                "quantity": null,
+                "quantity_flag": ":U",
+                "quantity_rounding_base": null,
+                "value_eur": null,
+                "value_flag": ":U",
+                "value_rounding_base": null
+              },
+              "members_published": [],
+              "members_confidential": []
+            },
+            "2023": {
+              "eu27": {
+                "quantity": 16050,
+                "quantity_flag": ":E",
+                "quantity_rounding_base": null,
+                "value_eur": 875000,
+                "value_flag": ":E",
+                "value_rounding_base": null
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 16050,
+                  "quantity_flag": ":E",
+                  "value_eur": 875000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": []
+            },
+            "2024": {
+              "eu27": {
+                "quantity": 12190,
+                "quantity_flag": ":E",
+                "quantity_rounding_base": null,
+                "value_eur": 782000,
+                "value_flag": ":E",
+                "value_rounding_base": null
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 12190,
+                  "quantity_flag": ":E",
+                  "value_eur": 782000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": []
+            }
+          }
+        },
+        {
+          "code": "24453073",
+          "dataset": "DS-059367",
+          "label": "Unwrought gallium; gallium powders",
+          "unit": "KG",
+          "years": {
+            "2025": {
+              "eu27": {
+                "quantity": 11770,
+                "quantity_flag": ":E",
+                "quantity_rounding_base": null,
+                "value_eur": 964000,
+                "value_flag": ":E",
+                "value_rounding_base": null
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 11770,
+                  "quantity_flag": ":E",
+                  "value_eur": 964000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": []
+            }
+          }
+        }
+      ]
+    },
+    "germanium": {
+      "code": "81129295",
+      "years": {
+        "2022": {
+          "kg": 13294,
+          "eur": 14872807,
+          "china_kg": 11613,
+          "months": 12,
+          "origins": {
+            "CN": 11613,
+            "JP": 69,
+            "RU": 9,
+            "US": 525,
+            "AR": 0,
+            "CA": 39,
+            "GB": 22,
+            "KR": 750,
+            "CH": 263,
+            "IL": 3,
+            "IN": 1
+          },
+          "china_share": 0.8735519783360914,
+          "eur_per_kg": 1118.7608695652175,
+          "others": [
+            [
+              "KR",
+              750
+            ],
+            [
+              "US",
+              525
+            ],
+            [
+              "CH",
+              263
+            ]
+          ]
+        },
+        "2023": {
+          "kg": 11521,
+          "eur": 13366274,
+          "china_kg": 10839,
+          "months": 12,
+          "origins": {
+            "CN": 10839,
+            "US": 424,
+            "JP": 5,
+            "GB": 8,
+            "TW": 0,
+            "CA": 4,
+            "NG": 2,
+            "CH": 10,
+            "LI": 0,
+            "RU": 21,
+            "IL": 8,
+            "KR": 200
+          },
+          "china_share": 0.9408037496745074,
+          "eur_per_kg": 1160.1661314122039,
+          "others": [
+            [
+              "US",
+              424
+            ],
+            [
+              "KR",
+              200
+            ],
+            [
+              "RU",
+              21
+            ]
+          ]
+        },
+        "2024": {
+          "kg": 20335,
+          "eur": 29311674,
+          "china_kg": 18141,
+          "months": 12,
+          "origins": {
+            "CH": 17,
+            "CN": 18141,
+            "LI": 1,
+            "US": 1298,
+            "JP": 27,
+            "GB": 1,
+            "KR": 750,
+            "CA": 43,
+            "MX": 7,
+            "TW": 50
+          },
+          "china_share": 0.8921072043275141,
+          "eur_per_kg": 1441.439586919105,
+          "others": [
+            [
+              "US",
+              1298
+            ],
+            [
+              "KR",
+              750
+            ],
+            [
+              "TW",
+              50
+            ]
+          ]
+        },
+        "2025": {
+          "kg": 8307,
+          "eur": 20155603,
+          "china_kg": 4406,
+          "months": 12,
+          "origins": {
+            "CA": 14,
+            "CN": 4406,
+            "GB": 462,
+            "US": 1764,
+            "JP": 1380,
+            "TR": 0,
+            "CH": 257,
+            "KR": 13,
+            "LI": 1,
+            "IL": 10
+          },
+          "china_share": 0.5303960515228121,
+          "eur_per_kg": 2426.339593114241,
+          "others": [
+            [
+              "US",
+              1764
+            ],
+            [
+              "JP",
+              1380
+            ],
+            [
+              "GB",
+              462
+            ]
+          ]
+        },
+        "2026": {
+          "kg": 4373,
+          "eur": 25561898,
+          "china_kg": 2529,
+          "months": 9,
+          "origins": {
+            "CN": 2529,
+            "GB": 206,
+            "IL": 144,
+            "US": 986,
+            "JP": 224,
+            "SG": 6,
+            "CA": 17,
+            "NO": 1,
+            "TW": 15,
+            "AE": 159,
+            "CH": 7,
+            "LI": 6,
+            "VN": 73
+          },
+          "china_share": 0.5783215184084153,
+          "eur_per_kg": 5845.391721930026,
+          "others": [
+            [
+              "US",
+              986
+            ],
+            [
+              "JP",
+              224
+            ],
+            [
+              "GB",
+              206
+            ]
+          ]
+        }
+      },
+      "windows": [
+        {
+          "label": "Twelve months before the announcement",
+          "start": "202207",
+          "end": "202306",
+          "kg": 11411,
+          "china_kg": 10830,
+          "eur_per_kg": 1215.222329331347
+        },
+        {
+          "label": "First year of licensing",
+          "start": "202308",
+          "end": "202407",
+          "kg": 16799,
+          "china_kg": 15068,
+          "eur_per_kg": 1320.431573307935
+        },
+        {
+          "label": "Second year",
+          "start": "202408",
+          "end": "202507",
+          "kg": 13757,
+          "china_kg": 10179,
+          "eur_per_kg": 1853.7311187032055
+        },
+        {
+          "label": "Third year",
+          "start": "202508",
+          "end": "202607",
+          "kg": 4921,
+          "china_kg": 2178,
+          "eur_per_kg": 4299.158504369031
+        }
+      ],
+      "quarters": {
+        "2022 Q1": {
+          "kg": 3335,
+          "china_kg": 2468
+        },
+        "2022 Q2": {
+          "kg": 4667,
+          "china_kg": 4249
+        },
+        "2022 Q3": {
+          "kg": 2217,
+          "china_kg": 2128
+        },
+        "2022 Q4": {
+          "kg": 3075,
+          "china_kg": 2768
+        },
+        "2023 Q1": {
+          "kg": 3351,
+          "china_kg": 3274
+        },
+        "2023 Q2": {
+          "kg": 2768,
+          "china_kg": 2660
+        },
+        "2023 Q3": {
+          "kg": 2661,
+          "china_kg": 2564
+        },
+        "2023 Q4": {
+          "kg": 2741,
+          "china_kg": 2341
+        },
+        "2024 Q1": {
+          "kg": 6278,
+          "china_kg": 6069
+        },
+        "2024 Q2": {
+          "kg": 3960,
+          "china_kg": 3227
+        },
+        "2024 Q3": {
+          "kg": 3787,
+          "china_kg": 3335
+        },
+        "2024 Q4": {
+          "kg": 6310,
+          "china_kg": 5510
+        },
+        "2025 Q1": {
+          "kg": 2951,
+          "china_kg": 2700
+        },
+        "2025 Q2": {
+          "kg": 2567,
+          "china_kg": 184
+        },
+        "2025 Q3": {
+          "kg": 1019,
+          "china_kg": 743
+        },
+        "2025 Q4": {
+          "kg": 1770,
+          "china_kg": 779
+        },
+        "2026 Q1": {
+          "kg": 735,
+          "china_kg": 216
+        },
+        "2026 Q2": {
+          "kg": 1006,
+          "china_kg": 330
+        },
+        "2026 Q3": {
+          "kg": 2632,
+          "china_kg": 1983
+        }
+      },
+      "members": {
+        "AT": {
+          "2022": {
+            "kg": 14,
+            "eur": 16770,
+            "china_kg": 1,
+            "origins": {
+              "US": 10,
+              "JP": 3,
+              "CN": 1
+            }
+          },
+          "2023": {
+            "kg": 0,
+            "eur": 140,
+            "china_kg": 0,
+            "origins": {}
+          },
+          "2024": {
+            "kg": 20,
+            "eur": 8746,
+            "china_kg": 0,
+            "origins": {
+              "US": 20
+            }
+          },
+          "2026": {
+            "kg": 1,
+            "eur": 84,
+            "china_kg": 0,
+            "origins": {
+              "IL": 1
+            }
+          }
+        },
+        "BE": {
+          "2022": {
+            "kg": 8509,
+            "eur": 10832499,
+            "china_kg": 8050,
+            "origins": {
+              "CN": 8050,
+              "US": 458,
+              "GB": 1
+            }
+          },
+          "2023": {
+            "kg": 6438,
+            "eur": 7432653,
+            "china_kg": 6203,
+            "origins": {
+              "CN": 6203,
+              "US": 225,
+              "CH": 10
+            }
+          },
+          "2024": {
+            "kg": 15786,
+            "eur": 22052083,
+            "china_kg": 15495,
+            "origins": {
+              "CN": 15495,
+              "US": 281,
+              "JP": 10
+            }
+          },
+          "2025": {
+            "kg": 3348,
+            "eur": 12249604,
+            "china_kg": 1973,
+            "origins": {
+              "CN": 1973,
+              "JP": 622,
+              "US": 352,
+              "CH": 256,
+              "GB": 140,
+              "CA": 5
+            }
+          },
+          "2026": {
+            "kg": 693,
+            "eur": 4593639,
+            "china_kg": 151,
+            "origins": {
+              "US": 341,
+              "JP": 200,
+              "CN": 151,
+              "CA": 1
+            }
+          }
+        },
+        "BG": {
+          "2022": {
+            "kg": 23,
+            "eur": 27638,
+            "china_kg": 14,
+            "origins": {
+              "CN": 14,
+              "RU": 9
+            }
+          },
+          "2023": {
+            "kg": 8,
+            "eur": 500,
+            "china_kg": 0,
+            "origins": {
+              "IL": 8
+            }
+          }
+        },
+        "CZ": {
+          "2022": {
+            "kg": 1,
+            "eur": 2765,
+            "china_kg": 1,
+            "origins": {
+              "CN": 1
+            }
+          },
+          "2023": {
+            "kg": 2,
+            "eur": 2906,
+            "china_kg": 2,
+            "origins": {
+              "CN": 2
+            }
+          },
+          "2024": {
+            "kg": 5,
+            "eur": 6885,
+            "china_kg": 0,
+            "origins": {
+              "US": 4,
+              "CH": 1
+            }
+          },
+          "2025": {
+            "kg": 25,
+            "eur": 4699,
+            "china_kg": 25,
+            "origins": {
+              "CN": 25
+            }
+          }
+        },
+        "DE": {
+          "2022": {
+            "kg": 3561,
+            "eur": 3508358,
+            "china_kg": 3211,
+            "origins": {
+              "CN": 3211,
+              "CH": 263,
+              "JP": 60,
+              "US": 20,
+              "GB": 7
+            }
+          },
+          "2023": {
+            "kg": 3846,
+            "eur": 3742975,
+            "china_kg": 3588,
+            "origins": {
+              "CN": 3588,
+              "KR": 200,
+              "US": 49,
+              "JP": 5,
+              "GB": 4
+            }
+          },
+          "2024": {
+            "kg": 3344,
+            "eur": 5681723,
+            "china_kg": 2353,
+            "origins": {
+              "CN": 2353,
+              "KR": 750,
+              "US": 174,
+              "TW": 50,
+              "JP": 15,
+              "GB": 1,
+              "LI": 1
+            }
+          },
+          "2025": {
+            "kg": 3238,
+            "eur": 7226910,
+            "china_kg": 2312,
+            "origins": {
+              "CN": 2312,
+              "JP": 748,
+              "US": 155,
+              "KR": 12,
+              "IL": 10,
+              "GB": 1
+            }
+          },
+          "2026": {
+            "kg": 2494,
+            "eur": 9677447,
+            "china_kg": 2170,
+            "origins": {
+              "CN": 2170,
+              "IL": 142,
+              "GB": 100,
+              "US": 26,
+              "JP": 22,
+              "TW": 15,
+              "CH": 7,
+              "LI": 6,
+              "SG": 6
+            }
+          }
+        },
+        "DK": {
+          "2022": {
+            "kg": 2,
+            "eur": 6446,
+            "china_kg": 0,
+            "origins": {
+              "US": 2
+            }
+          },
+          "2024": {
+            "kg": 1,
+            "eur": 1316,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          },
+          "2026": {
+            "kg": 1,
+            "eur": 1,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          }
+        },
+        "ES": {
+          "2022": {
+            "kg": 12,
+            "eur": 9909,
+            "china_kg": 3,
+            "origins": {
+              "JP": 6,
+              "CN": 3,
+              "IL": 3
+            }
+          },
+          "2023": {
+            "kg": 4,
+            "eur": 3526,
+            "china_kg": 3,
+            "origins": {
+              "CN": 3,
+              "US": 1
+            }
+          },
+          "2024": {
+            "kg": 6,
+            "eur": 5920,
+            "china_kg": 0,
+            "origins": {
+              "US": 6
+            }
+          },
+          "2025": {
+            "kg": 5,
+            "eur": 8842,
+            "china_kg": 1,
+            "origins": {
+              "US": 4,
+              "CN": 1
+            }
+          },
+          "2026": {
+            "kg": 5,
+            "eur": 42926,
+            "china_kg": 0,
+            "origins": {
+              "US": 3,
+              "GB": 2
+            }
+          }
+        },
+        "FI": {
+          "2022": {
+            "kg": 2,
+            "eur": 2843,
+            "china_kg": 2,
+            "origins": {
+              "CN": 2
+            }
+          },
+          "2023": {
+            "kg": 2,
+            "eur": 2438,
+            "china_kg": 2,
+            "origins": {
+              "CN": 2
+            }
+          },
+          "2024": {
+            "kg": 4,
+            "eur": 6966,
+            "china_kg": 0,
+            "origins": {
+              "CA": 4
+            }
+          },
+          "2026": {
+            "kg": 4,
+            "eur": 9857,
+            "china_kg": 0,
+            "origins": {
+              "CA": 4
+            }
+          }
+        },
+        "FR": {
+          "2022": {
+            "kg": 842,
+            "eur": 195021,
+            "china_kg": 81,
+            "origins": {
+              "KR": 750,
+              "CN": 81,
+              "US": 10,
+              "IN": 1
+            }
+          },
+          "2023": {
+            "kg": 473,
+            "eur": 1481433,
+            "china_kg": 429,
+            "origins": {
+              "CN": 429,
+              "US": 44
+            }
+          },
+          "2024": {
+            "kg": 367,
+            "eur": 1215947,
+            "china_kg": 186,
+            "origins": {
+              "CN": 186,
+              "US": 143,
+              "CA": 37,
+              "JP": 1
+            }
+          },
+          "2025": {
+            "kg": 79,
+            "eur": 194482,
+            "china_kg": 50,
+            "origins": {
+              "CN": 50,
+              "US": 13,
+              "JP": 10,
+              "CA": 5,
+              "LI": 1
+            }
+          },
+          "2026": {
+            "kg": 113,
+            "eur": 3152780,
+            "china_kg": 78,
+            "origins": {
+              "CN": 78,
+              "US": 23,
+              "CA": 12
+            }
+          }
+        },
+        "NL": {
+          "2022": {
+            "kg": 249,
+            "eur": 232140,
+            "china_kg": 232,
+            "origins": {
+              "CN": 232,
+              "GB": 14,
+              "US": 3
+            }
+          },
+          "2023": {
+            "kg": 695,
+            "eur": 685882,
+            "china_kg": 585,
+            "origins": {
+              "CN": 585,
+              "US": 83,
+              "RU": 21,
+              "GB": 4,
+              "NG": 2
+            }
+          },
+          "2024": {
+            "kg": 225,
+            "eur": 296462,
+            "china_kg": 93,
+            "origins": {
+              "US": 116,
+              "CN": 93,
+              "CH": 16
+            }
+          },
+          "2025": {
+            "kg": 54,
+            "eur": 120409,
+            "china_kg": 39,
+            "origins": {
+              "CN": 39,
+              "US": 12,
+              "CH": 1,
+              "GB": 1,
+              "KR": 1
+            }
+          },
+          "2026": {
+            "kg": 5,
+            "eur": 17321,
+            "china_kg": 0,
+            "origins": {
+              "JP": 2,
+              "US": 2,
+              "GB": 1
+            }
+          }
+        },
+        "PL": {
+          "2022": {
+            "kg": 40,
+            "eur": 5148,
+            "china_kg": 0,
+            "origins": {
+              "CA": 39,
+              "US": 1
+            }
+          },
+          "2023": {
+            "kg": 4,
+            "eur": 2046,
+            "china_kg": 0,
+            "origins": {
+              "CA": 4
+            }
+          },
+          "2024": {
+            "kg": 4,
+            "eur": 4417,
+            "china_kg": 2,
+            "origins": {
+              "CA": 2,
+              "CN": 2
+            }
+          },
+          "2025": {
+            "kg": 4,
+            "eur": 4321,
+            "china_kg": 0,
+            "origins": {
+              "CA": 4
+            }
+          }
+        },
+        "RO": {
+          "2022": {
+            "kg": 18,
+            "eur": 24214,
+            "china_kg": 18,
+            "origins": {
+              "CN": 18
+            }
+          },
+          "2025": {
+            "kg": 1230,
+            "eur": 339735,
+            "china_kg": 6,
+            "origins": {
+              "US": 1224,
+              "CN": 6
+            }
+          },
+          "2026": {
+            "kg": 794,
+            "eur": 6570810,
+            "china_kg": 93,
+            "origins": {
+              "US": 468,
+              "AE": 159,
+              "CN": 93,
+              "VN": 73,
+              "IL": 1
+            }
+          }
+        },
+        "SE": {
+          "2022": {
+            "kg": 21,
+            "eur": 8699,
+            "china_kg": 0,
+            "origins": {
+              "US": 21
+            }
+          },
+          "2023": {
+            "kg": 3,
+            "eur": 1207,
+            "china_kg": 3,
+            "origins": {
+              "CN": 3
+            }
+          },
+          "2024": {
+            "kg": 2,
+            "eur": 1954,
+            "china_kg": 0,
+            "origins": {
+              "US": 2
+            }
+          },
+          "2025": {
+            "kg": 2,
+            "eur": 69,
+            "china_kg": 0,
+            "origins": {
+              "US": 2
+            }
+          },
+          "2026": {
+            "kg": 161,
+            "eur": 1495795,
+            "china_kg": 37,
+            "origins": {
+              "US": 121,
+              "CN": 37,
+              "GB": 2,
+              "NO": 1
+            }
+          }
+        },
+        "SK": {
+          "2022": {
+            "kg": 0,
+            "eur": 357,
+            "china_kg": 0,
+            "origins": {}
+          }
+        },
+        "IE": {
+          "2023": {
+            "kg": 19,
+            "eur": 230,
+            "china_kg": 19,
+            "origins": {
+              "CN": 19
+            }
+          },
+          "2024": {
+            "kg": 558,
+            "eur": 6789,
+            "china_kg": 0,
+            "origins": {
+              "US": 551,
+              "MX": 7
+            }
+          },
+          "2025": {
+            "kg": 320,
+            "eur": 3897,
+            "china_kg": 0,
+            "origins": {
+              "GB": 320
+            }
+          },
+          "2026": {
+            "kg": 102,
+            "eur": 1238,
+            "china_kg": 0,
+            "origins": {
+              "GB": 101,
+              "US": 1
+            }
+          }
+        },
+        "IT": {
+          "2023": {
+            "kg": 26,
+            "eur": 9579,
+            "china_kg": 5,
+            "origins": {
+              "US": 21,
+              "CN": 5
+            }
+          },
+          "2025": {
+            "kg": 2,
+            "eur": 2207,
+            "china_kg": 0,
+            "origins": {
+              "US": 2
+            }
+          }
+        },
+        "LT": {
+          "2023": {
+            "kg": 0,
+            "eur": 735,
+            "china_kg": 0,
+            "origins": {}
+          }
+        },
+        "MT": {
+          "2023": {
+            "kg": 1,
+            "eur": 24,
+            "china_kg": 0,
+            "origins": {
+              "US": 1
+            }
+          }
+        },
+        "LV": {
+          "2024": {
+            "kg": 12,
+            "eur": 18503,
+            "china_kg": 12,
+            "origins": {
+              "CN": 12
+            }
+          }
+        },
+        "SI": {
+          "2024": {
+            "kg": 1,
+            "eur": 3963,
+            "china_kg": 0,
+            "origins": {
+              "JP": 1
+            }
+          },
+          "2025": {
+            "kg": 0,
+            "eur": 428,
+            "china_kg": 0,
+            "origins": {}
+          }
+        }
+      },
+      "exports": {
+        "2022": {
+          "kg": 3792,
+          "eur": 6960466
+        },
+        "2023": {
+          "kg": 6359,
+          "eur": 8884206
+        },
+        "2024": {
+          "kg": 7740,
+          "eur": 14204699
+        },
+        "2025": {
+          "kg": 6486,
+          "eur": 23852364
+        }
+      },
+      "prodcom": [
+        {
+          "code": "24453079",
+          "dataset": "DS-059358",
+          "label": "Unwrought germanium; germanium powders",
+          "unit": "KG",
+          "years": {
+            "2019": {
+              "eu27": {
+                "quantity": 25000,
+                "quantity_flag": ":R",
+                "quantity_rounding_base": 5000,
+                "value_eur": 20000000,
+                "value_flag": ":R",
+                "value_rounding_base": 20000000
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 14340,
+                  "quantity_flag": ":E",
+                  "value_eur": 872300,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": [
+                "BE"
+              ]
+            },
+            "2020": {
+              "eu27": {
+                "quantity": 16000,
+                "quantity_flag": ":R",
+                "quantity_rounding_base": 8000,
+                "value_eur": 40000000,
+                "value_flag": ":R",
+                "value_rounding_base": 20000000
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 9120,
+                  "quantity_flag": ":E",
+                  "value_eur": 453170,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": [
+                "BE"
+              ]
+            },
+            "2021": {
+              "eu27": {
+                "quantity": 27000,
+                "quantity_flag": ":R",
+                "quantity_rounding_base": 9000,
+                "value_eur": 40000000,
+                "value_flag": ":R",
+                "value_rounding_base": 40000000
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 8610,
+                  "quantity_flag": ":E",
+                  "value_eur": 388000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": [
+                "BE"
+              ]
+            },
+            "2022": {
+              "eu27": {
+                "quantity": 45000,
+                "quantity_flag": ":R",
+                "quantity_rounding_base": 9000,
+                "value_eur": 30000000,
+                "value_flag": ":R",
+                "value_rounding_base": 30000000
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 20530,
+                  "quantity_flag": ":E",
+                  "value_eur": 710000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": [
+                "BE"
+              ]
+            },
+            "2023": {
+              "eu27": {
+                "quantity": 60000,
+                "quantity_flag": ":R",
+                "quantity_rounding_base": 30000,
+                "value_eur": 80000000,
+                "value_flag": ":R",
+                "value_rounding_base": 40000000
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 16050,
+                  "quantity_flag": ":E",
+                  "value_eur": 875000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": [
+                "BE"
+              ]
+            },
+            "2024": {
+              "eu27": {
+                "quantity": 30000,
+                "quantity_flag": ":R",
+                "quantity_rounding_base": 30000,
+                "value_eur": 30000000,
+                "value_flag": ":R",
+                "value_rounding_base": 30000000
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 12190,
+                  "quantity_flag": ":E",
+                  "value_eur": 782000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": [
+                "BE"
+              ]
+            }
+          }
+        },
+        {
+          "code": "24453079",
+          "dataset": "DS-059367",
+          "label": "Unwrought germanium; germanium powders",
+          "unit": "KG",
+          "years": {
+            "2025": {
+              "eu27": {
+                "quantity": 27000,
+                "quantity_flag": ":R",
+                "quantity_rounding_base": 9000,
+                "value_eur": 40000000,
+                "value_flag": ":R",
+                "value_rounding_base": 40000000
+              },
+              "members_published": [
+                {
+                  "country": "DE",
+                  "name": "Germany",
+                  "quantity": 11770,
+                  "quantity_flag": ":E",
+                  "value_eur": 964000,
+                  "value_flag": ":E"
+                }
+              ],
+              "members_confidential": [
+                "BE",
+                "PL"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "prodcom_duplicate_years": [
+      "2023",
+      "2024",
+      "2025"
+    ]
+  },
+  "antimony_forms": {
+    "source": "Eurostat Comext DS-045409, monthly, imports (flow 1)",
+    "updated": "2026-11-13",
+    "forms": {
+      "metal": {
+        "code": "81101000",
+        "years": {
+          "2022": {
+            "kg": 20633705,
+            "eur": 254717584,
+            "china_kg": 4033613,
+            "months": 12,
+            "eur_per_kg": 12.344733241073282,
+            "china_share": 0.1954866079552848
+          },
+          "2023": {
+            "kg": 16610567,
+            "eur": 180700500,
+            "china_kg": 2975796,
+            "months": 12,
+            "eur_per_kg": 10.878647309270058,
+            "china_share": 0.1791507779355154
+          },
+          "2024": {
+            "kg": 19082014,
+            "eur": 316881577,
+            "china_kg": 1127207,
+            "months": 12,
+            "eur_per_kg": 16.606296222191222,
+            "china_share": 0.05907169966440649
+          },
+          "2025": {
+            "kg": 18116358,
+            "eur": 809403942,
+            "china_kg": 136931,
+            "months": 12,
+            "eur_per_kg": 44.67807171838843,
+            "china_share": 0.007558417646637365
+          },
+          "2026": {
+            "kg": 14170213,
+            "eur": 293113385,
+            "china_kg": 58673,
+            "months": 9,
+            "eur_per_kg": 20.685178479674228,
+            "china_share": 0.004140587018699013
+          }
+        },
+        "windows": {
+          "earlier": {
+            "start": "202208",
+            "end": "202407",
+            "months": 24,
+            "tonnes_per_month": 1504.73,
+            "china_tonnes_per_month": 190.21,
+            "eur_per_month": 17787545
+          },
+          "later": {
+            "start": "202504",
+            "end": "202509",
+            "months": 6,
+            "tonnes_per_month": 1564.12,
+            "china_tonnes_per_month": 7.66,
+            "eur_per_month": 77192889
+          }
+        }
+      },
+      "ore": {
+        "code": "26171000",
+        "years": {
+          "2022": {
+            "kg": 1598533,
+            "eur": 11892299,
+            "china_kg": 1,
+            "months": 12,
+            "eur_per_kg": 7.439507973873545,
+            "china_share": 6.255735727695331e-07
+          },
+          "2023": {
+            "kg": 1810306,
+            "eur": 11495851,
+            "china_kg": 15,
+            "months": 12,
+            "eur_per_kg": 6.350225321023076,
+            "china_share": 8.285891998369336e-06
+          },
+          "2024": {
+            "kg": 1827790,
+            "eur": 16475317,
+            "china_kg": 28,
+            "months": 12,
+            "eur_per_kg": 9.013790971610524,
+            "china_share": 1.531904649877721e-05
+          },
+          "2025": {
+            "kg": 1644763,
+            "eur": 34558700,
+            "china_kg": 3,
+            "months": 12,
+            "eur_per_kg": 21.011355435403157,
+            "china_share": 1.8239709915653502e-06
+          },
+          "2026": {
+            "kg": 955322,
+            "eur": 11077368,
+            "china_kg": 0,
+            "months": 9,
+            "eur_per_kg": 11.595428557072903,
+            "china_share": 0.0
+          }
+        },
+        "windows": {
+          "earlier": {
+            "start": "202208",
+            "end": "202407",
+            "months": 24,
+            "tonnes_per_month": 156.23,
+            "china_tonnes_per_month": 0.0,
+            "eur_per_month": 1090548
+          },
+          "later": {
+            "start": "202504",
+            "end": "202509",
+            "months": 6,
+            "tonnes_per_month": 153.18,
+            "china_tonnes_per_month": 0.0,
+            "eur_per_month": 3419068
+          }
+        }
+      },
+      "oxide": {
+        "code": "28258000",
+        "years": {
+          "2022": {
+            "kg": 5047586,
+            "eur": 52789075,
+            "china_kg": 3135415,
+            "months": 12,
+            "eur_per_kg": 10.45828144384266,
+            "china_share": 0.6211711895547694
+          },
+          "2023": {
+            "kg": 3739899,
+            "eur": 35189555,
+            "china_kg": 2109924,
+            "months": 12,
+            "eur_per_kg": 9.40922602455307,
+            "china_share": 0.5641660376389843
+          },
+          "2024": {
+            "kg": 4466657,
+            "eur": 55934349,
+            "china_kg": 2579989,
+            "months": 12,
+            "eur_per_kg": 12.522642549002532,
+            "china_share": 0.5776107276650077
+          },
+          "2025": {
+            "kg": 3224694,
+            "eur": 93211825,
+            "china_kg": 1183928,
+            "months": 12,
+            "eur_per_kg": 28.905634146991932,
+            "china_share": 0.3671442933810154
+          },
+          "2026": {
+            "kg": 2219361,
+            "eur": 45516604,
+            "china_kg": 866173,
+            "months": 9,
+            "eur_per_kg": 20.508878005876465,
+            "china_share": 0.39028035547168755
+          }
+        },
+        "windows": {
+          "earlier": {
+            "start": "202208",
+            "end": "202407",
+            "months": 24,
+            "tonnes_per_month": 322.83,
+            "china_tonnes_per_month": 183.99,
+            "eur_per_month": 3167153
+          },
+          "later": {
+            "start": "202504",
+            "end": "202509",
+            "months": 6,
+            "tonnes_per_month": 348.03,
+            "china_tonnes_per_month": 140.12,
+            "eur_per_month": 10560970
+          }
+        }
+      },
+      "sulphides": {
+        "code": "28309011",
+        "years": {
+          "2022": {
+            "kg": 464870,
+            "eur": 2179126,
+            "china_kg": 156400,
+            "months": 12,
+            "eur_per_kg": 4.687602985780971,
+            "china_share": 0.33643814399724653
+          },
+          "2023": {
+            "kg": 319199,
+            "eur": 916129,
+            "china_kg": 20272,
+            "months": 12,
+            "eur_per_kg": 2.87008731230361,
+            "china_share": 0.06350897089276596
+          },
+          "2024": {
+            "kg": 269164,
+            "eur": 682232,
+            "china_kg": 1417,
+            "months": 12,
+            "eur_per_kg": 2.5346331604523638,
+            "china_share": 0.0052644484403560655
+          },
+          "2025": {
+            "kg": 392591,
+            "eur": 997216,
+            "china_kg": 185,
+            "months": 12,
+            "eur_per_kg": 2.5400887946998276,
+            "china_share": 0.00047122832668094783
+          },
+          "2026": {
+            "kg": 374094,
+            "eur": 2144686,
+            "china_kg": 24095,
+            "months": 9,
+            "eur_per_kg": 5.7330136275909265,
+            "china_share": 0.06440894534528754
+          }
+        },
+        "windows": {
+          "earlier": {
+            "start": "202208",
+            "end": "202407",
+            "months": 24,
+            "tonnes_per_month": 24.69,
+            "china_tonnes_per_month": 3.08,
+            "eur_per_month": 86885
+          },
+          "later": {
+            "start": "202504",
+            "end": "202509",
+            "months": 6,
+            "tonnes_per_month": 40.81,
+            "china_tonnes_per_month": 0.01,
+            "eur_per_month": 40168
+          }
+        }
+      }
+    },
+    "oxide_prodcom": {
+      "2022": {
+        "kg": 29316615,
+        "flag": null,
+        "code": "20121975"
+      },
+      "2023": {
+        "kg": 19024378,
+        "flag": null,
+        "code": "20121975"
+      },
+      "2024": {
+        "kg": 20212924,
+        "flag": null,
+        "code": "20121975"
+      },
+      "2025": {
+        "kg": 21000000,
+        "flag": ":R",
+        "code": "20121307"
+      }
+    },
+    "oxide_trade": {
+      "imports": {
+        "2022": {
+          "kg": 5047586,
+          "eur": 52789071
+        },
+        "2023": {
+          "kg": 3739899,
+          "eur": 35189558
+        },
+        "2024": {
+          "kg": 4466657,
+          "eur": 55934351
+        },
+        "2025": {
+          "kg": 3224694,
+          "eur": 93211824
+        }
+      },
+      "exports": {
+        "2022": {
+          "kg": 7801914,
+          "eur": 87199722
+        },
+        "2023": {
+          "kg": 6262473,
+          "eur": 63730672
+        },
+        "2024": {
+          "kg": 8537213,
+          "eur": 137463470
+        },
+        "2025": {
+          "kg": 12809196,
+          "eur": 586222092
+        }
+      }
+    },
+    "components": "Eurostat Comext, monthly CN8 files, as held by the filed export-controls analysis"
+  },
+  "tungsten_forms": [
+    {
+      "key": "tungsten_ore",
+      "name": "Tungsten ores and concentrates",
+      "code": "26110000",
+      "text": "Tungsten ores and concentrates",
+      "imports_kg": 179646,
+      "china_kg": 4045,
+      "china_share_2024": 0.020255416481352054,
+      "exports_kg": 4946493,
+      "prodcom": {
+        "eu27": {
+          "quantity": 3000000,
+          "quantity_flag": ":R",
+          "quantity_rounding_base": 1000000,
+          "value_eur": 40000000,
+          "value_flag": ":R",
+          "value_rounding_base": 20000000
+        },
+        "members_published": [],
+        "members_confidential": [
+          "AT",
+          "ES"
+        ]
+      },
+      "prodcom_years": {
+        "2019": {
+          "eu27": {
+            "quantity": 400000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 400000,
+            "value_eur": 5000000,
+            "value_flag": ":R",
+            "value_rounding_base": 5000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "ES"
+          ]
+        },
+        "2020": {
+          "eu27": {
+            "quantity": 200000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 200000,
+            "value_eur": 4000000,
+            "value_flag": ":R",
+            "value_rounding_base": 4000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "ES"
+          ]
+        },
+        "2021": {
+          "eu27": {
+            "quantity": 350000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 50000000,
+            "value_eur": 20000000,
+            "value_flag": ":R",
+            "value_rounding_base": 20000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "CZ",
+            "ES"
+          ]
+        },
+        "2022": {
+          "eu27": {
+            "quantity": 200000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 40000000,
+            "value_eur": 24000000,
+            "value_flag": ":R",
+            "value_rounding_base": 8000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "CZ",
+            "ES"
+          ]
+        },
+        "2023": {
+          "eu27": {
+            "quantity": 1200000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 600000,
+            "value_eur": 30000000,
+            "value_flag": ":R",
+            "value_rounding_base": 30000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "ES"
+          ]
+        },
+        "2024": {
+          "eu27": {
+            "quantity": 700000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 700000,
+            "value_eur": 30000000,
+            "value_flag": ":R",
+            "value_rounding_base": 30000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "AT",
+            "ES"
+          ]
+        },
+        "2025": {
+          "eu27": {
+            "quantity": 3000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 1000000,
+            "value_eur": 40000000,
+            "value_flag": ":R",
+            "value_rounding_base": 20000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "AT",
+            "ES"
+          ]
+        }
+      }
+    },
+    {
+      "key": "tungstates",
+      "name": "Tungstates",
+      "code": "28418000",
+      "text": "Tungstates \"wolframates\"",
+      "imports_kg": 1049371,
+      "china_kg": 868747,
+      "china_share_2024": 0.3697577554710579,
+      "exports_kg": 114307,
+      "prodcom": {
+        "eu27": {
+          "quantity": 1000000,
+          "quantity_flag": ":R",
+          "quantity_rounding_base": 1000000,
+          "value_eur": 21000000,
+          "value_flag": ":R",
+          "value_rounding_base": 7000000
+        },
+        "members_published": [],
+        "members_confidential": [
+          "BE",
+          "DE",
+          "FR"
+        ]
+      },
+      "prodcom_years": {
+        "2019": {
+          "eu27": {
+            "quantity": 4000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 4000000,
+            "value_eur": 24640000,
+            "value_flag": ":R",
+            "value_rounding_base": 20000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": null,
+              "quantity_flag": ":C",
+              "value_eur": 24612007,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "DE",
+            "ES"
+          ]
+        },
+        "2020": {
+          "eu27": {
+            "quantity": 4000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 4000000,
+            "value_eur": 17316897,
+            "value_flag": ":E",
+            "value_rounding_base": null
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": null,
+              "quantity_flag": ":C",
+              "value_eur": 17316897,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "DE"
+          ]
+        },
+        "2021": {
+          "eu27": {
+            "quantity": 2542000,
+            "quantity_flag": ":E",
+            "quantity_rounding_base": null,
+            "value_eur": 15269000,
+            "value_flag": ":E",
+            "value_rounding_base": null
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2542000,
+              "quantity_flag": ":E",
+              "value_eur": 15269000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": []
+        },
+        "2022": {
+          "eu27": {
+            "quantity": 2240500,
+            "quantity_flag": ":E",
+            "quantity_rounding_base": null,
+            "value_eur": 27206000,
+            "value_flag": ":E",
+            "value_rounding_base": null
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2240500,
+              "quantity_flag": ":E",
+              "value_eur": 27206000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": []
+        },
+        "2023": {
+          "eu27": {
+            "quantity": 2155650,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 70,
+            "value_eur": 29538000,
+            "value_flag": ":R",
+            "value_rounding_base": 3000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2155500,
+              "quantity_flag": ":E",
+              "value_eur": 29534000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "BE"
+          ]
+        },
+        "2024": {
+          "eu27": {
+            "quantity": 2314400,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 800,
+            "value_eur": 18000000,
+            "value_flag": ":R",
+            "value_rounding_base": 6000000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2312000,
+              "quantity_flag": ":E",
+              "value_eur": null,
+              "value_flag": ":C"
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "DE"
+          ]
+        },
+        "2025": {
+          "eu27": {
+            "quantity": 1000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 1000000,
+            "value_eur": 21000000,
+            "value_flag": ":R",
+            "value_rounding_base": 7000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "BE",
+            "DE",
+            "FR"
+          ]
+        }
+      }
+    },
+    {
+      "key": "tungsten_carbide",
+      "name": "Tungsten carbide",
+      "code": "28499030",
+      "text": "Carbides of tungsten, whether or not chemically defined",
+      "imports_kg": 888668,
+      "china_kg": 339803,
+      "china_share_2024": 0.5499683657232699,
+      "exports_kg": 92609,
+      "prodcom": {
+        "eu27": {
+          "quantity": 5129458,
+          "quantity_flag": ":E",
+          "quantity_rounding_base": null,
+          "value_eur": 49843746,
+          "value_flag": ":E",
+          "value_rounding_base": null
+        },
+        "members_published": [
+          {
+            "country": "DE",
+            "name": "Germany",
+            "quantity": 1880120,
+            "quantity_flag": ":E",
+            "value_eur": 11605000,
+            "value_flag": ":E"
+          },
+          {
+            "country": "IT",
+            "name": "Italy",
+            "quantity": 130000,
+            "quantity_flag": null,
+            "value_eur": 5178000,
+            "value_flag": null
+          },
+          {
+            "country": "DK",
+            "name": "Denmark",
+            "quantity": null,
+            "quantity_flag": ":U",
+            "value_eur": 422060,
+            "value_flag": null
+          },
+          {
+            "country": "IE",
+            "name": "Ireland",
+            "quantity": 4603,
+            "quantity_flag": null,
+            "value_eur": 292000,
+            "value_flag": null
+          }
+        ],
+        "members_confidential": [
+          "AT",
+          "FR",
+          "SE"
+        ]
+      },
+      "prodcom_years": {
+        "2019": {
+          "eu27": {
+            "quantity": 8142921,
+            "quantity_flag": ":E",
+            "quantity_rounding_base": null,
+            "value_eur": 80000000,
+            "value_flag": ":R",
+            "value_rounding_base": 40000000
+          },
+          "members_published": [
+            {
+              "country": "FR",
+              "name": "France",
+              "quantity": null,
+              "quantity_flag": ":C",
+              "value_eur": 10843827,
+              "value_flag": null
+            },
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2653520,
+              "quantity_flag": ":E",
+              "value_eur": 10747038,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "FR",
+            "PL",
+            "SE"
+          ]
+        },
+        "2020": {
+          "eu27": {
+            "quantity": 6219110,
+            "quantity_flag": ":E",
+            "quantity_rounding_base": null,
+            "value_eur": 60612725,
+            "value_flag": ":E",
+            "value_rounding_base": null
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2366280,
+              "quantity_flag": ":E",
+              "value_eur": 8833934,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "CZ",
+            "FR"
+          ]
+        },
+        "2021": {
+          "eu27": {
+            "quantity": 6000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 3000000,
+            "value_eur": 80000000,
+            "value_flag": ":R",
+            "value_rounding_base": 40000000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2715200,
+              "quantity_flag": ":E",
+              "value_eur": 10921000,
+              "value_flag": ":E"
+            },
+            {
+              "country": "SE",
+              "name": "Sweden",
+              "quantity": 42000,
+              "quantity_flag": null,
+              "value_eur": 1358892,
+              "value_flag": null
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "CZ",
+            "FR"
+          ]
+        },
+        "2022": {
+          "eu27": {
+            "quantity": 5000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 5000000,
+            "value_eur": 150000000,
+            "value_flag": ":R",
+            "value_rounding_base": 30000000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2757600,
+              "quantity_flag": ":E",
+              "value_eur": 14109000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "CZ",
+            "FR",
+            "SE"
+          ]
+        },
+        "2023": {
+          "eu27": {
+            "quantity": 9000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 3000000,
+            "value_eur": 70000000,
+            "value_flag": ":R",
+            "value_rounding_base": 10000000
+          },
+          "members_published": [],
+          "members_confidential": [
+            "AT",
+            "CZ",
+            "DE",
+            "FR"
+          ]
+        },
+        "2024": {
+          "eu27": {
+            "quantity": 8000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 4000000,
+            "value_eur": 60000000,
+            "value_flag": ":R",
+            "value_rounding_base": 20000000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 2085720,
+              "quantity_flag": ":E",
+              "value_eur": 15042000,
+              "value_flag": ":E"
+            },
+            {
+              "country": "DK",
+              "name": "Denmark",
+              "quantity": null,
+              "quantity_flag": ":U",
+              "value_eur": 422314,
+              "value_flag": null
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "FR"
+          ]
+        },
+        "2025": {
+          "eu27": {
+            "quantity": 5129458,
+            "quantity_flag": ":E",
+            "quantity_rounding_base": null,
+            "value_eur": 49843746,
+            "value_flag": ":E",
+            "value_rounding_base": null
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 1880120,
+              "quantity_flag": ":E",
+              "value_eur": 11605000,
+              "value_flag": ":E"
+            },
+            {
+              "country": "IT",
+              "name": "Italy",
+              "quantity": 130000,
+              "quantity_flag": null,
+              "value_eur": 5178000,
+              "value_flag": null
+            },
+            {
+              "country": "DK",
+              "name": "Denmark",
+              "quantity": null,
+              "quantity_flag": ":U",
+              "value_eur": 422060,
+              "value_flag": null
+            },
+            {
+              "country": "IE",
+              "name": "Ireland",
+              "quantity": 4603,
+              "quantity_flag": null,
+              "value_eur": 292000,
+              "value_flag": null
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "FR",
+            "SE"
+          ]
+        }
+      }
+    },
+    {
+      "key": "tungsten_powders",
+      "name": "Tungsten powders",
+      "code": "81011000",
+      "text": "Tungsten powders",
+      "imports_kg": 288557,
+      "china_kg": 59005,
+      "china_share_2024": 0.5169403251007374,
+      "exports_kg": 113718,
+      "prodcom": {
+        "eu27": {
+          "quantity": 9000000,
+          "quantity_flag": ":R",
+          "quantity_rounding_base": 500000,
+          "value_eur": 500000000,
+          "value_flag": ":R",
+          "value_rounding_base": 50000000
+        },
+        "members_published": [
+          {
+            "country": "AT",
+            "name": "Austria",
+            "quantity": 6416901,
+            "quantity_flag": null,
+            "value_eur": 329051000,
+            "value_flag": null
+          },
+          {
+            "country": "DE",
+            "name": "Germany",
+            "quantity": 668500,
+            "quantity_flag": ":E",
+            "value_eur": 61618000,
+            "value_flag": ":E"
+          }
+        ],
+        "members_confidential": [
+          "BE",
+          "FR",
+          "IT"
+        ]
+      },
+      "prodcom_years": {
+        "2022": {
+          "eu27": {
+            "quantity": 9000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 3000000,
+            "value_eur": 300000000,
+            "value_flag": ":R",
+            "value_rounding_base": 300000000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 585500,
+              "quantity_flag": ":E",
+              "value_eur": 50114000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "CZ",
+            "FR",
+            "IT",
+            "NL"
+          ]
+        },
+        "2023": {
+          "eu27": {
+            "quantity": 9500000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 500000,
+            "value_eur": 390000000,
+            "value_flag": ":R",
+            "value_rounding_base": 30000000
+          },
+          "members_published": [
+            {
+              "country": "AT",
+              "name": "Austria",
+              "quantity": 5618344,
+              "quantity_flag": null,
+              "value_eur": 243505000,
+              "value_flag": null
+            },
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 612000,
+              "quantity_flag": ":E",
+              "value_eur": 49376000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "CZ",
+            "FR",
+            "IT",
+            "NL"
+          ]
+        },
+        "2024": {
+          "eu27": {
+            "quantity": 9600000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 800000,
+            "value_eur": 400000000,
+            "value_flag": ":R",
+            "value_rounding_base": 40000000
+          },
+          "members_published": [
+            {
+              "country": "AT",
+              "name": "Austria",
+              "quantity": 6440477,
+              "quantity_flag": null,
+              "value_eur": 268561000,
+              "value_flag": null
+            },
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 647500,
+              "quantity_flag": ":E",
+              "value_eur": 49339000,
+              "value_flag": ":E"
+            },
+            {
+              "country": "IT",
+              "name": "Italy",
+              "quantity": 608000,
+              "quantity_flag": null,
+              "value_eur": 23144000,
+              "value_flag": null
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "CZ",
+            "FR"
+          ]
+        },
+        "2025": {
+          "eu27": {
+            "quantity": 9000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 500000,
+            "value_eur": 500000000,
+            "value_flag": ":R",
+            "value_rounding_base": 50000000
+          },
+          "members_published": [
+            {
+              "country": "AT",
+              "name": "Austria",
+              "quantity": 6416901,
+              "quantity_flag": null,
+              "value_eur": 329051000,
+              "value_flag": null
+            },
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 668500,
+              "quantity_flag": ":E",
+              "value_eur": 61618000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "FR",
+            "IT"
+          ]
+        }
+      }
+    },
+    {
+      "key": "tungsten_unwrought",
+      "name": "Unwrought tungsten",
+      "code": "81019400",
+      "text": "Unwrought tungsten, incl. bars and rods of tungsten obtained simply by sintering",
+      "imports_kg": 105822,
+      "china_kg": 65728,
+      "china_share_2024": 0.7310311852520852,
+      "exports_kg": 27099,
+      "prodcom": {
+        "eu27": {
+          "quantity": 9000000,
+          "quantity_flag": ":R",
+          "quantity_rounding_base": 500000,
+          "value_eur": 500000000,
+          "value_flag": ":R",
+          "value_rounding_base": 50000000
+        },
+        "members_published": [
+          {
+            "country": "AT",
+            "name": "Austria",
+            "quantity": 6416901,
+            "quantity_flag": null,
+            "value_eur": 329051000,
+            "value_flag": null
+          },
+          {
+            "country": "DE",
+            "name": "Germany",
+            "quantity": 668500,
+            "quantity_flag": ":E",
+            "value_eur": 61618000,
+            "value_flag": ":E"
+          }
+        ],
+        "members_confidential": [
+          "BE",
+          "FR",
+          "IT"
+        ]
+      },
+      "prodcom_years": {
+        "2022": {
+          "eu27": {
+            "quantity": 9000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 3000000,
+            "value_eur": 300000000,
+            "value_flag": ":R",
+            "value_rounding_base": 300000000
+          },
+          "members_published": [
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 585500,
+              "quantity_flag": ":E",
+              "value_eur": 50114000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "AT",
+            "CZ",
+            "FR",
+            "IT",
+            "NL"
+          ]
+        },
+        "2023": {
+          "eu27": {
+            "quantity": 9500000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 500000,
+            "value_eur": 390000000,
+            "value_flag": ":R",
+            "value_rounding_base": 30000000
+          },
+          "members_published": [
+            {
+              "country": "AT",
+              "name": "Austria",
+              "quantity": 5618344,
+              "quantity_flag": null,
+              "value_eur": 243505000,
+              "value_flag": null
+            },
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 612000,
+              "quantity_flag": ":E",
+              "value_eur": 49376000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "CZ",
+            "FR",
+            "IT",
+            "NL"
+          ]
+        },
+        "2024": {
+          "eu27": {
+            "quantity": 9600000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 800000,
+            "value_eur": 400000000,
+            "value_flag": ":R",
+            "value_rounding_base": 40000000
+          },
+          "members_published": [
+            {
+              "country": "AT",
+              "name": "Austria",
+              "quantity": 6440477,
+              "quantity_flag": null,
+              "value_eur": 268561000,
+              "value_flag": null
+            },
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 647500,
+              "quantity_flag": ":E",
+              "value_eur": 49339000,
+              "value_flag": ":E"
+            },
+            {
+              "country": "IT",
+              "name": "Italy",
+              "quantity": 608000,
+              "quantity_flag": null,
+              "value_eur": 23144000,
+              "value_flag": null
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "CZ",
+            "FR"
+          ]
+        },
+        "2025": {
+          "eu27": {
+            "quantity": 9000000,
+            "quantity_flag": ":R",
+            "quantity_rounding_base": 500000,
+            "value_eur": 500000000,
+            "value_flag": ":R",
+            "value_rounding_base": 50000000
+          },
+          "members_published": [
+            {
+              "country": "AT",
+              "name": "Austria",
+              "quantity": 6416901,
+              "quantity_flag": null,
+              "value_eur": 329051000,
+              "value_flag": null
+            },
+            {
+              "country": "DE",
+              "name": "Germany",
+              "quantity": 668500,
+              "quantity_flag": ":E",
+              "value_eur": 61618000,
+              "value_flag": ":E"
+            }
+          ],
+          "members_confidential": [
+            "BE",
+            "FR",
+            "IT"
+          ]
+        }
+      }
+    }
+  ],
+  "us_magnets": {
+    "source": "magnet-chain/us_census_magnets.json (US Census Bureau, HS10 general imports)",
+    "retrieved": "2026-12-04",
+    "suffixes": {
+      "sintered_smco": {
+        "code": "8505110050",
+        "description": "SINTERED SAMARIUM-COBALT, PERMANENT MAGNETS AND ARTICLES INTENDED TO BECOME PERMANENT MAGNETS AFTER MAGNETIZATION"
+      },
+      "sintered_ndfeb": {
+        "code": "8505110070",
+        "description": "SINTERED NEODYMIUM-IRON-BORON PERMANENT MAGNETS AND ARTICLES INTENDED TO BECOME PERMANENT MAGNETS AFTER MAGNETIZATION"
+      }
+    },
+    "years": {
+      "2024": {
+        "period": "January to December",
+        "sintered_ndfeb": {
+          "usd": 246670623,
+          "china_share": 0.8396949927839603
+        },
+        "sintered_smco": {
+          "usd": 11108733,
+          "china_share": 0.25813888946651253
+        }
+      },
+      "2025": {
+        "period": "January to December",
+        "sintered_ndfeb": {
+          "usd": 225107602,
+          "china_share": 0.8124937646486057
+        },
+        "sintered_smco": {
+          "usd": 10557006,
+          "china_share": 0.339398405191775
+        }
+      },
+      "2026": {
+        "period": "January to September",
+        "sintered_ndfeb": {
+          "usd": 214562968,
+          "china_share": 0.7440655649394261
+        },
+        "sintered_smco": {
+          "usd": 9625774,
+          "china_share": 0.3559912169140892
+        }
+      }
+    }
+  },
+  "plants_measures": {
+    "plants": {
+      "checked": "2026-12-13",
+      "note": "European plants for the materials on the page. Each figure is transcribed from the linked document, opened on 13 December 2026. Capacity and output are kept apart. 'NA' in a USGS facilities table means the capacity is not available. Classes: official statistic, official status, company statement.",
+      "sources": {
+        "usgs_at": {
+          "title": "USGS Minerals Yearbook 2024, Austria",
+          "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-austria.pdf"
+        },
+        "usgs_be": {
+          "title": "USGS Minerals Yearbook 2024, Belgium",
+          "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-belgium.pdf"
+        },
+        "usgs_de": {
+          "title": "USGS Minerals Yearbook 2024, Germany",
+          "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-germany.pdf"
+        },
+        "usgs_ee": {
+          "title": "USGS Minerals Yearbook 2024, Estonia",
+          "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-estonia.pdf"
+        },
+        "usgs_es": {
+          "title": "USGS Minerals Yearbook 2024, Spain",
+          "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-spain.pdf"
+        },
+        "usgs_fr": {
+          "title": "USGS Minerals Yearbook 2024, France",
+          "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-france.pdf"
+        },
+        "usgs_pt": {
+          "title": "USGS Minerals Yearbook 2024, Portugal",
+          "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-portugal.pdf"
+        },
+        "wbh": {
+          "title": "Wolfram Bergbau und Huetten, products page",
+          "url": "https://www.wolfram.at/en/products/"
+        },
+        "hcs": {
+          "title": "H.C. Starck Tungsten release, 30 July 2026",
+          "url": "https://www.hcstarck.com/wp-content/uploads/2026/07/260730-HCS_Press-Release-Recycling-Expansion_final-1.pdf"
+        },
+        "almonty_mda": {
+          "title": "Almonty Industries, management discussion and analysis for 2025",
+          "url": "https://almonty.com/wp-content/uploads/2026/03/AII-MDA-FY25-FinalCAN_DMS_1015851635.1.pdf"
+        },
+        "eqr_q": {
+          "title": "EQ Resources, quarterly activities report to 30 September 2026 (ASX, 28 October 2026)",
+          "url": "https://announcements.asx.com.au/asxpdf/20261028/pdf/075wkyt4zb3lpv.pdf"
+        },
+        "tikomet": {
+          "title": "Tikomet release on its thirty years (STT Info)",
+          "url": "https://www.sttinfo.fi/tiedote/70450483/tikomet-juhlii-30-vuotista-taivaltaan-nastatehtaasta-maailman-johtavaksi-sinkkiprosessoidun-kovametallin-kierrattajaksi?lang=fi"
+        },
+        "campine_2024": {
+          "title": "Campine release, 21 August 2024",
+          "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2024/08/21/cpr01_hugin_240821antimony.pdf"
+        },
+        "campine_2025": {
+          "title": "Campine release, 31 July 2025",
+          "url": "https://www.finanznachrichten.de/nachrichten-2025-07/66062883-campine-nv-campine-s-agile-navigation-through-the-trade-war-effects-399.htm"
+        },
+        "metlen": {
+          "title": "METLEN release on its bauxite, alumina and gallium investment, 16 January 2025",
+          "url": "https://www.metlen.com/news/press-releases/new-large-scale-mining-metallurgical-industrial-investment-by-metlen/"
+        },
+        "umicore_ge": {
+          "title": "Umicore release on the selection of its germanium projects, 2025",
+          "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/"
+        },
+        "jrc_ti": {
+          "title": "European Commission Joint Research Centre, titanium briefing, 16 June 2022",
+          "url": "https://rmis.jrc.ec.europa.eu/uploads/220616_Briefing_Titanium.pdf"
+        },
+        "eib_ti": {
+          "title": "European Investment Bank release on EcoTitanium, 2017",
+          "url": "https://www.eib.org/en/press/all/2017-244-feis-la-bei-finance-la-premiere-usine-de-titane-aeronautique-par-recyclage-en-europe"
+        },
+        "neo_2026": {
+          "title": "Neo Performance Materials release, 14 September 2026",
+          "url": "https://www.neomaterials.com/neo-advances-commercial-production-magnet-facility/"
+        },
+        "vac": {
+          "title": "VACUUMSCHMELZE presentation on permanent magnets, 11 June 2025",
+          "url": "https://vacuumschmelze.com/03_Documents/Presentations/250611%20TEASER%20VAC%20Permanent%20Magnets.pdf"
+        },
+        "magneti": {
+          "title": "Slovenian government business portal, profile of Magneti Ljubljana",
+          "url": "https://www.sloveniabusiness.eu/success-stories/ambassadors/magneti-ljubljana-manufacture-of-permanent-magnets-using-waste-magnets"
+        },
+        "crma_2025": {
+          "title": "European Commission, CRMA strategic projects, decision C(2025) 1904, annex, 25 March 2025",
+          "url": "https://single-market-economy.ec.europa.eu/document/download/e9c90c91-7492-4047-bc51-d0c9d5e89a2f_en?filename=C_2025_1904_1_EN_annexe_acte_autonome_part1_v2.pdf"
+        },
+        "crma_2026": {
+          "title": "European Commission, CRMA strategic projects, decision C(2026) 8051, annex, 9 October 2026",
+          "url": "https://single-market-economy.ec.europa.eu/document/download/efabd887-9c12-4a3d-910e-8433c0f63a81_en?filename=C_2026_8051_F1_ANNEX_EN_V3_P1_5091583.PDF"
+        }
+      },
+      "plants": [
+        {
+          "material": "Tungsten",
+          "operator": "Wolfram Bergbau und Hütten (Sandvik)",
+          "place": "Mittersill, Austria",
+          "stage": "Mine and concentrate",
+          "status": "Operating (USGS, 2024)",
+          "capacity": "1,000 t of tungsten content a year (USGS estimate)",
+          "output": "Austria: 835 t of tungsten content in 2024 (USGS estimate). Mittersill is the only tungsten mine in the USGS table for Austria.",
+          "feed": "Own ore",
+          "sources": [
+            "usgs_at"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Wolfram Bergbau und Hütten (Sandvik)",
+          "place": "Sankt Martin im Sulmtal, Austria",
+          "stage": "Chemical treatment and sintering: tungsten metal and carbide powders",
+          "status": "Operating (USGS, 2024)",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "Own mine, purchased concentrates and semi-finished products; more than 50% secondary material (company statement)",
+          "sources": [
+            "usgs_at",
+            "wbh"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Plansee",
+          "place": "Reutte, Austria",
+          "stage": "Tungsten metal semi-manufactures",
+          "status": "Operating (USGS, 2024)",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "Not published",
+          "sources": [
+            "usgs_at"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Treibacher Industrie",
+          "place": "Althofen, Austria",
+          "stage": "Metal and carbide powder",
+          "status": "Operating (USGS, 2024)",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "Not published",
+          "sources": [
+            "usgs_at"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "H.C. Starck Tungsten (Mitsubishi Materials)",
+          "place": "Goslar, Germany",
+          "stage": "Conversion and recovery from scrap",
+          "status": "Operating. Expansion announced 30 July 2026, to be completed within 2028 (company statement)",
+          "capacity": "About 7,000 t a year after the expansion, nearly 50% above the present capacity (company statement). The present figure is not given.",
+          "output": "Not published",
+          "feed": "About 80% recycled tungsten (company statement)",
+          "sources": [
+            "hcs"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Beralt Tin & Wolfram (Almonty)",
+          "place": "Panasqueira, Portugal",
+          "stage": "Underground mine and concentrator",
+          "status": "Operating",
+          "capacity": "Mine 1,500 t, concentrator 1,350 t of tungsten content a year (USGS)",
+          "output": "Portugal: 650 t of tungsten content in 2024 (USGS estimate). The company gives a fall of 10.3% in 2025 and no tonnage.",
+          "feed": "Own ore",
+          "sources": [
+            "usgs_pt",
+            "almonty_mda"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Saloro (EQ Resources)",
+          "place": "Barruecopardo, Spain",
+          "stage": "Open-pit mine and concentrator",
+          "status": "Operating; full ore production from the July to September 2026 quarter (company statement)",
+          "capacity": "1,100 t of tungsten content a year (USGS estimate)",
+          "output": "34,088 metric tonne units of WO3 in July to September 2026, about 341 t of WO3 (company statement; one unit is 10 kg of WO3)",
+          "feed": "Own ore",
+          "sources": [
+            "usgs_es",
+            "eqr_q"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Daytal Resources (Almonty)",
+          "place": "Los Santos, Spain",
+          "stage": "Mine",
+          "status": "Care and maintenance since February 2020 (company statement)",
+          "capacity": "1,700 t of tungsten content a year (USGS estimate, plant inactive)",
+          "output": "None",
+          "feed": "Own ore",
+          "sources": [
+            "usgs_es",
+            "almonty_mda"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Iberian Resources",
+          "place": "La Parrilla, Spain",
+          "stage": "Mine and processing",
+          "status": "Inactive (USGS, 2024). Strategic project under the Critical Raw Materials Act, 25 March 2025 (official status)",
+          "capacity": "2,500 t of tungsten content a year (USGS estimate, plant inactive)",
+          "output": "None",
+          "feed": "Own ore",
+          "sources": [
+            "usgs_es",
+            "crma_2025"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Abenójar Tungsten",
+          "place": "El Moto, Spain",
+          "stage": "Mine; a separate plant for ammonium paratungstate",
+          "status": "Planned. Strategic projects, 25 March 2025 (mine) and 9 October 2026 (plant) (official status)",
+          "capacity": "Not published",
+          "output": "None",
+          "feed": "Own ore",
+          "sources": [
+            "crma_2025",
+            "crma_2026"
+          ]
+        },
+        {
+          "material": "Tungsten",
+          "operator": "Tikomet (Plansee group)",
+          "place": "Jyväskylä, Finland",
+          "stage": "Recovery of hard-metal scrap into powder",
+          "status": "Operating; present plant opened June 2008 (company statement)",
+          "capacity": "Not published",
+          "output": "Not published",
+          "feed": "Hard-metal scrap",
+          "sources": [
+            "tikomet"
+          ]
+        },
+        {
+          "material": "Antimony",
+          "operator": "Campine",
+          "place": "Beerse, Belgium",
+          "stage": "Antimony trioxide; recovery of antimony",
+          "status": "Operating; capacity raised by 50% (company statement, 31 July 2025)",
+          "capacity": "Antimony trioxide “output potential” of about 18,000 t a year (company statement)",
+          "output": "Not published. The company states antimony consumption of 10,000 to 12,000 t a year (August 2024).",
+          "feed": "Metal from several suppliers; China below 5% of its metal; about 15% of its antimony from its own recovery (company statement, August 2024)",
+          "sources": [
+            "campine_2024",
+            "campine_2025"
+          ]
+        },
+        {
+          "material": "Antimony",
+          "operator": "Société Industrielle et Chimique de l'Aisne (AMG)",
+          "place": "Chauny, France",
+          "stage": "Antimony trioxide",
+          "status": "Operating (USGS, 2024)",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "Not published",
+          "sources": [
+            "usgs_fr"
+          ]
+        },
+        {
+          "material": "Antimony",
+          "operator": "Produits Chimiques de Lucette (AMG)",
+          "place": "Le Genest, France",
+          "stage": "Antimony metal",
+          "status": "Listed by USGS for 2024",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "Not published",
+          "sources": [
+            "usgs_fr"
+          ]
+        },
+        {
+          "material": "Antimony",
+          "operator": "Umicore",
+          "place": "Hoboken, Belgium",
+          "stage": "Sodium antimonate from precious-metal refining",
+          "status": "Operating (USGS, 2024)",
+          "capacity": "6,000 t of sodium antimonate a year (USGS)",
+          "output": "Not published",
+          "feed": "Complex refinery feed",
+          "sources": [
+            "usgs_be"
+          ]
+        },
+        {
+          "material": "Gallium",
+          "operator": "METLEN",
+          "place": "Agios Nikolaos, Greece",
+          "stage": "Primary gallium from alumina refining",
+          "status": "Under construction; investment decided 16 January 2025; gallium output to begin gradually from 2027, full scale by 2028 (company statement). Strategic project, 25 March 2025 (official status)",
+          "capacity": "50 t a year (company statement)",
+          "output": "None yet",
+          "feed": "Greek bauxite refined on site",
+          "sources": [
+            "metlen",
+            "crma_2025"
+          ]
+        },
+        {
+          "material": "Gallium",
+          "operator": "Ingal Stade",
+          "place": "Stade, Germany",
+          "stage": "Primary gallium from alumina refining",
+          "status": "Inactive (USGS, 2024)",
+          "capacity": "35 t a year (USGS)",
+          "output": "None",
+          "feed": "Not stated",
+          "sources": [
+            "usgs_de"
+          ]
+        },
+        {
+          "material": "Gallium",
+          "operator": "Vital Pure Metal Solutions",
+          "place": "Langelsheim, Germany",
+          "stage": "Gallium refining",
+          "status": "Listed by USGS for 2024",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "Not published",
+          "sources": [
+            "usgs_de"
+          ]
+        },
+        {
+          "material": "Gallium and germanium",
+          "operator": "Hydrometal",
+          "place": "Engis, Belgium",
+          "stage": "Secondary gallium and germanium",
+          "status": "Listed by USGS for 2024",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "Scrap",
+          "sources": [
+            "usgs_be"
+          ]
+        },
+        {
+          "material": "Germanium",
+          "operator": "Umicore",
+          "place": "Olen, Belgium",
+          "stage": "Germanium refining and recycling",
+          "status": "Operating (USGS, 2024). Two strategic projects, 25 March 2025 (official status)",
+          "capacity": "Not available (USGS)",
+          "output": "Not published",
+          "feed": "More than 50% secondary; primary germanium from zinc-industry residues (company statement)",
+          "sources": [
+            "usgs_be",
+            "umicore_ge",
+            "crma_2025"
+          ]
+        },
+        {
+          "material": "Titanium",
+          "operator": "No plant",
+          "place": "EU",
+          "stage": "Titanium sponge",
+          "status": "“The EU does not produce titanium sponge (primary metal feedstock for wrought titanium) and relies fully on imports.” (Joint Research Centre, 2022)",
+          "capacity": "None",
+          "output": "None",
+          "feed": "Imports",
+          "sources": [
+            "jrc_ti"
+          ]
+        },
+        {
+          "material": "Titanium",
+          "operator": "EcoTitanium (Aubert & Duval)",
+          "place": "Saint-Georges-de-Mons, France",
+          "stage": "Remelting of aerospace titanium scrap into alloy ingots",
+          "status": "Opened 2017",
+          "capacity": "“several thousand tonnes of titanium alloy ingots each year” at full capacity (bank release, 2017)",
+          "output": "Not published",
+          "feed": "Offcuts and turnings from aerospace manufacturers",
+          "sources": [
+            "eib_ti"
+          ]
+        },
+        {
+          "material": "Rare-earth magnets",
+          "operator": "Neo Performance Materials",
+          "place": "Narva, Estonia",
+          "stage": "Sintered neodymium-iron-boron magnets",
+          "status": "In commercial production; first commercial volumes delivered to a traction-motor customer (company statement, 14 September 2026)",
+          "capacity": "Nameplate about 2,000 t a year; a second phase of about 5,000 t is being designed (company statement)",
+          "output": "Not published",
+          "feed": "Rare-earth oxides in part from the group's separation plant at Sillamäe, which took its feed from Russia in 2024 (USGS)",
+          "sources": [
+            "neo_2026",
+            "usgs_ee"
+          ]
+        },
+        {
+          "material": "Rare-earth magnets",
+          "operator": "VACUUMSCHMELZE",
+          "place": "Hanau, Germany",
+          "stage": "Sintered neodymium-iron-boron and samarium-cobalt magnets",
+          "status": "Operating (company presentation, June 2025)",
+          "capacity": "Not verified: the only figure found is a secondary report of a company filing",
+          "output": "Not published",
+          "feed": "Not published",
+          "sources": [
+            "vac"
+          ]
+        },
+        {
+          "material": "Rare-earth magnets",
+          "operator": "Magneti Ljubljana",
+          "place": "Ljubljana, Slovenia",
+          "stage": "Metal magnets, samarium-cobalt included",
+          "status": "Operating (government business portal)",
+          "capacity": "Not published",
+          "output": "Not published",
+          "feed": "Not published; the profile cites an award in 2016 for direct reuse of samarium-cobalt magnets",
+          "sources": [
+            "magneti"
+          ]
+        }
+      ],
+      "absent": [
+        "No operating antimony mine in the EU was found in the USGS country chapters opened.",
+        "No European maker of antimony trisulfide was found in the sources opened."
+      ]
+    },
+    "measures": {
+      "checked": "2026-12-13",
+      "note": "EU measures bearing on raw materials for defence, with their dates. Quotations are exact, from the linked documents opened on 13 December 2026. EU acts were read in the Official Journal files served by the Publications Office.",
+      "measures": [
+        {
+          "date": "20 July 2023",
+          "iso": "2023-07-20",
+          "measure": "Act in Support of Ammunition Production, Regulation (EU) 2023/1525. In force 25 July 2023, budget EUR 500 million to 30 June 2025.",
+          "quote": "Sometimes, difficulties in accessing one raw material or a specific component hamper entire production chains.",
+          "where": "recital 29",
+          "title": "Regulation (EU) 2023/1525",
+          "url": "http://publications.europa.eu/resource/celex/32023R1525"
+        },
+        {
+          "date": "5 March 2024",
+          "iso": "2024-03-05",
+          "measure": "European Defence Industrial Strategy, JOIN(2024) 10.",
+          "quote": "the Commission will consider funding strategic stockpiling by industry of basic components such as electronic components and raw materials that are transversally used in defence systems",
+          "where": "p. 22",
+          "title": "JOIN(2024) 10 final",
+          "url": "http://publications.europa.eu/resource/celex/52024JC0010"
+        },
+        {
+          "date": "15 March 2024",
+          "iso": "2024-03-15",
+          "measure": "Commission allocation of the ammunition act's EUR 500 million. Target: “2 million shells per year by the end of 2025”. On 10 November 2025 the Commission still called 2 million 155 mm shells a year an “objective”.",
+          "quote": "European annual production capacity for 155 mm shells had already reached 1 million per year in January 2024.",
+          "where": "p. 1",
+          "title": "Commission press release IP/24/1495",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_1495/IP_24_1495_EN.pdf"
+        },
+        {
+          "date": "11 April 2024",
+          "iso": "2024-04-11",
+          "measure": "Critical Raw Materials Act, Regulation (EU) 2024/1252. In force 23 May 2024. Gallium, germanium, tungsten, titanium metal and rare earths for permanent magnets are listed as strategic (Annex I); antimony is listed as critical (Annex II) and not as strategic.",
+          "quote": "in light of their use for defence and aerospace applications demand is likely to increase exponentially in the coming decades",
+          "where": "recital 1",
+          "title": "Regulation (EU) 2024/1252",
+          "url": "http://publications.europa.eu/resource/celex/32024R1252"
+        },
+        {
+          "date": "19 March 2025",
+          "iso": "2025-03-19",
+          "measure": "Joint White Paper for European Defence Readiness 2030, JOIN(2025) 120.",
+          "quote": "by supporting procurement actions to build strategic reserves of relevant components and raw materials",
+          "where": "p. 10",
+          "title": "JOIN(2025) 120 final",
+          "url": "http://publications.europa.eu/resource/celex/52025JC0120"
+        },
+        {
+          "date": "25 March 2025",
+          "iso": "2025-03-25",
+          "measure": "First selection of strategic projects inside the EU under the Critical Raw Materials Act (47 projects).",
+          "quote": "other strategic projects involving magnesium (1 project) and tungsten (3 projects) will contribute to the resilience of the EU's defence industry",
+          "where": "press release IP/25/864",
+          "title": "Commission decision C(2025) 1904",
+          "url": "https://single-market-economy.ec.europa.eu/document/download/e9c90c91-7492-4047-bc51-d0c9d5e89a2f_en?filename=C_2025_1904_1_EN_annexe_acte_autonome_part1_v2.pdf"
+        },
+        {
+          "date": "27 May 2025",
+          "iso": "2025-05-27",
+          "measure": "Security Action for Europe, Council Regulation (EU) 2025/1106: loans of up to EUR 150 billion. In force 29 May 2025.",
+          "quote": "stockpiling of defence products, intermediate products or raw materials",
+          "where": "Article 4(1)(b)",
+          "title": "Council Regulation (EU) 2025/1106",
+          "url": "http://publications.europa.eu/resource/celex/32025R1106"
+        },
+        {
+          "date": "4 June 2025",
+          "iso": "2025-06-04",
+          "measure": "First selection of strategic projects outside the EU (13 projects), one of them tungsten in the United Kingdom.",
+          "quote": "Strategic Projects also cover copper, used from power-grid to microelectronics, tungsten, and boron, used in the automotive, renewable energy, aerospace and defence sectors.",
+          "where": "press release IP/25/1419",
+          "title": "Commission decision C(2025) 3491",
+          "url": "https://single-market-economy.ec.europa.eu/document/download/60c576a5-435e-43e6-83de-c81f3652259b_en?filename=C_2025_3491_1_EN_annexe_acte_autonome_part1_v3.pdf"
+        },
+        {
+          "date": "3 December 2025",
+          "iso": "2025-12-03",
+          "measure": "RESourceEU action plan, COM(2025) 945.",
+          "quote": "Export controls of CRMs, with presumption of denial for military end use, including extraterritorial controls of defence equipment containing CRMs by third countries, represent a clear and present threat to the EU's security and defence.",
+          "where": "p. 13",
+          "title": "COM(2025) 945 final",
+          "url": "http://publications.europa.eu/resource/celex/52025DC0945"
+        },
+        {
+          "date": "16 December 2025",
+          "iso": "2025-12-16",
+          "measure": "European Defence Industry Programme, Regulation (EU) 2025/2643: EUR 1.2 billion, and EUR 300 million for Ukraine. In force 30 December 2025.",
+          "quote": "components and raw materials necessary for the supply of defence products for the purpose of building strategic reserves by participating countries, including stockpiling",
+          "where": "Article 15(6)",
+          "title": "Regulation (EU) 2025/2643",
+          "url": "http://publications.europa.eu/resource/celex/32025R2643"
+        },
+        {
+          "date": "9 October 2026",
+          "iso": "2026-10-09",
+          "measure": "Second selection of strategic projects inside the EU (46 projects).",
+          "quote": "The two projects on magnesium and three on tungsten will contribute to defence and aerospace, while the four projects on rare earth elements will support the permanent magnet value chain.",
+          "where": "press release IP/26/2113",
+          "title": "Commission decision C(2026) 8051",
+          "url": "https://single-market-economy.ec.europa.eu/document/download/efabd887-9c12-4a3d-910e-8433c0f63a81_en?filename=C_2026_8051_F1_ANNEX_EN_V3_P1_5091583.PDF"
+        },
+        {
+          "date": "8 December 2026",
+          "iso": "2026-12-08",
+          "measure": "Second selection of strategic projects outside the EU (19 projects).",
+          "quote": "Four projects focus on the extraction of rare earth elements, which are essential to produce high-performance magnets used in industrial automation, advanced defence equipment, consumer electronics and digital technologies.",
+          "where": "press release IP/26/2712",
+          "title": "Commission decision C(2026) 9950",
+          "url": "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf"
+        }
+      ],
+      "projects": {
+        "note": "Strategic projects in the four selections that concern the page's materials, as listed in the annexes. No selection includes an antimony project.",
+        "rows": [
+          {
+            "material": "Tungsten",
+            "inside_eu": [
+              "El Moto and P6 Metals (Spain), 25 March 2025",
+              "EU APT Tungsten Plant (Spain), Borralha (Portugal) and a project in Italy for copper, cobalt and tungsten, 9 October 2026"
+            ],
+            "outside_eu": [
+              "Tungsten West (United Kingdom), 4 June 2025",
+              "Sisson (Canada), 8 December 2026"
+            ]
+          },
+          {
+            "material": "Gallium",
+            "inside_eu": [
+              "METLEN bauxite, alumina and gallium (Greece), 25 March 2025",
+              "GaRefine recycling and refining (Slovakia), 9 October 2026"
+            ],
+            "outside_eu": []
+          },
+          {
+            "material": "Germanium",
+            "inside_eu": [
+              "Two Umicore projects (Belgium), 25 March 2025",
+              "A project in Poland for copper, germanium and other metals, 9 October 2026"
+            ],
+            "outside_eu": []
+          },
+          {
+            "material": "Titanium metal",
+            "inside_eu": [
+              "LUERN (France) and a titanium-alloy project (Germany), 9 October 2026"
+            ],
+            "outside_eu": []
+          },
+          {
+            "material": "Rare earths for magnets",
+            "inside_eu": [
+              "Five projects in France, Italy, Poland and Sweden, 25 March 2025",
+              "Four projects in France, Germany, Estonia and Finland, 9 October 2026"
+            ],
+            "outside_eu": [
+              "Two projects in Malawi and South Africa, 4 June 2025",
+              "Four projects in Norway, the United Kingdom, Australia and Canada, 8 December 2026"
+            ]
+          },
+          {
+            "material": "Antimony",
+            "inside_eu": [],
+            "outside_eu": []
+          }
+        ]
+      }
+    },
+    "tariff": {
+      "checked": "2026-12-13",
+      "sources": {
+        "cn2026": {
+          "title": "Combined Nomenclature 2026, Commission Implementing Regulation (EU) 2025/1926 of 22 September 2025",
+          "url": "http://publications.europa.eu/resource/celex/32025R1926"
+        },
+        "cn2027": {
+          "title": "Combined Nomenclature 2027, Commission Implementing Regulation (EU) 2026/2163 of 17 September 2026, applying from 1 January 2027",
+          "url": "http://publications.europa.eu/resource/celex/32026R2163"
+        },
+        "hts": {
+          "title": "US Harmonized Tariff Schedule, 2026 Revision 24",
+          "url": "https://hts.usitc.gov/"
+        }
+      },
+      "eu": [
+        {
+          "code": "8112 92 89",
+          "text": "Unwrought gallium; gallium powders",
+          "holds": "Gallium metal only",
+          "source": "cn2026"
+        },
+        {
+          "code": "8112 92 95",
+          "text": "Unwrought germanium; germanium powders",
+          "holds": "Germanium metal only",
+          "source": "cn2026"
+        },
+        {
+          "code": "2825 80 00",
+          "text": "Antimony oxides",
+          "holds": "Antimony oxides only",
+          "source": "cn2026"
+        },
+        {
+          "code": "2830 90 11",
+          "text": "Sulphides of calcium, of antimony or of iron",
+          "holds": "Antimony trisulfide together with calcium and iron sulphides",
+          "source": "cn2026"
+        },
+        {
+          "code": "8505 11 10",
+          "text": "Containing neodymium, praseodymium, dysprosium or samarium (metal permanent magnets)",
+          "holds": "Neodymium-iron-boron and samarium-cobalt together; valid to 31 December 2026",
+          "source": "cn2026"
+        },
+        {
+          "code": "8505 11 20",
+          "text": "Containing a combined weight of 5 % or more of neodymium or praseodymium",
+          "holds": "From 1 January 2027",
+          "source": "cn2027"
+        },
+        {
+          "code": "8505 11 30",
+          "text": "Containing by weight 5 % or more of samarium",
+          "holds": "From 1 January 2027",
+          "source": "cn2027"
+        },
+        {
+          "code": "8505 11 80",
+          "text": "Other",
+          "holds": "From 1 January 2027",
+          "source": "cn2027"
+        }
+      ],
+      "us": [
+        {
+          "code": "8112.92.10.00",
+          "text": "Gallium",
+          "source": "hts"
+        },
+        {
+          "code": "8112.92.60.00",
+          "text": "Germanium: Unwrought",
+          "source": "hts"
+        },
+        {
+          "code": "8505.11.00.50",
+          "text": "Sintered samarium-cobalt",
+          "source": "hts"
+        },
+        {
+          "code": "8505.11.00.70",
+          "text": "Sintered neodymium-iron-boron",
+          "source": "hts"
+        },
+        {
+          "code": "2830.90.90.00",
+          "text": "Other (sulfides); no US line names antimony sulfide",
+          "source": "hts"
+        }
+      ]
     }
   },
   "sources": {

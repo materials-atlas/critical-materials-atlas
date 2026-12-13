@@ -45,8 +45,8 @@ CHAINS = {
         "280530": {"title": "Rare-earth metals, scandium and yttrium", "boundary": "Rare-earth metals; the concentrated separation stage is upstream and not visible in this line."},
     }),
     "nuclear": ("nuclear-chain", "nuclear", {
-        "261210": {"title": "Uranium ores and concentrates", "boundary": "Mined concentrate only; conversion and enrichment are traded as services, invisible in customs data."},
-        "284410": {"title": "Natural uranium and its compounds", "boundary": "Front-end uranium material; the enrichment chokepoint is a service, not a traded good."},
+        "261210": {"title": "Uranium ores and concentrates", "boundary": "Mined concentrate only. Conversion and enrichment are also sold as services; enriched uranium itself is recorded under its own code, 2844.20."},
+        "284410": {"title": "Natural uranium and its compounds", "boundary": "Natural uranium metal and all its compounds in one code, so oxide and hexafluoride are not separated. Enriched uranium has its own code, 2844.20."},
     }),
     "grid": ("grid-chain", "grid", {
         "850422": {"title": "Liquid-dielectric transformers, 650-10,000 kVA", "boundary": "Power transformers; origin is the assembly plant, and the years-long lead time is not visible in trade."},
@@ -61,7 +61,7 @@ CHAINS = {
     }),
     "data_centre": ("data-centre-chain", "data_centre", {
         "847150": {"title": "Automatic data-processing units", "boundary": "Includes servers and other processing units. Customs data do not identify data-centre buyers."},
-        "854231": {"title": "Integrated circuit processors and controllers", "boundary": "Broad chip category. Coverage starts in 2017 in this extract, and the line cannot isolate AI accelerators."},
+        "854231": {"title": "Integrated circuit processors and controllers", "boundary": "Broad chip category. Coverage starts in 2017 in this extract. The six-digit code does not separate AI accelerators from other processors and controllers."},
     }),
     "graphite": ("graphite-chain", "graphite", {
         "250410": {"title": "Natural graphite, powder or flakes", "boundary": "Raw flake; battery-anode-grade spherical graphite is not a separate customs line."},

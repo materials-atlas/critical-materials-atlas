@@ -82,3 +82,10 @@ does not validate the disruption scenarios. Validation against actual
 outages would require verified delivery and uncommitted-capacity schedules,
 contract and waiver eligibility, stage-specific usable stocks, qualified
 fuel supply by design, and delivery dates relative to planned reloads.
+
+## 13 December 2026
+
+The replacement scenarios above, built on assumed stocks and invented interruptions, are superseded by the records
+now on the page: the Supply Agency's deliveries by stage and inventories by chemical form, and the customs and
+delivery record of 2022 to 2026. The scenario section is kept on the page as filed on 24 November 2026, with a
+dated note.

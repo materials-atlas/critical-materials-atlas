@@ -1,100 +1,51 @@
 # Solar manufacturing study
 
-Evidence and model release dated 24 November 2026. The [claim register](PRODUCTION.md)
-records the original claims, source vintages and old file checksums. The
-[study](solar-chain.html) contains the findings and core tables in its
-initial HTML. Its trade year control can explore the checked-in customs series.
+Evidence review rebuilt on 13 December 2026. The [study](solar-chain.html) sets EU customs lines for solar
+modules, cells, wafers, polysilicon, inverters and glass, by stage, member state and origin, beside the plant
+register, published output, parameters as practised and the dated record of the 2022 to 2026 price episode. The
+[claim register](PRODUCTION.md) gives the disposition of every claim of the earlier text. The text filed on
+24 November 2026 is kept unchanged in the page's archive.
 
-## Reproduce the article and model
+## Reproduce
 
 From the repository root:
 
 ```text
 python solar-chain/record_solar.py
-python solar-chain/solar_flow.py
-python -m http.server 8765
+python -m pytest solar-chain -q
 ```
 
-Open [the local study](http://localhost:8765/solar-chain/solar-chain.html).
-The builder reads the [evidence and scenario inputs](evidence_inputs.json),
-the [article template](article.html.in) and the checked-in
-[trade extract](out/solar_trade.json). It writes the static article and the
-[calculated evidence JSON](out/solar_chain.json). The main Atlas copy can
-rebuild the original trade values from raw BACI using `build_chain_trade.py`.
-The same HS02 and HS17 categories are used in this release.
+`record_solar.py` runs offline. It reads `evidence_inputs.json` (figures and quotations transcribed from the
+sources, with a `sources` block), the tables in [data/](data/README.md), `filed_2026-11-24.html.in`,
+`out/solar_trade.json` (world trade by value from BACI, unchanged) and `article.html.in`, and writes
+`out/solar_chain.json` and `solar-chain.html`. It stops with a plain message when a sentence of the page would no
+longer match the data (the list of checks passed is written to the record).
 
-## Scope and units
+`pull_solar_data.py <research folder> <Eurostat cache folder>` rebuilds `data/` from saved Eurostat responses
+and transcriptions kept outside the repository. `solar_flow.py` is the model of the text of 24 November 2026; it
+reads `data/filed_2026-11-24_inputs.json` and is not used by the current page except to reproduce the archived
+figures.
 
-The model follows a single compatible crystalline-silicon route. The IEA
-gives approximate annual stage ratings for Europe in 2025. The illustration
-normalizes the rates to GW-equivalent of module output. This comparison assumes
-compatible facilities and full available nameplate capacity at each listed
-stage. The IEA note omits an ingot rate and does not publish a region-to-country
-bridge or upstream conversion factors. The Fraunhofer EU-27 inventory is
-kept separate. Raw feedstock, non-cell module components, energy, labor and
-finished-module demand are assumed available.
+## Calculations
 
-## Throughput and interruptions
+- **Shares**: a line's China-origin mass (or value) divided by the line's extra-EU total for the period.
+- **Value per kilogram**: statistical value divided by net mass.
+- **Polysilicon grade gap**: China-origin value divided by China-origin mass, against the same for all other
+  origins, summed over the twelve months of the year.
+- **Member states**: each member state's own extra-EU, intra-EU and China-origin declarations; their extra-EU sum
+  is checked against the EU-27 total (within 1%).
+- **Net imports**: extra-EU imports less extra-EU exports of the same line.
+- **Module GW (Modelled)**: net mass x efficiency x 1000 W/m² / module mass per m². Central 22.7% and 11.6 kg/m²
+  (Fraunhofer ISE); each factor changed in turn: 20%, 23.3%, 12.6 kg/m².
+- **Wafer GW (Modelled)**: mass / (thickness x 2.329 g/cm³ / (cell efficiency x 1000 W/m²)). Central 130 µm and
+  25.4%; 110 µm, 150 µm and 23.3% in turn. "A year" multiplies nine months by 12/9.
+- **Silicon inside imported modules (Modelled)**: Modelled GW x 2.0 g/W (IEA PVPS, world, 2025); 2.1 g/W in turn.
+- **Cross-checks (Modelled)**: customs EUR per kg divided by W per kg, against published price indices.
+- **Utilisation**: published output divided by published capacity (a division of two survey figures).
+- **Stock estimates**: transcribed as published; the ratio of two early-2024 estimates is a division.
 
-1. Multiply each annual nameplate rate and each available annual import rate
-   by elapsed months divided by twelve. Opening inventory is a one-time
-   quantity. Each step can make at most its time-scaled capacity or the
-   prior step’s available output multiplied by its assumed yield, whichever
-   is smaller. Qualified inbound supply and a stock draw at that stage are
-   available for the next step. This forward calculation gives the maximum
-   feasible module output for a serial route with no competing uses.
-2. For the annual closed-route ceiling, use zero trade and zero stocks and
-   unit yields. Relax only the unknown ingot constraint. The remaining
-   minimum is 1.5 GW-equivalent per year. Division by 33 gives about 4.5%
-   of nominal module capacity. Enforcing an ingot or other omitted limit
-   can only lower this ceiling for the same route.
-3. The six-month open example assumes an annual wafer import rate of 8.5
-   GW-equivalent. This is the rate that fills 10 GW/year of cell capacity
-   alongside 1.5 GW/year of domestic wafers at the point assumptions.
-   Point cases assume that the entire imported wafer lane is exposed and
-   1.5 GW/year of operable ingot capacity feeds domestic wafers. All
-   conversions use unit yields. Other kinds of imports, including qualified
-   cells, are excluded from the wafer experiment.
-4. The shocks remove half or all of the exposed China-origin wafer supply
-   for the horizon. Replacement shipments restore the stated fraction of
-   the lost input. Opening stocks cover up to the remaining shortfall.
-   The buffered illustration replaces half the lost input and makes 0.5
-   GW-equivalent of stock available. Stocks are not annualized.
-5. Scenario ranges vary the route’s China-origin share from 0 to 100% and
-   the available ingot rate from zero to 1.5 GW/year. The paired differences
-   use the open case with the same ingot rate and origin share. These
-   endpoints are sensitivity assumptions. They carry no statistical
-   probabilities and describe no observed sourcing mix.
+## Not done
 
-The reported stage limits are capacity constraints active at the illustrative
-point. More than one may be active at the same time. A small increase to one
-stage can therefore have zero marginal gain. The policy calculation uses
-80% of the open point output as a common physical target. Integrated capacity,
-replacement shipments and stocks achieve that target only if the assumed
-compatible wafer quantities are available on time.
-
-## Evidence needed for a real disruption estimate
-
-The public inputs do not establish how much of IEA’s Europe capacity can
-operate, how it converts across factories, or which companies can replace
-which wafer supplies. Estimating actual losses or the cost of achieving
-resilience needs same-region ingot and wafer capacity, plant utilization and
-yields, qualified input flows and contracts, inventory, costs and replacement
-lead times. The assessment ends at factory output. It does not estimate
-installed capacity, electricity generation or disruption probabilities.
-
-## Sourcing and capacity sensitivity, 24 November 2026
-
-The addendum uses the same severe interruption and holds the assumed
-pre-shock wafer import rate, wafer nameplate, yields and horizon fixed.
-Columns vary the China-origin share of the assumed import lane, with that
-share entirely lost. Rows vary the usable ingot rate from zero to the
-rate needed to fill domestic wafer nameplate. Each cell is module output
-over the horizon, in GW-equivalent. The grid explores the assumed range.
-
-The separate EU-27 calculation uses only Fraunhofer’s August 2025 inventory.
-Its two cases assume no qualified wafer arrivals or enough arrivals to
-fill the reported operating cell rate. Both assume no stocks or other
-imported intermediates, full use of compatible active lines and unit yields.
-These are boundary cases, with no observed importer share or arrival rate.
-The same builder writes both calculations to the evidence JSON.
+No figure in watts is measured: EU customs carry no watt unit for cells or modules. No disruption scenario is
+modelled: the episode is shown from the record. Plants are not linked to import declarations: customs data name
+no importer.

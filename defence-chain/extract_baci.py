@@ -18,7 +18,7 @@ BATCHES = [
 CODES = {
     "811292": {"title": "Gallium, germanium, indium etc. (unwrought basket)", "boundary": "Shared 'other minor metals' basket — gallium and germanium cannot be separated; not defence-specific."},
     "811010": {"title": "Antimony, unwrought; powders", "boundary": "Refined antimony metal; excludes trioxide and ammunition end-use."},
-    "810194": {"title": "Tungsten, unwrought; powders", "boundary": "Metal/powder as traded; penetrator and carbide end-use invisible."},
+    "810194": {"title": "Tungsten, unwrought (incl. bars and rods obtained simply by sintering)", "boundary": "Unwrought metal as traded; tungsten powders are a separate code (810110); penetrator and carbide end-use invisible."},
     "850511": {"title": "Permanent magnets, metal (incl. rare-earth NdFeB)", "boundary": "All permanent-magnet uses; defence share not separable."},
     "810320": {"title": "Tantalum, unwrought; powders", "boundary": "Metal/powder; capacitor and defence end-use invisible."},
 }

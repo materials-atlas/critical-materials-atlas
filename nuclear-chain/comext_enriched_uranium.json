@@ -1,0 +1,682 @@
+{
+ "dataset": "Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8",
+ "updated": "2026-11-13T11:00:00+0100",
+ "queries": [
+  "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=A&flow=1&product=28442035&indicators=QUANTITY_IN_100KG&indicators=VALUE_IN_EUROS&time=2022&time=2023&time=2024&time=2025&reporter=EU27_2020",
+  "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=A&flow=1&product=28442035&indicators=QUANTITY_IN_100KG&indicators=VALUE_IN_EUROS&time=2022&time=2023&time=2024&time=2025&reporter=AT&reporter=BE&reporter=BG&reporter=HR&reporter=CY&reporter=CZ&reporter=DK&reporter=EE&reporter=FI&reporter=FR&reporter=DE&reporter=GR&reporter=HU&reporter=IE&reporter=IT&reporter=LV&reporter=LT&reporter=LU&reporter=MT&reporter=NL&reporter=PL&reporter=PT&reporter=RO&reporter=SK&reporter=SI&reporter=ES&reporter=SE&partner=EXT_EU27_2020&partner=INT_EU27_2020"
+ ],
+ "product": "28442035",
+ "product_label": "Uranium enriched in U 235 and its compounds; alloys, dispersions incl. cermets, ceramic products and mixtures containing uranium enriched in U 235 {Euratom} (excl. ferro-uranium)",
+ "flow": "imports",
+ "importers": "the 27 member states (EU27_2020)",
+ "years": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "units": {
+  "kg": "net mass of the product, kilograms (published in 100 kg)",
+  "eur": "statistical value, euros"
+ },
+ "partner_definition": "country of origin for imports from outside the EU; member state of consignment for arrivals from other member states",
+ "extra_eu_total": {
+  "2022": {
+   "kg": 984468,
+   "eur": 1219173256
+  },
+  "2023": {
+   "kg": 839118,
+   "eur": 1484851705
+  },
+  "2024": {
+   "kg": 734390,
+   "eur": 1653866207
+  },
+  "2025": {
+   "kg": 1270556,
+   "eur": 1634719130
+  }
+ },
+ "arrivals_from_member_states_total": {
+  "2022": {
+   "kg": 525312,
+   "eur": 568655635
+  },
+  "2023": {
+   "kg": 647574,
+   "eur": 939200701
+  },
+  "2024": {
+   "kg": 627310,
+   "eur": 1214085796
+  },
+  "2025": {
+   "kg": 734864,
+   "eur": 1513893386
+  }
+ },
+ "extra_eu_by_origin": {
+  "AU": {
+   "name": "Australia",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 27141,
+    "eur": 86842972
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "CA": {
+   "name": "Canada",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 6341,
+    "eur": 4062325
+   },
+   "2024": {
+    "kg": 55169,
+    "eur": 159997687
+   },
+   "2025": {
+    "kg": 41804,
+    "eur": 119538791
+   }
+  },
+  "CH": {
+   "name": "Switzerland (incl. Liechtenstein 'LI' -> 1994)",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 2651
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "CN": {
+   "name": "China",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 12024,
+    "eur": 28682240
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "2022": {
+    "kg": 440817,
+    "eur": 606846545
+   },
+   "2023": {
+    "kg": 378309,
+    "eur": 707771080
+   },
+   "2024": {
+    "kg": 399331,
+    "eur": 1067665607
+   },
+   "2025": {
+    "kg": 419296,
+    "eur": 929636372
+   }
+  },
+  "JP": {
+   "name": "Japan",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 60216
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "KR": {
+   "name": "Korea, Republic of (South Korea)",
+   "2022": {
+    "kg": 0,
+    "eur": 167
+   },
+   "2023": {
+    "kg": 3,
+    "eur": 965
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "QW": {
+   "name": "Countries and territories not specified within the framework of extra-Union trade",
+   "2022": {
+    "kg": 40356,
+    "eur": 62285817
+   },
+   "2023": {
+    "kg": 122383,
+    "eur": 166843935
+   },
+   "2024": {
+    "kg": 87607,
+    "eur": 131157503
+   },
+   "2025": {
+    "kg": 137693,
+    "eur": 188330944
+   }
+  },
+  "RU": {
+   "name": "Russian Federation (Russia)",
+   "2022": {
+    "kg": 431471,
+    "eur": 452964951
+   },
+   "2023": {
+    "kg": 252722,
+    "eur": 429515027
+   },
+   "2024": {
+    "kg": 147076,
+    "eur": 169972584
+   },
+   "2025": {
+    "kg": 644464,
+    "eur": 312181494
+   }
+  },
+  "US": {
+   "name": "United States (incl. Navassa Island (part of 'UM') from 1995 -> 2000)",
+   "2022": {
+    "kg": 71824,
+    "eur": 97075776
+   },
+   "2023": {
+    "kg": 40195,
+    "eur": 61130510
+   },
+   "2024": {
+    "kg": 45207,
+    "eur": 125012610
+   },
+   "2025": {
+    "kg": 27299,
+    "eur": 85031529
+   }
+  }
+ },
+ "by_importing_member_state": {
+  "BE": {
+   "name": "Belgium (incl. Luxembourg 'LU' -> 1998)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 344,
+     "eur": 3018477
+    },
+    "2023": {
+     "kg": 3178,
+     "eur": 2619942
+    },
+    "2024": {
+     "kg": 1595,
+     "eur": 3877602
+    },
+    "2025": {
+     "kg": 5,
+     "eur": 1314928
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 32848,
+     "eur": 21496418
+    },
+    "2023": {
+     "kg": 64764,
+     "eur": 99199903
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "FR": {
+   "name": "France (incl. Saint Barthélemy 'BL' -> 2012; incl. French Guiana 'GF', Guadeloupe 'GP', Martinique 'MQ', Réunion 'RE' from 1997; incl. Mayotte 'YT' from 2014)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 432505,
+     "eur": 515988640
+    },
+    "2023": {
+     "kg": 372322,
+     "eur": 625367335
+    },
+    "2024": {
+     "kg": 153193,
+     "eur": 198238309
+    },
+    "2025": {
+     "kg": 320182,
+     "eur": 395853539
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 31352,
+     "eur": 25979510
+    },
+    "2023": {
+     "kg": 38154,
+     "eur": 45717166
+    },
+    "2024": {
+     "kg": 106747,
+     "eur": 239233339
+    },
+    "2025": {
+     "kg": 127387,
+     "eur": 245949426
+    }
+   }
+  },
+  "DE": {
+   "name": "Germany (incl. German Democratic Republic 'DD' from 1991)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 47532,
+     "eur": 41771475
+    },
+    "2023": {
+     "kg": 79608,
+     "eur": 160082940
+    },
+    "2024": {
+     "kg": 137231,
+     "eur": 274508508
+    },
+    "2025": {
+     "kg": 174752,
+     "eur": 169991309
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 119526,
+     "eur": 136103526
+    },
+    "2023": {
+     "kg": 95731,
+     "eur": 150417041
+    },
+    "2024": {
+     "kg": 173600,
+     "eur": 252345888
+    },
+    "2025": {
+     "kg": 146399,
+     "eur": 360288898
+    }
+   }
+  },
+  "HU": {
+   "name": "Hungary",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 1793
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "IE": {
+   "name": "Ireland (Eire)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 3,
+     "eur": 44
+    },
+    "2023": {
+     "kg": 598,
+     "eur": 7604
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 6,
+     "eur": 76
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "IT": {
+   "name": "Italy (incl. San Marino 'SM' -> 1993)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 1,
+     "eur": 10000
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "LV": {
+   "name": "Latvia",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 1,
+     "eur": 17
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "NL": {
+   "name": "Netherlands",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 86493,
+     "eur": 55242510
+    },
+    "2023": {
+     "kg": 18089,
+     "eur": 3180730
+    },
+    "2024": {
+     "kg": 7233,
+     "eur": 3459195
+    },
+    "2025": {
+     "kg": 411752,
+     "eur": 19881996
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 36,
+     "eur": 68927
+    },
+    "2024": {
+     "kg": 19,
+     "eur": 43001
+    },
+    "2025": {
+     "kg": 20,
+     "eur": 28562
+    }
+   }
+  },
+  "RO": {
+   "name": "Romania",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 8
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "ES": {
+   "name": "Spain (incl. Canary Islands 'XB' from 1997)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 267831,
+     "eur": 436092702
+    },
+    "2023": {
+     "kg": 230139,
+     "eur": 486819235
+    },
+    "2024": {
+     "kg": 263142,
+     "eur": 797376045
+    },
+    "2025": {
+     "kg": 285576,
+     "eur": 860155857
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 1413,
+     "eur": 1218934
+    },
+    "2025": {
+     "kg": 20699,
+     "eur": 20913112
+    }
+   }
+  },
+  "SE": {
+   "name": "Sweden",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 149760,
+     "eur": 167059408
+    },
+    "2023": {
+     "kg": 135184,
+     "eur": 206773919
+    },
+    "2024": {
+     "kg": 171996,
+     "eur": 376406548
+    },
+    "2025": {
+     "kg": 78282,
+     "eur": 187519607
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 341585,
+     "eur": 385066181
+    },
+    "2023": {
+     "kg": 448889,
+     "eur": 643797664
+    },
+    "2024": {
+     "kg": 345531,
+     "eur": 721244634
+    },
+    "2025": {
+     "kg": 440359,
+     "eur": 886713388
+    }
+   }
+  }
+ }
+}

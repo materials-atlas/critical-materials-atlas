@@ -15,6 +15,9 @@
   th[scope="row"] { font-weight: 600; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  figure.plot { margin: 1.25rem 0; }
+.table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
 </style>
 </head>
 <body>
@@ -26,11 +29,16 @@
   <div class="eyebrow">Defence supply chains · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">25 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
   <p>This note asks what production shares, import origins and historical export controls can establish about selected materials used across civilian and defence industries. It examines five material groups that illustrate mining, refining or component production with documented controls. The selection serves as a set of examples. It gives no ranking of all industrial inputs.</p>
   <p><strong>Finding.</strong> China-origin imports of selected antimony products fell steeply in the EU series after the 2024 controls. The EU total for the same basket held up while customs unit values rose. The separate US series shows a fall in total imports. These changes describe aggregate markets. The records give no purchase volumes or output effects for individual defence programmes. <a href="../export-controls">Atlas export-controls study</a>.</p>
+  <h2 id="findings">Findings added on 13 December 2026</h2>
+  <p>Each finding gives its figure and the class of its source. The sections below give the tables.</p>
+  <ul>
+$findings
+  </ul>
 
   <h2>Production shares describe separate stages</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Production shares by material and stage">
@@ -58,6 +66,45 @@ $history_rows
   <h2>Trade exposure has a different denominator</h2>
   <p><strong>EU magnet imports.</strong> For CN 85051110 in 2024, China accounted for <strong>$magnet_mass by mass</strong> ($magnet_china_kg of $magnet_total_kg kg) and <strong>$magnet_value by value</strong> of extra-EU imports. The code covers metal permanent magnets and magnet blanks containing specified rare earths, including neodymium, praseodymium, dysprosium or samarium. Its scope differs from the IEA’s sintered magnet production series. It groups several chemistries and serves many end uses. $comext <a href="../magnet-chain/magnet-chain">Atlas magnet study</a>.</p>
   <p><strong>US antimony market.</strong> USGS estimates net import reliance at $import_reliance of apparent consumption in 2025. The numerator is imports minus exports of oxide and unwrought metal or powder. This measures the market’s reliance on imports from all sources. It gives no defence procurement share. The public USGS stockpile table lists potential transactions. Estimating coverage would require data on usable inventories and the rate of consumption. $mcs_antimony</p>
+  <p><strong>Magnets by chemistry</strong> (added 13 December 2026). The EU line used above, CN 8505 11 10, ends on 31 December 2026. From 1 January 2027 the Combined Nomenclature has three lines: 8505 11 20 “Containing a combined weight of 5 % or more of neodymium or praseodymium”, 8505 11 30 “Containing by weight 5 % or more of samarium” and 8505 11 80 “Other”. The series above cannot be continued under one code, and from 2027 magnets containing 5% or more samarium can be followed on their own. The US schedule already separates them: 8505.11.00.50 “Sintered samarium-cobalt” and 8505.11.00.70 “Sintered neodymium-iron-boron”. In 2025 US imports under the first were worth USD $us_smco_2025 million, $us_smco_cn_2025 of it from China; under the second USD $us_ndfeb_2025 million, $us_ndfeb_cn_2025 from China (January to September 2026: $us_smco_cn_2026 and $us_ndfeb_cn_2026). These are shares of customs value; the US Census figures were downloaded for the magnet study, with the key its interface requires. Magnets built into motors and other goods are declared under those goods’ lines and are not in any of these figures; the magnet study gives the detail and a Modelled estimate of that mass. <a href="http://publications.europa.eu/resource/celex/32026R2163">Combined Nomenclature 2027, Regulation (EU) 2026/2163</a>. <a href="../magnet-chain/magnet-chain#measure">Atlas magnet study: what the customs line measures</a>.</p>
+
+  <h2 id="gallium-germanium">Gallium and germanium, line by line</h2>
+  <p class="byline">Added 13 December 2026</p>
+  <p>The world trade table at the foot of the page uses HS 8112.92, which holds several minor metals. The EU and US schedules separate the two metals: CN 8112 92 89 “Unwrought gallium; gallium powders” and CN 8112 92 95 “Unwrought germanium; germanium powders”; in the US, 8112.92.10.00 “Gallium” and 8112.92.60.00 “Germanium: Unwrought”. The figures below use the two EU lines: imports of the EU-27 from outside the EU, by declared origin, net mass and statistical value, monthly from January 2022 to $gg_last (Eurostat Comext, update of 13 November 2026). Oxides, wafers and other compounds are declared under other lines, and germanium dioxide shares CN 2825 60 00 with zirconium dioxide, so these are figures for the metals only. Declared origin is the origin of the metal as shipped, not of its ore. <a href="https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en">Eurostat Comext</a>. <a href="data/ga_ge_monthly.csv">Download the monthly series by origin (CSV)</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Gallium and germanium imports by year">
+    <table>
+      <caption>Who supplied the EU’s gallium and germanium metal? Extra-EU imports, tonnes; China’s share of the mass; unit value in EUR per kg; the three largest other origins, tonnes.</caption>
+      <thead><tr><th scope="col">Period</th><th scope="col" class="n">Gallium, t</th><th scope="col" class="n">China</th><th scope="col" class="n">EUR/kg</th><th scope="col">Other origins, t</th><th scope="col" class="n">Germanium, t</th><th scope="col" class="n">China</th><th scope="col" class="n">EUR/kg</th><th scope="col">Other origins, t</th></tr></thead>
+      <tbody>
+$gg_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Gallium.</strong> Imports fell from $ga_2022 tonnes in 2022 to $ga_2023 in 2023, and China’s share of the mass from $ga_cn_2022 to $ga_cn_2023. It was $ga_cn_2025 in 2025 and $ga_cn_2026 in the first nine months of 2026. Canada and Russia are the other regular origins. Two member states account for almost all of it. The Netherlands imported $ga_nl_cn_2022 tonnes from China in 2022 and none in 2025. Germany imported $ga_de_cn_2025 tonnes from China in 2025 and took $ga_de_share_2025 of all EU gallium imports that year. <strong>Germanium.</strong> Imports peaked at $ge_2024 tonnes in 2024, when Belgium alone took $ge_be_2024 tonnes, $ge_be_cn_2024 of it from China. In 2025 EU imports were $ge_2025 tonnes, $ge_cn_2025 from China, and Belgium’s imports from China were $ge_be_cn_2025 tonnes; in January to September 2026 they were $ge_be_cn_2026 kg. The unit value of germanium imports rose from EUR $ge_uv_2023 per kg in 2023 to EUR $ge_uv_2026 in January to September 2026; a unit value moves with prices and with the mix of purities and forms in the line. The EU also exports both metals: $ga_exp_2025 tonnes of gallium and $ge_exp_2025 tonnes of germanium in 2025.</p>
+  <figure class="plot"><div class="plot-wrap table-wrap" tabindex="0" role="region" aria-label="Quarterly gallium and germanium imports chart">
+$gg_chart
+  </div>
+  <figcaption class="note">How did quarterly imports move around China’s measures? Extra-EU imports by quarter, tonnes, China origin (navy) and other origins (teal); the figure above each bar is the quarter’s total. Dashed lines: licensing in force on 1 August 2023; announcement 46 of 3 December 2024, whose second paragraph concerns exports to the United States; its suspension on 9 November 2025. Monthly figures are lumpy: single shipments of a few tonnes make up a month.</figcaption></figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Gallium and germanium imports around the licensing">
+    <table>
+      <caption>What did the EU import in the year before China’s licensing and in each year after it? Averages over twelve months, kg a month, and unit value in EUR per kg. Announcement 23 was issued on 3 July 2023 and licensing took effect on 1 August 2023; July 2023 is left out.</caption>
+      <thead><tr><th scope="col">Twelve months</th><th scope="col" class="n">Gallium, all origins</th><th scope="col" class="n">Gallium, China</th><th scope="col" class="n">Gallium EUR/kg</th><th scope="col" class="n">Germanium, all origins</th><th scope="col" class="n">Germanium, China</th><th scope="col" class="n">Germanium EUR/kg</th></tr></thead>
+      <tbody>
+$gg_window_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The windows describe the record; they do not show why it moved. The record does not separate the effect of licensing from demand, stocks or prices, and it does not show who the buyers are. Announcement 46 of December 2024 concerns exports to the United States; the fall in EU germanium imports from China came in 2025.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Gallium and germanium imports by member state">
+    <table>
+      <caption>Which member states import the two metals? Imports from outside the EU, tonnes, with imports from China in brackets.</caption>
+      <thead><tr><th scope="col">Metal and member state</th>$gg_member_years</tr></thead>
+      <tbody>
+$gg_member_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Production in Europe.</strong> Eurostat’s sold-production figures cannot be used here. Germany’s published figure is identical under the gallium code (24.45.30.73) and the germanium code (24.45.30.79) in 2023, 2024 and 2025, for example $prodcom_dup_kg kg and EUR $prodcom_dup_eur in 2025, so at least one of the two does not hold what its label says; Belgium’s germanium figure is confidential. The plants are in the <a href="#plants">register below</a>.</p>
 
   <h2 id="pathways">What public sources document, material by material</h2>
   <p class="byline">Added 25 November 2026</p>
@@ -86,7 +133,7 @@ $pathway_rows
   <h2>What happened around the antimony controls?</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Dates and scope of export controls">
     <table>
-      <caption>Policy timeline through 25 November 2026.</caption>
+      <caption>Policy timeline through 25 November 2026; dates checked against the MOFCOM texts on 13 December 2026, when the first row was added.</caption>
       <thead><tr><th scope="col">Date</th><th scope="col">Measure</th><th scope="col">Source</th></tr></thead>
       <tbody>
 $policy_rows
@@ -104,7 +151,7 @@ $episode_rows
       </tbody>
     </table>
   </div>
-  <p>The EU series uses Eurostat extra-EU imports and excludes UK and Northern Ireland partner codes, following the filed Atlas analysis. Its basket covers ore and concentrates plus unwrought material, scrap and articles. The US Census series covers general imports of unwrought material, scrap and articles. Oxide is outside both baskets. Unit values are declared value divided by reported weight. They change with prices, product mix and reporting. <a href="../export-controls">Filed analysis and customs definitions</a>. <a href="out/defence_antimony_monthly.csv">Download the monthly series (CSV)</a>.</p>
+  <p>The EU series uses Eurostat extra-EU imports and excludes UK and Northern Ireland partner codes, following the filed Atlas analysis. Its basket covers ore and concentrates plus unwrought material, scrap and articles. The EU total therefore adds the weight of ore and concentrates to the weight of metal, and the rows marked “of which” show the parts. Ore and concentrates, counted at the weight of the concentrate, were $ore_share_early of the tonnage in the earlier window and $ore_share_late in the later one, so the mix of the basket did not shift between the windows. The US Census series covers general imports of unwrought material, scrap and articles. Oxide is outside both baskets. Unit values are declared value divided by reported weight. They change with prices, product mix and reporting. <a href="../export-controls">Filed analysis and customs definitions</a>. <a href="out/defence_antimony_monthly.csv">Download the monthly series (CSV)</a>.</p>
   <figure style="margin:1.25rem 0">
     <div class="table-wrap" tabindex="0" role="region" aria-label="Monthly antimony trade chart">
       <a href="out/defence_antimony_monthly.png"><img src="out/defence_antimony_monthly.png" width="1500" height="1125" loading="lazy" style="display:block;width:100%;min-width:42rem;height:auto" alt="Monthly EU and US antimony imports and customs unit values from August 2022 to September 2025. China-origin volumes fell in both series. EU total volumes held up and US total volumes fell. Unit values rose in each market. The table and CSV give the figures."></a>
@@ -114,9 +161,33 @@ $episode_rows
   <p>The two windows are descriptive. EU imports from China and total US imports were already falling before the announcement. The December US-specific measures overlap the later window. The records support a fall in direct imports from China and different changes in the two observed market totals. They leave demand, stocks, the causes of the changes and military end use unresolved.</p>
   <p><strong>Price reports.</strong> USGS lists annual antimony metal benchmark averages of $price_2024 and $price_2025 per pound for 2024 and 2025, respectively, in its February 2026 edition. The November outlook gives approximate annual averages of $outlook_2024 and $outlook_2025 and an end-April 2026 spot observation of about $april_spot per pound. The annual figures come from different publications and the spot quote is a point in time. $mcs_antimony $outlook</p>
 
+  <h3 id="antimony-forms">Antimony by form, and where trisulfide sits</h3>
+  <p class="byline">Added 13 December 2026</p>
+  <p>The filed EU basket leaves out antimony oxide. The rows marked “not in the basket” in the table above add it, with the same windows and selection (extra-EU imports, United Kingdom and Northern Ireland partners left out). Imports of antimony oxides from China fell from $ox_cn_early to $ox_cn_late tonnes a month between the two windows, while imports from all origins rose from $ox_early to $ox_late tonnes a month; the unit value went from about EUR $ox_uv_early to $ox_uv_late per kg. The table below gives the four lines by calendar year.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Antimony imports by form">
+    <table>
+      <caption>In what form does antimony enter the EU? Extra-EU imports by customs line, tonnes (net mass; ore at the weight of the concentrate), with China’s share of the mass and the unit value. All partners outside the EU, the United Kingdom included.</caption>
+      <thead><tr><th scope="col">Customs line</th>$forms_years</tr></thead>
+      <tbody>
+$forms_rows
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Europe converts metal into oxide.</strong> EU sold production of antimony oxides was $ox_prod_2022 tonnes in 2022, $ox_prod_2023 in 2023, $ox_prod_2024 in 2024 and about $ox_prod_2025 in 2025 (rounded by Eurostat; the product code changed in 2025). In 2025 the EU exported $ox_exp_2025 tonnes of antimony oxides and imported $ox_imp_2025. One plant in the register below, in Belgium, states an oxide “output potential” of about 18,000 tonnes a year and says China supplies less than 5% of its metal (company statements). <a href="https://ec.europa.eu/eurostat/web/prodcom">Eurostat PRODCOM</a>.</p>
+  <p><strong>Antimony trisulfide</strong>, the form used in primers and named in the qualification case above, has no line of its own. In the EU it is declared under CN 2830 90 11 “Sulphides of calcium, of antimony or of iron”. That line brought in $sul_t_2025 tonnes in 2025 at EUR $sul_uv_2025 per kg, against EUR $metal_uv_2025 per kg for unwrought antimony; at that unit value most of the line’s mass is unlikely to be antimony trisulfide, but the record does not give the split. Its imports were $sul_early tonnes a month in the earlier window and $sul_late in the later one. The US schedule has no line that names antimony sulfide; it falls by elimination in 2830.90.90.00 “Other”, which is a reading of the schedule, not its text. No European maker of antimony trisulfide was found in the sources read.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs lines named on this page">
+    <table>
+      <caption>Which customs lines hold the forms discussed on this page? Legal texts, opened 13 December 2026.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Text</th><th scope="col">What it holds</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$line_rows
+      </tbody>
+    </table>
+  </div>
+
   <h2 id="replacement">What could replace Chinese supply</h2>
   <p class="byline">Added 25 November 2026</p>
-  <p>Three things bear on how fast a buyer could do without Chinese material: who else produces it, what can be used in its place, and what stock or new capacity exists. US law adds a constraint. The sourcing statute names four nations, China, Russia, North Korea and Iran. For the materials it covers, supply from the other three is barred as well, subject to waivers and to exceptions that include commercial off-the-shelf items and electronic devices. Until 2027 the bar applies to where a material is melted or produced. The table below is mine output, which the statute reaches from 1 January 2027. $pw_law $pw_pl</p>
+  <p>Three things bear on how fast a buyer could do without Chinese material: who else produces it, what can be used in its place, and what stock or new capacity exists. US law adds a constraint. The sourcing statute names four nations, China, Russia, North Korea and Iran. For the materials it covers, supply from the other three is barred as well, subject to waivers and to exceptions that include commercial off-the-shelf items and electronic devices. Until 2027 the bar applies to where a material is melted or produced. The table below gives mine output, which the statute reaches from 1 January 2027, and for gallium primary production. $pw_law $pw_pl</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Supply outside China and the other named nations">
     <table>
       <caption>Production by group of countries, tonnes, USGS estimates. The total is the sum of the rows USGS lists and can differ slightly from its rounded world total. “Other named nations” are Russia, North Korea and Iran.</caption>
@@ -139,10 +210,65 @@ $replace_rows
   <p><span class="conf estimate">Modelled</span> The fiscal 2025 purchase ceiling for antimony, $sb_ceiling tonnes, equals about $sb_days days of US apparent consumption in 2024, which was $sb_cons tonnes, and about $sb_days_2025 days on the estimate of $sb_cons_2025 tonnes for 2025. The plan states a ceiling for purchases. The quantity held is not in the sources read. No source read gives the time needed to qualify a new supplier of any of the five materials. The Government Accountability Office reports that, according to officials, funding a company's qualification application costs between USD 250,000 and 3 million depending on the material. $pw_dla $pw_gao_stockpile</p>
 
   <h3 id="adjustment">How the two antimony markets adjusted</h3>
-  <p>The import record above is the one place on this page where an adjustment can be observed. In the EU series, imports from China fell by $eu_china tonnes a month between the two windows and imports from other origins rose by $eu_other tonnes. The total rose slightly, and the unit value of the basket rose about fourfold. In the US series imports from other origins fell as well, by $us_other tonnes a month, in addition to $us_china tonnes from China. That series covers a small part of the US market. It leaves out antimony oxide, which moved the other way: USGS gives US oxide imports of $sb_ox_2024 tonnes in 2024 and an estimated $sb_ox_2025 tonnes in 2025, while imports of unwrought metal and powder went from $sb_un_2024 to $sb_un_2025 tonnes. For the metal, the record does not show whether US buyers could not obtain material, drew on stocks or used less. Neither series separates military from civil buyers. $pw_usgs_sb</p>
+  <p>The antimony import record above is one place on this page where an adjustment can be observed; the gallium and germanium records added on 13 December 2026 are another. In the EU series, imports from China fell by $eu_china tonnes a month between the two windows and imports from other origins rose by $eu_other tonnes. The total rose slightly, and the unit value of the basket rose about fourfold. In the US series imports from other origins fell as well, by $us_other tonnes a month, in addition to $us_china tonnes from China. That series covers a small part of the US market. It leaves out antimony oxide, which moved the other way: USGS gives US oxide imports of $sb_ox_2024 tonnes in 2024 and an estimated $sb_ox_2025 tonnes in 2025, while imports of unwrought metal and powder went from $sb_un_2024 to $sb_un_2025 tonnes. For the metal, the record does not show whether US buyers could not obtain material, drew on stocks or used less. Neither series separates military from civil buyers. $pw_usgs_sb</p>
+
+  <h2 id="plants">Europe’s own plants for these materials</h2>
+  <p class="byline">Added 13 December 2026</p>
+  <p>The table of capacity outside China above names one European plant. This register lists the European plants found for the page’s materials, with titanium added: operator, place, stage, status with its date, capacity and output kept apart, and the origin of the feed where it is published. Capacity comes from the facilities tables of the USGS Minerals Yearbook country chapters for 2024 (official statistic, often an estimate) or from the operators (company statement). Plant output is rarely published; where only a national figure exists the register says so. The list covers the plants found in the sources read and is not a census.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Register of European plants">
+    <table>
+      <caption>Which plants in Europe mine, refine or make these materials, and how much do they make? Capacity is what a plant could produce; output is what it produced. Figures in tonnes a year unless stated.</caption>
+      <thead><tr><th scope="col" style="min-width:12rem">Material, operator, place</th><th scope="col">Stage</th><th scope="col">Status</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Feed and sources</th></tr></thead>
+      <tbody>
+$plant_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Output is published for one mine’s quarter and, through the national total, for the Austrian mine. The register has no plant output for gallium, germanium, antimony oxide or magnets. No operating antimony mine in the EU was found in the USGS country chapters read. Of the US plants in the earlier table, the stated magnet capacity of about 1,000 tonnes a year remains a company statement: no output in tonnes of finished magnets was found.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Tungsten by form">
+    <table>
+      <caption>Where in the tungsten chain does the EU trade and produce? Extra-EU imports, China’s share of their mass, extra-EU exports and EU sold production, 2025, tonnes.</caption>
+      <thead><tr><th scope="col" style="min-width:12rem">Customs line</th><th scope="col" class="n">Imports</th><th scope="col" class="n">China</th><th scope="col" class="n">Exports</th><th scope="col">Sold production (PRODCOM)</th></tr></thead>
+      <tbody>
+$tw_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The EU exports far more tungsten ore than it imports, and makes tungsten powders and carbide in Austria, Germany and other member states; tungstates, the intermediate between ore and metal, come mostly from China. Masses are gross product weights, not tungsten content. Eurostat’s production figures for the EU are rounded and several member states’ figures are confidential. <a href="https://ec.europa.eu/eurostat/web/prodcom">Eurostat PRODCOM</a>. <a href="https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en">Eurostat Comext</a>.</p>
+
+  <h2 id="eu-measures">EU measures on raw materials for defence</h2>
+  <p class="byline">Added 13 December 2026</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU measures">
+    <table>
+      <caption>What has the EU adopted on raw materials for defence, and when? Quotations from the documents.</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Measure</th><th scope="col">What it says</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$measure_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The ammunition target of 2 million shells a year by the end of 2025 is a target; no Commission document read states that it was reached. The press release of 25 March 2025 counts three tungsten projects among the 47; its annex names two.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Strategic projects by material">
+    <table>
+      <caption>Which strategic projects under the Critical Raw Materials Act concern the page’s materials? Selections of 25 March 2025, 4 June 2025, 9 October 2026 and 8 December 2026.</caption>
+      <thead><tr><th scope="col">Material</th><th scope="col">Inside the EU</th><th scope="col">Outside the EU</th></tr></thead>
+      <tbody>
+$project_rows
+      </tbody>
+    </table>
+  </div>
 
   <h2>What the evidence can support</h2>
   <p>Global shares show where production occurs. Import origins show where an importing market buys a customs category. Recovery is a separate question about usable supply, inventories and time. Public procurement data have limited coverage of material and lower-tier supplier origins, as documented by the US Government Accountability Office. The evidence supports the market findings above. Programme-specific exposure, stock coverage and production losses require separate evidence. $gao</p>
+
+  <h2 id="unknown">What is not known</h2>
+  <ul>
+    <li>Who in the EU bought the gallium, germanium and antimony, and for what use: customs records name the importing member state, not the buyer or the end use.</li>
+    <li>How much antimony trisulfide crosses the EU border: its EU line also holds calcium and iron sulphides, the US schedule has no line for it, and the member states’ own finer national subdivisions were not checked.</li>
+    <li>Output of most European plants, and of the US magnet plants named above: operators publish capacity, money or percentage changes, not tonnes.</li>
+    <li>Gallium and germanium inside imported compounds, wafers, lenses and equipment: these are declared under other lines, some of them baskets, and are not in the figures above.</li>
+    <li>Sold production of gallium and germanium in the EU: the published German figures repeat under both codes and the Belgian figure is confidential.</li>
+  </ul>
 
   <h2>Customs context for the selected materials</h2>
   <p>BACI gives nominal values for traded product groups. HS 811292 in this vintage combines several minor metals. HS 850511 groups metal permanent magnets. Neither heading isolates the individual material, grade or final end use. Compare observations within the same definition. The extract uses HS02 through 2016 and HS17 from 2017. $hs_minor $baci</p>
@@ -158,6 +284,8 @@ $trade_rows
       </table>
     </div>
   </div>
+  <p class="note"><strong>Correction, 12 December 2026.</strong> The table above labelled code 810194 “Tungsten, unwrought; powders” and described it as “Unwrought tungsten and powders”. The code holds unwrought tungsten, including bars and rods obtained simply by sintering. Tungsten powders are a separate code, 810110, which the table does not include. The figures were those of 810194 throughout and are unchanged. In the antimony table, the EU total is now shown with its parts, because it adds ore and concentrates to metal. <a href="https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1581_2017e.pdf">WCO, HS 2017, Chapter 81</a>.</p>
+  <p class="note"><strong>Correction, 13 December 2026.</strong> The coverage note for code 811292 read “Individual metal values are unavailable.” That holds for the six-digit code in this table, but the EU and US schedules have separate lines for gallium and germanium, and the <a href="#gallium-germanium">section added above</a> uses them. The note now says so. The figures of the table are unchanged.</p>
 
   <h2>Evidence and reproduction</h2>
   <p>The <a href="PRODUCTION.md">claim register</a> identifies the prior release, corrections and source limits. The <a href="README.md">methods and commands</a>, <a href="out/defence_chain.json">evidence JSON</a> and <a href="out/defence_trade.json">frozen BACI extract</a> give the underlying data.</p>

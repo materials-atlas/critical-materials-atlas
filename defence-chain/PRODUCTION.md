@@ -95,3 +95,46 @@ application areas, none of them munitions. The qualification cost is attributed 
 were reworded to match the releases, and USGS capacity for gallium and two further magnet makers were added. The date of
 the 2022 Department of Defense release is given as the year only, because the copy read prints October and its text
 points to December.
+
+## Correction, 12 December 2026
+
+| ID | Statement on the page | Source read | Action |
+| --- | --- | --- | --- |
+| D21 | Customs table: code 810194 labelled "Tungsten, unwrought; powders", coverage "Unwrought tungsten and powders." | WCO, HS 2017 and 2022, Chapter 81: "8101.10 - Powders"; "8101.94 -- Unwrought tungsten, including bars and rods obtained simply by sintering". Combined Nomenclature for 2025 (Regulation (EU) 2024/2522): "8101 10 00 Powders", "8101 94 00 Unwrought tungsten, including bars and rods obtained simply by sintering". US tariff schedule (2026 Revision 24): "8101.10.00.00 Powders", "8101.94.00.00 Unwrought tungsten, including bars and rods obtained simply by sintering". | **Corrected.** The label and the coverage note were wrong; the figures were not. The extract reads code 810194 in both nomenclature vintages (`extract_baci.py`), so the values, the leading exporter and the series are those of unwrought tungsten and are unchanged. Tungsten powders (810110) are not in the extract and the note now says so. The labels of 811010 and 810320 name powders correctly: those subheadings include them. |
+| D22 | Antimony table: "EU · Total, tonnes/month" with no parts shown. | The filtered Eurostat months of the filed export-controls analysis, same selection (extra-EU imports, without UK and Northern Ireland partner codes), split by CN8 code. Eurostat texts: 8110 10 00 "Unwrought antimony; antimony powders"; 2617 10 00 "Antimony ores and concentrates"; 8110 20 00 "Antimony waste and scrap"; 8110 90 00 "Articles of antimony, n.e.s." | **Labelled.** The total adds ore and concentrates, at the weight of the concentrate, to metal. Earlier window: metal and powders 1,504.73 t a month, ore and concentrates 156.23 (9.4%), scrap and articles 2.72; total 1,663.67. Later window: 1,564.12, 153.18 (8.9%) and 1.48; total 1,718.78. The parts add to the filed totals and the mix did not shift, so the finding stands as worded. China-origin tonnage is almost all metal in both windows (190.21 of 190.32 and 7.66 of 8.44 t a month). |
+
+Files: `pull_antimony_components.py` (reads the local Eurostat months, run by hand) writes `antimony_components.json`; `record_defence.py` stops if the parts do not add to the filed EU totals within 0.03 t a month, if the windows differ, if the ore share leaves the 8% to 10% range or moves by a point, or if a label names powders for a subheading that does not hold them.
+
+## Rebuild of 13 December 2026
+
+The page keeps its title, address, frame and findings. Records were added where the page had a gap: gallium and germanium
+had been shown only inside one six-digit basket, magnets only as one EU line, antimony without oxide, and Europe's own
+industry as one line. Every figure added comes from a file opened on 13 December 2026 and is computed by the builder from
+`data/`.
+
+| ID | Addition or change | Evidence | Disposition |
+| --- | --- | --- | --- |
+| D23 | Gallium and germanium separately: EU imports from outside the EU by year, origin, member state and quarter, January 2022 to September 2026, and four twelve-month windows around the licensing of 1 August 2023. | Eurostat Comext DS-045409, monthly, CN 8112 92 89 and 8112 92 95, update of 13 November 2026 (`fetch_defence_comext.py`, `pull_defence_tables.py`, `data/ga_ge_comext.json`). Annual totals equal the shared EU trade layer to the kilogram. | **Added.** Descriptive; no causal claim. |
+| D24 | Coverage note of HS 811292: “Individual metal values are unavailable.” | CN 2026 and US HTS lines for gallium and germanium. | **Corrected**, with a dated note on the page. True only of the six-digit code. |
+| D25 | Antimony oxides (CN 2825 80 00) and the sulphide line (CN 2830 90 11) in the episode table and by year; EU sold production and trade of antimony oxides. | Same Comext download; the metal and ore lines of the download reproduce the filed series (1,504.73 and 156.23 t a month, earlier window). PRODCOM 20.12.19.75 / 20.12.13.07 from the shared layer. | **Added.** The basket total and its finding are unchanged. |
+| D26 | Where antimony trisulfide sits: EU CN 2830 90 11 with calcium and iron sulphides; no US line names it (2830.90.90.00 by elimination). | CN 2026 (Regulation (EU) 2025/1926); US HTS 2026 Revision 24. Unit value of the line EUR 2.5/kg in 2025 against EUR 44.7/kg for unwrought antimony. | **Added.** The reading that most of the line is not antimony trisulfide is labelled an inference. |
+| D27 | Magnets by chemistry: CN 8505 11 10 ends 31 December 2026; 8505 11 20, 30 and 80 from 1 January 2027. US 8505.11.00.50 and .70 with China's share of value, 2024 to 2026. Magnets inside goods are not counted. | Regulation (EU) 2026/2163; US Census HS10 figures downloaded for the magnet study (`data/us_magnets_census.json`). | **Added.** Detail left to the magnet study, linked. |
+| D28 | Register of 25 European entries for tungsten, antimony, gallium, germanium, titanium and magnets: operator, place, stage, status with date, capacity and output apart, feed. | USGS Minerals Yearbook 2024 country chapters (Austria, Belgium, Estonia, France, Germany, Portugal, Spain); company releases and filings, marked as company statements; CRMA selection annexes; JRC titanium briefing (`data/plants.json`). | **Added.** Output found for two entries only. |
+| D29 | Tungsten by form: imports, China share, exports and EU sold production, 2025. | Shared EU trade and PRODCOM layer. | **Added.** PRODCOM ore figures judged unusable and shown as such. |
+| D30 | EU measures with dates and quotations, and CRMA strategic projects by material. | Regulations 2023/1525, 2024/1252, 2025/1106, 2025/2643; JOIN(2024) 10; JOIN(2025) 120; COM(2025) 945; Commission releases IP/24/1495, IP/25/864, IP/25/1419, IP/26/2113, IP/26/2712 and the four annexes (`data/eu_measures.json`). | **Added.** The 2 million shell figure is a target; the release of 25 March 2025 counts three tungsten projects where its annex names two: both stated. |
+| D31 | Policy timeline: the issue date of announcement 23 of 2023 (3 July 2023). | MOFCOM page of the announcement. | **Added.** |
+| D32 | “The import record above is the one place on this page where an adjustment can be observed.” | The gallium and germanium records now on the page. | **Qualified**: now “one place”, with the second named. |
+| D33 | The nameplate “about 1,000 tonnes a year” of the US magnet maker. | No output in tonnes of finished magnets found; the company's investor site answered with a challenge page. | **Supported** as a company statement; output stated as not found. |
+
+Claims D01 to D22 above are **carried forward unchanged**: their wording and figures were not touched, and the 12 December
+corrections (D21, D22) stay on the page.
+
+The builder now reads only files inside the study folder. Slices of `out/export_controls.json`, `out/mined_years.json`,
+`magnet-chain/out/comext_audit.json`, `magnet-chain/us_census_magnets.json` and `europe-own/data/defence-chain.json` are
+copied into `data/` by `pull_defence_tables.py`. The chokepoint block of `out/defence_chain.json` is unchanged; nothing in
+the new records contradicts its mechanism.
+
+Not found or not opened: plant output for gallium, germanium, antimony oxide and magnets in Europe; a European maker of
+antimony trisulfide; the capacity of the German magnet plant (only a secondary report of a filing; the filing itself
+refused automated access); the US magnet maker's output in tonnes; finer national subdivisions of CN 2830 90 11.
+Not done: no model was added; magnets inside imported goods are left to the magnet study's Modelled estimate.

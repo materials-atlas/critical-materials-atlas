@@ -1,9 +1,9 @@
 {
   "title": "Steel alloying metals",
   "h1": "Niobium has one main source; for steel's other alloying metals, exposure depends on the buyer",
-  "deck": "Brazil mined 93% of the world's niobium in 2024 and supplied most of every large importer's ferroniobium. Indonesia shipped 93% of traded ferronickel, almost all of it to China, and none of what the United States imported.",
+  "deck": "Brazil mined 93% of the world's niobium in 2024 and supplied most of every large importer's ferroniobium. In 2024 Indonesia shipped 93% of traded ferronickel, almost all of it to China, and none of what the United States imported.",
   "published": true,
-  "version": "2026-11-25",
+  "version": "2026-12-13",
   "chokepoint": {
     "product": "Steel alloying metals",
     "stage": "Niobium mining",
@@ -529,6 +529,123 @@
       "720292": "Ferro-vanadium. Sold in grades from about 40% to 80% vanadium, so tonnage is not vanadium content.",
       "720241": "Ferro-chromium with more than 4% carbon. The grade used for most stainless steel.",
       "720211": "Ferro-manganese with more than 2% carbon. Ferro-silico-manganese is a separate code."
+    },
+    "europe": {
+      "note": "Added 13 December 2026. Parameters and sources of the sections on Europe's imports, plants, production and the dated episodes. Trade and production figures are in data/ (see data/README.md); quotations of companies and official texts are in data/statements.csv and data/legal_events.csv.",
+      "chromium_in_cr2o3": {
+        "value": 0.6842,
+        "basis": "atomic masses: 2 x 51.996 / (2 x 51.996 + 3 x 15.999) = 0.6842; arithmetic, not a source figure"
+      },
+      "chromite_grade_usgs_assumption": {
+        "value": 0.45,
+        "quote": "assuming that the average grade of chromite ore is 45% chromium oxide (Cr2O3)",
+        "source": "usgs_myb_chromium_2023",
+        "locator": "Table 6, footnote 2"
+      },
+      "chromite_grade_range": {
+        "low": 0.34,
+        "high": 0.48,
+        "basis": "lowest and highest edges of the grade bands USGS gives for the production of the EU's two main suppliers: Turkey 34% to 43% Cr2O3 and South Africa less than 44% and 44% to 48% Cr2O3",
+        "source": "usgs_myb_chromium_2023",
+        "locator": "Table 7, row labels"
+      },
+      "ferrochromium_ranges_icda": {
+        "charge_chrome": [
+          0.45,
+          0.56
+        ],
+        "high_carbon": [
+          0.6,
+          0.7
+        ],
+        "quote": "Charge chrome typically contains 45-56% of chromium and 3-7% of silicon While HC FeCr typically contains 60-70% in chromium content and 1-3% silicon.",
+        "source": "icda_ferrochrome",
+        "kind": "industry association"
+      },
+      "stainless_chromium": {
+        "minimum": 0.105,
+        "quote_minimum": "Stainless steels are corrosion resistant steels with a minimum of 10.5 per cent of chromium (Cr).",
+        "central": 0.16,
+        "high": 0.18,
+        "basis": "central and high: the lower and upper chromium limits of the two stainless grades in the grade table (Type 316L and Type 430, 16.0% to 18.0%)"
+      },
+      "stainless_definition_quote": {
+        "quote": "Stainless steel: Alloy steels containing, by weight, 1.2 % or less of carbon and 10.5 % or more of chromium, with or without other elements.",
+        "source": "wco_ch72",
+        "locator": "Chapter 72, note 1(e)"
+      },
+      "brazil_ferronickel_content_us": {
+        "value": 0.255,
+        "basis": "nickel content of US imports of Brazilian ferronickel, 2024 (content_inputs.json)"
+      },
+      "icda_south_africa_zimbabwe_2025": {
+        "kt": 2091,
+        "change": "-48%",
+        "source": "icda",
+        "kind": "industry association, regional figure for 2025"
+      },
+      "sources": {
+        "comext": {
+          "title": "Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8 (update of 13 November 2026)",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en",
+          "vintage": "fetched 13 December 2026"
+        },
+        "prodcom": {
+          "title": "Eurostat PRODCOM DS-059358 and DS-059367, sold production",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-059358/default/table?lang=en",
+          "vintage": "fetched 12-13 December 2026"
+        },
+        "usgs_feall_2022": {
+          "title": "USGS Minerals Yearbook 2022, Ferroalloys, table 8 (world production by country and alloy)",
+          "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2022-feall-ERT.xlsx",
+          "vintage": "data through July 2024"
+        },
+        "usgs_myb_chromium_2023": {
+          "title": "USGS Minerals Yearbook 2023, Chromium, tables",
+          "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-chromium.xlsx",
+          "vintage": "2023 edition"
+        },
+        "census_hts": {
+          "title": "US Census Bureau, imports for consumption by ten-digit tariff line (HTS 2610.00.0020, .0040, .0060), first and second quantity",
+          "url": "https://www.census.gov/data/developers/data-sets/international-trade.html",
+          "vintage": "read 25 November 2026; the service now asks for a key"
+        },
+        "japan_tariff": {
+          "title": "Japan Customs, Tariff Schedule, Chapter 72 (as of 3 December 2026)",
+          "url": "https://www.customs.go.jp/english/tariff/2026_12_03/data/e_72.htm",
+          "vintage": "3 December 2026"
+        },
+        "japan_trade": {
+          "title": "Ministry of Finance, Trade Statistics of Japan, imports by commodity and country (files on e-Stat)",
+          "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00350300",
+          "vintage": "2019-2025 final; 2026 January to October preliminary"
+        },
+        "crm2023": {
+          "title": "European Commission, Study on the Critical Raw Materials for the EU 2023, Final Report, Annex 11 and glossary",
+          "url": "https://ec.europa.eu/docsroom/documents/54114/attachments/1/translations/en/renditions/native",
+          "vintage": "2023"
+        },
+        "crm2020": {
+          "title": "European Commission, Study on the EU's list of Critical Raw Materials (2020), Final Report, table 4",
+          "url": "https://ec.europa.eu/docsroom/documents/42883/attachments/1/translations/en/renditions/native",
+          "vintage": "2020"
+        },
+        "crm2020_factsheets": {
+          "title": "European Commission, Study on the EU's list of Critical Raw Materials (2020), Factsheets",
+          "url": "https://ec.europa.eu/docsroom/documents/42883/attachments/2/translations/en/renditions/native",
+          "vintage": "2020"
+        },
+        "icda": {
+          "title": "International Chromium Development Association, market figures",
+          "url": "https://www.icdacr.com/",
+          "vintage": "read 25 November 2026"
+        }
+      },
+      "quotes": {
+        "crm_eol_rir_definition": "The end-of-life recycling input rate (EOL-RIR) since the 2017 assessment refers to the ratio of recycling of old scrap in the EU to the EU supply of raw material.",
+        "ferroniobium_eu": "Primary extraction of niobium ores and concentrates does not take place in Europe, nor does the production of ferroniobium.",
+        "japan_split_010": "Containing by weight less than 33 % of nickel"
+      }
     }
   },
   "content_inputs": {
@@ -2604,6 +2721,1141 @@
       "vanadium_china_share_mcs2026": 0.711864406779661,
       "chromium_south_africa_share_mcs2025": 0.44680851063829785,
       "chromium_south_africa_share_mcs2026": 0.46169354838709675
+    },
+    "europe": {
+      "year": 2025,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "imports": {
+        "ferrochromium_hc": {
+          "label": "Ferrochromium, more than 4% carbon",
+          "codes": [
+            "72024110",
+            "72024190"
+          ],
+          "kg": 454628004,
+          "eur": 510512376,
+          "eur_per_kg": 1.1229232944480032,
+          "top": [
+            [
+              "South Africa",
+              0.581463661882122,
+              0.5008571956735481
+            ],
+            [
+              "Zimbabwe",
+              0.1307380418211105,
+              0.12405166255949886
+            ],
+            [
+              "Kazakhstan",
+              0.08225165117633185,
+              0.11571355324008835
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.4253584343651651
+            ],
+            [
+              "Belgium",
+              0.27589458171608805
+            ],
+            [
+              "Spain",
+              0.17627078027511917
+            ]
+          ],
+          "series_kg": {
+            "2019": 506467629,
+            "2020": 367701937,
+            "2021": 488628590,
+            "2022": 490970360,
+            "2023": 409175659,
+            "2024": 361124373,
+            "2025": 454628004
+          },
+          "series_eur": {
+            "2019": 456070277,
+            "2020": 313106152,
+            "2021": 527370321,
+            "2022": 744719759,
+            "2023": 608773818,
+            "2024": 484363368,
+            "2025": 510512376
+          }
+        },
+        "ferrochromium_lc": {
+          "label": "Ferrochromium, 4% carbon or less",
+          "codes": [
+            "72024910",
+            "72024950",
+            "72024990"
+          ],
+          "kg": 51982295,
+          "eur": 130448328,
+          "eur_per_kg": 2.5094761206676233,
+          "top": [
+            [
+              "Türkiye",
+              0.46895542030223947,
+              0.5204569889159484
+            ],
+            [
+              "Kazakhstan",
+              0.18266394356001403,
+              0.1705220552922687
+            ],
+            [
+              "Brazil",
+              0.13952144667718114,
+              0.11764881340602541
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.700973610341752
+            ],
+            [
+              "Spain",
+              0.14729534353956478
+            ],
+            [
+              "Sweden",
+              0.05256289665548626
+            ]
+          ],
+          "series_kg": {
+            "2019": 53638237,
+            "2020": 52311666,
+            "2021": 50050649,
+            "2022": 79047576,
+            "2023": 45780571,
+            "2024": 63262812,
+            "2025": 51982295
+          },
+          "series_eur": {
+            "2019": 112646401,
+            "2020": 97214786,
+            "2021": 109911628,
+            "2022": 257229938,
+            "2023": 155226657,
+            "2024": 184670589,
+            "2025": 130448328
+          }
+        },
+        "ferronickel": {
+          "label": "Ferronickel",
+          "codes": [
+            "72026000"
+          ],
+          "kg": 179809792,
+          "eur": 492145425,
+          "eur_per_kg": 2.737033503714859,
+          "top": [
+            [
+              "Brazil",
+              0.4685486372177106,
+              0.5494345538211597
+            ],
+            [
+              "Indonesia",
+              0.23989013345836027,
+              0.15478538076423246
+            ],
+            [
+              "Colombia",
+              0.19976428202530816,
+              0.20851599301161847
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.688089634184105
+            ],
+            [
+              "Spain",
+              0.1182202913621078
+            ],
+            [
+              "Italy",
+              0.10569339293824444
+            ]
+          ],
+          "series_kg": {
+            "2019": 222133648,
+            "2020": 200564310,
+            "2021": 227291569,
+            "2022": 182405219,
+            "2023": 153595298,
+            "2024": 218357190,
+            "2025": 179809792
+          },
+          "series_eur": {
+            "2019": 672915146,
+            "2020": 609242649,
+            "2021": 910626767,
+            "2022": 1105182666,
+            "2023": 739010682,
+            "2024": 608961149,
+            "2025": 492145425
+          }
+        },
+        "ferromanganese": {
+          "label": "Ferromanganese",
+          "codes": [
+            "72021120",
+            "72021180",
+            "72021900"
+          ],
+          "kg": 400629548,
+          "eur": 416100264,
+          "eur_per_kg": 1.0386160134149667,
+          "top": [
+            [
+              "India",
+              0.37763803931905693,
+              0.3636241528556204
+            ],
+            [
+              "Norway",
+              0.3661913299515292,
+              0.38073944841332763
+            ],
+            [
+              "Malaysia",
+              0.1520683392029786,
+              0.13813562973370283
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.47592778653460677
+            ],
+            [
+              "Italy",
+              0.1963982546789085
+            ],
+            [
+              "Poland",
+              0.14016774668851933
+            ]
+          ],
+          "series_kg": {
+            "2019": 458954896,
+            "2020": 394928281,
+            "2021": 466657823,
+            "2022": 336245603,
+            "2023": 415392026,
+            "2024": 396064163,
+            "2025": 400629548
+          },
+          "series_eur": {
+            "2019": 499434589,
+            "2020": 363523146,
+            "2021": 555724148,
+            "2022": 583385577,
+            "2023": 471293508,
+            "2024": 434158856,
+            "2025": 416100264
+          }
+        },
+        "silicomanganese": {
+          "label": "Ferro-silico-manganese",
+          "codes": [
+            "72023000"
+          ],
+          "kg": 611834664,
+          "eur": 587851301,
+          "eur_per_kg": 0.9608009084624208,
+          "top": [
+            [
+              "Norway",
+              0.3349233151654186,
+              0.3621223881581577
+            ],
+            [
+              "India",
+              0.30606460702265803,
+              0.278159365679451
+            ],
+            [
+              "Georgia",
+              0.14889490145004272,
+              0.1558686267158572
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.33863464623835043
+            ],
+            [
+              "Italy",
+              0.2807913054105741
+            ],
+            [
+              "Poland",
+              0.08962223657206843
+            ]
+          ],
+          "series_kg": {
+            "2019": 583456220,
+            "2020": 534420727,
+            "2021": 718370349,
+            "2022": 709465250,
+            "2023": 731257719,
+            "2024": 584128238,
+            "2025": 611834664
+          },
+          "series_eur": {
+            "2019": 526580889,
+            "2020": 451446940,
+            "2021": 782522307,
+            "2022": 1001508953,
+            "2023": 690884031,
+            "2024": 588107298,
+            "2025": 587851301
+          }
+        },
+        "ferrosilicon": {
+          "label": "Ferrosilicon",
+          "codes": [
+            "72022100",
+            "72022910",
+            "72022990"
+          ],
+          "kg": 406466481,
+          "eur": 538815413,
+          "eur_per_kg": 1.3256084774183385,
+          "top": [
+            [
+              "Norway",
+              0.39979244684631204,
+              0.46203383383912217
+            ],
+            [
+              "Iceland",
+              0.17952226914376243,
+              0.1689062168680019
+            ],
+            [
+              "Brazil",
+              0.11427827673691991,
+              0.10522647020121527
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.5262877162065425
+            ],
+            [
+              "Belgium",
+              0.17122962225266491
+            ],
+            [
+              "Spain",
+              0.0774502633588623
+            ]
+          ],
+          "series_kg": {
+            "2019": 421596891,
+            "2020": 404567406,
+            "2021": 495928414,
+            "2022": 510645151,
+            "2023": 506431916,
+            "2024": 401602458,
+            "2025": 406466481
+          },
+          "series_eur": {
+            "2019": 470438195,
+            "2020": 420468003,
+            "2021": 689186870,
+            "2022": 1258566343,
+            "2023": 897525190,
+            "2024": 582526733,
+            "2025": 538815413
+          }
+        },
+        "ferrovanadium": {
+          "label": "Ferrovanadium",
+          "codes": [
+            "72029200"
+          ],
+          "kg": 4261635,
+          "eur": 73106734,
+          "eur_per_kg": 17.15462117239041,
+          "top": [
+            [
+              "South Africa",
+              0.42082111677795025,
+              0.4434263333388686
+            ],
+            [
+              "South Korea",
+              0.37906366922554374,
+              0.3678083198190744
+            ],
+            [
+              "China",
+              0.18063395856285205,
+              0.1742483530997295
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.8814584073952837
+            ],
+            [
+              "Sweden",
+              0.06481409130533235
+            ],
+            [
+              "Italy",
+              0.0469303448089759
+            ]
+          ],
+          "series_kg": {
+            "2019": 3966968,
+            "2020": 4614064,
+            "2021": 5653095,
+            "2022": 6552327,
+            "2023": 5627008,
+            "2024": 4416330,
+            "2025": 4261635
+          },
+          "series_eur": {
+            "2019": 168120982,
+            "2020": 77997035,
+            "2021": 124189261,
+            "2022": 183526071,
+            "2023": 135493371,
+            "2024": 86437512,
+            "2025": 73106734
+          }
+        },
+        "ferroniobium": {
+          "label": "Ferroniobium",
+          "codes": [
+            "72029300"
+          ],
+          "kg": 18175900,
+          "eur": 445402730,
+          "eur_per_kg": 24.50512656869811,
+          "top": [
+            [
+              "Brazil",
+              0.8431631446035684,
+              0.8260533787029101
+            ],
+            [
+              "Canada",
+              0.1559487013022739,
+              0.17250225655329954
+            ],
+            [
+              "United States",
+              0.0005936982487799779,
+              2.8152050168170275e-05
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.9949840172976304
+            ],
+            [
+              "Spain",
+              0.003466128224737152
+            ],
+            [
+              "Italy",
+              0.0006602148999499337
+            ]
+          ],
+          "series_kg": {
+            "2019": 21968099,
+            "2020": 17899115,
+            "2021": 21760220,
+            "2022": 22064820,
+            "2023": 20525755,
+            "2024": 20151982,
+            "2025": 18175900
+          },
+          "series_eur": {
+            "2019": 420877653,
+            "2020": 344164769,
+            "2021": 422933780,
+            "2022": 526524780,
+            "2023": 530137585,
+            "2024": 496767541,
+            "2025": 445402730
+          }
+        },
+        "ferromolybdenum": {
+          "label": "Ferromolybdenum",
+          "codes": [
+            "72027000"
+          ],
+          "kg": 22997695,
+          "eur": 656325361,
+          "eur_per_kg": 28.538745339478588,
+          "top": [
+            [
+              "South Korea",
+              0.39176874030201725,
+              0.41566550557231935
+            ],
+            [
+              "United Kingdom",
+              0.3015701790983836,
+              0.3477398811044877
+            ],
+            [
+              "Brazil",
+              0.1302339212690663,
+              0.04818611603216716
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.6439790596405423
+            ],
+            [
+              "Belgium",
+              0.13512223725029834
+            ],
+            [
+              "Italy",
+              0.08283438840283776
+            ]
+          ],
+          "series_kg": {
+            "2019": 30822060,
+            "2020": 20340972,
+            "2021": 27959301,
+            "2022": 29303193,
+            "2023": 29615717,
+            "2024": 22464515,
+            "2025": 22997695
+          },
+          "series_eur": {
+            "2019": 500662177,
+            "2020": 251387723,
+            "2021": 527535591,
+            "2022": 776998451,
+            "2023": 993894589,
+            "2024": 637526254,
+            "2025": 656325361
+          }
+        },
+        "chromium_ore": {
+          "label": "Chromium ores and concentrates",
+          "codes": [
+            "26100000"
+          ],
+          "kg": 207383564,
+          "eur": 75110159,
+          "eur_per_kg": 0.36217990255004007,
+          "top": [
+            [
+              "South Africa",
+              0.6946336451233908,
+              0.7054774308226401
+            ],
+            [
+              "Türkiye",
+              0.2434209299248035,
+              0.22965002643650376
+            ],
+            [
+              "Singapore",
+              0.016650499843854548,
+              0.011420665478820249
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.46647973028373646
+            ],
+            [
+              "Belgium",
+              0.22243732391444482
+            ],
+            [
+              "Italy",
+              0.11077619439503894
+            ]
+          ],
+          "series_kg": {
+            "2019": 281168885,
+            "2020": 230971053,
+            "2021": 269845237,
+            "2022": 146386313,
+            "2023": 210336840,
+            "2024": 207881676,
+            "2025": 207383564
+          },
+          "series_eur": {
+            "2019": 84353064,
+            "2020": 48491822,
+            "2021": 52613544,
+            "2022": 48820655,
+            "2023": 70741356,
+            "2024": 75089395,
+            "2025": 75110159
+          }
+        },
+        "manganese_ore": {
+          "label": "Manganese ores and concentrates",
+          "codes": [
+            "26020000"
+          ],
+          "kg": 684578592,
+          "eur": 121313155,
+          "eur_per_kg": 0.17720851399337945,
+          "top": [
+            [
+              "South Africa",
+              0.4733704906740642,
+              0.4752991380036238
+            ],
+            [
+              "Gabon",
+              0.39483145274867143,
+              0.3891885921192965
+            ],
+            [
+              "Brazil",
+              0.06352505980788835,
+              0.06147898799598444
+            ]
+          ],
+          "members": [
+            [
+              "France",
+              0.5430479777550508
+            ],
+            [
+              "Spain",
+              0.31800567318938305
+            ],
+            [
+              "Slovakia",
+              0.04536942925612258
+            ]
+          ],
+          "series_kg": {
+            "2019": 1035705618,
+            "2020": 769435389,
+            "2021": 1019035596,
+            "2022": 878157028,
+            "2023": 544880988,
+            "2024": 575339396,
+            "2025": 684578592
+          },
+          "series_eur": {
+            "2019": 235207857,
+            "2020": 129889242,
+            "2021": 180023920,
+            "2022": 215533871,
+            "2023": 110648324,
+            "2024": 130824992,
+            "2025": 121313155
+          }
+        }
+      },
+      "fc_lines": {
+        "72024110": {
+          "kg": 68109845,
+          "eur": 65689150,
+          "eur_per_kg": 0.9644589559703153,
+          "top": [
+            [
+              "South Africa",
+              0.9291560566611186
+            ],
+            [
+              "Zimbabwe",
+              0.026906785648976295
+            ]
+          ]
+        },
+        "72024190": {
+          "kg": 386518159,
+          "eur": 444823226,
+          "eur_per_kg": 1.1508469023831813,
+          "top": [
+            [
+              "South Africa",
+              0.5201954534819152
+            ],
+            [
+              "Zimbabwe",
+              0.1490345451014114
+            ]
+          ]
+        },
+        "72024910": {
+          "kg": 4597527,
+          "eur": 14128285,
+          "eur_per_kg": 3.0730183857539064,
+          "top": [
+            [
+              "Brazil",
+              0.35380325118264666
+            ],
+            [
+              "China",
+              0.24932490880423322
+            ]
+          ]
+        },
+        "72024950": {
+          "kg": 39703742,
+          "eur": 101160950,
+          "eur_per_kg": 2.5478946039897195,
+          "top": [
+            [
+              "Türkiye",
+              0.5929762993120397
+            ],
+            [
+              "Kazakhstan",
+              0.15440685666353565
+            ]
+          ]
+        },
+        "72024990": {
+          "kg": 7681026,
+          "eur": 15159093,
+          "eur_per_kg": 1.9735765768791826,
+          "top": [
+            [
+              "Zimbabwe",
+              0.5045154123941255
+            ],
+            [
+              "Kazakhstan",
+              0.4239720058231804
+            ]
+          ]
+        }
+      },
+      "hc_share_6": 0.8501855486227373,
+      "fc_contained": {
+        "central_t": 247870.05467204997,
+        "low_t": 222464.17275,
+        "high_t": 271281.14846000005,
+        "measured_share": 0.9771639342305011
+      },
+      "ore_cr": {
+        "gross_t": 207383.564,
+        "central_t": 63851.32551996001,
+        "low_t": 48243.223726192,
+        "high_t": 68108.080554624
+      },
+      "us_ore_lines": {
+        "sa_40_46_grade": 0.43237127041047246,
+        "sa_40_46_t": 28723,
+        "sa_46_grade": 0.74729545974176,
+        "sa_46_t": 83101
+      },
+      "stainless": {
+        "imports_t": 2051163.564,
+        "exports_t": 971489.592,
+        "imports_t_2023": 1338225.732,
+        "indonesia_t": 398389.054,
+        "indonesia_t_2023": 22239.857,
+        "cr_low_t": 215372.17422,
+        "cr_central_t": 328186.17024,
+        "cr_high_t": 369209.44152
+      },
+      "ferronickel": {
+        "2019": {
+          "kg": 222133648,
+          "indonesia_kg": 480064,
+          "indonesia_share": 0.002161149399572279,
+          "indonesia_eur_per_kg": 1.5062054226103185
+        },
+        "2020": {
+          "kg": 200564310,
+          "indonesia_kg": 870869,
+          "indonesia_share": 0.0043420935658991374,
+          "indonesia_eur_per_kg": 2.1784160419075658
+        },
+        "2021": {
+          "kg": 227291569,
+          "indonesia_kg": 3747524,
+          "indonesia_share": 0.01648773870710532,
+          "indonesia_eur_per_kg": 2.872321031166178
+        },
+        "2022": {
+          "kg": 182405219,
+          "indonesia_kg": 788098,
+          "indonesia_share": 0.0043205890945477825,
+          "indonesia_eur_per_kg": 6.494208842047563
+        },
+        "2023": {
+          "kg": 153595298,
+          "indonesia_kg": 0,
+          "indonesia_share": 0.0,
+          "indonesia_eur_per_kg": null
+        },
+        "2024": {
+          "kg": 218357190,
+          "indonesia_kg": 89356472,
+          "indonesia_share": 0.40922156948438476,
+          "indonesia_eur_per_kg": 1.6069786081079835
+        },
+        "2025": {
+          "kg": 179809792,
+          "indonesia_kg": 43134595,
+          "indonesia_share": 0.23989013345836027,
+          "indonesia_eur_per_kg": 1.7660283352608273
+        }
+      },
+      "fn_uv_ratio_2024": 0.5192246784392792,
+      "fn_implied_ni_2024": 0.1324022930020162,
+      "fn_indonesia_members_2024": {
+        "Netherlands": 68094044,
+        "Italy": 21131100,
+        "Belgium": 104328,
+        "Germany": 27000
+      },
+      "exports": {
+        "ferrovanadium": 5063153,
+        "ferrochromium": 209872866
+      },
+      "japan_010_share": {
+        "2019": 0.9181373507954764,
+        "2020": 0.9137429192206648,
+        "2021": 0.922589265270492,
+        "2022": 0.8289585644210941,
+        "2023": 0.9094690608094339,
+        "2024": 0.8678061932845258,
+        "2025": 0.998286646594767
+      },
+      "russia": {
+        "lc_share": {
+          "2019": 0.11441224289306899,
+          "2020": 0.4355979983508841,
+          "2021": 0.14404878146535122,
+          "2022": 0.6482434072361688,
+          "2023": 0.2705200859115541,
+          "2024": 0.3933766807583577,
+          "2025": 0.00012042561799166427
+        },
+        "hc_share": {
+          "2019": 0.049182554962461385,
+          "2020": 0.016006589598139647,
+          "2021": 0.042724906866378816,
+          "2022": 0.09633216962425185,
+          "2023": 0.03566077961641408,
+          "2024": 0.05772284996116837,
+          "2025": 0.0
+        },
+        "lc_t": {
+          "2019": 6136.871,
+          "2020": 22786.857,
+          "2021": 7209.735,
+          "2022": 51242.07,
+          "2023": 12384.564,
+          "2024": 24886.115,
+          "2025": 6.26
+        },
+        "hc_t": {
+          "2019": 24909.372,
+          "2020": 5885.654,
+          "2021": 20876.611,
+          "2022": 47296.24,
+          "2023": 14591.523,
+          "2024": 20845.128,
+          "2025": 0.0
+        },
+        "month": {
+          "2021-01": 1949981,
+          "2021-02": 3626217,
+          "2021-03": 1719512,
+          "2021-04": 5884125,
+          "2021-05": 1394654,
+          "2021-06": 1556815,
+          "2021-07": 3989294,
+          "2021-08": 1846775,
+          "2021-09": 1209874,
+          "2021-10": 1089927,
+          "2021-11": 2852572,
+          "2021-12": 966600,
+          "2022-01": 5314614,
+          "2022-02": 5329605,
+          "2022-03": 45792373,
+          "2022-04": 18148725,
+          "2022-05": 443508,
+          "2022-06": 675428,
+          "2022-07": 11524700,
+          "2022-08": 759150,
+          "2022-09": 1431267,
+          "2022-10": 2339286,
+          "2022-11": 5351467,
+          "2022-12": 1428187,
+          "2023-01": 2903075,
+          "2023-02": 2701657,
+          "2023-03": 2879235,
+          "2023-04": 572900,
+          "2023-05": 4029500,
+          "2023-06": 1673460,
+          "2023-07": 687080,
+          "2023-08": 3032030,
+          "2023-09": 2643540,
+          "2023-10": 2849318,
+          "2023-11": 1304503,
+          "2023-12": 1699789,
+          "2024-01": 3154089,
+          "2024-02": 2281019,
+          "2024-03": 12841627,
+          "2024-04": 5337710,
+          "2024-05": 8753656,
+          "2024-06": 2539901,
+          "2024-07": 4980673,
+          "2024-08": 2432565,
+          "2024-09": 388350,
+          "2024-10": 364220,
+          "2024-11": 2657433,
+          "2024-12": 0,
+          "2025-01": 0,
+          "2025-02": 1734,
+          "2025-03": 0,
+          "2025-04": 1350,
+          "2025-05": 675,
+          "2025-06": 0,
+          "2025-07": 0,
+          "2025-08": 650,
+          "2025-09": 650,
+          "2025-10": 1201,
+          "2025-11": 0,
+          "2025-12": 0,
+          "2026-01": 742,
+          "2026-02": 0,
+          "2026-03": 0,
+          "2026-04": 0,
+          "2026-05": 0,
+          "2026-06": 0,
+          "2026-07": 0,
+          "2026-08": 0,
+          "2026-09": 0
+        },
+        "after_max_t": 1.734,
+        "after_total_t": 7.002,
+        "after_months": 7,
+        "after_window": [
+          "2024-12",
+          "2026-09"
+        ],
+        "mar_2022_t": 45792.373,
+        "nl_share_2024": 0.943786926967106,
+        "lc_2025_top": [
+          [
+            "Türkiye",
+            0.46895542030223947
+          ],
+          [
+            "Kazakhstan",
+            0.18266394356001403
+          ],
+          [
+            "Brazil",
+            0.13952144667718114
+          ]
+        ],
+        "lc_total_t": {
+          "2019": 53638.237,
+          "2020": 52311.666,
+          "2021": 50050.649,
+          "2022": 79047.576,
+          "2023": 45780.571,
+          "2024": 63262.812,
+          "2025": 51982.295
+        }
+      },
+      "southern": {
+        "t": {
+          "2019": 335481.772,
+          "2020": 231471.999,
+          "2021": 348007.518,
+          "2022": 309517.577,
+          "2023": 241628.258,
+          "2024": 235561.762,
+          "2025": 323786.839
+        },
+        "change": 0.37453055305300365,
+        "members": [
+          [
+            "Netherlands",
+            23668.501,
+            132647.18
+          ],
+          [
+            "Belgium",
+            158310.217,
+            124551.695
+          ],
+          [
+            "Spain",
+            41153.45,
+            59750.502
+          ],
+          [
+            "Slovenia",
+            5406.035,
+            4804.938
+          ],
+          [
+            "Germany",
+            1817.299,
+            1986.204
+          ]
+        ],
+        "share_2025": 0.7122017037032325
+      },
+      "safeguard": {
+        "rows": {
+          "ferrosilicon": {
+            "Norway": {
+              "before_t": 139982.788,
+              "after_t": 115597.854,
+              "change": -0.17419951658628208,
+              "eur_kg_before": 1.5423853252587025,
+              "eur_kg_after": 1.5372606225025596
+            },
+            "Iceland": {
+              "before_t": 59299.796,
+              "after_t": 26422.804,
+              "change": -0.5544199848512126,
+              "eur_kg_before": 1.2261359887308887,
+              "eur_kg_after": 1.5275303862527232
+            },
+            "Extra-EU total": {
+              "before_t": 344421.869,
+              "after_t": 256970.857,
+              "change": -0.25390667629180075,
+              "eur_kg_before": 1.3297602568900757,
+              "eur_kg_after": 1.378947531781785
+            },
+            "Other origins": {
+              "before_t": 145139.285,
+              "after_t": 114950.19899999996,
+              "change": -0.2080007904131541
+            }
+          },
+          "ferromanganese": {
+            "Norway": {
+              "before_t": 127246.717,
+              "after_t": 116864.42,
+              "change": -0.08159186535240825,
+              "eur_kg_before": 1.090854068950164,
+              "eur_kg_after": 1.2269123314007806
+            },
+            "Iceland": {
+              "before_t": 0.0,
+              "after_t": 0.0,
+              "change": null,
+              "eur_kg_before": null,
+              "eur_kg_after": null
+            },
+            "Extra-EU total": {
+              "before_t": 341741.735,
+              "after_t": 260553.559,
+              "change": -0.2375717323492842,
+              "eur_kg_before": 1.0557918569705862,
+              "eur_kg_after": 1.0868258260866819
+            },
+            "Other origins": {
+              "before_t": 214495.01799999998,
+              "after_t": 143689.13900000002,
+              "change": -0.33010500504958096
+            }
+          },
+          "silicomanganese": {
+            "Norway": {
+              "before_t": 173000.042,
+              "after_t": 130094.955,
+              "change": -0.24800622302739095,
+              "eur_kg_before": 1.0374737307867243,
+              "eur_kg_after": 1.1600023767255232
+            },
+            "Iceland": {
+              "before_t": 0.0,
+              "after_t": 0.0,
+              "change": null,
+              "eur_kg_before": null,
+              "eur_kg_after": null
+            },
+            "Extra-EU total": {
+              "before_t": 475751.063,
+              "after_t": 502223.621,
+              "change": 0.055643718025702116,
+              "eur_kg_before": 0.9736266085862639,
+              "eur_kg_after": 0.9948637401903484
+            },
+            "Other origins": {
+              "before_t": 302751.02100000007,
+              "after_t": 372128.66599999997,
+              "change": 0.22915742701987418
+            }
+          }
+        },
+        "eea_share_2024_three": 0.45666191467571526,
+        "last_month": "2026-09"
+      },
+      "energy": {
+        "ferrosilicon": {
+          "kg_2021": 495928414,
+          "kg_2022": 510645151,
+          "uv_2021": 1.389690226541446,
+          "uv_2022": 2.4646593442341334
+        },
+        "silicomanganese": {
+          "kg_2021": 718370349,
+          "kg_2022": 709465250,
+          "uv_2021": 1.08930206834024,
+          "uv_2022": 1.4116391930401102
+        },
+        "ferromanganese": {
+          "kg_2021": 466657823,
+          "kg_2022": 336245603,
+          "uv_2021": 1.1908600276481383,
+          "uv_2022": 1.7349983815253043
+        },
+        "ferrochromium_hc": {
+          "kg_2021": 488628590,
+          "kg_2022": 490970360,
+          "uv_2021": 1.07928666433538,
+          "uv_2022": 1.5168324193745626
+        }
+      },
+      "finland_prodcom": {
+        "2024": 373697,
+        "2025": 394791000
+      },
+      "months": [
+        "2021-01",
+        "2026-09"
+      ]
     }
   }
 }

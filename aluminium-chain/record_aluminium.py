@@ -1,8 +1,10 @@
 """Build the static aluminium study and its evidence JSON.
 
-Inputs: evidence_inputs.json (source tables transcribed and checked 25 Nov 2026), article.html.in,
-out/aluminium_tonnage.json (trade by weight, written by extract_tonnage.py) and out/aluminium_trade.json
-(trade by value, written by extract_baci.py). No network access. Run from the repository root:
+Inputs: evidence_inputs.json (source tables transcribed and checked 25 Nov 2026, sources extended 13 Dec 2026),
+article.html.in, out/aluminium_tonnage.json (trade by weight, written by extract_tonnage.py),
+out/aluminium_trade.json (trade by value, written by extract_baci.py), out/aluminium_flows.json (flow_model.py)
+and data/ (EU trade, prices, plant register and Guinea's export grades, 13 Dec 2026; see data/README.md).
+No network access. Run from the repository root:
     python aluminium-chain/record_aluminium.py
 """
 from __future__ import annotations
@@ -24,6 +26,7 @@ ARTICLE = HERE / "aluminium-chain.html"
 TITLE = "Aluminium production is concentrated in China, and bauxite trade in Guinea"
 DECK = ("China made 60% of the world's alumina and primary aluminium in 2024 and exported little of either. "
         "Guinea supplied 67% of traded bauxite, and nine-tenths of it went to China.")
+DATE_TEXT = "13 December 2026"
 STAGES = ("bauxite", "alumina", "aluminium")
 TRADE_KEY = {"bauxite": "bauxite", "alumina": "alumina", "aluminium": "unwrought"}
 STAGE_LABEL = {"bauxite": "Bauxite", "alumina": "Alumina", "aluminium": "Aluminium (primary metal; trade is unwrought metal)"}
@@ -440,7 +443,399 @@ def evaluate(inputs):
             "bauxite_series": bx_series, "ratios_2024": ratios, "guinea_screen": screen, "energy_2025": energy,
             "capacity_utilisation_2024": utilisation, "revisions": revision, "recycled_share_of_metal_2024": recycled_share,
             "cross_checks_2024": cross, "bauxite_2023_record": defect, "alumina_supply": alumina_supply, "emirates_bauxite": emirates,
-            "brazil_2018": interruption, "unused_capacity_2024": spare, "stocks": stocks, "ore_grades": grades, "china_capacity_limit": china_room}
+            "brazil_2018": interruption, "unused_capacity_2024": spare, "stocks": stocks, "ore_grades": grades, "china_capacity_limit": china_room,
+            "europe": evaluate_europe(inputs, survey, ratios["bauxite_per_alumina_china"])}
+
+
+DATA = HERE / "data"
+EU_INPUTS = DATA / "europe_inputs.json"
+PRODUCTS = (("bauxite", "Bauxite (2606)"), ("alumina", "Alumina (2818 20)"), ("unwrought_not_alloyed", "Unwrought, not alloyed (7601 10)"),
+            ("unwrought_alloys", "Unwrought alloys (7601 20)"), ("scrap", "Waste and scrap (7602)"), ("semis", "Semi-finished (7604 to 7608)"))
+NAMES = {"AE": "United Arab Emirates", "AU": "Australia", "BA": "Bosnia and Herzegovina", "BH": "Bahrain", "BR": "Brazil", "CA": "Canada",
+         "CH": "Switzerland", "CN": "China", "GB": "United Kingdom", "GN": "Guinea", "ID": "Indonesia", "IN": "India", "IS": "Iceland",
+         "JM": "Jamaica", "MZ": "Mozambique", "NO": "Norway", "RU": "Russia", "SL": "Sierra Leone", "TR": "Türkiye", "ZA": "South Africa",
+         "TH": "Thailand", "MY": "Malaysia", "PK": "Pakistan", "HK": "Hong Kong", "US": "United States", "KZ": "Kazakhstan",
+         "DE": "Germany", "FR": "France", "ES": "Spain", "NL": "Netherlands", "GR": "Greece", "RO": "Romania", "SK": "Slovakia",
+         "SI": "Slovenia", "SE": "Sweden", "IE": "Ireland", "IT": "Italy", "DK": "Denmark", "PL": "Poland", "BE": "Belgium",
+         "GH": "Ghana", "GY": "Guyana", "ME": "Montenegro", "EG": "Egypt", "IL": "Israel", "CM": "Cameroon", "GE": "Georgia"}
+EU_MS_ORDER = ("DE", "FR", "ES", "NL", "GR", "RO", "SK", "SI", "SE")
+HALVES = ("2019-S1", "2021-S1", "2021-S2", "2022-S1", "2022-S2", "2023-S1", "2023-S2", "2025-S2")
+PRICE_GEO = ("EU27_2020", "DE", "ES", "FR", "RO", "SK", "SE")
+
+
+def read_csv(name):
+    import csv
+    with (DATA / name).open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def name_of(code):
+    return NAMES.get(code, code)
+
+
+def evaluate_europe(inputs, survey_ratio, china_bx_ratio):
+    """EU imports, exports, plants, the 2021-2023 episode and Guinea's export grades, from the files in data/."""
+    eu = json.loads(EU_INPUTS.read_text(encoding="utf-8"))
+    imp, exp = read_csv("eu_imports_by_origin.csv"), read_csv("eu_exports_by_destination.csv")
+    by_imp, by_exp = {}, {}
+    for r in imp:
+        k = (r["product"], r["year"])
+        by_imp.setdefault(k, {}).setdefault(r["origin"], [0, 0])
+        by_imp[k][r["origin"]][0] += int(r["kg"])
+        by_imp[k][r["origin"]][1] += int(r["eur"])
+    for r in exp:
+        k = (r["product"], r["year"])
+        by_exp.setdefault(k, {}).setdefault(r["destination"], 0)
+        by_exp[k][r["destination"]] += int(r["kg"])
+    imr = read_csv("eu_imports_by_importer_origin.csv")
+    by_ms = {}
+    for r in imr:
+        by_ms.setdefault((r["product"], r["year"]), {}).setdefault(r["importer"], 0)
+        by_ms[r["product"], r["year"]][r["importer"]] += int(r["kg"])
+
+    def total(d):
+        return sum(v[0] if isinstance(v, list) else v for v in d.values())
+
+    def top(d, n):
+        t = total(d)
+        items = sorted(((k, (v[0] if isinstance(v, list) else v)) for k, v in d.items()), key=lambda kv: -kv[1])[:n]
+        return [(k, v / t) for k, v in items]
+
+    trade = {}
+    for p, _ in PRODUCTS:
+        row = {}
+        for y in ("2019", "2021", "2022", "2023", "2024", "2025"):
+            i, e = by_imp[p, y], by_exp[p, y]
+            row[y] = {"imports_kt": total(i) / 1e6, "exports_kt": total(e) / 1e6, "eur_per_kg": sum(v[1] for v in i.values()) / total(i)}
+            row[y]["net_kt"] = row[y]["imports_kt"] - row[y]["exports_kt"]
+        row["origins_2025"] = top(by_imp[p, "2025"], 3)
+        row["origins_2021"] = top(by_imp[p, "2021"], 3)
+        row["destinations_2025"] = top(by_exp[p, "2025"], 3)
+        row["importers_2025"] = top(by_ms[p, "2025"], 3)
+        trade[p] = row
+    unwrought = {}
+    for y in ("2019", "2021", "2022", "2023", "2024", "2025"):
+        d = {}
+        for p in ("unwrought_not_alloyed", "unwrought_alloys"):
+            for k, v in by_imp[p, y].items():
+                d[k] = d.get(k, 0) + v[0]
+        ms = {}
+        for p in ("unwrought_not_alloyed", "unwrought_alloys"):
+            for k, v in by_ms[p, y].items():
+                ms[k] = ms.get(k, 0) + v
+        unwrought[y] = {"kt": total(d) / 1e6, "origins": top(d, 6), "russia": d.get("RU", 0) / total(d),
+                        "importers": top(ms, 6)}
+
+    # output of EU smelters by member state, and the capacity base
+    out = eu["output_by_member_state"]["rows"]
+    years = ("2021", "2022", "2023", "2024")
+    output = {y: sum(out[m][y] for m in out if out[m].get(y) is not None) for y in years}
+    output_missing = {y: [m for m in out if out[m].get(y) is None] for y in years}
+    sm = eu["smelters"]
+    base = sum(s["capacity_t"] for s in sm)
+    off_mar = sum(s["offline_mar_2025_t"] or 0 for s in sm)
+    trimet_de = sum(s["capacity_t"] for s in sm if s["offline_mar_2025_t"] is None)
+    off_dec = sum(s["offline_dec_2026_t"] for s in sm)
+    slovalco_first = 75000
+    plants = {"base_t": base, "n": len(sm), "offline_mar_2025_t": off_mar, "offline_mar_2025_share": off_mar / base,
+              "offline_mar_2025_with_trimet_half_share": (off_mar + trimet_de / 2) / base, "trimet_germany_t": trimet_de,
+              "offline_dec_2026_t": off_dec, "offline_dec_2026_share": off_dec / base,
+              "offline_dec_2026_after_slovalco_phase1_share": (off_dec - slovalco_first) / base,
+              "closed_t": sum(s["capacity_t"] for s in sm if s["plant"] in ("Rheinwerk", "Aldel")),
+              "never_cut": [s["plant"] for s in sm if s["plant"] in ("Aluminium of Greece", "Kubal")],
+              "trimet_needed_for_half_t": base / 2 - off_mar,
+              "offline_mar_2025_at_2022_cuts_share": (off_mar + sum(s["capacity_t"] * s.get("cut_2022_share", 0) for s in sm if s["offline_mar_2025_t"] is None)) / base}
+    ratio_imports_output = {y: unwrought[y]["kt"] * 1000 / output[y] for y in years}
+
+    # alumina: refineries, balance, grade split
+    ref = eu["refineries"]
+    ref_out = {y: sum(r["output_t"].get(y) or 0 for r in ref) for y in ("2021", "2022", "2023")}
+    need = {y: output[y] * survey_ratio for y in ("2021", "2022", "2023")}
+    ia = read_csv("industry_association_alumina_by_grade.csv")
+    grade = {}
+    for r in ia:
+        if r["region"].startswith("Western") and r["year"] in ("2019", "2020"):
+            grade.setdefault(r["year"], {}).setdefault(r["grade"], 0.0)
+            grade[r["year"]][r["grade"]] += float(r["kt"])
+    chem_share = {y: g["Chemical"] / g["Total"] for y, g in grade.items()}
+    rows_al = [r for r in imr if r["product"] == "alumina"]
+    split = {}
+    for y in ("2021", "2025"):
+        rr = [r for r in rows_al if r["year"] == y and r["origin"] != "other" and int(r["kg"]) > 0]
+        tot = sum(int(r["kg"]) for r in rr)
+        split[y] = {str(t): sum(int(r["kg"]) for r in rr if int(r["eur"]) / int(r["kg"]) <= t) / tot
+                    for t in eu["unit_value_thresholds_eur_per_kg"]}
+    nl_alumina = {y: by_ms["alumina", y].get("NL", 0) / total(by_ms["alumina", y]) for y in ("2021", "2025")}
+    unit_value_2025 = {}
+    for m in ("NL", "DE"):
+        rr = [r for r in rows_al if r["year"] == "2025" and r["importer"] == m]
+        unit_value_2025[m] = sum(int(r["eur"]) for r in rr) / sum(int(r["kg"]) for r in rr)
+
+    # the episode: half-year prices and imports of unwrought metal
+    price = {}
+    for r in read_csv("electricity_prices_non_household.csv"):
+        if r["band_mwh"] == "MWH_GE150000":
+            price[r["geo"], r["half_year"]] = (float(r["eur_per_kwh"]), r["flag"])
+    monthly = read_csv("eu_unwrought_monthly_by_origin.csv")
+    half = {}
+    for r in monthly:
+        y, m = r["month"][:4], int(r["month"][5:7])
+        h = f"{y}-S{1 if m <= 6 else 2}"
+        half.setdefault(h, [0, 0, 0])
+        half[h][0] += int(r["kg"])
+        half[h][1] += int(r["eur"])
+        if r["origin"] == "RU":
+            half[h][2] += int(r["kg"])
+    episode = {h: {"imports_kt": half[h][0] / 1e6, "eur_per_kg": half[h][1] / half[h][0], "russia_share": half[h][2] / half[h][0],
+                   "prices": {g: price.get((g, h)) for g in PRICE_GEO}} for h in HALVES}
+
+    # Guinea's export grades, weighted by company export tonnage
+    gq = read_csv("guinea_export_quality.csv")
+    guinea = {}
+    for b in ("N22", "N27", "N29"):
+        rows = [r for r in gq if r["bulletin"] == b and r["exports_t"]]
+        allt = sum(int(r["exports_t"]) for r in rows)
+        g = [r for r in rows if r["al2o3_pct"] and r["moisture_pct"]]
+        gt = sum(int(r["exports_t"]) for r in g)
+        al = sum(int(r["exports_t"]) * float(r["al2o3_pct"]) for r in g) / gt
+        mo = sum(int(r["exports_t"]) * float(r["moisture_pct"]) for r in g) / gt
+        guinea[b] = {"period": rows[0]["period"], "exports_t": allt, "with_grade_t": gt, "coverage": gt / allt, "al2o3_pct": al,
+                     "moisture_pct": mo, "contained_per_wet_t": (1 - mo / 100) * al / 100, "companies": len(g),
+                     "al_low": min(float(r["al2o3_pct"]) for r in g), "al_high": max(float(r["al2o3_pct"]) for r in g),
+                     "mo_low": min(float(r["moisture_pct"]) for r in g), "mo_high": max(float(r["moisture_pct"]) for r in g),
+                     "largest": max(g, key=lambda r: int(r["exports_t"]))["company"]}
+    g23 = guinea["N22"]
+    eu_gn = {y: by_imp["bauxite", y].get("GN", [0, 0])[0] / 1e9 for y in ("2023", "2025")}     # million tonnes
+    base_c = eu_gn["2023"] * g23["contained_per_wet_t"]
+    rng = {"grade_low": eu_gn["2023"] * (1 - g23["moisture_pct"] / 100) * g23["al_low"] / 100,
+           "grade_high": eu_gn["2023"] * (1 - g23["moisture_pct"] / 100) * g23["al_high"] / 100,
+           "moisture_low": eu_gn["2023"] * (1 - g23["mo_low"] / 100) * g23["al2o3_pct"] / 100,
+           "moisture_high": eu_gn["2023"] * (1 - g23["mo_high"] / 100) * g23["al2o3_pct"] / 100,
+           "grade_is_wet_basis": eu_gn["2023"] * g23["al2o3_pct"] / 100}
+    contained = {"eu_guinea_mt": eu_gn, "base_mt": base_c, "range_mt": rng}
+
+    scrap = trade["scrap"]
+    res = {"trade": trade, "unwrought": unwrought, "output": output, "output_missing": output_missing, "plants": plants,
+           "imports_over_output": ratio_imports_output, "refinery_output": ref_out, "alumina_need_modelled": need,
+           "chemical_share_iai": chem_share, "alumina_unit_value_split": split, "nl_alumina_share": nl_alumina,
+           "alumina_unit_value_2025": unit_value_2025,
+           "episode": episode, "guinea_grades": guinea, "contained_modelled": contained}
+
+    ep = episode
+    checks = [
+        (plants["base_t"] == 2281000 and plants["n"] == 13, "the capacity base of the thirteen smelters has changed"),
+        (0.42 < plants["offline_mar_2025_share"] < 0.46 and 0.5 < plants["offline_mar_2025_with_trimet_half_share"] < 0.55,
+         "the March 2025 offline share no longer reads 'between 44% and 53%'"),
+        (0.30 < plants["offline_dec_2026_after_slovalco_phase1_share"] < plants["offline_dec_2026_share"] < 0.36,
+         "the December 2026 offline share no longer reads 'about a third'"),
+        (output["2021"] > 1.7e6 and 0.9e6 < output["2023"] < 1.0e6 and output_missing["2021"] == ["RO"] and not output_missing["2023"],
+         "EU smelter output no longer reads 'over 1.7 million tonnes in 2021 (without Romania), under 1 million in 2023'"),
+        (unwrought["2022"]["kt"] - unwrought["2021"]["kt"] > 600 and output["2021"] - (output["2022"] - out["RO"]["2022"]) > 400000,
+         "imports no longer rose while output fell in 2022"),
+        (all(5 < v for k, v in ratio_imports_output.items() if k != "2021"), "extra-EU imports are no longer more than five times EU smelter output"),
+        (trade["alumina"]["2025"]["net_kt"] < 0 and trade["alumina"]["destinations_2025"][0][0] == "RU",
+         "the EU is no longer a net exporter of alumina with Russia its first destination"),
+        (all(ref_out[y] > need[y] for y in ref_out), "EU refinery output no longer exceeds the alumina its smelters need"),
+        (0.25 < chem_share["2019"] < 0.32 and 0.25 < chem_share["2020"] < 0.32, "the chemical-grade share is no longer between a quarter and a third"),
+        (split["2025"]["1.0"] > 0.9, "less than nine-tenths of EU alumina imports are priced like smelter-grade alumina"),
+        (trade["bauxite"]["origins_2025"][0][0] == "GN" and 0.7 < trade["bauxite"]["origins_2025"][0][1] < 0.75, "Guinea's 2025 share of EU bauxite imports moved"),
+        (trade["scrap"]["2025"]["net_kt"] < 0 and trade["scrap"]["destinations_2025"][0][0] == "IN", "the EU is no longer a net scrap exporter with India first"),
+        (unwrought["2025"]["importers"][0][0] == "NL" and unwrought["2025"]["importers"][1][0] == "IT", "the Netherlands and Italy are no longer the two largest importers"),
+        (ep["2022-S2"]["prices"]["EU27_2020"][0] > 3 * ep["2021-S1"]["prices"]["EU27_2020"][0], "the EU industrial price no longer more than tripled"),
+        (ep["2022-S1"]["eur_per_kg"] > 1.5 * ep["2021-S1"]["eur_per_kg"], "the unit value of imports no longer rose by half"),
+        (ep["2021-S2"]["imports_kt"] < ep["2021-S1"]["imports_kt"] and ep["2022-S1"]["imports_kt"] == max(ep[h]["imports_kt"] for h in HALVES)
+         and ep["2021-S1"]["eur_per_kg"] < ep["2021-S2"]["eur_per_kg"] < ep["2022-S1"]["eur_per_kg"],
+         "half-year imports no longer fell in late 2021 and peaked in early 2022"),
+        (unwrought["2021"]["origins"][0][0] == "NO" and unwrought["2025"]["origins"][0][0] == "NO", "Norway is no longer the first origin of unwrought metal"),
+        (unwrought["2021"]["russia"] > 0.1 and unwrought["2025"]["russia"] < 0.05, "Russia's share of unwrought imports no longer fell below 5%"),
+        (0.84 < g23["coverage"] < 0.87 and abs(g23["al2o3_pct"] - 44.78) < 0.05 and abs(g23["moisture_pct"] - 8.34) < 0.05,
+         "Guinea's 2023 weighted grade or moisture changed"),
+        (g23["largest"] == "SMB", "the largest Guinean exporter with a grade is no longer SMB"),
+        (rng["grade_low"] < base_c < min(rng["grade_high"], rng["grade_is_wet_basis"]) and rng["moisture_high"] < base_c < rng["moisture_low"], "the one-at-a-time range no longer brackets the base"),
+        (0.35 < 1 / china_bx_ratio < g23["contained_per_wet_t"], "China's implied yield no longer sits below the Guinean contained alumina"),
+    ]
+    for ok, msg in checks:
+        if not ok:
+            raise SystemExit("aluminium page text no longer matches the European data: " + msg)
+    res["eu_inputs"] = eu
+    res["china_bx_ratio"] = china_bx_ratio
+    return res
+
+
+def _chart_output_imports(eu):
+    """EU smelter output against extra-EU imports of unwrought metal, 2021-2024."""
+    years = ("2021", "2022", "2023", "2024")
+    left, plot, bar, top, step = 52, 400, 14, 34, 40
+    vmax = 7.0
+    scale = plot / vmax
+    out = [f'<svg viewBox="0 0 520 {top + len(years) * step + 20}" role="img" aria-label="EU smelter output and extra-EU imports of unwrought aluminium, 2021 to 2024" style="{FONT};font-size:12.5px">',
+           f'<rect x="{left}" y="6" width="12" height="12" fill="{NAVY}"/><text x="{left + 18}" y="16" fill="{INK}">Output of EU smelters</text>',
+           f'<rect x="{left + 190}" y="6" width="12" height="12" fill="{TEAL}"/><text x="{left + 208}" y="16" fill="{INK}">Imports from outside the EU</text>']
+    for tick in range(0, 8):
+        x = left + tick * scale
+        out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{top - 4}" y2="{top + len(years) * step - 8}" stroke="{RULE}"/>'
+                   f'<text x="{x:.1f}" y="{top + len(years) * step + 6}" fill="{MUT}" text-anchor="middle" font-size="11">{tick} Mt</text>')
+    for i, y in enumerate(years):
+        yy = top + i * step
+        o, m = eu["output"][y] / 1e6, eu["unwrought"][y]["kt"] / 1000
+        note = " (without Romania)" if eu["output_missing"][y] else ""
+        out.append(f'<text x="{left - 8}" y="{yy + bar + 4}" fill="{INK}" text-anchor="end">{y}</text>')
+        out.append(_bar(left, yy, o * scale, bar, NAVY, f"{y}: output of EU smelters {o:.2f} Mt{note}"))
+        out.append(f'<text x="{left + o * scale + 5:.1f}" y="{yy + 11}" fill="{INK}" font-size="11.5">{o:.2f}</text>')
+        out.append(_bar(left, yy + bar + 2, m * scale, bar, TEAL, f"{y}: imports of unwrought aluminium from outside the EU {m:.2f} Mt"))
+        out.append(f'<text x="{left + m * scale + 5:.1f}" y="{yy + bar + 13}" fill="{INK}" font-size="11.5">{m:.2f}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def _chart_price(eu):
+    """EU average electricity price for the largest industrial consumers, by half-year."""
+    halves = HALVES
+    left, plot, bar, top, step = 70, 380, 15, 12, 22
+    scale = plot / 0.2
+    out = [f'<svg viewBox="0 0 520 {top + len(halves) * step + 22}" role="img" aria-label="EU electricity price for consumers above 150 GWh a year, by half-year" style="{FONT};font-size:12.5px">']
+    for tick in (0, 0.05, 0.10, 0.15, 0.20):
+        x = left + tick * scale
+        out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{top - 2}" y2="{top + len(halves) * step - 4}" stroke="{RULE}"/>'
+                   f'<text x="{x:.1f}" y="{top + len(halves) * step + 10}" fill="{MUT}" text-anchor="middle" font-size="11">{tick:.2f}</text>')
+    for i, h in enumerate(halves):
+        p = eu["episode"][h]["prices"]["EU27_2020"][0]
+        yy = top + i * step
+        label = h.replace("-S", " H")
+        out.append(f'<text x="{left - 8}" y="{yy + 12}" fill="{INK}" text-anchor="end">{label}</text>')
+        out.append(_bar(left, yy, p * scale, bar, AMBER, f"{label}: EUR {p:.3f} per kWh, EU average, excluding taxes"))
+        out.append(f'<text x="{left + p * scale + 5:.1f}" y="{yy + 12}" fill="{INK}" font-size="11.5">{p:.3f}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def render_europe(inputs, r):
+    """Template values for the European sections."""
+    src = inputs["sources"]
+    eu, ei = r["europe"], r["europe"]["eu_inputs"]
+
+    def L(key, label=None):
+        return link(src, key, label)
+
+    def origins(lst):
+        return ", ".join(f"{name_of(k)} {pct(v)}" for k, v in lst)
+
+    def kt(x):
+        return f"{x:,.0f}".replace("-", "−")
+
+    trade_rows = []
+    for p, label in PRODUCTS:
+        t = eu["trade"][p]
+        trade_rows.append(row(label, [kt(t["2021"]["imports_kt"]), kt(t["2025"]["imports_kt"]), kt(t["2025"]["exports_kt"]),
+                                      kt(t["2025"]["net_kt"]), f'{t["2025"]["eur_per_kg"]:.2f}', origins(t["origins_2025"]),
+                                      origins(t["importers_2025"])]))
+    out = ei["output_by_member_state"]["rows"]
+    out_rows = []
+    for m in EU_MS_ORDER:
+        o = out[m]
+        cells = []
+        for y in ("2021", "2022", "2023", "2024"):
+            v = o.get(y)
+            cells.append("not published" if v is None else (f"{v / 1000:,.0f}" + (" e" if y in o.get("estimated", []) else "")))
+        out_rows.append(row(name_of(m), cells + [o["class"]]))
+    out_rows.append(row("EU total of the rows", [f'{r["europe"]["output"][y] / 1000:,.0f}' + (" (without Romania)" if eu["output_missing"][y] else "")
+                                                 for y in ("2021", "2022", "2023", "2024")] + [""]))
+    out_rows.append(row("Imports of unwrought metal from outside the EU", [f'{eu["unwrought"][y]["kt"]:,.0f}' for y in ("2021", "2022", "2023", "2024")] + ["official statistic"]))
+
+    sm_rows = ["<tr>" + f'<th scope="row">{escape(s["plant"])}</th><td>{escape(s["town"])}, {escape(name_of(s["ms"]))}</td><td>{escape(s["operator"])}</td>'
+               + f'<td class="n">{s["capacity_t"] / 1000:,.0f}</td><td>{escape(s["status"])}</td><td>{escape(s["status_class"])}</td>'
+               + f'<td>{" ".join(L(k) for k in s["sources"])}</td></tr>' for s in ei["smelters"]]
+    rf_rows = []
+    for f in ei["refineries"]:
+        o = f["output_t"]
+        cells = [f'{o[y] / 1000:,.0f}' if o.get(y) is not None else "—" for y in ("2021", "2022", "2023", "2024")]
+        rf_rows.append("<tr>" + f'<th scope="row">{escape(f["plant"])}</th><td>{escape(name_of(f["ms"]))}</td><td>{escape(f["operator"])}</td>'
+                       + f'<td class="n">{"—" if f["capacity_t"] is None else format(f["capacity_t"] // 1000, ",")}</td>'
+                       + "".join(f'<td class="n">{c}</td>' for c in cells)
+                       + f'<td>{escape(f["status"])} {escape(f["output_note"])}</td><td>{" ".join(L(k) for k in f["sources"])}</td></tr>')
+
+    ep = eu["episode"]
+
+    def price(h, g):
+        v = ep[h]["prices"][g]
+        return "—" if v is None else f"{v[0]:.3f}" + (" p" if "p" in (v[1] or "") else "")
+    ep_rows = [row(h.replace("-S", " H"), [price(h, g) for g in PRICE_GEO] + [f'{ep[h]["imports_kt"]:,.0f}', f'{ep[h]["eur_per_kg"]:.2f}',
+                                                                              pct(ep[h]["russia_share"])]) for h in HALVES]
+    q_rows = ["<tr>" + f'<th scope="row">{escape(q["date"])}</th><td>{escape(q["who"])}</td><td>“{escape(q["text"])}”</td><td>{escape(q["about"])}</td><td>{L(q["source"])}</td></tr>'
+              for q in ei["quotes"]]
+    gg = eu["guinea_grades"]
+    g_rows = [row({"N22": "2023, full year (no. 22)", "N27": "2025, first quarter (no. 27)", "N29": "2025, third quarter (no. 29)"}[b],
+                  [f'{g["exports_t"] / 1e6:.1f}', pct(g["coverage"]), f'{g["al2o3_pct"]:.1f}%', f'{g["al_low"]:.1f}% to {g["al_high"]:.1f}%',
+                   f'{g["moisture_pct"]:.1f}%', f'{g["contained_per_wet_t"]:.3f}']) for b, g in gg.items()]
+    c = eu["contained_modelled"]
+    rg = c["range_mt"]
+    range_rows = [row("Base: company-weighted grade and moisture, 2023", [f'{c["base_mt"]:.2f}'], numeric=True),
+                  row(f'Grade at the lowest company value ({gg["N22"]["al_low"]:.1f}%)', [f'{rg["grade_low"]:.2f}']),
+                  row(f'Grade at the highest company value ({gg["N22"]["al_high"]:.1f}%)', [f'{rg["grade_high"]:.2f}']),
+                  row(f'Moisture at the lowest company value ({gg["N22"]["mo_low"]:.1f}%)', [f'{rg["moisture_low"]:.2f}']),
+                  row(f'Moisture at the highest company value ({gg["N22"]["mo_high"]:.1f}%)', [f'{rg["moisture_high"]:.2f}']),
+                  row("Grade read as already on the shipped (wet) basis", [f'{rg["grade_is_wet_basis"]:.2f}'])]
+    pl, tr, un = eu["plants"], eu["trade"], eu["unwrought"]
+    v = {
+        "eu_trade_rows": "\n".join(trade_rows), "eu_output_rows": "\n".join(out_rows), "eu_smelter_rows": "\n".join(sm_rows),
+        "eu_refinery_rows": "\n".join(rf_rows), "eu_episode_rows": "\n".join(ep_rows), "eu_quote_rows": "\n".join(q_rows),
+        "gn_grade_rows": "\n".join(g_rows), "gn_range_rows": "\n".join(range_rows),
+        "chart_eu_output": _chart_output_imports(eu), "chart_eu_price": _chart_price(eu),
+        "eu_base": f'{pl["base_t"] / 1e6:.2f}', "eu_n": "thirteen" if pl["n"] == 13 else str(pl["n"]),
+        "eu_off_mar": f'{pl["offline_mar_2025_t"] / 1000:,.0f}', "eu_off_mar_share": pct(pl["offline_mar_2025_share"]),
+        "eu_off_mar_hi": pct(pl["offline_mar_2025_with_trimet_half_share"]), "eu_trimet_de": f'{pl["trimet_germany_t"] / 1000:,.0f}',
+        "eu_trimet_need": f'{pl["trimet_needed_for_half_t"] / 1000:,.0f}', "eu_off_mar_rec": pct(pl["offline_mar_2025_at_2022_cuts_share"]),
+        "eu_off_dec": f'{pl["offline_dec_2026_t"] / 1000:,.0f}', "eu_off_dec_share": pct(pl["offline_dec_2026_share"]),
+        "eu_off_dec_lo": pct(pl["offline_dec_2026_after_slovalco_phase1_share"]), "eu_closed": f'{pl["closed_t"] / 1000:,.0f}',
+        "eu_out21": f'{eu["output"]["2021"] / 1e6:.2f}', "eu_out22": f'{eu["output"]["2022"] / 1e6:.2f}',
+        "eu_out23": f'{eu["output"]["2023"] / 1e6:.2f}', "eu_out24": f'{eu["output"]["2024"] / 1e6:.2f}',
+        "eu_out_fall_22": f'{(eu["output"]["2021"] - eu["output"]["2022"] + out["RO"]["2022"]) / 1000:,.0f}',
+        "eu_un21": f'{un["2021"]["kt"] / 1000:.2f}', "eu_un22": f'{un["2022"]["kt"] / 1000:.2f}', "eu_un25": f'{un["2025"]["kt"] / 1000:.2f}',
+        "eu_un_rise_22": f'{un["2022"]["kt"] - un["2021"]["kt"]:,.0f}', "eu_ratio24": f'{eu["imports_over_output"]["2024"]:.1f}',
+        "eu_un_orig21": origins(un["2021"]["origins"][:5]), "eu_un_orig25": origins(un["2025"]["origins"][:5]),
+        "eu_un_ru21": pct(un["2021"]["russia"]), "eu_un_ru25": pct(un["2025"]["russia"], 1),
+        "eu_un_ms25": origins(un["2025"]["importers"][:4]), "eu_un_orig4": origins(un["2025"]["origins"][:4]),
+        "eu_uv_nl25": f'{eu["alumina_unit_value_2025"]["NL"]:.2f}', "eu_uv_de25": f'{eu["alumina_unit_value_2025"]["DE"]:.2f}',
+        "eu_al_imp25": kt(tr["alumina"]["2025"]["imports_kt"]), "eu_al_exp25": kt(tr["alumina"]["2025"]["exports_kt"]),
+        "eu_al_dest25": origins(tr["alumina"]["destinations_2025"]), "eu_al_nl21": pct(eu["nl_alumina_share"]["2021"]),
+        "eu_al_nl25": pct(eu["nl_alumina_share"]["2025"]),
+        "eu_bx_gn25": pct(tr["bauxite"]["origins_2025"][0][1]), "eu_bx_imp25": f'{tr["bauxite"]["2025"]["imports_kt"] / 1000:.1f}',
+        "eu_bx_imp21": f'{tr["bauxite"]["2021"]["imports_kt"] / 1000:.1f}', "eu_bx_imp23": f'{tr["bauxite"]["2023"]["imports_kt"] / 1000:.1f}',
+        "eu_scrap_exp25": kt(tr["scrap"]["2025"]["exports_kt"]), "eu_scrap_imp25": kt(tr["scrap"]["2025"]["imports_kt"]),
+        "eu_scrap_exp19": kt(tr["scrap"]["2019"]["exports_kt"]), "eu_scrap_dest25": origins(tr["scrap"]["destinations_2025"]),
+        "eu_ref21": f'{eu["refinery_output"]["2021"] / 1e6:.2f}', "eu_ref23": f'{eu["refinery_output"]["2023"] / 1e6:.2f}',
+        "eu_need21": f'{eu["alumina_need_modelled"]["2021"] / 1e6:.2f}', "eu_need23": f'{eu["alumina_need_modelled"]["2023"] / 1e6:.2f}',
+        "eu_chem19": pct(eu["chemical_share_iai"]["2019"]), "eu_chem20": pct(eu["chemical_share_iai"]["2020"]),
+        "eu_uv_08": pct(eu["alumina_unit_value_split"]["2025"]["0.8"]), "eu_uv_10": pct(eu["alumina_unit_value_split"]["2025"]["1.0"]),
+        "eu_uv_15": pct(eu["alumina_unit_value_split"]["2025"]["1.5"]), "eu_uv21_10": pct(eu["alumina_unit_value_split"]["2021"]["1.0"]),
+        "taric_10": ei["alumina_tariff"]["taric_10"], "taric_10_text": escape(ei["alumina_tariff"]["taric_10_text"]),
+        "canada_line": ei["alumina_tariff"]["canada_line"], "canada_text": escape(ei["alumina_tariff"]["canada_text"]),
+        "cn_primary_alloy": escape(ei["cn_history"]["primary_alloy_line"]["text"]),
+        "cn_scrap_2027": NUMBER_WORDS.get(ei["cn_history"]["scrap_lines_from_2027"], str(ei["cn_history"]["scrap_lines_from_2027"])),
+        "cn_scrap_examples": escape(listing(f"“{x}”" for x in ei["cn_history"]["scrap_lines_2027_examples"])),
+        "p21": f'{ep["2021-S1"]["prices"]["EU27_2020"][0]:.3f}', "p22": f'{ep["2022-S2"]["prices"]["EU27_2020"][0]:.3f}',
+        "p25": f'{ep["2025-S2"]["prices"]["EU27_2020"][0]:.3f}', "p19": f'{ep["2019-S1"]["prices"]["EU27_2020"][0]:.3f}',
+        "uv21": f'{ep["2021-S1"]["eur_per_kg"]:.2f}', "uv22": f'{ep["2022-S1"]["eur_per_kg"]:.2f}',
+        "imp21h1": f'{ep["2021-S1"]["imports_kt"]:,.0f}', "imp22h1": f'{ep["2022-S1"]["imports_kt"]:,.0f}',
+        "gn23_al": f'{gg["N22"]["al2o3_pct"]:.1f}%', "gn23_mo": f'{gg["N22"]["moisture_pct"]:.1f}%', "gn23_cov": pct(gg["N22"]["coverage"]),
+        "gn23_c": f'{gg["N22"]["contained_per_wet_t"]:.2f}', "gn23_n": NUMBER_WORDS.get(gg["N22"]["companies"], str(gg["N22"]["companies"])),
+        "gn25_al_lo": f'{min(gg["N27"]["al2o3_pct"], gg["N29"]["al2o3_pct"]):.1f}%', "gn25_al_hi": f'{max(gg["N27"]["al2o3_pct"], gg["N29"]["al2o3_pct"]):.1f}%',
+        "gn25_mo3": f'{gg["N29"]["moisture_pct"]:.1f}%',
+        "gn_cn_yield": f'{1 / eu["china_bx_ratio"]:.2f}', "gn_basis_note": escape(ei["guinea_basis_note"]),
+        "eu_gn23": f'{c["eu_guinea_mt"]["2023"]:.2f}', "eu_gn25": f'{c["eu_guinea_mt"]["2025"]:.2f}', "eu_gn_c": f'{c["base_mt"]:.2f}',
+        "eu_gn_lo": f'{min(rg.values()):.2f}', "eu_gn_hi": f'{max(rg.values()):.2f}',
+        "eu_before": escape(ei["smelters_before_period"]), "eu_trimet_note": escape(ei["trimet_germany_note"]),
+        "eu_refnote": escape(ei["refineries_note"]), "eea_note": escape(ei["eea_smelters"]["norway_episode"]),
+        "no_cap": f'{ei["eea_smelters"]["norway_capacity_t"] / 1e6:.2f}', "is_cap": f'{ei["eea_smelters"]["iceland_capacity_t"] / 1e6:.2f}',
+        "ec_other": escape(ei["ec_other_sentence"]),
+        "s_comext": L("comext", "Eurostat Comext DS-045409"), "s_nrg": L("nrg_pc_205", "Eurostat nrg_pc_205"), "s_cn": L("cn_txt", "Eurostat, Combined Nomenclature with validity dates"),
+        "s_taric": L("taric", "TARIC"), "s_oj21": L("oj_2021_2278", "Council Regulation (EU) 2021/2278"), "s_oj25": L("oj_2025_2605", "Council Regulation (EU) 2025/2605"),
+        "s_ca": L("canada_tariff", "Canada, Customs Tariff, Chapter 28"), "s_gn22": L("gn_bulletin_22", "Guinea, mining statistics bulletin no. 22"),
+        "s_gn29": L("gn_bulletin_29", "Guinea, mining statistics bulletin no. 29"), "s_ec": L("ec_metals_plan", "European Commission, Steel and Metals Action Plan, March 2025"),
+        "s_iai_al": L("iai_alumina", "International Aluminium Institute, alumina production"),
+        "s_ea25": L("ea_2025_letter", "European Aluminium, 7 January 2025"),
+    }
+    return v
 
 
 def link(sources, key, label=None):
@@ -562,7 +957,7 @@ def render(inputs, r):
         "off_list": listing(the(c) for c in supply["ratio_out_of_line"]), "us_ratio": f'{united_states["available_per_tonne"]:.1f}',
         "us_to_smelters": pct(usgs["us_2025"]["alumina_share_to_smelters"]),
         "ae_bx": f'{emi["bauxite_imports_mt"]:.1f}', "ae_gn_2023": f'{emi["guinea_to_emirates_mt"]["2023"]:.1f}',
-        "ae_gn_2022": f'{emi["guinea_to_emirates_mt"]["2022"]:.1f}', "ae_al2o3": mt(usgs["alumina"]["United Arab Emirates"]["y2024"]),
+        "ae_gn_2022": f'{emi["guinea_to_emirates_mt"]["2022"]:.1f}', "ae_al2o3": mt(usgs["alumina"]["United Arab Emirates"]["y2024"], 2),
         "ae_need": f'{emi["bauxite_needed_at_usgs_rule_mt"]:.1f}',
         "br_cap": ev["refinery_capacity_mt"], "br_out17": mt(ev["usgs_alumina_kt"]["brazil_2017"]), "br_out18": mt(ev["usgs_alumina_kt"]["brazil_2018"]),
         "br_fall_world": pct(cut["output_fall_share_of_world"]), "br_x17": f'{cut["brazil_exports_mt"]["2017"]:.1f}',
@@ -757,6 +1152,8 @@ def render(inputs, r):
         "src_kastner": link(src, "kastner", "Kastner, Kastner and Nonhebel (2011)"),
     })
     values.update(more)
+    values.update(render_europe(inputs, r))
+    values["date_text"] = DATE_TEXT
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
 
 

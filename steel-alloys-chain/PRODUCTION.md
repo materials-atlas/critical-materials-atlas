@@ -100,6 +100,79 @@ The conversion of alloy tonnage to metal content, listed as not done at the firs
 
 ## Not done
 
-- No metal-content conversion of chromium ore.
+- No metal-content conversion of chromium ore. (13 December 2026: done for EU imports, Modelled; see below.)
 - No estimate of the effect of an interruption, and no substitution model.
 - No expert review.
+
+## Rebuild of 13 December 2026
+
+The page keeps its address, title, deck, the world sections of 25 and 26 November, the trade table, the
+`chokepoint` block (keys and `mechanism: geological` unchanged; the European data do not bear on niobium mining) and
+the dated revision notes. Added above the world sections: a findings list with the class of each finding, and
+sections built on Europe's own records. Every figure is computed by `record_steel.py` from the files in `data/`
+(see `data/README.md`), and the builder stops when a sentence no longer matches them.
+
+### What was added, and from which evidence
+
+- **EU imports by line, origin and member state** (Eurostat Comext DS-045409, update of 13 November 2026; annual
+  2019 to 2025 for every member state and origin; monthly January 2021 to September 2026). Named origins reconcile
+  with the published extra-EU totals in every line and year, and member states with the EU-27 total.
+- **Customs lines read as they are**: the five ferrochromium carbon lines; chapter 72 note 1(c) quoted for the
+  ferronickel line and nickel pig iron; Japan's 33% nickel split (tariff schedule of 3 December 2026 and Japan's
+  import files 2019 to 2026); the three US chromium-ore lines by Cr2O3 content (named; figures read on 25 November
+  2026, the service now asks for a key).
+- **Modelled**: chromium in EU high-carbon ferrochromium imports (US-measured content by origin; range at the
+  association's band edges); chromium in EU chromium ore imports (USGS 45% average grade; range 34% to 48% from the
+  USGS grade bands of the two main suppliers); the nickel content implied by Indonesian and Brazilian unit values
+  (a cross-check that lies between the company's 12.2% and the USGS-implied 14.6%); chromium in imported stainless
+  steel (10.5% legal minimum, 16% and 18%).
+- **Production**: PRODCOM sold production by code, with flags and rounding bases, 2021 to 2025 (ferro-silicon codes
+  fetched for this study, Iceland and Norway included); USGS output by country and alloy, 2019 to 2022 (Minerals
+  Yearbook 2022, ferroalloys, table 8); a plant register of 19 rows with status dates, capacity and output kept apart.
+  Eurostat's 2024 figure for Finland's ferrochromium (373,697 kg) is printed with the company's 2024 deliveries
+  (374,000 t) beside it and no explanation claimed.
+- **Episodes from records**: energy prices from October 2021 (dated company statements; OFZ, Tornio, Spanish and
+  Slovak output; EU import volumes and unit values 2021 to 2022); the EU ban on Russian ferro-alloys (Regulation
+  2023/2878, wind-down to 20 December 2024; UK and US measures; monthly imports by quarter, chart); South Africa and
+  Zimbabwe 2024 to 2025 (the association's 48% fall beside EU imports by member state); the safeguard of
+  18 November 2025 (Regulation 2025/2351 quoted; ten months after against the same months a year earlier, chart).
+- **What the lines miss**: stainless steel imports (headings 7218 to 7223) and the chromium they hold (Modelled).
+- **Recycling in the EU**: the Commission's end-of-life recycling input rates (2023 Annex 11 and 2020 table 4,
+  both read from the page images) beside the USGS US figures, with the definition quoted.
+
+### Disposition of the claims of 25 and 26 November 2026
+
+| Claim on the page of 25 to 26 November | What the new evidence shows | Disposition |
+| --- | --- | --- |
+| Title and deck | Unchanged facts at world level; the EU sections add what the deck does not cover. | **Supported** (title kept, owner's decision) |
+| "Indonesia shipped 93% of traded ferronickel" | The line holds nickel pig iron above 10% other elements; EU unit values imply about 13% nickel for Indonesian goods (Modelled). | **Qualified**; the basket is now sized for the EU |
+| Six-market table and chart | Not contradicted; the EU column is a gross extra-EU figure, now matched by the EU tables. | **Supported** |
+| Contained metal for world shares from US contents | The assumption remains for the world table; EU imports now have their own Modelled figures. | **Qualified** |
+| "Chromium ore is not converted, because no reliable grade by origin was found." | The US middle line measures 43.2% Cr2O3 for South African ore (2024); USGS assumes 45%. | **Replaced** in the EU section; the world note kept with a dated addition |
+| "falling by 48% in the year" (South Africa and Zimbabwe) | Association figure; EU imports from the two rose 37% in 2025. | **Supported**, with the buyers followed |
+| Recycling "United States only" | EU end-of-life recycling input rates exist and measure a different ratio. | **Qualified**; EU table added |
+| Grade-composition table | Specification limits, not shipped steel. | **Qualified**; caption states the question it answers |
+| "Ferromanganese: No production table was read." (claim register) | USGS table 8 and PRODCOM read; plants listed. | **Replaced** |
+| No EU ferroalloy plant named except Finland's output | Register of 19 plants and plant groups. | **Replaced** |
+| "What remains open" paragraph | Superseded by a list. | **Replaced**; the old text is quoted under the list |
+| "Two things cannot be separated at this level of the classification" | True at six digits; the CN has a coking-coal line. | **Qualified** with a dated addition |
+| Chokepoint block | Not contradicted. | **Supported**, unchanged |
+
+### Not found or not opened (13 December 2026)
+
+- sec.gov refused automated downloads (403): Ferroglobe's filings were read as tool extracts of the same pages, and
+  the 26 November 2021 and 17 February 2026 quotations join fragments shown consecutively in those extracts.
+- outokumpu.com refused automated requests (403); its 2021 and 2022 reports were read from a third-party copy and
+  only figures confirmed by USGS or later company reports are used.
+- EUR-Lex answered with a bot check after the first downloads; the Official Journal texts were read from the EU
+  Publications Office.
+- The JRC publications repository refused requests; the Commission's own copies were used.
+- Plant output for Ferroglobe, Elkem, Treibacher and Molymet Belgium; Eramet Norway's 2022 production; the origin
+  of the confidential ferro-niobium sales in France, Sweden and Slovakia.
+- The data years behind the EU recycling rates; the 2023 vanadium rate (6% in Annex 11, 1% in the summary table).
+
+### Not done (13 December 2026)
+
+- No member-state consumption of the alloys and no stocks: the page makes no estimate of an interruption.
+- Nickel in imported stainless steel is not estimated: no record gives the grade mix.
+- The US Census content records were not refreshed (key required).

@@ -10,9 +10,12 @@
   :root { --acc: #15323a; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
   .table-wrap table { min-width: 30rem; }
+  .table-wrap table.register { min-width: 56rem; }
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
-  th[scope="row"] { font-weight: 600; }
+  th[scope="row"] { font-weight: 600; min-width: 9rem; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
 </style>
@@ -26,77 +29,352 @@
   <div class="eyebrow">Optical fibre · Research note</div>
   <h1>Germanium in optical fibre and the suppliers of submarine cables</h1>
   <p class="deck">Standard optical fibre has a germanium-doped core. The quantity is small and known only from estimates. Fibre for the longest submarine cables is offered with a pure silica core. Four suppliers built 83% of submarine cable length between 2020 and 2024.</p>
-  <p class="byline">Evidence review · <time datetime="2026-11-25">25 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="2026-12-13">13 December 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Optical fibre is a strand of very pure silica glass that carries data as light. In standard fibre the core is doped with germanium, a metal that China has placed under export licensing. This note sets out how much germanium fibre uses, what is known about germanium supply, which fibre is made without germanium in the core, and who supplies submarine cable systems.</p>
-  <p><strong>Finding.</strong> A US Geological Survey model puts the germanium in the core of single-mode fibre at 0.0039 grams per kilometre and in multimode fibre at 0.19 grams, about 49 times as much. On that model the fibre made in the United States in 2021 contained about 5 tonnes of germanium, nearly all of it in multimode fibre. World germanium supply is known only from estimates, and those put China's share of refining between about three-quarters and 94%. Fibre for the longest submarine cables is offered with a core of pure silica, which contains no germanium. A European Commission expert group reports that only three firms currently make fibre for submarine systems with repeaters, and that four suppliers built 83% of submarine cable length between 2020 and 2024. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/120905">European Commission expert group, Annex, October 2025</a>.</p>
+  <p>Optical fibre is a strand of very pure silica glass that carries data as light. In standard fibre the core is doped with germanium, a metalloid that China has placed under export licensing. This note starts from what Europe records: its imports of germanium by customs line, origin and member state, month by month through the export controls; what the lines for germanium dioxide and tetrachloride hold; the plants that refine germanium and make fibre and submarine cable in Europe; and the published parameters for how much germanium a kilometre of fibre holds. Figures marked Modelled are computed from stated assumptions and are given with a range.</p>
 
-  <h2>How much germanium is in fibre</h2>
-  <p>Germanium dioxide raises the refractive index of the glass in the core, which keeps the light inside it. The only public estimate of the quantity found for this review is a USGS model of fibre made in the United States. It counts the core only and assumes that the core glass is 4% germanium dioxide, or 2.8% germanium. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Germanium in fibre made in the United States, USGS model">
-    <table>
-      <caption>Germanium in optical fibre made in the United States in 2021. USGS estimate, Open-File Report 2024-1057, table 1.24. The market shares come from a market report on North America; the remaining share is plastic fibre.</caption>
-      <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Single-mode</th><th scope="col" class="n">Multimode</th></tr></thead>
-      <tbody>
-<tr><th scope="row">Core diameter, micrometres</th><td class="n">9</td><td class="n">62.5</td></tr>
-<tr><th scope="row">Mass of the core, grams per kilometre of fibre</th><td class="n">0.14</td><td class="n">6.75</td></tr>
-<tr><th scope="row">Germanium, grams per kilometre of fibre</th><td class="n">0.0039</td><td class="n">0.19</td></tr>
-<tr><th scope="row">Share of the US market</th><td class="n">35.5%</td><td class="n">54.4%</td></tr>
-<tr><th scope="row">Length made in the United States in 2021, million kilometres</th><td class="n">17.2</td><td class="n">26.3</td></tr>
-<tr><th scope="row">Germanium contained, tonnes</th><td class="n">0.07</td><td class="n">4.9</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>The total is 4.97 tonnes: 0.07 tonnes in single-mode fibre and 4.9 tonnes in multimode fibre. Multimode fibre has a much wider core. The International Telecommunication Union's manual describes it as used in cabling inside premises, over lengths of 300 to 2,000 metres, and says single-mode fibre has almost completely replaced it in public networks. The estimate therefore rests on the assumed share of multimode fibre more than on anything else. <a href="https://www.itu.int/dms_pub/itu-t/opb/hdb/T-HDB-OUT.10-2009-1-PDF-E.pdf">ITU, Optical fibres, cables and systems</a>.</p>
-  <p>More germanium is bought than ends up in the glass. USGS, citing a 2015 study, reports that 8% to 15% of the germanium fed to the process is incorporated in the fibre, that 80% to 95% of the rest is recovered from the waste, and that 60% of the germanium used comes from recycled material. It puts the primary germanium needed at 2.68 tonnes per tonne in the fibre, which gives 13.3 tonnes for the United States in 2021. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>.</p>
-  <p>Fibre is a large share of germanium use. USGS last reported a split for the United States in 2016, when fibre took 40%, and lists fibre first among US uses in its 2026 edition. For the world it quotes an industry data provider's estimate of 30% in 2020 to 2022. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS, germanium, 2026 edition</a>.</p>
+  <h2 id="findings">Findings</h2>
+  <ul class="plain">
+    <li><strong>EU imports of germanium metal (official statistic).</strong> The EU-27 imported 20.3 tonnes of unwrought germanium and germanium powders from outside the EU in 2024 and 8.3 tonnes in 2025. China was the declared origin of 89% of the mass in 2024 and 53% in 2025. China-origin mass fell by 13.7 tonnes; Japan, the United States, the United Kingdom and Switzerland added 2.5 tonnes between them. From January to September 2026 the total was 4.4 tonnes, 58% of it of China origin.</li>
+    <li><strong>Where the fall was (official statistic).</strong> Belgium's China-origin imports went from 15.5 tonnes in 2024 to 2.0 tonnes in 2025 and 0.2 tonnes in the first nine months of 2026. Germany's were 2.4 tonnes in 2024, 2.3 in 2025 and 2.2 in January to September 2026. The declared value of China-origin metal rose from EUR 1,348 a kilogram in 2024 to EUR 5,485 in January to September 2026.</li>
+    <li><strong>The export controls (official status, dated quotations).</strong> China's licensing of germanium metal, dioxide and tetrachloride took effect on 1 August 2023; EU imports of China origin were 1,530 kilograms in August 2023 and 3 kilograms in September. A December 2024 notice said that exports to the United States would in principle not be licensed; that clause is suspended until 27 January 2027. None of the notices names the EU. The record shows when EU imports fell, not why.</li>
+    <li><strong>The forms used for fibre (Modelled).</strong> Germanium dioxide and tetrachloride have no EU line of their own. Cells of the oxide line declared at EUR 500 a kilogram or more come to at most 0.8 tonnes a year from outside the EU in 2022 to 2025 (10.8 tonnes at the lowest threshold tried), out of a line of 14,120 tonnes in 2025 that averages EUR 7.8 a kilogram. High-value cells of the residual chloride line come to at most 7.9 tonnes a year, and no record says what they hold. Little of either form enters the EU from outside, by these records.</li>
+    <li><strong>Europe's industry (official statistic, company statements).</strong> EU sold production of unwrought germanium was about 27 tonnes in 2025, a figure Eurostat rounds to a base of 9 tonnes; Belgium's figure is confidential. A Belgian refiner states that it supplies germanium tetrachloride for fibre and that more than half of its germanium is recycled. Fibre is drawn in France, the Netherlands, Denmark and Poland, and submarine cable is made in Calais, Greenwich and Nordenham. Few of these plants publish capacity or output; one fibre plant in Italy ended production in 2024.</li>
+    <li><strong>Germanium per kilometre (Modelled).</strong> Three published bases put the germanium in single-mode fibre at 0.0039 to 0.0060 grams per fibre-km. Applied to an analyst's estimate of 549 million fibre-km of world cable demand in 2025, that is 2.1 to 3.3 tonnes in the glass and 14 to 41 tonnes fed to the process. No statistic or company statement found gives the multimode share of world fibre; each percentage point would add about 1.0 tonnes to the glass.</li>
+    <li><strong>Submarine cable suppliers (estimate; derived count).</strong> A European Commission expert group estimates that four suppliers built 83% of submarine cable length in 2020 to 2024. In TeleGeography's public map the same four are named for 93% of the length of systems ready in 2020 to 2024 that carry a supplier's name, and for 93% of the length of planned systems that do.</li>
+    <li><strong>Not known.</strong> The germanium bought by EU fibre plants, the output of most European plants, the multimode and pure-silica-core shares of fibre, and world germanium production. <a href="#unknown">The list is below</a>.</li>
+  </ul>
+  <p class="note">Customs figures are declared net mass by declared origin, Eurostat Comext, data updated 13 November 2026. <a href="data/ge_metal_imports.json">Germanium metal cells</a> · <a href="data/ge_compound_lines.json">dioxide and chloride cells</a> · <a href="data/plants.json">plant register with quotations</a> · <a href="data/submarine_cables.json">cable counts</a> · <a href="data/README.md">data tables</a>.</p>
 
-  <h2>What the per-kilometre figures imply for the world</h2>
-  <p><strong class="note">Modelled.</strong> The table applies the two USGS per-kilometre figures to an assumed world output of 500 million kilometres of fibre a year, at different shares of multimode fibre. The world length is not a published statistic. It is the figure implied by two numbers USGS quotes for 2021: US output of 48 million kilometres as 9.7% of the world, and North American demand of 82 million kilometres as 16%, which give 495 and 513 million. A manufacturer put world output at about 400 million kilometres a year in 2018. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://global-sei.com/technology/tr/bn86/pdf/86-04.pdf">Sumitomo Electric, SEI Technical Review No. 86</a>.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Germanium in world fibre output at different multimode shares">
-    <table>
-      <caption>Modelled. Germanium in 500 million kilometres of fibre, using the USGS per-kilometre figures and its ratio of 2.68 tonnes of primary germanium per tonne in the fibre.</caption>
-      <thead><tr><th scope="col">Multimode share of fibre length</th><th scope="col" class="n">Average germanium, grams per kilometre</th><th scope="col" class="n">Germanium in the fibre, tonnes</th><th scope="col" class="n">Primary germanium needed, tonnes</th></tr></thead>
-      <tbody>
-<tr><th scope="row">None</th><td class="n">0.004</td><td class="n">2.0</td><td class="n">5</td></tr>
-<tr><th scope="row">5%</th><td class="n">0.013</td><td class="n">6.6</td><td class="n">18</td></tr>
-<tr><th scope="row">10%</th><td class="n">0.023</td><td class="n">11.3</td><td class="n">30</td></tr>
-<tr><th scope="row">25%</th><td class="n">0.050</td><td class="n">25.2</td><td class="n">68</td></tr>
-<tr><th scope="row">60.5% (the split USGS uses for the United States)</th><td class="n">0.117</td><td class="n">58.3</td><td class="n">156</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>The result ranges thirty-fold with the multimode share. A second estimate gives a point of comparison. If fibre takes 30% of world germanium, and world primary output is the 210 tonnes that USGS estimates for 2022, fibre uses about 63 tonnes a year. If that is primary germanium, the per-kilometre figures would need multimode fibre to be about 23% of world fibre length. No source opened for this review gives the multimode share of world output, so the two estimates cannot be reconciled here. Either multimode fibre is a larger share than long-distance use suggests, or fibre holds more germanium than a core-only count, or one of the estimates is too high.</p>
+  <h2 id="imports">EU imports of germanium metal, by origin and member state</h2>
+  <p>The EU's Combined Nomenclature has one line for germanium metal, CN 8112 92 95, “Unwrought germanium; germanium powders”. It holds metal of any purity. It does not hold the dioxide or the tetrachloride, which are the forms fibre makers use, nor germanium waste and scrap, nor wrought germanium. <a href="https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en">Eurostat Comext</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU germanium metal imports by declared origin, 2019 to 2026">
+<table>
+<caption>EU-27 imports of unwrought germanium and germanium powders (CN 8112 92 95) from outside the EU, by declared origin. Tonnes of net mass unless stated. The columns for January to September are built from the monthly records. Eurostat Comext, data updated 13 November 2026.</caption>
+<thead><tr><th scope="col">Declared origin</th><th scope="col" class="n">2019</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">Jan–Sep 2025</th><th scope="col" class="n">Jan–Sep 2026</th></tr></thead>
+<tbody>
+<tr><th scope="row">China</th><td class="n">8.3</td><td class="n">5.4</td><td class="n">19.6</td><td class="n">11.6</td><td class="n">10.8</td><td class="n">18.1</td><td class="n">4.4</td><td class="n">3.6</td><td class="n">2.5</td></tr>
+<tr><th scope="row">United States</th><td class="n">0.6</td><td class="n">1.1</td><td class="n">0.6</td><td class="n">0.5</td><td class="n">0.4</td><td class="n">1.3</td><td class="n">1.8</td><td class="n">1.6</td><td class="n">1.0</td></tr>
+<tr><th scope="row">Japan</th><td class="n">&lt;0.1</td><td class="n">0.1</td><td class="n">0.1</td><td class="n">0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">1.4</td><td class="n">0.8</td><td class="n">0.2</td></tr>
+<tr><th scope="row">United Kingdom</th><td class="n">0.2</td><td class="n">0.2</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">0.5</td><td class="n">0.2</td><td class="n">0.2</td></tr>
+<tr><th scope="row">Switzerland</th><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">0.3</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">0.3</td><td class="n">0.3</td><td class="n">&lt;0.1</td></tr>
+<tr><th scope="row">South Korea</th><td class="n">–</td><td class="n">–</td><td class="n">&lt;0.1</td><td class="n">0.8</td><td class="n">0.2</td><td class="n">0.8</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">–</td></tr>
+<tr><th scope="row">Hong Kong</th><td class="n">2.3</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>
+<tr><th scope="row">Other origins</th><td class="n">&lt;0.1</td><td class="n">0.1</td><td class="n">0.6</td><td class="n">0.1</td><td class="n">&lt;0.1</td><td class="n">0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">0.4</td></tr>
+<tr><th scope="row">All origins outside the EU</th><td class="n"><b>11.4</b></td><td class="n"><b>6.8</b></td><td class="n"><b>21.0</b></td><td class="n"><b>13.3</b></td><td class="n"><b>11.5</b></td><td class="n"><b>20.3</b></td><td class="n"><b>8.3</b></td><td class="n"><b>6.5</b></td><td class="n"><b>4.4</b></td></tr>
+<tr><th scope="row">China&#x27;s share of the mass</th><td class="n">73%</td><td class="n">79%</td><td class="n">93%</td><td class="n">87%</td><td class="n">94%</td><td class="n">89%</td><td class="n">53%</td><td class="n">55%</td><td class="n">58%</td></tr>
+<tr><th scope="row">Value, all origins, EUR million</th><td class="n">10.4</td><td class="n">7.2</td><td class="n">20.1</td><td class="n">14.9</td><td class="n">13.4</td><td class="n">29.3</td><td class="n">20.2</td><td class="n">15.2</td><td class="n">25.6</td></tr>
+<tr><th scope="row">Value per kilogram, China origin, EUR</th><td class="n">937</td><td class="n">782</td><td class="n">863</td><td class="n">1,060</td><td class="n">1,080</td><td class="n">1,348</td><td class="n">2,580</td><td class="n">2,664</td><td class="n">5,485</td></tr>
+<tr><th scope="row">Value per kilogram, other origins, EUR</th><td class="n">835</td><td class="n">2,054</td><td class="n">2,238</td><td class="n">1,526</td><td class="n">2,435</td><td class="n">2,216</td><td class="n">2,253</td><td class="n">1,908</td><td class="n">6,340</td></tr>
+</tbody>
+</table>
+</div>
+  <p>China's share of the mass was 89% in 2024, 53% in 2025 and 58% in January to September 2026. The declared value of China-origin metal was EUR 1,080 a kilogram in 2023, EUR 1,348 in 2024, EUR 2,580 in 2025 and EUR 5,485 in the first nine months of 2026. The European price of metal of at least 99.999% purity, quoted by USGS from Argus, averaged USD 1,392 a kilogram in 2023, USD 1,991 in 2024 and an estimated USD 4,100 in 2025, rising from USD 3,150 in January 2025 to USD 5,380 in October. The International Energy Agency reports that European germanium prices are around three times Chinese domestic prices. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>. <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">International Energy Agency</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU germanium metal imports by member state">
+<table>
+<caption>The same imports by importing member state, split into China origin and all other origins. Tonnes. Built from the monthly records. Member states that never reach 0.3 tonnes in a cell are pooled.</caption>
+<thead><tr><th scope="col">Importing member state</th><th scope="col" class="n">2023, China</th><th scope="col" class="n">2023, other origins</th><th scope="col" class="n">2024, China</th><th scope="col" class="n">2024, other origins</th><th scope="col" class="n">2025, China</th><th scope="col" class="n">2025, other origins</th><th scope="col" class="n">Jan–Sep 2026, China</th><th scope="col" class="n">Jan–Sep 2026, other origins</th></tr></thead>
+<tbody>
+<tr><th scope="row">Belgium</th><td class="n">6.2</td><td class="n">0.2</td><td class="n">15.5</td><td class="n">0.3</td><td class="n">2.0</td><td class="n">1.4</td><td class="n">0.2</td><td class="n">0.5</td></tr>
+<tr><th scope="row">Germany</th><td class="n">3.6</td><td class="n">0.3</td><td class="n">2.4</td><td class="n">1.0</td><td class="n">2.3</td><td class="n">0.9</td><td class="n">2.2</td><td class="n">0.3</td></tr>
+<tr><th scope="row">Romania</th><td class="n">0.0</td><td class="n">0.0</td><td class="n">0.0</td><td class="n">0.0</td><td class="n">&lt;0.1</td><td class="n">1.2</td><td class="n">0.1</td><td class="n">0.7</td></tr>
+<tr><th scope="row">France</th><td class="n">0.4</td><td class="n">&lt;0.1</td><td class="n">0.2</td><td class="n">0.2</td><td class="n">0.1</td><td class="n">&lt;0.1</td><td class="n">0.1</td><td class="n">&lt;0.1</td></tr>
+<tr><th scope="row">Ireland</th><td class="n">&lt;0.1</td><td class="n">0.0</td><td class="n">0.0</td><td class="n">0.6</td><td class="n">0.0</td><td class="n">0.3</td><td class="n">0.0</td><td class="n">0.1</td></tr>
+<tr><th scope="row">Netherlands</th><td class="n">0.6</td><td class="n">0.1</td><td class="n">0.1</td><td class="n">0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">0.0</td><td class="n">&lt;0.1</td></tr>
+<tr><th scope="row">Other member states</th><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">0.1</td></tr>
+</tbody>
+</table>
+</div>
+  <p>Belgium imported 15.5 tonnes of China-origin metal in 2024, 2.0 tonnes in 2025 and 0.2 tonnes in January to September 2026. Its imports from other origins rose from 0.3 to 1.4 tonnes. Germany's China-origin imports were 2.4 tonnes in 2024, 2.3 tonnes in 2025 and 2.2 tonnes in the first nine months of 2026. Some cells carry values far below the market price of the metal and may not be refined germanium; the record does not say what they hold: Romania from United States in 2025, 1,224 kg at EUR 250 a kilogram; France from South Korea in 2022, 750 kg at EUR 101 a kilogram; Ireland from United States in 2024, 551 kg at EUR 12 a kilogram; Belgium from Russia in 2021, 540 kg at EUR 190 a kilogram.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Change in EU germanium metal imports by origin, 2024 to 2025">
+<table>
+<caption>Change in EU-27 imports under CN 8112 92 95 from 2024 to 2025, by declared origin. Tonnes. Origins that moved by at least 0.1 tonnes are shown.</caption>
+<thead><tr><th scope="col">Declared origin</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">Change</th></tr></thead>
+<tbody>
+<tr><th scope="row">China</th><td class="n">18.1</td><td class="n">4.4</td><td class="n">-13.7</td></tr>
+<tr><th scope="row">South Korea</th><td class="n">0.8</td><td class="n">&lt;0.1</td><td class="n">-0.7</td></tr>
+<tr><th scope="row">Switzerland</th><td class="n">&lt;0.1</td><td class="n">0.3</td><td class="n">+0.2</td></tr>
+<tr><th scope="row">United Kingdom</th><td class="n">&lt;0.1</td><td class="n">0.5</td><td class="n">+0.5</td></tr>
+<tr><th scope="row">United States</th><td class="n">1.3</td><td class="n">1.8</td><td class="n">+0.5</td></tr>
+<tr><th scope="row">Japan</th><td class="n">&lt;0.1</td><td class="n">1.4</td><td class="n">+1.4</td></tr>
+<tr><th scope="row">Other origins</th><td class="n"></td><td class="n"></td><td class="n">-0.1</td></tr>
+<tr><th scope="row">All origins</th><td class="n">20.3</td><td class="n">8.3</td><td class="n">-12.0</td></tr>
+</tbody>
+</table>
+</div>
+  <p>China-origin mass fell by 13.7 tonnes from 2024 to 2025. The gains from other origins were 1.4 tonnes from Japan, 0.5 from the United States, 0.5 from the United Kingdom and 0.2 from Switzerland, 2.5 tonnes in all. The EU imported less germanium metal from outside, rather than the same amount from elsewhere. Romania's 1.2 tonnes from the United States in 2025 are among the low-value cells listed above.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU germanium metal exports by destination">
+<table>
+<caption>EU-27 exports under CN 8112 92 95 to outside the EU, by destination. Tonnes.</caption>
+<thead><tr><th scope="col">Destination</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+<tbody>
+<tr><th scope="row">United States</th><td class="n">3.2</td><td class="n">3.9</td><td class="n">6.8</td><td class="n">4.4</td></tr>
+<tr><th scope="row">United Kingdom</th><td class="n">0.1</td><td class="n">0.1</td><td class="n">0.1</td><td class="n">1.0</td></tr>
+<tr><th scope="row">Japan</th><td class="n">&lt;0.1</td><td class="n">&lt;0.1</td><td class="n">0.4</td><td class="n">0.4</td></tr>
+<tr><th scope="row">Switzerland</th><td class="n">0.3</td><td class="n">0.3</td><td class="n">0.2</td><td class="n">0.2</td></tr>
+<tr><th scope="row">China</th><td class="n">0.1</td><td class="n">1.6</td><td class="n">0.1</td><td class="n">0.2</td></tr>
+<tr><th scope="row">South Korea</th><td class="n">–</td><td class="n">–</td><td class="n">&lt;0.1</td><td class="n">0.1</td></tr>
+<tr><th scope="row">All destinations outside the EU</th><td class="n">3.8</td><td class="n">6.4</td><td class="n">7.7</td><td class="n">6.5</td></tr>
+<tr><th scope="row">Value, EUR million</th><td class="n">7.0</td><td class="n">8.9</td><td class="n">14.2</td><td class="n">23.9</td></tr>
+</tbody>
+</table>
+</div>
+  <p>The EU also exports germanium metal: 6.5 tonnes in 2025, of which 4.4 tonnes went to the United States (6.8 tonnes in 2024).</p>
 
-  <h2>World germanium supply is estimated, not measured</h2>
-  <p>The USGS annual summary for germanium gives no world production figure and no share for China. Its 2026 edition says that data were limited and that available estimates were difficult to verify. Two other USGS reports give estimates. The first puts world primary production in 2022 at 210 tonnes: 180 in China, 20 in Canada, 6 in Russia and 4 in Belgium, which makes China's share 86% and leaves 30 tonnes outside China. It excludes recycled metal and describes the figures as highly uncertain. The second gives Chinese refined output of 154 tonnes in 2023 and a share of 77%, and states that the share rests on an assumed world total of 200 tonnes carried forward from 2020. It gives Chinese capacity as 262 tonnes. The International Energy Agency's 2026 outlook gives China 94% of refining in 2025 in one table, and plots a share of about three-quarters in a chart elsewhere in the same report. The two exhibits appear to be on different bases. The previous version of this page gave about 60% and attributed it to USGS, which publishes no such figure. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS, germanium, 2026 edition</a>. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://pubs.usgs.gov/of/2026/1018/ofr20261018_pamphlet.pdf">USGS Open-File Report 2026-1018</a>. <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">IEA, Global Critical Minerals Outlook 2026</a>.</p>
-  <p>China introduced export licensing for germanium in August 2023 and in December 2024 ruled out exports to the United States. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS, germanium, 2026 edition</a>. The part of the December 2024 measure that ruled out approval for US-bound shipments has since been suspended, at present through 27 January 2027, and the licensing requirement remains. The <a href="../controls">export-controls tracker</a> gives the notices and follows the status.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Germanium prices and trade, 2021 to 2025">
-    <table>
-      <caption>Germanium prices and trade. USGS, 2026 edition. The 2025 figures are estimates, and USGS marks the import figures as estimated in every year. China's exports are for January to September of each year, as USGS reports them.</caption>
-      <thead><tr><th scope="col">Measure</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
-      <tbody>
-<tr><th scope="row">Germanium metal price, US dollars per kilogram</th><td class="n">1,187</td><td class="n">1,294</td><td class="n">1,392</td><td class="n">1,991</td><td class="n">4,100</td></tr>
-<tr><th scope="row">US imports of germanium metal, kilograms</th><td class="n">13,000</td><td class="n">14,000</td><td class="n">22,000</td><td class="n">21,000</td><td class="n">7,000</td></tr>
-<tr><th scope="row">US imports of germanium dioxide, kilograms of germanium</th><td class="n">17,000</td><td class="n">15,000</td><td class="n">14,000</td><td class="n">11,000</td><td class="n">17,000</td></tr>
-<tr><th scope="row">China&#x27;s exports of germanium metal, January to September, kilograms</th><td class="n"></td><td class="n"></td><td class="n">36,656</td><td class="n">18,787</td><td class="n">7,520</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>China's reported exports of germanium metal in the first nine months fell from 36,656 kilograms in 2023 to 7,520 kilograms in 2025, a fall of 79%. The 2025 exports went mainly to Russia (28%), Belgium (26%), Germany (26%) and Japan (18%). The average price rose from USD 1,392 per kilogram in 2023 to an estimated USD 4,100 in 2025. US imports of germanium metal fell by 67% in 2025. The International Energy Agency reports that European germanium prices are around three times Chinese domestic prices, and that a refinery planned by Korea Zinc, with capacity for 54 tonnes of germanium a year, could double what the agency calls diversified supply. That is consistent with the USGS estimate of 30 tonnes produced outside China. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS, germanium, 2026 edition</a>. <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">IEA, Global Critical Minerals Outlook 2026</a>.</p>
-  <p>USGS reports that fibre makers consume germanium as dioxide and tetrachloride, and that a company in Quapaw, Oklahoma, makes germanium tetrachloride for fibre from imported and recycled material. The quantities of tetrachloride made for fibre that were reported to the US Environmental Protection Agency were 9.8 to 13.7 tonnes of germanium a year in 2016 to 2019. USGS presumes these to be recycled manufacturing scrap and considers the reported totals a likely undercount. In 2021 to 2024 US imports of germanium dioxide came mostly from Belgium (57%) and Canada (37%), and imports of metal from China (41%), Belgium (27%) and Germany (25%). <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS, germanium, 2026 edition</a>.</p>
+  <h2 id="episode">The export controls in the record</h2>
+  <p>The dated texts, as published by China's Ministry of Commerce. The English renderings are translations made for this page.</p>
+  <ul class="plain">
+<li><strong>Announcement 2023 No. 23, dated 3 July 2023.</strong> “决定对镓、锗相关物项实施出口管制” (decided to implement export controls on gallium- and germanium-related items) “满足以下特性的物项，未经许可，不得出口” (items meeting the following characteristics may not be exported without a licence) “5.二氧化锗（参考海关商品编号：2825600002、3818009009、3825690009）” (5. Germanium dioxide (reference customs commodity codes: 2825600002, 3818009009, 3825690009)) “6.四氯化锗（参考海关商品编号：2827399001、3818009010、3825690010）” (6. Germanium tetrachloride (reference customs commodity codes: 2827399001, 3818009010, 3825690010)) “本公告自2023年8月1日起正式实施。” (This announcement takes effect on 1 August 2023.) <a href="https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html">Ministry of Commerce and General Administration of Customs of China</a>.</li>
+<li><strong>Announcement 2024 No. 46, dated 3 December 2024.</strong> “原则上不予许可镓、锗、锑、超硬材料相关两用物项对美国出口” (in principle, exports to the United States of dual-use items related to gallium, germanium, antimony and superhard materials will not be licensed) “本公告自公布之日起正式实施。” (This announcement takes effect on the day of publication.) <a href="http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html">Ministry of Commerce of China</a>.</li>
+<li><strong>Announcement 2025 No. 72, dated 9 November 2025.</strong> “经批准，自即日起至2026年11月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。” (With approval, from today until 27 November 2026, the second paragraph of Ministry of Commerce Announcement 2024 No. 46 (on strengthening export controls on related dual-use items to the United States) is suspended.) <a href="https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html">Ministry of Commerce of China</a>.</li>
+<li><strong>Announcement 2026 No. 59, dated 23 November 2026.</strong> “经批准，自2026年11月28日起至2027年1月27日，商务部公告2024年第46号（《关于加强相关两用物项对美国出口管制的公告》）第二款暂停实施。” (With approval, from 28 November 2026 until 27 January 2027, the second paragraph of Ministry of Commerce Announcement 2024 No. 46 is suspended.) <a href="https://aqygzj.mofcom.gov.cn/qdml/art/2026/art_98ae61c2a60f43638304f2e6a43f952f.html">Ministry of Commerce of China</a>.</li>
+</ul>
+  <p>USGS reports China's own export statistics after the first control: “there were virtually no exports of germanium metal in August (0 kg) and September (1 kg), and export levels in October (648 kg) and November (721 kg) were much lower than those prior to the export controls. Monthly exports returned to a comparatively normal quantity in December (3,400 kg).” China's reported exports of germanium metal from January to September were 36,656 kilograms in 2023, 18,787 in 2024 and 7,520 in 2025, and in 2025 they went mainly to Russia (28%), Belgium (26%), Germany (26%) and Japan (18%). On those shares, a computation for this page, China's exports to Belgium in January to September 2025 were about 1,955 kilograms, and to Germany about the same. Belgium recorded 1,973 kilograms of China-origin imports in those months and Germany 1,569. The two sides are different records and the shares are rounded to whole percentages. <a href="https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-germanium.pdf">USGS Minerals Yearbook 2023</a>. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>.</p>
+  <figure class="plot"><div class="plot-wrap"><svg viewBox="0 0 420 404" role="img" aria-label="EU imports of germanium metal by quarter, China origin and other origins" style="width:100%;max-width:640px;height:auto;font:11px system-ui,sans-serif">
+<text x="64" y="12" fill="#1a1f24">Tonnes a quarter</text>
+<rect x="174" y="4" width="10" height="10" fill="#15323a"/><text x="188" y="13" fill="#1a1f24">China origin</text>
+<rect x="264" y="4" width="10" height="10" fill="#b7791f"/><text x="278" y="13" fill="#1a1f24">Other origins</text>
+<text x="58" y="34" text-anchor="end" fill="#1a1f24">2022 Q1</text>
+<rect x="64" y="24" width="101.7" height="13" fill="#15323a"><title>2022 Q1: China origin 2.5 t</title></rect>
+<rect x="165.7" y="24" width="35.7" height="13" fill="#b7791f"><title>2022 Q1: other origins 0.9 t</title></rect>
+<text x="205.4" y="34" fill="#1a1f24">3.3</text>
+<text x="58" y="52" text-anchor="end" fill="#1a1f24">2022 Q2</text>
+<rect x="64" y="42" width="175.1" height="13" fill="#15323a"><title>2022 Q2: China origin 4.2 t</title></rect>
+<rect x="239.1" y="42" width="17.2" height="13" fill="#b7791f"><title>2022 Q2: other origins 0.4 t</title></rect>
+<text x="260.3" y="52" fill="#1a1f24">4.7</text>
+<text x="58" y="70" text-anchor="end" fill="#1a1f24">2022 Q3</text>
+<rect x="64" y="60" width="87.7" height="13" fill="#15323a"><title>2022 Q3: China origin 2.1 t</title></rect>
+<rect x="151.7" y="60" width="3.7" height="13" fill="#b7791f"><title>2022 Q3: other origins 0.1 t</title></rect>
+<text x="159.4" y="70" fill="#1a1f24">2.2</text>
+<text x="58" y="88" text-anchor="end" fill="#1a1f24">2022 Q4</text>
+<rect x="64" y="78" width="114.1" height="13" fill="#15323a"><title>2022 Q4: China origin 2.8 t</title></rect>
+<rect x="178.1" y="78" width="12.6" height="13" fill="#b7791f"><title>2022 Q4: other origins 0.3 t</title></rect>
+<text x="194.7" y="88" fill="#1a1f24">3.1</text>
+<text x="58" y="106" text-anchor="end" fill="#1a1f24">2023 Q1</text>
+<rect x="64" y="96" width="134.9" height="13" fill="#15323a"><title>2023 Q1: China origin 3.3 t</title></rect>
+<rect x="198.9" y="96" width="3.2" height="13" fill="#b7791f"><title>2023 Q1: other origins 0.1 t</title></rect>
+<text x="206.1" y="106" fill="#1a1f24">3.4</text>
+<text x="58" y="124" text-anchor="end" fill="#1a1f24">2023 Q2</text>
+<rect x="64" y="114" width="109.6" height="13" fill="#15323a"><title>2023 Q2: China origin 2.7 t</title></rect>
+<rect x="173.6" y="114" width="4.5" height="13" fill="#b7791f"><title>2023 Q2: other origins 0.1 t</title></rect>
+<text x="182.1" y="124" fill="#1a1f24">2.8</text>
+<text x="58" y="142" text-anchor="end" fill="#1a1f24">2023 Q3</text>
+<rect x="64" y="132" width="105.6" height="13" fill="#15323a"><title>2023 Q3: China origin 2.6 t</title></rect>
+<rect x="169.6" y="132" width="4.0" height="13" fill="#b7791f"><title>2023 Q3: other origins 0.1 t</title></rect>
+<text x="177.6" y="142" fill="#1a1f24">2.7</text>
+<text x="58" y="160" text-anchor="end" fill="#1a1f24">2023 Q4</text>
+<rect x="64" y="150" width="96.5" height="13" fill="#15323a"><title>2023 Q4: China origin 2.3 t</title></rect>
+<rect x="160.5" y="150" width="16.5" height="13" fill="#b7791f"><title>2023 Q4: other origins 0.4 t</title></rect>
+<text x="180.9" y="160" fill="#1a1f24">2.7</text>
+<text x="58" y="178" text-anchor="end" fill="#1a1f24">2024 Q1</text>
+<rect x="64" y="168" width="250.1" height="13" fill="#15323a"><title>2024 Q1: China origin 6.1 t</title></rect>
+<rect x="314.1" y="168" width="8.6" height="13" fill="#b7791f"><title>2024 Q1: other origins 0.2 t</title></rect>
+<text x="326.7" y="178" fill="#1a1f24">6.3</text>
+<text x="58" y="196" text-anchor="end" fill="#1a1f24">2024 Q2</text>
+<rect x="64" y="186" width="133.0" height="13" fill="#15323a"><title>2024 Q2: China origin 3.2 t</title></rect>
+<rect x="197.0" y="186" width="30.2" height="13" fill="#b7791f"><title>2024 Q2: other origins 0.7 t</title></rect>
+<text x="231.2" y="196" fill="#1a1f24">4.0</text>
+<text x="58" y="214" text-anchor="end" fill="#1a1f24">2024 Q3</text>
+<rect x="64" y="204" width="137.4" height="13" fill="#15323a"><title>2024 Q3: China origin 3.3 t</title></rect>
+<rect x="201.4" y="204" width="18.6" height="13" fill="#b7791f"><title>2024 Q3: other origins 0.5 t</title></rect>
+<text x="224.0" y="214" fill="#1a1f24">3.8</text>
+<text x="58" y="232" text-anchor="end" fill="#1a1f24">2024 Q4</text>
+<rect x="64" y="222" width="227.0" height="13" fill="#15323a"><title>2024 Q4: China origin 5.5 t</title></rect>
+<rect x="291.0" y="222" width="33.0" height="13" fill="#b7791f"><title>2024 Q4: other origins 0.8 t</title></rect>
+<text x="328.0" y="232" fill="#1a1f24">6.3</text>
+<text x="58" y="250" text-anchor="end" fill="#1a1f24">2025 Q1</text>
+<rect x="64" y="240" width="111.3" height="13" fill="#15323a"><title>2025 Q1: China origin 2.7 t</title></rect>
+<rect x="175.3" y="240" width="10.3" height="13" fill="#b7791f"><title>2025 Q1: other origins 0.3 t</title></rect>
+<text x="189.6" y="250" fill="#1a1f24">3.0</text>
+<text x="58" y="268" text-anchor="end" fill="#1a1f24">2025 Q2</text>
+<rect x="64" y="258" width="7.6" height="13" fill="#15323a"><title>2025 Q2: China origin 0.2 t</title></rect>
+<rect x="71.6" y="258" width="98.2" height="13" fill="#b7791f"><title>2025 Q2: other origins 2.4 t</title></rect>
+<text x="173.8" y="268" fill="#1a1f24">2.6</text>
+<text x="58" y="286" text-anchor="end" fill="#1a1f24">2025 Q3</text>
+<rect x="64" y="276" width="30.6" height="13" fill="#15323a"><title>2025 Q3: China origin 0.7 t</title></rect>
+<rect x="94.6" y="276" width="11.4" height="13" fill="#b7791f"><title>2025 Q3: other origins 0.3 t</title></rect>
+<text x="110.0" y="286" fill="#1a1f24">1.0</text>
+<text x="58" y="304" text-anchor="end" fill="#1a1f24">2025 Q4</text>
+<rect x="64" y="294" width="32.1" height="13" fill="#15323a"><title>2025 Q4: China origin 0.8 t</title></rect>
+<rect x="96.1" y="294" width="40.8" height="13" fill="#b7791f"><title>2025 Q4: other origins 1.0 t</title></rect>
+<text x="140.9" y="304" fill="#1a1f24">1.8</text>
+<text x="58" y="322" text-anchor="end" fill="#1a1f24">2026 Q1</text>
+<rect x="64" y="312" width="8.9" height="13" fill="#15323a"><title>2026 Q1: China origin 0.2 t</title></rect>
+<rect x="72.9" y="312" width="21.4" height="13" fill="#b7791f"><title>2026 Q1: other origins 0.5 t</title></rect>
+<text x="98.3" y="322" fill="#1a1f24">0.7</text>
+<text x="58" y="340" text-anchor="end" fill="#1a1f24">2026 Q2</text>
+<rect x="64" y="330" width="13.6" height="13" fill="#15323a"><title>2026 Q2: China origin 0.3 t</title></rect>
+<rect x="77.6" y="330" width="27.9" height="13" fill="#b7791f"><title>2026 Q2: other origins 0.7 t</title></rect>
+<text x="109.5" y="340" fill="#1a1f24">1.0</text>
+<text x="58" y="358" text-anchor="end" fill="#1a1f24">2026 Q3</text>
+<rect x="64" y="348" width="81.7" height="13" fill="#15323a"><title>2026 Q3: China origin 2.0 t</title></rect>
+<rect x="145.7" y="348" width="26.7" height="13" fill="#b7791f"><title>2026 Q3: other origins 0.6 t</title></rect>
+<text x="176.5" y="358" fill="#1a1f24">2.6</text>
+<text x="64" y="380" fill="#5b6770">Export licensing from 1 August 2023 (2023 Q3).</text>
+<text x="64" y="394" fill="#5b6770">Clause on the United States from 3 December 2024 (2024 Q4).</text>
+</svg></div><figcaption>EU-27 imports under CN 8112 92 95 from outside the EU, by quarter, tonnes of net mass. Values at the bar ends are the quarter's total. Eurostat Comext.</figcaption></figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU germanium metal imports by month around the two control dates">
+<table>
+<caption>EU-27 imports under CN 8112 92 95 by month, kilograms: China origin and all other origins, July to December 2023 and the twelve months of 2025.</caption>
+<thead><tr><th scope="col">Month</th><th scope="col" class="n">China origin, kg</th><th scope="col" class="n">Other origins, kg</th></tr></thead>
+<tbody>
+<tr><th scope="row">July 2023</th><td class="n">1,031</td><td class="n">26</td></tr>
+<tr><th scope="row">August 2023</th><td class="n">1,530</td><td class="n">42</td></tr>
+<tr><th scope="row">September 2023</th><td class="n">3</td><td class="n">29</td></tr>
+<tr><th scope="row">October 2023</th><td class="n">441</td><td class="n">42</td></tr>
+<tr><th scope="row">November 2023</th><td class="n">496</td><td class="n">62</td></tr>
+<tr><th scope="row">December 2023</th><td class="n">1,404</td><td class="n">296</td></tr>
+<tr><th scope="row">January 2025</th><td class="n">1,471</td><td class="n">178</td></tr>
+<tr><th scope="row">February 2025</th><td class="n">32</td><td class="n">9</td></tr>
+<tr><th scope="row">March 2025</th><td class="n">1,197</td><td class="n">64</td></tr>
+<tr><th scope="row">April 2025</th><td class="n">49</td><td class="n">34</td></tr>
+<tr><th scope="row">May 2025</th><td class="n">46</td><td class="n">1,406</td></tr>
+<tr><th scope="row">June 2025</th><td class="n">89</td><td class="n">943</td></tr>
+<tr><th scope="row">July 2025</th><td class="n">348</td><td class="n">10</td></tr>
+<tr><th scope="row">August 2025</th><td class="n">394</td><td class="n">241</td></tr>
+<tr><th scope="row">September 2025</th><td class="n">1</td><td class="n">25</td></tr>
+<tr><th scope="row">October 2025</th><td class="n">15</td><td class="n">324</td></tr>
+<tr><th scope="row">November 2025</th><td class="n">316</td><td class="n">238</td></tr>
+<tr><th scope="row">December 2025</th><td class="n">448</td><td class="n">429</td></tr>
+</tbody>
+</table>
+</div>
+  <p>China-origin imports were 1,530 kilograms in August 2023, the month the licensing took effect, 3 kilograms in September, 441 in October and 1,404 in December. In 2025 they were 49 kilograms in April, 46 in May, 89 in June and 1 in September, while other origins supplied 1,406 kilograms in May and 943 in June. The December 2024 notice concerns the United States; for the United States, USGS states that imports of germanium metal fell by 67% in 2025 “owing to China’s ban on germanium exports to the United States in 2024”. No source opened states why EU imports fell in 2025. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>.</p>
+
+  <h2 id="lines">What the customs lines hold</h2>
+  <p>Five EU lines carry germanium. CN 8112 92 95 holds unwrought metal and powders, above. Waste and scrap of germanium are in CN 8112 92 21 with the scrap of the other metals of the subheading (65 tonnes imported in 2025, all metals together). Articles of germanium are in CN 8112 99 40 (1.9 tonnes in 2025). Germanium dioxide is in CN 2825 60 00 with zirconium dioxide, and germanium tetrachloride in the residual chloride line CN 2827 39 85; the European Customs Inventory of Chemical Substances assigns each compound to those lines. China's own notice gives national codes for the two compounds, 2825600002 and 2827399001, and the US tariff separates germanium dioxide (2825.60.0010). <a href="https://eur-lex.europa.eu/eli/reg_impl/2024/2522/oj">Commission Implementing Regulation (EU) 2024/2522</a>. <a href="https://ec.europa.eu/taxation_customs/dds2/ecics/chemicalsubstance_consultation.jsp?Lang=en">European Commission</a>. <a href="https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html">Ministry of Commerce and General Administration of Customs of China</a>. <a href="https://hts.usitc.gov/search?query=8112.92">US International Trade Commission</a>.</p>
+  <p><strong class="note">Modelled.</strong> USGS estimates US imports of germanium dioxide inside the US basket line by removing low-value shipments, and puts the germanium content at 69% of the dioxide. The same rule is applied here to the EU line, cell by cell. A cell is one importing member state, one declared origin and one year. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Germanium dioxide inside the EU oxide basket line, estimated from declared values">
+<table>
+<caption>Modelled. CN 2825 60 00 (germanium oxides and zirconium dioxide), EU-27 imports from outside the EU. A cell is one importing member state and one declared origin in one year. Cells declared at EUR 500 a kilogram or more are counted as germanium dioxide; the range moves the threshold to EUR 1000 and to EUR 200. Germanium content at 69%, the factor USGS uses.</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">Whole line, tonnes</th><th scope="col" class="n">Whole line, EUR per kg</th><th scope="col" class="n">Cells at EUR 500/kg or more, tonnes</th><th scope="col" class="n">Their value, EUR million</th><th scope="col" class="n">Germanium content, tonnes</th><th scope="col" class="n">Range, tonnes (EUR 1000 to 200)</th><th scope="col" class="n">Main origins of the counted cells</th></tr></thead>
+<tbody>
+<tr><th scope="row">2022</th><td class="n">14,206</td><td class="n">8.8</td><td class="n">0.1</td><td class="n">0.10</td><td class="n">0.1</td><td class="n">&lt;0.1 to 3.0</td><td class="n">Canada 42 kg, United States 40 kg, Russia 5 kg</td></tr>
+<tr><th scope="row">2023</th><td class="n">9,990</td><td class="n">9.5</td><td class="n">0.8</td><td class="n">0.58</td><td class="n">0.5</td><td class="n">&lt;0.1 to 0.9</td><td class="n">Japan 315 kg, China 290 kg, Switzerland 151 kg</td></tr>
+<tr><th scope="row">2024</th><td class="n">13,127</td><td class="n">8.1</td><td class="n">0.4</td><td class="n">0.40</td><td class="n">0.3</td><td class="n">0.4 to 0.4</td><td class="n">China 352 kg, Japan 12 kg, Switzerland 1 kg</td></tr>
+<tr><th scope="row">2025</th><td class="n">14,120</td><td class="n">7.8</td><td class="n">0.6</td><td class="n">1.16</td><td class="n">0.4</td><td class="n">0.6 to 10.8</td><td class="n">Canada 582 kg, Türkiye 16 kg, United States 10 kg</td></tr>
+</tbody>
+</table>
+</div>
+  <p>In 2025 cells at EUR 500 a kilogram or more came to 0.6 tonnes, about 0.4 tonnes of germanium; moving the threshold gives 0.6 to 10.8 tonnes. The line as a whole, 14,120 tonnes at EUR 7.8 a kilogram, is priced like zirconium dioxide. By these records the EU imports under one tonne of germanium dioxide a year from outside at the central threshold, and at most 10.8 tonnes at the lowest. The United States, by comparison, imported an estimated 11,000 to 17,000 kilograms of germanium contained in dioxide a year in 2021 to 2025, mainly from Belgium and Canada. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>.</p>
+  <p>Germanium tetrachloride is 33.86% germanium, according to a producer's data sheet. USGS lists it under the US residual line, which it describes as “Unspecified chlorides, including germanium tetrachloride”, and could not quantify it. <a href="https://www.teck.com/media/Teck-ge-f.optic.pdf">Teck Metals</a>. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="High-value cells of the EU residual chloride line">
+<table>
+<caption>CN 2827 39 85 (other chlorides), EU-27 imports from outside the EU. Cells declared at EUR 300 a kilogram or more, and the germanium they would hold if all of them were germanium tetrachloride (33.86% germanium). An upper bound: no record says what these cells contain.</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">Whole line, tonnes</th><th scope="col" class="n">Cells at EUR 300/kg or more, tonnes</th><th scope="col" class="n">Their value, EUR million</th><th scope="col" class="n">Germanium if all were tetrachloride, tonnes</th></tr></thead>
+<tbody>
+<tr><th scope="row">2022</th><td class="n">19,314</td><td class="n">7.9</td><td class="n">8.42</td><td class="n">2.7</td></tr>
+<tr><th scope="row">2023</th><td class="n">13,843</td><td class="n">0.3</td><td class="n">0.45</td><td class="n">0.1</td></tr>
+<tr><th scope="row">2024</th><td class="n">15,877</td><td class="n">2.7</td><td class="n">3.91</td><td class="n">0.9</td></tr>
+<tr><th scope="row">2025</th><td class="n">17,312</td><td class="n">5.8</td><td class="n">5.83</td><td class="n">2.0</td></tr>
+</tbody>
+</table>
+</div>
+  <p>The high-value cells of the chloride line come to at most 7.9 tonnes a year, which would hold 2.7 tonnes of germanium if all of it were tetrachloride. Nothing in the record ties those cells to germanium.</p>
+  <p>Arrivals from other member states priced like germanium compounds are small as well. In the oxide line, cells at EUR 500 a kilogram or more came to at most 0.1 tonnes a year in 2022 to 2024 and 2.1 tonnes in 2025, the largest cell 0.7 tonnes. In the chloride line, cells at EUR 300 a kilogram or more never exceed 79 kilograms a year. Some customs place germanium tetrachloride among the chlorides of non-metals: the Indian brief cited below uses heading 2812. The EU line CN 2812 19 90 has at most 0.8 tonnes a year of cells at EUR 300 a kilogram or more from outside the EU. How germanium tetrachloride reaches the fibre plants in France, the Netherlands, Denmark and Poland does not show in the published trade record; whether such trade is withheld as confidential was not checked. <a href="https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en">Eurostat Comext</a>.</p>
+  <p>Fibre and cable have lines of their own, but neither measures length or germanium. The fibre line holds glass and plastic fibre, bundles and cables of unsheathed fibres; the cable line does not separate land from submarine cable. Preforms have no line; whether they are declared as rods of optical glass (CN 7002 20 10) has not been established. <a href="../europe-own/data/fibre-optics-chain.json">Critical Materials Atlas</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU trade in optical fibre and cable">
+<table>
+<caption>EU-27 trade with countries outside the EU in optical fibre and optical fibre cable. Eurostat Comext, via the atlas's shared data layer.</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+<tbody>
+<tr><th scope="row">Fibres, bundles and unsheathed cables (CN 9001 10 90), imports, tonnes</th><td class="n">6,409</td><td class="n">6,436</td><td class="n">5,365</td><td class="n">4,707</td></tr>
+<tr><th scope="row">Imports, EUR million</th><td class="n">498</td><td class="n">490</td><td class="n">361</td><td class="n">345</td></tr>
+<tr><th scope="row">China&#x27;s share of import mass</th><td class="n">33%</td><td class="n">40%</td><td class="n">35%</td><td class="n">45%</td></tr>
+<tr><th scope="row">Exports to outside the EU, tonnes</th><td class="n">1,250</td><td class="n">1,589</td><td class="n">1,375</td><td class="n">2,096</td></tr>
+<tr><th scope="row">Cables of individually sheathed fibres (CN 8544 70 00), imports, tonnes</th><td class="n">57,212</td><td class="n">48,540</td><td class="n">40,946</td><td class="n">49,240</td></tr>
+<tr><th scope="row">Imports, EUR million</th><td class="n">1,039</td><td class="n">893</td><td class="n">823</td><td class="n">1,064</td></tr>
+<tr><th scope="row">China&#x27;s share of import mass</th><td class="n">37%</td><td class="n">43%</td><td class="n">32%</td><td class="n">28%</td></tr>
+<tr><th scope="row">Exports to outside the EU, tonnes</th><td class="n">85,891</td><td class="n">63,912</td><td class="n">52,992</td><td class="n">45,151</td></tr>
+</tbody>
+</table>
+</div>
+  <p>China was the declared origin of 45% of the mass of fibre imports in 2025 and 28% of cable imports. The EU imported 49,240 tonnes of cable and exported 45,151 tonnes. Germanium inside imported fibre and cable is not counted in any germanium line.</p>
+
+  <h2 id="industry">Europe's own industry</h2>
+  <p>A European Commission study puts the EU's share of world germanium processing and refining at 7% for 2016 to 2020, in Germany and Belgium, and reports that production in Finland ceased in 2015. <a href="https://ec.europa.eu/docsroom/documents/54114/attachments/1/translations/en/renditions/native">European Commission</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU sold production of germanium metal">
+<table>
+<caption>EU-27 sold production of unwrought germanium and germanium powders (PRODCOM 24.45.30.79). Eurostat PRODCOM; the EU totals are rounded by Eurostat and the German figures are flagged as estimates.</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">EU-27, tonnes</th><th scope="col" class="n">EU-27, EUR million</th><th scope="col" class="n">Germany, tonnes</th><th scope="col" class="n">Germany, EUR million</th><th scope="col" class="n">Confidential</th></tr></thead>
+<tbody>
+<tr><th scope="row">2019</th><td class="n">25 (rounded, base 5 t)</td><td class="n">20</td><td class="n">14.3</td><td class="n">0.87</td><td class="n">Belgium</td></tr>
+<tr><th scope="row">2020</th><td class="n">16 (rounded, base 8 t)</td><td class="n">40</td><td class="n">9.1</td><td class="n">0.45</td><td class="n">Belgium</td></tr>
+<tr><th scope="row">2021</th><td class="n">27 (rounded, base 9 t)</td><td class="n">40</td><td class="n">8.6</td><td class="n">0.39</td><td class="n">Belgium</td></tr>
+<tr><th scope="row">2022</th><td class="n">45 (rounded, base 9 t)</td><td class="n">30</td><td class="n">20.5</td><td class="n">0.71</td><td class="n">Belgium</td></tr>
+<tr><th scope="row">2023</th><td class="n">60 (rounded, base 30 t)</td><td class="n">80</td><td class="n">16.1</td><td class="n">0.88</td><td class="n">Belgium</td></tr>
+<tr><th scope="row">2024</th><td class="n">30 (rounded, base 30 t)</td><td class="n">30</td><td class="n">12.2</td><td class="n">0.78</td><td class="n">Belgium</td></tr>
+<tr><th scope="row">2025</th><td class="n">27 (rounded, base 9 t)</td><td class="n">40</td><td class="n">11.8</td><td class="n">0.96</td><td class="n">Belgium, Poland</td></tr>
+</tbody>
+</table>
+</div>
+  <p>Belgium's production is confidential in every year. The German figures are Eurostat estimates; in 2025 they give 11.8 tonnes worth EUR 0.96 million, or EUR 82 a kilogram, far below the price of refined metal, so they may not describe refined germanium. The record does not say. <a href="https://ec.europa.eu/eurostat/databrowser/view/DS-059358/default/table?lang=en">Eurostat PRODCOM</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Plant register"><table class="register">
+<caption>Plants in Europe (and two that feed them) by stage. Capacity and output are kept apart; “not published” means no document opened gives the figure. Status is as of the dated source. The quotations behind each row are in the data file linked below the table.</caption>
+<thead><tr><th scope="col">Operator</th><th scope="col">Place</th><th scope="col">Activity</th><th scope="col">Status</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Kind of source</th></tr></thead>
+<tbody><tr><th scope="rowgroup" colspan="7">Germanium refining and germanium chemicals</th></tr>
+<tr><th scope="row">Umicore, Electro-Optic Materials</th><td>Olen, Belgium</td><td>Germanium refining and recycling; germanium tetrachloride for optical fibre</td><td>Operating; two germanium projects selected as EU strategic projects on 26 March 2025</td><td>not published</td><td>not published</td><td>company statement <a href="https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/">[1]</a> <a href="https://www.umicore.com/en/media/newsroom/germanium-is-the-salt-and-pepper-of-society/">[2]</a> <a href="https://www.umicore.com/en/markets-products/metals/germanium/products/germanium-tetrachloride/">[3]</a></td></tr>
+<tr><th scope="row">STL (Gécamines), feeding Umicore</th><td>Lubumbashi, Democratic Republic of Congo (outside Europe)</td><td>Germanium concentrate from the Big Hill tailings, shipped to Umicore in Belgium</td><td>Plant commissioned 2023, inaugurated 4 October 2024; first export announced October 2024</td><td>not published</td><td>not published</td><td>company statement <a href="https://www.umicore.com/en/media/newsroom/umicore-and-stl-sign-partnership-related-to-germanium-recycling/">[1]</a> <a href="https://www.umicore.com/en/media/newsroom/first-made-in-drc-germanium-concentrates-due-for-export-to-umicore-for-high-tech-applications/">[2]</a></td></tr>
+<tr><th scope="row">PPM Pure Metals, then Vital Pure Metal Solutions (Vital Materials, China)</th><td>Langelsheim, Germany</td><td>Minor metals and germanium products</td><td>PPM ceased operations on 1 August 2020; the site was acquired in 2021 to be restarted; present status not found</td><td>not published</td><td>not published</td><td>law-firm release; press (Reuters) <a href="https://www.advant-beiten.com/en/news/beiten-burkhardt-beraet-vital-materials-co-ltd-beim-erwerb-des-industriestandorts">[1]</a> <a href="https://uk.finance.yahoo.com/news/germany-blocked-chinese-metals-takeover-134222888.html">[2]</a></td></tr>
+<tr><th scope="row">Nyrstar (zinc smelters)</th><td>Auby, France; Balen, Belgium</td><td>Germanium recovery from zinc smelting examined; no germanium produced</td><td>Not producing germanium</td><td>not published</td><td>none</td><td>company statement (Trafigura, Nyrstar&#x27;s owner) <a href="https://www.trafigura.com/news-and-insights/insights/europe-s-smelters-the-strategic-assets-we-cannot-afford-to-lose/">[1]</a></td></tr></tbody>
+<tbody><tr><th scope="rowgroup" colspan="7">Preform, fibre drawing and the silica glass for preforms</th></tr>
+<tr><th scope="row">Prysmian (Draka Comteq France)</th><td>Douvrin, France</td><td>Preforms by plasma deposition and fibre drawing</td><td>Operating; EUR 19.8 million for fibre capacity announced in 2026</td><td>not published</td><td>25 million km of fibre preforms a year (2015)</td><td>company statement <a href="https://www.prysmian.com/en/en_2015-PR-Douvrin.html">[1]</a> <a href="https://fr.prysmian.com/sites/fr.prysmian.com/files/media/documents/20260206_PR_Choose%20France%202026_Final.pdf">[2]</a></td></tr>
+<tr><th scope="row">Prysmian (Draka Comteq Fibre)</th><td>Eindhoven, Netherlands</td><td>Core-rod glass by plasma deposition, single-mode and multimode; multimode fibre drawing</td><td>Operating; investment in hollow-core fibre reported in 2025</td><td>Core-rod glass up to the equivalent of 10 million fibre-km (2016 text)</td><td>More than 1.2 million km of multimode fibre in 2015</td><td>company statement <a href="https://www.prysmian.com/staticres/insight-PrysmianGroup/2016-02/getting-things-done/record-breaking-multimode-production-in-eindhoven.html">[1]</a></td></tr>
+<tr><th scope="row">Prysmian (Fibre Ottiche Sud)</th><td>Battipaglia, Italy</td><td>Preforms and fibre drawing</td><td>Fibre production ended: the company confirmed at the Italian ministry on 15 February 2024 that it would not continue fibre production in Italy; the assets were held for sale in the 2025 annual report</td><td>not published</td><td>About half of the group&#x27;s fibre made in Europe (undated company story)</td><td>official record (ministry minutes); company statement <a href="https://www.mimit.gov.it/it/impresa/imprese-in-difficolta/verbali/verbale-di-incontro-fibre-ottiche-sud-f-o-s-s-r-l-gruppo-prysmian-15-febbraio-2024">[1]</a> <a href="https://www.prysmian.com/en/stories/inside-prysmians-fos-optical-fibre-plant-where-internets-backbone-born">[2]</a></td></tr>
+<tr><th scope="row">Heraeus Covantics Denmark (formerly Heraeus Comvance)</th><td>Brøndby, Denmark</td><td>Drawing of standard telecommunication fibre on towers bought from OFS</td><td>Acquisition announced 17 July 2023; present output not published</td><td>not published</td><td>not published</td><td>company statement <a href="https://prnewswire.com/news-releases/ofs-and-heraeus-comvance-announce-the-acquisition-of-manufacturing-draw-towers-and-facility-by-heraeus-to-produce-telecommunication-fibers-in-denmark-to-supply-the-emea-market-301878388.html">[1]</a></td></tr>
+<tr><th scope="row">Lightera (formerly OFS, Furukawa Electric group)</th><td>Brøndby, Denmark</td><td>Submarine and specialty fibre</td><td>Operating; plans announced in September 2026 to nearly triple submarine fibre capacity by 2029 across Brøndby and US sites (press)</td><td>not published</td><td>not published</td><td>company statement; press <a href="https://prnewswire.com/news-releases/ofs-and-heraeus-comvance-announce-the-acquisition-of-manufacturing-draw-towers-and-facility-by-heraeus-to-produce-telecommunication-fibers-in-denmark-to-supply-the-emea-market-301878388.html">[1]</a> <a href="https://www.optica-opn.org/home/industry/2026/september/lightera_to_triple_submarine_optical_fiber_production/">[2]</a></td></tr>
+<tr><th scope="row">Heraeus Covantics</th><td>Bitterfeld, Germany</td><td>Synthetic quartz-glass cylinders and tubes for preforms (cladding glass, no germanium)</td><td>Operating (undated company page)</td><td>not published</td><td>More than 10,000 cylinders a year, about a quarter of the quartz glass used for fibre</td><td>company statement <a href="https://www.heraeus-group.com/en/news-and-stories/light-speed-internet">[1]</a></td></tr>
+<tr><th scope="row">Corning</th><td>Mszczonów, Poland</td><td>Optical fibre</td><td>Opened 8 September 2022</td><td>not published</td><td>not published</td><td>company statement <a href="https://investor.corning.com/news-and-events/news/news-details/2022/Corning-Opens-Optical-Fiber-Manufacturing-Plant-in-Poland-to-Meet-Growing-Demand-for-High-Speed-Connectivity-in-Europe/default.aspx">[1]</a></td></tr>
+<tr><th scope="row">j-fiber Hengtong (Leoni and Hengtong joint venture)</th><td>Jena, Germany</td><td>Single-mode fibre drawing</td><td>Production started November 2019 (press); present status not found</td><td>not published</td><td>not published</td><td>press (Xinhua) <a href="https://www.xinhuanet.com/english/2019-11/09/c_138540676.htm">[1]</a></td></tr>
+<tr><th scope="row">Fibrain</th><td>Zaczernie, Poland</td><td>Preforms and fibre drawing; cable</td><td>Operating; an investment to triple fibre capacity reported in July 2026 (press)</td><td>not published</td><td>not published for fibre</td><td>company brochure; press <a href="https://www.targikielce.pl/storage/file/core_files/2026/8/25/d18dd0dad1d9bc65141ec40bd1b5c72d/FIBRAIN-drone-and-fiber-optic-solutions-compressed.pdf">[1]</a> <a href="https://www.money.pl/biznes/inwestycja-warta-setki-milionow-zlotych-nawet-200-osob-znajdzie-prace-7313070817798208a.html">[2]</a></td></tr></tbody>
+<tbody><tr><th scope="rowgroup" colspan="7">Submarine telecommunication cable</th></tr>
+<tr><th scope="row">Alcatel Submarine Networks (80% French State, 20% Nokia)</th><td>Calais, France</td><td>Submarine telecommunication cable</td><td>Operating; sale to the French State completed 31 December 2024; about EUR 100 million planned for 2026 to 2028 at Calais and Greenwich</td><td>Raised by 25% in 2022 (no base published)</td><td>3,500 km a month on average (press, January 2016)</td><td>company statement; press <a href="https://www.nokia.com/newsroom/nokia-completes-its-sale-of-leading-submarine-networks-business-asn-alcatel-submarine-networks-to-the-french-state/">[1]</a> <a href="https://www.asn.com/wp-content/uploads/2026/03/Press-Release-Investment-in-Calais-Greenwich.pdf">[2]</a> <a href="https://www.lagazettefrance.fr/article/alcatel-submarine-networks-406-employes-et-16-hectares-dedies-a-la-fibre">[3]</a></td></tr>
+<tr><th scope="row">Alcatel Submarine Networks</th><td>Greenwich, United Kingdom</td><td>Submarine telecommunication cable</td><td>Operating; a new building to be fitted out under the 2026 to 2028 plan</td><td>not published</td><td>not published</td><td>company statement <a href="https://www.asn.com/wp-content/uploads/2026/03/Press-Release-Investment-in-Calais-Greenwich.pdf">[1]</a></td></tr>
+<tr><th scope="row">Prysmian (formerly Norddeutsche Seekabelwerke)</th><td>Nordenham, Germany</td><td>Submarine telecommunication cable, with and without repeaters</td><td>Operating; Prysmian agreed in December 2025 to buy Xtera with Fincantieri; a doubling of telecom-cable capacity was reported in October 2026 (press)</td><td>not published</td><td>not published</td><td>company statement; press <a href="https://www.prysmian.com/en/media/press-releases/prysmian-fincantieri-acquire-xtera">[1]</a> <a href="https://www.drweb.de/prysmian-nordenham-seekabel-300-stellen/">[2]</a></td></tr></tbody>
+</table></div>
+  <p>The register names the plants found in company documents, official records and, where marked, the press. Umicore states that it refines germanium tetrachloride for fibre in Olen, that more than half of the germanium it processes comes from recycling, and that “during the fiber production process, a significant amount of germanium is lost in waste streams as production scrap”. USGS adds that “most of its germanium production was from recycled feed” in 2023. Prysmian's Douvrin plant made preforms for 25 million km of fibre in 2015, the latest figure the company has published; its Eindhoven plant made more than 1.2 million km of multimode fibre that year. The Italian ministry's minutes of 15 February 2024 record that Prysmian would not continue fibre production in Italy. <a href="https://www.umicore.com/en/markets-products/metals/germanium/products/germanium-tetrachloride/">Umicore</a>. <a href="https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/">Umicore</a>. <a href="https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-germanium.pdf">USGS Minerals Yearbook 2023</a>. <a href="https://www.prysmian.com/en/en_2015-PR-Douvrin.html">Prysmian</a>. <a href="https://www.prysmian.com/staticres/insight-PrysmianGroup/2016-02/getting-things-done/record-breaking-multimode-production-in-eindhoven.html">Prysmian</a>. <a href="https://www.mimit.gov.it/it/impresa/imprese-in-difficolta/verbali/verbale-di-incontro-fibre-ottiche-sud-f-o-s-s-r-l-gruppo-prysmian-15-febbraio-2024">Italian Ministry of Enterprises and Made in Italy</a>.</p>
+  <p>The European Commission expert group reports that only three companies make fibre for submarine systems with repeaters, Corning, OFS and Sumitomo Electric, and that no European manufacturer can currently match their ultra-low-loss fibre. One of the three states that it makes submarine fibre inside the EU: OFS, now trading as Lightera and a subsidiary of Furukawa Electric of Japan according to USGS, stated in 2023 that “the OFS focus at its Denmark site remains the production of world-class, unsurpassed attenuation sub-sea fibers”, and a trade journal reported in September 2026 that it plans to nearly triple submarine fibre capacity by 2029 across Brøndby and sites in the United States. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/120905">The same report</a>. <a href="https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-germanium.pdf">USGS Minerals Yearbook 2023</a>. <a href="https://prnewswire.com/news-releases/ofs-and-heraeus-comvance-announce-the-acquisition-of-manufacturing-draw-towers-and-facility-by-heraeus-to-produce-telecommunication-fibers-in-denmark-to-supply-the-emea-market-301878388.html">OFS and Heraeus Comvance</a>. <a href="https://www.optica-opn.org/home/industry/2026/september/lightera_to_triple_submarine_optical_fiber_production/">Optics &amp; Photonics News</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU sold production of fibre and cable">
+<table>
+<caption>EU-27 sold production of optical fibre and optical fibre cable, PRODCOM, in tonnes, converted from the kilograms Eurostat publishes. Fibre-km are not published; a kilogram of these goods ranges from bare fibre to finished cable.</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col" class="n">EU-27, tonnes</th><th scope="col" class="n">EU-27, EUR million</th><th scope="col" class="n">Largest published member states</th></tr></thead>
+<tbody>
+<tr><th scope="row">Fibres, bundles, unsheathed cables (27.31.12.00), 2023</th><td class="n">40,000 (rounded)</td><td class="n">810</td><td class="n">Italy 4,135 t, Finland 1,994 t, Portugal 1,200 t</td></tr>
+<tr><th scope="row">Fibres, bundles, unsheathed cables (27.31.12.00), 2024</th><td class="n">40,000 (rounded)</td><td class="n">760</td><td class="n">Spain 10,135 t, Italy 3,932 t, Germany 2,234 t</td></tr>
+<tr><th scope="row">Fibres, bundles, unsheathed cables (27.31.12.00), 2025</th><td class="n">30,082</td><td class="n">830</td><td class="n">Spain 10,497 t, Italy 2,697 t, Germany 2,424 t</td></tr>
+<tr><th scope="row">Cables of sheathed fibres (27.31.11.00), 2023</th><td class="n">120,000 (rounded)</td><td class="n">1,666</td><td class="n">Poland 36,745 t, Italy 12,372 t, Spain 5,709 t</td></tr>
+<tr><th scope="row">Cables of sheathed fibres (27.31.11.00), 2024</th><td class="n">90,137 (estimate)</td><td class="n">1,589</td><td class="n">Italy 17,571 t, Germany 7,399 t, Spain 5,608 t</td></tr>
+<tr><th scope="row">Cables of sheathed fibres (27.31.11.00), 2025</th><td class="n">200,000 (rounded)</td><td class="n">1,650</td><td class="n">Poland 144,560 t, Italy 13,219 t, Germany 9,123 t</td></tr>
+</tbody>
+</table>
+</div>
+  <p>No statistic gives fibre or preform output country by country, for Europe or the world. A brokerage estimate quoted in the press puts China at 59% of preform output, 57% of fibre output and 47% of cable output in 2025; it is a reported estimate and is not used in any calculation here. <a href="http://web.archive.org/web/20260508173934/https://www.scmp.com/tech/tech-trends/article/3352907/how-nvidias-corning-pact-shines-light-chinas-dominant-role-global-fibre-supply">South China Morning Post</a>.</p>
+  <p>Sold production of fibre and cable is published in kilograms. It cannot be converted to fibre-km, because a kilogram of these goods ranges from bare fibre to finished cable, and several member states' figures are confidential. Poland's cable figure for 2025, 144,560 tonnes, is 3.9 times its 2023 figure and carries most of the EU total; the record does not say why.</p>
+
+  <h2 id="perkm">How much germanium a kilometre of fibre holds</h2>
+  <p>No fibre maker whose documents were opened for this note publishes the germanium content of its fibre. Three published figures bear on it. USGS assumes that the core glass is 4% germanium dioxide, which gives 0.0039 grams of germanium per kilometre of single-mode fibre. A 2024 peer-reviewed article gives the core of Corning's standard single-mode fibre, SMF-28, as “less than 4 mol%” germanium dioxide and cites 3.67 mol%; by mass that is 6.2% germanium dioxide and 4.3% germanium, and in the USGS core geometry 0.0060 grams per kilometre, about 1.6 times the USGS figure. An Indian trade-policy brief puts the germanium tetrachloride “incorporated” at 0.015 grams per fibre-km, which is 0.0051 grams of germanium. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://www.mdpi.com/1424-8220/24/15/4857">Peer-reviewed article on the thermo-optic coefficient of germanium-doped silica fibre (Corning SMF-28)</a>. <a href="https://wtocentre.iift.ac.in/Brief/Breif_OFC.pdf">Centre for WTO Studies</a>.</p>
+  <p>Much more germanium is fed to the process than stays in the glass. USGS, citing a 2015 study, gives 8% to 15% incorporated, 80% to 95% of the rest recovered, and 60% of the input recycled. A French government observatory gives the same 60% for recycled manufacturing scrap in fibre production and, from the same study, 5.3 of 30.1 tonnes of recycled germanium going to fibre in 2011. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://mineralinfo.fr/sites/default/files/2025-06/Fiche_Ge_2023_publique_TA.pdf">OFREMI (French observatory of mineral resources for industrial value chains)</a>.</p>
+  <p>Some records give the length of fibre made; none is a world statistic. CRU, a private analyst, estimates world optical cable demand at 492 million fibre-km in 2017, 540 million in 2022, 536 million in 2023 and 549 million in 2025, as quoted by a Chinese fibre maker. China's National Bureau of Statistics records optical cable output of 322 million fibre-km in 2021 and 251 million in 2025, as reproduced by a private research website; the Bureau's database refused automated access. Japan's production statistics record 24.7 million km of fibre in telecommunication cable in 2022, 12.4 million in 2023 and 22.2 million in 2025, plus 23.1 million km of fibre sold as such in 2025. A manufacturer put world output at about 400 million km a year in 2018. No statistic or company statement found gives the multimode share of fibre output in any country or the world. The International Telecommunication Union's manual describes multimode fibre as used in cabling inside premises, over lengths of 300 to 2,000 metres, and says single-mode fibre has almost completely replaced it in public networks. <a href="https://global-sei.com/technology/tr/bn86/pdf/86-04.pdf">Sumitomo Electric</a>. <a href="https://www.itu.int/dms_pub/itu-t/opb/hdb/T-HDB-OUT.10-2009-1-PDF-E.pdf">International Telecommunication Union</a>. <a href="https://crugroup.com/knowledge-and-insights/insights/2019/what-is-behind-the-chinese-optical-cable-contraction-and-outlook-post-2019">CRU</a>. <a href="https://static.cninfo.com.cn/finalpage/2023-04-01/1216300456.PDF">Yangtze Optical Fibre and Cable (YOFC)</a>. <a href="https://static.cninfo.com.cn/finalpage/2024-03-29/1219444663.PDF">YOFC</a>. <a href="https://static.cninfo.com.cn/finalpage/2026-03-28/1225048080.PDF">YOFC</a>. <a href="https://www.chinabaogao.com/data/202603/780752.html">National Bureau of Statistics of China</a>. <a href="https://www.stat.go.jp/data/nenkan/76nenkan/zuhyou/y760905000.xlsx">Statistics Bureau of Japan</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Germanium in a year of world single-mode fibre on three bases">
+<table>
+<caption>Modelled. Germanium in single-mode fibre on three published bases, applied to CRU's estimate of 549 million fibre-km of world cable demand in 2025. The input column divides the contained germanium by the share incorporated in the glass, 15% and 8% (a 2015 study quoted by USGS). Each percentage point of multimode fibre in the world length would add about 1.0 tonnes to the contained figure on the USGS multimode basis.</caption>
+<thead><tr><th scope="col">Basis</th><th scope="col" class="n">Grams of germanium per fibre-km</th><th scope="col" class="n">Tonnes per 100 million fibre-km</th><th scope="col" class="n">Contained in 549 million fibre-km, tonnes</th><th scope="col" class="n">Germanium fed to the process, tonnes</th></tr></thead>
+<tbody>
+<tr><th scope="row">USGS assumption, 4% germanium dioxide in a 9 µm core</th><td class="n">0.0039</td><td class="n">0.39</td><td class="n">2.1</td><td class="n">14 to 27</td></tr>
+<tr><th scope="row">Indian trade-policy brief, 0.015 g of germanium tetrachloride incorporated per fibre-km</th><td class="n">0.0051</td><td class="n">0.51</td><td class="n">2.8</td><td class="n">19 to 35</td></tr>
+<tr><th scope="row">Peer-reviewed estimate for a standard fibre (Corning SMF-28), 3.67 mol% germanium dioxide, same core</th><td class="n">0.0060</td><td class="n">0.60</td><td class="n">3.3</td><td class="n">22 to 41</td></tr>
+</tbody>
+</table>
+</div>
+  <p>The fibre share of world germanium use is put at about a third by USGS (for 2019) and by the French observatory, and at 30% by an industry data provider. USGS estimates world production in 2023 at 100 to 200 tonnes. On those figures fibre takes 30 to 67 tonnes a year. Single-mode fibre on the three bases needs 14 to 41 tonnes of input, a range whose upper part overlaps the lower end of the use-share range once the share incorporated is counted. The comparison rests on one 2015 study for the incorporated share and on an analyst's estimate for the length. <a href="https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-germanium.pdf">USGS Mineral Commodity Summaries 2020</a>. <a href="https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-germanium.pdf">USGS Minerals Yearbook 2023</a>.</p>
 
   <h2>Fibre without germanium in the core</h2>
-  <p>A germanium-doped core is not the only design. The International Telecommunication Union's manual describes the simplest fibre as a germanium-doped core inside pure silica cladding, and shows an alternative design with an undoped core. Sumitomo Electric describes its fibre of that kind as a core of pure silica inside cladding doped with fluorine, which lowers the refractive index of the cladding. <a href="https://www.itu.int/dms_pub/itu-t/opb/hdb/T-HDB-OUT.10-2009-1-PDF-E.pdf">ITU, Optical fibres, cables and systems</a>. <a href="https://global-sei.com/technology/tr/bn86/pdf/86-04.pdf">Sumitomo Electric, SEI Technical Review No. 86</a>.</p>
-  <p>The alternative is established in submarine cables, where the lowest signal loss matters most. Sumitomo Electric states that it brought pure-silica-core fibre to market in 1988 and that such fibre has contributed to the development of submarine cable networks. Its current data sheets give the core glass as pure silica for its low-loss submarine fibres, including the one for ocean-crossing systems of 6,000 to 12,000 kilometres, and as germanium-doped silica for its lower-cost fibre for regional systems. Lightera, the name under which OFS now trades, describes its ocean fibre as having a pure silica core. Corning describes its submarine fibre as “silica core”, and a 2020 journal article describes one of its products as a pure-silica-core fibre. <a href="https://global-sei.com/technology/tr/bn86/pdf/86-04.pdf">Sumitomo Electric, SEI Technical Review No. 86</a>. <a href="https://sumitomoelectric.com/products/optical-fibers/z-fiber">Sumitomo Electric, Z Fiber data sheets</a>. <a href="https://lightera.com/?p=991521">Lightera, TeraWave SCUBA 125</a>. <a href="http://web.archive.org/web/20250712043836/https://www.corning.com/media/worldwide/coc/documents/Fiber/product-information-sheets/PI-1441.pdf">Corning, Vascade EX3000 product sheet</a>. <a href="https://doi.org/10.3390/s20247254">Morana and others (2020)</a>.</p>
-  <p>The International Energy Agency lists “germanium for high-performance fibre optics” among uses with limited options for substitutes. The manufacturers' documents show that at the highest performance the core is made without it. What they do not show is quantity: no source opened for this review gives the share of fibre, submarine or other, that has a pure silica core. The telecommunication standard that covers fibre for amplified submarine and long-distance land systems, G.654, sets geometrical, optical and mechanical characteristics and does not specify the glass. It says only that the substances should be indicated. <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">IEA, Global Critical Minerals Outlook 2026</a>. <a href="https://www.itu.int/rec/T-REC-G.654-202408-I">ITU-T Recommendation G.654</a>.</p>
+  <p>A germanium-doped core is not the only design. The International Telecommunication Union's manual describes the simplest fibre as a germanium-doped core inside pure silica cladding, and shows an alternative design with an undoped core. Sumitomo Electric describes its fibre of that kind as a core of pure silica inside cladding doped with fluorine, which lowers the refractive index of the cladding. <a href="https://www.itu.int/dms_pub/itu-t/opb/hdb/T-HDB-OUT.10-2009-1-PDF-E.pdf">International Telecommunication Union</a>. <a href="https://global-sei.com/technology/tr/bn86/pdf/86-04.pdf">Sumitomo Electric</a>.</p>
+  <p>The alternative is established in submarine cables, where the lowest signal loss matters most. Sumitomo Electric states that it brought pure-silica-core fibre to market in 1988 and that such fibre has contributed to the development of submarine cable networks. Its current data sheets give the core glass as pure silica for its low-loss submarine fibres, including the one for ocean-crossing systems of 6,000 to 12,000 kilometres, and as germanium-doped silica for its lower-cost fibre for regional systems. Lightera describes its ocean fibre as having a pure silica core. Corning describes its submarine fibre as “silica core”, and a 2020 journal article describes one of its products as a pure-silica-core fibre. <a href="https://global-sei.com/technology/tr/bn86/pdf/86-04.pdf">Sumitomo Electric</a>. <a href="https://sumitomoelectric.com/products/optical-fibers/z-fiber">Sumitomo Electric</a>. <a href="https://lightera.com/?p=991521">Lightera</a>. <a href="http://web.archive.org/web/20250712043836/https://www.corning.com/media/worldwide/coc/documents/Fiber/product-information-sheets/PI-1441.pdf">Corning</a>. <a href="https://doi.org/10.3390/s20247254">Morana and others (2020)</a>.</p>
+  <p>The International Energy Agency lists “germanium for high-performance fibre optics” among uses with limited options for substitutes. The manufacturers' documents show that at the highest performance the core is made without it. No source opened gives the share of fibre, submarine or other, that has a pure silica core. The telecommunication standard for fibre in amplified submarine and long-distance land systems, G.654, does not specify the glass. <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">International Energy Agency</a>. <a href="https://www.itu.int/rec/T-REC-G.654-202408-I">ITU-T Recommendation G.654</a>.</p>
 
-  <h2>Who makes fibre</h2>
-  <p>No free, authoritative source gives world fibre output by country. A brokerage estimate quoted in the press puts China at 59% of preform output, 57% of fibre output and 47% of cable output in 2025. The preform is the glass rod from which fibre is drawn. These are reported estimates and are not used in the calculations above. <a href="http://web.archive.org/web/20260508173934/https://www.scmp.com/tech/tech-trends/article/3352907/how-nvidias-corning-pact-shines-light-chinas-dominant-role-global-fibre-supply">South China Morning Post, 8 May 2026</a>.</p>
-  <p>For submarine fibre the supplier base is narrower. The European Commission's expert group reports that only three companies currently make fibre for submarine systems with repeaters, which it defines as long-distance systems: Corning and OFS in the United States and Sumitomo Electric in Japan. It adds that all three can make ultra-low-loss fibre, which no European manufacturer can currently match. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/120905">European Commission expert group, Annex, October 2025</a>.</p>
-
-  <h2>Who supplies submarine cable systems</h2>
+  <h2 id="submarine">Who supplies submarine cable systems</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Submarine cable system suppliers, 2020 to 2024">
     <table>
       <caption>Submarine cable length deployed between 2020 and 2024, by system supplier, and cable-laying vessels owned in 2025. European Commission expert group, Annex, figures 3.3, 3.4 and 3.6. The report describes the shares as estimated.</caption>
@@ -112,12 +390,118 @@
       </tbody>
     </table>
   </div>
-  <p>Four suppliers built 83% of the cable length: ASN (33.7%), SubCom (23.7%), NEC (15.1%) and HMN Tech (10.2%). Short systems without repeaters, built by smaller suppliers, account for 17.1%, and Xtera for 0.2%. The three large suppliers outside China built 73%. The concentration index (HHI, zero to 10,000) of these shares is at least 2,031; the smaller suppliers are not listed one by one. The report gives ASN's ownership as 80% French state and 20% Nokia. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/120905">European Commission expert group, Annex, October 2025</a>.</p>
-  <p>Supplying a system and laying it are different activities. SubCom and ASN own cable-laying vessels. NEC and HMN Tech own none and contract the work out. The report counts 53 vessels worldwide that can install or maintain long submarine cables, 24 for laying and 29 for repair. SubCom and ASN own half of the cable-laying vessels. The rest belong mostly to telecommunication carriers and independent marine contractors. The report adds that vessels have to be reserved years in advance and that much of SubCom's fleet is in practice reserved for Google's cables. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/120905">European Commission expert group, Annex, October 2025</a>.</p>
+  <p>Four suppliers built 83% of the cable length: ASN (33.7%), SubCom (23.7%), NEC (15.1%) and HMN Tech (10.2%). Short systems without repeaters, built by smaller suppliers, account for 17.1%, and Xtera for 0.2%. The three large suppliers outside China built 73%. The concentration index (HHI, zero to 10,000) of these shares is at least 2,031; the smaller suppliers are not listed one by one. ASN has been 80% owned by the French State since 31 December 2024, with Nokia keeping 20%. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/120905">The same report</a>. <a href="https://www.nokia.com/newsroom/nokia-completes-its-sale-of-leading-submarine-networks-business-asn-alcatel-submarine-networks-to-the-french-state/">Nokia</a>.</p>
+  <p>TeleGeography's public map gives a second count, of systems rather than estimated shares. It lists 715 systems, 62% of them with a supplier named. Of the 115 systems ready for service in 2020 to 2024, 85 name a supplier; 106 systems are marked as planned and 62 of those name one. The counts below are derived from the map and attributed to it under its licence; the map's records are not reproduced. <a href="https://www.submarinecablemap.com/">TeleGeography</a>. <a href="https://www2.telegeography.com/license-telegeography-map">TeleGeography</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Submarine cable systems by supplier, from the public cable map">
+<table>
+<caption>Submarine cable systems in TeleGeography's public map, read on 13 December 2026, counted by the supplier the map names. Ready for service 2020 to 2024, and systems the map marks as planned. Lengths are the map's, in thousand km, for the whole system. A system with two or more suppliers is counted once in its own row. Derived counts; the map's records are not reproduced.</caption>
+<thead><tr><th scope="col">Supplier named in the map</th><th scope="col" class="n">Systems, 2020–2024</th><th scope="col" class="n">Thousand km, 2020–2024</th><th scope="col" class="n">Systems planned</th><th scope="col" class="n">Thousand km planned</th></tr></thead>
+<tbody>
+<tr><th scope="row">ASN</th><td class="n">27</td><td class="n">133.9</td><td class="n">18</td><td class="n">95.8</td></tr>
+<tr><th scope="row">SubCom</th><td class="n">15</td><td class="n">92.4</td><td class="n">18</td><td class="n">125.7</td></tr>
+<tr><th scope="row">NEC</th><td class="n">11</td><td class="n">28.5</td><td class="n">6</td><td class="n">37.4</td></tr>
+<tr><th scope="row">HMN Tech</th><td class="n">13</td><td class="n">45.8</td><td class="n">3</td><td class="n">11.3</td></tr>
+<tr><th scope="row">Prysmian, including NSW</th><td class="n">6</td><td class="n">4.9</td><td class="n">4</td><td class="n">1.3</td></tr>
+<tr><th scope="row">Xtera</th><td class="n">1</td><td class="n">0.7</td><td class="n">3</td><td class="n">8.6</td></tr>
+<tr><th scope="row">Nexans</th><td class="n">4</td><td class="n">4.1</td><td class="n">3</td><td class="n">1.9</td></tr>
+<tr><th scope="row">Other single suppliers</th><td class="n">7</td><td class="n">13.5</td><td class="n">3</td><td class="n">1.4</td></tr>
+<tr><th scope="row">Two or more suppliers</th><td class="n">1</td><td class="n">1.1</td><td class="n">4</td><td class="n">6.8</td></tr>
+<tr><th scope="row">No supplier named</th><td class="n">30</td><td class="n">11.6</td><td class="n">44</td><td class="n">160.6</td></tr>
+</tbody>
+</table>
+</div>
+  <figure class="plot"><div class="plot-wrap"><svg viewBox="0 0 420 328" role="img" aria-label="Submarine cable length by supplier, built 2020 to 2024 and planned" style="width:100%;max-width:640px;height:auto;font:11px system-ui,sans-serif">
+<rect x="150" y="4" width="10" height="10" fill="#0e7c74"/><text x="164" y="13" fill="#1a1f24">Ready 2020–2024</text>
+<rect x="260" y="4" width="10" height="10" fill="#aab5ba"/><text x="274" y="13" fill="#1a1f24">Planned</text>
+<text x="144" y="37" text-anchor="end" fill="#1a1f24">ASN</text>
+<rect x="150" y="24" width="166.8" height="11" fill="#0e7c74"><title>ASN: 133.9 thousand km ready 2020–2024</title></rect>
+<text x="320.8" y="33" fill="#1a1f24">133.9</text>
+<rect x="150" y="36" width="119.3" height="11" fill="#aab5ba"><title>ASN: 95.8 thousand km planned</title></rect>
+<text x="273.3" y="45" fill="#1a1f24">95.8</text>
+<text x="144" y="67" text-anchor="end" fill="#1a1f24">SubCom</text>
+<rect x="150" y="54" width="115.1" height="11" fill="#0e7c74"><title>SubCom: 92.4 thousand km ready 2020–2024</title></rect>
+<text x="269.1" y="63" fill="#1a1f24">92.4</text>
+<rect x="150" y="66" width="156.5" height="11" fill="#aab5ba"><title>SubCom: 125.7 thousand km planned</title></rect>
+<text x="310.5" y="75" fill="#1a1f24">125.7</text>
+<text x="144" y="97" text-anchor="end" fill="#1a1f24">NEC</text>
+<rect x="150" y="84" width="35.5" height="11" fill="#0e7c74"><title>NEC: 28.5 thousand km ready 2020–2024</title></rect>
+<text x="189.5" y="93" fill="#1a1f24">28.5</text>
+<rect x="150" y="96" width="46.6" height="11" fill="#aab5ba"><title>NEC: 37.4 thousand km planned</title></rect>
+<text x="200.6" y="105" fill="#1a1f24">37.4</text>
+<text x="144" y="127" text-anchor="end" fill="#1a1f24">HMN Tech</text>
+<rect x="150" y="114" width="57.0" height="11" fill="#0e7c74"><title>HMN Tech: 45.8 thousand km ready 2020–2024</title></rect>
+<text x="211.0" y="123" fill="#1a1f24">45.8</text>
+<rect x="150" y="126" width="14.1" height="11" fill="#aab5ba"><title>HMN Tech: 11.3 thousand km planned</title></rect>
+<text x="168.1" y="135" fill="#1a1f24">11.3</text>
+<text x="144" y="157" text-anchor="end" fill="#1a1f24">Prysmian, including NSW</text>
+<rect x="150" y="144" width="6.1" height="11" fill="#0e7c74"><title>Prysmian, including NSW: 4.9 thousand km ready 2020–2024</title></rect>
+<text x="160.1" y="153" fill="#1a1f24">4.9</text>
+<rect x="150" y="156" width="1.6" height="11" fill="#aab5ba"><title>Prysmian, including NSW: 1.3 thousand km planned</title></rect>
+<text x="155.6" y="165" fill="#1a1f24">1.3</text>
+<text x="144" y="187" text-anchor="end" fill="#1a1f24">Xtera</text>
+<rect x="150" y="174" width="0.9" height="11" fill="#0e7c74"><title>Xtera: 0.7 thousand km ready 2020–2024</title></rect>
+<text x="154.9" y="183" fill="#1a1f24">0.7</text>
+<rect x="150" y="186" width="10.7" height="11" fill="#aab5ba"><title>Xtera: 8.6 thousand km planned</title></rect>
+<text x="164.7" y="195" fill="#1a1f24">8.6</text>
+<text x="144" y="217" text-anchor="end" fill="#1a1f24">Nexans</text>
+<rect x="150" y="204" width="5.1" height="11" fill="#0e7c74"><title>Nexans: 4.1 thousand km ready 2020–2024</title></rect>
+<text x="159.1" y="213" fill="#1a1f24">4.1</text>
+<rect x="150" y="216" width="2.3" height="11" fill="#aab5ba"><title>Nexans: 1.9 thousand km planned</title></rect>
+<text x="156.3" y="225" fill="#1a1f24">1.9</text>
+<text x="144" y="247" text-anchor="end" fill="#1a1f24">Other single suppliers</text>
+<rect x="150" y="234" width="16.8" height="11" fill="#0e7c74"><title>Other single suppliers: 13.5 thousand km ready 2020–2024</title></rect>
+<text x="170.8" y="243" fill="#1a1f24">13.5</text>
+<rect x="150" y="246" width="1.8" height="11" fill="#aab5ba"><title>Other single suppliers: 1.4 thousand km planned</title></rect>
+<text x="155.8" y="255" fill="#1a1f24">1.4</text>
+<text x="144" y="277" text-anchor="end" fill="#1a1f24">Two or more suppliers</text>
+<rect x="150" y="264" width="1.4" height="11" fill="#0e7c74"><title>Two or more suppliers: 1.1 thousand km ready 2020–2024</title></rect>
+<text x="155.4" y="273" fill="#1a1f24">1.1</text>
+<rect x="150" y="276" width="8.5" height="11" fill="#aab5ba"><title>Two or more suppliers: 6.8 thousand km planned</title></rect>
+<text x="162.5" y="285" fill="#1a1f24">6.8</text>
+<text x="144" y="307" text-anchor="end" fill="#1a1f24">No supplier named</text>
+<rect x="150" y="294" width="14.4" height="11" fill="#0e7c74"><title>No supplier named: 11.6 thousand km ready 2020–2024</title></rect>
+<text x="168.4" y="303" fill="#1a1f24">11.6</text>
+<rect x="150" y="306" width="200.0" height="11" fill="#aab5ba"><title>No supplier named: 160.6 thousand km planned</title></rect>
+<text x="354.0" y="315" fill="#1a1f24">160.6</text>
+</svg></div><figcaption>Submarine cable length by the supplier named in TeleGeography's public map, thousand km, systems ready for service in 2020 to 2024 and systems marked as planned. Values at the bar ends.</figcaption></figure>
+  <p>By length with a supplier named, the four large suppliers account for 93% of the length of systems ready in 2020 to 2024 and 93% of the length of planned systems; ASN alone for 41% of the first. The expert group's estimate for the same years is 83% of all length. For ASN the two sources nearly agree on length: 133.9 thousand km in the map against 131.5 thousand km in the expert group's figure. Systems ready in 2020 to 2024 without a supplier named are short, 11.6 thousand km in all; planned systems without one add up to 160.6 thousand km, so the planned shares can still move a long way.</p>
+  <p>Supplying a system and laying it are different activities. SubCom and ASN own cable-laying vessels. NEC and HMN Tech own none and contract the work out. The report counts 53 vessels worldwide that can install or maintain long submarine cables, 24 for laying and 29 for repair. SubCom and ASN own half of the cable-laying vessels. The report adds that vessels have to be reserved years in advance and that much of SubCom's fleet is in practice reserved for Google's cables. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/120905">The same report</a>.</p>
   <p class="note">A 2026 study of ownership and supply, based on an open dataset, finds that US and Chinese state interventions are particularly pronounced in the supply sector, which it describes as an oligopoly where corporate and state interests align more strongly. <a href="https://doi.org/10.1080/14747731.2025.2599691">Abels and Babić (2026)</a>.</p>
 
-  <h2>What the customs records cover</h2>
-  <p>The trade table uses three customs codes. One covers optical fibres, bundles and cables that are not made up of individually sheathed fibres. One covers cables made up of individually sheathed fibres, and does not separate land cable from submarine cable. The third is a group of minor metals in unwrought form, waste and powder: germanium is in it with gallium, indium, vanadium, niobium and others, and cannot be separated. Germanium dioxide is classified with zirconium dioxide, and germanium tetrachloride with other chlorides. No six-digit code isolates germanium in any form, and the extract has no code for preforms. <a href="https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1890_2017e.pdf">WCO, HS 2017, Chapter 90</a>. <a href="https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1685_2017e.pdf">WCO, HS 2017, Chapter 85</a>. <a href="https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1581_2017e.pdf">WCO, HS 2017, Chapter 81</a>. <a href="https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0628_2017e.pdf">WCO, HS 2017, Chapter 28</a>.</p>
+  <h2 id="missed">What the customs lines miss</h2>
+  <p><strong class="note">Modelled.</strong> Germanium inside imported fibre and cable is declared as fibre and cable. On the three per-kilometre bases, 100 million fibre-km of single-mode fibre hold 0.39 to 0.60 tonnes of germanium. The EU's imports are recorded in kilograms, not fibre-km, so the germanium inside them cannot be computed; at these rates it is small beside the metal line unless the imports contain much multimode fibre. Recycled manufacturing scrap returned to refiners travels in the shared waste-and-scrap line or inside a single company, and is not separated. Toll refining and transfers inside a group are not visible in the customs record.</p>
+
+  <h2 id="unknown">What is not known</h2>
+  <ul>
+    <li>How much germanium dioxide and tetrachloride EU fibre plants buy, and from whom. The plants and the Belgian refiner publish no tonnages.</li>
+    <li>The output or capacity of most European plants in fibre-km. The latest published figure for the Douvrin preform plant is from 2015.</li>
+    <li>The multimode share and the pure-silica-core share of fibre, in Europe or the world.</li>
+    <li>World germanium production: USGS gives 100 to 200 tonnes for 2023, an estimate from industry reports.</li>
+    <li>Why EU imports of China-origin germanium fell in 2025 and stayed low in 2026. The record gives the dates and the member states, not the reasons.</li>
+  </ul>
+
+  <h2>World germanium supply is estimated, not measured</h2>
+  <p>The USGS annual summary for germanium gives no world production figure and no share for China. Two other USGS reports give estimates. The first puts world primary production in 2022 at 210 tonnes: 180 in China, 20 in Canada, 6 in Russia and 4 in Belgium, which makes China's share 86% and leaves 30 tonnes outside China. It excludes recycled metal and describes the figures as highly uncertain. The second gives Chinese refined output of 154 tonnes in 2023 and a share of 77%, on an assumed world total of 200 tonnes carried forward from 2020, and Chinese capacity of 262 tonnes. The International Energy Agency's 2026 outlook gives China 94% of refining in 2025 in one table and plots about three-quarters in a chart elsewhere in the same report. It also reports that a refinery planned by Korea Zinc, with capacity for 54 tonnes of germanium a year, could double what the agency calls diversified supply. The previous version of this page gave about 60% and attributed it to USGS, which publishes no such figure. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>. <a href="https://pubs.usgs.gov/of/2026/1018/ofr20261018_pamphlet.pdf">USGS Open-File Report 2026-1018</a>. <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">International Energy Agency</a>.</p>
+
+  <h2 id="illustration">Illustration: the USGS model of fibre made in the United States, 2021</h2>
+  <p>This table was the centre of the page of 25 November 2026. It is kept as USGS published it. Its per-kilometre figures rest on an assumed 4% germanium dioxide in the core, its split between fibre types on a market report for North America, and its primary-metal figure on the 2015 process rates above. The section above replaces its use for the world.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Germanium in fibre made in the United States, USGS model">
+    <table>
+      <caption>Germanium in optical fibre made in the United States in 2021. USGS estimate, Open-File Report 2024-1057, table 1.24. The market shares come from a market report on North America; the remaining share is plastic fibre.</caption>
+      <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Single-mode</th><th scope="col" class="n">Multimode</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Core diameter, micrometres</th><td class="n">9</td><td class="n">62.5</td></tr>
+<tr><th scope="row">Mass of the core, grams per kilometre of fibre</th><td class="n">0.14</td><td class="n">6.75</td></tr>
+<tr><th scope="row">Germanium, grams per kilometre of fibre</th><td class="n">0.0039</td><td class="n">0.19</td></tr>
+<tr><th scope="row">Share of the US market</th><td class="n">35.5%</td><td class="n">54.4%</td></tr>
+<tr><th scope="row">Length made in the United States in 2021, million kilometres</th><td class="n">17.2</td><td class="n">26.3</td></tr>
+<tr><th scope="row">Germanium contained, tonnes</th><td class="n">0.07</td><td class="n">4.9</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The total is 4.97 tonnes: 0.07 tonnes in single-mode fibre and 4.9 tonnes in multimode fibre. USGS puts the primary germanium needed at 2.68 tonnes per tonne in the fibre, 13.3 tonnes for the United States in 2021. USGS last reported a split of US use in 2016, when fibre took 40%; an industry data provider quoted by USGS gives 30% for the world in 2020 to 2022. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>.</p>
+
+  <h2 id="appendix">Appendix: world customs records</h2>
   <div class="panel">
     <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">2024</b></div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
@@ -127,15 +511,62 @@
         <tbody id="trade-body">
 <tr data-trade-code="900110"><td>Optical fibres, bundles and cables (bare fibre) (900110)</td><td>USD 2.2 billion</td><td>China · 26%</td><td>Optical fibres, optical fibre bundles and cables. Fibre and cable that are not made up of individually sheathed fibres. Preforms are not included.</td></tr>
 <tr data-trade-code="854470"><td>Optical fibre cables (sheathed) (854470)</td><td>USD 9.3 billion</td><td>China · 27%</td><td>Optical fibre cables made up of individually sheathed fibres. Land and submarine cable are not separated, and repeaters are not included.</td></tr>
-<tr data-trade-code="811292"><td>Germanium/gallium etc. (unwrought basket) (811292)</td><td>USD 1.1 billion</td><td>China · 29%</td><td>Unwrought metal, waste, scrap and powders of several minor metals, among them germanium, gallium, indium, vanadium and niobium. Germanium cannot be separated.</td></tr>
+<tr data-trade-code="811292"><td>Germanium/gallium etc. (unwrought basket) (811292)</td><td>USD 1.1 billion</td><td>China · 29%</td><td>Unwrought metal, waste, scrap and powders of several minor metals, among them germanium, gallium, indium, vanadium and niobium. The six-digit code does not separate germanium. The EU line that does is in the next table.</td></tr>
         </tbody>
       </table>
     </div>
   </div>
-  <p>The table shows where fibre and cable are exported from. It does not show who made the preform, how much germanium the fibre contains, or who supplied a submarine system. <a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37">CEPII BACI V202601</a>.</p>
+  <p>The table shows where fibre and cable are exported from at six digits. It does not show who made the preform, how much germanium the fibre contains, or who supplied a submarine system, and it says nothing about Europe's own imports, which are in the sections above. <a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37">CEPII BACI V202601</a>.</p>
 
-  <h2>What remains open</h2>
-  <p>Four quantities would settle the questions this note leaves open, and none was found as a measured figure in a public source. The first is world germanium production, for which only estimates exist. The second is the share of world fibre that is multimode, which decides how much germanium fibre uses. The third is the share of fibre made with a pure silica core. The fourth is world fibre and preform output by country from a statistical source. The supplier shares for submarine systems are estimates by length for one five-year period, and say nothing about systems now on order.</p>
+  <h3 id="us-records">Germanium prices and US trade, as reported by USGS</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Germanium prices and US trade, 2021 to 2025">
+    <table>
+      <caption>Germanium prices and trade. USGS, 2026 edition. The 2025 figures are estimates, and USGS marks the import figures as estimated in every year. China's exports are for January to September of each year, as USGS reports them.</caption>
+      <thead><tr><th scope="col">Measure</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Germanium metal price, US dollars per kilogram</th><td class="n">1,187</td><td class="n">1,294</td><td class="n">1,392</td><td class="n">1,991</td><td class="n">4,100</td></tr>
+<tr><th scope="row">Germanium dioxide price, US dollars per kilogram</th><td class="n">770</td><td class="n">828</td><td class="n">883</td><td class="n">1,281</td><td class="n">2,500</td></tr>
+<tr><th scope="row">US imports of germanium metal, kilograms</th><td class="n">13,000</td><td class="n">14,000</td><td class="n">22,000</td><td class="n">21,000</td><td class="n">7,000</td></tr>
+<tr><th scope="row">US imports of germanium dioxide, kilograms of germanium</th><td class="n">17,000</td><td class="n">15,000</td><td class="n">14,000</td><td class="n">11,000</td><td class="n">17,000</td></tr>
+<tr><th scope="row">China&#x27;s exports of germanium metal, January to September, kilograms</th><td class="n"></td><td class="n"></td><td class="n">36,656</td><td class="n">18,787</td><td class="n">7,520</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>These are US records, kept from the page of 25 November 2026. In 2021 to 2024 US imports of germanium dioxide came mostly from Belgium (57%) and Canada (37%), and imports of metal from China (41%), Belgium (27%) and Germany (25%). USGS reports that a company in Quapaw, Oklahoma, makes germanium tetrachloride for fibre from imported and recycled material; the quantities of tetrachloride made for fibre reported to the US Environmental Protection Agency were 9.8 to 13.7 tonnes of germanium a year in 2016 to 2019, the latest years published, which USGS presumes to be recycled manufacturing scrap. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026</a>. <a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057</a>.</p>
+
+  <h3 id="germanium-line">EU imports under the germanium line (table of 12 December 2026)</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports of unwrought germanium and germanium powders, 2022 to 2025">
+    <table>
+      <caption>EU imports of unwrought germanium and germanium powders (CN 8112 92 95) from outside the EU, by declared origin and by importing member state. Eurostat Comext, data updated 13 November 2026.</caption>
+      <thead><tr><th scope="col">Origin or importer</th><th scope="col" class="n">2022, tonnes</th><th scope="col" class="n">2023, tonnes</th><th scope="col" class="n">2024, tonnes</th><th scope="col" class="n">2025, tonnes</th><th scope="col" class="n">2022, EUR million</th><th scope="col" class="n">2023, EUR million</th><th scope="col" class="n">2024, EUR million</th><th scope="col" class="n">2025, EUR million</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" colspan="9">By declared origin</th></tr>
+<tr><th scope="row">China</th><td class="n">11.61</td><td class="n">10.84</td><td class="n">18.14</td><td class="n">4.41</td><td class="n">12.3</td><td class="n">11.7</td><td class="n">24.4</td><td class="n">11.4</td></tr>
+<tr><th scope="row">United States</th><td class="n">0.53</td><td class="n">0.42</td><td class="n">1.30</td><td class="n">1.76</td><td class="n">2.3</td><td class="n">1.3</td><td class="n">3.5</td><td class="n">3.9</td></tr>
+<tr><th scope="row">South Korea</th><td class="n">0.75</td><td class="n">0.20</td><td class="n">0.75</td><td class="n">0.01</td><td class="n">0.1</td><td class="n">0.3</td><td class="n">1.1</td><td class="n">0.0</td></tr>
+<tr><th scope="row">Japan</th><td class="n">0.07</td><td class="n">0.01</td><td class="n">0.03</td><td class="n">1.38</td><td class="n">0.1</td><td class="n">0.0</td><td class="n">0.1</td><td class="n">4.1</td></tr>
+<tr><th scope="row">Other origins</th><td class="n">0.34</td><td class="n">0.05</td><td class="n">0.12</td><td class="n">0.74</td><td class="n">0.1</td><td class="n">0.0</td><td class="n">0.2</td><td class="n">0.7</td></tr>
+<tr><th scope="row"><b>All origins outside the EU</b></th><td class="n">13.29</td><td class="n">11.52</td><td class="n">20.34</td><td class="n">8.31</td><td class="n">14.9</td><td class="n">13.4</td><td class="n">29.3</td><td class="n">20.2</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="9">The same imports by importing member state</th></tr>
+<tr><th scope="row">Belgium</th><td class="n">8.51</td><td class="n">6.44</td><td class="n">15.79</td><td class="n">3.35</td><td class="n">10.8</td><td class="n">7.4</td><td class="n">22.1</td><td class="n">12.2</td></tr>
+<tr><th scope="row">Germany</th><td class="n">3.56</td><td class="n">3.85</td><td class="n">3.34</td><td class="n">3.24</td><td class="n">3.5</td><td class="n">3.7</td><td class="n">5.7</td><td class="n">7.2</td></tr>
+<tr><th scope="row">France</th><td class="n">0.84</td><td class="n">0.47</td><td class="n">0.37</td><td class="n">0.08</td><td class="n">0.2</td><td class="n">1.5</td><td class="n">1.2</td><td class="n">0.2</td></tr>
+<tr><th scope="row">Romania</th><td class="n">0.02</td><td class="n">–</td><td class="n">–</td><td class="n">1.23</td><td class="n">0.0</td><td class="n">–</td><td class="n">–</td><td class="n">0.3</td></tr>
+<tr><th scope="row">Netherlands</th><td class="n">0.25</td><td class="n">0.69</td><td class="n">0.23</td><td class="n">0.05</td><td class="n">0.2</td><td class="n">0.7</td><td class="n">0.3</td><td class="n">0.1</td></tr>
+<tr><th scope="row">Ireland</th><td class="n">–</td><td class="n">0.02</td><td class="n">0.56</td><td class="n">0.32</td><td class="n">–</td><td class="n">0.0</td><td class="n">0.0</td><td class="n">0.0</td></tr>
+<tr><th scope="row">Other member states</th><td class="n">0.12</td><td class="n">0.05</td><td class="n">0.06</td><td class="n">0.04</td><td class="n">0.1</td><td class="n">0.0</td><td class="n">0.1</td><td class="n">0.0</td></tr>
+</tbody>
+    </table>
+  </div>
+  <p>By tonnage, China was the declared origin of 87% in 2022, 94% in 2023, 89% in 2024 and 53% in 2025. The total fell from 20.3 tonnes in 2024 to 8.3 tonnes in 2025. The table is kept as added on 12 December 2026; the section on EU imports above extends it to 2019 and to September 2026 from the same source. <a href="https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en">Eurostat Comext</a>. <a href="comext_germanium.json">Table as data (JSON)</a>.</p>
+
+  <h2 id="correction-2026-12-12">Correction · 12 December 2026</h2>
+  <p><strong>Correction, 12 December 2026.</strong> This page said that germanium is in a group of minor metals and “cannot be separated” in customs records. That is true of the six-digit code used in the world trade table and wrong for national tariff lines: the EU records unwrought germanium and germanium powders under CN 8112 92 95, and the United States has its own lines. The text and the coverage note in the trade table were corrected, and a table of EU imports under the germanium line was added. The dioxide and the tetrachloride used for fibre are not in that line.</p>
+
+  <h2 id="revision-2026-12-13">Revision note · 13 December 2026</h2>
+  <p>The page was rebuilt on Europe's records. Added: EU imports of germanium metal by origin and member state from 2019 to September 2026, monthly through the export controls, with the dated notices quoted; an estimate of germanium dioxide inside the EU oxide line and a bound on the chloride line; EU exports; EU production statistics; a register of European plants; the published per-kilometre parameters and the fibre-length records; derived counts from a public submarine cable map. Replaced: the world screen of 25 November, which applied the USGS per-kilometre figures to an assumed 500 million km of fibre at assumed multimode shares, is replaced by the table on three published bases and an analyst's length estimate; the comparison figure of 63 tonnes is replaced by the range from the USGS production estimate and three published use shares. Moved: the USGS model of US fibre to a labelled illustration, and the world customs table to an appendix. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
 
   <h2>Revision note · 25 November 2026</h2>
   <p>The previous overview was headed “The internet's backbone is a trace of germanium, drawn by a handful of firms”. It gave China about 60% of refined germanium and labelled the figure measured. It said four firms build essentially all submarine cables, that three of them had more than 60% of 2024 revenue, and that about 99% of intercontinental data crosses on submarine fibre. It named a different set of fibre makers. This revision replaces the germanium share with the published range and its basis, adds the USGS quantity model, records that fibre for the longest submarine cables is offered without germanium in the core, and replaces the supplier claims with the European Commission expert group's figures. The revenue and data-traffic figures were not checked and are not carried forward. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
@@ -145,8 +576,55 @@
     <li><a href="https://pubs.usgs.gov/of/2024/1057/ofr20241057.pdf">USGS Open-File Report 2024-1057, Nassar and others, Quantifying potential effects of China’s gallium and germanium export restrictions on the U.S. economy</a> · 2024</li>
     <li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf">USGS Mineral Commodity Summaries 2026, Germanium</a> · February 2026</li>
     <li><a href="https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-germanium.pdf">USGS Mineral Commodity Summaries 2025, Germanium</a> · January 2025</li>
+    <li><a href="https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-germanium.pdf">USGS Mineral Commodity Summaries 2020, Germanium</a> · January 2020</li>
+    <li><a href="https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-germanium.pdf">USGS Minerals Yearbook 2023, Germanium (advance release)</a> · January 2026</li>
     <li><a href="https://pubs.usgs.gov/of/2026/1018/ofr20261018_pamphlet.pdf">USGS Open-File Report 2026-1018, Production of mineral commodities and geospatial map of the mineral industries and related infrastructure of China</a> · 2026</li>
     <li><a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">International Energy Agency, Global Critical Minerals Outlook 2026</a> · July 2026</li>
+    <li><a href="https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html">Ministry of Commerce and General Administration of Customs of China, Announcement 2023 No. 23 on export controls on gallium- and germanium-related items (in Chinese)</a> · 3 July 2023, read 13 December 2026</li>
+    <li><a href="http://exportcontrol.mofcom.gov.cn/article/zcfg/gnzcfg/zcfggzqd/202412/1072.html">Ministry of Commerce of China, Announcement 2024 No. 46 on strengthening export controls on dual-use items to the United States (in Chinese)</a> · 3 December 2024, read 13 December 2026</li>
+    <li><a href="https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html">Ministry of Commerce of China, Announcement 2025 No. 72 (in Chinese)</a> · 9 November 2025, read 13 December 2026</li>
+    <li><a href="https://aqygzj.mofcom.gov.cn/qdml/art/2026/art_98ae61c2a60f43638304f2e6a43f952f.html">Ministry of Commerce of China, Announcement 2026 No. 59 (in Chinese)</a> · dated 23 November 2026, published 24 November 2026, read 13 December 2026</li>
+    <li><a href="https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en">Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409): CN 8112 92 95, 2825 60 00, 2827 39 85, 8112 92 21 and 8112 99 40, imports by member state and declared origin, annual and monthly</a> · data updated 13 November 2026, extracted 13 December 2026</li>
+    <li><a href="https://ec.europa.eu/eurostat/databrowser/view/DS-059358/default/table?lang=en">Eurostat PRODCOM, sold production (DS-059358 to 2024, DS-059367 for 2025): codes 24.45.30.79, 20.12.19.70 / 20.12.13.05, 27.31.12.00, 27.31.11.00</a> · data updated 20 October and 27 November 2026</li>
+    <li><a href="../europe-own/data/fibre-optics-chain.json">Critical Materials Atlas, Europe&#x27;s own imports and output (shared data layer), optical fibre file</a> · Eurostat data updated 13 November 2026</li>
+    <li><a href="https://static.cninfo.com.cn/finalpage/2023-04-01/1216300456.PDF">Yangtze Optical Fibre and Cable (YOFC), 2022 annual report (Shanghai A-share filing), quoting CRU</a> · 1 April 2023</li>
+    <li><a href="https://static.cninfo.com.cn/finalpage/2024-03-29/1219444663.PDF">YOFC, 2023 annual report, quoting CRU</a> · 29 March 2024</li>
+    <li><a href="https://static.cninfo.com.cn/finalpage/2026-03-28/1225048080.PDF">YOFC, 2025 annual report, quoting CRU</a> · 28 March 2026</li>
+    <li><a href="https://crugroup.com/knowledge-and-insights/insights/2019/what-is-behind-the-chinese-optical-cable-contraction-and-outlook-post-2019">CRU, What is behind the Chinese optical cable contraction and outlook post-2019</a> · 2019</li>
+    <li><a href="https://www.chinabaogao.com/data/202603/780752.html">National Bureau of Statistics of China, output of optical cable (光缆), as reproduced by Chinabaogao (a private research website)</a> · pages of February 2022 to March 2026</li>
+    <li><a href="https://www.stat.go.jp/data/nenkan/76nenkan/zuhyou/y760905000.xlsx">Statistics Bureau of Japan, Japan Statistical Yearbook, table of non-ferrous metal products (source: METI Production Dynamics Statistics), optical fibre products in 1,000 km of core</a> · editions 73 and 76</li>
+    <li><a href="https://www.mdpi.com/1424-8220/24/15/4857">Peer-reviewed article on the thermo-optic coefficient of germanium-doped silica fibre (Corning SMF-28), Sensors 24(15), 4857</a> · 2024</li>
+    <li><a href="https://wtocentre.iift.ac.in/Brief/Breif_OFC.pdf">Centre for WTO Studies, Indian Institute of Foreign Trade, Optical Fibre Cables in Global Value Chains, Industrial Supply Chain Series Brief No. 6 (table on page 6)</a> · July 2026</li>
+    <li><a href="https://www.teck.com/media/Teck-ge-f.optic.pdf">Teck Metals, germanium tetrachloride, fibre optic grade, product data sheet</a> · 2011</li>
+    <li><a href="https://mineralinfo.fr/sites/default/files/2025-06/Fiche_Ge_2023_publique_TA.pdf">OFREMI (French observatory of mineral resources for industrial value chains), germanium substance sheet</a> · December 2023</li>
+    <li><a href="https://ec.europa.eu/docsroom/documents/54114/attachments/1/translations/en/renditions/native">European Commission, Study on the Critical Raw Materials for the EU 2023, Final Report</a> · 2023</li>
+    <li><a href="https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/">Umicore, EU selection of Umicore germanium projects</a> · 26 March 2025</li>
+    <li><a href="https://www.umicore.com/en/media/newsroom/germanium-is-the-salt-and-pepper-of-society/">Umicore, Germanium is the salt and pepper of society</a> · 6 February 2026</li>
+    <li><a href="https://www.umicore.com/en/markets-products/metals/germanium/products/germanium-tetrachloride/">Umicore, germanium tetrachloride product page</a> · read 13 December 2026</li>
+    <li><a href="https://www.umicore.com/en/media/newsroom/umicore-and-stl-sign-partnership-related-to-germanium-recycling/">Umicore, Umicore and STL sign partnership related to germanium recycling</a> · 8 May 2024</li>
+    <li><a href="https://www.umicore.com/en/media/newsroom/first-made-in-drc-germanium-concentrates-due-for-export-to-umicore-for-high-tech-applications/">Umicore, First made-in-DRC germanium concentrates due for export to Umicore</a> · October 2024</li>
+    <li><a href="https://www.advant-beiten.com/en/news/beiten-burkhardt-beraet-vital-materials-co-ltd-beim-erwerb-des-industriestandorts">ADVANT Beiten (law firm), release on the acquisition of the Langelsheim industrial site by Vital Materials</a> · 17 March 2021</li>
+    <li><a href="https://uk.finance.yahoo.com/news/germany-blocked-chinese-metals-takeover-134222888.html">Reuters, Germany blocked Chinese metals takeover (Yahoo Finance copy)</a> · 14 August 2020</li>
+    <li><a href="https://www.trafigura.com/news-and-insights/insights/europe-s-smelters-the-strategic-assets-we-cannot-afford-to-lose/">Trafigura, Europe&#x27;s smelters: the strategic assets we cannot afford to lose</a> · 7 May 2026</li>
+    <li><a href="https://www.prysmian.com/en/en_2015-PR-Douvrin.html">Prysmian, press release on the Douvrin fibre plant</a> · 10 September 2015</li>
+    <li><a href="https://fr.prysmian.com/sites/fr.prysmian.com/files/media/documents/20260206_PR_Choose%20France%202026_Final.pdf">Prysmian France, press release Choose France 2026 (in French)</a> · 2026</li>
+    <li><a href="https://www.prysmian.com/staticres/insight-PrysmianGroup/2016-02/getting-things-done/record-breaking-multimode-production-in-eindhoven.html">Prysmian, Record-breaking multimode production in Eindhoven</a> · February 2016</li>
+    <li><a href="https://www.mimit.gov.it/it/impresa/imprese-in-difficolta/verbali/verbale-di-incontro-fibre-ottiche-sud-f-o-s-s-r-l-gruppo-prysmian-15-febbraio-2024">Italian Ministry of Enterprises and Made in Italy, minutes of the meeting on Fibre Ottiche Sud (Prysmian group), in Italian</a> · 15 February 2024</li>
+    <li><a href="https://www.prysmian.com/en/stories/inside-prysmians-fos-optical-fibre-plant-where-internets-backbone-born">Prysmian, Inside Prysmian&#x27;s FOS optical fibre plant</a> · undated, read 13 December 2026</li>
+    <li><a href="https://prnewswire.com/news-releases/ofs-and-heraeus-comvance-announce-the-acquisition-of-manufacturing-draw-towers-and-facility-by-heraeus-to-produce-telecommunication-fibers-in-denmark-to-supply-the-emea-market-301878388.html">OFS and Heraeus Comvance, press release on the acquisition of draw towers and facility in Denmark (PR Newswire)</a> · 17 July 2023</li>
+    <li><a href="https://www.optica-opn.org/home/industry/2026/september/lightera_to_triple_submarine_optical_fiber_production/">Optics &amp; Photonics News, Lightera to triple submarine optical fiber production (press)</a> · September 2026</li>
+    <li><a href="https://www.heraeus-group.com/en/news-and-stories/light-speed-internet">Heraeus, Light-speed internet</a> · undated, read 13 December 2026</li>
+    <li><a href="https://investor.corning.com/news-and-events/news/news-details/2022/Corning-Opens-Optical-Fiber-Manufacturing-Plant-in-Poland-to-Meet-Growing-Demand-for-High-Speed-Connectivity-in-Europe/default.aspx">Corning, press release on the Mszczonów optical fiber plant</a> · 8 September 2022</li>
+    <li><a href="https://www.xinhuanet.com/english/2019-11/09/c_138540676.htm">Xinhua, j-fiber Hengtong starts production in Jena (press)</a> · 9 November 2019</li>
+    <li><a href="https://www.targikielce.pl/storage/file/core_files/2026/8/25/d18dd0dad1d9bc65141ec40bd1b5c72d/FIBRAIN-drone-and-fiber-optic-solutions-compressed.pdf">Fibrain, company brochure, drone and fiber optic solutions</a> · 2026</li>
+    <li><a href="https://www.money.pl/biznes/inwestycja-warta-setki-milionow-zlotych-nawet-200-osob-znajdzie-prace-7313070817798208a.html">money.pl, Fibrain investment in Zaczernie (press, in Polish)</a> · 30 July 2026</li>
+    <li><a href="https://www.nokia.com/newsroom/nokia-completes-its-sale-of-leading-submarine-networks-business-asn-alcatel-submarine-networks-to-the-french-state/">Nokia, Nokia completes its sale of ASN to the French State</a> · 3 January 2025</li>
+    <li><a href="https://www.asn.com/wp-content/uploads/2026/03/Press-Release-Investment-in-Calais-Greenwich.pdf">Alcatel Submarine Networks, investment in its industrial production facilities in Calais and Greenwich</a> · March 2026</li>
+    <li><a href="https://www.lagazettefrance.fr/article/alcatel-submarine-networks-406-employes-et-16-hectares-dedies-a-la-fibre">La Gazette Nord-Pas-de-Calais, Alcatel Submarine Networks (press, in French)</a> · 19 January 2016</li>
+    <li><a href="https://www.prysmian.com/en/media/press-releases/prysmian-fincantieri-acquire-xtera">Prysmian, Prysmian and Fincantieri to acquire Xtera</a> · December 2025</li>
+    <li><a href="https://www.drweb.de/prysmian-nordenham-seekabel-300-stellen/">Dr. Web, Prysmian Nordenham (press, in German)</a> · 14 October 2026</li>
+    <li><a href="https://www.submarinecablemap.com/">TeleGeography, Submarine Cable Map (public map data, read through the map&#x27;s own data files)</a> · read 13 December 2026</li>
+    <li><a href="https://www2.telegeography.com/license-telegeography-map">TeleGeography, Map citation (licence of the public maps)</a> · read 13 December 2026</li>
     <li><a href="https://www.itu.int/dms_pub/itu-t/opb/hdb/T-HDB-OUT.10-2009-1-PDF-E.pdf">International Telecommunication Union, Optical fibres, cables and systems (manual)</a> · 2009</li>
     <li><a href="https://www.itu.int/rec/T-REC-G.654-202408-I">ITU-T Recommendation G.654, Characteristics of a cut-off shifted single-mode optical fibre and cable</a> · August 2024</li>
     <li><a href="https://global-sei.com/technology/tr/bn86/pdf/86-04.pdf">Sumitomo Electric, SEI Technical Review No. 86, Hasegawa and others, The first 0.14-dB/km ultra-low loss optical fiber</a> · April 2018</li>
@@ -163,8 +641,12 @@
     <li><a href="https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1685_2017e.pdf">World Customs Organization, HS 2017, Chapter 85</a> · HS 2017</li>
     <li><a href="https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/1890_2017e.pdf">World Customs Organization, HS 2017, Chapter 90</a> · HS 2017</li>
     <li><a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37">CEPII BACI V202601, based on UN Comtrade</a> · January 2026</li>
+    <li><a href="https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en">Eurostat Comext, EU trade since 1988 by HS2-4-6 and CN8 (DS-045409), imports under CN 8112 92 95 (table of 12 December 2026)</a> · data updated 13 November 2026, extracted 12 December 2026</li>
+    <li><a href="https://eur-lex.europa.eu/eli/reg_impl/2024/2522/oj">Commission Implementing Regulation (EU) 2024/2522, Combined Nomenclature for 2025, codes 8112 92 21, 8112 92 95, 8112 99 40, 2825 60 00 and 2827 39 85</a> · October 2024</li>
+    <li><a href="https://ec.europa.eu/taxation_customs/dds2/ecics/chemicalsubstance_consultation.jsp?Lang=en">European Commission, European Customs Inventory of Chemical Substances, entries for germanium dioxide (CAS 1310-53-8) and germanium tetrachloride (CAS 10038-98-9)</a> · read 12 December 2026</li>
+    <li><a href="https://hts.usitc.gov/search?query=8112.92">US International Trade Commission, Harmonized Tariff Schedule, subheadings 8112.92, 2825.60 and 2827.39</a> · 2026 Revision 24</li>
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source figures</a>, the <a href="out/fibre_chain.json">evidence and calculations</a> and the <a href="out/fibre_trade.json">frozen trade extract</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records each claim and its disposition. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source figures</a>, the <a href="data/README.md">derived data tables</a>, the <a href="out/fibre_chain.json">evidence and calculations</a> and the <a href="out/fibre_trade.json">frozen trade extract</a> give the underlying data. Submarine cable counts are derived from TeleGeography's Submarine Cable Map (CC BY-SA 4.0). The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../germanium-chain/germanium-chain">Germanium chain</a><br><a href="../profile-germanium">Germanium profile</a><br><a href="../controls">Export-controls tracker</a></div><div><h4>Evidence</h4><a href="out/fibre_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

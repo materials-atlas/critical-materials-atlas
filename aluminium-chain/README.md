@@ -13,7 +13,15 @@ access. It reads:
 - `out/aluminium_trade.json`: trade by value, written by `extract_baci.py`;
 - `out/aluminium_flows.json`: the flow model, written by `flow_model.py` from `production_2022.json` and the local BACI extract.
 
+- `data/europe_inputs.json`: the EU smelter and refinery register, output by member state, tariff lines and dated quotations, transcribed on 13 December 2026;
+- `data/*.csv`: EU trade, electricity prices, the industry association's European series and Guinea's export grades (see `data/README.md`).
+
 It writes the page and `out/aluminium_chain.json` (inputs, results and the chokepoint-map entry).
+
+Two scripts use the network or files outside the repository and are never run by the site build:
+`fetch_eu_trade.py --cache <folder>` downloads the Eurostat responses into a folder outside the repository, and
+`pull_eu_records.py --cache <folder>` turns them (and the association's saved statistics pages) into `data/*.csv`.
+`python -m pytest aluminium-chain -q` runs the tests.
 
 ## Calculations
 
@@ -31,6 +39,18 @@ It writes the page and `out/aluminium_chain.json` (inputs, results and the choke
 - Unused capacity = year-end 2024 capacity less 2024 output, zero where negative.
 - Stock comparisons divide a stock at its own date by a 2024 flow (imports, output) and are for scale only.
 - Flow model, per stage: supply x = production p plus imports; origin shares C = diag(p / x) (I - Z diag(1 / x))^-1, where Z is bilateral trade with exporters in rows. A market's metal is traced with C for metal, then C for alumina, then C for bauxite. Markets are weighted by supply less exports. The concentration index counts the market itself as one origin.
+
+European sections (13 December 2026):
+
+- EU trade = Comext extra-EU imports by declared origin and exports by destination, CN8 lines summed by product; net imports = imports less exports.
+- Output of EU smelters = sum of the member-state rows in `europe_inputs.json` (2021 without Romania).
+- Capacity offline = sum of the plants' offline tonnage at a date, divided by the thirteen plants' capacity; the March 2025 upper value adds half of TRIMET's German capacity.
+- Alumina needed (Modelled) = EU smelter output x 1.909 tonnes of alumina per tonne of metal.
+- Chemical-grade share = the association's chemical over total alumina, Western and Central Europe, 2019 and 2020.
+- Unit-value split (Modelled) = share of alumina import weight in importer-origin pairs priced at or below EUR 0.8, 1.0 or 1.5 per kg.
+- Half-year episode table = monthly Comext imports summed by half-year; prices from nrg_pc_205, band of 150 GWh a year or more, excluding taxes.
+- Guinea grade = company grades and moisture weighted by company export tonnage, over companies reporting both; alumina per tonne shipped = (1 - moisture) x grade.
+- Contained alumina (Modelled) = EU imports from Guinea x (1 - moisture) x grade, each input moved one at a time to the company minimum and maximum, and the grade read as wet basis.
 
 The builder stops if the country rows do not add to the world totals, if the power sources do not add to
 their total, or if any of the sentences that state a number in words no longer matches the data. It also

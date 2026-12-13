@@ -1,9 +1,9 @@
 {
   "title": "PGM / catalyst chain",
-  "h1": "Platinum, palladium and rhodium have different supply maps",
-  "deck": "South Africa supplies most platinum and rhodium, and Russia leads in palladium. Recycling and vehicle demand also differ by metal, so one figure for the group hides the exposure.",
+  "h1": "Platinum, palladium and rhodium: supply by metal, Europe's refiners and the record since 2022",
+  "deck": "South Africa supplies most platinum and rhodium, and Russia leads in palladium. This note adds what Europe imports, refines and recycles, the refiners' own figures, the producers' mine plans, and the record of Russian palladium and prices since 2022.",
   "published": true,
-  "version": "2026-11-25",
+  "version": "2026-12-13",
   "chokepoint": {
     "product": "Autocatalysts and other PGM catalysts",
     "stage": "Mine supply, by metal",
@@ -95,6 +95,176 @@
       "title": "CEPII BACI V202601, based on UN Comtrade",
       "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
       "vintage": "January 2026"
+    },
+    "comext": {
+      "title": "Eurostat, Comext DS-045409, EU trade by CN8 line, declared origin and member state",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en",
+      "vintage": "update of 13 November 2026, read 13 December 2026"
+    },
+    "eurostat_elv": {
+      "title": "Eurostat, end-of-life vehicles (env_waselvt, env_waselv)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_waselv/default/table?lang=en",
+      "vintage": "update of 30 November 2026"
+    },
+    "eurostat_cars": {
+      "title": "Eurostat, new passenger cars by type of motor energy (road_eqr_carpda)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table?lang=en",
+      "vintage": "update of 2 December 2026"
+    },
+    "prodcom": {
+      "title": "Eurostat, PRODCOM sold production, as compiled in the atlas's Europe layer (europe-own/data/pgm-catalyst-chain.json)",
+      "url": "https://ec.europa.eu/eurostat/web/prodcom",
+      "vintage": "update of 20 October 2026"
+    },
+    "usgs_mis": {
+      "title": "USGS, Mineral Industry Surveys, Platinum-Group Metals, monthly (table of prices: Engelhard quotes, S&P Global Platts Metals Week)",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/platinum-group-metals-statistics-and-information",
+      "vintage": "issues of August 2017 to April 2026"
+    },
+    "jm_history": {
+      "title": "Johnson Matthey, PGM supply and demand history, May 2026 (workbook)",
+      "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-market-data",
+      "vintage": "May 2026"
+    },
+    "jm2024": {
+      "title": "Johnson Matthey, PGM Market Report, May 2024",
+      "url": "https://matthey.com/documents/161599/509428/PGM-Market-Report-24.pdf",
+      "vintage": "May 2024"
+    },
+    "jm2025": {
+      "title": "Johnson Matthey, PGM Market Report, May 2025",
+      "url": "https://matthey.com/documents/161599/509428/PGM_Market_Report_25.pdf",
+      "vintage": "May 2025"
+    },
+    "jm2026pdf": {
+      "title": "Johnson Matthey, PGM Market Report, May 2026 (PDF)",
+      "url": "https://matthey.com/documents/161599/509428/pgm-market-report-26.pdf",
+      "vintage": "May 2026"
+    },
+    "jm_ar2026": {
+      "title": "Johnson Matthey, Annual Report and Accounts 2026, Business units",
+      "url": "https://matthey.com/documents/161599/7603892/JMA017_Business%20units-260608.pdf",
+      "vintage": "June 2026"
+    },
+    "valterra_iar2025": {
+      "title": "Valterra Platinum, Integrated Report 2025, Our performance in 2025",
+      "url": "https://reports.valterraplatinum.com/25/downloads/vp-iar-2025-our-performance-in-2025.pdf",
+      "vintage": "2026"
+    },
+    "valterra_q4": {
+      "title": "Valterra Platinum, Fourth quarter production report, 31 December 2025 (regulatory announcement)",
+      "url": "https://www.investegate.co.uk/announcement/rns/valterra-platinum-limited--valt/fourth-quarter-production-report-31-december-2025/9410244",
+      "vintage": "January 2026"
+    },
+    "valterra_ormr": {
+      "title": "Valterra Platinum, Ore Reserves and Mineral Resources Report 2025",
+      "url": "https://reports.valterraplatinum.com/25/downloads/valterra-platinum-ore-reserves-and-mineral-resources-report-2025.pdf",
+      "vintage": "2026"
+    },
+    "amplats_fy24": {
+      "title": "Anglo American Platinum, Annual Results 2024",
+      "url": "https://senspdf.jse.co.za/documents/2025/jse/isse/ANANP/FY24result.pdf",
+      "vintage": "February 2025"
+    },
+    "implats_ir2025": {
+      "title": "Impala Platinum, Annual Integrated Report 2025",
+      "url": "https://implats.co.za/pdf/annual-reports/annual-integrated-report/2025/integrated-report-2025.pdf",
+      "vintage": "2025"
+    },
+    "implats_mrmr2026": {
+      "title": "Impala Platinum, Mineral Resource and Mineral Reserve Statement 2026",
+      "url": "https://implats.co.za/pdf/annual-reports/annual-integrated-report/2026/MRMR-2026.pdf",
+      "vintage": "2026"
+    },
+    "sibanye_rr2025": {
+      "title": "Sibanye-Stillwater, Mineral Resources and Mineral Reserves Report 2025",
+      "url": "https://reports.sibanyestillwater.com/2025/download/SSW-RR25.pdf",
+      "vintage": "2026 (read in the Internet Archive copy)"
+    },
+    "sibanye_ir2025": {
+      "title": "Sibanye-Stillwater, Integrated Report 2025",
+      "url": "https://www.sibanyestillwater.com/news-investors/reports/annual/",
+      "vintage": "2026 (read in a copy held by a third-party site; the company's own download was not reached)"
+    },
+    "northam_air2026": {
+      "title": "Northam Platinum, Annual Integrated Report 2026",
+      "url": "https://www.northam.co.za/investors-and-media/publications/annual-reports",
+      "vintage": "2026"
+    },
+    "northam_11yr": {
+      "title": "Northam Platinum, eleven-year operational and financial performance (workbook)",
+      "url": "https://www.northam.co.za/investors-and-media/publications/annual-reports",
+      "vintage": "2026"
+    },
+    "umicore_fy2025": {
+      "title": "Umicore, Full Year Results 2025, press release of 20 February 2026",
+      "url": "https://www.umicore.com/en/media/newsroom/full-year-results-2025/",
+      "vintage": "20 February 2026"
+    },
+    "wpic2026": {
+      "title": "World Platinum Investment Council (industry body), Platinum Essentials, June 2026, two- to five-year supply and demand outlook",
+      "url": "https://platinuminvestment.com/files/essentials/WPIC_Platinum_Essentials_June_2026_UpdatedWPICtwo-tofive-yearsupplyanddemandoutlook.pdf",
+      "vintage": "June 2026"
+    },
+    "lppm_lists": {
+      "title": "London Platinum and Palladium Market, Good Delivery and Sponge Accreditation lists",
+      "url": "https://www.lppm.com/good-delivery/palladium-list",
+      "vintage": "read 13 December 2026"
+    },
+    "lppm_2022": {
+      "title": "London Platinum and Palladium Market, LPPM Good Delivery Platinum and Palladium Update, 8 April 2022",
+      "url": "https://www.lppm.com/news/lppm-good-delivery-platinum-and-palladium-update_2283.html",
+      "vintage": "8 April 2022"
+    },
+    "reuters_2022": {
+      "title": "Reuters, as published by Engineering News: Russian refiners still OK to trade, says London Platinum and Palladium Market, 8 March 2022",
+      "url": "https://www.engineeringnews.co.za/article/russian-refiners-still-ok-to-trade-says-london-platinum-and-palladium-market-2022-03-08",
+      "vintage": "8 March 2022"
+    },
+    "uk_2022": {
+      "title": "UK Government press release: UK punishes Putin with new round of sanctions on £1.7 billion of goods",
+      "url": "https://www.gov.uk/government/news/uk-punishes-putin-with-new-round-of-sanctions-on-17-billion-of-goods",
+      "vintage": "8 May 2022"
+    },
+    "uk_list": {
+      "title": "UK Government: Additional duties on Russian and Belarusian imports, product lists",
+      "url": "https://www.gov.uk/guidance/additional-duties-on-goods-originating-in-russia-and-belarus",
+      "vintage": "read 13 December 2026"
+    },
+    "us_init": {
+      "title": "US Department of Commerce, Unwrought Palladium From the Russian Federation: Initiation of Less-Than-Fair-Value Investigation, 90 FR 41032",
+      "url": "https://www.federalregister.gov/documents/2025/08/22/2025-16156/unwrought-palladium-from-the-russian-federation-initiation-of-less-than-fair-value-investigation",
+      "vintage": "22 August 2025"
+    },
+    "us_prelim_ad": {
+      "title": "US Department of Commerce, Unwrought Palladium from the Russian Federation: Preliminary Affirmative Determination of Sales at Less-Than-Fair Value",
+      "url": "https://federalregister.gov/d/2026-03218",
+      "vintage": "19 February 2026"
+    },
+    "us_prelim_cvd": {
+      "title": "US Department of Commerce, Unwrought Palladium from the Russian Federation: Preliminary Affirmative Countervailing Duty Determination",
+      "url": "https://federalregister.gov/d/2026-04765",
+      "vintage": "11 March 2026"
+    },
+    "us_final_ad": {
+      "title": "US Department of Commerce, Unwrought Palladium from the Russian Federation: Final Affirmative Determination of Sales at Less Than Fair Value",
+      "url": "https://www.federalregister.gov/d/2026-08487",
+      "vintage": "1 May 2026"
+    },
+    "iea_gevo2026": {
+      "title": "IEA, Global EV Outlook 2026 (CC BY 4.0)",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+      "vintage": "May 2026 (report text read in the copy hosted by the Clean Energy Ministerial)"
+    },
+    "usgs_myb_za2022": {
+      "title": "USGS Minerals Yearbook 2022, The Mineral Industry of South Africa (advance release)",
+      "url": "https://pubs.usgs.gov/myb/vol3/2022/myb3-2022-south-africa.pdf",
+      "vintage": "2024"
+    },
+    "usgs_myb_ru2022": {
+      "title": "USGS Minerals Yearbook 2022, The Mineral Industry of Russia",
+      "url": "https://pubs.usgs.gov/myb/vol3/2022/myb3-2022-russia.pdf",
+      "vintage": "2024"
     }
   },
   "inputs": {
@@ -334,14 +504,6 @@
         }
       }
     },
-    "scenarios": {
-      "supply_cut_fraction": 0.5,
-      "automotive_demand_cuts": [
-        0.1,
-        0.25,
-        0.5
-      ]
-    },
     "trade_checks": {
       "code": "711021",
       "checked": "2026-11-25",
@@ -390,6 +552,663 @@
           "usd_thousand": 77946.291
         }
       ]
+    },
+    "rebuild_2026_12_13": {
+      "note": "Figures and quotations added on 13 December 2026. Every quotation is copied from a saved copy of the source; page numbers are PDF pages unless marked.",
+      "sibanye_sa_4e_2025_koz": 1700,
+      "sibanye_guidance_6e_koz": {
+        "2025": 1850,
+        "2030": 1600
+      },
+      "jm_russia_production_2025": {
+        "palladium_koz": 2730,
+        "platinum_koz": 667,
+        "source": "jm2026pdf",
+        "page": "p. 10"
+      },
+      "wpic_mine_supply_koz": {
+        "note": "World Platinum Investment Council (industry body), June 2026. 2025 as printed; 2030 forecast. Mine supply is 'based solely upon publicly published company guidance'.",
+        "Platinum": {
+          "South Africa": [
+            3957,
+            3922
+          ],
+          "Zimbabwe": [
+            516,
+            572
+          ],
+          "North America": [
+            212,
+            224
+          ],
+          "Russia": [
+            677,
+            656
+          ],
+          "Other": [
+            196,
+            193
+          ],
+          "Total": [
+            5561,
+            5566
+          ]
+        },
+        "Palladium": {
+          "South Africa": [
+            2246,
+            2337
+          ],
+          "Zimbabwe": [
+            423,
+            480
+          ],
+          "North America": [
+            685,
+            536
+          ],
+          "Russia": [
+            2725,
+            2655
+          ],
+          "Other": [
+            231,
+            234
+          ],
+          "Total": [
+            6296,
+            6241
+          ]
+        }
+      },
+      "iea": {
+        "ev_share_of_car_sales": {
+          "2025": 0.25,
+          "2026": 0.28,
+          "2035": 0.5
+        },
+        "bev_share_of_ev_sales_europe_2025": 0.7,
+        "quotes": [
+          {
+            "text": "Electric car sales grew by 20% globally to exceed 20 million in 2025, meaning one-quarter of all new cars sold were electric.",
+            "page": "p. 9 (PDF p. 10)"
+          },
+          {
+            "text": "Global electric car sales are expected to grow to 23 million in 2026, representing 28% of total car sales.",
+            "page": "p. 11"
+          },
+          {
+            "text": "pushing up the share of EVs in global car sales to around 50% in 2035 in the IEA's exploratory scenarios.",
+            "page": "p. 11 (PDF p. 12)"
+          },
+          {
+            "text": "The BEV share in electric car sales rose from 55% in 2020 to nearly 70% in 2025. As a result, Europe and China reached similar shares of BEVs in EVs in 2025, with Europe ending the year slightly higher.",
+            "page": "p. 22"
+          }
+        ],
+        "data_wall": "The IEA's Global EV Data Explorer download requires an IEA account; it was not used. The figures above are from the report text (CC BY 4.0)."
+      },
+      "demand_model": {
+        "label": "Modelled",
+        "rule": "automotive demand in a year = 2025 automotive demand x (share of new cars with an engine in that year / share in 2025); share with an engine = 1 - EV share x BEV share of EVs; loading per engine car and total car sales held at 2025 unless a case moves them",
+        "central": {
+          "bev_share_of_evs": 0.7,
+          "ev_share_2030": null,
+          "ev_share_2035": 0.5,
+          "loading_change_2035": 0.0
+        },
+        "cases": [
+          {
+            "name": "Plug-in hybrids counted as having no catalyst (every EV battery electric)",
+            "bev_share_of_evs": 1.0
+          },
+          {
+            "name": "EV share of 2035 car sales 40% instead of 50%",
+            "ev_share_2035": 0.4
+          },
+          {
+            "name": "EV share of 2035 car sales 60% instead of 50%",
+            "ev_share_2035": 0.6
+          },
+          {
+            "name": "Catalyst loading per engine car 10% higher by 2035",
+            "loading_change_2035": 0.1
+          },
+          {
+            "name": "Catalyst loading per engine car 10% lower by 2035",
+            "loading_change_2035": -0.1
+          }
+        ],
+        "assumption_notes": [
+          "2030 EV share is a straight line between the IEA's 28% for 2026 and around 50% for 2035 (an assumption).",
+          "The BEV share of EV sales (70%) is the IEA's figure for Europe and China in 2025, applied to the world and held constant (an assumption).",
+          "Johnson Matthey's automotive demand includes heavy-duty vehicles, motorcycles and non-car light vehicles; the car shares are applied to all of it (an assumption that overstates the fall where trucks stay on engines).",
+          "The plus or minus 10% loading cases are assumptions with no measured basis; Johnson Matthey reports both thrifting and higher loadings for new standards and for plug-in hybrids."
+        ]
+      },
+      "jm_quotes": [
+        {
+          "key": "jm2024",
+          "page": "p. 15",
+          "text": "All the major South African PGM producers have announced restructuring programmes in response to weak PGM prices. These primarily target cost and head-count reductions, along with the deferral of replacement and expansion CAPEX, rather than near-term closures of existing assets."
+        },
+        {
+          "key": "jm2024",
+          "page": "p. 15",
+          "text": "Automotive scrap intakes at collectors and refiners were weak last year, especially in Europe and North America (by far the largest recycling markets)."
+        },
+        {
+          "key": "jm2024",
+          "page": "p. 17",
+          "text": "another modest increase in platinum-for-palladium substitution"
+        },
+        {
+          "key": "jm2024",
+          "page": "p. 18",
+          "text": "At present, average loadings on plug-in hybrids are slightly higher than those used on equivalent ICE vehicles."
+        },
+        {
+          "key": "jm2025",
+          "page": "p. 8",
+          "text": "However, weak metal prices have prompted a restructuring, announced in November 2024, that will see annual PGM output being cut by at least 35% in 2025."
+        },
+        {
+          "key": "jm2025",
+          "page": "p. 16",
+          "text": "Since Russian PGM no longer qualifies for ‘good delivery’ status, and cannot be delivered into market clearing locations, sales are heavily dependent on purchasing activity by PGM consumers in China and (for palladium) the USA."
+        },
+        {
+          "key": "jm2026pdf",
+          "page": "p. 10",
+          "text": "Nevertheless, several countries which were formerly large importers of Russian palladium (including the UK, Germany, South Korea and Japan) have either significantly cut, or entirely ceased, purchases of Russian metal over the last four years."
+        },
+        {
+          "key": "jm2026pdf",
+          "page": "p. 11",
+          "text": "Anti-dumping duties have been fixed at 133%, while a preliminary ruling has set countervailing duties at 109%; this will permanently exclude Russian palladium from the US market."
+        },
+        {
+          "key": "jm2026pdf",
+          "page": "p. 10",
+          "text": "Overall, we estimate that the recovery of PGM from autocatalyst scrap collected outside China increased by 4% last year."
+        },
+        {
+          "key": "jm_ar2026",
+          "page": "report p. 16",
+          "text": "Compared to 2022 estimates, updated 2025 forecasts for global light-duty internal combustion engine (ICE) vehicle production between 2027 and 2034 are higher by c.19m units, largely reflecting slower-than-anticipated battery electric vehicle (BEV) penetration."
+        }
+      ],
+      "episode": [
+        {
+          "date": "2022-03-08",
+          "actor": "London Platinum and Palladium Market",
+          "event": "Keeps the two Russian refiners on its Good Delivery lists",
+          "text": "Following a meeting of the Management Committee of the LPPM last night, there will be no changes to our Good Delivery list",
+          "class": "industry body statement, as reported by Reuters",
+          "source": "reuters_2022"
+        },
+        {
+          "date": "2022-04-08",
+          "actor": "London Platinum and Palladium Market",
+          "event": "Suspends Krastsvetmet and the Prioksky plant",
+          "text": "It has decided, with immediate effect, to suspend the following government-owned Russian Refiners from the LPPM’s Platinum and Palladium Good Delivery and Sponge Accreditation lists",
+          "class": "industry body notice",
+          "source": "lppm_2022"
+        },
+        {
+          "date": "2022-05-08",
+          "actor": "UK Government",
+          "event": "Announces a 35 percentage point additional tariff on goods including platinum and palladium",
+          "text": "The new import tariffs will cover £1.4 billion worth of goods – including platinum and palladium – hampering Putin’s ability to fund his war effort.",
+          "class": "official measure",
+          "source": "uk_2022"
+        },
+        {
+          "date": "2022-07-20",
+          "actor": "UK Government",
+          "event": "Additional duty in force for HS 7110 (platinum, including palladium, rhodium, iridium, osmium and ruthenium)",
+          "text": "Table 3: 35 percentage point additional duties in force from 20 July 2022",
+          "class": "official measure",
+          "source": "uk_list"
+        },
+        {
+          "date": "2024-11",
+          "actor": "Sibanye-Stillwater (as reported by Johnson Matthey)",
+          "event": "Restructuring of the US palladium operations announced",
+          "text": "However, weak metal prices have prompted a restructuring, announced in November 2024, that will see annual PGM output being cut by at least 35% in 2025.",
+          "class": "market report",
+          "source": "jm2025"
+        },
+        {
+          "date": "2025-07-30",
+          "actor": "Stillwater Mining Company (Sibanye-Stillwater) and the domestic industry",
+          "event": "Anti-dumping and countervailing duty petitions on unwrought palladium from Russia filed in the United States",
+          "text": "On July 30, 2025, the U.S. Department of Commerce (Commerce) received an antidumping duty (AD) Petition concerning imports of unwrought palladium from the Russian Federation (Russia)",
+          "class": "official record",
+          "source": "us_init"
+        },
+        {
+          "date": "2026-02-19",
+          "actor": "US Department of Commerce",
+          "event": "Preliminary dumping margin for the Russia-wide entity: 132.83%",
+          "text": "Russia-wide Entity* 132.83",
+          "class": "official measure",
+          "source": "us_prelim_ad"
+        },
+        {
+          "date": "2026-03-11",
+          "actor": "US Department of Commerce",
+          "event": "Preliminary countervailing duty rate: 109.10% (JSC Urals Innovative Technologies; Prioksky Plant of Non Ferrous Metals; all others)",
+          "text": "All Others 109.10",
+          "class": "official measure",
+          "source": "us_prelim_cvd"
+        },
+        {
+          "date": "2026-05-01",
+          "actor": "US Department of Commerce",
+          "event": "Final dumping margin: 132.83%",
+          "text": "Russia-Wide Entity 132.83*",
+          "class": "official measure",
+          "source": "us_final_ad"
+        }
+      ],
+      "lppm_lists": {
+        "palladium_good_delivery": [
+          [
+            "Aida Chemical Industries Co. Ltd.",
+            "Japan"
+          ],
+          [
+            "Argor-Heraeus SA",
+            "Switzerland"
+          ],
+          [
+            "ASAHI METALFINE, Inc. (with effect from 1st April 2023)",
+            "Japan"
+          ],
+          [
+            "BASF Metals LLC",
+            "USA"
+          ],
+          [
+            "C. HAFNER GmbH and Co. KG",
+            "Germany"
+          ],
+          [
+            "Chimet SpA",
+            "Italy"
+          ],
+          [
+            "Furuya Metal Co. Ltd.",
+            "Japan"
+          ],
+          [
+            "Heesung PM Tech Corp",
+            "Korea"
+          ],
+          [
+            "Heraeus Limited",
+            "Hong Kong"
+          ],
+          [
+            "Heraeus PGM SA (Pty) Ltd",
+            "South Africa"
+          ],
+          [
+            "Heraeus Precious Metals GmbH & Co. KG",
+            "Germany"
+          ],
+          [
+            "Heraeus Precious Metals North Amercia LLC",
+            "USA"
+          ],
+          [
+            "Hindustan Platinum Pvt. Ltd.",
+            "India"
+          ],
+          [
+            "Ishifuku Metal Industry Co. Limited",
+            "Japan"
+          ],
+          [
+            "Johnson Matthey Inc.",
+            "USA"
+          ],
+          [
+            "Johnson Matthey plc",
+            "United Kingdom"
+          ],
+          [
+            "Matsuda Sangyo Co. Limited",
+            "Japan"
+          ],
+          [
+            "Metalor Technologies SA",
+            "Switzerland"
+          ],
+          [
+            "Metalor U.S.A. Refining Corporation",
+            "USA"
+          ],
+          [
+            "MKS PAMP S.A.",
+            "Switzerland"
+          ],
+          [
+            "Nihon Material Co. Ltd.",
+            "Japan"
+          ],
+          [
+            "Onahama Smelting & Refining Co., Ltd. (formerly Materials Eco-Refining Co. Ltd., effective 1st April 2025)",
+            "Japan"
+          ],
+          [
+            "Ravindra Heraeus Private Limited",
+            "India"
+          ],
+          [
+            "Rustenburg Platinum Mines Limited",
+            "South Africa"
+          ],
+          [
+            "Sabin Metal Corporation",
+            "USA"
+          ],
+          [
+            "SAXONIA Edelmetalle GmbH",
+            "Germany"
+          ],
+          [
+            "Shenzhen Cuilu Gold Refinery Co., Ltd",
+            "China"
+          ],
+          [
+            "Shenzhen Point Gold Refining Co., Ltd.",
+            "China"
+          ],
+          [
+            "Shenzhen Yuexin Precious Metals Co., Ltd.",
+            "China"
+          ],
+          [
+            "T.C.A. S.p.A.",
+            "Italy"
+          ],
+          [
+            "TANAKA PRECIOUS METAL TECHNOLOGIES Co., Ltd.",
+            "Japan"
+          ],
+          [
+            "Tokuriki Honten Co. Limited",
+            "Japan"
+          ],
+          [
+            "Valcambi SA",
+            "Switzerland"
+          ],
+          [
+            "Western Platinum (PTY) Limited (Sibanye-Stillwater Group)",
+            "South Africa"
+          ]
+        ],
+        "platinum_good_delivery": [
+          [
+            "Aida Chemical Industries Co. Ltd.",
+            "Japan"
+          ],
+          [
+            "Argor-Heraeus SA",
+            "Switzerland"
+          ],
+          [
+            "ASAHI METALFINE, Inc. (with effect from 1st April 2023)",
+            "Japan"
+          ],
+          [
+            "BASF Metals LLC",
+            "USA"
+          ],
+          [
+            "C. HAFNER GmbH and Co. KG",
+            "Germany"
+          ],
+          [
+            "Chengdu Guangming Paite Precious Metal Co. Ltd",
+            "China"
+          ],
+          [
+            "Chimet SpA",
+            "Italy"
+          ],
+          [
+            "Furuya Metal Co. Ltd.",
+            "Japan"
+          ],
+          [
+            "Guangdong Jinzhenglong Technology Co., Ltd.",
+            "China"
+          ],
+          [
+            "Heesung PM Tech Corp",
+            "Korea"
+          ],
+          [
+            "Heraeus Limited",
+            "Hong Kong"
+          ],
+          [
+            "Heraeus PGM SA (Pty) Ltd",
+            "South Africa"
+          ],
+          [
+            "Heraeus Precious Metals GmbH & Co. KG",
+            "Germany"
+          ],
+          [
+            "Heraeus Precious Metals North Amercia LLC",
+            "USA"
+          ],
+          [
+            "Hindustan Platinum Pvt. Ltd.",
+            "India"
+          ],
+          [
+            "Impala Platinum Limited",
+            "South Africa"
+          ],
+          [
+            "Ishifuku Metal Industry Co. Limited",
+            "Japan"
+          ],
+          [
+            "ITP Co., Ltd.",
+            "China"
+          ],
+          [
+            "Johnson Matthey Inc.",
+            "USA"
+          ],
+          [
+            "Johnson Matthey plc",
+            "United Kingdom"
+          ],
+          [
+            "Matsuda Sangyo Co. Limited",
+            "Japan"
+          ],
+          [
+            "Metalor Precious Metals (Suzhou) Ltd",
+            "China"
+          ],
+          [
+            "Metalor Technologies SA",
+            "Switzerland"
+          ],
+          [
+            "Metalor U.S.A. Refining Corporation",
+            "USA"
+          ],
+          [
+            "MKS PAMP S.A.",
+            "Switzerland"
+          ],
+          [
+            "Nihon Material Co. Ltd.",
+            "Japan"
+          ],
+          [
+            "Onahama Smelting & Refining Co., Ltd. (formerly Materials Eco-Refining Co. Ltd., effective 1st April 2025)",
+            "Japan"
+          ],
+          [
+            "Ravindra Heraeus Private Limited",
+            "India"
+          ],
+          [
+            "Rustenburg Platinum Mines Limited",
+            "South Africa"
+          ],
+          [
+            "Sabin Metal Corporation",
+            "USA"
+          ],
+          [
+            "SAXONIA Edelmetalle GmbH",
+            "Germany"
+          ],
+          [
+            "Shenzhen Cuilu Gold Refinery Co., Ltd",
+            "China"
+          ],
+          [
+            "Shenzhen Point Gold Refining Co., Ltd.",
+            "China"
+          ],
+          [
+            "Shenzhen Yuexin Precious Metals Co., Ltd.",
+            "China"
+          ],
+          [
+            "Solar Applied Materials Technology Corp.",
+            "Taiwan"
+          ],
+          [
+            "T.C.A. S.p.A.",
+            "Italy"
+          ],
+          [
+            "TANAKA PRECIOUS METAL TECHNOLOGIES Co., Ltd.",
+            "Japan"
+          ],
+          [
+            "Tokuriki Honten Co. Limited",
+            "Japan"
+          ],
+          [
+            "Valcambi SA",
+            "Switzerland"
+          ],
+          [
+            "Western Platinum (PTY) Limited (Sibanye-Stillwater Group)",
+            "South Africa"
+          ]
+        ],
+        "rhodium_sponge": [
+          [
+            "BASF Metals LLC",
+            "USA"
+          ],
+          [
+            "Chimet SpA",
+            "Italy"
+          ],
+          [
+            "Heesung PM Tech Corp",
+            "Korea"
+          ],
+          [
+            "Heraeus Precious Metals GmbH & Co. KG",
+            "Germany"
+          ],
+          [
+            "Hindustan Platinum Pvt. Ltd.",
+            "India"
+          ],
+          [
+            "Impala Platinum Limited",
+            "South Africa"
+          ],
+          [
+            "Johnson Matthey Inc.",
+            "USA"
+          ],
+          [
+            "Johnson Matthey plc",
+            "United Kingdom"
+          ],
+          [
+            "Metalor Technologies SA",
+            "Switzerland"
+          ],
+          [
+            "MKS PAMP S.A.",
+            "Switzerland"
+          ],
+          [
+            "Ravindra Heraeus Private Limited",
+            "India"
+          ],
+          [
+            "Rustenburg Platinum Mines Limited",
+            "South Africa"
+          ],
+          [
+            "SAXONIA Edelmetalle GmbH",
+            "Germany"
+          ],
+          [
+            "Shenzhen Point Gold Refining Co., Ltd.",
+            "China"
+          ],
+          [
+            "T.C.A. S.p.A.",
+            "Italy"
+          ],
+          [
+            "TANAKA PRECIOUS METAL TECHNOLOGIES Co., Ltd.",
+            "Japan"
+          ],
+          [
+            "Umicore S.A.",
+            "Belgium"
+          ],
+          [
+            "Valcambi SA",
+            "Switzerland"
+          ],
+          [
+            "Western Platinum (PTY) Limited (Sibanye-Stillwater Group)",
+            "South Africa"
+          ]
+        ],
+        "read": "2026-12-13"
+      },
+      "usgs_myb2022": {
+        "south_africa_brakpan_refined_2022_kg": {
+          "pgm_total": 28866,
+          "platinum": 15419,
+          "palladium": 7055,
+          "rhodium": 2070,
+          "text": "Sibanye-Stillwater produced 28,866 kg of refined PGMs at its Precious Metals Refinery at Brakpan in 2022 compared with 33,821 kg in 2021.",
+          "page": "PDF p. 10"
+        },
+        "russia_refinery_output_2022_kg": {
+          "palladium": 86779,
+          "platinum": 20248,
+          "page": "table 1, PDF p. 13",
+          "note": "refinery output; table 2 prints the capacity of the refineries as NA"
+        }
+      }
     }
   },
   "results": {
@@ -542,40 +1361,6 @@
         "deficit_share_of_demand": 0.047036688617121354
       }
     },
-    "supply_screen": {
-      "South Africa": {
-        "Platinum": 0.24672652450430227,
-        "Palladium": 0.11074950690335306,
-        "Rhodium": 0.2662276575729069
-      },
-      "Russia": {
-        "Platinum": 0.040528744232447934,
-        "Palladium": 0.14546351084812623,
-        "Rhodium": 0.03198494825964252
-      }
-    },
-    "demand_screen_koz": {
-      "0.0": {
-        "Platinum": -915.0,
-        "Palladium": -416.0,
-        "Rhodium": -50.0
-      },
-      "0.1": {
-        "Platinum": -582.0999999999999,
-        "Palladium": 406.70000000000005,
-        "Rhodium": 39.900000000000006
-      },
-      "0.25": {
-        "Platinum": -82.75,
-        "Palladium": 1640.75,
-        "Rhodium": 174.75
-      },
-      "0.5": {
-        "Platinum": 749.5,
-        "Palladium": 3697.5,
-        "Rhodium": 399.5
-      }
-    },
     "palladium_tonnage_check": {
       "reported": {
         "2002": 3923.1,
@@ -598,6 +1383,1658 @@
       "2024": {
         "South Africa": 57,
         "Russia": 24
+      }
+    },
+    "demand_model": {
+      "base_auto_koz": {
+        "Platinum": 3329.0,
+        "Palladium": 8227.0,
+        "Rhodium": 899.0
+      },
+      "central": {
+        "2030": 0.8915824915824916,
+        "2035": 0.787878787878788
+      },
+      "cases": [
+        {
+          "name": "Plug-in hybrids counted as having no catalyst (every EV battery electric)",
+          "f2030": 0.8296296296296296,
+          "f2035": 0.6666666666666666
+        },
+        {
+          "name": "EV share of 2035 car sales 40% instead of 50%",
+          "f2030": 0.9292929292929293,
+          "f2035": 0.8727272727272728
+        },
+        {
+          "name": "EV share of 2035 car sales 60% instead of 50%",
+          "f2030": 0.8538720538720539,
+          "f2035": 0.7030303030303031
+        },
+        {
+          "name": "Catalyst loading per engine car 10% higher by 2035",
+          "f2030": 0.9361616161616162,
+          "f2035": 0.8666666666666668
+        },
+        {
+          "name": "Catalyst loading per engine car 10% lower by 2035",
+          "f2030": 0.847003367003367,
+          "f2035": 0.7090909090909092
+        }
+      ],
+      "change_koz": {
+        "Platinum": {
+          "2030": -360.9218855218855,
+          "2035": -706.1515151515149
+        },
+        "Palladium": {
+          "2030": -891.9508417508417,
+          "2035": -1745.1212121212116
+        },
+        "Rhodium": {
+          "2030": -97.46734006734006,
+          "2035": -190.69696969696963
+        }
+      },
+      "range_2035_koz": {
+        "Platinum": [
+          -1109.6666666666667,
+          -423.69090909090886
+        ],
+        "Palladium": [
+          -2742.3333333333335,
+          -1047.0727272727268
+        ],
+        "Rhodium": [
+          -299.6666666666667,
+          -114.41818181818175
+        ]
+      },
+      "f35_min": 0.6666666666666666,
+      "f35_max": 0.8727272727272728
+    },
+    "russian_palladium": {
+      "origin_rows": {
+        "2019": {
+          "RU": 22482.064,
+          "ZA": 5777.352,
+          "US": 11934.234,
+          "GB": 6879.046,
+          "CH": 3264.01,
+          "TR": 0.0,
+          "total": 52175.43
+        },
+        "2020": {
+          "RU": 14297.773,
+          "ZA": 4112.397,
+          "US": 12152.003,
+          "GB": 7671.54,
+          "CH": 2153.461,
+          "TR": 35.51,
+          "total": 43376.069
+        },
+        "2021": {
+          "RU": 21670.975,
+          "ZA": 7848.993,
+          "US": 14966.72,
+          "GB": 11614.044,
+          "CH": 2999.829,
+          "TR": 17.37,
+          "total": 62882.121
+        },
+        "2022": {
+          "RU": 16165.291,
+          "ZA": 10863.521,
+          "US": 14976.159,
+          "GB": 11942.206,
+          "CH": 4545.291,
+          "TR": 6.0,
+          "total": 63941.666
+        },
+        "2023": {
+          "RU": 13317.093,
+          "ZA": 19208.001,
+          "US": 13807.895,
+          "GB": 11605.901,
+          "CH": 3578.525,
+          "TR": 0.0,
+          "total": 66367.876
+        },
+        "2024": {
+          "RU": 11696.428,
+          "ZA": 23797.152,
+          "US": 9986.555,
+          "GB": 5533.66,
+          "CH": 4577.085,
+          "TR": 16352.602,
+          "total": 75503.909
+        },
+        "2025": {
+          "RU": 9617.042,
+          "ZA": 21198.939,
+          "US": 7149.851,
+          "GB": 5766.881,
+          "CH": 2788.473,
+          "TR": 0.0,
+          "total": 51866.995
+        }
+      },
+      "ru_share": {
+        "2019": 0.43089369843238473,
+        "2020": 0.32962353043103093,
+        "2021": 0.344628563021912,
+        "2022": 0.25281310311808264,
+        "2023": 0.20065570578151393,
+        "2024": 0.19772874181484776,
+        "2025": 0.18541737380389975
+      },
+      "tr_flagged_kg": 16350.0,
+      "tr_value_per_g": 0.050662385321100914,
+      "total_2024_clean": 59153.909,
+      "by_member": {
+        "DE": {
+          "2019": 14314.409,
+          "2020": 9101.814000000002,
+          "2021": 13688.486,
+          "2022": 9422.722999999998,
+          "2023": 5936.897999999999,
+          "2024": 5280.0
+        },
+        "IT": {
+          "2019": 8167.655000000001,
+          "2020": 5195.959000000001,
+          "2021": 7829.921000000001,
+          "2022": 6736.741,
+          "2023": 7380.195,
+          "2024": 6416.428,
+          "2025": 9617.042,
+          "2026": 7190.334
+        },
+        "ES": {
+          "2021": 39.621
+        },
+        "IE": {
+          "2021": 100.161,
+          "2022": 0.384
+        },
+        "FR": {
+          "2021": 12.786,
+          "2022": 5.443
+        }
+      },
+      "de_window_months": 32,
+      "de_months_at_480": 28,
+      "de_window_min": 479.935,
+      "de_window_max": 791.02,
+      "de_march_2022": 3605.22,
+      "it_2026": 7190.334,
+      "it_2026_last": "2026-09"
+    },
+    "prices": {
+      "pd_peak": {
+        "ym": "2021-05",
+        "pd": 2896.1,
+        "pt": 1219.3,
+        "rh": 27210.0
+      },
+      "pd_low": {
+        "ym": "2024-06",
+        "pd": 937.58,
+        "pt": 989.68,
+        "rh": 4674.21
+      },
+      "rh_peak": {
+        "ym": "2021-04",
+        "pd": 2796.76,
+        "pt": 1212.19,
+        "rh": 28907.14
+      },
+      "rh_low": {
+        "ym": "2023-08",
+        "pd": 1262.22,
+        "pt": 930.57,
+        "rh": 4126.09
+      },
+      "mar22": {
+        "ym": "2022-03",
+        "pd": 2626.09,
+        "pt": 1051.48,
+        "rh": 19567.39
+      },
+      "last": {
+        "ym": "2026-04",
+        "pd": 1544.0,
+        "pt": 2034.67,
+        "rh": 10079.76
+      },
+      "pt_range_to_2024": [
+        756.86,
+        1219.3
+      ],
+      "pt_peak": {
+        "ym": "2026-01",
+        "pd": 1866.35,
+        "pt": 2446.05,
+        "rh": 10200.0
+      },
+      "pd_fall": 0.6762611788266979,
+      "rh_fall": 0.8572639839153925
+    },
+    "supply_plan_modelled": {
+      "pt": {
+        "central": {
+          "world": [
+            5557.0,
+            5531.1,
+            5498.3,
+            5465.5,
+            5439.5,
+            5413.6,
+            5413.6,
+            5413.6,
+            5413.6,
+            5301.4,
+            5301.4
+          ],
+          "regions": {
+            "South Africa": [
+              3957.0,
+              3931.1,
+              3905.1,
+              3879.2,
+              3853.2,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3
+            ],
+            "Zimbabwe": [
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              400.8,
+              400.8
+            ],
+            "North America": [
+              224.0,
+              224.0,
+              217.2,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3
+            ],
+            "Russia": [
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0
+            ],
+            "Others": [
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0
+            ]
+          }
+        },
+        "sibanye_rate_continues": {
+          "world": [
+            5557.0,
+            5531.1,
+            5498.3,
+            5465.5,
+            5439.5,
+            5413.6,
+            5387.6,
+            5361.7,
+            5335.7,
+            5197.6,
+            5171.6
+          ],
+          "regions": {
+            "South Africa": [
+              3957.0,
+              3931.1,
+              3905.1,
+              3879.2,
+              3853.2,
+              3827.3,
+              3801.3,
+              3775.4,
+              3749.4,
+              3723.5,
+              3697.5
+            ],
+            "Zimbabwe": [
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              400.8,
+              400.8
+            ],
+            "North America": [
+              224.0,
+              224.0,
+              217.2,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3
+            ],
+            "Russia": [
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0
+            ],
+            "Others": [
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0
+            ]
+          }
+        },
+        "sibanye_flat": {
+          "world": [
+            5557.0,
+            5557.0,
+            5550.1,
+            5543.3,
+            5543.3,
+            5543.3,
+            5543.3,
+            5543.3,
+            5543.3,
+            5431.1,
+            5431.1
+          ],
+          "regions": {
+            "South Africa": [
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0,
+              3957.0
+            ],
+            "Zimbabwe": [
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              400.8,
+              400.8
+            ],
+            "North America": [
+              224.0,
+              224.0,
+              217.2,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3
+            ],
+            "Russia": [
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0
+            ],
+            "Others": [
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0
+            ]
+          }
+        },
+        "mimosa_extended": {
+          "world": [
+            5557.0,
+            5531.1,
+            5498.3,
+            5465.5,
+            5439.5,
+            5413.6,
+            5413.6,
+            5413.6,
+            5413.6,
+            5413.6,
+            5413.6
+          ],
+          "regions": {
+            "South Africa": [
+              3957.0,
+              3931.1,
+              3905.1,
+              3879.2,
+              3853.2,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3
+            ],
+            "Zimbabwe": [
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0
+            ],
+            "North America": [
+              224.0,
+              224.0,
+              217.2,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3
+            ],
+            "Russia": [
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0
+            ],
+            "Others": [
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0
+            ]
+          }
+        },
+        "russia_minus_10": {
+          "world": [
+            5557.0,
+            5524.6,
+            5485.3,
+            5446.0,
+            5413.5,
+            5381.1,
+            5374.6,
+            5368.1,
+            5361.6,
+            5242.9,
+            5236.4
+          ],
+          "regions": {
+            "South Africa": [
+              3957.0,
+              3931.1,
+              3905.1,
+              3879.2,
+              3853.2,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3
+            ],
+            "Zimbabwe": [
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              400.8,
+              400.8
+            ],
+            "North America": [
+              224.0,
+              224.0,
+              217.2,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3
+            ],
+            "Russia": [
+              650.0,
+              643.5,
+              637.0,
+              630.5,
+              624.0,
+              617.5,
+              611.0,
+              604.5,
+              598.0,
+              591.5,
+              585.0
+            ],
+            "Others": [
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0
+            ]
+          }
+        },
+        "russia_plus_10": {
+          "world": [
+            5557.0,
+            5537.6,
+            5511.3,
+            5485.0,
+            5465.5,
+            5446.1,
+            5452.6,
+            5459.1,
+            5465.6,
+            5359.9,
+            5366.4
+          ],
+          "regions": {
+            "South Africa": [
+              3957.0,
+              3931.1,
+              3905.1,
+              3879.2,
+              3853.2,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3,
+              3827.3
+            ],
+            "Zimbabwe": [
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              400.8,
+              400.8
+            ],
+            "North America": [
+              224.0,
+              224.0,
+              217.2,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3
+            ],
+            "Russia": [
+              650.0,
+              656.5,
+              663.0,
+              669.5,
+              676.0,
+              682.5,
+              689.0,
+              695.5,
+              702.0,
+              708.5,
+              715.0
+            ],
+            "Others": [
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0
+            ]
+          }
+        },
+        "impala_decline": {
+          "world": [
+            5557.0,
+            5506.9,
+            5450.0,
+            5393.1,
+            5343.0,
+            5293.0,
+            5268.9,
+            5244.7,
+            5220.6,
+            5084.3,
+            5060.2
+          ],
+          "regions": {
+            "South Africa": [
+              3957.0,
+              3906.9,
+              3856.9,
+              3806.8,
+              3756.7,
+              3706.7,
+              3682.6,
+              3658.4,
+              3634.3,
+              3610.2,
+              3586.1
+            ],
+            "Zimbabwe": [
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              513.0,
+              400.8,
+              400.8
+            ],
+            "North America": [
+              224.0,
+              224.0,
+              217.2,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3,
+              210.3
+            ],
+            "Russia": [
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0,
+              650.0
+            ],
+            "Others": [
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0,
+              213.0
+            ]
+          }
+        }
+      },
+      "pd": {
+        "central": {
+          "world": [
+            6589.0,
+            6576.6,
+            6471.8,
+            6367.1,
+            6354.7,
+            6342.2,
+            6342.2,
+            6342.2,
+            6342.2,
+            6253.8,
+            6253.8
+          ],
+          "regions": {
+            "South Africa": [
+              2246.0,
+              2233.6,
+              2221.1,
+              2208.7,
+              2196.3,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8
+            ],
+            "Zimbabwe": [
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              333.6,
+              333.6
+            ],
+            "North America": [
+              712.0,
+              712.0,
+              619.7,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4
+            ],
+            "Russia": [
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0
+            ],
+            "Others": [
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0
+            ]
+          }
+        },
+        "sibanye_rate_continues": {
+          "world": [
+            6589.0,
+            6576.6,
+            6471.8,
+            6367.1,
+            6354.7,
+            6342.2,
+            6329.8,
+            6317.4,
+            6304.9,
+            6204.1,
+            6191.7
+          ],
+          "regions": {
+            "South Africa": [
+              2246.0,
+              2233.6,
+              2221.1,
+              2208.7,
+              2196.3,
+              2183.8,
+              2171.4,
+              2159.0,
+              2146.5,
+              2134.1,
+              2121.7
+            ],
+            "Zimbabwe": [
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              333.6,
+              333.6
+            ],
+            "North America": [
+              712.0,
+              712.0,
+              619.7,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4
+            ],
+            "Russia": [
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0
+            ],
+            "Others": [
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0
+            ]
+          }
+        },
+        "sibanye_flat": {
+          "world": [
+            6589.0,
+            6589.0,
+            6496.7,
+            6404.4,
+            6404.4,
+            6404.4,
+            6404.4,
+            6404.4,
+            6404.4,
+            6316.0,
+            6316.0
+          ],
+          "regions": {
+            "South Africa": [
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0,
+              2246.0
+            ],
+            "Zimbabwe": [
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              333.6,
+              333.6
+            ],
+            "North America": [
+              712.0,
+              712.0,
+              619.7,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4
+            ],
+            "Russia": [
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0
+            ],
+            "Others": [
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0
+            ]
+          }
+        },
+        "mimosa_extended": {
+          "world": [
+            6589.0,
+            6576.6,
+            6471.8,
+            6367.1,
+            6354.7,
+            6342.2,
+            6342.2,
+            6342.2,
+            6342.2,
+            6342.2,
+            6342.2
+          ],
+          "regions": {
+            "South Africa": [
+              2246.0,
+              2233.6,
+              2221.1,
+              2208.7,
+              2196.3,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8
+            ],
+            "Zimbabwe": [
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0
+            ],
+            "North America": [
+              712.0,
+              712.0,
+              619.7,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4
+            ],
+            "Russia": [
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0
+            ],
+            "Others": [
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0
+            ]
+          }
+        },
+        "russia_minus_10": {
+          "world": [
+            6589.0,
+            6547.1,
+            6412.8,
+            6278.6,
+            6236.7,
+            6194.7,
+            6165.2,
+            6135.7,
+            6106.2,
+            5988.3,
+            5958.8
+          ],
+          "regions": {
+            "South Africa": [
+              2246.0,
+              2233.6,
+              2221.1,
+              2208.7,
+              2196.3,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8
+            ],
+            "Zimbabwe": [
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              333.6,
+              333.6
+            ],
+            "North America": [
+              712.0,
+              712.0,
+              619.7,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4
+            ],
+            "Russia": [
+              2950.0,
+              2920.5,
+              2891.0,
+              2861.5,
+              2832.0,
+              2802.5,
+              2773.0,
+              2743.5,
+              2714.0,
+              2684.5,
+              2655.0
+            ],
+            "Others": [
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0
+            ]
+          }
+        },
+        "russia_plus_10": {
+          "world": [
+            6589.0,
+            6606.1,
+            6530.8,
+            6455.6,
+            6472.7,
+            6489.7,
+            6519.2,
+            6548.7,
+            6578.2,
+            6519.3,
+            6548.8
+          ],
+          "regions": {
+            "South Africa": [
+              2246.0,
+              2233.6,
+              2221.1,
+              2208.7,
+              2196.3,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8,
+              2183.8
+            ],
+            "Zimbabwe": [
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              333.6,
+              333.6
+            ],
+            "North America": [
+              712.0,
+              712.0,
+              619.7,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4
+            ],
+            "Russia": [
+              2950.0,
+              2979.5,
+              3009.0,
+              3038.5,
+              3068.0,
+              3097.5,
+              3127.0,
+              3156.5,
+              3186.0,
+              3215.5,
+              3245.0
+            ],
+            "Others": [
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0
+            ]
+          }
+        },
+        "impala_decline": {
+          "world": [
+            6589.0,
+            6565.1,
+            6448.9,
+            6332.8,
+            6308.9,
+            6285.0,
+            6273.6,
+            6262.1,
+            6250.7,
+            6150.8,
+            6139.4
+          ],
+          "regions": {
+            "South Africa": [
+              2246.0,
+              2222.1,
+              2198.2,
+              2174.4,
+              2150.5,
+              2126.6,
+              2115.2,
+              2103.7,
+              2092.3,
+              2080.8,
+              2069.4
+            ],
+            "Zimbabwe": [
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              422.0,
+              333.6,
+              333.6
+            ],
+            "North America": [
+              712.0,
+              712.0,
+              619.7,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4,
+              527.4
+            ],
+            "Russia": [
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0,
+              2950.0
+            ],
+            "Others": [
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0,
+              259.0
+            ]
+          }
+        }
+      },
+      "years": [
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035
+      ]
+    },
+    "eu_trade_2025": {
+      "71101100": {
+        "imports": 38611.345,
+        "imports_eur": 1308086681,
+        "imports_kg": 38711,
+        "lead": "ZA",
+        "lead_share": 0.5431576651888195,
+        "exports": 44722.21,
+        "exports_eur": 1589465766
+      },
+      "71102100": {
+        "imports": 51866.995,
+        "imports_eur": 1716341353,
+        "imports_kg": 51943,
+        "lead": "ZA",
+        "lead_share": 0.40871731628177027,
+        "exports": 41870.789,
+        "exports_eur": 1389853393
+      },
+      "71103100": {
+        "imports": 5235.901,
+        "imports_eur": 949035341,
+        "imports_kg": 5236,
+        "lead": "ZA",
+        "lead_share": 0.6783913599588686,
+        "exports": 8141.648,
+        "exports_eur": 1466568483
+      },
+      "71151000": {
+        "imports": 7592.0,
+        "imports_eur": 186278337,
+        "imports_kg": 7592,
+        "lead": "BR",
+        "lead_share": 0.4481032665964173,
+        "exports": 4928.0,
+        "exports_eur": 161704851
+      },
+      "38151200": {
+        "imports": 10191635.0,
+        "imports_eur": 1703696485,
+        "imports_kg": 10191635,
+        "lead": "MK",
+        "lead_share": 0.757047421733608,
+        "exports": 13371966.0,
+        "exports_eur": 1945246435
+      },
+      "84213200": {
+        "imports": 18302719.0,
+        "imports_eur": 964890455,
+        "imports_kg": 18302719,
+        "lead": "ZA",
+        "lead_share": 0.5286592664182846,
+        "exports": 31317767.0,
+        "exports_eur": 1559085151
+      },
+      "71129200": {
+        "imports": 34097251.0,
+        "imports_eur": 2291312077,
+        "imports_kg": 34097251,
+        "lead": "US",
+        "lead_share": 0.39398498723548125,
+        "exports": 4556484.0,
+        "exports_eur": 929906359
+      }
+    },
+    "records": {
+      "cars": {
+        "2021": {
+          "total": 9881857,
+          "bev": 885038,
+          "bev_share": 0.08956191128853615,
+          "petrol_ex_hyb": 3985588,
+          "diesel_ex_hyb": 1972230,
+          "hev_petrol": null,
+          "phev_petrol": null
+        },
+        "2022": {
+          "total": 9360702,
+          "bev": 1129786,
+          "bev_share": 0.1206945803851036,
+          "petrol_ex_hyb": 3444186,
+          "diesel_ex_hyb": 1551306,
+          "hev_petrol": 1745066,
+          "phev_petrol": null
+        },
+        "2023": {
+          "total": 10654676,
+          "bev": 1547676,
+          "bev_share": 0.14525791305150904,
+          "petrol_ex_hyb": 3792528,
+          "diesel_ex_hyb": 1497870,
+          "hev_petrol": 2263416,
+          "phev_petrol": 778666
+        },
+        "2024": {
+          "total": 10759893,
+          "bev": 1455122,
+          "bev_share": 0.1352357314333888,
+          "petrol_ex_hyb": 3651616,
+          "diesel_ex_hyb": 1372947,
+          "hev_petrol": 2849853,
+          "phev_petrol": 659602
+        },
+        "2025": {
+          "total": 10998546,
+          "bev": 1897340,
+          "bev_share": 0.17250825700051625,
+          "petrol_ex_hyb": 2996015,
+          "diesel_ex_hyb": 1090650,
+          "hev_petrol": 3340880,
+          "phev_petrol": null
+        }
+      },
+      "cat_panel": {
+        "2019": 13992,
+        "2020": 12545,
+        "2021": 12473,
+        "2022": 10893,
+        "2023": 6860,
+        "2024": 6844
+      },
+      "cat_panel_members": [
+        "AT",
+        "BE",
+        "CY",
+        "DE",
+        "EL",
+        "ES",
+        "FI",
+        "FR",
+        "HU",
+        "IE",
+        "LV",
+        "MT",
+        "PT",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "cat_by_member": {
+        "DE": {
+          "2019": 1683,
+          "2020": 1442,
+          "2021": 1162,
+          "2022": 775,
+          "2023": 701,
+          "2024": 888
+        },
+        "FR": {
+          "2019": 7260,
+          "2020": 5997,
+          "2021": 6111,
+          "2022": 5387,
+          "2023": 2310,
+          "2024": 2278
+        },
+        "ES": {
+          "2019": 3325,
+          "2020": 3278,
+          "2021": 3373,
+          "2022": 2987,
+          "2023": 2174,
+          "2024": 2332
+        }
+      },
+      "elv_eu": {
+        "2015": 4968000,
+        "2016": 4823000,
+        "2017": 5300000,
+        "2018": 6105000,
+        "2019": 6074000,
+        "2020": 5370000,
+        "2021": 5683000,
+        "2022": 4667000,
+        "2023": 4264000,
+        "2024": 4681000
+      },
+      "jm_auto_recycling": {
+        "Platinum": {
+          "2015": 1147.0,
+          "2016": 1132.0,
+          "2017": 1249.0,
+          "2018": 1332.0,
+          "2019": 1389.0,
+          "2020": 1154.0,
+          "2021": 1230.0,
+          "2022": 1201.0,
+          "2023": 1082.0,
+          "2024": 1092.0,
+          "2025": 1132.0,
+          "2026": 1204.0
+        },
+        "Palladium": {
+          "2015": 1952.0,
+          "2016": 1986.0,
+          "2017": 2357.0,
+          "2018": 2624.0,
+          "2019": 2916.0,
+          "2020": 2689.0,
+          "2021": 2886.0,
+          "2022": 2790.0,
+          "2023": 2388.0,
+          "2024": 2447.0,
+          "2025": 2657.0,
+          "2026": 2945.0
+        },
+        "Rhodium": {
+          "2015": 281.0,
+          "2016": 276.0,
+          "2017": 310.0,
+          "2018": 331.0,
+          "2019": 356.0,
+          "2020": 338.0,
+          "2021": 361.0,
+          "2022": 339.0,
+          "2023": 289.0,
+          "2024": 292.0,
+          "2025": 312.0,
+          "2026": 339.0
+        }
+      },
+      "jm_europe_auto_gross": {
+        "Platinum": {
+          "2015": 1630.0,
+          "2016": 1755.0,
+          "2017": 1675.0,
+          "2018": 1377.0,
+          "2019": 1193.0,
+          "2020": 858.0,
+          "2021": 739.0,
+          "2022": 793.0,
+          "2023": 1008.0,
+          "2024": 906.0,
+          "2025": 826.0
+        },
+        "Palladium": {
+          "2015": 1610.0,
+          "2016": 1625.0,
+          "2017": 1690.0,
+          "2018": 1917.0,
+          "2019": 2095.0,
+          "2020": 1792.0,
+          "2021": 1869.0,
+          "2022": 1936.0,
+          "2023": 2057.0,
+          "2024": 1923.0,
+          "2025": 1873.0
+        }
       }
     }
   }

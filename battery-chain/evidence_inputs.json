@@ -1,214 +1,683 @@
 {
-  "version": "2026-11-24",
-  "sources": {
-    "iea_trade": [
-      "IEA, Global EV Outlook 2026, Manufacturing and trade",
-      "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade"
-    ],
-    "iea_batteries": [
-      "IEA, Global EV Outlook 2026, Electric vehicle batteries",
-      "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries"
-    ],
-    "iea_potential": [
-      "IEA, Global EV Outlook 2026, Figure 7.15 and Annex C",
-      "https://www.iea.org/files/857aa690-2a43-453f-9f12-147cc8f0a1dd/GlobalEVOutlook2026.pdf#page=149"
-    ],
-    "iea_chemistry": [
-      "IEA, Global Critical Minerals Outlook 2025, Beyond NMC batteries",
-      "https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies"
-    ],
-    "iea_2025": [
-      "IEA, Global EV Outlook 2025, Electric vehicle batteries",
-      "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries"
-    ],
-    "iea_2023": [
-      "IEA, Global EV Outlook 2023, Trends in batteries",
-      "https://www.iea.org/reports/global-ev-outlook-2023/trends-in-batteries"
-    ],
-    "iea_costs": [
-      "IEA, Batteries and Secure Energy Transitions, Status of battery demand and supply, 2024",
-      "https://www.iea.org/reports/batteries-and-secure-energy-transitions/status-of-battery-demand-and-supply"
-    ],
-    "recipe": [
-      "Argonne National Laboratory, Update of bill of materials and cathode chemistry in GREET 2020, EV pack Tables 1 and 8",
-      "https://greet.anl.gov/files/bom_lib_2020"
-    ],
-    "qualification": [
-      "NOVONIX, delivery of production qualification sample, SEC filing, 11 June 2026",
-      "https://www.sec.gov/Archives/edgar/data/1859795/000119312526266701/nvx-ex99_1.htm"
-    ],
-    "upstream": [
-      "Nature Communications, Electric vehicle battery chemistry affects supply chain disruption vulnerabilities, 2024, corrected 2025",
-      "https://doi.org/10.1038/s41467-024-46418-1"
-    ],
-    "policy": [
-      "Nature Energy, US industrial policy may reduce electric vehicle battery supply chain vulnerabilities and influence technology choice, 2024, corrected 2025",
-      "https://doi.org/10.1038/s41560-024-01649-w"
-    ],
-    "prices": [
-      "Nature Communications, Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling, 2026",
-      "https://doi.org/10.1038/s41467-026-79046-y"
-    ],
-    "baci": [
-      "CEPII BACI V202601, based on UN Comtrade",
-      "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
-    ]
+ "version": "2026-12-13",
+ "sources": {
+  "comext": {
+   "title": "Eurostat Comext, dataset DS-045409, EU trade by CN8 line, partner and member state",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en",
+   "vintage": "dataset update of 13 November 2026; latest month September 2026; queried 13 December 2026",
+   "kind": "official statistics"
   },
-  "production_crosswalk": [
-    {
-      "step": "Lithium refining",
-      "year": 2023,
-      "share": "Almost 65%",
-      "scope": "Global lithium refining, all destinations",
-      "source": "iea_2025"
-    },
-    {
-      "step": "Cathode active material",
-      "year": 2025,
-      "share": "About 85%",
-      "scope": "Global output of cathode active material for electric car batteries",
-      "source": "iea_trade"
-    },
-    {
-      "step": "Anode active material",
-      "year": 2025,
-      "share": "More than 90%",
-      "scope": "Global output of anode active material for electric car batteries",
-      "source": "iea_trade"
-    },
-    {
-      "step": "Battery cells",
-      "year": 2025,
-      "share": "More than 80%",
-      "scope": "Global cell production by factory location",
-      "source": "iea_trade"
-    },
-    {
-      "step": "Electric cars",
-      "year": 2025,
-      "share": "70%",
-      "scope": "Global electric car production by factory location",
-      "source": "iea_trade"
-    }
-  ],
-  "chemistry_crosswalk": [
-    {
-      "family": "Nickel-based",
-      "year": 2024,
-      "cathode_material": "Less than two-thirds",
-      "cells": "60%",
-      "source": "iea_chemistry"
-    },
-    {
-      "family": "Lithium iron phosphate (LFP)",
-      "year": 2024,
-      "cathode_material": "More than 98%",
-      "cells": "More than 98%",
-      "source": "iea_chemistry"
-    }
-  ],
-  "market_2025": {
-    "global_ev_deployment_twh": 1.2,
-    "eu_share_of_global_ev_deployment": "Almost 15%",
-    "eu_lfp_share_of_ev_battery_demand": "More than 10%",
-    "eu_lfp_from_china": "Nearly all, including batteries in imported EVs",
-    "eu_lfp_direct_fraction_about": 0.3,
-    "eu_lfp_in_ev_fraction_about": 0.7,
-    "source": "iea_batteries"
+  "cn": {
+   "title": "Eurostat Comext metadata, Combined Nomenclature texts with validity dates (CN.txt)",
+   "url": null,
+   "vintage": "read 12 December 2026",
+   "kind": "official nomenclature"
   },
-  "scenario_months": 8,
-  "lines": {
-    "NMC811": {
-      "monthly_cell_limit_gwh": 1,
-      "recipe": {
-        "source": "recipe",
-        "design_energy_kwh": 70.6,
-        "mass_kg": {
-          "cathode": 89.81,
-          "graphite": 64.6
-        }
-      },
-      "lanes": {
-        "cathode": {
-          "direct_exposure_fraction": 0.2,
-          "upstream_exposure_within_other_fraction": 0.375,
-          "opening_stock_months_at_full_output": 1,
-          "alternative": {
-            "qualification_lag_months": 4,
-            "nameplate_fraction_of_line_need": 0.7,
-            "operational_fraction": 0.9,
-            "uncommitted_fraction_of_operational": 0.8,
-            "specification_compatible": true,
-            "upstream_independent": true
-          }
-        },
-        "graphite": {
-          "direct_exposure_fraction": 0.5,
-          "upstream_exposure_within_other_fraction": 0.4,
-          "opening_stock_months_at_full_output": 0.5,
-          "alternative": {
-            "qualification_lag_months": 3,
-            "nameplate_fraction_of_line_need": 0.9,
-            "operational_fraction": 0.9,
-            "uncommitted_fraction_of_operational": 0.8,
-            "specification_compatible": true,
-            "upstream_independent": true
-          }
-        }
-      }
-    },
-    "LFP": {
-      "monthly_cell_limit_gwh": 1,
-      "recipe": {
-        "source": "recipe",
-        "design_energy_kwh": 70.6,
-        "mass_kg": {
-          "cathode": 145.78,
-          "graphite": 74.44
-        }
-      },
-      "lanes": {
-        "cathode": {
-          "direct_exposure_fraction": 0.8,
-          "upstream_exposure_within_other_fraction": 0.5,
-          "opening_stock_months_at_full_output": 2,
-          "alternative": {
-            "qualification_lag_months": 5,
-            "nameplate_fraction_of_line_need": 1,
-            "operational_fraction": 0.9,
-            "uncommitted_fraction_of_operational": 0.8,
-            "specification_compatible": true,
-            "upstream_independent": true
-          }
-        },
-        "graphite": {
-          "direct_exposure_fraction": 0.5,
-          "upstream_exposure_within_other_fraction": 0.4,
-          "opening_stock_months_at_full_output": 1.4,
-          "alternative": {
-            "qualification_lag_months": 3,
-            "nameplate_fraction_of_line_need": 0.9,
-            "operational_fraction": 0.9,
-            "uncommitted_fraction_of_operational": 0.8,
-            "specification_compatible": true,
-            "upstream_independent": true
-          }
-        }
-      }
-    }
+  "prodcom": {
+   "title": "Eurostat PRODCOM, datasets DS-059358 (2019 to 2024) and DS-059367 (2025), sold production",
+   "url": "data/prodcom.csv",
+   "vintage": "updates of 20 October 2026 and 27 November 2026",
+   "kind": "official statistics"
   },
-  "sensitivity": {
-    "opening_stock_multipliers": [
-      0.5,
-      2
-    ],
-    "extra_qualification_months": [
-      0,
-      3
-    ],
-    "alternative_volume_multipliers": [
-      0.5,
-      1
-    ]
+  "iea_trade": {
+   "title": "IEA, Global EV Outlook 2026, Manufacturing and trade",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade",
+   "vintage": "2026",
+   "kind": "international agency"
+  },
+  "iea_batteries": {
+   "title": "IEA, Global EV Outlook 2026, Electric vehicle batteries",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "vintage": "2026",
+   "kind": "international agency"
+  },
+  "iea_potential": {
+   "title": "IEA, Global EV Outlook 2026, Figure 7.15 and Annex C",
+   "url": "https://www.iea.org/files/857aa690-2a43-453f-9f12-147cc8f0a1dd/GlobalEVOutlook2026.pdf#page=149",
+   "vintage": "2026",
+   "kind": "international agency"
+  },
+  "iea_chemistry": {
+   "title": "IEA, Global Critical Minerals Outlook 2025, Beyond NMC batteries",
+   "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies",
+   "vintage": "2025",
+   "kind": "international agency"
+  },
+  "iea_2025": {
+   "title": "IEA, Global EV Outlook 2025, Electric vehicle batteries",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+   "vintage": "2025",
+   "kind": "international agency"
+  },
+  "iea_2023": {
+   "title": "IEA, Global EV Outlook 2023, Trends in batteries",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2023/trends-in-batteries",
+   "vintage": "2023",
+   "kind": "international agency"
+  },
+  "iea_costs": {
+   "title": "IEA, Batteries and Secure Energy Transitions, Status of battery demand and supply, 2024",
+   "url": "https://www.iea.org/reports/batteries-and-secure-energy-transitions/status-of-battery-demand-and-supply",
+   "vintage": "2024",
+   "kind": "international agency"
+  },
+  "recipe": {
+   "title": "Argonne National Laboratory, Update of bill of materials and cathode chemistry in GREET 2020, EV pack Tables 1 and 8",
+   "url": "https://greet.anl.gov/files/bom_lib_2020",
+   "vintage": "2020",
+   "kind": "model (national laboratory)"
+  },
+  "greet2023": {
+   "title": "Argonne National Laboratory, R.K. Iyer and J.C. Kelly, Updates to Lithium-Ion Battery Material Composition for Vehicles, Tables 5 and 11",
+   "url": null,
+   "vintage": "October 2023",
+   "kind": "model (national laboratory)"
+  },
+  "batpac2024": {
+   "title": "Argonne National Laboratory, Cost Analysis and Projections for U.S.-Manufactured Automotive Lithium-ion Batteries, ANL/CSE-24/1, Tables 8 to 10",
+   "url": "https://doi.org/10.2172/2280913",
+   "vintage": "2024",
+   "kind": "model (national laboratory)"
+  },
+  "teardown_id3": {
+   "title": "F.J. Guenter and N. Wassiliadis, State of the Art of Lithium-Ion Pouch Cells in Automotive Applications: Cell Teardown and Characterization, Journal of The Electrochemical Society 169, 030515",
+   "url": "https://doi.org/10.1149/1945-7111/ac4e11",
+   "vintage": "2022",
+   "kind": "measurement (peer-reviewed)"
+  },
+  "teardown_4680": {
+   "title": "M. Ank and others, Lithium-Ion Cells in Automotive Applications: Tesla 4680 Cylindrical Cell Teardown and Characterization, Journal of The Electrochemical Society 170, 120536",
+   "url": "https://doi.org/10.1149/1945-7111/ad14d0",
+   "vintage": "2023",
+   "kind": "measurement (peer-reviewed)"
+  },
+  "rwth_atlas": {
+   "title": "RWTH Aachen University, PEM, Battery Atlas 2026 (research institute; data as of February 2026)",
+   "url": null,
+   "vintage": "2026",
+   "kind": "research institute"
+  },
+  "ked_wroclaw": {
+   "title": "Korea Economic Daily, report on LG Energy Solution's Polish plant, as summarised by StockHub",
+   "url": "https://stockhub.kr/en/news/news_c70cc9f16993",
+   "vintage": "20 October 2026",
+   "kind": "trade press"
+  },
+  "lges_q3": {
+   "title": "LG Energy Solution, 2026 third-quarter financial results (PR Newswire Asia)",
+   "url": "https://en.prnasia.com/releases/global/lg-energy-solution-releases-2026-third-quarter-financial-results-554355.shtml",
+   "vintage": "3 November 2026",
+   "kind": "company statement"
+  },
+  "ddaily_sdi": {
+   "title": "Digital Daily (Korea), report on Samsung SDI's plant at God, Hungary",
+   "url": "https://www.ddaily.co.kr/page/view/2026072715523741539",
+   "vintage": "27 July 2026",
+   "kind": "trade press"
+  },
+  "herald_skon": {
+   "title": "Herald Business, report on SK On's Komarom plant 2",
+   "url": "https://biz.heraldcorp.com/article/10879425",
+   "vintage": "20 September 2026",
+   "kind": "trade press"
+  },
+  "herald_skon_ford": {
+   "title": "Herald Business, SK On wins Ford's Q1 Award (Ivancsa)",
+   "url": "https://biz.heraldcorp.com/article/10894916",
+   "vintage": "7 October 2026",
+   "kind": "trade press"
+  },
+  "electrive_skon": {
+   "title": "electrive, SK On reportedly secures additional VW battery order",
+   "url": "https://electrive.com/2026/12/02/sk-on-reportedly-secures-additional-vw-battery-order",
+   "vintage": "2 December 2026",
+   "kind": "trade press"
+  },
+  "portfolio_sk": {
+   "title": "Portfolio.hu, SK On's battery factory in Komarom at risk of closure",
+   "url": "https://www.portfolio.hu/en/business/20250219/sk-ons-battery-factory-in-komarom-at-risk-of-closure-742375",
+   "vintage": "19 February 2025",
+   "kind": "trade press"
+  },
+  "volksstimme_catl": {
+   "title": "dpa report in Volksstimme on CATL's Arnstadt plant",
+   "url": "https://www.volksstimme.de/panorama/arnstadt-mit-wichtiger-rolle-im-batterie-testnetz-von-catl-4364653",
+   "vintage": "29 November 2026",
+   "kind": "news agency"
+  },
+  "powtech_2026": {
+   "title": "POWTECH TECHNOPHARM, Europe's battery manufacturers catching up",
+   "url": "https://www.powtech-technopharm.com/en/industry-insights/2026/04/europes-battery-manufacturers-catching-up",
+   "vintage": "7 April 2026",
+   "kind": "trade press"
+  },
+  "carnews_catl": {
+   "title": "CarNewsChina, CATL's Hungarian plant begins trial production",
+   "url": "https://carnewschina.com/2026/09/22/catls-hungarian-plant-with-a-planned-100-gwh-capacity-begins-trial-production-today/",
+   "vintage": "22 September 2026",
+   "kind": "trade press"
+  },
+  "justauto_catl": {
+   "title": "Just Auto, CATL starts trial battery cell production at new plant in Hungary",
+   "url": "https://www.just-auto.com/news/catl-starts-trial-battery-cell-production-at-new-plant-in-hungary/",
+   "vintage": "2026",
+   "kind": "trade press"
+  },
+  "ecomento_acc": {
+   "title": "ecomento.de, ACC presents its five millionth battery cell",
+   "url": "https://ecomento.de/2026/10/14/acc-praesentiert-fuenfmillionste-batteriezelle-aus-franzoesischer-gigafactory/",
+   "vintage": "14 October 2026",
+   "kind": "trade press"
+  },
+  "gazette_acc": {
+   "title": "La Gazette France, ACC passes five million batteries at Billy-Berclau-Douvrin",
+   "url": "https://www.lagazettefrance.fr/article/acc-franchit-le-cap-des-5-millions-de-batteries-a-billy-berclau-douvrin",
+   "vintage": "30 October 2026",
+   "kind": "trade press"
+  },
+  "vw_salzgitter": {
+   "title": "Volkswagen Group, PowerCo commissions Salzgitter gigafactory",
+   "url": "https://www.volkswagen-group.com/en/press-releases/start-of-european-battery-cell-production-powerco-commissions-salzgitter-gigafactory-20045",
+   "vintage": "17 December 2025",
+   "kind": "company statement"
+  },
+  "heise_salzgitter": {
+   "title": "heise online, Volkswagen starts battery production in Salzgitter",
+   "url": "https://www.heise.de/en/news/Volkswagen-starts-battery-production-in-Salzgitter-initially-for-VW-ID-Polo-11117941.html",
+   "vintage": "17 December 2025",
+   "kind": "trade press"
+  },
+  "verkor": {
+   "title": "Verkor, company website",
+   "url": "https://verkor.com/en/",
+   "vintage": "read 13 December 2026",
+   "kind": "company statement"
+  },
+  "lyten_2026": {
+   "title": "Lyten, Lyten completes acquisition of Northvolt Sweden (Cision)",
+   "url": "https://news.cision.com/lyten/r/lyten-completes-acquisition-of-northvolt-sweden-and-establishes-its-first-lyten-industrial-hub-in-sw,c4314000",
+   "vintage": "27 February 2026",
+   "kind": "company statement"
+  },
+  "efn_northvolt": {
+   "title": "EFN, Northvolt's production in Skelleftea to be wound down completely",
+   "url": "https://efn.se/beskedet-northvolts-produktion-avvecklas-helt",
+   "vintage": "22 May 2025",
+   "kind": "trade press"
+  },
+  "norran_northvolt": {
+   "title": "Norran, Northvolt Ett to stop battery production in June",
+   "url": "https://www.norran.se/english/engelska/artikel/northvolt-ett-to-close-at-end-of-june-if-no-buyer-found-/lzznvwpl",
+   "vintage": "22 May 2025",
+   "kind": "trade press"
+  },
+  "ackord_northvolt": {
+   "title": "Ackordscentralen (bankruptcy trustee), Northvolt AB bankruptcy, Stockholm District Court case K 4940-25",
+   "url": null,
+   "vintage": "2025",
+   "kind": "official (bankruptcy administration)"
+  },
+  "autohaus_tesla": {
+   "title": "Autohaus, Tesla to invest in batteries: 1,500 new jobs in Gruenheide",
+   "url": "https://www.autohaus.de/nachrichten/autohersteller/tesla-will-millionen-in-batterien-stecken-1-500-neue-jobs-in-gruenheide-3803978",
+   "vintage": "12 May 2026",
+   "kind": "trade press"
+  },
+  "ecomento_tesla": {
+   "title": "ecomento.de, why Tesla wants to make batteries in Gruenheide",
+   "url": "https://ecomento.de/2026/10/06/tesla-manager-warum-der-konzern-akkus-in-gruenheide-fertigen-will/",
+   "vintage": "6 October 2026",
+   "kind": "trade press"
+  },
+  "ingenieur_gotion": {
+   "title": "ingenieur.de, Gotion and VW battery projects in Spain and Slovakia",
+   "url": "https://www.ingenieur.de/milliardenpakt-mit-batteriehersteller-aus-china-gotion-und-vw-wollen-batteriefert-i-e-voranbring-c5ccaef9-b903-4128-809d-2ce09bd58ef6/",
+   "vintage": "29 September 2026",
+   "kind": "trade press"
+  },
+  "basf_catl": {
+   "title": "BASF, first deliveries of cathode active materials from Schwarzheide to CATL",
+   "url": "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-191",
+   "vintage": "23 November 2026",
+   "kind": "company statement"
+  },
+  "basf_harjavalta": {
+   "title": "BASF, news release on Battery Materials sites (Harjavalta, Battle Creek)",
+   "url": "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-192",
+   "vintage": "23 November 2026",
+   "kind": "company statement"
+  },
+  "basf_2025": {
+   "title": "BASF, Battery Materials renews long-term cathode active materials supply agreement for Schwarzheide",
+   "url": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-159",
+   "vintage": "2 September 2025",
+   "kind": "company statement"
+  },
+  "umicore_nysa": {
+   "title": "Umicore, Nysa gigafactory",
+   "url": "https://www.umicore.com/en/media/newsroom/umicore-accelerates-european-e-mobility-with-nysa-gigafactory/",
+   "vintage": "21 March 2023",
+   "kind": "company statement"
+  },
+  "umicore_ionway": {
+   "title": "Umicore, IONWAY first production plant in Nysa",
+   "url": "https://www.umicore.com/en/media/newsroom/ionway-first-production-plant-in-nysa/",
+   "vintage": "2023",
+   "kind": "company statement"
+  },
+  "umicore_2028": {
+   "title": "Umicore, roadmap to 2028",
+   "url": "https://www.umicore.com/en/media/newsroom/umicore-unveils-roadmap-to-2028/",
+   "vintage": "2025",
+   "kind": "company statement"
+  },
+  "koreatimes_ecopro": {
+   "title": "Korea Times, EcoPro BM begins overhaul of Hungary plant",
+   "url": "https://www.koreatimes.co.kr/business/companies/20260824/ecopro-bm-begins-overhaul-of-hungary-plant-to-target-european-ev-market",
+   "vintage": "24 August 2026",
+   "kind": "trade press"
+  },
+  "mysteel_huayou": {
+   "title": "Mysteel, Huayou Cobalt 25,000-tonne cathode materials project in Hungary essentially completed",
+   "url": "https://www.mysteel.net/news/5146576-flash-huayou-cobalt-25-000-tonne-cathode-materials-project-in-hungary-essentially-completed-",
+   "vintage": "October 2026",
+   "kind": "trade press"
+  },
+  "kotka_easpring": {
+   "title": "City of Kotka, the battery materials plant planned in Kotka proceeds to construction",
+   "url": "https://www.kotka.fi/en/2025/03/the-battery-materials-plant-planned-in-kotka-proceeds-to-construction-phase/",
+   "vintage": "20 March 2025",
+   "kind": "official (city)"
+  },
+  "fmg_cngr": {
+   "title": "Finnish Minerals Group, CNGR Advanced Material withdraws from the pCAM plant project in Hamina",
+   "url": "https://www.mineralsgroup.fi/topical/news/cngr-advanced-material-withdraws-from-the-pcam-plant-project-in-hamina.html",
+   "vintage": "4 April 2025",
+   "kind": "company statement (state-owned)"
+  },
+  "nfp_opole": {
+   "title": "Notes from Poland, major battery materials plant in Poland to go ahead",
+   "url": "https://notesfrompoland.com/2026/06/29/major-battery-materials-plant-in-poland-to-go-ahead/",
+   "vintage": "29 June 2026",
+   "kind": "trade press"
+  },
+  "amg_2025": {
+   "title": "AMG Critical Materials, Annual Report 2025, AMG Lithium business review",
+   "url": null,
+   "vintage": "2026",
+   "kind": "company statement"
+  },
+  "keliber_2026": {
+   "title": "Finnish Government, State to inject EUR 40 million into Finnish Minerals Group for ramp-up of Keliber",
+   "url": "https://valtioneuvosto.fi/en/-/state-to-inject-eur-40-million-in-capital-into-finnish-minerals-group-for-ramp-up-of-keliber-lithium-project",
+   "vintage": "4 May 2026",
+   "kind": "official (government)"
+  },
+  "terrafame_2025": {
+   "title": "Terrafame, media release on 2025 results",
+   "url": null,
+   "vintage": "27 February 2026",
+   "kind": "company statement"
+  },
+  "usitc_final": {
+   "title": "U.S. International Trade Commission, Active Anode Material from China, Investigation Nos. 701-TA-752 and 731-TA-1730 (Final), Publication 5719, pp. 2-11 to 2-12 and 18",
+   "url": null,
+   "vintage": "March 2026",
+   "kind": "official"
+  },
+  "usitc_prelim": {
+   "title": "U.S. International Trade Commission, Active Anode Material from China (Preliminary), Publication 5585, p. 2-8, note 7",
+   "url": null,
+   "vintage": "February 2025",
+   "kind": "official"
+  },
+  "panasonic_offtake": {
+   "title": "Panasonic Energy, NOVONIX offtake announcement",
+   "url": "https://news.panasonic.com/uploads/tmg_block_page_image/file/22011/en240209-6-1.pdf",
+   "vintage": "9 February 2024",
+   "kind": "company statement"
+  },
+  "novonix_sample": {
+   "title": "NOVONIX, mass production qualification sample delivered to Panasonic",
+   "url": "https://ir.novonixgroup.com/news-releases/news-release-details/novonix-delivers-mass-production-aam-sample-panasonic-0",
+   "vintage": "11 June 2026",
+   "kind": "company statement"
+  },
+  "novonix_q3": {
+   "title": "NOVONIX, quarterly report of 30 October 2026, Commercial Operations and Customer Qualification",
+   "url": "https://ir.novonixgroup.com/static-files/1a8f8ac8-1660-4a76-b13a-54262191331c",
+   "vintage": "30 October 2026",
+   "kind": "company statement"
+  },
+  "syrah_2024a": {
+   "title": "Syrah Resources, quarterly activities report to 31 December 2023 (ASX)",
+   "url": null,
+   "vintage": "31 January 2024",
+   "kind": "company statement"
+  },
+  "syrah_2024b": {
+   "title": "Syrah Resources, quarterly activities report to 30 September 2024 (ASX)",
+   "url": null,
+   "vintage": "30 October 2024",
+   "kind": "company statement"
+  },
+  "syrah_2026": {
+   "title": "Syrah Resources, quarterly activities report to 30 June 2026 (ASX)",
+   "url": null,
+   "vintage": "23 July 2026",
+   "kind": "company statement"
+  },
+  "igo_2023": {
+   "title": "IGO, quarterly report to 31 December 2022 (ASX)",
+   "url": null,
+   "vintage": "31 January 2023",
+   "kind": "company statement"
+  },
+  "igo_2025": {
+   "title": "IGO, quarterly report to 30 June 2025 (ASX)",
+   "url": null,
+   "vintage": "30 July 2025",
+   "kind": "company statement"
+  },
+  "cs_2023": {
+   "title": "MOFCOM and General Administration of Customs, announcement on graphite items of 20 October 2023, as reprinted by China Securities Journal",
+   "url": "https://cs.com.cn/xwzx/hg/202310/t20231020_6371666.html",
+   "vintage": "20 October 2023",
+   "kind": "official text (reprint)"
+  },
+  "xinhua_58": {
+   "title": "MOFCOM and General Administration of Customs, Announcement 2025 No. 58, as published by Xinhua",
+   "url": "https://www.news.cn/world/20251009/cd64ee37c024486893ac82ba6f76a9ff/c.html",
+   "vintage": "9 October 2025",
+   "kind": "official text (reprint)"
+  },
+  "hk_tid_70": {
+   "title": "Hong Kong Trade and Industry Department circular reproducing MOFCOM and General Administration of Customs Announcement 2025 No. 70",
+   "url": "https://www.tid.gov.hk/en/tradecircular/files/2025/ci9772025a.pdf",
+   "vintage": "November 2025",
+   "kind": "official text (reprint)"
+  },
+  "people_2026": {
+   "title": "People's Daily, China Energy News page, report of Announcement 2026 No. 58",
+   "url": "https://paper.people.com.cn/zgnyb/pc/content/202611/30/content_30194312.html",
+   "vintage": "30 November 2026",
+   "kind": "newspaper report"
+  },
+  "qualification": {
+   "title": "NOVONIX, delivery of production qualification sample, SEC filing, 11 June 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859795/000119312526266701/nvx-ex99_1.htm",
+   "vintage": "11 June 2026",
+   "kind": "company statement"
+  },
+  "upstream": {
+   "title": "Nature Communications, Electric vehicle battery chemistry affects supply chain disruption vulnerabilities, 2024, corrected 2025",
+   "url": "https://doi.org/10.1038/s41467-024-46418-1",
+   "vintage": "2024",
+   "kind": "peer-reviewed study"
+  },
+  "policy": {
+   "title": "Nature Energy, US industrial policy may reduce electric vehicle battery supply chain vulnerabilities and influence technology choice, 2024, corrected 2025",
+   "url": "https://doi.org/10.1038/s41560-024-01649-w",
+   "vintage": "2024",
+   "kind": "peer-reviewed study"
+  },
+  "prices": {
+   "title": "Nature Communications, Electric vehicle battery materials supply disruptions can be mitigated with chemistry changes and recycling, 2026",
+   "url": "https://doi.org/10.1038/s41467-026-79046-y",
+   "vintage": "2026",
+   "kind": "peer-reviewed study"
+  },
+  "baci": {
+   "title": "CEPII BACI V202601, based on UN Comtrade",
+   "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+   "vintage": "V202601",
+   "kind": "research database"
   }
+ },
+ "production_crosswalk": [
+  {
+   "step": "Lithium refining",
+   "year": 2023,
+   "share": "Almost 65%",
+   "scope": "Global lithium refining, all destinations",
+   "source": "iea_2025"
+  },
+  {
+   "step": "Cathode active material",
+   "year": 2025,
+   "share": "About 85%",
+   "scope": "Global output of cathode active material for electric car batteries",
+   "source": "iea_trade"
+  },
+  {
+   "step": "Anode active material",
+   "year": 2025,
+   "share": "More than 90%",
+   "scope": "Global output of anode active material for electric car batteries",
+   "source": "iea_trade"
+  },
+  {
+   "step": "Battery cells",
+   "year": 2025,
+   "share": "More than 80%",
+   "scope": "Global cell production by factory location",
+   "source": "iea_trade"
+  },
+  {
+   "step": "Electric cars",
+   "year": 2025,
+   "share": "70%",
+   "scope": "Global electric car production by factory location",
+   "source": "iea_trade"
+  }
+ ],
+ "chemistry_crosswalk": [
+  {
+   "family": "Nickel-based",
+   "year": 2024,
+   "cathode_material": "Less than two-thirds",
+   "cells": "60%",
+   "source": "iea_chemistry"
+  },
+  {
+   "family": "Lithium iron phosphate (LFP)",
+   "year": 2024,
+   "cathode_material": "More than 98%",
+   "cells": "More than 98%",
+   "source": "iea_chemistry"
+  }
+ ],
+ "iea_2026": {
+  "global_ev_deployment_twh": 1.2,
+  "eu_share_of_global_ev_deployment": "almost 15%",
+  "eu_share_low": 0.14,
+  "eu_share_high": 0.15,
+  "bev_pack_kwh": {
+   "eu": "close to 70 kWh",
+   "china": "below 60 kWh"
+  },
+  "phev_pack_kwh": {
+   "eu": "just over 20 kWh",
+   "china": "more than 25 kWh"
+  },
+  "components_quote": "Battery factories in Europe and the United States rely on imports for the majority of their battery components, which come mostly from China, with Korea also playing a significant role as a supplier of lithium nickel manganese cobalt oxide (NMC) cathodes.",
+  "ramp_quote": "New entrants typically need more time to ramp up than established manufacturers with long-standing expertise in advanced battery",
+  "source": "iea_batteries",
+  "eu_market_quote": "accounted for over half of the market"
+ },
+ "rwth_2026": {
+  "announced_gwh": 1190,
+  "asian_led_gwh": 673,
+  "operating_or_building_low_gwh": 300,
+  "operating_or_building_high_gwh": 400,
+  "source": "rwth_atlas"
+ },
+ "lines": [
+  {
+   "code": "85076000",
+   "name": "Lithium-ion accumulators",
+   "holds": "Cells, modules and packs, for vehicles, stationary storage and consumer goods",
+   "valid": "to 31 December 2026; from 1 January 2027 split into unconnected individual cells (8507 60 10) and other lithium-ion accumulators (8507 60 90)",
+   "group": "cells"
+  },
+  {
+   "code": "28419085",
+   "name": "Salts of oxometallic acids, n.e.s.",
+   "holds": "Residual line that held NMC cathode material and other compounds",
+   "valid": "to 31 December 2025",
+   "group": "cathode"
+  },
+  {
+   "code": "28419040",
+   "name": "Lithium nickel manganese cobalt oxides",
+   "holds": "NMC cathode material, every nickel content",
+   "valid": "from 1 January 2026",
+   "group": "cathode"
+  },
+  {
+   "code": "28419070",
+   "name": "Salts of oxometallic acids, other",
+   "holds": "The rest of the old residual, including NCA cathode material, which has no line of its own",
+   "valid": "from 1 January 2026",
+   "group": "cathode"
+  },
+  {
+   "code": "28429080",
+   "name": "Salts of inorganic acids, n.e.s.",
+   "holds": "Residual line that held LFP cathode material and other compounds",
+   "valid": "to 31 December 2025",
+   "group": "cathode"
+  },
+  {
+   "code": "28429020",
+   "name": "Lithium iron phosphate",
+   "holds": "LFP cathode material",
+   "valid": "from 1 January 2026",
+   "group": "cathode"
+  },
+  {
+   "code": "28429070",
+   "name": "Salts of inorganic acids, other",
+   "holds": "The rest of the old residual",
+   "valid": "from 1 January 2026",
+   "group": "cathode"
+  },
+  {
+   "code": "38011000",
+   "name": "Artificial graphite",
+   "holds": "Every grade: anode material, electrode material, other uses",
+   "valid": "to 31 December 2025",
+   "group": "anode"
+  },
+  {
+   "code": "38011010",
+   "name": "Artificial graphite powders, 0.05% ash or less",
+   "holds": "High-purity powders; the text does not say anode",
+   "valid": "from 1 January 2026",
+   "group": "anode"
+  },
+  {
+   "code": "38011090",
+   "name": "Artificial graphite, other",
+   "holds": "Everything else under the old line",
+   "valid": "from 1 January 2026",
+   "group": "anode"
+  },
+  {
+   "code": "25041000",
+   "name": "Natural graphite in powder or flakes",
+   "holds": "Every grade and use: flake for anodes, refractories, lubricants",
+   "valid": "unchanged",
+   "group": "anode"
+  },
+  {
+   "code": "28369100",
+   "name": "Lithium carbonates",
+   "holds": "Every grade (battery, technical, pharmaceutical)",
+   "valid": "unchanged",
+   "group": "lithium"
+  },
+  {
+   "code": "28252000",
+   "name": "Lithium oxide and hydroxide",
+   "holds": "Every grade",
+   "valid": "unchanged",
+   "group": "lithium"
+  },
+  {
+   "code": "28332400",
+   "name": "Nickel sulphate",
+   "holds": "Every grade (battery and plating)",
+   "valid": "unchanged",
+   "group": "precursor chemicals"
+  },
+  {
+   "code": "28332930",
+   "name": "Cobalt and titanium sulphates",
+   "holds": "Two compounds in one line",
+   "valid": "unchanged",
+   "group": "precursor chemicals"
+  },
+  {
+   "code": "28269080",
+   "name": "Complex fluorine salts, n.e.s.",
+   "holds": "Basket that holds LiPF6 electrolyte salt and other fluorine salts",
+   "valid": "unchanged",
+   "group": "electrolyte"
+  },
+  {
+   "code": "74101100",
+   "name": "Refined copper foil, 0.15 mm or less",
+   "holds": "Every use: battery anode foil and circuit-board foil",
+   "valid": "unchanged",
+   "group": "foil"
+  }
+ ],
+ "no_line": [
+  "Separators: inside plastic-film baskets of headings 3920 and 3921.",
+  "Electrolyte solutions: inside residual lines of heading 3824.",
+  "NCA cathode material: inside 2841 90 70 with other salts.",
+  "Spherical and coated graphite for anodes: inside 3801 10 10, 3801 10 90 or 2504 10 00, by form.",
+  "Precursors (mixed hydroxides): inside residual lines of headings 2825 and 2841.",
+  "Manganese sulphate: inside 2833 29 80, a basket of other sulphates.",
+  "Cells apart from packs: one line until December 2026."
+ ],
+ "embedded": {
+  "bev_line": "87038010",
+  "phev_line": "87036010",
+  "bev_kwh": {
+   "low": 55,
+   "high": 70,
+   "low_basis": "assumption below the IEA's China average (\"below 60 kWh\")",
+   "high_basis": "the IEA's EU average (\"close to 70 kWh\")"
+  },
+  "phev_kwh": {
+   "low": 20,
+   "high": 25,
+   "low_basis": "the IEA's EU average (\"just over 20 kWh\")",
+   "high_basis": "the IEA's China average (\"more than 25 kWh\")"
+  },
+  "accumulator_wh_per_kg": [
+   {
+    "value": 144.0,
+    "basis": "GREET 2023, LFP car pack",
+    "source": "greet2023"
+   },
+   {
+    "value": 196.4,
+    "basis": "GREET 2023, NMC811 car pack",
+    "source": "greet2023"
+   },
+   {
+    "value": 232.5,
+    "basis": "Tesla 4680 cell, measured",
+    "source": "teardown_4680"
+   },
+   {
+    "value": 268.0,
+    "basis": "Volkswagen ID.3 pouch cell, measured",
+    "source": "teardown_id3"
+   }
+  ]
+ }
 }

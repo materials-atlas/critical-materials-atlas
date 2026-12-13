@@ -1,0 +1,1342 @@
+{
+ "dataset": "Eurostat Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8",
+ "updated": "2026-11-13T11:00:00+0100",
+ "queries": [
+  "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=A&flow=1&product=81129295&indicators=QUANTITY_IN_100KG&indicators=VALUE_IN_EUROS&time=2022&time=2023&time=2024&time=2025&reporter=EU27_2020",
+  "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=A&flow=1&product=81129295&indicators=QUANTITY_IN_100KG&indicators=VALUE_IN_EUROS&time=2022&time=2023&time=2024&time=2025&reporter=AT&reporter=BE&reporter=BG&reporter=HR&reporter=CY&reporter=CZ&reporter=DK&reporter=EE&reporter=FI&reporter=FR&reporter=DE&reporter=GR&reporter=HU&reporter=IE&reporter=IT&reporter=LV&reporter=LT&reporter=LU&reporter=MT&reporter=NL&reporter=PL&reporter=PT&reporter=RO&reporter=SK&reporter=SI&reporter=ES&reporter=SE&partner=EXT_EU27_2020&partner=INT_EU27_2020"
+ ],
+ "product": "81129295",
+ "product_label": "Unwrought germanium; germanium powders",
+ "flow": "imports",
+ "importers": "the 27 member states (EU27_2020)",
+ "years": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "units": {
+  "kg": "net mass of the product, kilograms (published in 100 kg)",
+  "eur": "statistical value, euros"
+ },
+ "partner_definition": "country of origin for imports from outside the EU; member state of consignment for arrivals from other member states",
+ "extra_eu_total": {
+  "2022": {
+   "kg": 13294,
+   "eur": 14872806
+  },
+  "2023": {
+   "kg": 11521,
+   "eur": 13366273
+  },
+  "2024": {
+   "kg": 20335,
+   "eur": 29311675
+  },
+  "2025": {
+   "kg": 8307,
+   "eur": 20155605
+  }
+ },
+ "arrivals_from_member_states_total": {
+  "2022": {
+   "kg": 6277,
+   "eur": 2782165
+  },
+  "2023": {
+   "kg": 143004,
+   "eur": 4384679
+  },
+  "2024": {
+   "kg": 6592,
+   "eur": 5479911
+  },
+  "2025": {
+   "kg": 4532,
+   "eur": 6326540
+  }
+ },
+ "extra_eu_by_origin": {
+  "AR": {
+   "name": "Argentina",
+   "2022": {
+    "kg": 0,
+    "eur": 46
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "CA": {
+   "name": "Canada",
+   "2022": {
+    "kg": 39,
+    "eur": 4720
+   },
+   "2023": {
+    "kg": 4,
+    "eur": 2046
+   },
+   "2024": {
+    "kg": 43,
+    "eur": 27834
+   },
+   "2025": {
+    "kg": 14,
+    "eur": 9045
+   }
+  },
+  "CH": {
+   "name": "Switzerland (incl. Liechtenstein 'LI' -> 1994)",
+   "2022": {
+    "kg": 263,
+    "eur": 46554
+   },
+   "2023": {
+    "kg": 10,
+    "eur": 3026
+   },
+   "2024": {
+    "kg": 17,
+    "eur": 34862
+   },
+   "2025": {
+    "kg": 257,
+    "eur": 140998
+   }
+  },
+  "CN": {
+   "name": "China",
+   "2022": {
+    "kg": 11613,
+    "eur": 12307590
+   },
+   "2023": {
+    "kg": 10839,
+    "eur": 11705478
+   },
+   "2024": {
+    "kg": 18141,
+    "eur": 24449022
+   },
+   "2025": {
+    "kg": 4406,
+    "eur": 11365832
+   }
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "2022": {
+    "kg": 22,
+    "eur": 24797
+   },
+   "2023": {
+    "kg": 8,
+    "eur": 5849
+   },
+   "2024": {
+    "kg": 1,
+    "eur": 3182
+   },
+   "2025": {
+    "kg": 462,
+    "eur": 498105
+   }
+  },
+  "IL": {
+   "name": "Israel (incl. West Bank and Gaza Strip 'XP' -> 1994)",
+   "2022": {
+    "kg": 3,
+    "eur": 1048
+   },
+   "2023": {
+    "kg": 8,
+    "eur": 500
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 10,
+    "eur": 24696
+   }
+  },
+  "IN": {
+   "name": "India",
+   "2022": {
+    "kg": 1,
+    "eur": 47
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "JP": {
+   "name": "Japan",
+   "2022": {
+    "kg": 69,
+    "eur": 108972
+   },
+   "2023": {
+    "kg": 5,
+    "eur": 8144
+   },
+   "2024": {
+    "kg": 27,
+    "eur": 55289
+   },
+   "2025": {
+    "kg": 1380,
+    "eur": 4135715
+   }
+  },
+  "KR": {
+   "name": "Korea, Republic of (South Korea)",
+   "2022": {
+    "kg": 750,
+    "eur": 75682
+   },
+   "2023": {
+    "kg": 200,
+    "eur": 290532
+   },
+   "2024": {
+    "kg": 750,
+    "eur": 1089363
+   },
+   "2025": {
+    "kg": 13,
+    "eur": 43298
+   }
+  },
+  "LI": {
+   "name": "Liechtenstein",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 375
+   },
+   "2024": {
+    "kg": 1,
+    "eur": 8503
+   },
+   "2025": {
+    "kg": 1,
+    "eur": 727
+   }
+  },
+  "MX": {
+   "name": "Mexico",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2024": {
+    "kg": 7,
+    "eur": 86
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "NG": {
+   "name": "Nigeria",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 2,
+    "eur": 72
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "RU": {
+   "name": "Russian Federation (Russia)",
+   "2022": {
+    "kg": 9,
+    "eur": 11874
+   },
+   "2023": {
+    "kg": 21,
+    "eur": 20678
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "TR": {
+   "name": "Türkiye",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2024": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 659
+   }
+  },
+  "TW": {
+   "name": "Taiwan",
+   "2022": {
+    "kg": 0,
+    "eur": 0
+   },
+   "2023": {
+    "kg": 0,
+    "eur": 3
+   },
+   "2024": {
+    "kg": 50,
+    "eur": 122370
+   },
+   "2025": {
+    "kg": 0,
+    "eur": 0
+   }
+  },
+  "US": {
+   "name": "United States (incl. Navassa Island (part of 'UM') from 1995 -> 2000)",
+   "2022": {
+    "kg": 525,
+    "eur": 2291476
+   },
+   "2023": {
+    "kg": 424,
+    "eur": 1329570
+   },
+   "2024": {
+    "kg": 1298,
+    "eur": 3521164
+   },
+   "2025": {
+    "kg": 1764,
+    "eur": 3936530
+   }
+  }
+ },
+ "by_importing_member_state": {
+  "AT": {
+   "name": "Austria",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 14,
+     "eur": 16770
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 140
+    },
+    "2024": {
+     "kg": 20,
+     "eur": 8746
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 5,
+     "eur": 8044
+    },
+    "2024": {
+     "kg": 1090,
+     "eur": 108219
+    },
+    "2025": {
+     "kg": 15,
+     "eur": 15683
+    }
+   }
+  },
+  "BE": {
+   "name": "Belgium (incl. Luxembourg 'LU' -> 1998)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 8509,
+     "eur": 10832499
+    },
+    "2023": {
+     "kg": 6438,
+     "eur": 7432653
+    },
+    "2024": {
+     "kg": 15786,
+     "eur": 22052083
+    },
+    "2025": {
+     "kg": 3348,
+     "eur": 12249604
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 15,
+     "eur": 20396
+    },
+    "2023": {
+     "kg": 8,
+     "eur": 11964
+    },
+    "2024": {
+     "kg": 6,
+     "eur": 15570
+    },
+    "2025": {
+     "kg": 8,
+     "eur": 23986
+    }
+   }
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 23,
+     "eur": 27637
+    },
+    "2023": {
+     "kg": 8,
+     "eur": 500
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 180
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 190
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 179
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "HR": {
+   "name": "Croatia",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 28,
+     "eur": 447
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "CZ": {
+   "name": "Czechia",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 1,
+     "eur": 2765
+    },
+    "2023": {
+     "kg": 2,
+     "eur": 2905
+    },
+    "2024": {
+     "kg": 5,
+     "eur": 6885
+    },
+    "2025": {
+     "kg": 25,
+     "eur": 4699
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 1612,
+     "eur": 1879
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 480
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 265
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 1261
+    }
+   }
+  },
+  "DK": {
+   "name": "Denmark",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 2,
+     "eur": 6446
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 1,
+     "eur": 1316
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 3,
+     "eur": 1008
+    },
+    "2023": {
+     "kg": 1,
+     "eur": 791
+    },
+    "2024": {
+     "kg": 2,
+     "eur": 610
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "EE": {
+   "name": "Estonia",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 1508
+    }
+   }
+  },
+  "FI": {
+   "name": "Finland",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 2,
+     "eur": 2843
+    },
+    "2023": {
+     "kg": 2,
+     "eur": 2438
+    },
+    "2024": {
+     "kg": 4,
+     "eur": 6966
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 273
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 427
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 1395
+    },
+    "2025": {
+     "kg": 1,
+     "eur": 985
+    }
+   }
+  },
+  "FR": {
+   "name": "France (incl. Saint Barthélemy 'BL' -> 2012; incl. French Guiana 'GF', Guadeloupe 'GP', Martinique 'MQ', Réunion 'RE' from 1997; incl. Mayotte 'YT' from 2014)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 842,
+     "eur": 195021
+    },
+    "2023": {
+     "kg": 473,
+     "eur": 1481433
+    },
+    "2024": {
+     "kg": 367,
+     "eur": 1215947
+    },
+    "2025": {
+     "kg": 79,
+     "eur": 194482
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 348,
+     "eur": 1146831
+    },
+    "2023": {
+     "kg": 124150,
+     "eur": 1897739
+    },
+    "2024": {
+     "kg": 161,
+     "eur": 1076330
+    },
+    "2025": {
+     "kg": 300,
+     "eur": 1656874
+    }
+   }
+  },
+  "DE": {
+   "name": "Germany (incl. German Democratic Republic 'DD' from 1991)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 3561,
+     "eur": 3508358
+    },
+    "2023": {
+     "kg": 3846,
+     "eur": 3742975
+    },
+    "2024": {
+     "kg": 3344,
+     "eur": 5681723
+    },
+    "2025": {
+     "kg": 3238,
+     "eur": 7226910
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 1231,
+     "eur": 107429
+    },
+    "2023": {
+     "kg": 6401,
+     "eur": 449892
+    },
+    "2024": {
+     "kg": 1766,
+     "eur": 1105910
+    },
+    "2025": {
+     "kg": 3057,
+     "eur": 2356772
+    }
+   }
+  },
+  "GR": {
+   "name": "Greece",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 1,
+     "eur": 160
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "IE": {
+   "name": "Ireland (Eire)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 19,
+     "eur": 230
+    },
+    "2024": {
+     "kg": 558,
+     "eur": 6789
+    },
+    "2025": {
+     "kg": 320,
+     "eur": 3897
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 8,
+     "eur": 94
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 11,
+     "eur": 134
+    }
+   }
+  },
+  "IT": {
+   "name": "Italy (incl. San Marino 'SM' -> 1993)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 26,
+     "eur": 9579
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 2,
+     "eur": 2207
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 186,
+     "eur": 237738
+    },
+    "2023": {
+     "kg": 296,
+     "eur": 336693
+    },
+    "2024": {
+     "kg": 179,
+     "eur": 392091
+    },
+    "2025": {
+     "kg": 34,
+     "eur": 142442
+    }
+   }
+  },
+  "LV": {
+   "name": "Latvia",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 12,
+     "eur": 18503
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 78,
+     "eur": 1112480
+    },
+    "2023": {
+     "kg": 116,
+     "eur": 1575466
+    },
+    "2024": {
+     "kg": 223,
+     "eur": 2665441
+    },
+    "2025": {
+     "kg": 95,
+     "eur": 1264044
+    }
+   }
+  },
+  "LT": {
+   "name": "Lithuania",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 735
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 26,
+     "eur": 13438
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 152
+    }
+   }
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 6,
+     "eur": 110
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "MT": {
+   "name": "Malta",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 1,
+     "eur": 24
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "NL": {
+   "name": "Netherlands",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 249,
+     "eur": 232140
+    },
+    "2023": {
+     "kg": 695,
+     "eur": 685882
+    },
+    "2024": {
+     "kg": 225,
+     "eur": 296462
+    },
+    "2025": {
+     "kg": 54,
+     "eur": 120409
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 17,
+     "eur": 17158
+    },
+    "2024": {
+     "kg": 1037,
+     "eur": 6586
+    },
+    "2025": {
+     "kg": 10,
+     "eur": 26280
+    }
+   }
+  },
+  "PL": {
+   "name": "Poland",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 40,
+     "eur": 5147
+    },
+    "2023": {
+     "kg": 4,
+     "eur": 2046
+    },
+    "2024": {
+     "kg": 4,
+     "eur": 4417
+    },
+    "2025": {
+     "kg": 4,
+     "eur": 4322
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 285
+    },
+    "2023": {
+     "kg": 5034,
+     "eur": 12819
+    },
+    "2024": {
+     "kg": 1,
+     "eur": 203
+    },
+    "2025": {
+     "kg": 22,
+     "eur": 208465
+    }
+   }
+  },
+  "PT": {
+   "name": "Portugal",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 268
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 881
+    },
+    "2024": {
+     "kg": 1,
+     "eur": 1413
+    },
+    "2025": {
+     "kg": 21,
+     "eur": 2798
+    }
+   }
+  },
+  "RO": {
+   "name": "Romania",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 18,
+     "eur": 24215
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 1230,
+     "eur": 339736
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 9,
+     "eur": 18034
+    },
+    "2023": {
+     "kg": 15,
+     "eur": 29724
+    },
+    "2024": {
+     "kg": 9,
+     "eur": 20989
+    },
+    "2025": {
+     "kg": 847,
+     "eur": 481701
+    }
+   }
+  },
+  "SK": {
+   "name": "Slovakia",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 357
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 7,
+     "eur": 9801
+    },
+    "2024": {
+     "kg": 1,
+     "eur": 88
+    },
+    "2025": {
+     "kg": 1,
+     "eur": 1350
+    }
+   }
+  },
+  "SI": {
+   "name": "Slovenia",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 1,
+     "eur": 3963
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 428
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 2643,
+     "eur": 21655
+    },
+    "2023": {
+     "kg": 6940,
+     "eur": 17644
+    },
+    "2024": {
+     "kg": 25,
+     "eur": 410
+    },
+    "2025": {
+     "kg": 0,
+     "eur": 0
+    }
+   }
+  },
+  "ES": {
+   "name": "Spain (incl. Canary Islands 'XB' from 1997)",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 12,
+     "eur": 9909
+    },
+    "2023": {
+     "kg": 4,
+     "eur": 3526
+    },
+    "2024": {
+     "kg": 6,
+     "eur": 5920
+    },
+    "2025": {
+     "kg": 5,
+     "eur": 8842
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 88,
+     "eur": 98955
+    },
+    "2023": {
+     "kg": 14,
+     "eur": 14966
+    },
+    "2024": {
+     "kg": 2081,
+     "eur": 82905
+    },
+    "2025": {
+     "kg": 107,
+     "eur": 122920
+    }
+   }
+  },
+  "SE": {
+   "name": "Sweden",
+   "from_outside_eu": {
+    "2022": {
+     "kg": 21,
+     "eur": 8699
+    },
+    "2023": {
+     "kg": 3,
+     "eur": 1207
+    },
+    "2024": {
+     "kg": 2,
+     "eur": 1955
+    },
+    "2025": {
+     "kg": 2,
+     "eur": 69
+    }
+   },
+   "from_member_states": {
+    "2022": {
+     "kg": 1,
+     "eur": 615
+    },
+    "2023": {
+     "kg": 0,
+     "eur": 0
+    },
+    "2024": {
+     "kg": 4,
+     "eur": 1197
+    },
+    "2025": {
+     "kg": 3,
+     "eur": 19185
+    }
+   }
+  }
+ }
+}

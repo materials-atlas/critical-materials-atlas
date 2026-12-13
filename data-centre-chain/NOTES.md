@@ -1,12 +1,8 @@
 # Research notes and boundaries
 
-The main finding is that connected compute is a physical system. Accelerator supply matters, but so do memory, networking, racks, power conversion, cooling, fibre, grid capacity, permits and operations.
+The interpretation of 24 November 2026, which timed a hypothetical 100 MW phase from assumed durations and read two project anecdotes, is superseded by the evidence review of 13 December 2026. The page now rests on dated decisions of regulators, municipalities and grid operators, official statistics of data-centre electricity use, reported energy performance, published lead times and EU customs and production records; see `PRODUCTION.md`.
 
-- The IEA’s 415 TWh value is a 2024 estimate from its 2025 report. The 485 TWh 2025 estimate and 950 TWh 2030 projection are a later 2026 modelling vintage and are shown separately.
-- The 2035 values are scenarios, not a confidence interval or observed trend.
-- Server, storage, network and cooling electricity shares are illustrative. Cooling varies from roughly 7% to more than 30%; the listed values do not form a universal 100% balance.
-- IT MW excludes facility overhead; facility MW is not annual TWh; none of these directly measures tokens, queries or useful compute.
-- The US values use modelled Berkeley Lab estimates for 2014 and 2023 and a 2028 scenario range.
-- Global physical electricity supply differs from contractual procurement claims.
-- HS 847150 does not isolate servers. HS 854231 does not isolate AI accelerators, and the selected extract only provides this code from 2017.
-- Copper, aluminium, tin and rare-earth histories are economy-wide upstream context, not a data-centre bill of materials.
+- MW of capacity, TWh of electricity and useful computing are different measures; capacity estimates and electricity statistics are not divided into each other.
+- The IEA's "Europe" is wider than the EU; the Commission cites its 68 TWh as an EU figure.
+- Every customs line used is a basket except where `data/lines.json` says otherwise; declared origin is the origin of the good, not of its parts; the member state of declaration need not be where goods are installed.
+- Translations of Dutch, German, Danish and Swedish texts are made for this page and marked as such.
