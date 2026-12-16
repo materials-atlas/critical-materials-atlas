@@ -1,7 +1,7 @@
 {
   "title": "Semiconductor chain evidence",
   "status": "evidence review",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "principle": "Production, ownership and trade are separate measures. Mixed customs codes are never allocated to chips by price.",
   "coverage": {
     "fab_capacity": "1990–2022 reported; 2025, 2030 and 2032 forecast by SIA/BCG in 2024",
@@ -563,6 +563,128 @@
       "title": "SEMI, 2025 Annual Worldwide Silicon Wafer Shipments and Revenue Results",
       "year": 2026,
       "url": "https://www.semi.org/en/semi-press-release/semi-reports-2025-annual-worldwide-silicon-wafer-shipments-and-revenue-results"
+    }
+  },
+  "three_layers": {
+    "definitions": {
+      "layer1": "share of world production of the stage held by the leading country (and by China where it is not the leader), with stage, year, unit and denominator",
+      "layer2": "share of EU-27 imports from outside the EU, by declared origin, under the customs line that holds the good; mass and value; what the line mixes is stated",
+      "layer3": "documented sourcing links of buyers with plants in the EU or the European Economic Area: links recorded, links that name a seller, origin or owner, links that name a Chinese seller or origin, links that name a Chinese owner; each link carries a class of evidence (data/sourcing_links.json)"
+    },
+    "rows": [
+      {
+        "stage": "Silicon metal",
+        "line": "CN 2804 69 00",
+        "layer1": {
+          "country": "China",
+          "share": 0.873,
+          "year": 2024,
+          "basis": "tonnes of silicon metal produced, world total excluding the United States",
+          "class": "official statistic (estimate)",
+          "source": "USGS Mineral Commodity Summaries 2026"
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.1844,
+          "share_value": 0.1308,
+          "leading_origin": "Norway",
+          "leading_share_mass": 0.5174,
+          "year": 2025,
+          "basis": "EU-27 imports from outside the EU, net mass and statistical value, declared origin",
+          "class": "official statistic",
+          "germany_share_mass": 0.0021,
+          "germany_share_mass_first_year": 0.2644,
+          "first_year": 2019
+        },
+        "layer3": {
+          "links": 19,
+          "named": 17,
+          "china_supply": 3,
+          "china_owner": 1,
+          "what": "Wacker: a quarter to a third from its own smelter in Norway (company statements, 2010 to 2022); Wacker and Evonik together under 8,886 t of Chinese origin in July 2020 to June 2021 (regulator's finding); the rest is not documented by origin. The customs record adds what no document says: Chinese metal entered Germany under inward processing until 2022"
+        }
+      },
+      {
+        "stage": "Polysilicon",
+        "line": "CN 2804 61 00",
+        "layer1": {
+          "country": "Germany and the United States",
+          "share": 0.65,
+          "china_share_upper_bound": 0.1,
+          "year": "period not stated",
+          "basis": "semiconductor-grade market; all grades together are a different market, in which solar grade is most of the tonnage",
+          "class": "estimate (OECD, citing an industry report)",
+          "source": "OECD (2026)"
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.7474,
+          "share_value": 0.1389,
+          "year": 2025,
+          "basis": "EU-27 imports from outside the EU; the line holds every grade, and the EU exports more than it imports",
+          "class": "official statistic",
+          "imports_kg": 9730584,
+          "exports_kg": 26073407
+        },
+        "layer3": {
+          "links": 6,
+          "named": 5,
+          "china_supply": 0,
+          "china_owner": 0,
+          "what": "Siltronic buys most of its polysilicon from Wacker (company statement); Topsil's suppliers are often in the EU and the United States; GlobalWafers and Okmetic name no supplier"
+        }
+      },
+      {
+        "stage": "Wafers (doped silicon other than photovoltaic)",
+        "line": "CN 3818 00 19",
+        "layer1": {
+          "country": "Japan",
+          "share": 0.56,
+          "china_share_upper_bound": 0.05,
+          "year": 2021,
+          "basis": "market share by the makers' headquarters, not production by country",
+          "class": "official study",
+          "source": "The White House (2021)"
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.0961,
+          "share_value": 0.075,
+          "leading_origin": "Japan",
+          "leading_share_mass": 0.4511,
+          "year": "January to September 2026",
+          "basis": "EU-27 imports from outside the EU",
+          "class": "official statistic"
+        },
+        "layer3": {
+          "links": 4,
+          "named": 4,
+          "china_supply": 0,
+          "china_owner": 1,
+          "what": "Soitec names Shin-Etsu Handotai of Japan as a strategic supplier; GlobalFoundries has supply agreements with Soitec; Okmetic's owner is a Chinese group (control, not supply)"
+        }
+      }
+    ],
+    "links_file": "data/sourcing_links.json",
+    "links": 66,
+    "links_buyers_in_europe": 33,
+    "wacker": {
+      "own_smelter_share_stated": "a quarter to a third (company statements, 2010 to 2022); no share stated for 2023 to 2025",
+      "regulator_bound_china_t_jul2020_jun2021": 8886,
+      "modelled_share_of_group_requirement": [
+        0.0317,
+        0.0381
+      ],
+      "germany_china_origin_imports_kg": {
+        "2019": 36398255,
+        "2020": 18077158,
+        "2021": 9904723,
+        "2022": 8942917,
+        "2023": 375043,
+        "2024": 17428,
+        "2025": 247801,
+        "2026": 655646
+      }
     }
   }
 }

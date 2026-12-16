@@ -165,3 +165,184 @@ builder now renders the page from `article.html.in` and stops when a sentence wo
 - Wafers inside imported chips (HS 8542, EUR 39.1 billion in 2025) are not estimated: no sourced factor converts
   chips to wafer area.
 - The cause of the gap between PRODCOM (19,299 t) and USGS (4 thousand t) for Spanish silicon metal in 2025.
+
+## Revision of 16 December 2026
+
+The page of 13 December measured where each stage is made and what the EU's customs record. This revision adds a
+third layer: the sourcing links that companies and trade authorities have put on record. It answers one question,
+where Europe's polysilicon maker gets its silicon metal and how much of it could come from China, and it reads the
+customs record at a finer level (member state, month, customs procedure, and the finest national codes). Nothing
+sound on the page was removed. Every figure of the new section is computed by `sourcing_section.py` from files in
+`data/`, and the builder stops when a sentence would no longer match.
+
+### Statements of the 13 December page affected
+
+| Statement on the page of 13 December | Evidence opened on 16 December | Disposition |
+|---|---|---|
+| "Wacker makes its own silicon metal, at Holla in Norway" (note under the plant register) | Wacker's statements of 2010, 2016, 2017, 2019, 2021 and 2022 give Holla a quarter to a third of the need; the reports for 2023 to 2025 give no share | **Qualified**: "makes part of its own silicon metal", with the share and a link to the new section |
+| "China 18.4% of the mass" of EU silicon-metal imports in 2025 (finding 1) | Monthly files by member state: the China-origin metal is cleared mainly by the Netherlands and Italy; Germany's direct imports of Chinese origin are a fraction of one per cent of its imports | **Supported**, and read one level down in the new section |
+| "The line, CN 2804 61 00, cannot confirm the grade of any shipment, and no national schedule obtained separates the grades" | Five schedules read for 2026: no official text separates solar from electronic grade; China's ten-digit codes, read on a commercial mirror, set polysilicon described as solar-grade apart from a residual above 99.9999999% that no code labels electronic grade | **Supported**; the Chinese codes are described as they read |
+| Headline box "~85%" (OECD) and the USGS 87% for China's share of silicon-metal output | unchanged | **Supported**; the new section states that the share is a production share and sets the import share and the documented links beside it |
+| "Ferroglobe's European silicon plants: status and capacity are in its Form 20-F, which could not be obtained" | The Form 20-F was refused again on the company's investor site and on the SEC's site | **Supported** (still not obtained) |
+
+### Added, with evidence
+
+- **Sourcing links** (`data/sourcing_links.json`): 66 links from 47 documents, each with buyer, seller or origin,
+  product, stage, relation, period, share or volume as stated, the words of the source, locator, class of evidence
+  and two flags (plant in Europe; Chinese seller, origin or owner). Every quotation was checked by script against
+  the saved text of its source. The file's `definitions` block is the schema proposed for the other studies.
+- **Wacker and Holla**: eight dated statements of the share of the need covered by the smelter (ad hoc release of
+  7 June 2010; annual reports 2016, 2021, 2022, 2025; releases of 8 March 2017, 15 November 2019, 25 May 2022).
+- **The regulator's bound**: Implementing Regulation (EU) 2022/1394, recital 272 and Table 3. The whole of the
+  imports of the users' consortium (Wacker and Evonik, recital 303) was less than half of the 17,771 t imported
+  from China under inward processing in July 2020 to June 2021. The page reads "imports from EUSMET members" as
+  the consortium's imports from China and says so.
+- **Wacker's testimony of 2018** (US International Trade Commission, Publication 4773, PDF p. 155): the metal of
+  the Norwegian smelter suited silicones, not polysilicon, and went only to the parent in Germany. Publication
+  5720 (2026), PDF p. 14: the Charleston plant is an importer of silicon metal from Norway.
+- **Trade by member state, month and procedure** (`data/silicon_trade_monthly.json`): Eurostat Comext monthly bulk
+  files, January 2019 to October 2026, CN 2804 69 00 and 2804 61 00, every member state, by declared origin and
+  statistical procedure, with arrivals from other member states. The totals of 2019 to 2024 equal the annual table
+  of the 13 December page to the kilogram; the 2025 total is 88 t above it, by a later revision of four months
+  (see the second reading, point 10).
+- **Germany's direct imports of Chinese origin**, from the same files: 36,398 t in 2019 (26.4% of what Germany cleared
+  from outside the EU, 99.8% of it under inward processing), 18,077 t in 2020, 9,905 t in 2021, 8,943 t in 2022, 375 t in
+  2023, 17 t in 2024, 248 t in 2025; the inward-processing part ended in October 2022. For July 2020 to June 2021 the files
+  give 29,787.4 t from China, 17,770.9 t of it under inward processing; the regulation's Table 3 prints 29,788 and 17,771
+  (second reading, point 14), and Germany's part of the inward-processing mass
+  is 8,740 t, under the regulator's bound of 8,886 t. The builder stops if the files stop reproducing the regulation.
+- **Mirror records** (`data/mirror_exports.json`): Statistics Norway table 08799 and Brazil's Comex Stat, monthly
+  exports by destination.
+- **Buyer surveys**: US International Trade Commission Publications 4773 (2018), 5180 and 5220 (2021), 5720 and 5774
+  (2026), read in the official PDFs; EU Regulations 2200/90, 467/2010, 2016/1077, 2022/1394, 2025/2351, 2026/2346
+  and notices C/2026/4547 and C/2026/6045. Figures and quotations in `data/sourcing_evidence.json`.
+- **Grade**: published limits (Chinese national standard as reported by the Guangzhou Futures Exchange; the
+  exchange's delivery rule; Ferroglobe's specifications and the Commission's "high purity grade" in Publication
+  5720; Minasligas; a 2018 conference paper by authors at Elkem) and five plants whose operator states a polysilicon,
+  electronics or semiconductor use for the plant's own silicon, with Holla listed outside the count.
+- **Customs codes** (`data/code_resolution.json`): 100 rows, the finest split of each line in the EU, US, Japanese
+  and Chinese schedules for 2026, with a summary table and six verdicts.
+- **Three-layer table**, written also to `out/semiconductor_chain.json` under `three_layers`.
+
+### Modelled and inferred
+
+- **Modelled**: the regulator's bound as a share of Wacker's need. The need is not published; it is implied by the
+  2021 annual report (approximately 70,000 t = 25 to 30% of the Group's requirement, so 233,000 to 280,000 t).
+  Bound 8,886 t divided by that range gives 3.2 to 3.8%. Assumptions are printed beside the figure: two firms'
+  bound given to one, a July-to-June period against a calendar year, a Group need that includes the US plant.
+  The same division for 2019 (36,398 t cleared by Germany from China) gives 13 to 16%, printed as what the figure
+  would be if every tonne had been one firm's, which the record does not say.
+- **Inference from trade**: that Germany's inward-processing imports from China in July 2020 to June 2021 are the
+  imports of the two German users of the regulator's finding (the record names no firm); that Chinese metal cleared in the Netherlands or Belgium could reach Germany inside
+  arrivals from those member states (neither shown nor excluded by the record); that the gap between Norway's
+  reported exports to Germany and Germany's recorded imports of Norwegian origin reflects clearance in another
+  member state (consistent with the records, not measured).
+- **Unit values** by origin are printed as a signal of grade and labelled as such.
+
+### Not found or not opened
+
+- Wacker's supplier code, its report under the German supply-chain law, investor and capital-markets slides and
+  plant pages: the company's main site refused automated requests. No Wacker document read names a supplier or
+  a country for purchased silicon metal, or mentions Xinjiang or Hoshine.
+- Ferroglobe's Form 20-F (plant capacities, end-market shares): refused on two sites. Dow's and Corning's filings
+  on the sites of the companies partly refused; GlobalFoundries' Form 20-F refused.
+- The US tariff schedule's own pages (general duty rates; statistical notes 2 and 3 to chapter 38), the US
+  Commission's dataweb and the Census Bureau's ten-digit trade interface (a registered key is required): US
+  imports by purity band and country were not obtained.
+- China's customs site (exports by destination; the official ten-digit codes): refused. The ten-digit codes on
+  the page come from a commercial mirror and are marked.
+- The hearing transcript of 19 February 2026 and the public submissions of Hemlock and Wacker in the US case;
+  Publications 4783 and 5473 on the orders on China.
+- Limit tables of GB/T 2881-2023, GB/T 12963-2022, GB/T 25074 and SEMI PV17 (sold, not open).
+- Statements of silicon-metal source by Tokuyama, OCI (Gunsan) and SUMCO; named polysilicon suppliers of
+  GlobalWafers and Okmetic; Korea's and Taiwan's national codes.
+- The origin of metal in trade between member states.
+
+### Not done
+
+- The three-layer measure is built for this study only. The other studies need their own link files; the schema
+  is `data/sourcing_links.json` (`definitions`) and the block `three_layers` of the evidence JSON.
+- The world trade appendix and the map entry were not touched.
+
+## Second reading, 16 December 2026
+
+A second reading of the built page listed fifteen possible errors. Each was checked against the saved documents and
+the data files, not against the list. Fourteen were errors or inexact statements and are corrected below; one was a
+matter of wording and is left. Old text first, then what the page says now and the evidence.
+
+1. **Qualification times.** "No document obtained gives a qualification time in months" stood beside the US
+   Commission's qualification times for silicon metal. Now: times are on record for silicon metal (Publication 4773,
+   PDF p. 78: mostly 30 to 180 days, from under 10 days to two years; Publication 5180, PDF p. 87: 120 days to 2 years
+   for chemical buyers, 1 to 180 days for metallurgical buyers; Publication 5720, PDF p. 136: two weeks to two years,
+   most often one to two months, six firms), and none is stated for polysilicon or wafers. Changed in two findings,
+   the section on replacing a supplier and the list of what is not known. The same sentence in the section of
+   13 December above was true of the documents held that day and is superseded.
+2. **The US Commission's determinations.** "In 2026 on Laos, Angola, Australia and Norway" left out Thailand, the
+   two steps and what each decided. Now a table of the five final determinations, read on the determinations page of
+   each PDF: 4773 (April 2018) negative for Australia, Brazil, Kazakhstan and Norway; 5180 (April 2021) affirmative
+   for Bosnia and Herzegovina, Iceland and Kazakhstan; 5220 (August 2021) affirmative for Malaysia; 5720 (April 2026)
+   injury for Laos, threat of injury for Angola, Thailand's subsidised imports negligible and that investigation
+   terminated; 5774 (August 2026) injury for Australia and Norway. A last column gives the duty orders that the
+   Department of Commerce published after each (Federal Register of 19 April 2021, 19 August 2021, 16 April 2026
+   and 21 August 2026; none after the 2018 determination and none on Thailand). The purchasers' table now names its two
+   publications and says that 5774 was decided on the record of 5720 (5774, PDF p. 12).
+3. **China's ten-digit polysilicon codes.** "China's 10-digit codes do [separate solar from electronic grade]"
+   contradicted the table beside it. Now: the codes set polysilicon described as solar-grade (2804.6190.12 and .92)
+   apart from other polysilicon above 99.9999999% (2804.6190.19); no code is labelled electronic grade (the saved
+   mirror pages carry no such word for these codes).
+4. **87%.** The production share is a USGS estimate: the column of Mineral Commodity Summaries 2026 carries the
+   estimate mark for both years. The finding now says "USGS estimates put China at 87%", gives the denominator (mass,
+   world excluding the United States) and states the year of Germany's 0.2%. `data/usgs_silicon_metal.csv` said
+   "2025 estimated"; it now says both years.
+5. **The German flow.** "Shrank each year, stopped in the last months of 2022 and has stayed under 1,000 tonnes"
+   mixed two flows. Now: Germany's imports of Chinese origin fell every year from 2019 to 2024 (36,398 to 17 t); the
+   inward-processing part (8,650 of the 8,943 t of 2022) ended in October 2022; what has arrived since is outside
+   inward processing: 375 t in 2023, 17 in 2024, 248 in 2025, 656 in January to October 2026. The builder computes
+   the last month of inward processing and stops if the yearly fall no longer holds.
+6. **The EU duty.** "Stands at 16.8%" left out the 16.3% of one producer, and "unless a new investigation is opened;
+   an interim investigation has been open" blurred two procedures. Now: 16.8% for every producer but one at 16.3%;
+   expiry on 13 August 2027 unless an expiry review is opened, which the Union producers may request until three
+   months before that date (notice C/2026/6045, points 1 to 3); a separate interim review of dumping and injury open
+   since 1 September 2026 (notice C/2026/4547). The source titles carry the acts' own terms again.
+7. **The Charleston plant.** "Buys metal made in the United States" turned a stated commitment into a purchase.
+   Now the two statements to the Commission in full: committed to sourcing domestic metal for "most of its portfolio"
+   (Publication 5720, PDF p. 133), and repeatedly unable to secure enough from domestic sources (PDF p. 127); no
+   volume is public. The link `wpna-domestic-2026` carries the whole sentence.
+8. **The 2026 wafer line.** The finding now gives the line and its definition: CN 3818 00 11, rectangular wafers of
+   a thickness not exceeding 200 micrometres, "so-called photovoltaic wafers" (Combined Nomenclature 2026).
+9. **What refining removes.** "The impurities that matter are fixed by the quartz and the reductants, not by
+   refining" went beyond the sources. Now what they say: refining by oxygen injection removes principally aluminium
+   and calcium and some impurities must be controlled by raw-material selection (Publication 5720, PDF p. 115); iron,
+   phosphorus, titanium and boron are very difficult to remove (US Department of Energy, printed p. 13).
+10. **328,050 against 328,138 tonnes for 2025.** Two readings of one record. The annual table is Eurostat's update
+    of 13 November 2026; the monthly files were read on 16 December 2026. Compared month by month and origin by
+    origin, they differ in January, February, March and May 2025 only: Norway +103,600 kg, Australia -21,987 kg, the
+    United States +5,535 kg, Brazil +850 kg, Türkiye +29 kg, in all +88,027 kg. A note under the EU table says so;
+    the figures are in `data/sourcing_evidence.json` (`comext_revision_2025`) and the builder stops if the gap is no
+    longer that revision. A second difference was found and removed: the monthly files record the United Kingdom as
+    a member state until January 2020, so the monthly tables left its 2,898 t of 2019 and 98 t of January 2020 out of
+    imports from outside the EU and counted them among arrivals from member states. `pull_silicon_sourcing.py` now
+    counts the United Kingdom as outside the EU-27 in every month, as the annual table does, and 2019 to 2024 agree
+    to the kilogram (a builder check). Figures that moved: EU imports of 2019 335,415 to 338,312 t and of 2020 326,218
+    to 326,316 t; China's share of EU import mass in 2019 14.4% to 14.3%; Germany's 2019 imports from outside the EU
+    136,524 to 137,644 t and China's share of them 26.7% to 26.4%; Germany's arrivals from member states in 2019
+    118,567 to 117,447 t.
+11. **Layer 3.** "Counts documents found" was wrong: it counts links, 66 from 47 documents. Said so.
+12. **The plant count.** "Six plants of five companies in four countries" counted Holla, whose owner's 2010
+    statement is about silicon metal in general and whose owner testified in 2018 that its metal suited silicones,
+    not polysilicon (Publication 4773, PDF p. 155). Now five plants of four companies in four countries, with Holla
+    listed in the table and marked outside the count (`counted: false`); the builder checks the count.
+13. **92%.** The filing's sentence gives no year, basis or source for the share (SIA filing, p. 6). The callout says
+    so and reads "92%", the filing's figure; a dated note is added to the addendum of 24 November, which is kept as
+    filed.
+14. **29,787 against 29,788 tonnes.** "The monthly files reproduce the regulation's own totals" printed the files'
+    figure as the regulation's. The files give 12,016.5 t outside inward processing and 17,770.9 t under it, 29,787.4
+    t in all; Table 3 prints 12,017 and 17,771, the next whole tonne above each, and their sum 29,788. The page now
+    gives both and the reason, and the builder checks it. For Norway the files give 185,339.9 t and Table 5 185,342;
+    that two-tonne difference is not explained and is not on the page.
+15. **"The wafers inside them", "data wall".** Left as written: a wording preference. The sentence states that no
+    sourced factor converts chips to wafer area and names what would close the gap.
+
+Checked by script against the saved texts: every quotation of `data/sourcing_evidence.json` and
+`data/sourcing_links.json`, and the new figures and determinations. Tests: three added (the two readings agree for
+2019 to 2024; the determinations table; the plant count).

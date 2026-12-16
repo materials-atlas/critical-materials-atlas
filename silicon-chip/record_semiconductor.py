@@ -1,4 +1,4 @@
-"""Build the silicon-to-chip evidence review (rebuild of 13 December 2026).
+"""Build the silicon-to-chip evidence review (rebuild of 13 December 2026, revision of 16 December 2026).
 
 Reads, all inside this folder:
   data/eu_trade.json, data/prodcom.json      EU trade and sold production (from pull_comext_tables.py)
@@ -7,6 +7,8 @@ Reads, all inside this folder:
   evidence_inputs.json                        sources, quotations and transcribed figures
   out/silicon_stages.json                     the archived BACI extract (trade appendix)
   article.html.in                             the page as a string.Template
+  data/sourcing_links.json, data/sourcing_evidence.json, data/silicon_trade_monthly.json,
+  data/mirror_exports.json, data/code_resolution.json   the sourcing section (see sourcing_section.py)
 Writes silicon-chain.html, out/semiconductor_chain.json and out/semiconductor_tables.zip.
 Stops (SystemExit, plain message) when a sentence on the page would no longer match the numbers.
 Run from the repository root: python silicon-chip/record_semiconductor.py
@@ -20,7 +22,11 @@ import json
 import os
 import re
 from string import Template
+import sys
 from zipfile import ZipFile, ZipInfo
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sourcing_section as sourcing  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out", "semiconductor_chain.json")
@@ -33,7 +39,7 @@ PRODCOM = os.path.join(HERE, "data", "prodcom.json")
 PLANTS = os.path.join(HERE, "data", "plant_register.csv")
 USGS_SI = os.path.join(HERE, "data", "usgs_silicon_metal.csv")
 EVIDENCE = os.path.join(HERE, "evidence_inputs.json")
-BYLINE_DATE = ("2026-12-13", "13 December 2026")
+BYLINE_DATE = ("2026-12-16", "16 December 2026")
 
 POLYSILICON_FORECAST_BY = "TECHCET"      # SIA filing, Figure 1: "Source: TECHCET, estimates for photovoltaic (PV) based upon BloombergNEF installation forecasts."
 TRADE_CATEGORIES = {
@@ -1024,7 +1030,14 @@ def write_csv(bundle, name_, columns, rows):
     bundle.writestr(entry, text.getvalue().encode("utf-8"))
 
 
-def tables_zip(data, baci, eu):
+def sourcing_values(trade, R):
+    """The sourcing section: figures (with their checks) and the names the template fills."""
+    links, evidence, monthly, mirror, codes = sourcing.load()
+    S = sourcing.evaluate(links, evidence, monthly, mirror, codes, trade, R["usgs_cn_si_2024"])
+    return S, sourcing.page_values(S, R)
+
+
+def tables_zip(data, baci, eu, S=None):
     fab = data["fab_capacity_share"]
     regions = ("US", "Europe", "Japan", "Korea", "Taiwan", "China", "Other")
     by_type = data["fab_capacity_by_type_2025"]
@@ -1066,6 +1079,23 @@ def tables_zip(data, baci, eu):
             for m, r in w["members"].items():
                 w_rows.append((code, f"{w['first_month']} to {w['last_month']}", "importer", m, r["kg"], r["eur"]))
         write_csv(bundle, "doped_silicon_2026.csv", ("cn8", "period", "breakdown", "country", "kg", "eur"), w_rows)
+        if S is not None:
+            write_csv(bundle, "sourcing_links.csv",
+                      ("id", "buyer", "buyer_country", "seller", "seller_country", "product", "stage", "relation", "period", "share_or_volume",
+                       "words_of_the_source", "class", "source", "locator", "url", "plant_in_europe", "names_china"),
+                      ((l["id"], l["buyer"], l["buyer_country"], l["seller"], l["seller_country"], l["product"], l["stage"], l["relation"],
+                        l["period"], l["share"], l["quote"], l["class"], S["links"]["sources"][l["source"]]["title"], l["locator"],
+                        S["links"]["sources"][l["source"]]["url"], l["europe"], l["china"]) for l in S["links"]["links"]))
+            si_rows = []
+            for y in S["periods"]:
+                label = y if y != S["ytd_year"] else S["ytd_label"]
+                for o, r in S["si_eu"][y]["by_origin"].items():
+                    si_rows.append(("EU-27", label, o, r["kg"], r["eur"], r["ip_kg"]))
+                for imp, years in S["si_members"].items():
+                    for o, r in years[y]["by_origin"].items():
+                        si_rows.append((imp, label, o, r["kg"], "", r["ip_kg"]))
+            write_csv(bundle, "silicon_metal_imports_by_importer_and_origin.csv",
+                      ("importer", "period", "origin", "kg", "eur", "kg_under_inward_processing"), si_rows)
         with open(PLANTS, encoding="utf-8") as f:
             entry = ZipInfo("plant_register.csv")
             entry.create_system = 0
@@ -1073,7 +1103,7 @@ def tables_zip(data, baci, eu):
         sources = [(key, s["title"], s["year"], s["url"]) for key, s in data["sources"].items()]
         write_csv(bundle, "sources.csv", ("source", "title", "publication_year", "url"), [*sources, baci_src])
         readme = """Silicon-to-chip study evidence tables
-Critical Materials Atlas, 13 December 2026
+Critical Materials Atlas, 13 December 2026, revised 16 December 2026
 
 The CSV files use UTF-8. Join the source column to sources.csv, or see evidence_inputs.json in the study folder.
 
@@ -1096,6 +1126,13 @@ doped_silicon_2026.csv: CN 3818 00 11 (photovoltaic wafers) and CN 3818 00 19 (o
 September 2026, by declared origin and by importing member state.
 
 plant_register.csv: plants in Europe by stage, with status, capacity and output where published, class and source.
+
+sourcing_links.csv: documented sourcing links of the silicon chain (data/sourcing_links.json), one row per link:
+buyer, seller or origin, product, period, share or volume as stated, the words of the source, class of evidence.
+
+silicon_metal_imports_by_importer_and_origin.csv: Eurostat Comext monthly files summed by year, CN 2804 69 00,
+EU-27 and each member state, imports from outside the EU by declared origin, with the mass under inward processing
+(value in EUR for the EU-27 rows only).
 """
         entry = ZipInfo("README.txt")
         entry.create_system = 0
@@ -1198,14 +1235,17 @@ def build():
     trade, prod, ev, plants, usgs, baci = load()
     R = evaluate(trade, prod, ev, plants, usgs)
     V = page_values(R, ev, trade, prod)
+    S, V_sourcing = sourcing_values(trade, R)
+    V.update(V_sourcing)
     with open(TEMPLATE, encoding="utf-8") as f:
         template = Template(f.read())
     article = template.substitute(V)
     data = evidence_json(R, ev)
+    data["three_layers"] = sourcing.json_block(S, R)
     article = render_static_tables(article, data, baci)
     check_polysilicon_forecast(article, data)
     check_page(article)
-    bundle = tables_zip(data, baci, trade)
+    bundle = tables_zip(data, baci, trade, S)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)

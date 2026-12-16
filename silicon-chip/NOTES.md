@@ -1,5 +1,20 @@
 # Semiconductor-chain interpretation notes
 
+## Second reading, 16 December 2026
+
+A statement that a record is silent has to be re-tested each time documents are added: "no document gives a
+qualification time" was true on 13 December and false three days later, when the trade authority's purchaser surveys
+were in the folder. Two readings of the same statistic (an annual table and a sum of monthly files) are compared to the
+kilogram before either is printed; a difference is a revision, a rounding or a change of country composition, and
+the page says which.
+
+## Revision of 16 December 2026
+
+The page of 13 December read supply from production shares and customs origins; that reading is superseded where the
+page now sets a third layer beside them, the documented sourcing links of named buyers, and reads the customs record
+by member state, month and procedure. A share of world production is kept as what it is, a statement about where a
+stage is made, and is no longer left to stand for who depends on whom.
+
 ## Rebuild of 13 December 2026
 
 The interpretation below, of 24 November 2026, read the chain from world estimates and left the second question (how
@@ -53,3 +68,5 @@ statistics published both, wafers by diameter, for 2017 and 2018 only.
 5. Put years, units, scope, and forecast status beside every measure.
 6. Extend the period as far as comparable evidence permits; show gaps rather
    than splicing incompatible measures into a false history.
+7. Before reading a production share as exposure, look for the buyers' own records (company reports, trade-remedy
+   questionnaires, regulators' findings) and count them, silence included.
