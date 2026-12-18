@@ -114,3 +114,91 @@ sentence would read, to the site's fact check, as a top-miner share other than t
 - No conversion of trade weights to magnesium content.
 - No estimate of stocks, of the effect of an interruption, or of substitution.
 - No expert review.
+
+## Rebuild of 16 December 2026
+
+The page now opens with the question it answers and a three-sentence answer, and adds European sections built on
+records fetched on 16 December 2026. Every figure on them is computed by `record_magnesium.py` from the files in
+`data/` (see `data/README.md`); the builder stops when a sentence no longer matches them (`check_europe`). The world
+sections of 29 November 2026 are kept under their own heading.
+
+### What was added, and from which evidence
+
+| Addition | Evidence | Class |
+| --- | --- | --- |
+| EU imports by eight-digit line, origin, member state and month, 2019 to October 2026, with exports and unit values | Eurostat Comext DS-045409, update of 16 December 2026 | official statistic |
+| Finest customs split of heading 81.04 in six schedules, with what each line still mixes | WCO HS 2022; CN 2026 and 2027; TARIC; US Census import codes 2026; Japan's tariff of 3 December 2026; China's 2026 dual-use licence catalogue | legal text |
+| Magnesium content of the metal imports on stated grade-mix scenarios | CN legal minimum; industry-association study (2017) table 35; producers' specifications; SCRREEN3 factors | Modelled |
+| Magnesium inside imported aluminium alloys (by form: slabs, billets, other), semi-finished aluminium, aluminium goods and cars, one factor at a time | Aluminum Association composition limits; industry-association study (2017) tables 38, 39, 42, 45 to 47; JRC vehicle study (2021); the aluminium note's import table | Modelled |
+| Goods with no sourced factor, with their import size | Comext | official statistic |
+| Register of plants in and near the EU, capacity kept apart from output | USGS yearbooks 2002 to 2023; Magontec reports 2024 to 2026; Speira, Crown Metals, Almamet pages; Commission Decisions 2025/840 and 2026/2349; German inventory report 2025; BGS; industry-association survey | official statistic; legal text; company statement; press report |
+| PRODCOM sold production of three magnesium products | Eurostat DS-059358 and DS-059367, update of 15 December 2026 | official statistic |
+| 41 documented sourcing links (`data/sourcing_links.json`) and the Community's anti-dumping cases of 1995 to 2003 | Regulations 1347/96, 1002/98, 2402/98, 2315/2000, 579/2003; US Federal Register; company reports; DERA (2019); association statements; press | as stated per link |
+| Three-layer table (world production, EU imports, documented links) and the `three_layers` block of `out/magnesium_chain.json` | the above | as stated |
+| Monthly record of 2021 (chart and table) | Comext | official statistic |
+| Cross-check against SCRREEN3, SCRREEN2, RMIS and the material system analyses of 2015 and 2023 | SCRREEN3 factsheet as served on 16 December 2026 (temporary version); RMIS dashboard and recycling indicators; MSA reports | as stated |
+
+### Disposition of the claims of the page of 29 November 2026
+
+| Claim of the page of 29 November 2026 | Check made on 16 December 2026 | Disposition |
+| --- | --- | --- |
+| Heading: China 88% of primary magnesium, and the EU, Japan, South Korea and India buy 88% or more of their pure magnesium from China. | USGS 88% (2024) stands. BACI gives the EU 88% from China in 2024; Comext, the EU's own record, gives 95% for 2024 and 93% for 2025. | **Qualified**: the heading is the owner's decision and stays; the page now prints both figures and says the European sections use Comext. A new heading is proposed in the report of this rebuild. |
+| Finding: four large importers bought most of their pure magnesium from China; the EU 88%. | As above. | **Qualified**; Comext figure added beside the BACI one. |
+| "By weight in the three primary forms, the EU bought 92% of its 118 thousand tonnes of imports from China in 2024" (BACI). | Comext: 136 thousand tonnes, 96% from China, in 2024. BACI reconciles each flow with the exporter's report. | **Qualified**: both printed, with the reason they can differ. |
+| "By weight, the EU bought 111 thousand tonnes ... from China in 2020, 115 thousand in 2021 and 139 thousand in 2022" (BACI). | Comext: 140, 150 and 188 thousand tonnes. | **Qualified**: Comext figures added beside BACI's. |
+| "Yearly totals cannot show the weeks of a shortage". | The monthly record now on the page shows a 42% fall from September to October 2021 and a peak in January 2022. | **Supported**, and answered with the monthly record. |
+| "Magnesium inside aluminium alloys, castings and finished goods is not counted." | Still true of customs records. | **Supported**; an estimate (Modelled) is now given, with the goods for which no factor exists. |
+| "The EU met its own needs for the mineral [magnesite] in 2016 to 2020" (SCRREEN2). | Comext: the EU imported 72 thousand tonnes of magnesite from outside the EU in 2025, 91% from Turkey; SCRREEN2's import reliance of 0% is a net figure. | **Supported** as SCRREEN2's figure; Comext imports added. |
+| "SCRREEN2 puts China at 97% of EU supply ... average EU use at 121 thousand tonnes a year" (2016-2020). | SCRREEN3 (2020-2024): 96%, 130,642 t; this page reproduces its method at 133 thousand tonnes. | **Supported**, with the newer edition beside it. |
+| "Europe has had no primary magnesium output for years, and the sources disagree on when it ended." | USGS 2002: Marignac closed 2 July 2002, leaving the EU with no primary production; Porsgrunn (Norway) closed April 2002, casthouse 2006. | **Supported**, with dates added. |
+| Pidgeon inputs per kg of magnesium ("a modern Pidgeon plant"). | SCRREEN3 repeats them, citing the same 2013 study. | **Supported** as an industry-association study's figures; not used in any calculation. |
+| US-only figures. | Unchanged sources. | **Supported**; kept, labelled as US figures. |
+| All other world figures and quotations of 29 November 2026. | Not re-opened except where named above. | **Supported** as of 29 November 2026. |
+
+### Not found, refused or left open (16 December 2026)
+
+- US International Trade Commission reports (purchaser surveys, substitutability): hts.usitc.gov and usitc.gov refused
+  plain requests (HTTP 403). European Parliament answers on the 2021 shortage: the document server refused. SEC filings
+  of Luxfer and ICL: refused (undeclared automated tool). Not worked around.
+- No public record of which alloys the EU imports under 8104 19, of the split of 8104 30 between pure granules and
+  alloy turnings, of the alloy mix of imported aluminium slabs, billets and sheet, or of a magnesium factor for vehicle
+  parts, cycle parts and electronics.
+- No recycling plant publishes a yearly output figure. The material system analyses' dataset is restricted.
+- US import statistics in content kilograms (8104.19, 8104.30, 8104.90) need a Census API key, which is not used.
+
+### Second reading, 16 December 2026
+
+An errors-only reading of the page text raised fifteen points; each was checked against the data files, the saved
+sources and the builder.
+
+| # | Sentence | Disposition |
+| --- | --- | --- |
+| 1 | "moving one line at a time ... gives 127 to 131 thousand tonnes". | **Corrected with the figures.** One line at a time gives 127.9 to 130.3; all three lines together 126.7 to 131.3 (the table's last row). Both now printed; test added. |
+| 2 | Inside goods: "of which 12% came from China". | **Corrected.** The 12% is the magnesium in goods declared as made in China, not the origin of the magnesium; now worded so in the answer, the findings and the table. |
+| 3 | "Most of this magnesium came from outside China ... 12% of the magnesium inside these goods came from China". | **Corrected.** Declared origin is where a good was made; where the magnesium in it was first made is not recorded, and China made 88% of primary magnesium in 2024. The sentence now says that most of the goods were made outside China, and why that does not place the magnesium. |
+| 4 | Carmakers "do not buy magnesium themselves, because it reaches them inside parts". | **Partly corrected.** Reuters wrote that carmakers "do not ordinarily purchase large quantities of magnesium themselves" and that part makers rely on it; the page now quotes it, and adds ZF's statement. |
+| 5 | "the one disturbance on record ... a 42% fall ... a 4-fold rise". | **Partly corrected.** The fall is 42.3% on the unrounded months (8.6 to 4.9 thousand tonnes rounds to 43%); kept, and tested. "The one disturbance on record" became "the disturbance of the autumn of 2021"; the fold became the figures, 1.61 euros a kilogram in January 2021 to 6.71 in December. |
+| 6 | "Yearly totals cannot show the weeks of a shortage; the monthly record below can." | **Corrected.** Monthly customs data show when imports fell and recovered, not stocks; reworded. |
+| 7 | "customs values lag spot prices because of contracts". | **Corrected.** No source read gives the reason; the clause is replaced by the dated fact: the unit value peaked in December 2021, after the mid-October high of the European price range in the USGS yearbook. |
+| 8 | Title: "buy 88% or more of their pure magnesium". | **Kept.** The title is fixed; the deck and the market table give the year (2024) and the basis (imports by weight). |
+| 9 | "The aluminium industry took part in neither step." | **Corrected.** The Commission's finding (Regulation 1002/98, recitals 52-53) concerns the original investigation only; now said so. |
+| 10 | Magontec "began to sell Chinese primary alloy in Europe" in the second half of 2025. | **Corrected.** Magontec writes that it began importing through 2025 from a new supplier in China and shipped about 700 t of primary magnesium to European die casters in the six months to December 2025, up from zero in 2024; both statements are now given as such. |
+| 11 | Definition of the links (named buyer or plant in Europe). | **Corrected.** 34 of the 41 concern a plant or market in Europe; others are outside Europe, some concern whole markets or leave a party unnamed, and 13 record silence. The definition now says so. |
+| 12 | Deck: the United States "bought 2% of its pure magnesium from China". | **Corrected.** Now "2% of its imports of pure magnesium from China in 2024, by weight" (BACI). |
+| 13 | "World trade counts re-exports twice". | **Corrected.** Now: a shipment is counted each time it crosses a border. |
+| 14 | "the metal and the mineral are made in different provinces from different rocks". | **Corrected.** Now: the metal is smelted from dolomite mainly in Shaanxi and Shanxi; magnesite is mined, and made into magnesia, mainly in Liaoning (USGS, SCRREEN2). |
+| 15 | "None of the plants read publishes a yearly output figure; one gives an upper bound." | **Corrected.** Now names the register and the bound: Speira, Töging am Inn, "up to 4,500 tonnes of magnesium every year". |
+
+Points checked as well:
+
+- **Bell (2017), Table 42** (printed p. 69), read again from the page image because the text extraction shifts the
+  columns: buildings 0.8%, automotive 1.0%, aerospace 2.0%, truck, rail and marine 1.0%, cans 1.6%, other packaging
+  (foil) 0.5%, machinery 1.0%, electrical cable 0.1%, other electrical 0.1%, consumer durables, other and destructive
+  uses 0.5% each; weighted average 0.9% on 11,728 kt of shipments (the rows add to 11,729). Every factor the page cites
+  to Table 42 matches: cable 0.1% (wire 7605 and cables 7614), the 0.9% average (plates 7606 central; the study's own
+  factor for imported alloys), cans 1.6% (7612 and the slab central case), foil 0.5% (the 7607 high case). No number
+  changed. Test added.
+- **Cars at eight digits.** The 26 CN lines of heading 8703 requested are exactly the lines of the Combined
+  Nomenclature (2026 text) other than 8703 10 11 and 8703 10 18, vehicles for snow and golf cars; Comext returned all 26
+  for 2025, adding to 4,380,512 cars from outside the EU, 1,018,627 (23.3%) from China. Used cars and motor caravans are
+  included, at the same factor per car. No number changed. Test added.

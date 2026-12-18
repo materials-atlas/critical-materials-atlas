@@ -100,3 +100,104 @@ share other than China's 34% of 2024.
 - No share of by-product supply attributable to zinc smelting is computed; the sources give none.
 - Zinc oxide (2817), zinc dust (7903) and zinc-bearing residues (2620) are not covered.
 - No model of stocks, substitution or time; nothing is said about the effect of an interruption.
+
+## Rebuild of 16 December 2026
+
+The page now opens with the question it answers (where the EU gets its zinc, and how far that supply depends on
+China) and a three-sentence answer, then a findings list with the class of each figure, then the European record.
+The world sections of 29 November 2026 are kept below, unchanged in their figures and checks, under the heading
+"The world picture", each table and chart now saying the question it answers. Every European figure is computed by
+`record_zinc.py` through `europe_section.py` from the files in `data/` and is stopped by a check when a sentence
+would no longer match.
+
+### What was added, and from which evidence
+
+| Added | Evidence | Class |
+| --- | --- | --- |
+| EU-27 imports and exports by stage (concentrate, metal, alloys, residues, spelter, oxide, scrap, dust, articles), origin, member state, month, procedure, 2019 to October 2026 | Eurostat Comext bulk files, file date 14 December 2026 (`data/eu_*.csv`) | official statistic |
+| Zinc content of the concentrate trade on stated grade scenarios (45.4% to 55.9%), with a conversion table | Comext mass; Boliden 2025 mine grades | Modelled |
+| Value per kilogram by origin as a grade signal | Comext | official statistic |
+| EU smelter output by country 2020 to 2024, EU mine output by country 2020 to 2024 | USGS Minerals Yearbook 2024, 13 country chapters and Greece | official statistic (partly estimates) |
+| Register of 11 smelters and recyclers: status with dates, capacity apart from output, inputs | USGS facilities tables; Boliden, Glencore, Nyrstar, Stalprodukt, Befesa documents | official statistic; company statement |
+| EU zinc metal balance (output + imports − exports) | USGS; Comext | computed |
+| PRODCOM sold production of unwrought zinc and its anomalies (Italy; Finland 2024 in the wrong unit) | Eurostat PRODCOM | official statistic |
+| The record of 2021 to 2026: dated statements, monthly metal imports, new origins in 2022, the stop at Budel | Nyrstar releases (10), Glencore 2025 report; Comext monthly | company statement; official statistic |
+| Treatment-charge figures of two operators, one of which points the other way | Stalprodukt half-year report 2025; Boliden 2025 | company statement |
+| Zinc inside imported hot-dip coated steel, one-at-a-time and all-low/all-high ranges; goods without a sourced factor with their import size | Comext goods lines; thyssenkrupp and ArcelorMittal coating tables; Regulation (EU) 2022/1395 for scale | Modelled |
+| Finest customs split of every line used (CN8, TARIC, US HTS, Japan, China) | CN list, TARIC (Northern Ireland service), US 2026 code file, Japan tariff of 3 December 2026, hsbianma.com | legal text |
+| Three layers by stage; 18 documented sourcing links (`data/sourcing_links.json`) | company documents; Regulations (EU) 2017/1444 and 2022/1395; Comext | company statement; regulator's finding; inference from trade |
+| Cross-check with SCRREEN (2023) and RMIS | SCRREEN zinc factsheet; RMIS data service | reference source |
+
+### Disposition of the claims of 29 November 2026
+
+- World mine, smelter, history, concentrate and metal trade, six-market exposure, by-products, fees, forecasts,
+  uses, United States and EU criticality figures: **Supported**, kept as they were (the builder's checks unchanged).
+- Opening "Finding." paragraph: **Qualified**, now "World finding." under "The world picture", after the EU answer.
+- "In 2022 three European zinc smelters were closed or idled, by company statements reported by USGS": **Supported**,
+  kept with a dated note; the record after 2022 (Auby's restart in March 2023, Nordenham's in the first quarter of
+  2024, Budel's stops of 2024 and 30 November 2026, Portovesme's zinc line suspended in the fourth quarter of 2024)
+  is added from the companies' own statements.
+- "What remains open": **Replaced**; concentrate content is now Modelled for EU trade, and zinc oxide, dust and
+  residues are covered for the EU.
+- Not done list ("Concentrate trade is not converted to zinc content"; "Zinc oxide (2817), zinc dust (7903) and
+  zinc-bearing residues (2620) are not covered"): **Replaced** for EU trade; world trade by gross weight is unchanged.
+- Title (h1) and deck: **kept** as the owner's decision; a new title is proposed separately.
+- Chokepoint block: **kept**, keys and `mechanism` unchanged.
+
+### Corrections found in the sources while rebuilding
+
+- Eurostat's CN.txt prints "less than 98,95 %" for 7901 12 90 and "tinned" for 7212 30 00; the TARIC legal texts read
+  "less than 98,5 %" and "otherwise plated or coated with zinc". The legal texts are used.
+- SCRREEN gives the EU's extraction-stage import reliance as 56% in its table and 71.5% in its text (2016 to 2020).
+- PRODCOM: Italy's sold production of unalloyed zinc (455 thousand tonnes in 2025, at 0.79 euros a kilogram) is not
+  supported by USGS (primary output zero, estimate, since 2022) or by Glencore; Finland's 2024 entry (302,246 kg) is
+  Kokkola's 302 thousand tonnes in the wrong unit.
+- Glencore reports the suspension of Portovesme's zinc line in the fourth quarter of 2024; USGS estimates Italy's
+  primary zinc output at zero from 2022. Both are printed.
+
+### Not found or not opened (16 December 2026)
+
+- US Census trade data service (zinc content of US concentrate trade): asks for a key.
+- KCM (Plovdiv, Bulgaria) web site: refused (certificate does not match the host).
+- Copper Development Association pages on brass composition: refused (HTTP 401).
+- Plant-level output of Asturiana, Nordenham, Portovesme, Balen, Budel and Auby: the companies report by group.
+- A sourced zinc content for cars, tyres, primary cells, brass, wire, tubes, electrolytic and aluminium-zinc coated
+  steel: none found open; these goods are listed on the page with their import size.
+- Grade of imported concentrate by origin: no EU, Japanese or Chinese record.
+- The Eurostat dissemination API for Comext (DS-045409) answered every member-state request with HTTP 504; the bulk
+  files were used, with the United Kingdom counted outside the EU in 2019.
+
+### Not done
+
+- No model of stocks, substitution or time; nothing is said about the effect of an interruption.
+- The world sections keep BACI V202601 (trade to 2024) and are not converted to zinc content.
+- Odda (Norway) is in the plant register but outside every EU-27 total.
+
+### Second reading, 16 December 2026
+
+Each item was checked against `data/`, the saved sources and the builder. Corrections are made in `europe.html.in`,
+`article.html.in`, `europe_section.py`, `record_zinc.py` and `data/`; `test_second_reading_figures` holds the corrected
+numbers.
+
+| Sentence | Disposition |
+| --- | --- |
+| Answer: Nyrstar names “Chinese overcapacity” ... as the pressure under which it stopped zinc production at Budel | **Right.** The words are from the release of 24 September 2026 opening the review, and concern the whole Western smelting industry; the release of 26 November 2026 gives energy costs and market conditions as the reason for the stop. Both are now quoted, dated and attributed; neither is stated as a finding. The stop statement is added to the table of Nyrstar statements. |
+| "The difference was met from imported concentrate and from stocks" | **Right.** No source gives stocks. Now: the 1.50 million tonne gap against the 4.1 million tonnes of concentrate imported (USGS; BACI 4.08), which at 45.4% to 55.9% zinc holds 1.9 to 2.3 million tonnes (Modelled); the builder checks that the low end exceeds the gap. |
+| "Of 18 sourcing links ... 13 name a seller, origin or owner and 6 state none" | **Right.** 13 and 6 made 19. A seller recorded as "none named (steel recycling furnaces)" was counted as named, and a contract naming no seller was counted in neither group. Rule corrected in `europe_section.py`: 12 and 6. |
+| Italy: 455 thousand tonnes; USGS zero "from 2022", secondary "about 130 thousand" | **Partly right.** Now 455.5 (as in the table), primary zero in 2022 to 2024 and secondary 130 thousand tonnes in 2024, both USGS estimates. |
+| "Measured: ... smelter and mine output by country (USGS, partly estimated)" | **Partly right.** The estimates were disclosed; the heading now reads "Recorded by the sources" and says USGS marks some figures as its estimates. |
+| "USGS publishes smelter output by country only to 2022" | **Right.** True of the world table; the country chapters used for the EU run to 2024. Corrected in the chart note and in "What remains open". |
+| "374 thousand tonnes of concentrate went on from Belgium to the Netherlands and 244 ... to France" | **Partly right.** The figures are arrivals recorded by the Netherlands and France from Belgium in 2025; they do not show onward movement of imports. Rewritten as recorded, with each smelter beside its country. |
+| "the fall sits in Germany (165 to 0 thousand tonnes) ... the year Budel stood" | **Right.** Germany made 300 tonnes in 2023: now 0.3 thousand. "stood idle". |
+| Title: "... but exported almost none of its metal" | **Wrong; title kept.** China's 11 thousand tonnes of unwrought zinc exported in 2024 were 0.2% of the 6.36 million tonnes its smelters made in 2022 as well as 0.3% of world exports; both now printed, and the builder checks the first. |
+| Suppliers "Canada, Peru, Norway, South Korea, Kazakhstan, Australia, Spain and Japan" | **Right.** The hand list left out Mexico (15% of US imports) and India (20% of Japan's). Now computed: the two largest suppliers of each of the six markets, 2024, by weight. |
+| "ZGH Bolesław contracted about 108 thousand tonnes ... without naming its sellers" | **Right.** Now attributed to the parent, Stalprodukt, whose report names no seller. |
+| "Zinc alloys came almost entirely from Norway (97%)" | **Partly right.** The year was in the sentence; "of the declared mass" added. |
+| "Only the United States records the zinc content" | **Right.** The scope is the four schedules read (EU, US, Japan, China); said so, also for 2620 19. |
+| "four headings that matter here" | **Right.** Three headings (2608, 7901, 7902), four lines in the table. |
+| "What each official source says about the four metals ... differs" | **Partly right.** Not wrong but vague; now says the four metals do not share one source and the table gives each one's main source as USGS states it. |
+
+Two further checks. The bulk files' treatment of the United Kingdom: rows reported by the United Kingdom are dropped and
+the United Kingdom as a partner counts as outside the EU in every year, including 2019; Greece is coded GR in the bulk
+files and is in the set of 27. The legal text of CN 7901 12 90 (97.5% to under 98.5% zinc), which a Eurostat code list
+misprints, matches Implementing Regulation (EU) 2025/1926 (CN 2026). Both hold; nothing changed.

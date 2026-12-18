@@ -182,3 +182,138 @@ headed "Finding of 28 November 2026" and sits at the head of the world sections.
 - No nickel content for EU imports of ore, concentrate and other intermediates.
 - No estimate of how long stocks would cover an interruption, and no estimate of the effect of one.
 - No attribution of the fall in Russian metal imports to any cause.
+
+## Revision of 16 December 2026: nickel and chromium inside stainless steel
+
+The page applied 8% to 12% nickel, the range of Type 304, to every tonne in the EU's stainless lines at 2.5% nickel or more.
+Those lines also hold 200-series grades (201 at 3.5% to 5.5% nickel) and duplex grades (2205 at 4.5% to 6.5%), so the rule
+did not bound the class. The section was rebuilt around the question it answers: how much nickel enters the EU inside
+stainless steel, and from where.
+
+### What was added, and from which evidence
+
+- Every CN8 line of stainless steel with its legal text and nickel class (`data/stainless_lines.csv`, Eurostat CN.txt), and the
+  grades that fall on each side of 2.5% on producers' data sheets (Outokumpu Core, Supra, Forta and Moda ranges; Jindal
+  Stainless 200, 300 and 400 series sheets reproducing ASTM A240).
+- EU-27 imports and exports by line, class, form, origin and member state, 2019 to October 2026, from Eurostat's Comext bulk
+  files (`fetch_stainless.py`); the API refused the requests on 16 December 2026 (HTTP 504). For 2023 to 2025 the bulk files
+  reproduce the API figures of the 13 December table within 0.05%, and the 2025 total and Indonesian figure equal the steel
+  study's.
+- Records of the grade mix: world output by series in 2019 (industry association chart, read from its drawing; later editions
+  are sold under a licence that bars passing them on), China by year (association releases, 2019 to September 2026), Jindal
+  Stainless's sales by series (company statements), an Indonesian trade-press statement, and the findings and statements in
+  the Official Journal acts on cold-rolled and hot-rolled flat products (2015/501, 2021/854, 2021/1483, 2021/2012, 2024/1267)
+  and Regulation (EU) 2026/1384. No act publishes shares by grade; the Commission's questionnaires collect sales by AISI grade.
+- A grade signal from the customs values: by origin, the slope of the quarterly unit-value gap between paired lines on the
+  nickel price (inference; South Korea 7.4, South Africa 8.4, India 6.7, Türkiye 4.8, China 4.5, Taiwan 3.5 points; no reading
+  for Indonesia).
+- Four scenarios of grade mix by origin with one-at-a-time ranges, for nickel and chromium; the lines under 2.5%, the lines with
+  no criterion, tubes (outer bound only) and EU exports treated separately.
+- A cross-check with the Commission's criticality study of 2023, the SCRREEN factsheets of 2023 and 2025 and the Material
+  System Analysis of 2020 (`data/eu_reference_figures.json`).
+
+### Claims of the page of 13 December 2026
+
+| Claim | Checked against | Disposition |
+| --- | --- | --- |
+| "At the 8% to 12% nickel of a common grade, that steel carried 123,000 to 184,000 tonnes of nickel" (findings and section) | Grade compositions; series records; signal | **Replaced** by four scenarios: 91,000 to 124,000 tonnes in 2025 (85,000 to 155,000 with one input moved at a time), Modelled |
+| "...more than the nickel in the ferronickel imports" | Scenarios against the Modelled ferronickel content | **Supported** under every scenario |
+| "At the legal threshold of 2.5% that steel held at least 38,000 tonnes" | No grade in the upper lines holds under 3.5% nickel on the data sheets read, except proprietary grades that straddle the threshold | **Withdrawn**; scenario D (200-series and duplex rich) is the low case |
+| "The upper figure is of the same order as the nickel in unwrought metal imports" | Scenarios against the Modelled metal content | **Qualified**: 68% to 93% of it |
+| "The lines below 2.5% ... held at most 9,000 tonnes" | Legal ceiling | **Supported**; central 0.7 thousand at 0.2% and a low-nickel austenitic case added |
+| "No record gives the mix of grades" | Association, company and regulator records | **Qualified**: no record gives the mix of imports by origin; partial records now listed by origin |
+| "a few lines carry no split" | CN.txt | **Corrected**: 19 of the 67 lines in headings 7218 to 7223 carry no nickel criterion, and the 20 lines for tubes and fittings carry none |
+| Imports in the upper lines 0.92 million tonnes (2023) and 1.53 million (2025); Indonesia the largest origin | Comext bulk files | **Supported**; extended to 2019 to 2026 |
+| Contents table: "Type 304; Type 316L 8.00% to 12.00%; 10.0% to 14.0%" | ASTM A240 as printed by a producer: 304 8.0 to 10.5, 304L 8.0 to 12 | **Replaced** by contents by family with their data sheets |
+| "The Commission's study of 2023 put Russia at 29% ..., without stating the year of that share" and "The study does not state the years behind these figures" | The study, section 2.1.3: "5-year average for 2016-2020, where possible" | **Corrected** |
+| EU import reliance for nickel 75% | Annex 10 (page image): 75% processing, 31% extraction | **Supported**, with the stage and years |
+| EU end-of-life recycling input rate 16% "in the 2023 study" | Material System Analysis 2020, Table 7: 16% in 2016 | **Qualified**: dated 2016; the 47% recycling input rate (old and new scrap) added |
+| "What is not known: the grade mix of imported stainless steel" | as above | **Qualified**: says where the data sit (confidential trade-defence files; licensed association tables) |
+| Byline date and "What is not known (13 December 2026)" | | **Corrected** to 16 December 2026 |
+
+### Findings of the revision
+
+- The grade mix and the 300-series nickel content move the estimate most, by about the same amount (33,000 and 32,000 tonnes
+  in 2025). The 200-series content moves it by 14,000 tonnes at most; the lines under 2.5% by at most 9,000.
+- The unit-value signal reads South Korea and South Africa as Type 304 against ferritic steel and Taiwan, China and Türkiye
+  nearer to Type 201. It is an inference: incomplete pass-through of the nickel price would also lower a slope.
+- Indonesian slab rose from 60,000 tonnes in 2024 to 316,000 in 2025, nearly all declared in Italy, and was 63,000 tonnes from
+  January to October 2026. Imports in the upper lines fell in the third quarter of 2026; the record does not show why.
+- Chromium in the same imports: 350,000 to 364,000 tonnes in 2025 across the scenarios. The steel study's range (215,000 to
+  369,000 at 10.5% to 18%) would narrow with the family contents; its 18% upper case sits just above every scenario here.
+- The SCRREEN 2025 figures for unwrought nickel and matte equal the Eurostat figures on this page; its ferronickel tonnage for
+  2024 is 6% lower and it applies 25% nickel to every origin. None of the EU sources gives a grade mix.
+
+### Not found, refused or not opened (16 December 2026)
+
+- The industry association's "Stainless Steel in Figures" editions of 2021 to 2026 (sold; the 2020 public edition is the last
+  open one), and its earlier public editions (removed from the site).
+- The non-confidential files of the trade-defence cases (EU Login), Aperam's monthly alloy surcharges (e-mail form), the
+  Outokumpu surcharge history (one month published), Acerinox's management report (bot challenge), the Nickel Institute's
+  pages (HTTP 403), the Indian association's data (sign-in), and the US and Chinese national tariff lines that split stainless
+  flat products more finely (refused or behind a form).
+- Comext's API for the stainless requests (HTTP 504); the bulk files were used.
+
+### Not done
+
+- No estimate for tubes, pipes and fittings beyond a scale at Type 304 (not a bound: Type 316 holds more), and none for nickel inside machinery and vehicles.
+- The signal is not computed for origins without paired lines and is not used where it fails its three tests (Indonesia: 25 thousand tonnes matched, slope -0.4 points, not used).
+
+### Second reading, 16 December 2026
+
+Each sentence questioned in a second, errors-only reading of the page text was checked against the data files, the
+saved sources and the builder. 8 were correct and fixed, 7 partly correct and fixed in the part that was right, none
+wrong.
+
+1. "Indonesia mined 62% of nickel in 2024 and exported almost none of it as ore." **Partly correct.** True on USGS's
+   revised 2024 figure (2026 edition; 59% in the first estimate, shown in the mine table). The finding of 28 November
+   now states the basis (nickel content, USGS's revised figure) and the 167 tonnes of ore in the customs record. Title
+   unchanged.
+2. "With the contents set out below, the metal ... carried about 218,000 tonnes." **Partly correct.** The 99% for
+   unwrought metal is the legal floor for nickel plus cobalt (cobalt up to 1.5%), applied to nickel. Now stated as an
+   assumption in the bullet and both tables; the low case of the metal is now the legal floor for nickel itself, 97.5%
+   (`data/practice.json`, `nickel_floor`): range 132,200 to 135,600 t (was 134,200 to 135,600). Central figures
+   unchanged (218,000 and 252,000; Russian share 26% and 36%). Test added.
+3. "World trade in 2024, thousand tonnes gross weight." **Correct.** BACI is customs net weight. Fixed in three
+   captions, the Netherlands note, the ore row of the customs table and the chart label.
+4. "The 300-series, the standard 200-series and duplex grades all fall above" 2.5% nickel. **Partly correct.** Lean
+   duplex 2101 falls below and J204 on either side (the page's own grade table). The bullet now names the grades on each
+   side.
+5. "The same steel carried 350 to 364 thousand tonnes of chromium." **Correct.** The nickel range is for the upper lines,
+   the chromium for all lines of headings 7218 to 7223. Now: "All the stainless steel imported under headings 7218 to
+   7223, 2.05 million tonnes, carried ...". Test added.
+6. "The records show in Finland a refinery fed by Russian matte." **Correct.** Customs shows the matte declared in Finland;
+   no record names the receiving plant. Rewritten.
+7. "The share of refined nickel made in Indonesia ... runs from 42% to 61%." **Correct.** The figures are of different
+   measures and years. Now: 42% of primary nickel in 2023 (USGS), 45% of refined output in 2025 (IEA), 61% of "refined
+   nickel output" in 2024 (OECD citing a newspaper).
+8. Tubes and fittings "would carry 19 thousand tonnes if they were all Type 304; that is an outer bound." **Correct.**
+   Type 316 holds more nickel, so it is not a bound. Now a scale at 8.1%, more with 316, less with ferritic.
+9. Netherlands: "USGS lists no primary nickel production there, so that tonnage is counted a second time." **Partly
+   correct.** No production means the exported metal was made elsewhere; it is counted twice where its arrival was also
+   recorded as trade. Reworded.
+10. Glencore and Nikkelverk. **Partly correct.** Now "Glencore reports" for its Integrated Nickel Operations (Sudbury,
+    Raglan, Nikkelverk), with the 2024 figure, 98,400 t, which equals USGS's Norwegian refinery output.
+11. "8% to 12% nickel, the range of Type 304." **Correct.** The grade table gives 8.0% to 10.5%. Now "a range wider than
+    the 8.0% to 10.5% of Type 304".
+12. "The EU's nickel lines add nothing to the world codes." **Correct.** Waste and scrap is split into two CN8 lines,
+    as the section on the lines says. Bullet fixed.
+13. "EU trade runs to September 2026." **Partly correct.** Nickel products run to September, stainless steel to October
+    2026; both now stated from the data.
+14. "Indonesia ships almost nothing in the lower lines ..., so the method gives no reading for it." **Correct.** A slope
+    is computed (-0.4 points, standard error 0.9) on 25 thousand tonnes matched, under the 50,000-tonne test, and not
+    used. Now stated; builder stops if Indonesia passes the test. Test added.
+15. "The 2024 difference of a few dozen tonnes is a later revision." **Partly correct.** The difference is 136 t (143,980
+    against 143,844); that it is a revision is likely but not shown. Fixed in `data/eu_reference_figures.json`.
+
+Further checks of this reading:
+
+- The scenario table, the per-origin contents and the chromium paragraph were recomputed from `data/grade_mix.json` and
+  the Eurostat files: 2025 nickel in the upper lines A 124, B 101, C 94, D 91 thousand tonnes; chromium in all lines
+  under B 353 (A 364, C 350, D 350), 17.2% of the weight; one at a time under B, lower lines 21, 300-series 25, grade
+  mix (A against D) 15. All as printed; a test now reads the 2025 row of the table and the chromium sentence against
+  the computation. The rule of scenario D said its 1.5% duplex was the highest share recorded: it is the highest of the
+  full years (January to September 2026 gives 1.6%); `data/grade_mix.json` says so.
+- The atlas's chromium study now prints this study's chromium figures for the same imports (350 to 364, 353 under B),
+  read from `out/nickel_chain.json`; its tests check the two pages agree.
+- The page template had lost the favicon links of the published head; restored in `article.html.in`.

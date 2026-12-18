@@ -1,7 +1,7 @@
 # Molybdenum: interpretation notes
 
-Superseded on 29 November 2026 by the evidence review. See [PRODUCTION.md](PRODUCTION.md) for the audit of the
-earlier claims and [README.md](README.md) for the method. The earlier reading, that molybdenum is a diversified,
-low-concern supply whose main interest is superalloys, is not carried forward: the page now reports mine shares from
-three sources that disagree on China, trade by weight at each stage, each importer's own suppliers, the export
-control of February 2025 and the industry association's use figures, and makes no claim about which stage binds.
+Superseded on 16 December 2026 by the rebuilt evidence review, which answers a question about the European Union:
+where its molybdenum comes from at each stage and how much is Chinese. The reading of 29 November 2026, a world
+account of mining and trade that set China's 39% of mine output beside traded products without content or European
+data, is kept on the page as world context; see [PRODUCTION.md](PRODUCTION.md) for every claim's disposition and
+[README.md](README.md) for the method.

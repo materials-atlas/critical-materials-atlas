@@ -1,0 +1,230 @@
+{
+ "title": "Magnesium content factors: customs lines, aluminium alloys and cars",
+ "updated": "2026-12-16",
+ "note": "Every factor is transcribed from a document saved on 16 December 2026. Composition limits are registered limits, not measurements of what was traded. Which alloys a customs line holds is not recorded anywhere found, so the estimates are built on stated scenarios. Anything computed from these factors is Modelled.",
+ "sources": {
+  "teal": {
+   "title": "The Aluminum Association, International Alloy Designations and Chemical Composition Limits for Wrought Aluminum and Wrought Aluminum Alloys ('Teal Sheets'), revised August 2018",
+   "class": "industry association specification",
+   "url": "https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf"
+  },
+  "pink": {
+   "title": "The Aluminum Association, Designations and Chemical Composition Limits for Aluminum Alloys in the Form of Castings and Ingot ('Pink Sheets'), revised August 2025",
+   "class": "industry association specification",
+   "url": "https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf"
+  },
+  "bell2017": {
+   "title": "Oakdene Hollins for the International Magnesium Association, Magnesium recycling in the EU: material flow analysis (data for 2012), 7 June 2017",
+   "class": "study commissioned by an industry association",
+   "url": "https://cdn.ymaws.com/www.intlmag.org/resource/resmgr/sustainability/FullRprt_EU-Mg-recycling_201.pdf"
+  },
+  "jrc2021": {
+   "title": "JRC, Material composition trends in vehicles: critical raw materials and other relevant metals (EUR 30916 EN), 2021",
+   "class": "official (model assumption)",
+   "url": "https://rmis.jrc.ec.europa.eu/uploads/library/JRC126564%20Material%20Composition%20Trends%20in%20vehicles.pdf"
+  },
+  "tms": {
+   "title": "Materials Technology@TMS, Magnesium die casting alloy compositions (compilation of producers' specifications)",
+   "class": "company specification",
+   "url": "https://www.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf"
+  },
+  "scrreen3": {
+   "title": "SCRREEN3 factsheet, Magnesium (temporary version)",
+   "class": "EU-funded assessment",
+   "url": "https://scrreen3.flexx.camp/factsheet-695?ressourceID=695"
+  },
+  "cn2026": {
+   "title": "Commission Implementing Regulation (EU) 2025/1926, Combined Nomenclature 2026",
+   "class": "legal text",
+   "url": "http://publications.europa.eu/resource/celex/32025R1926"
+  }
+ },
+ "magnesium_lines": {
+  "81041100": {
+   "label": "Unwrought magnesium, at least 99.8%",
+   "low": 0.998,
+   "central": 0.998,
+   "high": 1.0,
+   "basis": "legal minimum of the line (99.8% by weight); the high case counts the whole mass as magnesium",
+   "source": "cn2026",
+   "class": "legal text"
+  },
+  "81041900": {
+   "label": "Other unwrought magnesium (alloys)",
+   "low": 0.9,
+   "central": 0.93,
+   "high": 0.95,
+   "scenarios": {
+    "low": "all AZ91-type alloys (about 91% Mg) and master alloys: 90%, the factor SCRREEN3 uses",
+    "central": "the die-casting mix of AZ91, AM60 and AM50 weighted by the IMA study: 93%",
+    "high": "all AM50-type alloy: 95%"
+   },
+   "basis": "AZ91 91%, AM60 94%, AM50 95% magnesium, weighted average 93% (IMA study, table 35, citing NADCA); producers' limits for AZ91D (Al 8.5-9.5%), AM60B (Al 5.6-6.4%) and AM50A (Al 4.5-5.3%) leave the balance as magnesium",
+   "source": "bell2017",
+   "class": "study commissioned by an industry association"
+  },
+  "81043000": {
+   "label": "Raspings, turnings, granules and powders",
+   "low": 0.9,
+   "central": 0.95,
+   "high": 0.998,
+   "scenarios": {
+    "low": "all alloy turnings at the alloy factor: 90%",
+    "central": "half pure granules, half alloy turnings: 95%",
+    "high": "all pure granules and powders: 99.8%, the factor SCRREEN3 uses"
+   },
+   "basis": "the line holds pure and alloy material together (legal text); no record of the split was found",
+   "source": "scrreen3",
+   "class": "assumption"
+  },
+  "81042000": {
+   "label": "Waste and scrap",
+   "low": 0.9,
+   "central": 0.93,
+   "high": 0.95,
+   "basis": "alloy scrap at the alloy factors",
+   "source": "bell2017",
+   "class": "assumption"
+  },
+  "81049000": {
+   "label": "Other articles (castings, wrought products)",
+   "low": 0.9,
+   "central": 0.93,
+   "high": 0.95,
+   "basis": "cast magnesium components at 93% (IMA study, section 4.1)",
+   "source": "bell2017",
+   "class": "study commissioned by an industry association"
+  }
+ },
+ "aluminium_forms": {
+  "note": "Since 1 January 2023 the Combined Nomenclature splits unwrought aluminium alloys into slabs (76012030), billets (76012040) and other forms (76012080). Slabs feed rolling mills, billets feed extrusion presses and the other forms are mostly foundry and remelt ingot; which alloys each form carries is not recorded.",
+  "76012030": {
+   "label": "Unwrought aluminium alloys, slabs",
+   "low": 0.008,
+   "central": 0.016,
+   "high": 0.045,
+   "scenarios": {
+    "low": "all can-body alloy 3104 or 3004 at its lower limit, 0.8% (Teal Sheets, p. 5)",
+    "central": "beverage-can mix, 83% body at 1.05% and 17% end at 4.5%: 1.6% (IMA study, table 38)",
+    "high": "all 5182 can-end or 5083 plate alloy, 4.5% (IMA study, table 38; limits 4.0-5.0%, Teal Sheets, p. 10)"
+   }
+  },
+  "76012040": {
+   "label": "Unwrought aluminium alloys, billets",
+   "low": 0.0035,
+   "central": 0.008,
+   "high": 0.012,
+   "scenarios": {
+    "low": "all 6060 at its lower limit, 0.35% (Teal Sheets, p. 12)",
+    "central": "construction mix, 0.8% (IMA study, table 39)",
+    "high": "all 6061 or 6082 at the upper limit, 1.2% (Teal Sheets, pp. 12-13)"
+   }
+  },
+  "76012080": {
+   "label": "Unwrought aluminium alloys, other forms",
+   "low": 0.001,
+   "central": 0.003,
+   "high": 0.006,
+   "scenarios": {
+    "low": "all AlSi9Cu3-type die-casting alloy at the A380.0 limit, 0.10% (Pink Sheets, p. 6)",
+    "central": "secondary (casting) alloy at 0.3% (IMA study, p. 18)",
+    "high": "all AlSi10Mg-type alloy at the A360.0 upper limit, 0.6% (Pink Sheets, p. 5)"
+   }
+  },
+  "benchmarks": {
+   "bell2017_all_unwrought_alloys": 0.009,
+   "bell2017_text": "Based on Prodcom statistics, Table 36 and an estimated Mg content of 1ary Al (0.9%)",
+   "msa2023_al_alloy_mg_kt_2020": 25
+  }
+ },
+ "aluminium_semis": {
+  "note": "Heading-level factors for semi-finished aluminium, from the IMA study's application averages and the alloy limits. Applied to EU imports from outside the EU.",
+  "7604": {
+   "label": "Bars, rods and profiles",
+   "low": 0.0035,
+   "central": 0.008,
+   "high": 0.012,
+   "basis": "extrusion alloys 6060 to 6082 (0.35-1.2%, Teal Sheets); construction mix 0.8% (IMA study, table 39)"
+  },
+  "7605": {
+   "label": "Wire",
+   "low": 0.0,
+   "central": 0.001,
+   "high": 0.006,
+   "basis": "electrical cable 0.1% (IMA study, table 42); high case at 6060-type alloy upper limit 0.6% (Teal Sheets)"
+  },
+  "7606": {
+   "label": "Plates, sheets and strip",
+   "low": 0.002,
+   "central": 0.009,
+   "high": 0.016,
+   "basis": "low: 3005 lower limit 0.2% (Teal Sheets, p. 5); central: all-products average 0.9% (IMA study, table 42); high: beverage-can mix 1.6% (IMA study, table 38)"
+  },
+  "7607": {
+   "label": "Foil",
+   "low": 0.0,
+   "central": 0.0005,
+   "high": 0.005,
+   "basis": "1xxx and 8xxx foil alloys, 8011 at most 0.05% (Teal Sheets, p. 16; the Commission found exporters used 1xxx and 8xxx alloys, Regulation (EU) 2021/983, recital 216); high case 0.5% (IMA study, table 38, foil and aerosol cans)"
+  },
+  "7608": {
+   "label": "Tubes and pipes",
+   "low": 0.0035,
+   "central": 0.008,
+   "high": 0.012,
+   "basis": "as bars and profiles"
+  }
+ },
+ "cars": {
+  "label": "Passenger cars (heading 8703), magnesium per car",
+  "low": 2.4,
+  "central": 4.1,
+  "high": 6.3,
+  "unit": "kg of magnesium per car",
+  "scenarios": {
+   "central": "4.1 kg: 1.44 kg in aluminium alloys plus 2.7 kg in magnesium castings, per car made in the EU in 2012 (IMA study, tables 45 to 47; the castings figure is an upper limit)",
+   "low": "1.44 kg in aluminium plus 1.04 kg of magnesium alloy at 93%: the JRC's assumption for a battery-electric car (20% of 5.2 kg)",
+   "high": "1.44 kg in aluminium plus 5.2 kg of magnesium alloy at 93%: the JRC's assumption for a car with a combustion engine"
+  },
+  "parts": {
+   "in_aluminium_kg": 1.44,
+   "castings_kg_bell": 2.7,
+   "alloy_kg_jrc_ice": 5.2,
+   "alloy_kg_jrc_bev_share": 0.2,
+   "alloy_mg_content": 0.93
+  },
+  "jrc_quote": "As an average, we estimate 5.2 kg magnesium alloys per vehicle with internal combustion engine (including HEVs and PHEVs). For BEV, we assumed a magnesium alloy content equal to 20% of the magnesium alloy content in ICEVs",
+  "jrc_trend_quote": "No quantitative information on trends in magnesium use were identified."
+ },
+ "no_factor": {
+  "7616": "Other articles of aluminium",
+  "8708": "Parts and accessories of motor vehicles (magnesium castings such as steering-wheel frames and housings are inside it)",
+  "8714": "Parts and accessories of cycles and other vehicles of headings 8711 to 8713",
+  "8471": "Computers and units thereof",
+  "8517": "Telephone sets and other apparatus for transmission of voice, images or other data"
+ },
+ "aluminium_goods": {
+  "note": "Aluminium goods for which the IMA study gives an application average. Applied to EU imports from outside the EU.",
+  "7610": {
+   "label": "Aluminium structures and parts of structures",
+   "low": 0.0035,
+   "central": 0.008,
+   "high": 0.012,
+   "basis": "construction elements, weighted 0.8% (IMA study, table 39); range of the extrusion alloys 6060 to 6082 (Teal Sheets)"
+  },
+  "7612": {
+   "label": "Aluminium casks, drums, cans and similar containers",
+   "low": 0.005,
+   "central": 0.016,
+   "high": 0.016,
+   "basis": "beverage can 1.6% (IMA study, table 38); low case 0.5%, the study's figure for foil and aerosol cans"
+  },
+  "7614": {
+   "label": "Stranded wire and cables of aluminium",
+   "low": 0.0,
+   "central": 0.001,
+   "high": 0.006,
+   "basis": "electrical cable 0.1% (IMA study, table 42); high case at the 6060-type alloy upper limit 0.6% (Teal Sheets)"
+  }
+ }
+}

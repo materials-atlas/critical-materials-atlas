@@ -1,9 +1,9 @@
 {
   "title": "Fluorine chain",
-  "h1": "Fluorine: China produced 58% of fluorspar in 2024 but sold 7% of the acid grade traded, and 55% of the hydrogen fluoride",
-  "deck": "On USGS figures China produced 58% of world fluorspar output in 2024, but it imported more fluorspar than it exported, and in 2024 it sold 7% of world exports of the acid grade (252922) by weight. Its trade share is higher one step on: 55% of traded hydrogen fluoride (281111), and 97% of what Japan bought. Mexico supplied most of the fluorspar and hydrogen fluoride the United States imported.",
+  "h1": "The EU buys its fluorspar mainly from Mexico and South Africa, but 85% of the fluorine salts it imported in 2025, the battery salt among them, came from China",
+  "deck": "On USGS estimates China produced 58% of world fluorspar output in 2024, but it imported more fluorspar than it exported, and in 2024 it sold 7% of world exports of the acid grade (252922) by weight. Its trade share is higher one step on: in 2024 it sold 55% of world exports of hydrogen fluoride (281111) by weight, and supplied 97% of Japan's imports. Mexico supplied most of the fluorspar and hydrogen fluoride the United States imported.",
   "published": true,
-  "version": "2026-11-29",
+  "version": "2026-12-16",
   "chokepoint": {
     "product": "Chips · batteries · cooling",
     "stage": "Hydrogen fluoride and fluorochemicals",
@@ -2270,5 +2270,441 @@
     },
     "us_fsa_over_consumption_2025": 0.1972972972972973,
     "value_year": 2024
+  },
+  "three_layers": {
+    "definitions": {
+      "layer1": "share of world production of the stage held by the leading country, or of world exports by weight where no production record exists (marked), with stage, year, unit and denominator",
+      "layer2": "China's share of EU-27 imports from outside the EU under the customs line that holds the good, by mass and value, with the leading origin; what the line mixes is stated on the page",
+      "layer3": "documented sourcing links of buyers with plants in the EU or the European Economic Area: links recorded, links naming a seller, origin or owner, links naming a Chinese seller or origin, links naming a Chinese owner (data/sourcing_links.json)"
+    },
+    "rows": [
+      {
+        "stage": "Fluorspar, acid grade",
+        "line": "CN 2529 22 00",
+        "layer1": {
+          "country": "China",
+          "share": 0.5825242718446602,
+          "year": 2024,
+          "basis": "tonnes of fluorspar of all grades, share of the USGS world total; no source splits output by grade for China",
+          "class": "official statistic (estimate)",
+          "source": "USGS Mineral Commodity Summaries 2026"
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.1212,
+          "share_value": 0.1308,
+          "leading_origin": "Mexico",
+          "leading_share_mass": 0.4327,
+          "year": 2025,
+          "kg": 255290014,
+          "basis": "EU-27 imports from outside the EU, net mass of the product and statistical value, declared origin",
+          "class": "official statistic",
+          "china_share_mass_first_year": 0.0725,
+          "first_year": 2019,
+          "china_share_mass_2026_jan_sep": 0.0081
+        },
+        "layer3": {
+          "links": 16,
+          "named": 12,
+          "china": 4,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Hydrogen fluoride",
+        "line": "CN 2811 11 00",
+        "layer1": {
+          "country": "China",
+          "share": 0.5454,
+          "year": 2024,
+          "basis": "share of world EXPORTS by weight (CEPII BACI); no source gives output by country",
+          "class": "official statistic (trade, not production)",
+          "source": "CEPII BACI V202601"
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.0,
+          "share_value": 0.0007,
+          "leading_origin": "Singapore",
+          "leading_share_mass": 0.4281,
+          "year": 2025,
+          "kg": 4049635,
+          "basis": "EU-27 imports from outside the EU, net mass of the product and statistical value, declared origin",
+          "class": "official statistic",
+          "china_share_mass_first_year": 0.0,
+          "first_year": 2019,
+          "china_share_mass_2026_jan_sep": 0.0008
+        },
+        "layer3": {
+          "links": 7,
+          "named": 4,
+          "china": 0,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Aluminium fluoride and cryolite",
+        "line": "CN 2826 12 00 and 2826 30 00",
+        "layer1": {
+          "country": "",
+          "share": null,
+          "year": null,
+          "basis": "no source read gives output or trade shares by country",
+          "class": "not found",
+          "source": ""
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.0366,
+          "share_value": 0.0284,
+          "leading_origin": "Tunisia",
+          "leading_share_mass": 0.4511,
+          "year": 2025,
+          "kg": 6652825,
+          "basis": "EU-27 imports from outside the EU, net mass of the product and statistical value, declared origin",
+          "class": "official statistic",
+          "china_share_mass_first_year": 0.0057,
+          "first_year": 2019,
+          "china_share_mass_2026_jan_sep": 0.0525
+        },
+        "layer3": {
+          "links": 7,
+          "named": 6,
+          "china": 0,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Battery salt LiPF6 (in complex fluorine salts)",
+        "line": "CN 2826 90 80",
+        "layer1": {
+          "country": "China",
+          "share": 0.6058,
+          "year": 2024,
+          "basis": "share of world EXPORTS by weight of HS 282690, which mixes the battery salt with other salts",
+          "class": "official statistic (trade, not production)",
+          "source": "CEPII BACI V202601"
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.8543,
+          "share_value": 0.806,
+          "leading_origin": "China",
+          "leading_share_mass": 0.8543,
+          "year": 2025,
+          "kg": 20272308,
+          "basis": "EU-27 imports from outside the EU, net mass of the product and statistical value, declared origin",
+          "class": "official statistic",
+          "china_share_mass_first_year": 0.646,
+          "first_year": 2019,
+          "china_share_mass_2026_jan_sep": 0.8715
+        },
+        "layer3": {
+          "links": 3,
+          "named": 1,
+          "china": 2,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Fluoropolymers (PTFE)",
+        "line": "CN 3904 61 00",
+        "layer1": {
+          "country": "China",
+          "share": 0.3452,
+          "year": 2024,
+          "basis": "share of world EXPORTS by weight of HS 390461",
+          "class": "official statistic (trade, not production)",
+          "source": "CEPII BACI V202601"
+        },
+        "layer2": {
+          "country": "China",
+          "share_mass": 0.4428,
+          "share_value": 0.3394,
+          "leading_origin": "China",
+          "leading_share_mass": 0.4428,
+          "year": 2025,
+          "kg": 23535591,
+          "basis": "EU-27 imports from outside the EU, net mass of the product and statistical value, declared origin",
+          "class": "official statistic",
+          "china_share_mass_first_year": 0.3069,
+          "first_year": 2019,
+          "china_share_mass_2026_jan_sep": 0.5167
+        },
+        "layer3": {
+          "links": 9,
+          "named": 9,
+          "china": 4,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Refrigerant gases",
+        "line": "CN 2903 41 to 2903 59, 3827",
+        "layer1": {
+          "country": "",
+          "share": null,
+          "year": null,
+          "basis": "not measured on this page",
+          "class": "not measured",
+          "source": ""
+        },
+        "layer2": null,
+        "layer3": {
+          "links": 4,
+          "named": 3,
+          "china": 0,
+          "china_owner": 0
+        }
+      }
+    ]
+  },
+  "europe": {
+    "imports_kg": {
+      "25292200": {
+        "2019": 382868599,
+        "2024": 277144170,
+        "2025": 255290014,
+        "2026-01..09": 99603954
+      },
+      "25292100": {
+        "2019": 144994606,
+        "2024": 104052620,
+        "2025": 94513310,
+        "2026-01..09": 82513849
+      },
+      "28111100": {
+        "2019": 2283966,
+        "2024": 3358778,
+        "2025": 4049635,
+        "2026-01..09": 3302900
+      },
+      "28261200": {
+        "2019": 5090802,
+        "2024": 4879324,
+        "2025": 6652825,
+        "2026-01..09": 3515719
+      },
+      "28263000": {
+        "2019": 4786590,
+        "2024": 7647363,
+        "2025": 8645750,
+        "2026-01..09": 6054510
+      },
+      "28269080": {
+        "2019": 20081385,
+        "2024": 19130642,
+        "2025": 20272308,
+        "2026-01..09": 17916159
+      },
+      "39046100": {
+        "2019": 20560626,
+        "2024": 21583372,
+        "2025": 23535591,
+        "2026-01..09": 18460356
+      },
+      "39046920": {
+        "2019": 5291951,
+        "2024": 7946956,
+        "2025": 7999266,
+        "2026-01..09": 6417620
+      },
+      "39046980": {
+        "2019": 9155986,
+        "2024": 11591460,
+        "2025": 10127505,
+        "2026-01..09": 8416919
+      }
+    },
+    "china_share_mass": {
+      "25292200": {
+        "2019": 0.0725,
+        "2024": 0.0426,
+        "2025": 0.1212,
+        "2026-01..09": 0.0081
+      },
+      "25292100": {
+        "2019": 0.0495,
+        "2024": 0.3071,
+        "2025": 0.3931,
+        "2026-01..09": 0.2873
+      },
+      "28111100": {
+        "2019": 0.0,
+        "2024": 0.0005,
+        "2025": 0.0,
+        "2026-01..09": 0.0008
+      },
+      "28261200": {
+        "2019": 0.0057,
+        "2024": 0.0641,
+        "2025": 0.0366,
+        "2026-01..09": 0.0525
+      },
+      "28263000": {
+        "2019": 0.0376,
+        "2024": 0.0145,
+        "2025": 0.072,
+        "2026-01..09": 0.0703
+      },
+      "28269080": {
+        "2019": 0.646,
+        "2024": 0.8005,
+        "2025": 0.8543,
+        "2026-01..09": 0.8715
+      },
+      "39046100": {
+        "2019": 0.3069,
+        "2024": 0.3929,
+        "2025": 0.4428,
+        "2026-01..09": 0.5167
+      },
+      "39046920": {
+        "2019": 0.3794,
+        "2024": 0.549,
+        "2025": 0.5662,
+        "2026-01..09": 0.5997
+      },
+      "39046980": {
+        "2019": 0.1417,
+        "2024": 0.232,
+        "2025": 0.2552,
+        "2026-01..09": 0.2639
+      }
+    },
+    "exports_kg": {
+      "25292200": {
+        "2019": 5943509,
+        "2024": 42372113,
+        "2025": 35837986,
+        "2026-01..09": 23803197
+      },
+      "25292100": {
+        "2019": 56537079,
+        "2024": 105654578,
+        "2025": 155610944,
+        "2026-01..09": 114407046
+      },
+      "28111100": {
+        "2019": 19075314,
+        "2024": 8533269,
+        "2025": 7477270,
+        "2026-01..09": 5922058
+      },
+      "28261200": {
+        "2019": 11013856,
+        "2024": 12201307,
+        "2025": 20032522,
+        "2026-01..09": 11354813
+      },
+      "28263000": {
+        "2019": 14357168,
+        "2024": 4671544,
+        "2025": 5125099,
+        "2026-01..09": 5027589
+      },
+      "28269080": {
+        "2019": 7668148,
+        "2024": 7047624,
+        "2025": 7458185,
+        "2026-01..09": 7758488
+      },
+      "39046100": {
+        "2019": 15359003,
+        "2024": 9197596,
+        "2025": 7954032,
+        "2026-01..09": 6035727
+      },
+      "39046920": {
+        "2019": 5831188,
+        "2024": 5809245,
+        "2025": 4979022,
+        "2026-01..09": 3415308
+      },
+      "39046980": {
+        "2019": 7077439,
+        "2024": 10407290,
+        "2025": 8489313,
+        "2026-01..09": 8257625
+      }
+    },
+    "acid_grade_jan_sep_kg": {
+      "2019": 301067774,
+      "2020": 246808985,
+      "2021": 241523409,
+      "2022": 253971014,
+      "2023": 274778075,
+      "2024": 229060260,
+      "2025": 202168357,
+      "2026": 99603954
+    },
+    "acid_grade_fall_2026": 0.5073,
+    "prodcom_hf_2025_kg": 137700205,
+    "fluorine_in_direct_imports_2025_kg_modelled": [
+      197841962,
+      222702862
+    ],
+    "fluorine_in_batteries_2025_kg_modelled": {
+      "base": 40367677,
+      "low": 21698816,
+      "high": 55605406
+    },
+    "fgas_in_equipment_2019_t": 10820,
+    "sourcing_links": {
+      "all": 56,
+      "eu": 46,
+      "named": 35,
+      "china": 10,
+      "silent": 11,
+      "by_stage": {
+        "fluorspar": {
+          "links": 16,
+          "named": 12,
+          "china": 4,
+          "china_owner": 0
+        },
+        "aluminium fluoride": {
+          "links": 7,
+          "named": 6,
+          "china": 0,
+          "china_owner": 0
+        },
+        "hydrogen fluoride": {
+          "links": 7,
+          "named": 4,
+          "china": 0,
+          "china_owner": 0
+        },
+        "fluoropolymers": {
+          "links": 9,
+          "named": 9,
+          "china": 4,
+          "china_owner": 0
+        },
+        "refrigerant gases": {
+          "links": 4,
+          "named": 3,
+          "china": 0,
+          "china_owner": 0
+        },
+        "battery salts and electrolyte": {
+          "links": 3,
+          "named": 1,
+          "china": 2,
+          "china_owner": 0
+        }
+      }
+    },
+    "reference_crosscheck": {
+      "app19": 690526.617,
+      "ir19": 0.674,
+      "imp19": 527863.205,
+      "exp19": 62480.588,
+      "prod19": 225144,
+      "mx19": 0.3617,
+      "cn19": 0.0464,
+      "es19": 0.1928
+    },
+    "source": "Eurostat Comext bulk files read 16 December 2026 (checked against DS-045409 of 16 December 2026); PRODCOM update of 15 December 2026"
   }
 }

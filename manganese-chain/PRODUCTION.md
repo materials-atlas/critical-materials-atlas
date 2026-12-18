@@ -114,3 +114,98 @@ world total within 1%, or if a sentence on the page no longer matches the number
 - No conversion of alloy or metal trade to manganese content.
 - No estimate of stocks, or of the effect of an interruption, and no substitution model.
 - No expert review.
+
+## Rebuild of 16 December 2026
+
+The page now opens with the question it answers and adds Europe's own record. The world sections of 29 November are
+kept. Every new figure is computed by `record_manganese.py` (through `europe_section.py` and `europe_render.py`) from
+the files in `data/`, listed with their sources in `data/README.md`; the builder stops when a sentence no longer
+matches them.
+
+### The earlier claims
+
+| Claim of the page of 29 November 2026 | Evidence checked on 16 December 2026 | Disposition |
+| --- | --- | --- |
+| Title (h1) and deck | Figures unchanged in the sources; the deck's "68% of traded manganese metal" is the share of world exports under heading 8111.00, which also holds scrap and articles; in EU imports the line for unwrought metal and powders is 99.5% of the heading's mass (Eurostat, 2025) | **Supported**; deck **Qualified** in the text of the metal section |
+| Ore output by country, 2024 and 2025, revision note, reserves | USGS summaries 2025 and 2026, unchanged | **Supported** |
+| Share of ore output, 2000 to 2024 | USGS yearbooks, unchanged | **Supported** |
+| South Africa ships 56% of traded ore, China buys 67% | BACI, unchanged | **Supported** |
+| Modelled: South Africa's 2024 ore exports carry 1.2 times its USGS output | unchanged; Eramet's estimate of South Africa's 2024 output (9.0 million tonnes of manganese, registration document 2025, p. 54) now printed as a third figure between the two | **Qualified** (contrary evidence added) |
+| China made 69% of manganese alloys in 2023 and exported almost none | unchanged; the EU record agrees: China under 0.1% of EU alloy imports by mass in 2025 | **Supported** |
+| India's alloy exports and output disagree | unchanged | **Supported** |
+| Heading "China supplies most of the manganese metal that is traded" | the customs heading 8111.00 also holds waste, scrap and articles (legal text) | **Corrected**: "China ships most of what is traded under the manganese-metal heading" |
+| "Customs records do not isolate this product" (manganese sulphate) | true of the HS and the CN; false of the US schedule, which has 2833.29.5110 "Other sulfates, of manganese" (Census import code file 2026), not split by grade | **Corrected** |
+| The EU's suppliers in the six-market table (BACI, 2024) | BACI figures unchanged; the sentence now says they are BACI's 2024 figures, beside Eurostat's 2025 record in the Europe sections | **Qualified** |
+| Steel and battery use shares; 6 to 9 kg per tonne of steel; recycling incidental | unchanged; SCRREEN 2025 quotes the same range and adds that 70% stays in the steel | **Supported** |
+| Figures for the United States only | unchanged | **Supported** |
+| "What remains open" | rewritten from the new record | **Replaced** |
+| Chokepoint block (`mechanism: capability`) | the evidence does not contradict it | **Supported**, unchanged |
+
+### What was added, and from which evidence
+
+- EU imports by CN8 line, declared origin and importing member state, 2019 to 2025, and monthly to October 2026:
+  Eurostat Comext DS-045409 (updates of 15 and 16 December 2026), fetched by `fetch_manganese_eu.py`.
+- Manganese content of the imports, Modelled, with one table of conversion steps: grade classes from Eramet's
+  registration document 2025; the manganese content of US imports by origin from the USGS Minerals Yearbook 2023,
+  table 5; three stated grade scenarios for ore; the US record by origin for alloys; chemistry for dioxide and NMC.
+- The finest customs split of each line (CN 2026, TARIC, US import codes 2026, Japan's tariff of 1 April 2026).
+- The plant register for the EU and Norway, with capacity apart from output; PRODCOM sold production with flags; the
+  safeguard regulation's series of Union output and capacity of ferro-alloys.
+- Two episodes from records: the ferro-alloy safeguard of 18 November 2025 (quotas, thresholds, monthly imports by
+  origin) and the anti-dumping duties on electrolytic manganese dioxide from China (regulator's findings, monthly and
+  annual imports). No causal claim is made.
+- Manganese inside imported goods, Modelled: steel by heading, stainless steel with three shares of chromium-manganese
+  grades, NMC cathode material; a table of goods with no sourced factor and their import size.
+- Three layers (world production, EU imports, documented links) with `data/sourcing_links.json`: 16 links.
+- A cross-check against the SCRREEN factsheets (2025 and 2023) and the JRC Raw Materials Information System.
+
+### Findings of the rebuild
+
+- The reference sources' ore suppliers "in manganese content" (Gabon 48%, South Africa 39%, 2020 to 2024) are close to
+  the shares by mass of EU imports, not to any content estimate; and their 212 thousand tonnes of manganese a year in
+  imported ore implies a grade of about 26%, below every scenario built here. Their factors are not printed.
+- Figures that equal the sister studies: ore (684,579 t) and ferromanganese (400,630 t) imports in 2025 equal the steel
+  alloying metals note; NMC cathode imports from January to September 2026 (53,465 t, 52.7% from China) equal the
+  battery note, and the 2833 29 80 basket differs from it by 24 tonnes (Eurostat revision). The steel note's ferro-silico-manganese total for 2025 differs by 37 tonnes, and its January to September changes
+  by one to three points, because it read the Eurostat update of 13 November 2026.
+
+### Not found or not opened (16 December 2026)
+
+- TARIC descriptions of 2833 29 80 20, 40 and 80: the consultation pages are filled by a script; China's ten-digit
+  schedule: the look-up site answered with an error.
+- Output by plant of the Norwegian and French smelters; output and capacity of the two EMD plants and of the Belgian
+  sulphate plant; Ferroglobe's Form 20-F (refused to plain fetchers).
+- The share of chromium-manganese grades in EU stainless imports; manganese factors for vehicles, machinery, batteries
+  and aluminium.
+- A world production share for manganese metal and for electrolytic dioxide.
+
+### Second reading, 16 December 2026
+
+Each item was checked against `data/`, the saved sources and the builder. Corrections are made in `article.html.in`,
+`europe_render.py`, `record_manganese.py` and `data/`; `test_second_reading_figures` and
+`test_us_record_scenario_is_the_highest_for_gabon` hold the corrected numbers.
+
+| Sentence | Disposition |
+| --- | --- |
+| Safeguard: "imports from Norway fell by 24% ... while those from South Africa and Malaysia rose from small amounts" | **Partly right.** True of ferro-silico-manganese (South Africa 15 to 27 thousand tonnes, Malaysia 3 to 17), but read as if of ferromanganese, where both fell (55%, 48%), and the table left both rows out. Rewritten line by line, with every large origin; the table now keeps origins with 3% of the line before or after. |
+| Deck: "China made 69% of manganese alloys in 2023 but exported almost none, and it supplied 68% of traded manganese metal and ... 95% of battery-grade sulphate" | **Right.** Years, weight basis, the withheld US figure, 0.5% of output exported, and the scrap and articles in heading 8111 now stated; the builder checks 0.5% and 68%. |
+| "16 links ... 2 name a Chinese origin ... none names a Chinese owner" | **Partly right.** The counts stand. The Ferroglobe link's quotation omitted the words that tie Gabon to the company's own supply chain; it now quotes them. |
+| Cross-check: "Agree: the EU mines a few percent of what it imports" | **Right.** Years and bases differed. Now: the factsheet's own 10.5 thousand tonnes (2019 to 2023, basis not stated) and 212 thousand tonnes of manganese in ore (2019 to 2024) give 95%, its import reliance; this page's range gives 96% to 97%. |
+| Customs table: "the EU split is by size, not by manganese content" | **Right.** CN 7202 11 20 requires 5 mm or less and more than 65% manganese. Corrected. |
+| "The EU line for ore holds every grade from 20% manganese upward" | **Right.** The 20% floor in the legal text applies to ferruginous ores. Corrected in the text and the customs table. |
+| EMD imports from China "rose from 6.6 million kg ... to 12.6 million kg (regulator's findings)" | **Right.** The Commission estimated them because the CN line holds other dioxide. Now said. |
+| "what they no longer bought from them went to supply from China" | **Right.** The finding is of purchase shares (65% to 75% in 2021, 55% to 65% in 2022, "for the benefit of EMD sourced from China"). Rewritten with the shares. |
+| "Alloys and metal are mostly declared in the Netherlands" | **Right.** The Netherlands is the largest declarant of each alloy line (46%, 49%, 34%; 39% of the alloy mass together) and of the metal (83%), not a majority of alloys. Rewritten; the builder checks the ranking. |
+| "every content figure here rests on the US record ... and on grade classes" | **Right.** True of ore and alloys only; metal, dioxide, steel and cathode rest on chemistry, tariff texts and steel analyses. Rewritten. |
+| "The estimate ... moves one factor at a time" | **Right.** The ranges set every factor low together and high together (stainless: 200-series share 0% to 25% and grade contents). Text and table caption now say so. |
+| Eramet Norway capacity and ore sentence | **Right.** Now attributed to Eramet (registration document 2025 and the company's Norway page). |
+| "the leading country is different at each stage" | **Right.** South Africa leads ore, China the other three stages. Rewritten. |
+| SCRREEN suppliers "match this page's shares by mass" | **Right.** The factsheet's shares include Romania's own 3%; as shares of imports alone they are 49% and 40%, against this page's 50% and 40% by mass (2020 to 2024). Rewritten with both, and the 2019 to 2024 period of the 212 thousand tonnes. |
+| "The factsheet itself warns that its consumption figure “It cannot represent ...”" | **Right.** Grammar mended; the quotation is unchanged. |
+
+Two further checks. The `data/` tables were re-read against the saved Eurostat answers (after the first download run
+had overwritten `data/` once): ore, the four alloy lines and unwrought metal for 2025 agree to the kilogram. The ore
+content range (237 to 326 thousand tonnes) holds, but the page called the US-record scenario the "middle" one: the US
+record gives Gabonese ore 64.3% manganese in 2022 and 56.2% in 2023, above the 56% sinter grade of the ceiling and, in
+2022, above the manganese share of pure manganese dioxide (63.2%), so that scenario is the highest (326 against 324
+thousand tonnes). The page now says so and no longer calls it the middle scenario.

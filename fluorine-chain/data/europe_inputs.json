@@ -1,0 +1,930 @@
+{
+ "note": "Transcribed on 16 December 2026 from the documents named in `sources`. Quotations are exact; translations are marked as made for this study. Figures the page computes are computed by europe_layer.py, not typed here.",
+ "sources": {
+  "comext": {
+   "title": "Eurostat, Comext monthly bulk files (full_v2_YYYYMM), extra-EU trade of the EU-27 by CN8 line, January 2019 to September 2026",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_DATA/PRODUCTS/",
+   "vintage": "downloaded 16 December 2026; checked against dataset DS-045409, update of 16 December 2026"
+  },
+  "prodcom": {
+   "title": "Eurostat, PRODCOM annual sold production, datasets DS-059358 (to 2024) and DS-059367 (2025)",
+   "url": "https://ec.europa.eu/eurostat/web/prodcom/database",
+   "vintage": "update of 15 December 2026"
+  },
+  "taric": {
+   "title": "Integrated tariff of the EU (TARIC) as applied in Northern Ireland, headings 2529, 2811, 2812, 2826 and 3904",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/2826",
+   "vintage": "read 16 December 2026"
+  },
+  "cn2026": {
+   "title": "Combined Nomenclature 2026, Commission Implementing Regulation (EU) 2025/1926, Annex I, chapters 25, 28 and 39",
+   "url": "http://publications.europa.eu/resource/celex/32025R1926",
+   "vintage": "2026 edition"
+  },
+  "hts2026": {
+   "title": "US Census Bureau, Schedule B and import concordance (HTS 10-digit), 2026",
+   "url": "https://www.census.gov/foreign-trade/schedules/b/",
+   "vintage": "2026 file"
+  },
+  "jp2026": {
+   "title": "Japan Customs, Customs Tariff Schedules of Japan, chapters 25, 28 and 39",
+   "url": "https://www.customs.go.jp/english/tariff/2026_12_03/index.htm",
+   "vintage": "as of 3 December 2026"
+  },
+  "cn_tariff": {
+   "title": "Customs Tariff of the People's Republic of China, 2026 (national subheadings), and the hsbianma.com code pages",
+   "url": "https://www.hsbianma.com/Code/2811111000.html",
+   "vintage": "2026"
+  },
+  "scrreen": {
+   "title": "SCRREEN2, Factsheets updates based on the EU factsheets 2020: Fluorspar",
+   "url": "https://scrreen.eu/wp-content/uploads/2023/12/SCRREEN2_factsheets_FLUORSPAR-update.pdf",
+   "vintage": "December 2023"
+  },
+  "rmis": {
+   "title": "European Commission, Joint Research Centre, Raw Materials Information System, Fluorspar profile (dashboard, production, recycling and trade data)",
+   "url": "https://rmis.jrc.ec.europa.eu/rmp/Fluorspar",
+   "vintage": "read 16 December 2026"
+  },
+  "minersa2025": {
+   "title": "Grupo Minersa, Cuentas anuales consolidadas 2025, with the non-financial information statement",
+   "url": "https://minersa.com/wp-content/uploads/2026/05/8Ykt8iiF_lg1ccaa_consolidadas_2025.pdf",
+   "vintage": "May 2026"
+  },
+  "igme2021": {
+   "title": "IGME, Panorama Minero, Flúor 2021",
+   "url": "https://aguas.igme.es/PanoramaMinero/actual/FLUOR%202021.pdf",
+   "vintage": "2 February 2024"
+  },
+  "bgr2022": {
+   "title": "BGR, Deutschland - Rohstoffsituation 2022, Tabelle 37",
+   "url": "https://www.bra.nrw.de/system/files/media/document/file/rohsit-2022.pdf",
+   "vintage": "December 2023"
+  },
+  "solvay2025": {
+   "title": "Solvay, Solvay strengthens its competitiveness in Germany (press release, Brussels)",
+   "url": "https://www.investegate.co.uk/announcement/gnw/solvay-sa--0nzr/solvay-strengthens-its-competitiveness-in-ger-/9117373",
+   "vintage": "18 September 2025"
+  },
+  "eurofluor_members": {
+   "title": "Eurofluor (a sector group of the European chemical industry council), Members and HF production pages",
+   "url": "https://www.eurofluor.org/eurofluor-members/",
+   "vintage": "read 16 December 2026"
+  },
+  "eurofluor_hf": {
+   "title": "Eurofluor, EUROFLUOR HF - Ein Überblick über die Fluorchemie, third edition",
+   "url": "https://www.cup.lmu.de/ac/kornath/site/assets/files/1076/eurofluor_hf.pdf",
+   "vintage": "about 2015"
+  },
+  "fcg2023": {
+   "title": "Fluorchemie Gruppe, Das Flussspatprojekt Gehren im Verbund der Fluorchemie-Gruppe, Mining Report Glückauf 159 (3)",
+   "url": "https://mining-report.de/wp-content/uploads/_pda/2023/06/MRG_2303_Flussspatprojekt_Gehren_Fluorchemie_230612.pdf",
+   "vintage": "June 2023"
+  },
+  "sole24_alkeemia": {
+   "title": "Il Sole 24 Ore, Alkeemia boosts fluorine production and prepares for graphite",
+   "url": "https://en.ilsole24ore.com/art/alkeemia-boosts-fluorine-production-and-graphite-is-prepared-AHwvxGND",
+   "vintage": "29 October 2025"
+  },
+  "fluorsid_alf3": {
+   "title": "Fluorsid, Aluminium fluoride product page",
+   "url": "https://fluorsid.com/what-we-do/chemical/aluminium-fluoride/",
+   "vintage": "read 16 December 2026"
+  },
+  "fluorsid_sr2025": {
+   "title": "Fluorsid, Sustainability Report 2025",
+   "url": "https://fluorsid.com/sustainability/sustainability-report/",
+   "vintage": "2026"
+  },
+  "fluorsid_treviglio": {
+   "title": "Fluorsid, Treviglio site page",
+   "url": "https://fluorsid.com/who-we-are/where/treviglio-italy/",
+   "vintage": "read 16 December 2026"
+  },
+  "alufluor": {
+   "title": "Alufluor AB, AL35S paper in ICSOBA 2023 proceedings, and company home page",
+   "url": "https://www.alufluor.com/",
+   "vintage": "November 2023; read 16 December 2026"
+  },
+  "chemours_nl": {
+   "title": "Province of South Holland, Provinciaal blad 2025 nr. 11713 (Chemours Netherlands, Dordrecht)",
+   "url": "https://zoek.officielebekendmakingen.nl/prb-2025-11713.pdf",
+   "vintage": "17 July 2025"
+  },
+  "3m2022": {
+   "title": "3M, 3M to Exit PFAS Manufacturing by the End of 2025 (press release)",
+   "url": "https://news.3m.com/2022-12-20-3M-to-Exit-PFAS-Manufacturing-by-the-End-of-2025",
+   "vintage": "20 December 2022"
+  },
+  "dyneon2026": {
+   "title": "CHEManager, 3M verkauft Dyneon in Gendorf an Capmont Group",
+   "url": "https://chemanager-online.com/de/news/3m-verkauft-dyneon-in-gendorf-an-capmont-group",
+   "vintage": "3 June 2026"
+  },
+  "solvay_pvdf2022": {
+   "title": "CHEManager, Solvay Lifts European PVDF Capacity for EV Batteries",
+   "url": "https://chemanager-online.com/en/news/solvay-lifts-european-pvdf-capacity-for-ev-batteries",
+   "vintage": "7 February 2022"
+  },
+  "dreal_arkema": {
+   "title": "DREAL Auvergne-Rhône-Alpes, Rapport UDR-CRT-23-62, Arkema Pierre-Bénite, projet eLYNX",
+   "url": "https://www.rhone.gouv.fr/contenu/telechargement/59370/404136/file/Rapport_instruction_Arkema_eLYNX_Vf_A.pdf",
+   "vintage": "18 March 2024"
+  },
+  "fluorok": {
+   "title": "CORDIS, SUS-SALT-BAT project fact sheet, grant 101315015",
+   "url": "https://cordis.europa.eu/project/id/101315015",
+   "vintage": "project 1 October 2026 to 30 September 2028"
+  },
+  "silius": {
+   "title": "Il Sole 24 Ore, Sardegna, il futuro delle miniere e lo stop all'occupazione a Silius",
+   "url": "https://en.ilsole24ore.com/art/sardegna-futuro-miniere-e-stop-all-occupazione-silius-AEx0Q0uD",
+   "vintage": "1 July 2023"
+  },
+  "usgs_bg2016": {
+   "title": "USGS Minerals Yearbook 2016, The Mineral Industry of Bulgaria",
+   "url": "https://pubs.usgs.gov/myb/vol3/2016/myb3-2016-bulgaria.pdf",
+   "vintage": "2018"
+  },
+  "eea2021": {
+   "title": "EEA, Fluorinated greenhouse gases 2021, briefing and annex of data tables (data 2007 to 2020)",
+   "url": "https://www.eea.europa.eu/publications/fluorinated-greenhouse-gases-2021",
+   "vintage": "2 December 2021"
+  },
+  "dai2019": {
+   "title": "Dai, Kelly, Gaines and Wang, Life Cycle Analysis of Lithium-ion Batteries for Automotive Applications, Batteries 5(2):48, supplementary Table S1",
+   "url": "https://www.mdpi.com/2313-0105/5/2/48/s1",
+   "vintage": "2019"
+  },
+  "vda2024": {
+   "title": "VDA (German association of the automotive industry), PFAS in the Automotive Industry, overview",
+   "url": "https://vda.de/dam/jcr:35e3b832-811a-4426-a73a-efd8b09e8fb6/240123_VDA_PFAS_overview_english.pdf",
+   "vintage": "23 January 2024"
+  },
+  "bref_nfm": {
+   "title": "European Commission, Joint Research Centre, Best Available Techniques Reference Document for the Non-Ferrous Metals Industries, EUR 28648 EN, Table 4.9",
+   "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC107041/kjna28648enn.pdf",
+   "vintage": "2017"
+  },
+  "ciaaw": {
+   "title": "IUPAC Commission on Isotopic Abundances and Atomic Weights, Abridged Standard Atomic Weights 2024",
+   "url": "https://www.ciaaw.org/abridged-atomic-weights.htm",
+   "vintage": "2024"
+  },
+  "mofcom_dualuse": {
+   "title": "Ministry of Commerce of the People's Republic of China, Dual-Use Items Export Control List, annex 1 (in force from 1 December 2024)",
+   "url": "https://aqygzj.mofcom.gov.cn/cms_files/filemanager/600926013/attach/20252/5fb5f7785024437f8b9b9ab15da817b0.pdf",
+   "vintage": "list in force from 1 December 2024"
+  },
+  "mofcom_58": {
+   "title": "Ministry of Commerce and General Administration of Customs of China, Announcement 2025 No. 58 (export control on lithium battery and artificial graphite anode items)",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_79646f0161564975a938fe00fee158d5.html",
+   "vintage": "9 October 2025"
+  },
+  "ad_fluorspar_2000": {
+   "title": "Council Regulation (EC) No 2011/2000, anti-dumping duty on imports of fluorspar originating in the People's Republic of China",
+   "url": "http://publications.europa.eu/resource/celex/32000R2011",
+   "vintage": "18 September 2000"
+  },
+  "ad_ptfe_2005": {
+   "title": "Commission Regulation (EC) No 862/2005, provisional anti-dumping duty on imports of granular polytetrafluoroethylene originating in Russia and the People's Republic of China",
+   "url": "http://publications.europa.eu/resource/celex/32005R0862",
+   "vintage": "7 June 2005"
+  },
+  "pvdf_2026": {
+   "title": "European Commission, Notice of initiation of an anti-dumping proceeding concerning imports of polyvinylidene fluoride originating in the People's Republic of China, India and Japan, C/2026/5554",
+   "url": "http://publications.europa.eu/resource/celex/52026XC05554",
+   "vintage": "28 October 2026"
+  },
+  "fluorsid_hydro": {
+   "title": "Fluorsid, A historic and global partnership (news)",
+   "url": "https://fluorsid.com/a-historic-and-global-partnership/",
+   "vintage": "1 April 2024"
+  },
+  "arkema_urd": {
+   "title": "Arkema, 2025 Universal Registration Document",
+   "url": "https://www.arkema.com/files/live/sites/shared_arkema/files/downloads/investorrelations/en/finance/ARKEMA_URD_2025_UK_MEL.pdf",
+   "vintage": "filed 26 March 2026"
+  },
+  "mofcom_licence2025": {
+   "title": "Ministry of Commerce of China, Announcement 2024 No. 65, Catalogue of goods under export licence management (2025)",
+   "url": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2024/art_b07e2b76210d4dfdad51e207be377339.html",
+   "vintage": "31 December 2024, in force 1 January 2025"
+  }
+ },
+ "atomic_weights": {
+  "note": "IUPAC CIAAW abridged standard atomic weights 2024",
+  "H": 1.008,
+  "Li": 6.94,
+  "C": 12.011,
+  "F": 18.998,
+  "Na": 22.99,
+  "Al": 26.982,
+  "P": 30.974,
+  "Ca": 40.078,
+  "Si": 28.085,
+  "K": 39.098
+ },
+ "compounds": {
+  "CaF2": {
+   "name": "calcium fluoride",
+   "atoms": {
+    "Ca": 1,
+    "F": 2
+   }
+  },
+  "HF": {
+   "name": "hydrogen fluoride",
+   "atoms": {
+    "H": 1,
+    "F": 1
+   }
+  },
+  "AlF3": {
+   "name": "aluminium fluoride",
+   "atoms": {
+    "Al": 1,
+    "F": 3
+   }
+  },
+  "Na3AlF6": {
+   "name": "sodium hexafluoroaluminate (cryolite)",
+   "atoms": {
+    "Na": 3,
+    "Al": 1,
+    "F": 6
+   }
+  },
+  "LiPF6": {
+   "name": "lithium hexafluorophosphate",
+   "atoms": {
+    "Li": 1,
+    "P": 1,
+    "F": 6
+   }
+  },
+  "PTFE": {
+   "name": "polytetrafluoroethylene, repeat unit C2F4",
+   "atoms": {
+    "C": 2,
+    "F": 4
+   }
+  },
+  "PVDF": {
+   "name": "polyvinylidene fluoride, repeat unit C2H2F2",
+   "atoms": {
+    "C": 2,
+    "H": 2,
+    "F": 2
+   }
+  },
+  "HFC-32": {
+   "name": "difluoromethane",
+   "atoms": {
+    "C": 1,
+    "H": 2,
+    "F": 2
+   }
+  },
+  "HFC-125": {
+   "name": "pentafluoroethane",
+   "atoms": {
+    "C": 2,
+    "H": 1,
+    "F": 5
+   }
+  },
+  "HFO-1234yf": {
+   "name": "2,3,3,3-tetrafluoropropene",
+   "atoms": {
+    "C": 3,
+    "H": 2,
+    "F": 4
+   }
+  },
+  "K2SiF6": {
+   "name": "potassium hexafluorosilicate",
+   "atoms": {
+    "K": 2,
+    "Si": 1,
+    "F": 6
+   }
+  },
+  "Na2SiF6": {
+   "name": "sodium hexafluorosilicate",
+   "atoms": {
+    "Na": 2,
+    "Si": 1,
+    "F": 6
+   }
+  }
+ },
+ "grades": {
+  "acid": {
+   "line": "25292200",
+   "scenarios": [
+    0.97,
+    1.0
+   ],
+   "basis": "the line's legal text: more than 97% calcium fluoride by weight; 100% is the upper bound",
+   "source": "cn2026"
+  },
+  "met": {
+   "line": "25292100",
+   "scenarios": [
+    0.7,
+    0.84,
+    0.97
+   ],
+   "basis": [
+    "70%: the low end of the range 'metallurgical grade fluorspar typically contains 70% to 97% CaF2', which USGS reports from IGME (Minerals Yearbook 2021)",
+    "84%: 'metallurgical grade (MG, 84% of CaF2 contained)', European Commission factsheets 2020",
+    "97%: the line's legal ceiling"
+   ],
+   "source": "myb2021"
+  },
+  "hf": {
+   "line": "28111100",
+   "scenarios": [
+    0.4,
+    1.0
+   ],
+   "basis": "the line holds hydrogen fluoride anhydrous or in solution; 40% is the strength of the aqueous acid one EU producer sells ('HF 40% in solution', Fluorsid, Treviglio); 100% is the anhydrous acid",
+   "source": "fluorsid_treviglio"
+  },
+  "salts": {
+   "line": "28269080",
+   "scenarios": [
+    "K2SiF6",
+    "Na2SiF6",
+    "LiPF6"
+   ],
+   "applies_to": "the whole mass of the line, all origins",
+   "basis": "every product in the line is a fluorine compound (fluorosilicates, fluoroaluminates and other complex fluorine salts); the mass is read in turn as potassium fluorosilicate, sodium fluorosilicate and lithium hexafluorophosphate, the salts that the US, Japanese and TARIC schedules name inside the line; pure compounds assumed, as for aluminium fluoride and cryolite; the share of LiPF6 is not recorded",
+   "source": "hts2026; jp2026; taric",
+   "replaces": "until 16 December 2026 the scenarios were 0%, 50% and 100% LiPF6 in the China-origin mass only, which counted no fluorine in the rest of the line although every salt in it holds fluorine"
+  }
+ },
+ "unit_value_note": "Value per kilogram by origin is a grade and price signal, not a measure of grade: it also moves with contract timing, freight terms and currency.",
+ "codes": [
+  {
+   "stage": "Fluorspar, acid grade",
+   "hs6": "2529 22",
+   "cn8": "2529 22 00",
+   "taric10": "2529 22 00 00 (no further split)",
+   "hts10": "2529.22.0000",
+   "jp9": "2529.22.000",
+   "cn10": "2529.2200.10 arsenic 0.0005% or less; 2529.2200.90 arsenic more than 0.0005%",
+   "text": "Fluorspar containing by weight more than 97% of calcium fluoride",
+   "mixes": "acid-grade concentrate of every origin; China alone splits it by arsenic content, the EU does not"
+  },
+  {
+   "stage": "Fluorspar, metallurgical and lower grades",
+   "hs6": "2529 21",
+   "cn8": "2529 21 00",
+   "taric10": "2529 21 00 00",
+   "hts10": "2529.21.0000",
+   "jp9": "2529.21.000",
+   "cn10": "2529.2100.10 arsenic 0.0005% or less; 2529.2100.90 arsenic more than 0.0005%",
+   "text": "Fluorspar containing by weight 97% or less of calcium fluoride",
+   "mixes": "every grade from about 70% to 97% calcium fluoride, lump and fines, for steel flux, cement, ceramics or upgrading"
+  },
+  {
+   "stage": "Hydrogen fluoride",
+   "hs6": "2811 11",
+   "cn8": "2811 11 00",
+   "taric10": "2811 11 00 00",
+   "hts10": "2811.11.0000",
+   "jp9": "2811.11.000",
+   "cn10": "2811.1110 electronic-grade hydrofluoric acid; 2811.1190 other",
+   "text": "Hydrogen fluoride (hydrofluoric acid)",
+   "mixes": "anhydrous and aqueous acid of any strength, technical and electronic grades; only China's national line separates electronic grade"
+  },
+  {
+   "stage": "Aluminium fluoride",
+   "hs6": "2826 12",
+   "cn8": "2826 12 00",
+   "taric10": "2826 12 00 00",
+   "hts10": "2826.12.0000",
+   "jp9": "2826.12.000",
+   "cn10": "2826.1210 anhydrous aluminium fluoride; 2826.1290 other",
+   "text": "Fluorides of aluminium",
+   "mixes": "anhydrous (dry-process) and other aluminium fluoride; the EU line does not separate the dry-process grade China's line names"
+  },
+  {
+   "stage": "Synthetic cryolite",
+   "hs6": "2826 30",
+   "cn8": "2826 30 00",
+   "taric10": "2826 30 00 00",
+   "hts10": "2826.30.0000",
+   "jp9": "2826.30.000",
+   "cn10": "2826.3000",
+   "text": "Sodium hexafluoroaluminate (synthetic cryolite)",
+   "mixes": "virgin cryolite and cryolite recovered from smelter bath; the line does not say which"
+  },
+  {
+   "stage": "Complex fluorine salts, including the battery salt LiPF6",
+   "hs6": "2826 90",
+   "cn8": "2826 90 80",
+   "taric10": "2826 90 80 30 lithium hexafluorophosphate (CAS 21324-40-3), purity 99% or more; 2826 90 80 90 other",
+   "hts10": "2826.90.9010 lithium hexafluorophosphate; 2826.90.9090 other; 2826.90.1000 fluorosilicates of sodium or potassium",
+   "jp9": "2826.90.100 fluorosilicates of sodium or potassium; 2826.90.200 other",
+   "cn10": "2826.9010 fluorosilicates; 2826.9020 lithium hexafluorophosphate; 2826.9090 other",
+   "text": "Other fluorides, fluorosilicates, fluoroaluminates and complex fluorine salts (other than dipotassium hexafluorozirconate)",
+   "mixes": "lithium hexafluorophosphate with fluorosilicates, fluoroborates, fluorotitanates and other salts; the EU publishes no figures at the TARIC level that separates the battery salt"
+  },
+  {
+   "stage": "Polytetrafluoroethylene",
+   "hs6": "3904 61",
+   "cn8": "3904 61 00",
+   "taric10": "3904 61 00 20 a named tetrafluoroethylene copolymer; 3904 61 00 90 other",
+   "hts10": "3904.61.0010 granular; 3904.61.0090 other than granular",
+   "jp9": "3904.61.010 bulk forms; 3904.61.020 other",
+   "cn10": "3904.6100",
+   "text": "Polytetrafluoroethylene, in primary forms",
+   "mixes": "granular, fine powder and dispersion grades"
+  },
+  {
+   "stage": "Fluoroelastomers",
+   "hs6": "3904 69",
+   "cn8": "3904 69 20",
+   "taric10": "3904 69 20 00",
+   "hts10": "3904.69.1000 elastomeric (with other fluoropolymers)",
+   "jp9": "3904.69.010 bulk forms; 3904.69.020 other",
+   "cn10": "3904.6900 (subheadings not read)",
+   "text": "Fluoroelastomers FKM",
+   "mixes": "FKM grades; perfluoroelastomers are not named"
+  },
+  {
+   "stage": "Other fluoropolymers, including PVDF",
+   "hs6": "3904 69",
+   "cn8": "3904 69 80",
+   "taric10": "3904 69 80 10 to 3904 69 80 96, named copolymers and uses",
+   "hts10": "3904.69.5000 other fluoropolymers, except elastomeric",
+   "jp9": "3904.69.010 bulk forms; 3904.69.020 other",
+   "cn10": "3904.6900 (subheadings not read)",
+   "text": "Other fluoropolymers in primary forms",
+   "mixes": "PVDF (the battery binder) with FEP, PFA, ETFE, ECTFE and other copolymers; no national schedule read names PVDF"
+  }
+ ],
+ "plants": [
+  {
+   "stage": "Fluorspar mine",
+   "operator": "Minersa (MPD Fluorspar)",
+   "place": "Asturias",
+   "country": "Spain",
+   "status": "operating (2025 accounts)",
+   "capacity": "155,000 t a year of fluorspar, installed capacity (2025)",
+   "output": "not published by the company; Spain's acid-grade output was 139,863 t of calcium fluoride content in 2021 (IGME)",
+   "inputs": "own ore",
+   "class": "company statement (capacity); official statistic (output)",
+   "sources": [
+    "minersa2025",
+    "igme2021"
+   ]
+  },
+  {
+   "stage": "Fluorspar mines",
+   "operator": "Grube Clara (Sachtleben Bergbau) and Niederschlag",
+   "place": "Black Forest; Erzgebirge (Saxony)",
+   "country": "Germany",
+   "status": "operating (BGR, 2022)",
+   "capacity": "not published",
+   "output": "Germany 104,461 t of concentrate in 2022, both mines together (BGR)",
+   "inputs": "own ore",
+   "class": "official statistic",
+   "sources": [
+    "bgr2022"
+   ]
+  },
+  {
+   "stage": "Fluorspar mine",
+   "operator": "Mineraria Gerrei (Silius)",
+   "place": "Sardinia",
+   "country": "Italy",
+   "status": "closed in 2007; licence granted May 2023; restart not confirmed in any document read",
+   "capacity": "70,000 t a year planned (press)",
+   "output": "none since 2007",
+   "inputs": "",
+   "class": "press report",
+   "sources": [
+    "silius"
+   ]
+  },
+  {
+   "stage": "Fluorspar mine",
+   "operator": "Chiprovtsi",
+   "place": "Montana province",
+   "country": "Bulgaria",
+   "status": "mining stopped in January 2016",
+   "capacity": "",
+   "output": "none since 2016",
+   "inputs": "",
+   "class": "official statement (USGS country chapter)",
+   "sources": [
+    "usgs_bg2016"
+   ]
+  },
+  {
+   "stage": "Hydrogen fluoride",
+   "operator": "Derivados del Flúor (Minersa)",
+   "place": "Ontón, Cantabria",
+   "country": "Spain",
+   "status": "operating",
+   "capacity": "65,000 t a year, installed capacity (2025)",
+   "output": "not published by the company; Spain reported 64,039 t of HF to PRODCOM for 2025",
+   "inputs": "group fluorspar from Spain and South Africa (internal sales; buyer not named)",
+   "class": "company statement (capacity); official statistic (output)",
+   "sources": [
+    "minersa2025",
+    "prodcom"
+   ]
+  },
+  {
+   "stage": "Hydrogen fluoride",
+   "operator": "Lanxess",
+   "place": "Leverkusen",
+   "country": "Germany",
+   "status": "listed as an HF producer by Eurofluor (2026)",
+   "capacity": "not found",
+   "output": "not found",
+   "inputs": "not stated",
+   "class": "industry association",
+   "sources": [
+    "eurofluor_members"
+   ]
+  },
+  {
+   "stage": "Hydrogen fluoride",
+   "operator": "Solvay",
+   "place": "Bad Wimpfen",
+   "country": "Germany",
+   "status": "HF to stop 'gradually by the end of 2026' (announced 18 September 2025)",
+   "capacity": "not found",
+   "output": "not found",
+   "inputs": "not stated",
+   "class": "company statement",
+   "sources": [
+    "solvay2025"
+   ]
+  },
+  {
+   "stage": "Hydrogen fluoride",
+   "operator": "Honeywell",
+   "place": "Seelze",
+   "country": "Germany",
+   "status": "listed as an HF producer by Eurofluor (2026)",
+   "capacity": "not found",
+   "output": "not found",
+   "inputs": "not stated",
+   "class": "industry association",
+   "sources": [
+    "eurofluor_members"
+   ]
+  },
+  {
+   "stage": "Hydrogen fluoride",
+   "operator": "Fluorchemie Gruppe",
+   "place": "Dohna (Saxony) and Stulln (Bavaria)",
+   "country": "Germany",
+   "status": "operating (2023)",
+   "capacity": "not stated",
+   "output": "about 24,000 t of HF a year for the group (company article, 2023)",
+   "inputs": "acid spar of more than 98% calcium fluoride, imported and from the group's own Saxon mine",
+   "class": "company statement",
+   "sources": [
+    "fcg2023"
+   ]
+  },
+  {
+   "stage": "Hydrogen fluoride",
+   "operator": "Alkeemia (Solvay's plant until 2018)",
+   "place": "Porto Marghera",
+   "country": "Italy",
+   "status": "operating; new line due December 2025",
+   "capacity": "27,000 t a year permitted after the revamp; 42,000 t 'potential'",
+   "output": "not found",
+   "inputs": "not stated",
+   "class": "press report quoting the company",
+   "sources": [
+    "sole24_alkeemia"
+   ]
+  },
+  {
+   "stage": "Hydrogen fluoride and aluminium fluoride",
+   "operator": "Fluorsid",
+   "place": "Assemini (Cagliari)",
+   "country": "Italy",
+   "status": "operating",
+   "capacity": "about 45,000 t a year of aluminium fluoride; HF capacity not stated",
+   "output": "the group used about 185,000 t of fluorspar in 2025",
+   "inputs": "fluorspar, origin not stated",
+   "class": "company statement",
+   "sources": [
+    "fluorsid_alf3",
+    "fluorsid_sr2025"
+   ]
+  },
+  {
+   "stage": "Hydrofluoric acid, 40% solution",
+   "operator": "Fluorsid ICIB",
+   "place": "Treviglio",
+   "country": "Italy",
+   "status": "operating",
+   "capacity": "about 10,000 t a year of 40% acid (called output on one company page and capacity on another)",
+   "output": "see capacity",
+   "inputs": "not stated",
+   "class": "company statement",
+   "sources": [
+    "fluorsid_treviglio"
+   ]
+  },
+  {
+   "stage": "Aluminium fluoride",
+   "operator": "Alufluor (owned by Yara and Rio Tinto)",
+   "place": "Helsingborg",
+   "country": "Sweden",
+   "status": "operating",
+   "capacity": "not published",
+   "output": "not published",
+   "inputs": "fluorosilicic acid, a by-product of fertiliser plants",
+   "class": "company statement",
+   "sources": [
+    "alufluor"
+   ]
+  },
+  {
+   "stage": "Fluoropolymers",
+   "operator": "Chemours",
+   "place": "Dordrecht",
+   "country": "Netherlands",
+   "status": "operating (provincial notice, July 2025): PTFE, FEP and Viton fluoroelastomer",
+   "capacity": "not found",
+   "output": "not found",
+   "inputs": "not stated",
+   "class": "official statement",
+   "sources": [
+    "chemours_nl"
+   ]
+  },
+  {
+   "stage": "Fluoropolymers",
+   "operator": "Dyneon (3M; sold to a Capmont affiliate, announced 2026)",
+   "place": "Gendorf",
+   "country": "Germany",
+   "status": "3M announced on 20 December 2022 that it would stop all fluoropolymer manufacturing by the end of 2025; production in 2026 not established",
+   "capacity": "not found",
+   "output": "not found",
+   "inputs": "not stated",
+   "class": "company statement; press report",
+   "sources": [
+    "3m2022",
+    "dyneon2026"
+   ]
+  },
+  {
+   "stage": "PVDF",
+   "operator": "Syensqo (formerly Solvay)",
+   "place": "Tavaux",
+   "country": "France",
+   "status": "expansion announced in 2022",
+   "capacity": "35,000 t a year planned (2022 statement)",
+   "output": "not found",
+   "inputs": "not stated",
+   "class": "press report quoting the company",
+   "sources": [
+    "solvay_pvdf2022"
+   ]
+  },
+  {
+   "stage": "PVDF and fluorinated gases",
+   "operator": "Arkema",
+   "place": "Pierre-Bénite",
+   "country": "France",
+   "status": "operating; HF is not in the regulator's 2024 list of the site's products",
+   "capacity": "polymers permitted at 22 t a day",
+   "output": "not found",
+   "inputs": "the group buys HF under multi-year contracts and does not name the suppliers (2025 annual report)",
+   "class": "official statement",
+   "sources": [
+    "dreal_arkema",
+    "arkema_urd"
+   ]
+  },
+  {
+   "stage": "Battery salt LiPF6",
+   "operator": "none operating found",
+   "place": "",
+   "country": "EU-27",
+   "status": "an EU grant funds a 45 t a year facility of a UK company, 2026 to 2028; its site is not stated",
+   "capacity": "45 t a year planned",
+   "output": "none",
+   "inputs": "",
+   "class": "official statement (EU project record)",
+   "sources": [
+    "fluorok"
+   ]
+  },
+  {
+   "stage": "Refrigerant gases (HFC, HFO)",
+   "operator": "no production plant found in the EU-27",
+   "place": "",
+   "country": "EU-27",
+   "status": "not found in any document read; this is not a census",
+   "capacity": "",
+   "output": "",
+   "inputs": "",
+   "class": "not found",
+   "sources": []
+  }
+ ],
+ "quotes": {
+  "minersa_withheld": {
+   "text": "la información referente a las cantidades producidas es particularmente sensible por cuestiones de competencia",
+   "translation": "information on the quantities produced is particularly sensitive for reasons of competition",
+   "source": "minersa2025",
+   "locator": "non-financial statement, section 1.16.4"
+  },
+  "solvay_hf": {
+   "text": "the company will cease production of Trifluoroacetic Acid (TFA)-related organics by early 2026 and some of its inorganics, including Hydrogen Fluoride, gradually by the end of 2026.",
+   "source": "solvay2025",
+   "locator": "second paragraph"
+  },
+  "eurofluor_2012": {
+   "text": "2012 wurden in Europa ca. 240.000 Tonnen Flusssäure im Wert von rund 320 Millionen Euro hergestellt.",
+   "translation": "In 2012 about 240,000 tonnes of hydrofluoric acid worth around 320 million euros were produced in Europe.",
+   "source": "eurofluor_hf",
+   "locator": "page 3"
+  },
+  "fcg_imports": {
+   "text": "The Fluorchemie Gruppe (FCG) uses fluorspar exclusively in the form of acid spar (> 98 % CaF2) for producing hydrofluoric acid (HF) and relies on imports for its annual production of around 24,000 t of HF.",
+   "source": "fcg2023",
+   "locator": "first page, English summary"
+  },
+  "fluorsid_spar": {
+   "text": "the most significant usage is represented by Fluorspar, used for about 185 thousand tons (approximately 45% of the total)",
+   "source": "fluorsid_sr2025",
+   "locator": "raw materials section"
+  },
+  "fluorok": {
+   "text": "FluoRok will critically become the very first EU-based producer of LiPF6, ensuring that we no longer have to depend on Asia",
+   "source": "fluorok",
+   "locator": "objective"
+  },
+  "scrreen_met": {
+   "text": "There is no production of metallurgical grade fluorspar in the EU.",
+   "source": "scrreen",
+   "locator": "EU supply chain, extraction stage"
+  },
+  "scrreen_eol": {
+   "text": "According to the MSA study of fluorspar, the end of life recycling input rate is 1%.",
+   "source": "scrreen",
+   "locator": "recycling"
+  },
+  "scrreen_unit": {
+   "text": "Consumption is calculated in fluorine content (EU production+import-export).",
+   "source": "scrreen",
+   "locator": "caption of figure 16"
+  },
+  "eea_level": {
+   "text": "Imports of F-gases contained in products and equipment appear to have levelled off since 2016.",
+   "source": "eea2021",
+   "locator": "briefing, supply of F-gases in the EU"
+  },
+  "vda_pvdf": {
+   "text": "Standard NMC or LFP cells contain between 15 - 50 g PVDF per kWh",
+   "source": "vda2024",
+   "locator": "page 5"
+  },
+  "dualuse_hf": {
+   "text": "氟化氢（CAS 7664-39-3）（别名：氢氟酸）",
+   "translation": "hydrogen fluoride (CAS 7664-39-3) (other name: hydrofluoric acid)",
+   "source": "mofcom_dualuse",
+   "locator": "item 1C350 a, PDF pages 56 to 57"
+  },
+  "ad2000_users": {
+   "text": "the totality of the imports of fluorspar from the PRC and around 80 % of the sales of fluorspar made by the Community industry",
+   "source": "ad_fluorspar_2000",
+   "locator": "recital 94"
+  },
+  "hydro_odda": {
+   "text": "FLUORSID Noralf's Odda plant will reserve, during the next five years, around 50% of its production for Hydro's five aluminium smelters.",
+   "source": "fluorsid_hydro",
+   "locator": "news page"
+  }
+ },
+ "reference": {
+  "scrreen_consumption_t": 654922,
+  "scrreen_consumption_period": "2016 to 2020 average",
+  "scrreen_import_reliance": 0.6,
+  "scrreen_ir_extraction_2008_2020": 0.669,
+  "scrreen_ir_processing_2008_2020": -0.0083,
+  "scrreen_suppliers": {
+   "Mexico": 0.33,
+   "Spain": 0.23,
+   "South Africa": 0.11,
+   "Germany": 0.08,
+   "China": 0.06
+  },
+  "scrreen_global": {
+   "China": 0.56,
+   "Mexico": 0.2,
+   "Mongolia": 0.07
+  },
+  "scrreen_uses": {
+   "steel and iron making": 0.36,
+   "solid fluoropolymers (cookware coating and cable insulation)": 0.11
+  },
+  "scrreen_eol_rir": 0.01,
+  "rmis_import_reliance": 0.6,
+  "rmis_eol_rir": 0.01,
+  "rmis_eol_rir_basis": "JRC calculation based on the 2015 material system analysis, reference year 2012, EU-28",
+  "rmis_world_2022_mt": 9.236,
+  "rmis_china_share": 0.62,
+  "rmis_eu_production": {
+   "2019": 225144,
+   "2020": 250891,
+   "2021": 200155
+  },
+  "rmis_de_production": {
+   "2019": 79959,
+   "2020": 64933,
+   "2021": 56632
+  },
+  "rmis_es_production": {
+   "2019": 145185,
+   "2020": 185958,
+   "2021": 143523
+  },
+  "rmis_uses": {
+   "other applications": 0.42,
+   "cookware coating, cable insulation and membranes": 0.15,
+   "aluminium": 0.08,
+   "pharmaceuticals, agrochemicals, hygiene": 0.07,
+   "metal pickling": 0.07
+  },
+  "bgr_de_concentrate": {
+   "2020": 64933,
+   "2021": 56632,
+   "2022": 104461
+  },
+  "igme_es_acid_caf2": {
+   "2019": 127491,
+   "2020": 138628,
+   "2021": 139863
+  },
+  "usgs_myb2022_world_kt": 8770,
+  "usgs_myb2022_china_share": 0.7,
+  "bgr_de_imports_2022": {
+   "acid": 107282,
+   "met": 34972,
+   "locator": "BGR, Deutschland - Rohstoffsituation 2022, Flussmittel table: Flussspat (Säurespat) import 107.282 t, Flussspat (Metallurgischer Spat, Keramikspat) import 34.972 t, 2022",
+   "source": "bgr2022"
+  }
+ },
+ "inside": {
+  "fgas_in_equipment_t": {
+   "2019": 10820,
+   "2020": 10095
+  },
+  "fgas_bulk_t": {
+   "2019": 73477,
+   "2020": 73172
+  },
+  "fgas_scope": "EU-27 and the United Kingdom (2020); EU-28 (2019)",
+  "fgas_categories_2020_t": {
+   "stationary comfort cooling and heating": 8396,
+   "mobile air conditioning": 861,
+   "other refrigeration, air conditioning and heat pumps": 462,
+   "other products and equipment": 376
+  },
+  "dai_pack_kg": 164.98,
+  "dai_cells_kg": 119.77,
+  "dai_pvdf_kg": 3.55,
+  "dai_lipf6_kg": 2.66,
+  "dai_kwh": 23.5,
+  "vda_pvdf_g_per_kwh": [
+   15,
+   50
+  ],
+  "alf3_kg_per_t_al": [
+   13,
+   30
+  ],
+  "alf3_basis": "prebake cells, European smelters, data of the European aluminium industry association of 2008 in the 2017 reference document; Soderberg cells 18 to 25",
+  "no_factor": [
+   {
+    "good": "Passenger cars, battery-electric and plug-in hybrid (CN 8703 80 10 and 8703 60 10)",
+    "why": "the car industry association states only that 15% to 20% of all car components contain fluoropolymers; no mass per car found"
+   },
+   {
+    "good": "Integrated circuits (CN 8542)",
+    "why": "fluorine is used in etching and cleaning and is not carried into the chip in a measured amount"
+   },
+   {
+    "good": "PTFE-coated cookware, cables, membranes, textiles, medicines",
+    "why": "no sourced fluorine factor found"
+   }
+  ]
+ }
+}

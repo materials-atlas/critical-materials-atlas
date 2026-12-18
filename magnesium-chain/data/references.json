@@ -1,0 +1,89 @@
+{
+ "title": "Figures of the EU reference sources on magnesium, for the cross-check",
+ "updated": "2026-12-16",
+ "note": "Transcribed from documents and data responses fetched on 16 December 2026 (SCRREEN3, RMIS, the Commission's material system analyses, the industry-association study they draw on) or on 29 November 2026 (SCRREEN2). Each figure keeps the source's own year, scope and unit.",
+ "sources": {
+  "scrreen3": {"title": "SCRREEN3 factsheet, Magnesium (marked 'This is a temporary version'), EU Horizon Europe project", "date": "as served on 16 December 2026", "url": "https://scrreen3.flexx.camp/factsheet-695?ressourceID=695"},
+  "scrreen2": {"title": "SCRREEN2 factsheet, Magnesium (update of the European Commission's 2020 factsheets)", "date": "February 2024", "url": "https://scrreen.eu/wp-content/uploads/2024/02/SCRREEN2_factsheets_MAGNESIUM_update.pdf"},
+  "rmis_dashboard": {"title": "JRC Raw Materials Information System, raw material profile Magnesium, dashboard data", "date": "as served on 16 December 2026", "url": "https://rmis.jrc.ec.europa.eu/includes/public/api/rmprofiles/v2/dashboard/Magnesium"},
+  "rmis_recycling": {"title": "JRC Raw Materials Information System, raw material profile Magnesium, recycling indicators", "date": "as served on 16 December 2026", "url": "https://rmis.jrc.ec.europa.eu/includes/public/api/rmprofiles/v2/recycling/Magnesium"},
+  "msa2015": {"title": "Study on Data for a Raw Material System Analysis: Roadmap and Test of the Fully Operational MSA for Raw Materials, final report (BIO by Deloitte and others for the Commission), section 3.3.14", "date": "19 November 2015", "url": "https://rmis.jrc.ec.europa.eu/uploads/Final_2015_MSA_Report.pdf"},
+  "msa2023": {"title": "Update of the 2015 Material System Analyses, final report (for the Commission), section 4.12", "date": "August 2023, published 2024", "url": "http://publications.europa.eu/resource/cellar/69212057-e737-11ee-9ea8-01aa75ed71a1.0001.01/DOC_1"},
+  "bell2017": {"title": "Oakdene Hollins for the International Magnesium Association, EU magnesium recycling and material flow study (data for 2012)", "date": "7 June 2017", "url": "https://cdn.ymaws.com/www.intlmag.org/resource/resmgr/sustainability/FullRprt_EU-Mg-recycling_201.pdf"}
+ },
+ "scrreen3": {
+  "period": "2020-2024 average",
+  "world_production_t": 958938,
+  "world_producers": {"China": 0.92, "Israel": 0.02, "Brazil": 0.02},
+  "eu_consumption_t": 130642,
+  "eu_consumption_text": "The EU apparent average consumption of magnesium was approximately 132 ktonnes per year in the period 2020-2024.",
+  "eu_consumption_basis": "Magnesium (CN 81041100, 81041900, 81043000) processing stage apparent EU consumption. Consumption is calculated in metal content (EU production+import-export)",
+  "eu_share_of_world": 0.14,
+  "eu_suppliers_china": 0.96,
+  "import_reliance": 1.0,
+  "eu_imports_t_per_year": 163000,
+  "eu_imports_text": "The average imports of magnesium in the EU (codes CN 81041100, CN 81041900, CN 81043000) were about 163 ktonnes/y during the period 2020-2024.",
+  "content_factors_text": "CN 81041100 (Mg metal) and CN 81043000 (granules and powders) are assumed to carry 99.8% magnesium, while CN 81041900 (Mg alloys) an average of 90%.",
+  "content_factors": {"81041100": 0.998, "81043000": 0.998, "81041900": 0.90},
+  "pure_china_text": "The EU is 100% dependent on imports of pure magnesium (Unwrought magnesium, containing >= 99,8% by weight of magnesium; CN81041100), with China being by far its major supplier, representing 95% of supply in the period 2020-2024",
+  "pure_china_share": 0.95,
+  "alloys_china_text": "with China being by far its major supplier, representing 98% of supply in the period 2021-2024",
+  "alloys_china_share": 0.98,
+  "recycling_capacity_t": 75000,
+  "eol_rir_text": "For the EU, estimates of the EOL-RIR range between 7% and 13%",
+  "scrap_exports_t_per_year": 7000,
+  "scrap_exports_text": "The European Union is also a net exporter of magnesium scrap, with gross volumes of approximately 7 ktonnes/y during the period 2020-2024 [IMA,2025] . In 2024, 78% of scrap exports were directed to the US and 20% to Brazil",
+  "scrap_exports_2024_us": 0.78,
+  "scrap_exports_2024_br": 0.20,
+  "no_primary_text": "there is currently no primary magnesium production in the region",
+  "uses_text": "almost half of magnesium being used in automotive applications, followed by packaging, construction and desulfurization applications",
+  "dual_use_text": "The export of certain magnesium powders from China, considered essential for dual-use applications, is now controlled and requires an export license [IMA,2026] ."
+ },
+ "scrreen2": {
+  "period": "2016-2020 average",
+  "eu_consumption_t": 120520,
+  "suppliers_china": 0.97,
+  "import_reliance": 1.0
+ },
+ "rmis": {
+  "processing_share_china": 0.88,
+  "eu_sourcing_china": 0.97,
+  "eu_sourcing_other": {"Israel": 0.01, "United Kingdom": 0.01},
+  "import_reliance": 1.0,
+  "eol_rir": 0.07,
+  "eu_uses": {"Automotive products": 0.48, "Al packaging": 0.22, "Construction elements": 0.17, "Other Al products": 0.06, "Non-automotive castings": 0.05},
+  "eol_rir_variants": [
+   {"value": 0.07, "source": "JRC calculation based on Oakdene Hollins (2017), reference year 2012, EU28"},
+   {"value": 0.13, "source": "JRC calculation based on MSA (2015), reference year 2012, EU28"}
+  ],
+  "eol_collection_variants": [
+   {"value": 0.48, "source": "JRC calculation based on Oakdene Hollins (2017), reference year 2012, EU28"},
+   {"value": 0.19, "source": "JRC calculation based on MSA (2015), reference year 2012, EU28"}
+  ]
+ },
+ "msa2015": {
+  "year": 2012, "scope": "EU-28", "unit": "kt of magnesium",
+  "pure_imports_kt": 63, "alloy_imports_kt": 48, "processed_imports_kt": 19, "processed_imports_text": "among which 19 kt are imports (mostly aluminium alloys)",
+  "product_imports_kt": 38, "product_imports_text": "the EU further imports around 38 kt of Mg in finished products at the use step: including mainly 21 kt of Mg in magnesium powders for steel-desulphurization, 9 kt of Mg in aluminium construction elements and 7 kt of magnesium in vehicles",
+  "vehicles_kt": 7, "desulph_powders_kt": 21, "construction_kt": 9
+ },
+ "msa2023": {
+  "year": 2020, "scope": "EU-27", "unit": "kt of magnesium",
+  "pure_imports_kt": 70,
+  "pure_imports_text": "70 kt Mg of pure magnesium metal was imported in 2020 according to Eurostat",
+  "pure_imports_experts_kt": 120,
+  "pure_imports_experts_text": "suggested that imports of pure magnesium is higher (around 120 kt Mg) yet for the analysis, the official Eurostat trade data were used.",
+  "alloy_imports_kt": 51, "al_alloy_mg_kt": 25,
+  "processed_text": "the EU further imports processed magnesium in form of magnesium alloys for die-casting parts (51 kt Mg) and Mg in aluminium alloys (25 kt Mg).",
+  "product_imports_kt": 39, "automotive_parts_kt": 11, "desulph_powders_kt": 13, "other_powders_kt": 9,
+  "product_text": "the EU further imports around 39 kt of Mg in finished products at the use step: including 11 kt of automotive parts, 13 kt of Mg in magnesium powders for steel-desulphurization, and 9 kt of magnesium for other powder applications.",
+  "al_alloy_codes": ["76012020", "76012080"],
+  "eol_rir": 0.02
+ },
+ "bell2017": {
+  "year": 2012, "scope": "EU-28",
+  "al_alloy_mg_kt": 20.4, "al_alloy_mg_share": 0.009,
+  "car_mg_kg": 4.1, "car_mg_in_al_kg": 1.44, "car_mg_castings_kg": 2.7,
+  "mg_alloy_content": {"AZ91": 0.91, "AM60": 0.94, "AM50": 0.95, "weighted": 0.93}
+ }
+}

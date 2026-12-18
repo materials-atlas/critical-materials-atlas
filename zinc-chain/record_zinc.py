@@ -1,8 +1,9 @@
 """Build the static zinc study and its evidence JSON.
 
 Inputs: evidence_inputs.json (source tables and quotations transcribed and checked on 29 Nov 2026), article.html.in,
-out/zinc_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py) and
-out/zinc_trade.json (trade by value, written earlier by extract_baci.py and not rewritten). No network access.
+out/zinc_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py),
+out/zinc_trade.json (trade by value, written earlier by extract_baci.py and not rewritten), and for the European
+sections (16 Dec 2026) europe.html.in and the files in data/, read through europe_section.py. No network access.
 Run from the repository root:
     python zinc-chain/record_zinc.py
 """
@@ -13,6 +14,10 @@ import json
 from pathlib import Path
 import re
 from string import Template
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import europe_section  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 INPUTS = HERE / "evidence_inputs.json"
@@ -300,7 +305,10 @@ LABELS = {"mcs2026": "USGS, zinc, 2026 edition", "mcs2025": "USGS, zinc, 2025 ed
           "wco_ch26": "WCO, HS 2017, Chapter 26", "wco_ch79": "WCO, HS 2017, Chapter 79", "baci": "CEPII BACI V202601"}
 
 
-def render(inputs, r):
+VERSION = "2026-12-16"
+
+
+def render(inputs, r, eu_pack):
     src, quotes = inputs["sources"], inputs["quotes"]
     mine, sm, hist, trade, d = r["mine"], r["smelter"], r["history"], r["trade_by_weight"], r["trade_defects"]
     mp, m25, smi = inputs["mine_production"], inputs["mcs2025_tables"], inputs["smelter_2022"]
@@ -465,6 +473,29 @@ def render(inputs, r):
     }
     values.update({"q_" + k: q(k) for k in quotes})
     values.update({"s_" + k: link(src, k, v) for k, v in LABELS.items()})
+    eu_res, ei = eu_pack
+    # China in 2022: the gap between primary smelter output and mine output, against the zinc in its concentrate imports (Modelled
+    # on the company-reported grade range used for the EU), and its 2024 exports of zinc metal against its own 2022 smelter output
+    ct = eu_res["content"]
+    gap_t = (smi["china_primary"] - smi["mine_china_2022"]) * 1000
+    imp_lo, imp_hi = d["china_conc_imports_2022_t"] * ct["grade_low"], d["china_conc_imports_2022_t"] * ct["grade_high"]
+    if not imp_lo > gap_t:
+        raise SystemExit("zinc page text no longer matches the data: China's concentrate imports of 2022 no longer cover the smelter-mine gap")
+    cn_ux_t = r["china_unwrought_export_share"] * trade["unwrought"]["world_tonnes"]
+    cn_ux_own = cn_ux_t / (smi["rows"]["China"] * 1000)
+    if not cn_ux_own < 0.01:
+        raise SystemExit("zinc page text no longer matches the data: China exported 1% or more of its smelter output (title)")
+    top2 = []
+    for m_ in MARKETS:
+        s_ = sorted(trade["unwrought"]["markets"][m_]["named"].items(), key=lambda kv: -kv[1])[:2]
+        top2.append(f'{s_[0][0]} and {s_[1][0]} ({"the EU" if m_ == "European Union" else m_})')
+    values.update({"cn_gap": f"{gap_t / 1e6:.2f}", "cn_imp_zn_lo": f"{imp_lo / 1e6:.1f}", "cn_imp_zn_hi": f"{imp_hi / 1e6:.1f}",
+                   "g_lo": pct(ct["grade_low"], 1), "g_hi": pct(ct["grade_high"], 1),
+                   "cn_ux_t": f"{cn_ux_t / 1000:,.0f}", "cn_ux_own": pct(cn_ux_own, 1), "u_top2": ", ".join(top2[:-1]) + " and " + top2[-1]})
+    values["date"] = VERSION
+    values["europe_block"], _ = europe_section.render(eu_res, ei, {"cn": values["cn"], "cn_sm": values["cn_sm"]})
+    values["references_eu"] = chr(10).join(f'    <li><a href="{escape(s_["url"], quote=True)}">{escape(s_["title"])}</a></li>'
+                                         for s_ in ei["sources"].values())
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
 
 
@@ -478,9 +509,18 @@ def page_checks(page):
     The site-wide check reads a country, then within a few words a share, then 'of ... mine/mining'. This check is stricter: in any
     sentence that holds a share and a mine word, every share that a country is followed by must be China's 34% of 2024, unless a year or
     the basis is named before the country."""
+    if "<table" in page and page.count("<table") != page.count('<div class="table-wrap" tabindex="0" role="region"'):
+        raise SystemExit("zinc page: a table is not wrapped in a labelled table-wrap")
+    for cap in re.findall(r"<(?:caption|figcaption)[^>]*>(.*?)</(?:caption|figcaption)>", page, flags=re.S):
+        if "Question:" not in cap:
+            raise SystemExit("zinc page: a table or chart does not say the question it answers: " + re.sub(r"<[^>]+>", "", cap)[:120])
+    for word in ("reviewer", " reader"):
+        if word in re.sub(r"<[^>]+>", " ", page).lower():
+            raise SystemExit(f"zinc page uses a word kept off the page: {word.strip()}")
     if re.search(r"\$[a-z_]", page):
         raise SystemExit("zinc page has an unfilled field: " + re.search(r"\$[a-z_]\w*", page).group(0))
     text = re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S | re.I)
+    text = re.sub(r"</(h\d|p|li|caption|figcaption|tr|td|th)>", ". ", text)   # block ends are sentence ends
     text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text))
     gap = r"[^.%/→·|]{0,30}?"
     for sent in re.split(r"(?<=[.;!?])\s", text):
@@ -506,15 +546,40 @@ def page_checks(page):
             raise SystemExit(f"zinc page uses a word or dash the house style excludes: {word}")
 
 
+def europe_summary(res):
+    """The European figures the page prints, in kilograms unless stated, for the evidence JSON."""
+    G = res["groups"]
+    return {
+        "year": europe_section.YEAR, "months_2026": res["months_part"],
+        "imports_kg": {g: G[g]["imp"] for g in G}, "exports_kg": {g: G[g]["exp"] for g in G},
+        "china_share_of_imports": {g: G[g]["china"] for g in G},
+        "leading_origins_2025": {g: [(o, round(s_, 4)) for o, s_, _ in G[g]["top"]] for g in G},
+        "concentrate_content_kg_2025_modelled": res["content"],
+        "usgs_eu_smelter_t": dict(zip(map(str, res["usgs"]["years"]), res["usgs"]["eu_total"])),
+        "usgs_eu_mine_t": dict(zip(map(str, res["usgs"]["years"]), res["usgs"]["eu_mine"])),
+        "metal_balance_kg": res["metal_balance"],
+        "zinc_inside_hot_dip_steel_kg_2025_modelled": {"coated_steel_kg": res["inside"]["kg"], "china_kg": res["inside"]["cn_kg"],
+                                                       "zinc_kg": res["inside"]["zn"], "zinc_china_kg": res["inside"]["zn_cn"],
+                                                       "zinc_share_of_sheet": res["inside"]["scen"]},
+        "goods_without_factor_2025": [{"goods": a, "why": b, "kg": c, "china_kg": d, "lines": f} for a, b, c, d, e, f in res["inside"]["gaps"]],
+        "crosscheck": res["xcheck"],
+    }
+
+
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
     colours = results.pop("_stage_colours")
-    page = render(inputs, {**results, "_stage_colours": colours})
+    ei = europe_section.load("europe_inputs.json")
+    world = {"cn_mine": pct(results["mine"]["2024"]["share"]["China"]), "cn_sm": pct(results["smelter"]["china_2022"])}
+    eu_res, _ = europe_section.evaluate(ei, world)
+    europe_section.checks(eu_res, ei)
+    page = render(inputs, {**results, "_stage_colours": colours}, (eu_res, ei))
     page_checks(page)
     t, m, sm = results["trade_by_weight"], results["mine"], results["smelter"]
     data = {
-        "title": "Zinc chain", "h1": TITLE, "deck": DECK, "published": True, "version": inputs["version"],
+        "title": "Zinc chain", "h1": TITLE, "deck": DECK, "published": True, "version": VERSION,
+        "question": "Where does the EU get its zinc, and how far does that supply depend on China?",
         "chokepoint": {
             "product": "Refined zinc · host of indium, cadmium and germanium", "stage": "Smelting", "mechanism": "capability",
             "physics": ("Concentrate is smelted into zinc metal; indium, cadmium and some germanium are recovered from smelter residues or not at all. "
@@ -535,6 +600,8 @@ def build():
         "sources": inputs["sources"],
         "inputs": {k: inputs[k] for k in inputs if k not in ("sources", "version", "note")},
         "results": results,
+        "three_layers": europe_section.three_layers_block(eu_res),
+        "europe": europe_summary(eu_res),
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     ARTICLE.write_text(page, encoding="utf-8", newline="\n")

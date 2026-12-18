@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://criticalmaterialsatlas.org/vanadium-chain/vanadium-chain">
 <title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
 <meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
@@ -10,6 +10,7 @@
   :root { --acc: #15323a; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
   .table-wrap table { min-width: 30rem; }
+  .table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
   th[scope="row"] { font-weight: 600; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
@@ -18,6 +19,10 @@
   figure.plot { margin: 1.2rem 0; }
   .plot-wrap { overflow-x: auto; }
   .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 40rem; height: auto; }
+  .question { border-left: 4px solid #0e7c74; padding: .6rem 1rem; margin: 1.2rem 0; background: rgba(14,124,116,.06); }
+  .question p { margin: .4rem 0; }
+  ol.findings li { margin: .45rem 0; }
+  .cls { color: var(--mut); font-size: .92em; }
 </style>
 </head>
 <body>
@@ -29,16 +34,172 @@
   <div class="eyebrow">Vanadium · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">28 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · revised <time datetime="$date">16 December 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Vanadium is added to steel in small amounts to make it stronger, to titanium for aircraft alloys and to chemical catalysts, and dissolved vanadium is the electrolyte of the vanadium flow battery. It reaches users in a few forms: vanadium oxide, mostly vanadium pentoxide, made from ore or slag; ferrovanadium, an iron alloy made mostly from the oxide; and chemicals and electrolyte, also made from the oxide. This note sets out where vanadium is produced, in what form it crosses borders, where six large importing markets buy it, and what the sources say about its uses. World figures and US figures are kept apart.</p>
-  <p><strong>Finding.</strong> The production share and the trade shares differ, and each importer depends on different countries. China produced $cn24 of world mine output in 2024 on USGS figures. Its exports under the customs codes for the alloy and the oxide carried an estimated $cn_o_lo to $cn_o_hi of that output (Modelled, see below), and USGS reads such a gap between production and exports as a sign that output was mostly used at home. In $trade_year Russia supplied $eu_ox_ru of the vanadium oxide the EU imported and $cn_ox_ru of China's. China supplied $kr_fv_cn of South Korea's ferrovanadium and $jp_fv_cn of Japan's. The United States bought its ferrovanadium mainly from Canada and Czechia, and USGS describes Czechia's converter as processing oxide made in Russia. $s_mcs2026 $s_ofr_china $s_baci</p>
+  <div class="question">
+    <p><strong>Question.</strong> Where does the vanadium that the EU uses come from, at which stage of the chain, and how much of it depends on Russia and China?</p>
+    <p><strong>Answer.</strong> $answer</p>
+  </div>
+  <p>Vanadium is added to steel in small amounts to make it stronger, to titanium for aircraft alloys and to chemical catalysts, and in the vanadium flow battery both electrolytes are vanadium dissolved in acid, whose ions store the charge. It reaches users in a few forms: steelmaking slag and ore; vanadium oxide, mostly vanadium pentoxide, made from slag or ore; ferrovanadium, an iron alloy made mostly from the oxide; and chemicals, metal and electrolyte. This note follows each form into the EU from the EU's own customs and production records, says what each customs line holds, turns customs mass into vanadium content where a sourced factor allows it, and sets the EU's suppliers beside world production and beside the documented contracts of the plants that buy. World figures, US figures and EU figures are kept apart.</p>
+
+  <h2>Findings</h2>
+  <ol class="findings">
+$findings
+  </ol>
+
+  <h2 id="europe">What the EU imports, exports and makes</h2>
+  <p>The EU buys vanadium mainly as oxide and turns part of it into ferrovanadium at home. Every figure in this section is the net mass of the customs line, the whole product as declared, not its vanadium content; the next sections convert. Imports are those from outside the EU, by declared country of origin, which is the origin of the good and not of its inputs. $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports and exports by customs line, $last">
+    <table>
+      <caption>Which forms of vanadium does the EU buy from outside the EU, and from whom? EU-27 imports and exports from and to outside the EU in $last, tonnes of customs net mass (whole product), value in million euro, euro per kilogram, and the three largest origins by mass with their share of the line's imports. Eurostat Comext, update of 16 December 2026.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Holds</th><th scope="col" class="n">Imports, t</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">EUR per kg</th><th scope="col" class="n">Exports, t</th><th scope="col">Largest origins, share of mass</th></tr></thead>
+      <tbody>
+$lines_table
+      </tbody>
+    </table>
+  </div>
+  <p>The oxide is the EU's main vanadium import. $ox_sentence The ferrovanadium line runs the other way in most years: $fev_sentence $s_comext</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU oxide and ferrovanadium imports by year">
+    <table>
+      <caption>How has the EU's dependence on Russian oxide moved since 2019, and when did the EU need more ferrovanadium than it sold? EU-27 imports from outside the EU, tonnes of customs net mass; Russia's share of oxide imports by mass and by value; the share declared with origin withheld for commercial or military reasons; ferrovanadium exports to outside the EU, tonnes. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Oxide imports, t</th><th scope="col" class="n">From Russia, by mass</th><th scope="col" class="n">From Russia, by value</th><th scope="col" class="n">Origin withheld</th><th scope="col" class="n">Ferrovanadium imports, t</th><th scope="col" class="n">Ferrovanadium exports, t</th></tr></thead>
+      <tbody>
+$series_table
+      </tbody>
+    </table>
+  </div>
+  <p>Where the goods enter is as telling as where they come from. Of the Russian oxide the EU imported from 2019 to $last, $cz_ru_share was declared by importers in Czechia ($cz_ru_other), and in $last Czechia's imports of oxide from outside the EU, $cz_ext25 tonnes, all came from Russia. The second importer of oxide is the Netherlands ($nl_ox25 tonnes in $last, $nl_ox_origins). Ferrovanadium from outside the EU is declared mostly in the Netherlands ($nl_fev_s of the mass in $last), a port and trading country; the member state where an import is declared shows neither where the goods crossed the border nor where the alloy is used. $s_comext</p>
+  <p>Production statistics answer how much the EU makes. Eurostat's estimate of EU sold production of ferrovanadium was $pc_fev25 tonnes in $last (flag E, an estimate), with the figures of Austria, Czechia, France, Latvia and Sweden confidential. For vanadium oxides and hydroxides the EU total is a rounded $pc_ox24 tonnes in 2024 (rounding base $pc_ox24_base tonnes), and Austria's figure is confidential. $s_prodcom</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU sold production of ferrovanadium and vanadium oxides">
+    <table>
+      <caption>How much ferrovanadium and vanadium oxide does the EU itself make? EU-27 sold production, tonnes of product (not vanadium content), with Eurostat's flags: E estimate, R rounded (rounding base in brackets). The same series as in the steel alloying metals note. Eurostat PRODCOM, datasets as updated on 15 December 2026.</caption>
+      <thead><tr><th scope="col">Product</th>$pc_head</tr></thead>
+      <tbody>
+$prodcom_table
+      </tbody>
+    </table>
+  </div>
+  <p class="note">A second trade source gives a different picture of the same flow. CEPII's BACI, which reconciles what exporters and importers declare and is used for the world comparisons further down, puts the EU's 2024 oxide imports at $baci_ox24 tonnes with Russia at $baci_ox24_ru; EU importers declared $cx_ox24 tonnes with Russia at $cx_ox24_ru. The Russian tonnage is the same in both; BACI adds tonnage that exporters in Brazil and Türkiye declared to EU destinations and EU importers did not record under those origins. This note uses the EU's own declarations for the EU and BACI only to compare markets. $s_comext $s_baci</p>
+
+  <h2 id="lines">What the customs lines hold</h2>
+  <p>A customs line is a legal text, not a product. The table gives, for each line through which vanadium enters the EU, its text and the finer lines of the EU's own tariff (TARIC), the United States, Japan and China. Two finer splits matter. Since 1 January 2023 the EU has a line of its own for waste from iron and steel making "suitable for the extraction of vanadium", so vanadium slag can now be followed apart from other slag; before 2023 it sat in a basket line. And the US and China split vanadium pentoxide from other oxides, China splits ferrovanadium at 75% vanadium, and the US asks importers to report the vanadium contained in oxide and ferrovanadium, while the EU and Japan do none of these, so in EU statistics neither the oxide nor the grade of the alloy can be seen. $s_tariffs</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs lines from HS6 to national ten-digit lines">
+    <table>
+      <caption>What does each customs line hold, and does any country split it further? HS6 and EU CN8 with the CN legal text and its validity; EU TARIC; US HTS ten-digit lines with their reporting units; Japan's nine-digit lines; China's ten-digit codes (third-party compilation; the official schedule was not opened); and what the line still mixes. Lines marked as converted are turned into vanadium content below.</caption>
+      <thead><tr><th scope="col">CN8</th><th scope="col">Legal text and validity</th><th scope="col">EU TARIC</th><th scope="col">United States</th><th scope="col">Japan</th><th scope="col">China</th><th scope="col">What it still mixes; use here</th></tr></thead>
+      <tbody>
+$customs_table
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="content">Weight is not content</h2>
+  <p>Customs mass is the mass of the product. Ferrovanadium is sold in grades from 45% to 80% vanadium, vanadium oxide is 56% vanadium as pentoxide and 68% as trioxide, and vanadium slag carries 9% to 15%. The table gives every conversion step used here, with its source and its class. No EU record states the grade shipped, so the estimate rests on stated grade-mix scenarios, never on one typical grade. $s_myb2023 $s_scrreen2</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Conversion steps from customs mass to vanadium content">
+    <table>
+      <caption>Which factors turn customs mass into vanadium content, and how good is each? Factor, basis, class of evidence and source.</caption>
+      <thead><tr><th scope="col">Step</th><th scope="col" class="n">Factor</th><th scope="col">Basis</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$steps_table
+      </tbody>
+    </table>
+  </div>
+  <p>For ferrovanadium the unit value by origin is a grade signal. In $last the EU paid EUR $uv_za per kilogram for South African alloy, $uv_kr for South Korean and $uv_cn for Chinese. If the price per kilogram of contained vanadium were the same for every origin and the dearest origin shipped 80% material, the others would be about $g_kr and $g_cn. That is a labelled signal, not a measurement: prices also differ with contract timing, form and freight. Czech Vanadium's own figures for 2023, 2,456 tonnes of vanadium in 3,073 tonnes of ferrovanadium, imply $czv_grade vanadium in what it made, and US customs records, in which importers report the vanadium contained, give $us_all for US ferrovanadium imports from all origins in 2024. $s_czech_ar2023</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Vanadium content of EU imports, Modelled">
+    <table>
+      <caption>Modelled. How much vanadium did the EU's imports of vanadium products carry, and how much of it came from Russia? Tonnes of vanadium content in EU-27 imports from outside the EU, low and high scenario for each line (oxide: all pentoxide or all trioxide; ferrovanadium: all 45% or all 80%, with the unit-value signal in brackets; slag: 9% or 15%; metal counted at 100%). Russia's share is the lowest and highest it can take across the scenarios, with Russian oxide and Russian slag both counted for Russia, and Russian oxide held at pentoxide in the lowest. Only these four lines are converted: lines that mix vanadium with other elements, such as vanadates, carbides and nitrides, are left out.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Oxide</th><th scope="col" class="n">Ferrovanadium</th><th scope="col" class="n">Slag</th><th scope="col" class="n">Metal</th><th scope="col" class="n">Total</th><th scope="col" class="n">Russia's share</th></tr></thead>
+      <tbody>
+$content_table
+      </tbody>
+    </table>
+  </div>
+  <p>On these scenarios Russia's oxide carried $ru_v_lo to $ru_v_hi of the vanadium in the EU's $last imports under the four converted lines (oxide, ferrovanadium, vanadium slag and metal), against $ox_ru25 of the oxide's mass and none of the ferrovanadium. The share is below the mass share because the ferrovanadium, which came from elsewhere, carries vanadium too, and because in the low case the other origins' oxide is taken as the richer trioxide. In 2023, the year the Czech plant stopped for several months, the Russian share fell to $ru23_lo to $ru23_hi. In 2024 Russia also sold the EU $slag24 tonnes of vanadium slag, carrying $ru_slag24_lo to $ru_slag24_hi tonnes of vanadium, and with it Russia's share was $ru24_lo to $ru24_hi. The totals compare with the EU's reference figure for vanadium consumption, about 12,900 tonnes a year in 2016 to 2020, discussed below.</p>
+
+  <h2 id="layers">From concentration to dependence: three layers</h2>
+  <p>A country's share of world production is not by itself the EU's dependence on it. The table sets three layers side by side for each stage: the share of world production, the share of EU imports, and the documented sourcing links between plants in Europe and their suppliers: contracts announced, company filings, regulators' findings and customs records that name an origin. The links are in a <a href="data/sourcing_links.json">data file</a> with the exact words of each source; $n_links links are recorded, $n_links_eu of them for plants in the EU or the European Economic Area. A list of what public documents show is not a census of contracts.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Three layers of dependence by stage">
+    <table>
+      <caption>At which stage does the EU depend on whom, and how much of it is documented? For each stage: share of world production (stage, year, unit, source); share of EU-27 imports from outside the EU (Eurostat Comext); documented links for plants in Europe, those that name a seller, origin or owner, and those that name Russia or China.</caption>
+      <thead><tr><th scope="col">Stage and line</th><th scope="col">1. World production</th><th scope="col">2. EU imports</th><th scope="col">3. Documented links (Europe)</th></tr></thead>
+      <tbody>
+$three_table
+      </tbody>
+    </table>
+  </div>
+  <p>The layers tell different stories. At the mine China leads with $cn24, but of the documented links for European plants at the slag and oxide stages, $n_ru_so name Russia and $n_cn_so name China, and China supplied $ox_cn25 of the EU's oxide and $fev_cn25 of its ferrovanadium in $last. Only $n_china_eu documented links for European plants name China: a USGS statement that the Czech plant processed oxide from China, Russia and South Africa in 2022, and trade figures in a US government report. The strongest links are the Czech plant's own filings, which name JSC EVRAZ Vanady Tula as the supplier of its main raw material under a framework contract until 22 February 2024 and record purchases worth CZK 111.4 million from it between 1 January and 22 February 2024, and the European Commission's 2007 finding that Treibacher converted South African slag under a toll agreement. After the sale of the Czech plant the filings name no supplier; the customs record shows the oxide still came from Russia. $s_czech_ar2024 $s_ec_m4494 $s_bis_232</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Documented sourcing links for plants in Europe">
+    <table>
+      <caption>Who documents what about the supply of Europe's plants? The links for plants in the EU or the European Economic Area, with relation, period, class of evidence and source. Exact words in the data file.</caption>
+      <thead><tr><th scope="col">Buyer</th><th scope="col">Seller or origin</th><th scope="col">Product</th><th scope="col">Relation</th><th scope="col">Period</th><th scope="col">Class</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+$links_table
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="plants">Europe's plants</h2>
+  <p>Two plants are known to make ferrovanadium in the EU from oxide or slag. Eurostat also counts confidential ferrovanadium production in France, Latvia and Sweden and small published amounts in Spain and Slovakia ($pc_small); no plant for these was identified in the sources read. Czech Vanadium in Mníšek pod Brdy publishes its output; Treibacher in Althofen does not, and the figure for it is a USGS estimate held flat from 2020 to 2024. Capacity and output are kept apart. $s_czech_ar2024 $s_czech_ar2025 $s_usgs_myb2024_at $s_usgs_myb2024_cz</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Vanadium plant register for Europe">
+    <table>
+      <caption>Which plants in Europe turn vanadium feed into products, how much do they make, and from what? Operator, place, stage, status with dates, capacity and output with their basis, feed and its origin, class of evidence.</caption>
+      <thead><tr><th scope="col">Operator and place</th><th scope="col">Stage</th><th scope="col">Status</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Feed and origin</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$plants_table
+      </tbody>
+    </table>
+  </div>
+  <p>Treibacher calls itself "the largest producer of vanadium in Europe"; that is the company's statement, and no output figure of its own was found to test it. By the company's own account its feeds include spent catalysts used in European oil refineries and vanadium-bearing steel slag, whose origin its 2025 report does not state; the Commission found in 2007 that it converted South African slag under a toll agreement. USGS notes that Russian slag was "processed at varying recovery rates in Austria and Russia". The customs record is consistent with this but cannot confirm it: Austria imported $at_ru19 tonnes of slag and other waste from iron and steel making from Russia in 2019 and $at_ru22 tonnes in 2022, under a basket line (CN 2619 00 90 until 2022) that also holds slag not used for vanadium. Since 2023 the vanadium line shows Russian slag in one year only, $slag24 tonnes in 2024, declared in Germany; the record names no importer. The EU banned imports of heading 2619 from Russia in April 2026. $s_treibacher $s_myb2023 $s_comext $s_eu2026_506</p>
+
+  <h2 id="episode">What happened when Russian oxide stopped in 2023</h2>
+  <p>The EU's sanctions on Russia did not cover the oxide. Ferro-alloys, heading 7202, were added to the list of banned imports from Russia in December 2023, while the entry for heading 2825 reads "$eu_ann_2825", and CN 2825 30 00 is the line for vanadium oxides and hydroxides. That exception still stood in the consolidated text of July 2026. Russia sold the EU almost no ferrovanadium in any year from 2019, so the ban on the alloy covered a flow that was already almost nil. $s_eu833 $s_eu2023_2878</p>
+  <p>The record of 2023 shows what a stop did. Czechia's imports of Russian oxide were nil from May to August 2023, the only months without any since 2019. The company gives its reason: "$q_stop" ($q_stop_en) The same report records the plant's planned summer shutdown as well, and its outlook says that shutdown was one week long before 2024: "$q_summer" ($q_summer_en) A one-week stop does not account for four months without imports. Its output fell to $cz23 tonnes of ferrovanadium in 2023, which its next report puts down to "$q_short" ($q_short_en), and the EU's ferrovanadium exports fell to $fev_exp23 tonnes while its imports were $fev_imp23. In the same year Russia's recorded oxide exports to China rose to $ru_cn23 tonnes from $ru_cn22 in 2022 (BACI); the record does not show whether the two are linked. Czech imports of Russian oxide resumed in September 2023, the plant was sold to an owner in Abu Dhabi in February 2024, and output recovered to $cz24 tonnes in 2024 and $cz25 in 2025. In January to $last_month_name $last_month_year Czechia imported $cz_ytd tonnes of Russian oxide, against $cz_prev in the same months of the year before. The record does not show which supplier sold after February 2024. $s_czech_ar2023 $s_czech_ar2024 $s_czech_ar2025 $s_comext $s_baci</p>
+  <figure class="plot"><div class="plot-wrap">$chart_monthly</div>
+    <figcaption class="note">When did Russian oxide stop and restart? Czechia's imports of vanadium oxides and hydroxides (CN 2825 30 00) from Russia by month, tonnes of customs net mass, January 2022 to $last_month_label. Eurostat Comext, update of 16 December 2026.</figcaption></figure>
+  <figure class="plot"><div class="plot-wrap">$chart_czechia</div>
+    <figcaption class="note">Did the plant's output follow its feed? Czechia's imports of vanadium oxide from Russia (Eurostat, tonnes of customs net mass) and Czech Vanadium's output (company reports: tonnes of vanadium to 2022, tonnes of ferrovanadium from 2023), 2019 to 2025.</figcaption></figure>
+  <p>Two things the record cannot show: who supplied the Czech plant after February 2024, and whether the oxide that Türkiye's exporters declared to Czechia in 2024 was Russian material routed through Türkiye. EU importers declare the country of origin, and Czechia's declared origin for every extra-EU tonne was Russia.</p>
+
+  <h2 id="goods">Vanadium inside imported goods</h2>
+  <p>Modelled. Vanadium also enters inside steel. No source gives the vanadium content of the steel the EU imports, so the estimate uses a world average: world vanadium consumption ($vt25c tonnes in 2025, industry association) times the share used in steel ($steel_share, EU reference factsheet) over world crude steel output ($crude_mt million tonnes, worldsteel), which is $f_c kilograms of vanadium per tonne of steel. Tool steel is counted apart with the composition limits of one hot-work grade, H13 (an alloys database), and high-speed steel with the typical analysis of one grade, HS6-5-2C (a producer's data sheet); for both the low end is zero, because the EU's legal definitions of the two kinds of steel admit compositions without vanadium. Each range moves one input at a time. $s_vanitec_stats $s_worldsteel $s_scrreen2 $s_cindas_h13 $s_obu_13343</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Vanadium inside imported goods, Modelled">
+    <table>
+      <caption>Modelled. How much vanadium entered the EU inside steel in $gyear, beside the vanadium products themselves? EU-27 imports from outside the EU, thousand tonnes of product, the factor, and tonnes of vanadium (low, central, high), Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Good</th><th scope="col">Lines</th><th scope="col" class="n">Imports, kt</th><th scope="col">Factor</th><th scope="col" class="n">Vanadium, t (low, central, high)</th></tr></thead>
+      <tbody>
+$goods_table
+      </tbody>
+    </table>
+  </div>
+  <p>On the central factors the steel the EU imported in $gyear carried about $g_total tonnes of vanadium: $g_total_lo to $g_total_hi when the steel factor moves alone, and $g_tool_lo to $g_tool_hi when the tool and high-speed steel grades move alone, against $c_lo to $c_hi tonnes in the vanadium products themselves. The tool-steel central factor applies the composition of one grade, H13, to every tool steel, and the EU's definition of tool steel for these lines lists seven compositions of which only two require vanadium, so the central figure is likely high for that part and its low end is zero. $s_cn_ch72 China supplied $g_cn_s of that steel by mass. The world average is the weak point: flat steel for cars and packaging carries little or no vanadium, rebar and high-strength sections carry more, so the figure says the order of magnitude, not the amount. For these goods no sourced factor was found:</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Goods without a sourced vanadium factor">
+    <table>
+      <caption>Which goods may carry vanadium but have no sourced factor, and how large are their imports? EU-27 imports from outside the EU in $gyear, thousand tonnes of product.</caption>
+      <thead><tr><th scope="col">Good</th><th scope="col">Lines</th><th scope="col" class="n">Imports, kt</th><th scope="col">Why no factor</th></tr></thead>
+      <tbody>
+$nofactor_table
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="reference">The two EU reference sources</h2>
+  <p>The EU's own reference sources on vanadium are the SCRREEN factsheet (update of January 2024), the JRC's Raw Materials Information System, and the Commission's 2023 criticality study. The table sets their figures beside this note's. Where they differ, the reason is given. $s_scrreen2 $s_rmis $s_crm2023</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Cross-check with the EU reference sources">
+    <table>
+      <caption>Do the EU's reference sources and this note agree? Figure, EU reference value with its source, this note's value, and the reason for any difference.</caption>
+      <thead><tr><th scope="col">Figure</th><th scope="col">EU reference</th><th scope="col">This note</th><th scope="col">Agreement, or why they differ</th></tr></thead>
+      <tbody>
+$xcheck_table
+      </tbody>
+    </table>
+  </div>
+  <p>The reference sources hold three things this note did not have from trade records. The EU's material-flow account for 2012 to 2016 counts $msa_pri tonnes of primary material and $msa_proc tonnes of processed material imported a year, and $msa_eol tonnes in products collected at end of life, and $msa_rec tonnes came back from post-consumer recycling as secondary material; old scrap met 1% to 6% of the EU's vanadium input, depending on the study and year. The JRC puts steelmaking slag at 73% of world vanadium feed in 2021, against 59% in the industry association's figures. And the 2023 study rated vanadium's supply risk at 2.3 and economic importance at 3.9, and said that EU import reliance "cannot be calculated for the vanadium, as there is no production and trade for vanadium ores and concentrates in the EU". $s_scrreen2 $s_rmis $s_crm2023 Under the Critical Raw Materials Act vanadium is on the list of critical raw materials and not on the shorter list of strategic ones. $s_eu_crma</p>
 
   <h2>Where vanadium is produced</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Vanadium production by country, 2019 to 2025">
     <table>
-      <caption>Production from ores and steelmaking slag, tonnes of vanadium content, and share of the published world total. 2019 and 2023 from the USGS Minerals Yearbook 2023; 2024 and 2025 from the USGS 2026 summary. 2025 figures are estimates. Figures from different editions are not one series.</caption>
+      <caption>Who produces the world's vanadium? Production from ores and steelmaking slag, tonnes of vanadium content, and share of the published world total. 2019 and 2023 from the USGS Minerals Yearbook 2023; 2024 and 2025 from the USGS 2026 summary. 2025 figures are estimates. Figures from different editions are not one series.</caption>
       <thead><tr><th scope="col">Country</th><th scope="col" class="n">2019</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
       <tbody>
 $prod_rows
@@ -46,68 +207,54 @@ $prod_rows
     </table>
   </div>
   <p>China was the largest producer in every year shown, with $cn19 of the total in 2019, $cn23 in 2023 and $cn24 in 2024. Russia was second, with $ru24 in 2024. South Africa had $za19_s in 2019 and $za24_s in 2024, and its estimate fell from $za24 tonnes in 2024 to $za25 tonnes in 2025. That fall followed the entry into business rescue, on $bush_from, of Bushveld Vametco Alloys, one of the South African producers. Its business rescue plan was adopted on $bush_plan, and in July 2026 its practitioners wrote: “$q_bushveld” The sources read do not show how much of the fall in the USGS estimate the closure accounts for. Brazil had $br24. $s_myb2023 $s_mcs2026 $s_bushveld</p>
-  <p>The USGS table has a stated boundary: “$myb_scope” Vanadium recovered from oil residues, ash and spent catalysts is therefore not in it. In the United States alone that secondary production was an estimated $us_sec tonnes in 2025. USGS notes of the Russian figure: “$myb_ru” $s_myb2023 $s_mcs2026</p>
+  <p class="note">The USGS table has a stated boundary: “$myb_scope” Vanadium recovered from oil residues, ash and spent catalysts is therefore not in it. In the United States alone that secondary production was an estimated $us_sec tonnes in 2025. USGS notes of the Russian figure: “$myb_ru” $s_myb2023 $s_mcs2026</p>
   <p class="note">The figures are estimates and are revised. The January 2025 edition put China's 2024 output at $rev_first tonnes of a world $rev_first_w, or $rev_first_s. The February 2026 edition put it at $cn24_t tonnes of $w24 and says: “$rev_q” China's share changed little; the world total rose. The 2025 country figures add to $sum25 tonnes against a rounded world total of $w25, so China's 2025 share is $cn25 of the published total and $cn25b of the sum of the countries. The industry association Vanitec, which publishes totals only, puts world production at $vt24 tonnes in 2024 and $vt25 tonnes in 2025, which is $vt_gap24 and $vt_gap25 tonnes above the USGS totals. Its page does not say whether secondary production is included. It puts 2025 consumption at $vtc25 tonnes. $s_mcs2025 $s_mcs2026 $s_vanitec_stats</p>
 
   <h2>Most vanadium is a coproduct of steelmaking</h2>
-  <p>USGS writes: “$q_coproduct” In China and Russia, titanomagnetite iron ore is smelted in blast furnaces, the vanadium is removed from the iron with oxygen into a slag, and the slag is roasted and leached to give vanadium oxide. The industry association puts this steelmaking slag at about $v_slag of world vanadium supply, mines worked for vanadium at about $v_primary, and secondary sources such as spent catalysts and oil residues at about $v_secondary. Supply from the largest source therefore depends on the output of the steelworks that smelt this ore. USGS adds: “$q_steel_dep” $s_mcs2026 $s_vanitec_making</p>
-  <p>The oxide is turned into ferrovanadium of about 40%, 60% or 80% vanadium, into aluminium-vanadium master alloy for titanium, into chemicals and into battery electrolyte. These steps need not happen where the slag is made. New Zealand's steelworks, which smelts iron sands, writes that its “$q_nz”. USGS notes a consequence for resource figures: “$q_resources” $s_vanitec_making $s_nzsteel $s_mcs2026</p>
+  <p>USGS writes: “$q_coproduct” In China and Russia, titanomagnetite iron ore is smelted in blast furnaces, the vanadium is removed from the iron with oxygen into a slag, and the slag is roasted and leached to give vanadium oxide. The industry association puts this steelmaking slag at about $v_slag of world vanadium supply, mines worked for vanadium at about $v_primary, and secondary sources such as spent catalysts and oil residues at about $v_secondary; the JRC gives 73%, 17% and 10% for 2021. Supply from the largest source therefore depends on the output of the steelworks that smelt this ore. USGS adds: “$q_steel_dep” $s_mcs2026 $s_vanitec_making $s_rmis</p>
+  <p>The oxide is turned into ferrovanadium of about 40%, 60% or 80% vanadium, into aluminium-vanadium master alloy for titanium, into chemicals and into battery electrolyte. These steps need not happen where the slag is made: Austria and Czechia mine no vanadium and make ferrovanadium. USGS notes a consequence for resource figures: “$q_resources” $s_vanitec_making $s_mcs2026</p>
 
   <h2>China uses most of its output at home</h2>
   <p>A USGS report on China's mineral industries sets China's share of world production beside its share of world exports. For vanadium, of the output mined in 2023, China had $ofr_mined and, on average from 2020 to 2023, $ofr_share of the value of world exports of vanadium pentoxide and ferrovanadium. Of such gaps across commodities, the report writes that the difference “$q_ofr”. In $trade_year China had $cn_val of the combined value of world exports under the two codes, by the trade data used here. $s_ofr_china $s_baci</p>
-  <p><strong>Modelled.</strong> In $trade_year China exported $cn_fv_t tonnes of ferrovanadium ($cn_fv_s of world trade by weight) and $cn_ox_t tonnes of vanadium oxides ($cn_ox_s). At $fev_lo to $fev_hi vanadium for the alloy, the grades USGS gives, and $v2o5 for the oxide, the content of pure vanadium pentoxide, these carried about $cn_c_lo to $cn_c_hi tonnes of vanadium, or $cn_o_lo to $cn_o_hi of China's mine output that year. The estimate leaves out vanadium exported in other forms, such as vanadium nitride and steel itself, and the oxide code also covers lower grades. China also imported $cn_ox_imp tonnes of vanadium oxides in $trade_year, $cn_ox_ru of them from Russia. $s_mcs2026 $s_baci</p>
-
-  <h2>Who exports vanadium, and in what form</h2>
-  <p>World trade in $trade_year was $fv_t tonnes of ferrovanadium and $ox_t tonnes of vanadium oxides, by customs weight. The leading exporters of the two products are different countries. Ferrovanadium was led by Austria ($fv_1), China ($fv_2) and Czechia ($fv_3). Austria and Czechia mine no vanadium: they convert oxide and other feed made elsewhere. The oxide was led by Russia ($ox_1), then $ox_2n ($ox_2), $ox_3n ($ox_3) and $ox_4n ($ox_4). Counted with the EU as one exporter and trade between member states left out, the EU had $fv_eu1 of ferrovanadium exports and China $fv_cn1. $s_baci</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Leading exporters of ferrovanadium and vanadium oxides, 2024">
-    <table>
-      <caption>The six largest exporters of each product in $trade_year: tonnes, share of world trade by weight and by value, and average value in US dollars per tonne. CEPII BACI. World trade counts re-exports a second time.</caption>
-      <thead><tr><th scope="col">Product</th><th scope="col">Exporter</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">Share by weight</th><th scope="col" class="n">Share by value</th><th scope="col" class="n">USD per tonne</th></tr></thead>
-      <tbody>
-$exp_rows
-      </tbody>
-    </table>
-  </div>
+  <p class="note">Modelled. In $trade_year China exported $cn_fv_t tonnes of ferrovanadium ($cn_fv_s of world trade by weight) and $cn_ox_t tonnes of vanadium oxides ($cn_ox_s). At $fev_lo to $fev_hi vanadium for the alloy, the grades USGS gives, and $v2o5 for the oxide, the content of pure vanadium pentoxide, these carried about $cn_c_lo to $cn_c_hi tonnes of vanadium, or $cn_o_lo to $cn_o_hi of China's mine output that year. The estimate leaves out vanadium exported in other forms, such as vanadium nitride and steel itself, and the oxide code also covers lower grades. China also imported $cn_ox_imp tonnes of vanadium oxides in $trade_year, $cn_ox_ru of them from Russia. $s_mcs2026 $s_baci</p>
 
   <h2>Where each market buys its vanadium</h2>
-  <p>The table gives, for six importing markets, the largest supplier of each product and the share bought from the leading world exporter, by weight. The EU is treated as one market and trade between member states is left out. Because Austria leads ferrovanadium exports, the EU is marked “own exporter” for that column; China's share is shown as well.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Suppliers of six importing markets, 2024">
+  <p>For comparison with other importers, the table gives, for six importing markets, the largest supplier of each product and the share bought from the leading world exporter, by weight, from CEPII's BACI. The EU is treated as one market and trade between member states is left out; its figures differ from the EU's own declarations used above, as explained there. Because Austria leads ferrovanadium exports, the EU is marked “own exporter” for that column; China's share is shown as well.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Six importing markets and their suppliers">
     <table>
-      <caption>Imports in $trade_year, tonnes by customs weight, the largest supplier and its share, and the share from the leading world exporter: Austria for ferrovanadium, Russia for oxides. “Own exporter” marks a market that is, or contains, that exporter. CEPII BACI.</caption>
+      <caption>Does each importing market depend on the same suppliers? Imports in $trade_year, tonnes by customs weight (whole product), the largest supplier and its share, and the share from the leading world exporter: Austria for ferrovanadium, Russia for oxides. “Own exporter” marks a market that is, or contains, that exporter. CEPII BACI.</caption>
       <thead><tr><th scope="col">Market</th><th scope="col" class="n">Ferrovanadium imports</th><th scope="col" class="n">Largest supplier</th><th scope="col" class="n">From Austria</th><th scope="col" class="n">From China</th><th scope="col" class="n">Oxide imports</th><th scope="col" class="n">Largest supplier</th><th scope="col" class="n">From Russia</th></tr></thead>
       <tbody>
 $market_rows
       </tbody>
     </table>
   </div>
-  <figure class="plot">
-    <div class="plot-wrap">$chart_markets</div>
-    <figcaption class="note">Share of each market's imports, by weight, bought from China (ferrovanadium) and from Russia (vanadium oxides) in $trade_year. CEPII BACI.</figcaption>
-  </figure>
+  <figure class="plot"><div class="plot-wrap">$chart_markets</div>
+    <figcaption class="note">Which markets buy their alloy from China and their oxide from Russia? Share of each market's imports, by weight, bought from China (ferrovanadium) and from Russia (vanadium oxides) in $trade_year. CEPII BACI.</figcaption></figure>
   <p>The markets differ more than the world shares suggest. Japan and South Korea bought most of their ferrovanadium from China, $jp_fv_cn and $kr_fv_cn, and South Korea bought $kr_ox_cn of its oxide there; Japan bought $jp_ox_kr of its oxide from South Korea. India's largest ferrovanadium suppliers were South Korea ($in_fv_kr) and Japan ($in_fv_jp). China bought little ferrovanadium, $cn_fv_imp tonnes, $cn_fv_ru of it from Russia, and almost all its imported oxide from Russia. $s_baci</p>
-  <p>The EU bought its $eu_fv_t tonnes of ferrovanadium from outside the Union mainly from South Africa ($eu_fv_za), South Korea ($eu_fv_kr) and China ($eu_fv_cn). For the oxide it depended on Russia, which supplied $eu_ox_ru of $eu_ox_t tonnes, and on Brazil ($eu_ox_br). An EU-funded factsheet gives a similar picture for 2016 to 2020, with Russia at $sc_ru of EU sourcing of processed vanadium. The pattern matches the EU's sanctions on Russia. Article 3i of the sanctions regulation bans imports of the goods in Annex XXI that originate in or are exported from Russia. The annex lists heading 7202, ferro-alloys, while its entry for heading 2825 reads “$eu_ann_2825”, and 2825 30 00 is the code for vanadium oxides and hydroxides. The annex as replaced in December 2023 already carried that exception. In $trade_year the EU recorded $eu_fv_ru_t tonnes of ferrovanadium and $eu_ox_ru_t tonnes of vanadium oxide from Russia. Under the EU's Critical Raw Materials Act vanadium is on the list of critical raw materials and not on the shorter list of strategic ones. $s_baci $s_scrreen2 $s_eu833 $s_eu2023_2878 $s_eu_crma</p>
-  <p>For the United States two official records disagree. In the trade data used here its $us_fv_t tonnes of ferrovanadium imports in $trade_year came from Canada ($us_fv_ca), Czechia ($us_fv_cz) and Austria ($us_fv_at). USGS gives the sources for 2021 to 2024 as “$q_us_fev” Czechia is not named. The USGS yearbook for 2023 gives a reason: it lists Czech ferrovanadium imports worth USD $us23_cz_usd million, with the tonnage marked “$q_us23_fn” The US totals, and the shares built on them, leave out the Czech tonnage. For the oxide the two sources agree more closely. The trade data give South Africa ($us_ox_za) and Brazil ($us_ox_br), and the USGS summary gives “$q_us_v2o5” USGS also notes that “$q_brazil” $s_baci $s_mcs2026 $s_myb2023</p>
-
-  <h2>Two converters that mine no vanadium</h2>
-  <p>Austria's leading producer, Treibacher Industrie, writes: “$q_treibacher” Austria's recorded oxide imports in $trade_year were $at_ox tonnes, $at_nl of them from the Netherlands, which USGS does not list as a producer and which imported $nl_br tonnes of oxide from Brazil. The record does not show whether these are the same tonnes. $s_treibacher $s_baci</p>
-  <p>Czechia's producer, Czech Vanadium, made $cz23 tonnes of ferrovanadium in 2023, $cz24 in 2024 and $cz25 in 2025. Its annual report for 2024 gives a shortage of its input raw material as the reason for the low 2023 output and names vanadium oxide as that main input. It does not name its suppliers. Until 22 February 2024 the company belonged to the EVRAZ group; its web page describes EVRAZ as the group “$q_cz_about”, and the USGS yearbook for 2023 says the plant “$q_cz_usgs”. In $trade_year Czechia recorded $cz_ox24 tonnes of oxide imports, $cz_ru24 of them ($cz_ru24_s) from Russia. In 2023 its oxide imports from Russia fell to $cz_ru23 tonnes from $cz_ru22 in 2022, while Russia's oxide exports to China rose to $ru_cn23 tonnes from $ru_cn22, and Czech ferrovanadium exports fell to $cz_fx23 tonnes from $cz_fx22. The record does not show why. $s_czech_ar2024 $s_czech_ar2025 $s_czech_about $s_myb2023 $s_baci</p>
-  <figure class="plot">
-    <div class="plot-wrap">$chart_czechia</div>
-    <figcaption class="note">Czechia: vanadium oxide imported from Russia and ferrovanadium exported, tonnes by customs weight, $base_year to $trade_year. CEPII BACI.</figcaption>
-  </figure>
+  <p>For the United States two official records disagree. In the trade data used here its $us_fv_t tonnes of ferrovanadium imports in $trade_year came from Canada ($us_fv_ca), Czechia ($us_fv_cz) and Austria ($us_fv_at). USGS gives the sources for 2021 to 2024 as “$q_us_fev” Czechia is not named. The USGS yearbook for 2023 gives a reason: it lists Czech ferrovanadium imports worth USD $us23_cz_usd million, with the tonnage marked “$q_us23_fn” The yearbook's 2023 total of $us23_tot tonnes therefore leaves out the Czech tonnage, and the import sources USGS gives for 2021 to 2024 do not name Czechia. For the oxide the two sources agree more closely. The trade data give South Africa ($us_ox_za) and Brazil ($us_ox_br), and the USGS summary gives “$q_us_v2o5” USGS also notes that “$q_brazil” $s_baci $s_mcs2026 $s_myb2023</p>
 
   <h2>What vanadium is used for</h2>
-  <p>USGS gives a split for the United States only: “$q_us_use” No world figure for the share used in steel was found, as the <a href="../steel-alloys-chain/steel-alloys-chain">steel alloying metals note</a> also reports. The industry association gives figures for energy storage: $v_st22 of world vanadium consumption in 2022, the year it says storage became the second-largest use after steel, and $v_fb23 for flow batteries in 2023, with China accounting for $v_cn_fb of the vanadium they used. It has also republished a Chinese consultancy's projection that growth in China's flow batteries “$q_v_china”. That is a projection, not a measurement. $s_vanitec_2022 $s_vanitec_esc $s_vanitec_china</p>
-  <p>Official Chinese figures put flow batteries far behind lithium-ion batteries. At the end of 2025 China had $nea_gw gigawatts and $nea_gwh gigawatt-hours of flow-battery storage in service, $nea_share of its new-type storage capacity, against $nea_li for lithium-ion batteries; at the end of 2024 the flow-battery share was $nea_24. The figures cover flow batteries of every chemistry, of which vanadium is one. Of vanadium flow batteries in 2025, USGS writes: “$q_vrfb” $s_nea2026 $s_mcs2026</p>
-  <p>In steel, vanadium can be replaced to a degree. USGS writes: “$q_inter” It also writes: “$q_aero” The steel alloying metals note quotes a USGS paper on how slow such a change is. $s_mcs2026 $s_steel_note</p>
+  <p>USGS gives a split for the United States only: “$q_us_use” For the world, the EU reference factsheet gives, for 2020, 64% in high-strength low-alloy steels, 21% in special steel, 5% in chemicals and battery oxides, 4% in stainless steel, 3% in alloys for high-end uses and 3% in energy storage, from a 2021 paper; the JRC gives 60% for high-strength low-alloy steel, 30% for special steel, 3% each for superalloys and chemicals and 2% for cast-iron additives, without a year or a region. The industry association gives figures for energy storage: $v_st22 of world vanadium consumption in 2022, the year it says storage became the second-largest use after steel, and $v_fb23 for flow batteries in 2023, with China accounting for $v_cn_fb of the vanadium they used. It has also republished a Chinese consultancy's projection that growth in China's flow batteries “$q_v_china”. That is a projection, not a measurement. $s_scrreen2 $s_rmis $s_vanitec_2022 $s_vanitec_esc $s_vanitec_china</p>
+  <p>Official Chinese figures put flow batteries far behind lithium-ion batteries. At the end of 2025 China had $nea_gw gigawatts and $nea_gwh gigawatt-hours of flow-battery storage in service. Measured by power, in gigawatts, that was $nea_share of its new-type storage, against $nea_li for lithium-ion batteries; at the end of 2024 the flow-battery share by power was $nea_24. The figures cover flow batteries of every chemistry, of which vanadium is one. Of vanadium flow batteries in 2025, USGS writes: “$q_vrfb” $s_nea2026 $s_mcs2026</p>
+  <p>In steel, vanadium can be replaced to a degree. USGS writes: “$q_inter” It also writes: “$q_aero” The EU factsheet agrees on both counts: substitution in steel “is basically possible, although limited due to poorer performance of common substitutes in the steels”, and “In special alloys, vanadium is irreplaceable.” The steel alloying metals note quotes a USGS paper on how slow such a change is. $s_mcs2026 $s_scrreen2 $s_steel_note</p>
 
-  <h2>What the customs records cover</h2>
-  <p>Customs records ferrovanadium by gross weight, and its grade varies from about 40% to 80% vanadium, so tonnage is not vanadium content. The oxide code covers vanadium pentoxide of different purities and other oxides and hydroxides. Vanadium ores share a code with niobium and tantalum ores, and vanadium-bearing slag, ash and residues share codes with other metals, so neither can be followed by itself. The table below shows trade by value for the two codes used here. $s_wco_ch26 $s_baci</p>
+  <h2>Who exports vanadium, and in what form: the trade appendix</h2>
+  <p>World trade in $trade_year was $fv_t tonnes of ferrovanadium and $ox_t tonnes of vanadium oxides, by customs weight. The leading exporters of the two products are different countries. Ferrovanadium was led by Austria ($fv_1), China ($fv_2) and Czechia ($fv_3). The oxide was led by Russia ($ox_1), then $ox_2n ($ox_2), $ox_3n ($ox_3) and $ox_4n ($ox_4). Counted with the EU as one exporter and trade between member states left out, the EU had $fv_eu1 of ferrovanadium exports and China $fv_cn1. $s_baci</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Leading exporters of ferrovanadium and vanadium oxides">
+    <table>
+      <caption>Who sells vanadium products on the world market? The six largest exporters of each product in $trade_year: tonnes (whole product), share of world trade by weight and by value, and average value in US dollars per tonne. CEPII BACI. World trade counts re-exports a second time.</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col">Exporter</th><th scope="col" class="n">Tonnes</th><th scope="col" class="n">Share by weight</th><th scope="col" class="n">Share by value</th><th scope="col" class="n">USD per tonne</th></tr></thead>
+      <tbody>
+$exp_rows
+      </tbody>
+    </table>
+  </div>
   <div class="panel">
     <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
       <table>
-        <caption>World exports by customs code, by value. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <caption>How large is world trade in the two lines, by value? World exports by customs code. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
         <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
         <tbody id="trade-body">
 $trade_rows
@@ -115,11 +262,13 @@ $trade_rows
       </table>
     </div>
   </div>
-  <p class="note">The trade record has errors that change shares. In $base_year New Zealand appears as the largest exporter of ferrovanadium, with $nz_t tonnes ($nz_s of world tonnage), $nz_ch of them to Switzerland, at an average USD $nz_uv per tonne against USD $fv19_uv for the code as a whole. That is not the price of the alloy, and New Zealand's steelworks says it exports vanadium-rich slag; without it, world ferrovanadium trade in $base_year was $fv19_wo tonnes rather than $fv19_t. In 2022 South Africa appears with $za_ox22 tonnes of vanadium oxides at USD $za_ox22_uv per tonne, most of it to Mozambique ($mz_ox22 tonnes), which lifts world oxide trade that year to $ox22_t tonnes. Neither is used for a comparison here. Re-exports are counted twice: the Netherlands, which USGS does not list as a producer, exported $nl_fx tonnes of ferrovanadium and $nl_ox tonnes of oxide in $trade_year. Turkey, which USGS does not list as a producer, exported $tr_x tonnes of oxide, $cz_tr of them to Czechia, and imported $tr_ru tonnes from Russia; the record does not show whether these are the same goods. $s_nzsteel $s_baci</p>
+  <p class="note">The trade record has errors that change shares. In $base_year New Zealand appears as the largest exporter of ferrovanadium, with $nz_t tonnes ($nz_s of world tonnage), $nz_ch of them to Switzerland, at an average USD $nz_uv per tonne against USD $fv19_uv for the code as a whole. That is not the price of the alloy; without it, world ferrovanadium trade in $base_year was $fv19_wo tonnes rather than $fv19_t. In 2022 South Africa appears with $za_ox22 tonnes of vanadium oxides at USD $za_ox22_uv per tonne, most of it to Mozambique ($mz_ox22 tonnes), which lifts world oxide trade that year to $ox22_t tonnes. Neither is used for a comparison here. Re-exports are counted twice: the Netherlands, which USGS does not list as a producer, exported $nl_fx tonnes of ferrovanadium and $nl_ox tonnes of oxide in $trade_year, and Austria bought $at_nl of its $at_ox tonnes of oxide imports from the Netherlands, which imported $nl_br tonnes from Brazil. Türkiye, which USGS does not list as a producer, exported $tr_x tonnes of oxide, $cz_tr of them to Czechia, and imported $tr_ru tonnes from Russia; the record does not show whether these are the same goods. $s_baci</p>
 
   <h2>What remains open</h2>
-  <p>Production by country is measured only for ores and steelmaking slag, and the industry association's higher totals are not broken down. No world figure was found for the share of vanadium used in steel. The vanadium content of most traded ferrovanadium is not measured, and the content of China's exports is an assumption. The suppliers of the Czech and Austrian converters are inferred from trade records and a USGS description, not from the companies. Stocks held by producers, traders and steelmakers are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one.</p>
+  <p>The grade of the ferrovanadium and oxide that the EU imports is not recorded, so the vanadium content above is a range, and the grades read from unit values are an indication, not a measurement. Treibacher's output and the origin of its slag since 2022 are not published. The Czech plant's supplier after February 2024 is not named in its filings. No sourced factor gives the vanadium in the steel the EU imports, and the mix of tool-steel grades is not known, so that estimate is an order of magnitude. Stocks held by producers, traders and steelmakers are not published, so this note says nothing about how long an interruption could be absorbed beyond the record of 2023, and it makes no estimate of the effect of one.</p>
 
+  <h2>Rebuild note · 16 December 2026</h2>
+  <p>This rebuild adds the EU's own record: Eurostat customs data by line, origin, member state and month, production statistics, the plant register with output kept apart from capacity, the legal text of every customs line and its finer national lines, vanadium content on stated grade scenarios, the documented sourcing links of Europe's plants, the record of 2023, vanadium inside imported steel, and a cross-check with the EU's reference sources. It replaces the EU figures taken from BACI with the EU's own declarations, corrects the statement that vanadium slag cannot be followed by itself (it has had its own EU line since 2023), and withdraws a quotation from New Zealand Steel that could be read only in a web-archive copy. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
   <h2>Revision note · 28 November 2026</h2>
   <p>The previous overview was headed “A pinch of vanadium strengthens steel — and it might store the grid”. It said that about nine-tenths of vanadium goes into steel, which is a US figure; that China's share rose from about 37% in 2000 to about 75% while South Africa's fell to about 13%, while its own chart showed 64% for China in 2024; that Russia was a distant third, when it is second; and that the mine map understates where control sits because processing is more concentrated, which the trade figures do not show. This revision uses the USGS tables, adds trade by weight for six importing markets, follows the oxide to the converters that turn it into ferrovanadium, and separates world figures from US ones. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
 
@@ -127,7 +276,7 @@ $trade_rows
   <ul>
 $references
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/vanadium_chain.json">evidence and calculations</a>, the <a href="out/vanadium_exposure.json">trade by weight and by market</a> and the <a href="out/vanadium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous pages. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="data/README.md">EU data tables</a>, the <a href="data/sourcing_links.json">sourcing links</a>, the <a href="out/vanadium_chain.json">evidence and calculations</a>, the <a href="out/vanadium_exposure.json">trade by weight and by market</a> and the <a href="out/vanadium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../steel-alloys-chain/steel-alloys-chain">Steel alloying metals</a><br><a href="../grid-chain/grid-chain">Electricity-grid chain</a><br><a href="../battery-chain/battery-chain">Battery chain</a></div><div><h4>Evidence</h4><a href="out/vanadium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

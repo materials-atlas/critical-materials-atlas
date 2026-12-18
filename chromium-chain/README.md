@@ -46,3 +46,43 @@ It writes the page and `out/chromium_chain.json` (inputs, results and the chokep
 
 The builder stops if country rows do not add to the published world totals within 1%, or if any sentence that states
 a result in words no longer matches the data.
+
+## The EU sections (16 December 2026)
+
+`chain_europe.py` computes the EU sections from `data/` (see `data/README.md`) and `europe_inputs.json`, and
+`record_chromium.py` puts them at the head of the page. It writes nothing when run on its own. Calculations:
+
+- Imports by line: EU-27 imports from outside the EU by CN8 line, net mass and statistical value, by declared origin
+  (Eurostat Comext DS-045409). Ferrochromium and ore imports come from the update of 13 November 2026, read from the
+  same answers as the steel alloys study, so that both pages print the same figures; other lines from the update of
+  16 December 2026. Origin and value shares are divisions.
+- Ferrochromium balance: PRODCOM sold production (EU-27, 2025) plus imports minus exports of the five ferrochromium
+  lines; the net import share is net imports over that sum, by gross mass.
+- Modelled, chromium in high-carbon ferrochromium: each origin's tonnage times the chromium content measured in US
+  imports from that origin (`content_inputs.json`); origins without a measurement take the middle of the measured
+  range; low and high cases take the industry association's band edges for the kind of alloy the content indicates
+  (charge chrome under 58%). This is the steel alloys study's method and gives its figure.
+- Modelled, chromium in the other materials: tonnage times the factor ranges in `europe_inputs.json` (ore at 45%
+  Cr2O3, 34% to 48%; low-carbon alloy 55% to 75%, central 69.9%; ferro-silico-chromium 24% to 40%; metal 99% to
+  99.5%; chemicals by atomic mass).
+- Modelled, chromium inside imported stainless steel (headings 7218 to 7223): the atlas's nickel study's four
+  grade-mix scenarios by origin, read from `../nickel-chain/out/nickel_chain.json` (built from
+  `../nickel-chain/data/grade_mix.json` and that study's Eurostat files), so that the two pages print the same figure.
+  Build the nickel study first. `chain_europe.py` stops if the nickel study's tonnage by class of line differs from
+  this page's; a test checks that the figures printed on the two pages are equal.
+- Modelled, chromium inside stainless articles and scrap, and in exports of all stainless goods: each CN8 line's
+  tonnage times the chromium band of its nickel class, read from its legal text (2.5% nickel or more 16% to 19.5%;
+  under 2.5% 10.5% to 18%; no split 10.5% to 19.5%; scrap with 8% nickel or more 16% to 19.5%, other scrap 10.5% to
+  18%). Articles are counted at full net mass.
+- Episode: high-carbon ferrochromium imports by quarter and origin; unit value = statistical value over net mass.
+- Three layers: world output shares (USGS and association figures already in `evidence_inputs.json`), EU import
+  shares (above), and counts of documented links in `data/sourcing_links.json` for plants in Europe.
+
+`chain_europe.py` stops when origins no longer add to a line's total, when the 2025 ferrochromium, ore or stainless
+figures no longer equal the steel alloys study's, when the chromium estimate leaves 248 (222 to 271) thousand tonnes,
+when China no longer leads chromium-metal imports, when the episode no longer reads as the page states, or when
+Italy starts publishing imports under the high-carbon lines. `python -m pytest chromium-chain -q` runs the tests.
+
+The stainless-steel tonnage of 2025 is 2,051,197,353 kg in the update of 16 December 2026 and 2,051,163,564 kg in the
+update of 13 November 2026 that the steel alloys study read; both round to 2,051 thousand tonnes.
+

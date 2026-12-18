@@ -1,4 +1,4 @@
-# Fluorine: claim and source audit
+# Fluorine: claim and source register
 
 Evidence review dated 29 November 2026. The previous public page was an undated overview rendered by a script
 from `out/fluorine_chain.json`, with its own page title and description in `fluorine-chain.html`. Its text,
@@ -59,7 +59,7 @@ figure other than China's current 58%.
 | Footer "Principle: Capabilities and units must follow the actual chain." | Old format. | **Not carried forward.** |
 | Trade-extract boundaries in `out/fluorine_trade.json` ("The chemical-grade feed to HF; the downstream fluorochemicals are not traded under this line", "a flux, distinct from the acid-grade chemical feed", "The gateway acid; chip gases, LiPF6 and refrigerants made from it sit in broad chemical headings"). | File left unchanged as instructed. | **Replaced on the page** by boundaries written in `evidence_inputs.json`. |
 
-## Findings of the review
+## Findings of the check of 29 November 2026
 
 1. On USGS figures China produced 58% of world fluorspar in 2024 and 60% in 2025 (59% of the country rows); its
    share was 70% in 2022 and fell as Mexico's and Mongolia's estimates rose. The 2024 world total was revised by 8%
@@ -105,3 +105,97 @@ repeated, and none is edited.
 - Fluorosilicic acid trade (inside the residual code 281119) was not pulled.
 - No grade or fluorine-content adjustment was made to traded tonnages.
 - Intermediate BGS years (2005, 2015) of the old chart were not re-read.
+
+## Rebuild of 16 December 2026
+
+The page now opens with the question it answers (where does the EU depend on outside suppliers, and on China, along
+the chain from fluorspar to fluorochemicals?), a three-sentence answer and a list of findings, each with its class of
+evidence. The world sections of 29 November 2026 are kept as they were. What was added, and from which evidence:
+
+| Added | Evidence | Class |
+| --- | --- | --- |
+| Three-layer table: world output or export share, China's share of EU imports, documented sourcing links, by stage | USGS 2026; CEPII BACI; Eurostat Comext; `data/sourcing_links.json` | official statistic; company statement; regulator's finding |
+| EU-27 imports and exports, 2019 to September 2026, by CN8 line, origin and member state | Eurostat Comext monthly bulk files, read 16 December 2026, equal to DS-045409 of the same day for the lines checked | official statistic |
+| EU output of HF, fluoride salts, fluoropolymers and "fluorspar" | Eurostat PRODCOM, update of 15 December 2026, with Eurostat's flags | official statistic |
+| The fall of acid-grade fluorspar imports in January to September 2026, by member state and origin; the rise in value of CN 2826 90 80 | Comext monthly; Solvay release of 18 September 2025; Fluorsid 2025 report | official statistic; company statement |
+| Customs lines from HS6 to CN8, TARIC10, US HTS10, Japan 9-digit, China 10-digit | CN 2026; TARIC as applied in Northern Ireland; US import schedule 2026; Japan's tariff of 3 December 2026; China's tariff 2026 | legal text |
+| Fluorine content of the imports on stated grade scenarios, with a conversion table | IUPAC 2024 atomic weights; line legal texts; USGS Minerals Yearbook 2021; European Commission 2020; Fluorsid | Modelled |
+| Fluorine inside imported batteries and equipment; aluminium fluoride used abroad for imported aluminium; goods without a factor | Dai and others 2019 (design model); VDA 2024 (industry association); EEA 2021 (official statistic); JRC reference document 2017; battery-chain and aluminium-chain tables | Modelled |
+| Plant register with capacity and output apart | Minersa 2025 accounts; IGME; BGR; Eurofluor; Solvay; Fluorchemie Gruppe; Il Sole 24 Ore; Fluorsid; Alufluor; provincial and prefectoral records; 3M; CHEManager; CORDIS | company statement; official statistic; press report |
+| 56 documented sourcing links (46 for plants in the EU or EEA) | company reports; Council Regulation 2011/2000; Commission Regulation 862/2005; PVDF initiation notice of 2026; press | as recorded per link |
+| Cross-check with SCRREEN (December 2023) and the JRC's RMIS profile | SCRREEN factsheet; RMIS dashboard, production, recycling and trade data | official statistic |
+| China's export controls touching fluorine | MOFCOM dual-use list (from 1 December 2024); licence catalogue 2025; Announcement 2025 No. 58; press report on its suspension | legal text; press report |
+
+Disposition of the claims of the page of 29 November 2026:
+
+| Claim | Disposition |
+| --- | --- |
+| Title, deck, intro, "Finding." paragraph, China's share by stage, output by country, revisions between USGS editions, grades, China's supply statements, reserves, output by year and chart, BGS reconstruction | **Supported**, kept unchanged |
+| World trade by weight for six markets, China's fluorspar imports and exports, hydrogen fluoride, salts and fluoropolymers, exports by year | **Supported**, kept; the EU column now sits beside the EU's own customs record, which agrees in direction (South Africa and Mexico lead acid grade; China leads the salts) |
+| Uses of hydrogen fluoride; fluorine from phosphate rock; the United States | **Supported**, kept |
+| The European Union section (European Commission 2023 and 2020 figures) | **Supported**, kept; the new cross-check table sets SCRREEN and RMIS beside Comext, PRODCOM, BGR and IGME |
+| "Trade in aluminium fluoride (282612) is left out" | **Qualified**: world trade stays out of the world tables; the EU's own record of the line is now shown |
+| What remains open | **Qualified**: European unknowns added (withheld output, unnamed suppliers, gas mix, refused server) |
+| "Chinese export-control lists were not checked" (Not done, 29 November) | **Replaced** by the section on China's export controls |
+| "No grade or fluorine-content adjustment was made to traded tonnages" (Not done, 29 November) | **Replaced** by the Modelled content tables on stated scenarios |
+| Byline date | **Corrected** to 16 December 2026 |
+| Revision note of 29 November 2026 | **Supported**, kept; a dated note of 16 December 2026 is added above it |
+
+Findings of the rebuild:
+
+- The EU's dependence on China is downstream, not in the mineral: China supplied 12% of EU acid-grade fluorspar
+  imports by mass in 2025 and 1% in January to September 2026, but 85% of CN 2826 90 80, 44% of PTFE and 57% of FKM.
+- The EU makes its own HF (PRODCOM estimate 137,700 t of HF in 2025) and exports more than it imports.
+- Acid-grade fluorspar imports fell by 51% in January to September 2026 against the same months of 2025; Italy took
+  most of the fall. The record does not show why.
+- PRODCOM's "fluorspar" output (700,000 t, rounded, 2025) is several times the mine output counted by BGR, IGME and
+  RMIS; Eurostat does not say what it includes.
+- The largest EU fluorspar and HF producer withholds output; no document read names the fluorspar supplier of any EU
+  HF plant or the LiPF6 source of any EU electrolyte plant.
+
+Not found or not opened in this rebuild: the ECHA PFAS restriction annexes with fluoropolymer sites and tonnages
+(refused); EEA F-gas data for 2021 to 2024 (server refused); BGR Rohstoffsituation 2023 and 2024 (bot wall); USITC
+reports on HFC blends, R-134a and PTFE resin (site refuses automated requests); Chemours and Syensqo annual reports
+(refused); China's customs data at ten digits (LiPF6, electronic-grade HF). Not done: an open bill of materials for LFP
+cells; the HFC and HFO lines of CN 2903 and 3827 are fetched into the raw folder but not tabled.
+
+### Second reading, 16 December 2026
+
+Each point raised on the page text, checked against the data files, the saved sources and the builders.
+
+| # | Point | Disposition |
+| --- | --- | --- |
+| 1 | "No source read shows a current Chinese export control on fluorspar or HF; not checked against the Ministry of Commerce lists" contradicts the export-control section | **Corrected:** the EU paragraph now states that the dual-use list (from 1 December 2024) covers HF and the 2025 licence catalogue lists fluorspar. |
+| 2 | 2025 country rows said to sum to 10.035 Mt, not 10.23 | **Kept (wrong point).** USGS MCS 2026 table (re-read on the saved PDF): the rows sum to 10,235 thousand t; China 58.6% of the rows, 60% of the rounded 10 Mt. Printed now as 10.235 to avoid the rounding. |
+| 3 | "On USGS figures" for a USGS estimate | **Corrected** to "On USGS estimates" (deck and finding). |
+| 4 | HF sold production (HF content) set beside customs tonnes of product | **Corrected:** answer and finding say sold production in tonnes of HF content, trade in tonnes of product. |
+| 5 | Fluoropolymers: "so the grades traded differ" | **Corrected with data:** in 390469 China's exports averaged about US$15/kg and Japan's about US$30/kg (BACI 2024); the record does not show the grades. |
+| 6 | "that was 97% of what Japan bought" (ambiguous numerator) | **Corrected:** China supplied 97% of Japan's and 77% of South Korea's HF imports by weight. |
+| 7 | "Fluorine recovered from phosphate rock is measured only in the United States" | **Corrected:** of the sources read only USGS gives a figure, an estimate for the United States (45,000 t of acid in 2025); heading changed the same way. |
+| 8 | Water fluoridation (2022) applied to 2025 | **Corrected:** the use is stated for 2022 only. |
+| 9 | Deck: 55% and 97% without year, basis or denominators | **Corrected:** "in 2024 it sold 55% of world exports of HF by weight, and supplied 97% of Japan's imports". |
+| 10 | 282690: 61% without year and basis | **Corrected:** 61% of world exports by weight in 2024. |
+| 11 | Customs threshold (97% or less CaF2) treated as the definition of metallurgical grade | **Corrected:** the line holds the metallurgical grade and any lower grade. |
+| 12 | "lumpy because the mineral moves in bulk cargoes" (cause not sourced) | **Corrected with data:** monthly arrivals ranged from 1,055 t to 43,841 t in 2025; the cause is no longer stated. |
+| 13 | "The largest producer withholds its output" (Minersa not ranked by a source) | **Corrected with data:** Minersa's 155,000 t a year is the largest fluorspar capacity in the plant register. |
+| 14 | Garbled sentence on supply relations; Minersa and Alufluor statements unattributed | **Corrected:** Fluorsid 2024 quoted; Minersa's 2025 consolidated accounts (Vergenoeg 94.87%, Derivados del Flúor 100%); Alufluor's managers in the ICSOBA 2023 paper. |
+| 15 | VDA range: "that is the low end" | **Corrected:** the design model holds 151 g PVDF per kWh, three to ten times the 15-50 g range; the low case uses 15 g. |
+
+Extra checks.
+
+- Dai and others (2019), Table S1: the text copy's value column is shifted one row down (PVDF's 3.55 appears on the
+  copper line). Read on the PDF page itself: Binder (PVDF) 3.55 kg ("2.33 kg in cathode, 1.22 kg in anode"),
+  Electrolyte LiPF6 2.66 kg, Subtotal cell 119.77 kg, Total pack 164.98 kg, 23.5 kWh. The values used are right; the
+  notes confirm them (2.33 + 1.22 = 3.55). No change; a test pins them.
+- PRODCOM fluorspar (08.91.19.12, label "Fluorspar"): Germany 434,542 t in 2022 (Eurostat estimate) against BGR's
+  104,461 t of concentrate (Table 37, footnote "Konzentrat"). New with data: BGR's 2022 imports of acid grade
+  (107,282 t) and metallurgical grade (34,972 t) plus the concentrate add to 246,715 t, 57% of the PRODCOM figure, so
+  "it may count fluorspar processed from imported material" did not explain it and was removed. The paragraph now
+  says Eurostat does not state what the figure counts.
+- Grade scenarios for CN 2826 90 80: the old scenarios (0%, 50%, 100% LiPF6 in the China-origin mass only) counted
+  no fluorine in a line where every product is a fluorine compound, and left out the other origins. Now the whole
+  line (20,272 t in 2025) is read as K2SiF6, Na2SiF6 and LiPF6, the salts named inside the line by the US, Japanese
+  and TARIC schedules: 10,491 / 12,288 / 15,212 t of fluorine (was 0 / 6,498 / 12,995 t). Fluorine in all direct
+  imports: 187-220 -> 198-223 thousand t (2025, Modelled).
+
+New test: `test_second_reading_numbers`.

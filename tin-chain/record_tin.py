@@ -1,8 +1,10 @@
 """Build the static tin study and its evidence JSON.
 
 Inputs: evidence_inputs.json (source tables and quotations transcribed and checked on 29 Nov 2026), article.html.in,
-out/tin_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py) and
-out/tin_trade.json (trade by value, written earlier by extract_baci.py and not rewritten). No network access.
+out/tin_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py),
+out/tin_trade.json (trade by value, written earlier by extract_baci.py and not rewritten) and, through europe_section.py,
+the EU tables in data/ (Eurostat Comext and PRODCOM, transcribed figures, sourcing links; added 16 Dec 2026).
+No network access.
 Run from the repository root:
     python tin-chain/record_tin.py
 """
@@ -13,6 +15,7 @@ import json
 from pathlib import Path
 import re
 from string import Template
+import sys
 
 HERE = Path(__file__).resolve().parent
 INPUTS = HERE / "evidence_inputs.json"
@@ -22,11 +25,11 @@ TRADE = HERE / "out" / "tin_trade.json"
 OUT = HERE / "out" / "tin_chain.json"
 ARTICLE = HERE / "tin-chain.html"
 
-TITLE = "China smelted 49% of tin in 2023, much of it from Myanmar ore that world trade data leave out"
-DECK = ("China mined 24% of tin in 2024 but made 49% of smelter output in 2023, 2.5 times its own mine output. Most of its imported ore "
-        "comes from Myanmar, whose output USGS estimates from industry counts of that trade: 54,600 t in 2018 and an estimated 12,000 t "
-        "in 2025, the Wa State suspension having begun in August 2023. Indonesia shipped 26% of the refined tin traded in 2024, and about "
-        "half of tin is used in solder.")
+TITLE = "China smelted 49% of tin in 2023 and imports most of its ore from Myanmar, a flow world trade data leave out"
+DECK = ("China mined 24% of tin in 2024 but made 49% of smelter output in 2023, 2.5 times its own mine output. Myanmar supplied 99% of "
+        "the ore China imported in 2018 and 48% in 2024, by gross weight; USGS estimates Myanmar's output from industry counts of that "
+        "trade: 54,600 t in 2018 and an estimated 12,000 t in 2025, after the Wa State suspension that began in August 2023. Indonesia "
+        "shipped 26% of the refined tin traded in 2024, and about half of tin is used in solder.")
 MARKETS = ("United States", "European Union", "Japan", "South Korea", "India", "China")
 STAGES = ("unalloyed", "alloys")    # concentrate is left out of the market table: BACI lacks most of China's imports
 CODES = {
@@ -295,7 +298,7 @@ LABELS = {"mcs2026": "USGS, tin, 2026 edition", "mcs2025": "USGS, tin, 2025 edit
           "ita_id_2022": "ITA, 20 May 2022", "ita_id_2024": "ITA, 25 July 2024", "ita_id_2025": "ITA, 7 October 2025"}
 
 
-def render(inputs, r):
+def render(inputs, r, extra=None, extra_refs=""):
     src, quotes = inputs["sources"], inputs["quotes"]
     mine, hm, hs, trade, mid, my = r["mine"], r["history_mine"], r["history_smelter"], r["trade_by_weight"], r["midstream"], r["myanmar"]
     mp, m25, myan, sm = inputs["mine_production"], inputs["mcs2025_tables"], inputs["myanmar"], inputs["smelter"]
@@ -409,6 +412,11 @@ def render(inputs, r):
         "baci_mm_22": t(my["china_reported"]["2022"]["baci_myanmar_t"]), "baci_mm_24": t(my["china_reported"]["2024"]["baci_myanmar_t"]),
         "baci_mm_18": t(my["china_reported"]["2018"]["baci_myanmar_t"]), "baci_w24": t(my["china_reported"]["2024"]["baci_world_t"]),
         "baci_cn24": t(my["china_reported"]["2024"]["baci_china_t"]),
+        "cr_ratio_18": f'{ct["myanmar_t"]["2018"] / my["china_reported"]["2018"]["baci_myanmar_t"]:,.0f}',
+        "cr_ratio_22": f'{ct["myanmar_t"]["2022"] / my["china_reported"]["2022"]["baci_myanmar_t"]:,.0f}',
+        "cr_ratio_24": f'{ct["myanmar_t"]["2024"] / my["china_reported"]["2024"]["baci_myanmar_t"]:,.0f}',
+        "cn_mine_sm_23": pct(hy["2023"]["China"] / sm["rows_2023"]["China"]),
+        "mm_sm_23": pct(myan["usgs_mine_t"]["2023"] / sm["rows_2023"]["China"]),
         # concentrate trade as recorded
         "c_world": kt(c["world_tonnes"]), "c_cd": pct(c["exporter_shares"]["DR Congo"]), "c_au": pct(c["exporter_shares"]["Australia"]),
         "c_ng": pct(c["exporter_shares"]["Nigeria"]), "c_cn_m": pct(c["importer_shares"]["China"]), "c_my_m": pct(c["importer_shares"]["Malaysia"]),
@@ -449,6 +457,8 @@ def render(inputs, r):
     }
     values.update({"q_" + k: q(k) for k in quotes})
     values.update({"s_" + k: link(src, k, v) for k, v in LABELS.items()})
+    values.update(extra or {})
+    values["references"] += extra_refs
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
 
 
@@ -474,14 +484,33 @@ def page_checks(page):
     body = re.sub(r"<head>.*?</head>", " ", page, flags=re.S)
     body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style).*?</\1>", " ", body, flags=re.S | re.I)))
     for word in ("dominat", "stranglehold", "weaponi", "crisis", "the world's", "—", "–", "keystone"):
-        if word in body.lower():
+        # "dominat" as the start of a word: the legal text of chapter 80 says tin "predominates", which is not the excluded word
+        if (re.search(r"\bdominat", body.lower()) if word == "dominat" else word in body.lower()):
             raise SystemExit(f"tin page uses a word or dash the house style excludes: {word}")
+
+
+def _plain(obj):
+    """JSON-ready copy: tuple keys become 'a / b' strings."""
+    if isinstance(obj, dict):
+        return {(" / ".join(k) if isinstance(k, tuple) else k): _plain(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_plain(v) for v in obj]
+    return obj
 
 
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
-    page = render(inputs, results)
+    sys.path.insert(0, str(HERE))
+    import europe_section as eu
+    d = eu.load()
+    eur = eu.evaluate(d)
+    eu.checks(d, eur)
+    world = {"mine_cn": results["mine"]["2024"]["share"]["China"], "smelter_cn": results["smelter_2023"]["share"]["China"]}
+    eu_values = eu.render(d, eur, world)
+    eu_refs = "".join(f'\n    <li><a href="{escape(s_["url"], quote=True)}">{escape(s_["title"])}</a> · {escape(s_["vintage"])}</li>'
+                      for s_ in d["x"]["sources"].values())
+    page = render(inputs, results, eu_values, eu_refs)
     page_checks(page)
     t_, m, mid, sm23 = results["trade_by_weight"], results["mine"], results["midstream"], results["smelter_2023"]["share"]
     my = results["myanmar"]["china_reported"]
@@ -496,12 +525,16 @@ def build():
             "holder": "China (smelting and ore imports) · Myanmar, Wa State (ore to China) · Indonesia (refined exports)",
             "share": (f'China {pct(sm23["China"])} of smelter output (2023, USGS), {pct(m["2024"]["share"]["China"])} of mine output (2024, USGS); '
                       f'Myanmar {pct(my["2024"]["myanmar_share"])} of China\'s reported ore imports by gross weight (2024, UN Comtrade); '
-                      f'Indonesia {pct(t_["unalloyed"]["leader_share"])} of refined tin exports by weight ({results["trade_year"]}, BACI)'),
+                      f'Indonesia {pct(t_["unalloyed"]["leader_share"])} of refined tin exports by weight ({results["trade_year"]}, BACI); '
+                      f'EU-27 imports of refined tin from outside the EU: Indonesia {pct(eur["origins"]["2025"]["origins"]["Indonesia"]["share"])}, '
+                      f'China {pct(eur["origins"]["2025"]["origins"]["China"]["share"])} by mass (2025, Eurostat Comext)'),
             "control": "—", "conf": "estimate",
         },
         "sources": inputs["sources"],
         "inputs": {k: inputs[k] for k in inputs if k not in ("sources", "version", "note")},
         "results": results,
+        "europe": _plain(eur),
+        "three_layers": eu.json_block(d, eur, world),
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     ARTICLE.write_text(page, encoding="utf-8", newline="\n")

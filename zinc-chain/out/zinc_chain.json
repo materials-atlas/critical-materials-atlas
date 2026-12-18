@@ -3,7 +3,8 @@
   "h1": "China made 49% of refined zinc in 2022 and took 36% of traded concentrate in 2024, but exported almost none of its metal",
   "deck": "In 2024 China mined 34% of zinc and the five largest producers 67%. In 2022 China made 49% of smelter output, and in 2024 it took 36% of the ore and concentrate traded by gross weight but shipped 0.3% of the unwrought zinc traded. Indium and cadmium are recovered at zinc smelters; gallium comes mainly from alumina refining.",
   "published": true,
-  "version": "2026-11-29",
+  "version": "2026-12-16",
+  "question": "Where does the EU get its zinc, and how far does that supply depend on China?",
   "chokepoint": {
     "product": "Refined zinc · host of indium, cadmium and germanium",
     "stage": "Smelting",
@@ -7186,5 +7187,712 @@
         "source": "USGS"
       }
     ]
+  },
+  "three_layers": {
+    "definitions": {
+      "layer1": "share of world production of the stage held by China, with stage, year, unit and source",
+      "layer2": "share of EU-27 imports from outside the EU, by declared origin and declared mass, under the customs line that holds the good",
+      "layer3": "documented sourcing links of buyers with plants in the EU or the European Economic Area (data/sourcing_links.json), counted"
+    },
+    "rows": [
+      {
+        "stage": "Concentrate",
+        "line": "CN 2608 00 00",
+        "layer1": "China 34% of mine output, 2024 (USGS, zinc content)",
+        "layer2": "China under 0.1%; Peru 21% (mass, 2025)",
+        "layer3": "8 links; 4 name a seller, owner or origin; 0 name China; 4 state none",
+        "what": "Boliden's smelters run mostly on its own mines (579 of 920 kt of zinc feed in 2025); ZGH owns a mine in Montenegro; Asturiana takes Glencore and third-party concentrate"
+      },
+      {
+        "stage": "Zinc metal",
+        "line": "CN 7901 11 00, 7901 12",
+        "layer1": "China 49% of smelter output, 2022 (USGS); 49% of refined output, 2023 (ILZSG)",
+        "layer2": "China under 0.1%; Peru 48%, Norway 44% (mass, 2025)",
+        "layer3": "4 links; 4 name a seller, owner or origin; 0 name China; 0 state none",
+        "what": "EU smelters are owned by Glencore, Trafigura (Nyrstar), Boliden and Stalprodukt (ZGH); no document opened names a Chinese owner"
+      },
+      {
+        "stage": "Secondary feed",
+        "line": "CN 2620 19 00 and Waelz oxide",
+        "layer1": "no world share in the documents opened",
+        "layer2": "China under 0.1%; Turkey 54% (mass, 2025)",
+        "layer3": "4 links; 2 name a seller, owner or origin; 0 name China; 2 state none",
+        "what": "Befesa sells Waelz oxide to zinc smelters without naming them; Nyrstar and ZGH name no suppliers of fume and dust"
+      },
+      {
+        "stage": "Zinc in hot-dip coated steel",
+        "line": "CN 7210 49 00 and four other lines",
+        "layer1": "no world share in the documents opened",
+        "layer2": "China 15% of the coated steel mass (2025); zinc inside it Modelled",
+        "layer3": "2 links; 2 name a seller, owner or origin; 1 name China; 0 state none",
+        "what": "Regulators found China held 22.7% of the Union's free market for corrosion resistant steel in 2015 to 2016, before duties; Turkey 9.3% and Russia 3.5% in 2020"
+      }
+    ],
+    "china_share_eu_imports_2025": {
+      "concentrate": 0.00026656603964160823,
+      "metal": 2.7405568151684746e-05,
+      "alloys": 0.0009732213054438727,
+      "oxide": 0.003091493729556041,
+      "zinc_ash_residues": 1.040163285827509e-05
+    },
+    "china_share_hot_dip_coated_steel_2025": 0.15369929861606307
+  },
+  "europe": {
+    "year": "2025",
+    "months_2026": 10,
+    "imports_kg": {
+      "concentrate": {
+        "2019": 2387483989.0,
+        "2020": 2224539730.0,
+        "2021": 2204863517.0,
+        "2022": 1997811240.0,
+        "2023": 1601989176.0,
+        "2024": 1959088358.0,
+        "2025": 2108880789.0,
+        "2026": 1350787254.0
+      },
+      "metal": {
+        "2019": 203516750.0,
+        "2020": 167415065.0,
+        "2021": 177310963.0,
+        "2022": 356480977.0,
+        "2023": 306788733.0,
+        "2024": 184254425.0,
+        "2025": 165513810.0,
+        "2026": 127412507.0
+      },
+      "alloys": {
+        "2019": 56540795.0,
+        "2020": 41164848.0,
+        "2021": 30073414.0,
+        "2022": 39980794.0,
+        "2023": 39970131.0,
+        "2024": 40143405.0,
+        "2025": 44676375.0,
+        "2026": 36879529.0
+      },
+      "zinc_ash_residues": {
+        "2019": 27378628.0,
+        "2020": 31189997.0,
+        "2021": 23830805.0,
+        "2022": 136743342.0,
+        "2023": 161007286.0,
+        "2024": 224162295.0,
+        "2025": 223138043.0,
+        "2026": 230610633.0
+      },
+      "hard_zinc_spelter": {
+        "2019": 18703882.0,
+        "2020": 23661812.0,
+        "2021": 19787218.0,
+        "2022": 24345723.0,
+        "2023": 22780332.0,
+        "2024": 20884793.0,
+        "2025": 22264723.0,
+        "2026": 17406312.0
+      },
+      "oxide": {
+        "2019": 57427784.0,
+        "2020": 59635968.0,
+        "2021": 71813480.0,
+        "2022": 63716512.0,
+        "2023": 47546174.0,
+        "2024": 53090153.0,
+        "2025": 54249827.0,
+        "2026": 48644590.0
+      },
+      "scrap": {
+        "2019": 10374383.0,
+        "2020": 9576497.0,
+        "2021": 15960079.0,
+        "2022": 12987955.0,
+        "2023": 14492451.0,
+        "2024": 13966995.0,
+        "2025": 14182054.0,
+        "2026": 11646693.0
+      },
+      "dust": {
+        "2019": 8508457.0,
+        "2020": 9679568.0,
+        "2021": 9498103.0,
+        "2022": 12371521.0,
+        "2023": 11828310.0,
+        "2024": 10230129.0,
+        "2025": 9663301.0,
+        "2026": 8817536.0
+      },
+      "articles": {
+        "2019": 21860667.0,
+        "2020": 19688338.0,
+        "2021": 21858411.0,
+        "2022": 20258203.0,
+        "2023": 16875075.0,
+        "2024": 18624184.0,
+        "2025": 20352825.0,
+        "2026": 15660409.0
+      }
+    },
+    "exports_kg": {
+      "concentrate": {
+        "2019": 588817380.0,
+        "2020": 545716354.0,
+        "2021": 412337382.0,
+        "2022": 436093873.0,
+        "2023": 301858599.0,
+        "2024": 270403901.0,
+        "2025": 281583981.0,
+        "2026": 352441662.0
+      },
+      "metal": {
+        "2019": 319005820.0,
+        "2020": 323119828.0,
+        "2021": 238086410.0,
+        "2022": 142712193.0,
+        "2023": 352245869.0,
+        "2024": 464305901.0,
+        "2025": 365255078.0,
+        "2026": 266297577.0
+      },
+      "alloys": {
+        "2019": 108013667.0,
+        "2020": 114748239.0,
+        "2021": 124449709.0,
+        "2022": 99434692.0,
+        "2023": 62772121.0,
+        "2024": 90193497.0,
+        "2025": 102102474.0,
+        "2026": 89300633.0
+      },
+      "zinc_ash_residues": {
+        "2019": 27329093.0,
+        "2020": 13605811.0,
+        "2021": 22194644.0,
+        "2022": 23617977.0,
+        "2023": 24356346.0,
+        "2024": 21392200.0,
+        "2025": 85432387.0,
+        "2026": 109956819.0
+      },
+      "hard_zinc_spelter": {
+        "2019": 46790270.0,
+        "2020": 47910797.0,
+        "2021": 55084942.0,
+        "2022": 42422726.0,
+        "2023": 33418007.0,
+        "2024": 39419965.0,
+        "2025": 17462777.0,
+        "2026": 17672369.0
+      },
+      "oxide": {
+        "2019": 42094450.0,
+        "2020": 41255393.0,
+        "2021": 39519175.0,
+        "2022": 35501611.0,
+        "2023": 28156568.0,
+        "2024": 52208038.0,
+        "2025": 58173052.0,
+        "2026": 38054022.0
+      },
+      "scrap": {
+        "2019": 44911180.0,
+        "2020": 43134124.0,
+        "2021": 53408267.0,
+        "2022": 65664555.0,
+        "2023": 43667706.0,
+        "2024": 54264557.0,
+        "2025": 64469066.0,
+        "2026": 63191156.0
+      },
+      "dust": {
+        "2019": 103054294.0,
+        "2020": 39449138.0,
+        "2021": 40390339.0,
+        "2022": 48844743.0,
+        "2023": 61596513.0,
+        "2024": 49755530.0,
+        "2025": 32338326.0,
+        "2026": 8621865.0
+      },
+      "articles": {
+        "2019": 12386780.0,
+        "2020": 14326849.0,
+        "2021": 14062308.0,
+        "2022": 13013325.0,
+        "2023": 11482742.0,
+        "2024": 11300967.0,
+        "2025": 10807655.0,
+        "2026": 9237223.0
+      }
+    },
+    "china_share_of_imports": {
+      "concentrate": {
+        "2019": 5.281710812763067e-06,
+        "2022": 1.445882344720415e-05,
+        "2025": 0.00026656603964160823,
+        "2026": 0.0003609124964396503
+      },
+      "metal": {
+        "2019": 2.383587591684714e-05,
+        "2022": 3.125552475132495e-05,
+        "2025": 2.7405568151684746e-05,
+        "2026": 5.3479836167104063e-05
+      },
+      "alloys": {
+        "2019": 0.0005537417717596648,
+        "2022": 0.0010285438553321376,
+        "2025": 0.0009732213054438727,
+        "2026": 0.0011642773420452305
+      },
+      "zinc_ash_residues": {
+        "2019": 0.0,
+        "2022": 6.069765356473444e-07,
+        "2025": 1.040163285827509e-05,
+        "2026": 4.33631349513706e-09
+      },
+      "hard_zinc_spelter": {
+        "2019": 0.0006189624164652023,
+        "2022": 0.0008883695916527104,
+        "2025": 0.0,
+        "2026": 0.0
+      },
+      "oxide": {
+        "2019": 0.0028489519985657116,
+        "2022": 0.0021669265260471256,
+        "2025": 0.003091493729556041,
+        "2026": 0.003404859615426916
+      },
+      "scrap": {
+        "2019": 0.0,
+        "2022": 0.005326165666573375,
+        "2025": 1.4807446086441358e-05,
+        "2026": 5.151676961005154e-07
+      },
+      "dust": {
+        "2019": 0.0004701204930576719,
+        "2022": 8.891388536623751e-05,
+        "2025": 0.0004144546465022667,
+        "2026": 0.00011341036770363058
+      },
+      "articles": {
+        "2019": 0.47220041364703097,
+        "2022": 0.47511765974504255,
+        "2025": 0.42846784168782465,
+        "2026": 0.4708247402733862
+      }
+    },
+    "leading_origins_2025": {
+      "concentrate": [
+        [
+          "PE",
+          0.2052
+        ],
+        [
+          "MX",
+          0.2042
+        ],
+        [
+          "US",
+          0.1624
+        ],
+        [
+          "BO",
+          0.1402
+        ],
+        [
+          "TR",
+          0.0522
+        ]
+      ],
+      "metal": [
+        [
+          "PE",
+          0.4768
+        ],
+        [
+          "NO",
+          0.4395
+        ],
+        [
+          "MX",
+          0.0325
+        ],
+        [
+          "KR",
+          0.0155
+        ],
+        [
+          "TR",
+          0.0072
+        ]
+      ],
+      "alloys": [
+        [
+          "NO",
+          0.9654
+        ],
+        [
+          "KR",
+          0.0113
+        ],
+        [
+          "BR",
+          0.0055
+        ],
+        [
+          "GB",
+          0.0049
+        ],
+        [
+          "TN",
+          0.0034
+        ]
+      ],
+      "zinc_ash_residues": [
+        [
+          "TR",
+          0.5386
+        ],
+        [
+          "SA",
+          0.1327
+        ],
+        [
+          "CH",
+          0.0668
+        ],
+        [
+          "US",
+          0.0667
+        ],
+        [
+          "MX",
+          0.0344
+        ]
+      ],
+      "hard_zinc_spelter": [
+        [
+          "US",
+          0.2309
+        ],
+        [
+          "MX",
+          0.1562
+        ],
+        [
+          "TR",
+          0.1029
+        ],
+        [
+          "GB",
+          0.0608
+        ],
+        [
+          "MA",
+          0.05
+        ]
+      ],
+      "oxide": [
+        [
+          "MX",
+          0.4434
+        ],
+        [
+          "TR",
+          0.1665
+        ],
+        [
+          "PE",
+          0.1461
+        ],
+        [
+          "VN",
+          0.1069
+        ],
+        [
+          "GB",
+          0.0398
+        ]
+      ],
+      "scrap": [
+        [
+          "US",
+          0.3963
+        ],
+        [
+          "CH",
+          0.113
+        ],
+        [
+          "GB",
+          0.1055
+        ],
+        [
+          "IN",
+          0.089
+        ],
+        [
+          "TH",
+          0.0503
+        ]
+      ],
+      "dust": [
+        [
+          "NO",
+          0.6452
+        ],
+        [
+          "IN",
+          0.1068
+        ],
+        [
+          "GB",
+          0.0897
+        ],
+        [
+          "IR",
+          0.0707
+        ],
+        [
+          "KR",
+          0.0494
+        ]
+      ],
+      "articles": [
+        [
+          "CN",
+          0.4285
+        ],
+        [
+          "GB",
+          0.1064
+        ],
+        [
+          "BA",
+          0.0923
+        ],
+        [
+          "MK",
+          0.0802
+        ],
+        [
+          "TR",
+          0.0787
+        ]
+      ]
+    },
+    "concentrate_content_kg_2025_modelled": {
+      "grade_low": 0.45399999999999996,
+      "grade_high": 0.5589999999999999,
+      "grade_mid": 0.5065,
+      "gross_imp": 2108880789.0,
+      "gross_exp": 281583981.0,
+      "net": 1827296808.0,
+      "imp_zn": {
+        "low": 957431878.206,
+        "mid": 1068148119.6284999,
+        "high": 1178864361.0509999
+      },
+      "net_zn": {
+        "low": 829592750.8319999,
+        "mid": 925525833.2519999,
+        "high": 1021458915.6719999
+      }
+    },
+    "usgs_eu_smelter_t": {
+      "2020": 2080787,
+      "2021": 2080893,
+      "2022": 1846314,
+      "2023": 1722614,
+      "2024": 1737157
+    },
+    "usgs_eu_mine_t": {
+      "2020": 774769,
+      "2021": 721687,
+      "2022": 691204,
+      "2023": 634041,
+      "2024": 526269
+    },
+    "metal_balance_kg": {
+      "2020": {
+        "output": 2080787000,
+        "imp": 167415065.0,
+        "exp": 323119828.0,
+        "apparent": 1925082237.0
+      },
+      "2021": {
+        "output": 2080893000,
+        "imp": 177310963.0,
+        "exp": 238086410.0,
+        "apparent": 2020117553.0
+      },
+      "2022": {
+        "output": 1846314000,
+        "imp": 356480977.0,
+        "exp": 142712193.0,
+        "apparent": 2060082784.0
+      },
+      "2023": {
+        "output": 1722614000,
+        "imp": 306788733.0,
+        "exp": 352245869.0,
+        "apparent": 1677156864.0
+      },
+      "2024": {
+        "output": 1737157000,
+        "imp": 184254425.0,
+        "exp": 464305901.0,
+        "apparent": 1457105524.0
+      }
+    },
+    "zinc_inside_hot_dip_steel_kg_2025_modelled": {
+      "coated_steel_kg": 4163734791.0,
+      "china_kg": 639963117.0,
+      "zinc_kg": {
+        "central": 72956554.5356696,
+        "coat_low": 52374022.528301895,
+        "coat_high": 140926408.31076926,
+        "thick_low": 36800686.284090914,
+        "thick_high": 143400460.2066421,
+        "all_low": 26352751.841772154,
+        "all_high": 272625492.26785713
+      },
+      "zinc_china_kg": {
+        "central": 11213371.261576973,
+        "coat_low": 8049850.528301888,
+        "coat_high": 21660290.113846157,
+        "thick_low": 5656239.670454547,
+        "thick_high": 22040550.154981554,
+        "all_low": 4050399.4746835446,
+        "all_high": 41902346.946428575
+      },
+      "zinc_share_of_sheet": {
+        "central": 0.017521902377972468,
+        "coat_low": 0.01257861635220126,
+        "coat_high": 0.03384615384615385,
+        "thick_low": 0.00883838383838384,
+        "thick_high": 0.03444034440344404,
+        "all_low": 0.006329113924050634,
+        "all_high": 0.06547619047619048
+      }
+    },
+    "goods_without_factor_2025": [
+      {
+        "goods": "Steel flat products electrolytically coated with zinc",
+        "why": "coating masses of electrolytic grades not opened",
+        "kg": 98526208.0,
+        "china_kg": 3187169.0,
+        "lines": [
+          "72103000",
+          "72122000",
+          "72259100",
+          "72269910"
+        ]
+      },
+      {
+        "goods": "Steel flat products coated with aluminium-zinc alloys",
+        "why": "alloy composition of the coating not opened",
+        "kg": 498598043.0,
+        "china_kg": 31170298.0,
+        "lines": [
+          "72106100"
+        ]
+      },
+      {
+        "goods": "Zinc-coated steel wire",
+        "why": "wire coating classes not opened",
+        "kg": 382915268.0,
+        "china_kg": 169366060.0,
+        "lines": [
+          "72172010",
+          "72172030",
+          "72172050",
+          "72172090"
+        ]
+      },
+      {
+        "goods": "Zinc-coated welded steel tubes",
+        "why": "tube coating masses not opened",
+        "kg": 134913666.0,
+        "china_kg": 1485068.0,
+        "lines": [
+          "73063041",
+          "73063072"
+        ]
+      },
+      {
+        "goods": "Brass (copper-zinc alloys), unwrought and wrought",
+        "why": "zinc content of brass grades: source refused (HTTP 401)",
+        "kg": 57729762.0,
+        "china_kg": 6849653.0,
+        "lines": [
+          "74032100",
+          "74072110",
+          "74072190",
+          "74082100",
+          "74092100",
+          "74092900",
+          "74112110",
+          "74112190"
+        ]
+      },
+      {
+        "goods": "New tyres for cars, buses and lorries",
+        "why": "open source lumps zinc oxide with sulphur and accelerators (8.7% of car tyre mass, 7.2% of truck tyre mass)",
+        "kg": 2212143192.0,
+        "china_kg": 1016091343.0,
+        "lines": [
+          "40111000",
+          "40112010",
+          "40112090"
+        ]
+      },
+      {
+        "goods": "Alkaline manganese and zinc-air primary cells",
+        "why": "whole-cell zinc share not found in open sources",
+        "kg": 110069277.0,
+        "china_kg": 97695025.0,
+        "lines": [
+          "850610",
+          "850660"
+        ]
+      },
+      {
+        "goods": "Passenger cars (all drives)",
+        "why": "zinc per car not found in open sources",
+        "kg": 5790415300.0,
+        "china_kg": 1333771650.0,
+        "lines": [
+          "8703",
+          "870380"
+        ]
+      }
+    ],
+    "crosscheck": {
+      "usgs_2021_total": 2080893,
+      "rmis_2021": 2068734,
+      "usgs_2021_mine": 721687,
+      "rmis_2021_mine": 727276,
+      "net_conc_1920": 1738744992.5,
+      "net_conc_1920_zn": {
+        "low": 789390226.5949999,
+        "mid": 880674338.70125,
+        "high": 971958450.8074999
+      },
+      "mine_2020": 774769000,
+      "ir_extraction_mid": 0.5319870019786772,
+      "ir_extraction_low": 0.5046738293475495,
+      "ir_extraction_high": 0.5564453975679894,
+      "boliden_secondary": 0.0967391304347826,
+      "boliden_internal": 0.6293478260869565,
+      "net_metal": {
+        "2019": -115489070.0,
+        "2020": -155704763.0,
+        "2021": -60775447.0,
+        "2022": 213768784.0,
+        "2023": -45457136.0,
+        "2024": -280051476.0,
+        "2025": -199741268.0
+      }
+    }
   }
 }

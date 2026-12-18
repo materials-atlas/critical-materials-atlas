@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://criticalmaterialsatlas.org/molybdenum-chain/molybdenum-chain">
 <title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
 <meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
@@ -10,9 +10,14 @@
   :root { --acc: #15323a; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
   .table-wrap table { min-width: 30rem; }
+  .table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
+  .table-wrap.wide table { min-width: 52rem; }
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
   th[scope="row"] { font-weight: 600; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .answer { border-left: 4px solid #0e7c74; padding: .6rem 1rem; margin: 1.2rem 0; background: rgba(14,124,116,.06); }
+  ol.findings li { margin: .45rem 0; }
+  .cls { color: var(--mut); font-size: .92em; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
   figure.plot { margin: 1.2rem 0; }
@@ -29,16 +34,212 @@
   <div class="eyebrow">Molybdenum · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
-  <p>Molybdenum is mined as molybdenite, a sulfide, and reaches its users in several forms. The concentrate is roasted into technical molybdic oxide. The industry association, IMOA, describes the result: “$q_roasted_grade” By its account, “$q_to_femo” It also writes: “$q_to_chem” Some oxide is added to steel without conversion; for the United States, USGS wrote in 2019 that “$q_mox_use” USGS notes that “$q_marketed” This note keeps four stages apart: mine output, roasted concentrate, ferromolybdenum, and chemicals and metal. It sets out where each stage happens, how trade differs from mining, what six large importing markets buy and from whom, and what the sources say about use. Mine output is in tonnes of molybdenum content; trade is in tonnes of product by customs net weight. $s_imoa_processing $s_myb2019</p>
-  <p><strong>Finding.</strong> China leads mining but not the trade in molybdenum's main forms. USGS puts China at $cn_mine of mine output in 2024. In $trade_year China took $cn_conc_imp of the unroasted concentrate traded, by weight, and its own exports were $cn_conc_x of traded concentrate, $cn_roast_x of roasted concentrate and $cn_femo_x of ferromolybdenum. The leading exporter of ferromolybdenum, with $femo_lead, was South Korea, whose own output was $kr_mine_t tonnes. China's lead in trade is in molybdenum metal: $cn_unw_x of unwrought metal exports by weight, a small trade of $unw_t tonnes. On the USGS figures more than half of mine output comes from copper mines, most of them in the Americas, but the world split between by-product and primary output is not published. $s_mcs_molybdenum $s_baci</p>
+  <div class="answer">
+    <p><strong>Question.</strong> Where does the European Union's molybdenum come from, at each stage of the chain, and how much of it is Chinese?</p>
+    <p><strong>Answer.</strong> The EU mines no molybdenum and imports it mostly as concentrate from the Americas: in $e_year the United States supplied $e_conc_us and Chile $e_conc_cl, by mass, of the $e_conc_t tonnes of unroasted concentrate imported from outside the EU, almost all of it declared in the Netherlands and Belgium, where Freeport-McMoRan of the United States roasts concentrate into oxide at Rotterdam and Molymet of Chile roasts it at Ghent and also makes ferromolybdenum there. China, which mined $cn_mine of world output in 2024 on USGS estimates, supplied by mass $e_conc_cn of that concentrate and $e_femo_cn of the ferromolybdenum, and about $e_cn_content of the molybdenum contained in the EU's $e_year imports under ten customs lines (content estimated from stated grades, scrap left out), but $e_cn_unw of a small trade in unwrought metal ($e_unw_t tonnes). The documents found tie Europe's roasters and metal makers to owners and suppliers in the Americas, and name China as a source only in EU trade cases, as a country of origin and not by producer, which put Chinese ferromolybdenum at 49.3% of the EU-15 market in October 1999 to September 2000 and at 0.04% of the EU-27 market in October 2005 to September 2006, in molybdenum content.</p>
+  </div>
+  <p>Molybdenum is mined as molybdenite, a sulfide, roasted into technical molybdic oxide, and reaches steelmakers as oxide or ferromolybdenum and chemical and metal users as oxides, molybdates, powder, metal and wire. This note follows the EU's own imports through those stages, the plants in Europe that process them, the documented links between those plants and their suppliers, and the molybdenum that arrives inside steel. Every share carries its year, its unit and what it is a share of; mass of product and content of molybdenum are kept apart, and content figures are labelled as estimates.</p>
 
-  <h2>Where molybdenum is mined</h2>
+  <h2>Findings</h2>
+  <ol class="findings">
+    <li>The EU imported an estimated $e_imp_mo tonnes of molybdenum content from outside the EU in $e_year in ten customs lines (scrap left out) and exported $e_exp_mo, so its net imports were $e_net_same_mo tonnes when imports and exports take the same grade scenario, and $e_net_mo at opposite ends of the two ranges. <span class="cls">Official statistic (Eurostat, mass of product); content Modelled from stated grade scenarios.</span></li>
+    <li>Unroasted concentrate is the largest line: $e_conc_t tonnes of product in $e_year, $e_conc_us from the United States (against $e_conc_us_first in 2019) and $e_conc_cl from Chile; the Netherlands took $e_conc_nl and Belgium $e_conc_be. <span class="cls">Official statistic.</span></li>
+    <li>China's share of EU imports by mass in $e_year was $e_conc_cn for concentrate, $e_roast_cn for roasted concentrate, $e_femo_cn for ferromolybdenum and $e_ox_cn for oxides, but $e_cn_unw for unwrought metal, $e_wire_cn for wire and $e_scrap_cn for scrap, all small lines. <span class="cls">Official statistic.</span></li>
+    <li>Europe has two roasters, Molymet's at Ghent (capacity equivalent to 35 million lb of molybdenum a year, about $e_ghent_t tonnes) and Freeport-McMoRan's at Rotterdam (capacity not published); neither publishes output. Ferromolybdenum is made at Ghent and at Treibacher's plant in Austria: Belgium $e_rmis_femo_be and Austria $e_rmis_femo_at tonnes in 2021. <span class="cls">Company statements; official compilation (RMIS).</span></li>
+    <li>Of $e_links documented sourcing links, $e_links_eu concern plants in the EU. The strongest are company statements: Plansee states that its molybdenum raw materials come from Molymet, puts its holding in Molymet at about $e_plansee_stake and has offered to take it above half; Freeport-McMoRan states that most of its concentrate is converted in its own plants, Rotterdam among them. <span class="cls">Company statements; contract announced.</span></li>
+    <li>After Chinese ferromolybdenum reached 49.3% of the EU-15 market, in molybdenum content, in October 1999 to September 2000, the Council imposed a definitive duty of $e_tc_duty in January 2002. Chinese imports fell from about $e_tc_cn2001,000 tonnes in 2001 to 13.8 tonnes into the EU-27 in October 2005 to September 2006; prices rose from about EUR $e_tc_p0 a kilogram in 1999 to 2000 to about EUR $e_tc_p1 in 2005; and in 2008 the Council found that China's ferromolybdenum policy aimed at restricting exports. <span class="cls">Regulator's findings.</span></li>
+    <li>Belgium sends roasted concentrate to Brazil and receives ferromolybdenum back under the outward-processing procedure: $e_bebr_share of EU ferromolybdenum imports in $e_year. <span class="cls">Official statistic.</span></li>
+    <li>Imported stainless and high-speed steel carried an estimated $e_in_lo to $e_in_hi tonnes of molybdenum in $e_year, $e_in_share_lo to $e_in_share_hi of the molybdenum imported directly; for $e_gap_mt million tonnes of other alloy steel, nickel alloys, catalysts and residues no sourced factor exists. <span class="cls">Modelled.</span></li>
+    <li>The EU's two reference sources agree with the trade record on origins and with the industry association on uses. They name different ferromolybdenum makers, give recycling figures that measure different things (SCRREEN: an EU recycling rate of 30%, citing Eurostat 2021; RMIS: an end-of-life recycling input rate of 9%, world, reference year 2011), and SCRREEN prints kilograms of powder as tonnes. <span class="cls">Official studies, compared.</span></li>
+    <li>Outside Europe, China is the largest miner on every source, at 37% to 46% depending on source and year. <span class="cls">Official statistics and industry estimates.</span></li>
+  </ol>
+
+  <h2>What the EU imports, stage by stage</h2>
+  <p>The table answers the first part of the question: how much the EU brings in at each stage, from whom, and how much of it is Chinese. Mass is the net mass of the customs line, that is of the product; the molybdenum inside it is estimated in the next column from the grade scenarios set out further down. Imports are from outside the EU into the 27 member states; trade between member states is left out. Annual figures are Eurostat's update of 16 December 2026, except ferromolybdenum, which repeats the steel alloying metals note's series (update of 13 November 2026). $s_comext</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="EU imports of molybdenum products by customs line, $e_year">
+    <table>
+      <caption>Question: what does the EU import at each stage, and from whom? EU-27 imports and exports, extra-EU, $e_year. Tonnes of product (net mass); molybdenum content in tonnes of molybdenum, Modelled range between the low and high grade scenarios; leading origin and China's share of the line's imports, by mass and by value.</caption>
+      <thead><tr><th scope="col">Customs line (CN8)</th><th scope="col" class="n">Imports, t of product</th><th scope="col" class="n">Exports, t of product</th><th scope="col" class="n">Molybdenum in imports, t (Modelled)</th><th scope="col">Leading origin, share of mass</th><th scope="col" class="n">China, share of mass</th><th scope="col" class="n">China, share of value</th></tr></thead>
+      <tbody>
+$e_line_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports and exports by stage, molybdenum content, $e_year">
+    <table>
+      <caption>Question: how much molybdenum crosses the EU's border at each stage? $e_year, tonnes of product and tonnes of molybdenum (Modelled range); China's share of the stage's molybdenum (Modelled, mid-point of the scenarios). Scrap is left out because its grade is not recorded.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col" class="n">Imports, t of product</th><th scope="col" class="n">Imports, t of molybdenum</th><th scope="col" class="n">Exports, t of product</th><th scope="col" class="n">Exports, t of molybdenum</th><th scope="col" class="n">China, share of molybdenum imported</th></tr></thead>
+      <tbody>
+$e_stage_rows
+      </tbody>
+    </table>
+  </div>
+  <p>In content (Modelled) the EU imported $e_imp_mo tonnes of molybdenum in $e_year and exported $e_exp_mo; most exports are roasted concentrate ($e_roast_x_t tonnes of product, against $e_roast_t tonnes imported), $e_roast_x_benl of it by mass declared by Belgium and the Netherlands, where the roasters are. China's share of the molybdenum imported was $e_cn_content (about $e_cn_content_t tonnes), almost all of it in the metal lines. By mass, roasted concentrate came from $e_roast_lead; ferromolybdenum from $e_femo_lead; and oxides from Chile ($e_ox_cl). The metal lines are small: unwrought metal $e_unw_t tonnes, $e_cn_unw of it from China; powder $e_pw_t tonnes, $e_pw_us from the United States and $e_pw_cn from China; wire $e_wire_t tonnes, $e_wire_cn from China. Scrap imports were $e_scrap_t tonnes, $e_scrap_cn from China.</p>
+
+  <h3>The concentrate moved from the United States towards Chile, Armenia and Kazakhstan</h3>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Origins of EU imports of unroasted concentrate, 2019 to $e_year">
+    <table>
+      <caption>Question: has the EU's mine-stage supply shifted? EU-27 imports of unroasted concentrate (CN 2613 90 00) from outside the EU, share of tonnes of product by declared origin, and the total. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Origin</th>$e_conc_years_head</tr></thead>
+      <tbody>
+$e_conc_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The importing member state is where goods are declared, not necessarily where they are roasted. In $e_year the Netherlands declared $e_nl_conc_t tonnes of concentrate ($e_nl_conc) and Belgium $e_be_conc_t tonnes ($e_be_conc). Roasted concentrate entered the Netherlands from $e_nl_roast. Ferromolybdenum went $e_femo_nl to the Netherlands ($e_nl_femo); Belgium's came from $e_be_femo. Declared origin is the origin of the good, not of its inputs: a roaster in Chile or South Korea may treat concentrate mined elsewhere.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Unit values of EU imports by origin, $e_year">
+    <table>
+      <caption>Question: do origins ship different grades? Unit value of EU-27 imports in $e_year, euros per kilogram of product, for origins with at least 5% of a line's mass, and the ratio to the line's average. A higher unit value per kilogram can mean a higher grade, a purer product or a different contract date; it is a grade signal, not a measurement of content.</caption>
+      <thead><tr><th scope="col">Line and origin</th><th scope="col" class="n">Share of mass</th><th scope="col" class="n">EUR per kg</th><th scope="col" class="n">Ratio to average</th></tr></thead>
+      <tbody>
+$e_uv_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the customs lines hold</h2>
+  <p>No EU customs line records the molybdenum a product contains. The table gives, for each line used, the finest split in five schedules and what the line still mixes. Only the United States records contained molybdenum, for $e_ckg_lines of the eleven lines; the EU, Japan and China record the mass of product. $s_taric</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Customs lines from HS6 to national tariff lines">
+    <table>
+      <caption>Question: what does each line hold, and can a finer line separate grades or forms? HS6 and CN8 text; TARIC subdivisions in force on 16 December 2026; US HTS10 with units (KG = mass, CKG = contained molybdenum); Japan's statistical code; China's 10-digit line; what the line mixes.</caption>
+      <thead><tr><th scope="col">CN8</th><th scope="col">Legal text</th><th scope="col">TARIC10</th><th scope="col">US HTS10</th><th scope="col">Japan</th><th scope="col">China</th><th scope="col">What the line still mixes</th></tr></thead>
+      <tbody>
+$e_customs_rows
+      </tbody>
+    </table>
+  </div>
+  <p>$e_customs_note</p>
+  <h3>From mass of product to molybdenum: the conversion steps</h3>
+  <p>Because the lines mix grades, the content of each is estimated on two stated scenarios rather than one typical grade: a low and a high grade, each from a source. Unroasted concentrate runs from $e_conc_lo (what US imports carried in 2022, the lower of the two years the USGS yearbook prints; 49.2% in 2023) to $e_conc_hi (the top of SCRREEN's molybdenite range); roasted concentrate from $e_roast_lo (the stated minimum) to $e_roast_hi (US imports in 2023, the higher of the two years). Ferromolybdenum uses the content measured in US imports by origin, as the steel alloying metals note does. The unit values above suggest no large grade gap between the main origins of concentrate, but they cannot replace a content record. $s_scrreen</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Conversion steps from product mass to molybdenum content">
+    <table>
+      <caption>Question: how is molybdenum content estimated from customs mass? One row per step, with the factor, its source and its class of evidence.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">Step and source</th><th scope="col" class="n">Factor (share of mass that is molybdenum)</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$e_step_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Europe's plants: capacity is published, output mostly is not</h2>
+  <p>The register lists the plants in Europe that roast concentrate or make ferromolybdenum, powder, metal or wire, with what each company or regulator states. Capacity is never read as output. SCRREEN confirms that technical oxide is made in Belgium and the Netherlands and ferromolybdenum in the EU; Molymet states processing capacity of 207 million lb of molybdenum a year against world consumption of about 648 million lb ($e_molymet_cap_share) and sold $e_molymet_sales million lb of molybdenum products in 2025 (about $e_molymet_sales_t tonnes); Freeport-McMoRan mined $e_fcx_mo million lb of molybdenum in 2025. Neither gives the output of its European plants. $s_molymet_ar_2025 $s_fcx_10k_2025 $s_rmis</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Molybdenum plants in Europe">
+    <table>
+      <caption>Question: who processes molybdenum in Europe, what do they state about capacity and output, and where does their feed come from? Company statements, EU trade cases, USGS and RMIS, read on 16 December 2026. The UK plant is outside the EU but supplies it.</caption>
+      <thead><tr><th scope="col">Operator, place</th><th scope="col">Stage</th><th scope="col">Products</th><th scope="col">Status</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Feed</th></tr></thead>
+      <tbody>
+$e_plant_rows
+      </tbody>
+    </table>
+  </div>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="PRODCOM sold production of molybdenum products">
+    <table>
+      <caption>Question: what does official production statistics show of Europe's output? EU-27 sold production by PRODCOM code, tonnes of product; Eurostat rounds confidential totals to the base shown. Last column: member states whose 2024 figure is confidential. PRODCOM records sold production, so roasting done for a fee (toll work) and oxide used in the same plant are not counted. $s_prodcom</caption>
+      <thead><tr><th scope="col">Product</th>$e_prodcom_head<th scope="col">Confidential, 2024</th></tr></thead>
+      <tbody>
+$e_prodcom_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The official record of output is thin. Sold production of roasted concentrate was $e_pc_roast_2024 tonnes in 2024 after Eurostat's rounding, far below what the Ghent roaster alone can treat. PRODCOM counts production sold, not oxide converted into ferromolybdenum in the same plant; the Netherlands reports no sold production under the roasted-concentrate code and keeps its oxide figure confidential. The documents read do not explain the rest of the gap. RMIS gives ferromolybdenum output of $e_rmis_femo_be tonnes in Belgium and $e_rmis_femo_at in Austria in 2021 (gross weight), $e_rmis_femo_eu of a world total of $e_rmis_femo_world tonnes, of which China made $e_rmis_femo_cn; PRODCOM's rounded EU total for the same year is $e_pc_femo_2021 tonnes.</p>
+
+  <h2>Three layers: world production, EU imports and documented links</h2>
+  <p>Concentration of world production is not by itself the EU's dependence. The table sets three layers side by side for each stage: China's share of world production (or what was found instead), the EU's imports by origin, and the documented sourcing links of plants in the EU, with their class of evidence. The links are in <a href="data/sourcing_links.json">a file</a> that records the exact words of each source.</p>
+  <figure class="plot">
+    <div class="plot-wrap">$e_chart_layers</div>
+    <figcaption class="note">Question: is China's share of world production repeated in the EU's imports? China's share of world production by stage (navy: mine output in molybdenum content, USGS 2024; ferromolybdenum output in gross weight, RMIS 2021; for metal, world exports of unwrought metal by weight, BACI 2024, because no output figure was found) and of EU imports from outside the EU by mass in $e_year (teal).</figcaption>
+  </figure>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Three layers by stage">
+    <table>
+      <caption>Question: at which stage does the EU depend on China, and how strong is the evidence? Layer 1: share of world production; layer 2: EU-27 imports from outside the EU; layer 3: documented links of plants in the EU.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">1. World production</th><th scope="col">2. EU imports</th><th scope="col">3. Documented links</th></tr></thead>
+      <tbody>
+$e_layer_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The file holds $e_links links, $e_links_eu of them for plants in the EU ($e_links_classes). $e_links_cn name China; all are regulators' findings in EU trade cases, about ferromolybdenum in 1999 to 2006 and wire in 2008 to 2020. No company document read names a Chinese supplier of an EU plant. The table below gives the links that carry most evidence.</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Selected documented sourcing links">
+    <table>
+      <caption>Question: what do companies and regulators say about who supplies Europe's molybdenum plants? Selected links, exact words of the source; the full list is in data/sourcing_links.json.</caption>
+      <thead><tr><th scope="col">Buyer</th><th scope="col">Seller, origin or owner</th><th scope="col">Relation</th><th scope="col">Period</th><th scope="col">Volume or share</th><th scope="col">Words of the source</th><th scope="col">Class and source</th></tr></thead>
+      <tbody>
+$e_link_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Ownership runs through the roasting stage. Freeport-McMoRan owns the Rotterdam roaster and the Stowmarket ferromolybdenum plant in the United Kingdom; Molymet owns Ghent and the Bitterfeld powder plant; Plansee, the Austrian metal maker, holds its Molymet shares through Plansee Limitada: $e_plansee_limitada of the shares at the end of 2025 in Molymet's annual report, and $e_plansee_limitada_26 at the end of September 2026 in the register of the twelve largest shareholders kept by Chile's securities regulator. That later figure is the "approximately 31 percent" Plansee states; the difference from the annual report is shares the same holder acquired during 2026, not a second holding. On 26 November 2026 Plansee offered to raise its stake above 50%. $s_cmf_molymet Outokumpu, the Finnish stainless maker, signed in February 2025 a ten-year offtake for molybdenum oxide from a mine in Greenland not yet in production, about $e_outo_t tonnes of molybdenum a year according to a trade report. $s_plansee_group</p>
+
+  <h2>When China did supply Europe: ferromolybdenum, 1997 to 2008</h2>
+  <p>The EU's trade cases are the one place where a regulator measured Chinese supply to EU users. In 1997 to 2000 Chinese ferromolybdenum took a rising share of the EU market, measured in molybdenum content.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Chinese ferromolybdenum in the EU market, 1997 to 2000">
+    <table>
+      <caption>Question: how large was Chinese supply when it was largest? Community (EU-15) consumption of ferromolybdenum and imports from China, tonnes of molybdenum content, and China's share of the Community market; the investigation period runs from October 1999 to September 2000. Commission Regulation (EC) No 1612/2001, recitals 62 to 65.</caption>
+      <thead><tr><th scope="col">Period</th><th scope="col" class="n">Consumption, t of molybdenum</th><th scope="col" class="n">Imports from China, t</th><th scope="col" class="n">China's share</th></tr></thead>
+      <tbody>
+$e_case_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The Council imposed a duty of $e_tc_duty in January 2002, after finding that a grouping of Chinese producers under the China Chamber of Commerce of Minmetals, with $e_tc_cartel of China's ferromolybdenum output, had agreed to restrict exports to the Community. By October 2006, when the duty was suspended, the Commission recorded a drop in Chinese imports "from ca. 12 KT in 2001 to virtually no imports" in April 2005 to March 2006, while imports from other countries rose from about $e_tc_oth_lo to $e_tc_oth_hi thousand tonnes and market prices rose from about EUR $e_tc_p0 a kilogram to about EUR $e_tc_p1 in 2005 and EUR $e_tc_p2 in 2006. It wrote: “$e_q_roasting” The Community producers' market share reached about $e_tc_share06. When the duty was repealed in January 2008, Chinese imports had been $e_tc_rip tonnes in October 2005 to September 2006 and $e_tc_post tonnes in the following eleven months, and the Council found that “$e_q_policy”. In 2001 the Commission had found that “$e_q_cost” $s_eu_femo_cases</p>
+  <p>Molybdenum wire, a small market used mainly in the automotive industry, for example in synchronising rings of manual gearboxes, has been subject to an anti-dumping duty since 2010 ($e_tc_wire_duty), maintained after expiry reviews in 2016 and 2022. EU consumption was $e_tc_wire_c0 tonnes in 2005 and $e_tc_wire_c1 tonnes in April 2008 to March 2009, when imports from China were $e_tc_wire_cn1 tonnes; in 2020 consumption was between $e_tc_wire_lo and $e_tc_wire_hi tonnes and Chinese wire under 1% of it. The 2022 review records: “$e_q_wire_cap” $s_eu_wire_cases</p>
+  <p>Since 2019 Chinese ferromolybdenum has been at most $e_femo_cn_max of EU imports in any year, and under 0.1% in 2024 and 2025; the table gives the series the steel alloying metals note also prints. Brazil's unit value is $e_br_uv_ratio the average for the line, and most of Brazil's tonnage is declared under outward processing (below); the record does not show why the value is low.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU ferromolybdenum imports and China, 2019 to $e_year">
+    <table>
+      <caption>Question: has Chinese ferromolybdenum returned? EU-27 imports of ferromolybdenum (CN 7202 70 00) from outside the EU, tonnes of product, imports from China and China's share of mass. Eurostat Comext (update of 13 November 2026, as in the steel alloying metals note).</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Imports, t</th><th scope="col" class="n">From China, t</th><th scope="col" class="n">China's share</th></tr></thead>
+      <tbody>
+$e_femo_rows
+      </tbody>
+    </table>
+  </div>
+  <h3>The export control of February 2025 in the EU's monthly record</h3>
+  <p>China's licensing requirement of 4 February 2025 covers fine molybdenum powder (described below). In the twelve months from March 2025 the EU imported $e_pw_cn_after tonnes of powder from China, of $e_pw_after tonnes from outside the EU; in the twelve months before, $e_pw_cn_before of $e_pw_before tonnes. No month since January 2024 brought more than $e_pw_cn_max tonnes of Chinese powder. The EU's imports of unwrought metal from China, which the control does not list, were $e_unw_cn_after tonnes in March 2025 to February 2026 against $e_unw_cn_before tonnes in the twelve months before. The record does not show why either flow changed. Monthly figures are from Eurostat's bulk files, $e_month_first to $e_month_last.</p>
+  <h3>Toll conversion through Brazil</h3>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Belgium and Brazil, outward processing">
+    <table>
+      <caption>Question: does ferromolybdenum made for a fee abroad appear in the record? Belgium's exports of roasted concentrate to Brazil and imports of ferromolybdenum from Brazil declared under the outward-processing procedure, tonnes of product. 2026 is January to September. Eurostat bulk files, statistical procedure 3.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col" class="n">Roasted concentrate sent to Brazil</th><th scope="col" class="n">Ferromolybdenum returned</th></tr></thead>
+      <tbody>
+$e_bebr_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The declarant is not named in the statistics. The ferromolybdenum returned counts as an import from Brazil although its molybdenum left the EU as oxide; gross imports count that molybdenum twice, once in the concentrate first imported and again in the ferromolybdenum returned, and the net figure above subtracts the oxide sent out. The 2002 regulation records the same practice inside the EU: two of the four Community producers converted oxide into ferromolybdenum “on account of third parties (importers/traders) against payment of a fee”.</p>
+
+  <h2>Molybdenum inside imported goods</h2>
+  <p>Molybdenum also enters inside steel and alloys. For stainless steel a world average can be built from sourced figures: the industry association puts stainless at 26% of the 304,700 tonnes of new molybdenum used in 2025, and worldstainless puts world melt shop output at 64.2 million tonnes, which gives about $e_ss_kg_t kilograms of new molybdenum per tonne of stainless steel ($e_ss_central_pct%). SCRREEN writes: “$e_q_ss_share” and “$e_q_recycled” The table moves one input at a time. SCRREEN also writes: “$e_q_316” On those grades, the average for new molybdenum implies (Modelled) that molybdenum-bearing grades are roughly $e_316_lo to $e_316_mid of stainless tonnage, and up to $e_316_hi if recycled molybdenum is added. $s_worldstainless</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Molybdenum inside EU imports of steel and alloys, $e_year">
+    <table>
+      <caption>Question: how much molybdenum enters the EU inside goods, beside what enters as molybdenum products? EU-27 imports from outside the EU in $e_year, tonnes of product; molybdenum per tonne; tonnes of molybdenum, Modelled, central value and the range when one input moves (stainless share of new molybdenum 23% instead of 26%; recycled molybdenum added at the 39% share of 2013). Goods without a sourced factor are listed with their size.</caption>
+      <thead><tr><th scope="col">Good</th><th scope="col" class="n">Imports, t of product</th><th scope="col" class="n">Molybdenum per tonne</th><th scope="col" class="n">Molybdenum, t (Modelled)</th><th scope="col">Source and class</th></tr></thead>
+      <tbody>
+$e_inside_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On these factors imported stainless steel, stainless tubes and high-speed steel carried $e_in_lo to $e_in_hi tonnes of molybdenum in $e_year, $e_in_share_lo to $e_in_share_hi of the molybdenum imported directly. Stainless imports were $e_ss_t tonnes ($e_ss_origins); the EU also exported $e_ss_x_t tonnes, about $e_ss_mo_x tonnes of molybdenum at the central factor. The origin is that of the steel, not of its molybdenum. For other alloy steel the only figure found is an upper bound for one family, engineering steels, whose molybdenum SCRREEN says does not usually exceed 1%; for nickel alloys it gives only a maximum (“$e_q_ni”); catalysts and residues have no factor. These goods stay unestimated, with their size in the table.</p>
+
+  <h2>The EU's two reference sources, side by side</h2>
+  <p>The SCRREEN factsheet (2023) and the Joint Research Centre's Raw Materials Information System hold the EU's own figures for molybdenum. The table compares them with this page, says where they agree, and where they differ, why. RMIS has no material system analysis for molybdenum. $s_scrreen $s_rmis</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="SCRREEN and RMIS compared with this page">
+    <table>
+      <caption>Question: do the EU's reference sources tell the same story as the trade record? Each comparable figure, its year and basis in each source, and the reason for any difference.</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">SCRREEN factsheet</th><th scope="col">RMIS</th><th scope="col">This page</th><th scope="col">Agreement</th></tr></thead>
+      <tbody>
+$e_ref_rows
+      </tbody>
+    </table>
+  </div>
+  <p>One unit slip matters for anyone reading the factsheet: it gives “101,169 tonnes of imports” of molybdenum powder in 2021, and Eurostat records EU imports of $e_pw_2021 tonnes that year, that is 101,169 kilograms. The figure is in kilograms, and so, presumably, is its export figure.</p>
+
+  <h2>World context: where molybdenum is mined</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Molybdenum mine production by country, 2024 and 2025">
     <table>
-      <caption>Mine production, tonnes of molybdenum content, for countries above 1,000 tonnes in 2024, with each country's share of the 2024 world total of $world_2024 tonnes. The 2025 figures are USGS estimates (world $world_2025). Also listed by USGS, below 1,000 tonnes in 2024: $small_producers. USGS, 2026 edition.</caption>
+      <caption>Question: who mines molybdenum? Mine production, tonnes of molybdenum content, for countries above 1,000 tonnes in 2024, with each country's share of the 2024 world total of $world_2024 tonnes. The 2025 figures are USGS estimates (world $world_2025). Also listed by USGS, below 1,000 tonnes in 2024: $small_producers. USGS, 2026 edition.</caption>
       <thead><tr><th scope="col">Country</th><th scope="col" class="n">2024</th><th scope="col" class="n">Share, 2024</th><th scope="col" class="n">2025, estimate</th></tr></thead>
       <tbody>
 $mine_rows
@@ -50,76 +251,69 @@ $mine_rows
   <h3>Estimates of China's output differ by about a third</h3>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Estimates of China's molybdenum output">
     <table>
-      <caption>China's molybdenum output and the world total, tonnes of molybdenum content, in three sources. The industry association's figures are read from the bar heights of its charts, which carry no data labels, and are rounded.</caption>
+      <caption>Question: how large is China's output? China's molybdenum output and the world total, tonnes of molybdenum content, in four sources. The industry association's figures are read from the bar heights of its charts, which carry no data labels, and are rounded.</caption>
       <thead><tr><th scope="col">Source</th><th scope="col" class="n">Year</th><th scope="col" class="n">China</th><th scope="col" class="n">World</th><th scope="col" class="n">China's share</th></tr></thead>
       <tbody>
 $est_rows
       </tbody>
     </table>
   </div>
-  <p>Industry sources put China's output higher than USGS does, by about $gap_lo,000 to $gap_hi,000 tonnes a year. That gap is larger than Mexico's whole 2024 output of $mx_t tonnes. On the association's charts China had about $imoa_cn_share_2024 of 2024 output and $imoa_cn_share_2025 of 2025 output. The association writes of its series: “$q_imoa_basis” A Chinese consultancy, quoted in the annual report of CMOC, a Chinese producer, gives about $an_cn_kt thousand tonnes for China and $an_world_kt thousand for the world in 2025, or $an_cn_share. USGS wrote of China in 2019 that “$q_cn_incons”. This note does not choose between the sources. Where it states a mine share without naming a source, the share is from USGS, whose mine figures the atlas uses across its studies. $s_imoa_market $s_cmoc_ar $s_myb2019</p>
+  <p>Industry sources put China's output higher than USGS does for the same year: by about $gap_imoa24,000 tonnes for 2024 and $gap_imoa25,000 for 2025 on the association's charts, and by about $gap_an25,000 for 2025 on the consultancy's figure. Each gap is larger than Mexico's whole 2024 output of $mx_t tonnes. World Mining Data, compiled by Austria's Federal Ministry of Finance, gives $wmd_cn tonnes for China in 2024, $wmd_cn_s of its world total of $wmd_w tonnes, and marks the figure as reported, from national statistics; it is $wmd_gap tonnes above USGS and below the association's figure for the same year. $s_wmd2026 On the association's charts China had about $imoa_cn_share_2024 of 2024 output and $imoa_cn_share_2025 of 2025 output. The association writes of its series: “$q_imoa_basis” A Chinese consultancy, quoted in the annual report of CMOC, a Chinese producer, gives about $an_cn_kt thousand tonnes for China and $an_world_kt thousand for the world in 2025, or $an_cn_share. USGS wrote of China in 2019 that “$q_cn_incons”. This note does not choose between the sources. Where it states a mine share without naming a source, the share is from USGS, whose mine figures the atlas uses across its studies. $s_imoa_market $s_cmoc_ar $s_myb2019</p>
 
-  <h2>Outside China and the United States, molybdenum is a copper by-product</h2>
+  <h3>Outside China and the United States, molybdenum is a copper by-product</h3>
   <p>USGS sorts molybdenum mines by what they are worked for: “$q_classes” The industry association adds a third kind: “$q_coproduct”. The ore type explains the split. USGS writes: “$q_resources” $s_myb2019 $s_imoa_mining $s_mcs_molybdenum</p>
   <p>USGS wrote in February 2026: “$q_byproduct” The other countries had $bp_only of 2024 output, $bp_only_t tonnes, $bp_americas of it in Peru, Chile, Mexico and Canada. Of Chile it wrote in 2019 that “$q_chile” In the United States, “$q_us_mines” In 2019, the last year for which USGS published the split, by-product mines gave $us_bp of US output. For China, USGS wrote in 2019: “$q_china_primary” CMOC, one of the three leading Chinese producers USGS named in 2019, describes its main mine as one that “$q_cmoc_primary” and reports $cmoc_t tonnes of molybdenum output in 2025 (company statements). $s_mcs_molybdenum $s_myb2019 $s_cmoc_esg $s_cmoc_ar</p>
-  <p class="note"><strong>Modelled.</strong> If the US split of 2019 still held in 2024, and by-product output in China was between none and half of China's total, as the USGS remark implies, by-product mines gave between $bp_low and $bp_high of world mine output in 2024. The previous version of this page said about half. The world split is not published. On the industry association's higher world total for 2024, about $imoa_world_2024_kt thousand tonnes, the lower end of the range would be about $bp_low_imoa, because the extra tonnage it gives is in China, whose output is mostly primary.</p>
+  <p class="note"><strong>Modelled.</strong> If the US split of 2019 still held in 2024, and by-product output in China was between none and half of China's total, as the USGS remark implies, by-product mines gave between $bp_low and $bp_high of world mine output in 2024. On the industry association's higher world total for 2024, about $imoa_world_2024_kt thousand tonnes, the lower end of the range would be about $bp_low_imoa, because the extra tonnage it gives is in China, whose output is mostly primary. Benchmark: both EU reference sources give about 60% for the by-product share (RMIS: 60% from copper mines in 2021), at the lower end of this range. The range is a reading of two remarks, not a measurement.</p>
   <p>The by-product link reaches one stage further. The industry association writes that “$q_rhenium” (see the <a href="../rhenium-chain/rhenium-chain">rhenium chain</a>). $s_imoa_processing</p>
 
-  <h2>Traded roasted concentrate and ferromolybdenum come mostly from other countries</h2>
-  <p>The table gives world trade in $trade_year by product, by weight, with the two leading exporters and China's shares of exports and imports.</p>
+  <h2>World trade, for reference</h2>
+  <p>The tables in this section answer a different question from the European ones above: where each traded form is shipped from worldwide and what six large markets buy. They are kept from the version of 29 November 2026. Trade is by weight of product; world trade counts re-exports twice.</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="World trade in molybdenum products by weight, 2024">
     <table>
-      <caption>World trade in $trade_year, thousand tonnes of product (customs net weight), the two leading exporters with their shares, and China's shares of world exports and imports. Trade includes re-exports. CEPII BACI.</caption>
+      <caption>Question: who ships each form worldwide? World trade in $trade_year, thousand tonnes of product (customs net weight), the two leading exporters with their shares, and China's shares of world exports and imports. Trade includes re-exports. CEPII BACI.</caption>
       <thead><tr><th scope="col">Product</th><th scope="col" class="n">World trade</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">Second</th><th scope="col" class="n">China, exports</th><th scope="col" class="n">China, imports</th></tr></thead>
       <tbody>
 $product_rows
       </tbody>
     </table>
   </div>
-  <p>Unroasted concentrate is shipped mostly from the copper countries of the Americas. Peru had $conc_lead of exports of the $conc_t thousand tonnes traded. China took $cn_conc_imp of the imports and Chile $cl_conc_imp. Chile's imports, $cl_conc_imp_t tonnes, came $cl_from_pe from Peru, and Chile was the leading exporter of roasted concentrate, with $roast_lead. The trade record does not show which imports a roaster treats, so this is a pattern of flows, not a traced chain. $s_baci</p>
-  <p>The Netherlands, which has no mine, was the $nl_rank exporter of roasted concentrate, with $nl_roast, after the United States with $roast_us. It imported $nl_conc_imp_t tonnes of concentrate, $nl_from_us of it from the United States. USGS describes its role: “$q_nl” Belgium also appears on both sides: it imported $be_conc_imp_t tonnes of concentrate and exported $be_femo_x_t tonnes of ferromolybdenum. World trade counts what is re-exported twice, so shares of world trade overstate such countries. $s_myb2019 $s_baci</p>
-  <p>Traded ferromolybdenum comes mostly from countries that mine little or no molybdenum: six of the eight largest exporters, with $femo_nonmining of the trade, are such countries. This shows where the alloy is shipped from, not where all of it is made; China, which exports little, also converts its own: CMOC writes that “$q_cmoc_capacity” (company statement). South Korea, with $kr_mine_t tonnes of mine output in 2024, shipped $femo_lead of the $femo_t thousand tonnes traded, $kr_femo_x_t tonnes. It imported $kr_conc_imp_t tonnes of concentrate and $kr_roast_imp_t tonnes of roasted concentrate, the roasted concentrate mainly from Mexico ($kr_roast_mx), China ($kr_roast_cn) and Chile ($kr_roast_cl). The United Kingdom, second with $uk_femo, imported $uk_roast_imp_t tonnes of roasted concentrate, $uk_from_us of it from the United States. Armenia ($am_femo) both mines and converts; USGS recorded in 2019 that “$q_armenia” China's own share of ferromolybdenum exports was $cn_femo_x. These figures are the same as in the <a href="../steel-alloys-chain/steel-alloys-chain">steel alloying metals note</a>, which also restates the alloy in contained molybdenum from US customs records: South Korea's share is $kr_cont of the molybdenum, and the ferromolybdenum traded in $trade_year carried about $femo_cont thousand tonnes of molybdenum, $femo_cont_mine of 2024 mine output. In chemicals, Chile led exports of molybdenum oxides with $ox_lead; molybdates are spread more widely, the United States leading with $mb_lead. $s_baci $s_myb2019</p>
-
-  <h2>Where six markets buy</h2>
-  <p>The table sets the leading exporter's share of world trade beside the share that each of six markets bought from that exporter. Trade is by weight. The EU is treated as one market and trade between member states is left out. Where a market's largest supplier is a different country, it is named in brackets.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
+  <p>Unroasted concentrate is shipped mostly from the copper countries of the Americas. Peru had $conc_lead of exports of the $conc_t thousand tonnes traded. China took $cn_conc_imp of the imports and Chile $cl_conc_imp. Chile's imports, $cl_conc_imp_t tonnes, came $cl_from_pe from Peru, and Chile was the leading exporter of roasted concentrate, with $roast_lead. The Netherlands, which has no mine, was the $nl_rank exporter of roasted concentrate, with $nl_roast, after the United States with $roast_us. USGS describes its role: “$q_nl” Traded ferromolybdenum comes mostly from countries that mine little or no molybdenum: six of the eight largest exporters, with $femo_nonmining of the trade. South Korea, with $kr_mine_t tonnes of mine output in 2024, shipped $femo_lead of the $femo_t thousand tonnes traded; it imported $kr_conc_imp_t tonnes of concentrate and $kr_roast_imp_t tonnes of roasted concentrate, the roasted concentrate mainly from Mexico ($kr_roast_mx), China ($kr_roast_cn) and Chile ($kr_roast_cl). The United Kingdom, second with $uk_femo, imported $uk_roast_imp_t tonnes of roasted concentrate, $uk_from_us of it from the United States. Armenia, with $am_femo of world ferromolybdenum exports by weight in $trade_year, both mines and converts; USGS recorded in 2019 that “$q_armenia” China's own share of ferromolybdenum exports was $cn_femo_x; CMOC writes that “$q_cmoc_capacity” (company statement). The steel alloying metals note estimates the molybdenum the alloy carries: South Korea had $kr_cont of the molybdenum in world ferromolybdenum exports, and the ferromolybdenum traded in $trade_year carried about $femo_cont thousand tonnes of molybdenum, equal to $femo_cont_mine of 2024 mine output. In chemicals, Chile led exports of oxides with $ox_lead; molybdates are spread more widely, the United States leading with $mb_lead. $s_baci $s_myb2019</p>
+  <div class="table-wrap wide" tabindex="0" role="region" aria-label="Share of imports from the leading world exporter, by market">
     <table>
-      <caption>The leading world exporter in $trade_year and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. † marks imports below 500 tonnes. BACI, customs net weight.</caption>
+      <caption>Question: does each market buy from the leading world exporter? The leading world exporter in $trade_year and its share, and the share of each market's imports that came from that exporter. A different largest supplier is shown in brackets. “Own exporter” marks a market that is, or contains, the leading exporter. † marks imports below 500 tonnes. BACI, customs net weight; the EU is one market and trade between members is left out.</caption>
       <thead><tr><th scope="col">Product</th><th scope="col" class="n">Leading exporter</th><th scope="col" class="n">United States</th><th scope="col" class="n">European Union</th><th scope="col" class="n">Japan</th><th scope="col" class="n">South Korea</th><th scope="col" class="n">India</th><th scope="col" class="n">China</th></tr></thead>
       <tbody>
 $market_rows
       </tbody>
     </table>
   </div>
-  <p>Each market's exposure sits at a different stage and with a different supplier. The United States bought $us_conc_pe of its concentrate from Peru, $us_roast_mx of its roasted concentrate from Mexico and $us_femo_cl of its ferromolybdenum from Chile. USGS's own import shares, for 2021 to 2024 together and without a stated basis, name the same leading suppliers: Chile $us_is_femo_cl of US ferromolybdenum imports and Peru $us_is_conc_pe of ore and concentrates. The United States is a net exporter of molybdenum. The EU bought $eu_femo_kr of its ferromolybdenum from South Korea and $eu_femo_uk from the United Kingdom. Japan, the largest importer of roasted concentrate with $jp_roast_t tonnes, bought $jp_roast_cl of it from Chile. India bought $in_roast_cl of its roasted concentrate from Chile and $in_femo_th of its ferromolybdenum from Thailand. China bought $cn_conc_pe of its concentrate from Peru and $cn_femo_kr of its $cn_femo_imp_t tonnes of ferromolybdenum from South Korea. For unwrought molybdenum metal the pattern reverses: China supplied $jp_unw of Japan's imports, $in_unw of India's, $us_unw of the United States' and $eu_unw of the EU's. $s_baci $s_mcs_molybdenum</p>
+  <p>The United States bought $us_conc_pe of its concentrate from Peru, $us_roast_mx of its roasted concentrate from Mexico and $us_femo_cl of its ferromolybdenum from Chile; USGS's own import shares for 2021 to 2024 name the same leading suppliers (Chile $us_is_femo_cl of ferromolybdenum, Peru $us_is_conc_pe of ore and concentrates). Japan, the largest importer of roasted concentrate with $jp_roast_t tonnes, bought $jp_roast_cl of it from Chile; India bought $in_roast_cl of its roasted concentrate from Chile and $in_femo_th of its ferromolybdenum from Thailand; China bought $cn_conc_pe of its concentrate from Peru and $cn_femo_kr of its $cn_femo_imp_t tonnes of ferromolybdenum from South Korea. For unwrought metal China supplied $jp_unw of Japan's imports, $in_unw of India's, $us_unw of the United States' and $eu_unw of the EU's (BACI, 2024). BACI reconciles each flow from both partners' reports, so its EU figures differ from Eurostat's own record: China's share of EU imports of unwrought metal in 2024 was $e_unw_cn_2024_baci in BACI and $e_unw_cn_2024 in Eurostat. $s_baci $s_mcs_molybdenum</p>
 
-  <h2>China is also the largest user, and imports concentrate</h2>
+  <h3>China is also the largest user, and imports concentrate</h3>
   <figure class="plot">
     <div class="plot-wrap">$chart_china</div>
-    <figcaption class="note">China's share of each measure in 2024. Navy: mine output (USGS) and output and use read from the industry association's charts. Teal: China's share of world exports, by weight. Amber: China's share of world imports, by weight. USGS, IMOA, CEPII BACI.</figcaption>
+    <figcaption class="note">Question: is China a supplier or a buyer of molybdenum? China's share of each measure in 2024. Navy: mine output (USGS) and output and use read from the industry association's charts. Teal: China's share of world exports, by weight. Amber: China's share of world imports, by weight. USGS, IMOA, CEPII BACI.</figcaption>
   </figure>
-  <p>On the industry association's charts China used about $imoa_cn_use_2024 of the molybdenum used in 2024 and $imoa_cn_use_2025 in 2025, more than was produced there in both years on the same figures. The association states: “$q_imoa_use_basis” The consultancy quoted by CMOC gives China $an_cn_use_kt thousand tonnes of consumption in 2025, $an_cn_use of the world figure. The trade record shows the other side. China's imports of unroasted concentrate rose from $cn_conc_imp_base tonnes in $base_year to $cn_conc_imp_now tonnes in $trade_year, from Peru, Chile, Kazakhstan and Mongolia above all ($cn_conc_from). CMOC writes of 2025: “$q_diverted” (company statement, citing the consultancy). The record does not show why imports rose between $base_year and $trade_year. $s_imoa_market $s_cmoc_ar $s_baci</p>
+  <p>On the industry association's charts China used about $imoa_cn_use_2024 of the molybdenum used in 2024 and $imoa_cn_use_2025 in 2025, more than was produced there in both years on the same figures. The association states: “$q_imoa_use_basis” The consultancy quoted by CMOC gives China $an_cn_use_kt thousand tonnes of consumption in 2025, $an_cn_use of the world figure. China's imports of unroasted concentrate rose from $cn_conc_imp_base tonnes in $base_year to $cn_conc_imp_now tonnes in $trade_year ($cn_conc_from). CMOC writes of 2025: “$q_diverted” (company statement, citing the consultancy). The record does not show why imports rose. $s_imoa_market $s_cmoc_ar $s_baci</p>
 
   <h2>The export control covers a fine powder</h2>
   <p>On 4 February 2025 China's Ministry of Commerce and its customs administration required export licences for items related to tungsten, tellurium, bismuth, molybdenum and indium. For molybdenum the announcement lists, translated here, $ctrl_item. USGS wrote in February 2026: “$q_usgs_ctrl” $s_mofcom $s_mcs_molybdenum</p>
-  <p>The listed item is not concentrate, roasted concentrate, ferromolybdenum or a chemical. It falls under the trade code for molybdenum powder, the smallest of the traded forms in the table above: $pw_t tonnes in $trade_year, of which Germany shipped $pw_de and China $pw_cn. The United States bought $us_pw_cn of its $us_pw_t tonnes of powder from China, and Japan $jp_pw_cn of its $jp_pw_t tonnes. The code also covers powder that the control does not, so China's exports under it are the most that the control could have touched. The trade extract ends in $trade_year and says nothing about trade after the control. This note did not check whether the control has since been changed. $s_baci</p>
+  <p>The listed item is not concentrate, roasted concentrate, ferromolybdenum or a chemical. It falls under the trade code for molybdenum powder, the smallest traded form: $pw_t tonnes worldwide in $trade_year, of which Germany shipped $pw_de and China $pw_cn. The United States bought $us_pw_cn of its $us_pw_t tonnes of powder from China, and Japan $jp_pw_cn of its $jp_pw_t tonnes. China's schedule splits the line (8102 1000.01 for the controlled powder), the EU's does not; the EU's own powder imports were $e_pw_t tonnes in $e_year, $e_pw_cn from China (see the monthly record above). This note did not check whether the control has since been changed. $s_baci</p>
 
   <h2>What molybdenum is used for</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="First use of new molybdenum, 2025">
     <table>
-      <caption>First use of new molybdenum in 2025, world, share of $use_t tonnes. Industry association figures from its consultants; new molybdenum is mined molybdenum and excludes recycled material.</caption>
+      <caption>Question: what is molybdenum for? First use of new molybdenum in 2025, world, share of $use_t tonnes. Industry association figures from its consultants; new molybdenum is mined molybdenum and excludes recycled material.</caption>
       <thead><tr><th scope="col">First use</th><th scope="col" class="n">Share</th></tr></thead>
       <tbody>
 $use_rows
       </tbody>
     </table>
   </div>
-  <p>Steel takes most of it. On the association's figures for 2025, engineering, stainless and tool steels took $steels of new molybdenum, and with foundries $steels_foundries. Chemicals took $chem, molybdenum metal $mo_met and nickel alloys $ni_alloys. Type 316L stainless steel, for example, contains $ss_lo% to $ss_hi% molybdenum. The steel alloying metals note reported that no world figure for molybdenum's use in steel had been found; this is the association's figure, not an official one. USGS describes molybdenum as “$q_uses” $s_imoa_market $s_cliffs_316 $s_mcs_molybdenum</p>
-  <p>Catalysts are the largest chemical use. USGS writes: “$q_hds” Citing a market consultancy, it adds that “$q_cat_share”. For the United States in 2019 it reported that “$q_cat_us” The previous version of this page led with superalloys; nickel alloys, which include them, took $ni_alloys of first use. $s_myb2019</p>
-  <p>On substitution USGS writes: “$q_sub” Recycling figures are for the United States only: there, the molybdenum recycled in steel and other scrap “$q_rec”. The industry association's production figures exclude recycled material. $s_mcs_molybdenum</p>
+  <p>Steel takes most of it. On the association's figures for 2025, engineering, stainless and tool steels took $steels of new molybdenum, and with foundries $steels_foundries. Chemicals took $chem, molybdenum metal $mo_met and nickel alloys $ni_alloys. Type 316L stainless steel, for example, contains $ss_lo% to $ss_hi% molybdenum. The EU's reference sources give the same order for the EU and the world (table above). USGS describes molybdenum as “$q_uses” Catalysts are the largest chemical use: “$q_hds” Citing a market consultancy, USGS adds that “$q_cat_share”. On substitution USGS writes: “$q_sub” Its recycling figure is for the United States only: the molybdenum recycled there “$q_rec”. $s_imoa_market $s_cliffs_316 $s_mcs_molybdenum $s_myb2019</p>
 
-  <h2>What the customs records cover</h2>
-  <p>Customs records molybdenum products by gross weight, and their molybdenum content differs by product. Roasted concentrate is typically at least 57% molybdenum and ferromolybdenum 60% to 75%. US import records for 2023 give $unroasted_content molybdenum for unroasted concentrate and $roasted_content for roasted concentrate. The trade record and the production figures do not always agree. At the US content for unroasted concentrate, Australia's recorded exports of it, about $aus_x_t tonnes gross, would carry more than three times the $aus_mine_t tonnes of molybdenum that USGS gives for its 2024 output. The table below shows trade by value for two codes. $s_imoa_processing $s_myb2023 $s_baci</p>
+  <h2>What the customs records cover, by value</h2>
+  <p>World exports by value for the two codes the atlas tracks across studies; the appendix is kept as published. $s_baci</p>
   <div class="panel">
     <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
     <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
@@ -133,17 +327,19 @@ $trade_rows
     </div>
   </div>
 
-  <h2>What remains open</h2>
-  <p>Mine output by country and trade by weight are measured, with the disagreement on China set out above. Several things are not. The world split between by-product and primary output is not published, and the range given here is modelled. Roasting and ferromolybdenum output by country were not found in any source read; the trade record shows where these products are shipped from, not where they are made, because of re-exports. The molybdenum content of traded concentrate and roasted concentrate by origin is not measured here. Stocks held by producers, traders and steelmakers are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of an interruption on steel output.</p>
+  <h2>What is not known</h2>
+  <p>The output of Europe's roasters and of Treibacher's ferromolybdenum plant is not published by the companies, and PRODCOM's figures are rounded or confidential. The molybdenum content of EU imports is estimated, not recorded: no EU line carries a content unit, and the US record that does is not available by origin to this note for concentrate. The mines that feed Ghent and Rotterdam are not named in any document read; the trade record names the countries. Stocks held by roasters, traders and steelmakers are not published, so this note says nothing about how long an interruption could be absorbed. Molybdenum inside other alloy steel, nickel alloys and catalysts is not estimated for want of a sourced factor. Roasting output by country, China's included, was not found.</p>
 
+  <h2>Revision note · 16 December 2026</h2>
+  <p>The page now answers one question about the European Union. Added: EU trade by customs line, origin and member state from Eurostat (2019 to $e_year, monthly to $e_month_last), content estimates on stated grade scenarios, the finest customs split in five schedules, the plant register with PRODCOM, the three layers with $e_links documented sourcing links, the ferromolybdenum and wire trade cases as the record of when China supplied the EU, the outward-processing flow through Brazil, molybdenum inside imported steel (Modelled), and a comparison with SCRREEN and RMIS. The world tables of 29 November are kept below the European sections. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
   <h2>Revision note · 29 November 2026</h2>
-  <p>The previous overview was headed “The metal that lets steel take the heat”, with the addition “and mostly a copper by-product”. It led with superalloys, said about half of molybdenum was a copper by-product without a figure, described supply as diversified across Chile, China, the United States and Peru with no single country in control, said molybdenum had not been used as a lever, and described the ferromolybdenum trade as led by Chile and China. This revision uses the USGS tables, sets two industry estimates of China's output beside them, adds trade by weight for each stage and six importing markets, reports the export control of February 2025, and gives the industry association's figures for use. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+  <p>The previous overview was headed “The metal that lets steel take the heat”, with the addition “and mostly a copper by-product”. It led with superalloys, said about half of molybdenum was a copper by-product without a figure, described supply as diversified across Chile, China, the United States and Peru with no single country in control, said molybdenum had not been used as a lever, and described the ferromolybdenum trade as led by Chile and China. That revision used the USGS tables, set two industry estimates of China's output beside them, added trade by weight for each stage and six importing markets, reported the export control of February 2025, and gave the industry association's figures for use.</p>
 
   <h2>Sources and downloads</h2>
   <ul>
 $references
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/molybdenum_chain.json">evidence and calculations</a>, the <a href="out/molybdenum_tonnage.json">trade by weight and by market</a> and the <a href="out/molybdenum_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous pages. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">world source tables</a>, the <a href="data/europe_inputs.json">European source figures</a>, the <a href="data/README.md">EU trade and production tables</a>, the <a href="data/sourcing_links.json">sourcing links</a>, the <a href="out/molybdenum_chain.json">evidence and calculations</a>, the <a href="out/molybdenum_tonnage.json">world trade by weight</a> and the <a href="out/molybdenum_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../steel-alloys-chain/steel-alloys-chain">Steel alloying metals</a><br><a href="../copper-chain/copper-chain">Copper chain</a><br><a href="../rhenium-chain/rhenium-chain">Rhenium chain</a><br><a href="../sulfur-chain/sulfur-chain">Sulfur chain</a></div><div><h4>Evidence</h4><a href="out/molybdenum_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

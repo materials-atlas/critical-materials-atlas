@@ -59,6 +59,31 @@ Calculations added:
   (20.9% low). Each range moves one form's content at a time.
 - Modelled Russian share of that nickel = (Russian metal x 99% + Russian matte x matte content) / the four-form total, at matte
   40% and at 78%.
-- Modelled nickel in stainless steel = imports in the lines at 2.5% nickel or more x 2.5%, 8% and 12%.
+- Modelled nickel in stainless steel: replaced on 16 December 2026 (see below).
 - Terrafame residual = Finland's mine output (USGS, 2024) minus Kevitsa's (company); labelled as a difference, not a figure.
 - Annual price = mean of the World Bank monthly prices.
+
+## Revision of 16 December 2026: nickel and chromium inside stainless steel
+
+- `python nickel-chain/fetch_stainless.py download --cache <folder>` and `... derive --cache <folder>` (network; files outside
+  the repository; not run by the site build) take Eurostat's Comext bulk files and write the stainless tables in `data/`.
+- `record_nickel.py` reads them with `data/grade_mix.json` and `data/eu_reference_figures.json`; it stops if the EU stainless
+  imports or the Indonesian part differ from the steel study's `data/eu_stainless_trade.csv`, or if a sentence of the section
+  no longer matches.
+
+Calculations added (all Modelled):
+
+- Signal = weighted least-squares slope, by origin, of the quarterly unit-value gap between each line at 2.5% nickel or more
+  and its twin under 2.5% (weight: the smaller tonnage of the two) on the quarter's nickel price in euros a kilogram (World
+  Bank monthly price over the ECB rate). Used where it has 16 quarters, a standard error under 1.5 points and 50,000 t matched.
+- Content of an origin's upper lines = sum over families (300-series, 200-series, duplex) of share x content; shares by
+  scenario: A all 300-series; B China's association shares of the year, India Jindal Stainless's sales of 2023-24, others
+  the world mix of 2019 (400-series and other dropped, rest rescaled); C the signal plus 0.2% where usable, kept between 3.6%
+  and 10.1%, otherwise B; D 46.9% 200-series, 1.5% duplex, the rest 300-series.
+- Nickel = tonnes in the upper lines x content, plus wire of 28% to 31% nickel at 29.5%, plus the lines under 2.5% at 0.2%,
+  plus the lines with no criterion split by the origin's own tonnage on each side.
+- One-at-a-time ranges: one family's content at its low or high value, the others central; the signal at two standard errors.
+- Chromium: the same with the families' chromium contents (300-series 18.1%, 200-series 16.1%, duplex 22.4%, lines under 2.5%
+  16.2%); in C the signal's nickel is turned into a 300-series share to set the chromium.
+- Cross-check: the builder compares this page's Eurostat and USGS figures with the SCRREEN 2025 figures for unwrought nickel
+  (2019, 2022, 2024), matte (2024), the ferronickel line (2024) and Finland's mine output, and stops if they drift.

@@ -120,3 +120,142 @@ sources, or if a sentence on the page no longer matches the numbers.
 - No estimate of the effect of an interruption; no stocks or substitution model.
 - No trade figures for 2025 outside the United States.
 - No expert review.
+
+
+## Rebuild of 16 December 2026
+
+The note of 29 November 2026 read the world record and not Europe's. The rebuild adds Europe's own record and keeps every
+section of the earlier note. New evidence, all saved in the study's private source folder and read on 16 December 2026:
+Eurostat Comext DS-045409 (update of 16 December 2026) by CN8 line, origin and member state, annual 2019-2025, monthly
+to October 2026, 2010-2018 for the ore and slag lines, and the confidential trade of headings 2615 and 8103; PRODCOM
+DS-059358 / DS-059367 (update of 15 December 2026); the SCRREEN2 tantalum factsheet (15 December 2023); the JRC RMIS
+tantalum profile and the JRC Material System Analysis 2021 (reference year 2016); TARIC ten-digit texts (through the UK
+service for Northern Ireland, which carries TARIC); Japan's tariff schedule of 3 December 2026; the USGS Minerals Yearbook
+2024 chapter on Spain; the TANIOBIS due-diligence report for 2025 and its raw-material policy; Neo Performance
+Materials' annual information form for 2025; KYOCERA AVX's Lanškroun page and sourcing policy; Energy Transition
+Minerals' Penouta page and presentation of 15 August 2025; UN Group of Experts reports S/2024/969 and S/2025/446; Council
+Implementing Regulation (EU) 2025/509; the US Treasury release of 12 August 2025; two peer-reviewed measurements of
+tantalum in capacitors (Materials, 2019 and 2022) and the Oeko-Institut study of 2012 on critical metals in electronics.
+
+### What was added
+
+- A question and a three-sentence answer; a findings list with the class of each finding.
+- Three layers per stage (world production, EU imports, documented links) and 24 documented sourcing links
+  (`data/sourcing_links.json`, schema of the silicon study): 13 company statements, 4 official statements, 3 official
+  studies, 4 inferences from trade.
+- EU imports by line, 2019-2025, with mass, value and unit value, and member states; trade hidden for confidentiality
+  stated per line.
+- The finding that the EU's tantalum concentrate enters under the confidential trade of heading 2615, all declared by
+  Germany, read by unit value as a grade signal; its origins by year; the last Congolese (October 2022) and Rwandan (May
+  2023) entries; the fall from 911 t (2022) to 294 t (2025).
+- The finest customs split, HS6 to CN8, TARIC10, US HTS10, Japan 9-digit and China 10-digit (China as reported by SCRREEN).
+- A conversion table from customs mass to tantalum content (Modelled, low / central / high, one input at a time).
+- A plant register (TANIOBIS Goslar and Laufenburg, NPM Silmet Sillamäe, KYOCERA AVX Lanškroun, Penouta, Échassières)
+  with capacity kept apart from output, and PRODCOM sold production (Estonia's unwrought tantalum, Germany's articles).
+- Tantalum inside imported goods (Modelled: capacitors, notebooks) and a list of goods with no sourced factor.
+- The record of 2023-2025 (Rubaya, the processors' suspensions, the customs record, Estonia's output), with a chart.
+- A cross-check with SCRREEN and RMIS, agreements and differences with reasons.
+
+### Disposition of the claims of 29 November 2026
+
+| Claim of the page of 29 November 2026 | Check on 16 December 2026 | Disposition |
+| --- | --- | --- |
+| Title and deck (world shares, revision of the Congolese figure, Chinese buying, Australian ore for the United States). | Unchanged sources; the title describes the world record, not Europe's. | **Supported**; kept (title is the owner's decision; a new one is proposed in the report). |
+| Opening paragraph of stages and scope. | Extended to name the Europe sections. | **Qualified** (extended). |
+| "Finding." paragraph on world output and trade. | Same USGS, BACI and Census inputs; moved under "The world record". | **Supported**. |
+| Customs table of five HS codes and what each holds. | Legal texts re-read; the EU's finer lines are now in their own table. | **Supported**. |
+| "The European Union's due-diligence regulation uses a subdivision ... EU trade at that level was not read for this note." | Eurostat publishes no trade at ten digits; the EU's ore is read at the level that is published, including the confidential heading. | **Corrected**. |
+| USGS shares by year and edition, chart and table; World Mining Data; European Commission 2016-2020. | Unchanged; SCRREEN repeats the Commission's figures. | **Supported**. |
+| Composition of the Congolese figure (cassiterite half), Rwanda's composition. | Unchanged. | **Supported**. |
+| The two countries' export records against BACI; no trade recorded between them. | Unchanged. | **Supported**. |
+| Value reading: Rwanda's niobium-tantalum exports and BACI; exports mainly to China; the 2025 peace agreement. | Unchanged. | **Supported**. |
+| Six-market exposure table; "the EU's largest supplier by value was Brazil (64%)" (BACI 2024). | Eurostat's own record agrees: Brazil 70% of the value of the confidential trade of heading 2615 in 2025, 65% in 2024. | **Supported**; Eurostat figure added. |
+| Unwrought tantalum and powder exported by several countries; unit values; importers. | Unchanged (BACI 2024). EU imports from Eurostat added. | **Supported**. |
+| US tariff lines: US imports of metal from China 62% (2024), 7% (2025). | Unchanged. | **Supported**. |
+| Capacitors: world end-use shares (USGS citing a market-research company), world trade, US imports by line. | Unchanged; the EU end-use split (RMIS, 2016) is set beside it in the cross-check. | **Supported**. |
+| Conflict-minerals texts (Dodd-Frank section 1502; Regulation (EU) 2017/821 and its annex). | Unchanged; a note on the renumbering of tantalates (2841 90 85 to 2841 90 70 from 2026) and on the filings not read was added. | **Supported**; **Qualified** (renumbering). |
+| "The European Commission's 2023 study puts the EU's import reliance for tantalum at 99%". | SCRREEN 2023: 99% (extraction stage, 2016-2020). | **Supported**. |
+| Figures for the United States only. | Unchanged. | **Supported**. |
+| Trade appendix by value. | Unchanged (frozen extract). | **Supported**. |
+| "What is not measured". | Rewritten: several gaps are now measured (EU imports, content estimates, EU plants); new limits stated (confidential heading without a split, chemical codes, smelter lists not read). | **Replaced**. |
+| Revision note of 29 November 2026. | Kept as a dated record. | **Supported**. |
+| Chokepoint block (product, stage, mechanism "governance", physics, holder, share). | World figures unchanged; the Europe record does not contradict the mechanism (governance: the suspensions are due-diligence decisions). | **Supported**; unchanged. |
+
+### Findings of the rebuild
+
+- Tantalum concentrate enters the EU under the confidential trade of heading 2615, all declared by Germany: 911 t at
+  concentrate unit values in 2022, 294 t in 2025 (official statistic; the unit-value reading is an assumption).
+- The DR Congo and Rwanda: 63% of that tonnage in 2022, none in 2024 and 2025; last entries October 2022 and May 2023
+  (official statistic). TANIOBIS states that its last deliveries from both were exported before 31 December 2023 (company
+  statement).
+- Estonia, the only member state reporting sold production of unwrought tantalum, 46.1 t (2022) to 12.8 t (2025) (official
+  statistic); its owner halted ore processing on 15 December 2023 (company statement).
+- EU imports of unwrought tantalum and powder: 245.5 t (2022) to 32.9 t (2025); Japan 44% and China 24% of the value; Czechia
+  65% of the mass (official statistic).
+- Modelled: 73 to 140 t of tantalum in imported tantalum capacitors and 78 to 137 t in imported notebooks in 2025, against
+  122 to 158 t in imported ore, metal and articles.
+- SCRREEN's "EU suppliers" of tantalum are its world producer shares (identical figures).
+
+### Not found or not opened (16 December 2026)
+
+- US Form SD filings and conflict-minerals reports (sec.gov refused automated requests; a company's own copy was not
+  served either); the Responsible Minerals Initiative's smelter lists (behind terms to accept); the measured tantalum
+  content of smartphones (the thesis repository refused automated requests); KEMET's Évora page; Plansee's tantalum page.
+  Listed for opening by hand.
+- China's ten-digit schedule (only SCRREEN's report of the ore split used).
+- Germany's tantalum chemicals and powders in PRODCOM (not resolved among chemical codes).
+- No EU or US trade-remedy case on tantalum products was found.
+
+### Not done
+
+- No balance of EU tantalum flows for a recent year; the content figures are for imports only.
+- No tantalum content for scrap, smartphones, turbine parts, nickel alloys or carbide tools.
+- No explanation of what replaced the Congolese and Rwandan ore at the German refiner beyond the customs origins.
+
+### Second reading, 16 December 2026
+
+Each item flagged in a second, errors-only reading of the page text was checked against the data files, the saved sources
+and the builder.
+
+1. Title ("China bought most of what they shipped", "the United States bought its tantalum ore from Australia"): kept. The
+   title is fixed; each claim holds on the page's data (BACI 2024: 79% of Rwanda's and 94% of the DR Congo's tonnage under
+   2615.90 went to China; US tariff line for tantalum ore: Australia 85%, Mozambique 15% by weight, both stated in the body).
+2. "What replaced the Congolese and Rwandan ore at the German refiner beyond Brazil and Ethiopia": partly right. Rewritten:
+   Germany's 2025 ore at concentrate unit values came from Brazil (203 t) and Ethiopia (85 t); customs name the declaring
+   member state, not the plant, so neither the receiving plant nor a replacement is shown.
+3. "Bought 47% of them from Rwanda": right; rewritten as shares of China's own imports under the code (Japan's likewise).
+4. "The customs record follows the same dates": partly right. Now "is consistent with those dates", with the last entries
+   (October 2022, May 2023) stated to come before the end of 2023, and Estonia's series named as unwrought tantalum and powder.
+5. "The ranges overlap only at their ends": partly right. The claim holds when both goods take the low or high capacitor
+   share together (151 to 277 t against 122 to 158 t); the page now states the combined range, the central 239 t and the
+   overlap (151 to 158 t). Builder check and test added.
+6. "Tantalum concentrate appears under ... 1,611 tonnes": right. The 1,611 t is now stated as the whole confidential total,
+   which also holds other ores; at concentrate unit values 288 t were in it and 6 t in the published line (test added).
+7. "The record bears that out in size": right that no denominator was given. Replaced with the comparison the data allow:
+   73 to 140 t of tantalum in imported capacitors against 21.3 t of unwrought tantalum and powder received by Czechia from
+   all origins in 2025 (no other member state above 25% of extra-EU imports); EU use in capacitor making is not published.
+   The cross-check row is changed to match. Builder check and test added.
+8. "Assumed grades for the two largest producers": right (Nigeria was second in 2024). Now "the DR Congo and Rwanda, the first
+   and third producers in 2024".
+9. "Both rules make firms report": right. The US conditions (product necessity, origin in the DR Congo or an adjoining
+   country) and the EU's listed goods are now stated.
+10. Definition of a link: right. Rewritten to cover unnamed parties and links read from customs data; the definition in
+    data/sourcing_links.json changed to match.
+11. "3 record a buyer stopping an origin": right. Two rows are TANIOBIS's one suspension (2025 report, 2026 policy); NPM
+    Silmet's row is now relation "ore processing stopped". The sentence gives 2 + 1 + 7, each described (test added).
+12. "The ten-digit lines of the EU tariff are not published": right. Now: the TARIC lines exist, no trade is published at
+    that level, and 288 of 294 t of concentrate-priced ore came in the confidential trade.
+13. Cross-check "Capacitor making: Agree": partly right. Now agrees on the plant and its place (KYOCERA AVX, Lanškroun;
+    Czechia 65% of the mass, no other member state above 25%) and says the customs record cannot count makers.
+14. "Each stage has a world heading of six digits": right; now "one or more six-digit subheadings".
+15. "Where the stage is made, what the EU's customs record": right; the layer definitions are rewritten in the text and in
+    the table caption.
+
+Added the same day: a non-governmental investigation (Global Witness, published 10 June 2026, updated 28 October 2026, read
+on globalwitness.org). It lists the TANIOBIS plant in Thailand among eight smelters that processed most of Rwanda's coltan
+exports from 2023 to September 2025, writes that it imported Rwandan coltan "until the end of 2023", does not place it
+among the four smelters it links to coltan from Rubaya, and prints TANIOBIS's reply (stopped at the end of 2023). It writes
+that KYOCERA AVX is "likely" the main receiver of China's tantalum exports to El Salvador; it prints no reply from that
+company, whose own sourcing policy is cited instead. Two links added, class "NGO investigation", each with the company's
+stated position; El Salvador's share of EU tantalum-capacitor imports (16% of value, 29% of mass, 2025) is set beside it.
+Links: 24 -> 26 (20 for plants in the EU, unchanged).

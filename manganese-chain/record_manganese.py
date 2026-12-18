@@ -1,9 +1,10 @@
 """Build the static manganese study and its evidence JSON.
 
-Inputs: evidence_inputs.json (source tables and quotations transcribed and checked 29 Nov 2026), article.html.in,
-out/manganese_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py) and
-out/manganese_trade.json (trade by value, written earlier by extract_baci.py). No network access. Run from the
-repository root:
+Inputs: evidence_inputs.json (world source tables and quotations, transcribed and checked 29 Nov 2026), article.html.in,
+out/manganese_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py),
+out/manganese_trade.json (trade by value, written earlier by extract_baci.py), and the files in data/ (Europe's own
+record, read through europe_section.py and drawn by europe_render.py; see data/README.md). No network access. Run
+from the repository root:
     python manganese-chain/record_manganese.py
 """
 from __future__ import annotations
@@ -12,6 +13,12 @@ from html import escape
 import json
 from pathlib import Path
 from string import Template
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import europe_section as eu  # noqa: E402
+import europe_render as er  # noqa: E402
+from europe_section import TOTAL  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 INPUTS = HERE / "evidence_inputs.json"
@@ -21,10 +28,29 @@ TRADE = HERE / "out" / "manganese_trade.json"
 OUT = HERE / "out" / "manganese_chain.json"
 ARTICLE = HERE / "manganese-chain.html"
 
+DATE_TEXT = "16 December 2026"
+OPEN_SECTION = """  <h2 id="open">What remains open</h2>
+  <p>Several things are not measured. The EU customs record gives no manganese content, so the content of the ore and alloy imports rests on the US record of
+  another market's imports and on grade classes stated by a producer, and the reference sources print no factors that could settle it; the
+  content of the metal, the dioxide, the steel and the cathode material rests on chemistry, tariff descriptions and published steel analyses. No record
+  gives the share of chromium-manganese grades in EU stainless imports, or the manganese in imported vehicles, machinery, batteries and
+  aluminium. Manganese sulphate cannot be followed in EU customs at all. Output of manganese alloys by plant in Europe is not published in the
+  documents read, and PRODCOM rounds most of it. China's ten-digit tariff schedule and the descriptions of three TARIC lines could not be read.
+  Stocks held by smelters, traders and steelmakers are not published, so the note says nothing about how long an interruption could be
+  absorbed. No source read gives a world production share for manganese metal or for electrolytic dioxide.</p>"""
+REVISION_NOTE = """  <h2>Revision note · 16 December 2026</h2>
+  <p>The page now opens with the question it answers and adds Europe's own record: EU imports by customs line, origin and member state from
+  Eurostat; the manganese content of those imports in stated grade scenarios; the finest customs split of each line; the plants in the EU
+  and Norway with capacity kept apart from output; the ferro-alloy safeguard of 2025 and the anti-dumping duties on electrolytic manganese
+  dioxide as recorded episodes; the manganese inside imported steel and cathode material; documented sourcing links; and a cross-check against
+  the EU's reference sources. Two sentences of the earlier page are corrected: the heading on manganese metal now says the customs heading
+  also holds scrap and articles, and the sentence on manganese sulphate now says that the US schedule has a line for it. The world sections
+  are kept as they were. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>"""
 TITLE = "China produces little manganese ore but makes most of the alloy and nearly all the battery-grade sulphate"
 DECK = ("South Africa mined 40% of the manganese in 2024. It shipped 56% of the ore that crossed a border, and China bought 67% of it. "
-        "China made 69% of manganese alloys in 2023 but exported almost none, and it supplied 68% of traded manganese metal "
-        "and, on IEA figures, 95% of battery-grade sulphate.")
+        "China made 69% of the manganese alloys reported for 2023, by weight (USGS withholds the United States' figure), and exported 0.5% "
+        "of them; in 2024 it shipped 68% by weight of world exports under the manganese-metal heading, which also holds scrap and articles, "
+        "and the IEA puts it at 95% of battery-grade sulphate output.")
 PRODUCTS = ("ore", "alloys", "metal")
 MARKETS = ("United States", "European Union", "Japan", "South Korea", "India", "China")
 HISTORY_COUNTRIES = ("South Africa", "Gabon", "Australia", "China")
@@ -58,7 +84,7 @@ def table_shares(table, name):
     return {"world": world, "ranked": ranked, "share": {k: rows[k] / world for k in rows}}
 
 
-def evaluate(inputs):
+def evaluate_world(inputs):
     oo = inputs["ore_output"]
     m24, m25, first = (table_shares(oo[k], k) for k in ("2024", "2025e", "2024_first_estimate"))
     s24 = m24["share"]
@@ -181,6 +207,8 @@ def evaluate(inputs):
          "South Africa is no longer the largest ore supplier of every market except the United States"),
         (alloys_2023["china_share_of_world_exports"] < 0.02 and alloys_2023["china_exports_over_output"] < 0.01,
          "China's alloy exports are no longer 'almost none'"),
+        (pct(alloys_2023["china_exports_over_output"], 1) == "0.5%" and year == "2024" and pct(trade["metal"]["leader_share"]) == "68%",
+         "the deck's 0.5% of China's alloy output exported, or its 68% of metal exports in 2024, no longer matches the data"),
         (at["leader"] == "India" and [n for n, _ in at["top_exporters"][:3]] == ["India", "Norway", "Malaysia"],
          "the three leading alloy exporters have changed"),
         (at["markets"]["European Union"]["largest_supplier"] == "Norway" and at["markets"]["United States"]["largest_supplier"] == "Malaysia"
@@ -209,6 +237,67 @@ def evaluate(inputs):
             "south_africa_grade_2023": sa_grade_2023, "ferroalloys_2023": ferro, "trade_by_weight": trade, "alloys_2023": alloys_2023,
             "modelled_south_africa_ore": modelled, "metal": metal,
             "china_by_stage": [{"stage": s, "share": v, "source": src} for s, v, src in stages]}
+
+
+def evaluate(inputs):
+    """The world results, then Europe's own record, then the checks on the Europe sentences."""
+    w = evaluate_world(inputs)
+    e = eu.evaluate(w)
+    e["three_layers"] = er.three_layers(e, w)
+    europe_checks(w, e)
+    w["europe"] = e
+    return w
+
+
+def europe_checks(w, e):
+    _, d = er.europe_values(e, w)
+    L, c, i = e["lines"], e["content"], e["inside"]
+    top = lambda g: [o for o, _ in L[g]["top"]]
+    ocs, sg = c["ore_content_share_year"], e["safeguard"]["lines"]
+    sis = e["sister"]
+    ore_sc = {sc: {o: v / sum(e_by.values()) for o, v in e_by.items()} for sc, e_by in
+              ((sc, {o: L["ore"]["kg"] * s * e["ore_grades"][o][sc] for o, s in L["ore"]["top"]}) for sc in ("floor", "us_record", "ceiling"))}
+    ab = d["ab_share"]
+    checks = [
+        (top("ore")[:2] == ["South Africa", "Gabon"] and L["ore"]["china_mass"] < 0.001, "South Africa and Gabon are no longer the two leading ore origins, or China now ships ore"),
+        (all(ore_sc[s]["Gabon"] > ore_sc[s]["South Africa"] for s in ore_sc), "Gabon no longer leads by manganese content in every scenario"),
+        (L["ore"]["kg"] < L["ore"]["kg_first"], "ore imports are no longer lower than in 2019"),
+        (abs(L["ore"]["kg"] / 1000 - sis["steel_alloys_chain"]["imports_2025_t"]["ore"]) < 1 and
+         abs((L["femn_hc"]["kg"] + L["femn_ref"]["kg"]) / 1000 - sis["steel_alloys_chain"]["imports_2025_t"]["femn"]) < 1,
+         "ore or ferromanganese imports no longer equal the steel note's figures"),
+        (0 < abs(L["simn"]["kg"] / 1000 - sis["steel_alloys_chain"]["imports_2025_t"]["simn"]) < 100, "the ferro-silico-manganese revision sentence no longer holds"),
+        (abs(L["sulphates"]["kg"] - sis["battery_chain"]["imports_2025_kg"]["28332980"]) < 0.001 * L["sulphates"]["kg"], "the sulphate basket no longer matches the battery note"),
+        (abs(e["nmc"]["jan_sep_kg"] / 1000 - sis["battery_chain"]["nmc_jan_sep_2026_t"]) < 0.01 * e["nmc"]["jan_sep_kg"] / 1000, "NMC imports to September no longer match the battery note"),
+        (d["alloy_cn"] < 0.01, "China's share of alloy imports is no longer under 1%"),
+        (sorted(ab, key=ab.get, reverse=True)[:3] == ["Norway", "India", "Georgia"], "the leading suppliers of manganese in alloys are no longer Norway, India, Georgia"),
+        (L["metal"]["china_mass"] > 0.9 and top("metal")[0] == "China", "China no longer supplies over 90% of unwrought metal"),
+        (0.45 < L["dioxide"]["china_mass"] < 0.55, "China's share of dioxide imports is no longer about half"),
+        (dict(L["ore"]["members"])["France"] > 0.5 and [m for m, _ in L["ore"]["members"]][:2] == ["France", "Spain"], "France and Spain no longer declare most ore"),
+        (L["simn"]["members"][0][0] == "Netherlands" and L["metal"]["members"][0][0] == "Netherlands", "the Netherlands no longer declares most alloy and metal"),
+        (top("sulphates")[0] == "Serbia", "Serbia is no longer the leading origin of the sulphate basket"),
+        (sg["femn"][TOTAL]["change"] < 0 and sg["simn"][TOTAL]["change"] < 0 and sg["simn"]["Norway"]["change"] < 0
+         and sg["simn"]["South Africa"]["change"] > 0 and sg["simn"]["Malaysia"]["change"] > 0, "the safeguard sentences no longer match the monthly record"),
+        (e["emd"]["annual"]["2022"]["china_kg"] > 4 * e["emd"]["annual"]["2025"]["china_kg"], "dioxide imports from China no longer fell as stated"),
+        (abs(e["emd"]["annual"]["2022"]["china_kg"] - e["trade_cases"]["emd"]["imports_china_kg"]["2022"]) < 0.001 * e["emd"]["annual"]["2022"]["china_kg"],
+         "the CN line no longer matches the regulator's figure for China in 2022"),
+        (0.15 < i["steel_over_direct"] < 0.3, "the steel share of direct imports is no longer about a fifth"),
+        (d["scr_grade"] < 0.30 and e["ref"]["scrreen_2025"]["eu_ore_imports_mn_t_per_year_2019_2024"] < c["ore_avg_2019_2024"]["floor"],
+         "the SCRREEN implied grade or tonnage is no longer below every scenario"),
+        (e["ref"]["scrreen_2023"]["extraction"]["eu_suppliers"]["South Africa"] == 42 and e["ref"]["rmis"]["eu_sourcing_extraction"]["South Africa"] == 41,
+         "the RMIS and 2023 factsheet sentence changed"),
+        (sg["ore"][TOTAL]["change"] > 0, "ore imports no longer rose in 2026"),
+        (abs(c["ore_mass_share_2020_2024"]["Gabon"] * 100 - e["ref"]["scrreen_2025"]["extraction"]["eu_suppliers"]["Gabon"]) < 4
+         and abs(c["ore_mass_share_2020_2024"]["South Africa"] * 100 - e["ref"]["scrreen_2025"]["extraction"]["eu_suppliers"]["South Africa"]) < 4,
+         "SCRREEN's supplier shares are no longer close to the mass shares"),
+        (c["ore_content_share_2020_2024"]["Gabon"] - c["ore_mass_share_2020_2024"]["Gabon"] > 0.05, "content and mass shares no longer differ"),
+        (e["n_links_china"] == 2 and all(not (l["china"] and l["relation"] == "ownership") for l in eu.read_json("sourcing_links.json")["links"]),
+         "the count of Chinese links changed"),
+        (d["metal_line_share"] > 0.99, "unwrought metal is no longer over 99% of the heading"),
+        (len(d["uv_prem"]) >= 4, "the unit-value premium sentence no longer holds"),
+    ]
+    for ok, message in checks:
+        if not ok:
+            raise SystemExit("manganese page text no longer matches the data: " + message)
 
 
 def link(sources, key, label=None):
@@ -379,15 +468,55 @@ def render(inputs, r):
               "wco_ch28": "WCO, HS 2017, Chapter 28", "wco_ch72": "WCO, HS 2017, Chapter 72", "wco_ch81": "WCO, HS 2017, Chapter 81", "myb2003": "USGS Minerals Yearbook 2003",
               "baci": "CEPII BACI V202601"}
     values.update({"s_" + k: link(src, k, v) for k, v in labels.items()})
+    ev, _ = er.europe_values(r["europe"], r)
+    values.update(ev)
+    values["date_text"] = DATE_TEXT
+    era = eu.read_json("eramet_ore_estimates.json")
+    values["eramet_sa24"] = f'{era["mt_mn"]["South Africa"]["2024"]:.1f}'
+    values["eramet_sa25"] = f'{era["mt_mn"]["South Africa"]["2025"]:.1f}'
+    values["s_eramet"] = link({"e": era["source"]}, "e", "Eramet, Universal Registration Document 2025, p. 54")
+    mod = r["modelled_south_africa_ore"]
+    if not (mod["output_t"] / 1e6 < era["mt_mn"]["South Africa"]["2024"] < mod["contained_t"] / 1e6):
+        raise SystemExit("manganese page text no longer matches the data: Eramet's estimate no longer sits between the two figures")
+    values["open_section"] = OPEN_SECTION
+    values["revision_note"] = REVISION_NOTE
+    values["references"] += "\n" + "\n".join(
+        f'    <li><a href="{escape(s["url"], quote=True)}">{escape(s["title"])}</a> · {escape(s.get("vintage", s.get("date", "")))}</li>'
+        for s in europe_sources().values())
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
+
+
+def europe_sources():
+    """the documents behind the Europe sections, from the data files, without repeats"""
+    out = {"comext": {"title": "Eurostat, Comext DS-045409, EU trade since 1988 by HS2-4-6 and CN8", "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en",
+                      "vintage": "updates of 15 and 16 December 2026, read 16 December 2026"},
+           "prodcom": {"title": "Eurostat, PRODCOM DS-059358 (to 2024) and DS-059367 (2025), sold production", "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-059358/default/table?lang=en",
+                       "vintage": "update of 15 December 2026"}}
+    seen = set()
+    for name in ("trade_cases.json", "eu_reference_sources.json", "content_factors.json", "plants.json", "sourcing_links.json", "customs_lines.json"):
+        for k, s in eu.read_json(name)["sources"].items():
+            if s["url"] in seen:
+                continue
+            seen.add(s["url"])
+            out[name + k] = s
+    return out
 
 
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
     t = results["trade_by_weight"]
+    e = results["europe"]
     data = {
         "title": "Manganese", "h1": TITLE, "deck": DECK, "published": True, "version": inputs["version"],
+        "question": "How dependent is the European Union on any one country for manganese, stage by stage, and how much of the chain does Europe still run itself?",
+        "three_layers": {
+            "definitions": {
+                "layer1": "share of world production of the stage held by the leading country (and China), with stage, year, unit and denominator",
+                "layer2": "share of EU-27 imports from outside the EU, by declared origin, under the customs line that holds the good; mass, and manganese content where Modelled",
+                "layer3": "documented sourcing links of buyers with plants in the EU or Norway: links recorded, links that name a seller, origin or owner, links that name a "
+                          "Chinese seller or origin, links that name a Chinese owner; each link carries a class of evidence (data/sourcing_links.json)"},
+            "rows": e["three_layers"], "links_file": "data/sourcing_links.json", "links": e["n_links"], "links_buyers_in_europe": e["n_links_europe"]},
         "chokepoint": {
             "product": "Battery manganese", "stage": "Sulphate / EMM", "mechanism": "capability",
             "physics": ("High-purity manganese sulphate for battery cathodes: about 90 kt in 2024, with two refineries outside China, in Belgium "

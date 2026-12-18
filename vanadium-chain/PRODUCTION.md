@@ -102,3 +102,85 @@ do not add to the published world totals within 1%, or if a sentence on the page
 - No estimate of stocks, substitution speed or the effect of an interruption.
 - No restatement of all vanadium trade in contained metal; the steel alloying metals note does this for ferrovanadium.
 - The charts and tables use 2024 trade; 2025 trade is not yet in the BACI release.
+
+## Rebuild of 16 December 2026
+
+What was added, and from which evidence (every figure from a file saved outside the repository and re-read):
+
+- **The question and its answer** open the page; a findings list gives each finding with its class.
+- **The EU's own record**: Eurostat Comext DS-045409 (update of 16 December 2026), EU-27 imports and exports by CN8
+  line, origin and member state, 2019 to 2025, and monthly to October 2026; PRODCOM sold production of ferro-vanadium
+  and vanadium oxides. Ferrovanadium figures equal those of the steel alloying metals note (same CN line and update;
+  checked by a test).
+- **What the lines hold**: legal text of every line from HS6 to CN8, TARIC, US HTS10, Japan's nine-digit lines and
+  China's ten-digit codes (`data/code_resolution.json`).
+- **Weight is not content**: one table of conversion steps with source and class; grade-mix scenarios for ferrovanadium
+  and oxide, a unit-value grade signal by origin; vanadium content of EU imports (Modelled, ranges).
+- **Three layers**: world production, EU imports and documented sourcing links side by side for slag, oxide and
+  ferrovanadium (`three_layers` in `out/vanadium_chain.json`; 37 links in `data/sourcing_links.json`).
+- **Plant register** with output kept apart from capacity (`data/plants.csv`, `data/company_records.json`).
+- **The record of 2023**: Czechia's monthly imports of Russian oxide (none from May to August 2023), the company's own
+  explanation, its output, the EU's ferrovanadium balance, the sanctions texts (`data/legal_events.csv`).
+- **Vanadium inside imported goods** (Modelled, one-at-a-time ranges) and the goods without a sourced factor.
+- **Cross-check with the EU reference sources** (SCRREEN2 factsheet update 2, JRC RMIS, the 2023 criticality study).
+
+Disposition of every claim of the page of 28 November 2026 that changed:
+
+| Claim of 28 November 2026 | Evidence | Disposition |
+| --- | --- | --- |
+| Deck and finding: "Russia supplied 47% of the vanadium oxide the EU imported" (BACI 2024). | Eurostat, EU importers' declarations: 67% by mass in 2024, 70% in 2025. BACI reconciles exporter and importer declarations and adds Brazilian and Turkish tonnage that EU importers did not record under those origins; the Russian tonnage is the same in both. | **Corrected.** The deck and findings use Eurostat 2025; the BACI figure is kept in a note with the reason for the difference. |
+| "The EU bought its 4,916 tonnes of ferrovanadium from outside the Union mainly from South Africa (41%), South Korea (37%) and China (20%)" (BACI 2024). | Eurostat: 4,416 t in 2024; 4,262 t in 2025, South Africa 42%, South Korea 38%, China 18%. | **Replaced** by Eurostat. |
+| "For the oxide it depended on Russia, which supplied 47% of 14,772 tonnes, and on Brazil (29%)." | Eurostat 2024: 10,395 t, Russia 67%, Brazil 18%. | **Replaced** by Eurostat. |
+| "An EU-funded factsheet gives a similar picture for 2016 to 2020, with Russia at 44% of EU sourcing of processed vanadium." | SCRREEN2 update 2, Tables 2 and 5: the 44% pools oxide, ferrovanadium and metal over five years. | **Qualified**: in the cross-check table with its scope. |
+| "The pattern matches the EU's sanctions on Russia." | No source links the trade pattern to the sanctions. | **Withdrawn**; the page gives the legal texts and the record side by side. |
+| "In 2024 the EU recorded 3 tonnes of ferrovanadium and 6,949 tonnes of vanadium oxide from Russia." | BACI figures. Eurostat: oxide 6,949 t (the same); ferrovanadium from Russia under 1% of imports in every year. | **Corrected** to Eurostat. |
+| Czech Vanadium "does not name its suppliers". | Its 2024 report on relations names JSC EVRAZ Vanady Tula and a framework purchase contract for vanadium pentoxide until 22 February 2024, and the accounts record CZK 111,415 thousand of purchases from it in 1 January to 22 February 2024; no supplier is named after the sale. | **Corrected.** |
+| "In 2024 Czechia recorded 8,962 tonnes of oxide imports, 6,949 of them (78%) from Russia" (BACI). | Eurostat: Czechia's oxide imports from outside the EU were 6,949 t, all from Russia; BACI adds Turkish and intra-EU tonnage. | **Replaced** by Eurostat. |
+| "In 2023 its oxide imports from Russia fell to 3,870 tonnes from 8,252 ... The record does not show why." | Eurostat: the same tonnage, none from May to August 2023. The company's 2023 report gives a several-month stoppage linked to its renaming and the renewed approval of imports of its main raw material from Russia. | **Qualified**: the company's stated reason is quoted as its statement. |
+| Chart: Czechia's Russian oxide imports and ferrovanadium exports (BACI). | Eurostat imports and the company's output answer whether output followed feed. | **Replaced** by two charts (monthly imports; imports against output). |
+| New Zealand Steel quotation ("vanadium-rich slag is recovered for export ...") in two places. | The page could be read only in a web-archive copy; the live site answers automated requests with a near-empty page. | **Withdrawn**; the 2019 anomaly stands on the unit value alone. Listed to open by hand. |
+| "Vanadium ores share a code with niobium and tantalum ores, and vanadium-bearing slag, ash and residues share codes with other metals, so neither can be followed by itself." | CN 2619 00 95 (from 1 January 2023): "Waste from the manufacture of iron or steel suitable for the extraction of vanadium"; TARIC 2615 90 00 90 leaves vanadium ores as the remainder of the ores line. | **Corrected**: slag can be followed since 2023; ores and residues cannot in Eurostat's CN8 data. |
+| "No world figure for the share used in steel was found." | SCRREEN2 (global uses 2020, from a 2021 paper) and the JRC give world splits. | **Corrected**: both are cited with their scope. |
+| "The suppliers of the Czech and Austrian converters are inferred from trade records and a USGS description, not from the companies." | The Czech filing names its supplier to February 2024; the Commission's 2007 decision records Treibacher's toll agreement with Highveld. | **Corrected.** |
+| Section "Two converters that mine no vanadium". | Replaced by the plant register; the BACI routes (Austria's oxide via the Netherlands; Türkiye) move to the trade appendix. | **Replaced.** |
+| Byline date 28 November 2026. | | **Replaced** by "revised 16 December 2026"; the revision note of 28 November 2026 is kept. |
+
+Everything else on the page of 28 November 2026 is **Supported** and kept: production table and revisions, coproduct
+section, China's home use and the Modelled export content, six markets, the US records, uses, trade appendix,
+anomalies (without the withdrawn quotation).
+
+Not found or not opened on 16 December 2026: Treibacher's own output and the origin of its slag since 2022; the Czech
+plant's supplier after 22 February 2024; a sourced vanadium content for the steel the EU imports; the share of
+Ti-6Al-4V in EU titanium imports; vanadium in catalysts; a binding classification of vanadium electrolyte; the
+official ten-digit schedule of China (a third-party compilation was used); US International Trade Commission reports
+(refused site); Treibacher's public comment to the US Section 232 investigation (regulations.gov needs scripts).
+
+### Second reading, 16 December 2026
+
+Each point raised on the page text, checked against the data files, saved sources and builder:
+
+1. Modelled table, Russia's lowest share: **Corrected.** The low case left Russian vanadium slag out of Russia's share (the builder took the smaller of two formulas). Every Russian tonne now counts for Russia at its lowest content. 2024 low end 33% -> 45% (2024 range 33%-59% -> 45%-59%); 2019, 2023 and 2025 unchanged (no Russian slag in those years). The new sentence gives the 12,593 t of Russian slag in 2024 and its 1,130 to 1,890 t of vanadium. Test added.
+2. "of the vanadium in all EU imports of vanadium products": **Corrected.** The denominator is the four converted lines (oxide, ferrovanadium, vanadium slag, metal). Vanadates, carbides and nitrides are basket lines and are not converted. The answer, the finding and the paragraph now say so.
+3. Deck, China's 99%: **Corrected.** That is a BACI 2024 figure, now dated and stated by weight. The EU 70% is stated by mass.
+4. Austrian slag "the customs record agrees": **Partly corrected.** CN 2619 00 90 (to 2022) is a basket of slag and other waste from iron and steel making. It is consistent with the USGS statement but cannot confirm it, and the page now says so. Figures unchanged.
+5. "The US totals, and the shares built on them, leave out the Czech tonnage": **Partly corrected.** The USGS footnote ("not included in Total") covers the 2023 yearbook total (2,980 t). For 2021 to 2024 the page now says only what is documented: the import sources USGS gives do not name Czechia.
+6. Netherlands 88% "so the member state of entry is not where the alloy is used": **Corrected.** The declaring member state shows neither the physical entry nor the place of use. Figure unchanged.
+7. "grade compositions from producers' data sheets": **Corrected.** Tool steel uses H13 composition limits from an alloys database, and high-speed steel uses one producer's HS6-5-2C analysis. See also the extra check below.
+8. "the US and China do" (split pentoxide and grades): **Corrected.** The US and China split out pentoxide. Only China splits ferrovanadium by grade (at 75%). The US records contained vanadium.
+9. Deck, "71% of world mine output ... and 20% of the ferrovanadium traded": **Partly corrected.** The 20% is China's share of world exports by weight (BACI 2024) and now reads as an export share. The 71% is a USGS estimate of production from ores and steelmaking slag, now worded that way.
+10. China's flow-battery share "of its new-type storage capacity": **Corrected.** The shares are by power (GW), as the source states. The page now says "measured by power".
+11. "Russia supplied under 1% of the EU's ferrovanadium": **Corrected.** The page now reads "by mass of extra-EU imports, 2019 to 2025".
+12. Treibacher's feeds stated as fact: **Corrected.** They are now attributed to the company. The 2007 toll agreement stays the Commission's finding.
+13. "measured 75% in all US imports of 2024": **Corrected.** The figure is 74.8% for US ferrovanadium imports from all origins. The Czech 2,456 t vanadium in 3,073 t ferrovanadium (79.9%) is now spelled out.
+14. "dissolved vanadium is the electrolyte": **Partly corrected.** Both electrolytes are vanadium dissolved in acid, and its ions store the charge.
+15. "the unit-value signal is a signal": **Corrected.** The grades read from unit values are an indication, not a measurement.
+
+Extra checks:
+- Czech Vanadium quotations for 2022 and 2023 were checked against the page images of the annual reports in the commercial register: 2022 p. 5, 2023 pp. 3-4, and 2024 p. 4. The words and figures match: 4,502 t vanadium in 2022, 2,456 t in 2023 (45.4% less), 3,635 t budget for 2024 at about 66% of capacity, and 3,073 t ferrovanadium in 2023. Two corrections were made:
+  - The 2023 stoppage quotation was shortened with an ellipsis that dropped "oproti stanovenému ročnímu plánu" (compared with the annual plan). The full sentence is now quoted.
+  - "schválení dovozu ... ze strany Ruské federace" means approval by the Russian side, not imports "from" Russia. The translation and finding 4 are corrected.
+  The same report also records a planned summer shutdown. Its outlook says that shutdown was one week long before 2024. This is added, with the remark that one week does not account for four months without imports.
+- Tool-steel factor: the EU Combined Nomenclature defines "tool steel" for these subheadings by seven compositions, and only two of them require vanadium (0.05% or more). Its definition of high-speed steel can also be met without vanadium. So the H13 lower limit (0.80%) was not a lower bound.
+  - Low end for both is now zero, with the legal note as its source. The central figure stays at H13 (1.0%) and is said to be likely high.
+  - Steel-borne vanadium on the grade swing: 3,700-4,200 t -> 2,700-4,200 t. The central figure of about 4,000 t is unchanged. Test added.
+  - CN 7224 90 02 (other semi-finished tool steel), named in the same definition, was downloaded from the same Comext dataset and update (16 December 2026, 11:00) and moved from ordinary steel to tool steel: 3,375 t in 2025. Tool steel 120,903 t -> 124,278 t; vanadium in tool steel (central) 1,209 t -> 1,243 t; steel-borne total (central) 3,977 t -> 4,011 t, still about 4,000 t on the page; range when the grades move 2,700-4,200 t -> 2,700-4,300 t.

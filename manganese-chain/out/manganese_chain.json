@@ -1,9 +1,117 @@
 {
   "title": "Manganese",
   "h1": "China produces little manganese ore but makes most of the alloy and nearly all the battery-grade sulphate",
-  "deck": "South Africa mined 40% of the manganese in 2024. It shipped 56% of the ore that crossed a border, and China bought 67% of it. China made 69% of manganese alloys in 2023 but exported almost none, and it supplied 68% of traded manganese metal and, on IEA figures, 95% of battery-grade sulphate.",
+  "deck": "South Africa mined 40% of the manganese in 2024. It shipped 56% of the ore that crossed a border, and China bought 67% of it. China made 69% of the manganese alloys reported for 2023, by weight (USGS withholds the United States' figure), and exported 0.5% of them; in 2024 it shipped 68% by weight of world exports under the manganese-metal heading, which also holds scrap and articles, and the IEA puts it at 95% of battery-grade sulphate output.",
   "published": true,
-  "version": "2026-11-29",
+  "version": "2026-12-16",
+  "question": "How dependent is the European Union on any one country for manganese, stage by stage, and how much of the chain does Europe still run itself?",
+  "three_layers": {
+    "definitions": {
+      "layer1": "share of world production of the stage held by the leading country (and China), with stage, year, unit and denominator",
+      "layer2": "share of EU-27 imports from outside the EU, by declared origin, under the customs line that holds the good; mass, and manganese content where Modelled",
+      "layer3": "documented sourcing links of buyers with plants in the EU or Norway: links recorded, links that name a seller, origin or owner, links that name a Chinese seller or origin, links that name a Chinese owner; each link carries a class of evidence (data/sourcing_links.json)"
+    },
+    "rows": [
+      {
+        "stage": "Ore",
+        "line": "CN 2602 00 00",
+        "layer1": {
+          "text": "South Africa 40%, Gabon 25%; China 4%",
+          "basis": "2024, manganese content of mine output, share of the world total (USGS; official statistic)"
+        },
+        "layer2": {
+          "text": "South Africa 47% and Gabon 39% of the mass; of the manganese in it (Modelled) Gabon 50%, South Africa 39%; China under 0.1%",
+          "basis": "2025, EU-27 imports from outside the EU, 684,579 tonnes of ore (Eurostat; official statistic)"
+        },
+        "layer3": {
+          "links": 4,
+          "named": 3,
+          "europe": 3,
+          "china_supply": 0,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Ferromanganese and ferro-silico-manganese",
+        "line": "CN 7202 11 20, 7202 11 80, 7202 19 00, 7202 30 00",
+        "layer1": {
+          "text": "China 69%, India 8%",
+          "basis": "2023, gross weight of output, share of the world total without the United States (USGS; official statistic)"
+        },
+        "layer2": {
+          "text": "of the manganese in them (Modelled) Norway 35%, India 32%; China under 0.1% of the mass",
+          "basis": "2025, EU-27 imports from outside the EU, 1,012,501 tonnes of alloy (Eurostat; official statistic)"
+        },
+        "layer3": {
+          "links": 5,
+          "named": 3,
+          "europe": 5,
+          "china_supply": 0,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Manganese metal",
+        "line": "CN 8111 00 11",
+        "layer1": {
+          "text": "China 68% of world exports under 8111.00; no production share found",
+          "basis": "2024, customs net weight (BACI); the industry association calls production \"mostly Chinese\""
+        },
+        "layer2": {
+          "text": "China 93.9% of the mass",
+          "basis": "2025, EU-27 imports from outside the EU, 109,775 tonnes (Eurostat; official statistic)"
+        },
+        "layer3": {
+          "links": 0,
+          "named": 0,
+          "europe": 0,
+          "china_supply": 0,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "Manganese dioxide",
+        "line": "CN 2820 10 00 (TARIC 2820 10 00 10 for the electrolytic kind)",
+        "layer1": {
+          "text": "no world production share found",
+          "basis": "the EU regulator gives Union figures only"
+        },
+        "layer2": {
+          "text": "China 50% of the mass",
+          "basis": "2025, EU-27 imports from outside the EU, 5,200 tonnes, every kind of dioxide (Eurostat; official statistic)"
+        },
+        "layer3": {
+          "links": 6,
+          "named": 6,
+          "europe": 6,
+          "china_supply": 2,
+          "china_owner": 0
+        }
+      },
+      {
+        "stage": "High-purity manganese sulphate",
+        "line": "inside CN 2833 29 80",
+        "layer1": {
+          "text": "China 95%",
+          "basis": "2024, output of about 90 thousand tonnes (IEA, resting on a market consultancy; estimate)"
+        },
+        "layer2": {
+          "text": "not measurable: the line is a basket of other sulphates",
+          "basis": "the basket held 480,532 tonnes in 2025, 24% of it from China"
+        },
+        "layer3": {
+          "links": 1,
+          "named": 0,
+          "europe": 1,
+          "china_supply": 0,
+          "china_owner": 0
+        }
+      }
+    ],
+    "links_file": "data/sourcing_links.json",
+    "links": 16,
+    "links_buyers_in_europe": 15
+  },
   "chokepoint": {
     "product": "Battery manganese",
     "stage": "Sulphate / EMM",
@@ -1444,6 +1552,2998 @@
         "share": 0.95,
         "source": "IEA"
       }
-    ]
+    ],
+    "europe": {
+      "year": "2025",
+      "first": "2019",
+      "eurostat_updates": [
+        "2026-12-15T11:00:00+0100",
+        "2026-12-16T11:00:00+0100"
+      ],
+      "latest_month": "2026-10",
+      "lines": {
+        "ore": {
+          "label": "Manganese ore and concentrates",
+          "lines": [
+            "26020000"
+          ],
+          "kg": 684578592,
+          "eur": 121313155,
+          "eur_per_kg": 0.17720851399337945,
+          "kg_first": 1035705618,
+          "exports_kg": 30876819,
+          "china_mass": 6.456672837353348e-05,
+          "china_value": 0.00023952884582055425,
+          "top": [
+            [
+              "South Africa",
+              0.4733704906740642
+            ],
+            [
+              "Gabon",
+              0.39483145274867143
+            ],
+            [
+              "Brazil",
+              0.06352505980788835
+            ],
+            [
+              "Ukraine",
+              0.032546891270593514
+            ]
+          ],
+          "top_first": [
+            [
+              "Gabon",
+              0.43392709587484346
+            ],
+            [
+              "South Africa",
+              0.40802237301371863
+            ],
+            [
+              "Côte d’Ivoire",
+              0.03632300949824528
+            ]
+          ],
+          "members": [
+            [
+              "France",
+              0.5430479777550508
+            ],
+            [
+              "Spain",
+              0.31800567318938305
+            ],
+            [
+              "Slovakia",
+              0.04536942925612258
+            ]
+          ],
+          "unit_values": {
+            "South Africa": 0.17793051237313032,
+            "Gabon": 0.17467588155023975,
+            "Brazil": 0.17150082404538494,
+            "Ukraine": 0.14017998820065883,
+            "Ghana": 0.10395713691121347,
+            "Morocco": 0.45429431863159897
+          }
+        },
+        "femn_hc": {
+          "label": "Ferromanganese, over 2% carbon",
+          "lines": [
+            "72021120",
+            "72021180"
+          ],
+          "kg": 226322728,
+          "eur": 206119167,
+          "eur_per_kg": 0.9107311882525558,
+          "kg_first": 282432303,
+          "exports_kg": 17065356,
+          "china_mass": 2.8278202797202057e-06,
+          "china_value": 6.132374870309854e-06,
+          "top": [
+            [
+              "India",
+              0.39176425091517986
+            ],
+            [
+              "Malaysia",
+              0.26918670757627133
+            ],
+            [
+              "Norway",
+              0.26636140582398776
+            ],
+            [
+              "South Africa",
+              0.04414969759466667
+            ]
+          ],
+          "top_first": [
+            [
+              "South Africa",
+              0.285139324165763
+            ],
+            [
+              "Norway",
+              0.24553254802443755
+            ],
+            [
+              "Malaysia",
+              0.18688503205669077
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.4635293323258281
+            ],
+            [
+              "Italy",
+              0.22256377185414628
+            ],
+            [
+              "Poland",
+              0.16257466196678222
+            ]
+          ],
+          "unit_values": {
+            "India": 0.8888648295811904,
+            "Malaysia": 0.9434565920594612,
+            "Norway": 0.9107338740659987,
+            "South Africa": 0.9355077221159158,
+            "Zambia": 0.930912339443184,
+            "Australia": 0.8451263095866719
+          }
+        },
+        "femn_ref": {
+          "label": "Ferromanganese, 2% carbon or less",
+          "lines": [
+            "72021900"
+          ],
+          "kg": 174306914,
+          "eur": 209981097,
+          "eur_per_kg": 1.2046630405033734,
+          "kg_first": 176522593,
+          "exports_kg": 2680397,
+          "china_mass": 0.0006272614062801892,
+          "china_value": 0.000941032325400224,
+          "top": [
+            [
+              "Norway",
+              0.495811812720177
+            ],
+            [
+              "India",
+              0.3592961493196994
+            ],
+            [
+              "South Africa",
+              0.11378093699714058
+            ],
+            [
+              "Japan",
+              0.013166431252405741
+            ]
+          ],
+          "top_first": [
+            [
+              "Norway",
+              0.5612803229102804
+            ],
+            [
+              "South Africa",
+              0.21282889833824276
+            ],
+            [
+              "Not specified (confidential)",
+              0.12832264479595537
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.49202640923354307
+            ],
+            [
+              "Italy",
+              0.1624244463418129
+            ],
+            [
+              "Poland",
+              0.11107419410798587
+            ]
+          ],
+          "unit_values": {
+            "Norway": 1.1978630747887375,
+            "India": 1.1575173569476802,
+            "South Africa": 1.31783024730139,
+            "Japan": 1.2954435729847495,
+            "Mexico": 1.6665079764903443,
+            "Brazil": 1.0493899729699707
+          }
+        },
+        "simn": {
+          "label": "Ferro-silico-manganese",
+          "lines": [
+            "72023000"
+          ],
+          "kg": 611871663,
+          "eur": 587854993,
+          "eur_per_kg": 0.960748844157537,
+          "kg_first": 583456220,
+          "exports_kg": 22102808,
+          "china_mass": 2.3861212870058993e-07,
+          "china_value": 7.408289547351008e-06,
+          "top": [
+            [
+              "Norway",
+              0.3349635330309454
+            ],
+            [
+              "India",
+              0.3060460997357872
+            ],
+            [
+              "Georgia",
+              0.14888589635503352
+            ],
+            [
+              "Ukraine",
+              0.07996928434321038
+            ]
+          ],
+          "top_first": [
+            [
+              "Ukraine",
+              0.3890620276530774
+            ],
+            [
+              "Not specified (confidential)",
+              0.21505395554785584
+            ],
+            [
+              "Norway",
+              0.1278246720893643
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.3386141678536925
+            ],
+            [
+              "Italy",
+              0.28077432636392574
+            ],
+            [
+              "Poland",
+              0.08961681724423966
+            ]
+          ],
+          "unit_values": {
+            "Norway": 1.038928632686012,
+            "India": 0.8732005109704247,
+            "Georgia": 1.005192402586894,
+            "Ukraine": 0.9965407776049423,
+            "South Africa": 0.8805250860436884,
+            "Brazil": 0.9338230247219887
+          }
+        },
+        "metal": {
+          "label": "Unwrought manganese and powders",
+          "lines": [
+            "81110011"
+          ],
+          "kg": 109775175,
+          "eur": 196789374,
+          "eur_per_kg": 1.7926582581171016,
+          "kg_first": 129488678,
+          "exports_kg": 4383936,
+          "china_mass": 0.9389133016640602,
+          "china_value": 0.9170077140445602,
+          "top": [
+            [
+              "China",
+              0.9389133016640602
+            ],
+            [
+              "Indonesia",
+              0.04189510059993072
+            ],
+            [
+              "South Africa",
+              0.017068941133548638
+            ],
+            [
+              "India",
+              0.0012992463915452652
+            ]
+          ],
+          "top_first": [
+            [
+              "China",
+              0.8966897399323206
+            ],
+            [
+              "Gabon",
+              0.06322900292487348
+            ],
+            [
+              "South Africa",
+              0.02435395162502161
+            ]
+          ],
+          "members": [
+            [
+              "Netherlands",
+              0.8275917027688637
+            ],
+            [
+              "Spain",
+              0.050505362437363456
+            ],
+            [
+              "Germany",
+              0.039497390917390934
+            ]
+          ],
+          "unit_values": {
+            "China": 1.7508341275233539,
+            "Indonesia": 1.6941845714824957,
+            "South Africa": 4.203331721588732,
+            "India": 3.0218755477651182,
+            "United States": 2.919639487646236,
+            "Hong Kong": 1.7986666666666666
+          }
+        },
+        "scrap": {
+          "label": "Manganese waste and scrap",
+          "lines": [
+            "81110019"
+          ],
+          "kg": 158174,
+          "eur": 135699,
+          "eur_per_kg": 0.8579096438099814,
+          "kg_first": 597128,
+          "exports_kg": 404725,
+          "china_mass": 0.0,
+          "china_value": 0.0024244835997317593,
+          "top": [
+            [
+              "Norway",
+              0.7406400546233894
+            ],
+            [
+              "United Kingdom",
+              0.2530314716704389
+            ],
+            [
+              "Switzerland",
+              0.006322151554617067
+            ],
+            [
+              "South Korea",
+              6.322151554617067e-06
+            ]
+          ],
+          "top_first": [
+            [
+              "Norway",
+              0.9710648303211372
+            ],
+            [
+              "United Kingdom",
+              0.02272544580056537
+            ],
+            [
+              "India",
+              0.006199675781407002
+            ]
+          ],
+          "members": [
+            [
+              "Sweden",
+              0.7406716653811625
+            ],
+            [
+              "Germany",
+              0.2529872166095566
+            ],
+            [
+              "France",
+              0.006341118009280919
+            ]
+          ],
+          "unit_values": {
+            "Norway": 0.3341101152368758,
+            "United Kingdom": 2.361667041451166,
+            "Switzerland": 0.298,
+            "South Korea": 1181.0
+          }
+        },
+        "articles": {
+          "label": "Other articles of manganese",
+          "lines": [
+            "81110090"
+          ],
+          "kg": 448036,
+          "eur": 3183903,
+          "eur_per_kg": 7.106355292878251,
+          "kg_first": 971644,
+          "exports_kg": 1000175,
+          "china_mass": 0.571112589166942,
+          "china_value": 0.18310890752639136,
+          "top": [
+            [
+              "China",
+              0.571112589166942
+            ],
+            [
+              "Japan",
+              0.1366050942334991
+            ],
+            [
+              "India",
+              0.1234454374202073
+            ],
+            [
+              "United Kingdom",
+              0.09618646715888902
+            ]
+          ],
+          "top_first": [
+            [
+              "China",
+              0.6538876378591336
+            ],
+            [
+              "India",
+              0.19426868276858603
+            ],
+            [
+              "United Kingdom",
+              0.14602570488779842
+            ]
+          ],
+          "members": [
+            [
+              "France",
+              0.2545956128525386
+            ],
+            [
+              "Italy",
+              0.19439732521493808
+            ],
+            [
+              "Hungary",
+              0.13498915265737574
+            ]
+          ],
+          "unit_values": {
+            "China": 2.2784245678621535,
+            "Japan": 5.830566629632051,
+            "India": 19.156830838215086,
+            "United Kingdom": 13.863185984452953,
+            "United States": 14.446683153913296,
+            "Brazil": 1.4956597222222223
+          }
+        },
+        "dioxide": {
+          "label": "Manganese dioxide",
+          "lines": [
+            "28201000"
+          ],
+          "kg": 5200347,
+          "eur": 11395387,
+          "eur_per_kg": 2.1912743515000055,
+          "kg_first": 9603157,
+          "exports_kg": 2837075,
+          "china_mass": 0.5040252121637268,
+          "china_value": 0.49076411358385635,
+          "top": [
+            [
+              "China",
+              0.5040252121637268
+            ],
+            [
+              "United States",
+              0.2587688859993381
+            ],
+            [
+              "India",
+              0.1115092896685548
+            ],
+            [
+              "Brazil",
+              0.07715388992311474
+            ]
+          ],
+          "top_first": [
+            [
+              "China",
+              0.6914880179507635
+            ],
+            [
+              "Colombia",
+              0.1979765612495974
+            ],
+            [
+              "United States",
+              0.04048085436903718
+            ]
+          ],
+          "members": [
+            [
+              "Germany",
+              0.5049889940036694
+            ],
+            [
+              "Belgium",
+              0.2103696157198741
+            ],
+            [
+              "Lithuania",
+              0.07114929061464552
+            ]
+          ],
+          "unit_values": {
+            "China": 2.1336210744624595,
+            "United States": 3.163624852120254,
+            "India": 1.1406670609963665,
+            "Brazil": 1.0946970169006571,
+            "Ukraine": 1.1376082704666108,
+            "Georgia": 0.6761864762704746
+          }
+        },
+        "oxides": {
+          "label": "Other manganese oxides",
+          "lines": [
+            "28209010",
+            "28209090"
+          ],
+          "kg": 37034015,
+          "eur": 27428416,
+          "eur_per_kg": 0.7406276635142044,
+          "kg_first": 48223210,
+          "exports_kg": 9811549,
+          "china_mass": 0.007647699014001048,
+          "china_value": 0.015707323383165838,
+          "top": [
+            [
+              "Norway",
+              0.3165759370135806
+            ],
+            [
+              "South Africa",
+              0.25705430534604473
+            ],
+            [
+              "Georgia",
+              0.14968541758164758
+            ],
+            [
+              "India",
+              0.14040354522727283
+            ]
+          ],
+          "top_first": [
+            [
+              "Norway",
+              0.34499491012730177
+            ],
+            [
+              "South Africa",
+              0.25742402880272797
+            ],
+            [
+              "Georgia",
+              0.12925311276457954
+            ]
+          ],
+          "members": [
+            [
+              "Spain",
+              0.2786667338121454
+            ],
+            [
+              "Netherlands",
+              0.24202755223812486
+            ],
+            [
+              "France",
+              0.18403365122577175
+            ]
+          ],
+          "unit_values": {
+            "Norway": 0.7910230552884414,
+            "South Africa": 0.5433790141403879,
+            "Georgia": 0.7107775083107061,
+            "India": 0.6384557822200366,
+            "Mexico": 0.6507273527560831,
+            "United States": 2.4651838499626626
+          }
+        },
+        "permanganates": {
+          "label": "Permanganates and manganates",
+          "lines": [
+            "28416100",
+            "28416900"
+          ],
+          "kg": 3463193,
+          "eur": 9860334,
+          "eur_per_kg": 2.84718004454271,
+          "kg_first": 3733594,
+          "exports_kg": 193039,
+          "china_mass": 0.3155590808828731,
+          "china_value": 0.23237387293371603,
+          "top": [
+            [
+              "United States",
+              0.3939315539157073
+            ],
+            [
+              "China",
+              0.3155590808828731
+            ],
+            [
+              "India",
+              0.28807230783846005
+            ],
+            [
+              "United Kingdom",
+              0.001668402540661176
+            ]
+          ],
+          "top_first": [
+            [
+              "United States",
+              0.5842153699625615
+            ],
+            [
+              "China",
+              0.2502709185840774
+            ],
+            [
+              "India",
+              0.1439899464162413
+            ]
+          ],
+          "members": [
+            [
+              "Belgium",
+              0.43301600574960736
+            ],
+            [
+              "Germany",
+              0.18928110561554035
+            ],
+            [
+              "Spain",
+              0.15073257540079343
+            ]
+          ],
+          "unit_values": {
+            "United States": 3.781283786606815,
+            "China": 2.096628789889115,
+            "India": 2.348403748809703,
+            "United Kingdom": 7.537556247836622,
+            "Switzerland": 6.296571428571428,
+            "Thailand": 10.3
+          }
+        },
+        "sulphates": {
+          "label": "Other sulphates (basket that holds manganese sulphate)",
+          "lines": [
+            "28332980"
+          ],
+          "kg": 480532125,
+          "eur": 116179535,
+          "eur_per_kg": 0.2417726702455117,
+          "kg_first": 219393953,
+          "exports_kg": 349780468,
+          "china_mass": 0.24123870802602426,
+          "china_value": 0.4996788978368695,
+          "top": [
+            [
+              "Serbia",
+              0.5469377265879987
+            ],
+            [
+              "China",
+              0.24123870802602426
+            ],
+            [
+              "Norway",
+              0.12720454849922885
+            ],
+            [
+              "India",
+              0.027623994961835277
+            ]
+          ],
+          "top_first": [
+            [
+              "China",
+              0.2777988871917541
+            ],
+            [
+              "Ukraine",
+              0.23399469446635113
+            ],
+            [
+              "Norway",
+              0.20072504003790842
+            ]
+          ],
+          "members": [
+            [
+              "Romania",
+              0.22954385203694758
+            ],
+            [
+              "Bulgaria",
+              0.1695104172275683
+            ],
+            [
+              "Hungary",
+              0.15947242861234304
+            ]
+          ],
+          "unit_values": {
+            "Serbia": 0.042264448978055605,
+            "China": 0.5007848963538704,
+            "Norway": 0.21666921986814355,
+            "India": 0.7083465638688896,
+            "Russia": 0.465842123769339,
+            "United Kingdom": 0.6267705740771363
+          }
+        }
+      },
+      "ore_grades": {
+        "Australia": {
+          "floor": 0.4,
+          "us_record": 0.44,
+          "ceiling": 0.56
+        },
+        "Bosnia and Herzegovina": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Brazil": {
+          "floor": 0.4,
+          "us_record": 0.44,
+          "ceiling": 0.56
+        },
+        "Chile": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "China": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Gabon": {
+          "floor": 0.4,
+          "us_record": 0.6064908722109533,
+          "ceiling": 0.56
+        },
+        "Georgia": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Ghana": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "India": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Japan": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Kenya": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Malaysia": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Mexico": {
+          "floor": 0.3,
+          "us_record": 0.38153347732181425,
+          "ceiling": 0.4
+        },
+        "Morocco": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Nigeria": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Norway": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Peru": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "South Africa": {
+          "floor": 0.3,
+          "us_record": 0.39007123775601066,
+          "ceiling": 0.4
+        },
+        "South Korea": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Togo": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Tunisia": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Türkiye": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Ukraine": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "United Kingdom": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "United States": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Vietnam": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        },
+        "Zambia": {
+          "floor": 0.3,
+          "us_record": 0.35,
+          "ceiling": 0.4
+        }
+      },
+      "uv_ore": {
+        "2019": {
+          "Bosnia and Herzegovina": 0.10556097206336924,
+          "Brazil": 0.6203671996417565,
+          "China": 0.4355140517321926,
+          "Côte d’Ivoire": 0.2267533352321488,
+          "Extra-EU total": 0.22709914179494198,
+          "Gabon": 0.2449885094419465,
+          "Ghana": 0.1397986818181818,
+          "India": 0.7404782608695653,
+          "Japan": 5.267857142857143,
+          "Morocco": 0.49729383159910795,
+          "Norway": 0.2510141141236818,
+          "Not specified (confidential)": 0.20882012772779346,
+          "Pakistan": 0.9876190476190476,
+          "Panama": 0.135,
+          "Russia": 2.599264705882353,
+          "Singapore": 0.7061656671552637,
+          "South Africa": 0.2106217205766566,
+          "South Korea": 0.6324386756132439,
+          "Togo": 0.2069699075736701,
+          "Türkiye": 0.36784470289662596,
+          "Ukraine": 0.13775654335657297,
+          "United Arab Emirates": 0.19430954587581092,
+          "United Kingdom": 1.6271416480491654,
+          "United States": 2.268143592318313
+        },
+        "2020": {
+          "Bosnia and Herzegovina": 0.12754314295523336,
+          "Brazil": 0.19425380271033715,
+          "China": 0.34438136156718324,
+          "Colombia": 0.25977241921797756,
+          "Extra-EU total": 0.1688111098825479,
+          "Gabon": 0.17648046256549071,
+          "Hong Kong": 78.0,
+          "India": 0.7118166771047687,
+          "Mexico": 0.14883573043780762,
+          "Morocco": 0.3861777784218734,
+          "Norway": 0.18358988846811305,
+          "Singapore": 0.9277619047619048,
+          "South Africa": 0.14741199125175553,
+          "South Korea": 0.4129760608399322,
+          "Türkiye": 0.1751800179349386,
+          "Ukraine": 0.15904932140002345,
+          "United Kingdom": 0.9921403018094509,
+          "United States": 1.689218948890874
+        },
+        "2021": {
+          "Brazil": 0.23946376092495192,
+          "Chile": 0.5833333333333334,
+          "China": 0.544895905587198,
+          "Congo": 2.0872093023255816,
+          "Extra-EU total": 0.17666107121934138,
+          "Gabon": 0.1754390928319886,
+          "Georgia": 0.24682395644283123,
+          "Ghana": 0.09871975,
+          "India": 0.7650240309826694,
+          "Japan": 21.75,
+          "Mexico": 0.16987220023117341,
+          "Morocco": 0.4568807745232947,
+          "Norway": 0.16558362191892442,
+          "Panama": 0.27,
+          "Peru": 0.2467104515601209,
+          "Saudi Arabia": 18.0,
+          "South Africa": 0.16817680746684155,
+          "South Korea": 0.42564568710402756,
+          "Tanzania": 0.2652335912869017,
+          "Türkiye": 0.20491352908783161,
+          "Ukraine": 0.1172962497952945,
+          "United Kingdom": 0.27960593962331565,
+          "United States": 1.560473562610792,
+          "Zimbabwe": 0.1781918070444104
+        },
+        "2022": {
+          "Algeria": 6.636363636363637,
+          "Australia": 0.46864686468646866,
+          "Brazil": 0.6933920572198551,
+          "Canada": 0.3,
+          "China": 0.7258650741106052,
+          "Extra-EU total": 0.24543887269327871,
+          "Gabon": 0.2519962720516493,
+          "Georgia": 10.029411764705882,
+          "Ghana": 0.3382962962962963,
+          "Guyana": 0.030008244023083264,
+          "India": 1.0536361353280952,
+          "Kyrgyzstan": 0.48317092170436676,
+          "Malaysia": 131.66666666666666,
+          "Mexico": 0.47128390765518025,
+          "Morocco": 0.4481763172567988,
+          "Nigeria": 74.0,
+          "Norway": 1.1409544507882778,
+          "Russia": 0.16666666666666666,
+          "Saudi Arabia": 10.25,
+          "Serbia": 15.5,
+          "South Africa": 0.22000013635188562,
+          "South Korea": 0.566865671641791,
+          "Türkiye": 0.34919373613918037,
+          "United Arab Emirates": 30.0,
+          "United Kingdom": 1.2965464263995135,
+          "United States": 3.0604807311811486,
+          "Vietnam": 0.6685472496473907,
+          "Zimbabwe": 0.21237166843084973
+        },
+        "2023": {
+          "Argentina": 21.952380952380953,
+          "Australia": 0.3149847094801223,
+          "Brazil": 0.8099083924060704,
+          "Chile": 61.0,
+          "China": 2.132088193648439,
+          "Côte d’Ivoire": 0.335,
+          "Egypt": 0.31509267431597526,
+          "Extra-EU total": 0.20306879196893543,
+          "Gabon": 0.21671002329634725,
+          "Georgia": 0.8678635170603675,
+          "India": 0.9490540818424841,
+          "Kazakhstan": 3.1386581469648562,
+          "Kyrgyzstan": 0.34247952599880915,
+          "Malaysia": 0.5135135135135135,
+          "Mauritania": 69.0,
+          "Mauritius": 69.0,
+          "Mexico": 0.46562992125984254,
+          "Morocco": 0.4583881799361003,
+          "Norway": 0.2831569242535823,
+          "Senegal": 0.31496062992125984,
+          "Serbia": 0.3146067415730337,
+          "South Africa": 0.1569731812118865,
+          "Türkiye": 0.5086727852210563,
+          "United Kingdom": 1.5126907763769077,
+          "United States": 1.9283216606534679,
+          "Vietnam": 0.31496062992125984,
+          "Zimbabwe": 0.19039039784101822
+        },
+        "2024": {
+          "Argentina": 13.538461538461538,
+          "Bolivia": 96.0,
+          "Brazil": 0.4464538691992753,
+          "China": 0.7849447222026618,
+          "Congo": 5.111111111111111,
+          "Côte d’Ivoire": 0.15833333333333333,
+          "Extra-EU total": 0.2273875088505151,
+          "Gabon": 0.2240526617556266,
+          "Georgia": 1.4230769230769231,
+          "Ghana": 0.07478056346719579,
+          "India": 1.146493273542601,
+          "Kazakhstan": 0.4015798462852263,
+          "Kuwait": 48.0,
+          "Kyrgyzstan": 0.759988208096073,
+          "Malaysia": 13.0,
+          "Mauritania": 1.0,
+          "Mexico": 0.15142776176845785,
+          "Morocco": 0.43364332263140465,
+          "Norway": 0.19024122807017543,
+          "Panama": 0.5369411764705883,
+          "Peru": 9.4,
+          "Saudi Arabia": 1.0,
+          "Serbia": 0.16666666666666666,
+          "South Africa": 0.2246891670145218,
+          "South Korea": 2024.3333333333333,
+          "Türkiye": 0.47840197967343673,
+          "Ukraine": 1.0,
+          "United Kingdom": 1.0921733684540147,
+          "United States": 2.5774757167848805,
+          "Zambia": 63.0
+        },
+        "2025": {
+          "Australia": 1.0,
+          "Bosnia and Herzegovina": 5.267045454545454,
+          "Brazil": 0.17150082404538494,
+          "Chile": 11.758620689655173,
+          "China": 0.6574059410420579,
+          "Extra-EU total": 0.17720851399337945,
+          "Gabon": 0.17467588155023975,
+          "Georgia": 0.7902466334089796,
+          "Ghana": 0.10395713691121347,
+          "India": 1.0107964793534858,
+          "Japan": 114.18518518518519,
+          "Kenya": 0.25727272727272726,
+          "Malaysia": 1.5555555555555556,
+          "Mexico": 13.795454545454545,
+          "Morocco": 0.45429431863159897,
+          "Nigeria": 1.0,
+          "Norway": 0.18716262567474864,
+          "Peru": 97.53658536585365,
+          "South Africa": 0.17793051237313032,
+          "Togo": 1.0,
+          "Tunisia": 60.0,
+          "Türkiye": 0.641593124537841,
+          "Ukraine": 0.14017998820065883,
+          "United Kingdom": 0.5967194320737246,
+          "United States": 1.4051263308628366,
+          "Vietnam": 1.0
+        }
+      },
+      "content": {
+        "ore": {
+          "floor": 236751.68330000006,
+          "us_record": 325829.605096159,
+          "ceiling": 324036.40592
+        },
+        "ore_mass_t": 684578.592,
+        "ore_by_origin_us_record": {
+          "Australia": 0.00044,
+          "Bosnia and Herzegovina": 0.12319999999999999,
+          "Brazil": 19134.67424,
+          "Chile": 0.0203,
+          "China": 15.47035,
+          "Gabon": 163930.33436105473,
+          "Georgia": 35.00945,
+          "Ghana": 6244.6083,
+          "India": 164.74814999999998,
+          "Japan": 0.00945,
+          "Kenya": 23.099999999999998,
+          "Malaysia": 0.0031499999999999996,
+          "Mexico": 0.016787473002159825,
+          "Morocco": 1115.9477,
+          "Nigeria": 0.0017499999999999998,
+          "Norway": 350.00069999999994,
+          "Peru": 0.01435,
+          "South Africa": 126406.21381763133,
+          "South Korea": 0.0,
+          "Togo": 0.0007,
+          "Tunisia": 0.00035,
+          "Türkiye": 310.97255,
+          "Ukraine": 7798.316749999999,
+          "United Kingdom": 7.937649999999999,
+          "United States": 292.08025,
+          "Vietnam": 0.00035,
+          "Zambia": 0.0
+        },
+        "ore_avg_2019_2024": {
+          "floor": 282980.42698333337,
+          "us_record": 397762.6767834032,
+          "ceiling": 388467.9629733334
+        },
+        "ore_content_share_2020_2024": {
+          "Bosnia and Herzegovina": 0.0005875180562603477,
+          "Brazil": 0.03388163417652764,
+          "China": 0.0001180206417975626,
+          "Colombia": 0.0005497824135017604,
+          "Gabon": 0.6126513958871099,
+          "Hong Kong": 2.0355533287128844e-09,
+          "India": 0.0003167598554931164,
+          "Malaysia": 1.1732189185490626e-07,
+          "Mexico": 0.009418771072803096,
+          "Morocco": 0.003459358669692542,
+          "Norway": 0.002400030625337689,
+          "Singapore": 3.1088450838524056e-05,
+          "South Africa": 0.31575898021331045,
+          "South Korea": 0.000289994179723568,
+          "Türkiye": 0.0038948575322579546,
+          "Ukraine": 0.0027724145662421213,
+          "United Kingdom": 0.001543462012502597,
+          "United States": 0.00017355830871755974,
+          "Bangladesh": 0.0,
+          "Chile": 4.626257565256556e-09,
+          "Congo": 3.349410477245746e-08,
+          "Georgia": 9.028049113446864e-06,
+          "Ghana": 0.004886200130987126,
+          "Japan": 7.40201210441049e-10,
+          "Panama": 2.3806721430810238e-05,
+          "Peru": 8.143693717272421e-06,
+          "Saudi Arabia": 1.2953521182718357e-09,
+          "Tanzania": 1.2912810116144099e-05,
+          "Zimbabwe": 0.007060572090058242,
+          "Algeria": 4.071106657425769e-09,
+          "Australia": 1.2876328770772362e-06,
+          "Canada": 1.8505030261026223e-09,
+          "Guyana": 1.3467961023974887e-05,
+          "Kyrgyzstan": 8.12455951598252e-05,
+          "Nigeria": 1.8505030261026225e-10,
+          "Russia": 1.1103018156615734e-09,
+          "Serbia": 1.7949879353195434e-08,
+          "United Arab Emirates": 3.701006052205245e-10,
+          "Uruguay": 0.0,
+          "Vietnam": 1.7820344141368254e-07,
+          "Argentina": 1.0177766643564423e-08,
+          "Côte d’Ivoire": 1.3323621787938882e-07,
+          "Egypt": 2.096619928574271e-07,
+          "Kazakhstan": 5.489646762145256e-05,
+          "Mauritania": 7.40201210441049e-10,
+          "Mauritius": 3.701006052205245e-10,
+          "Senegal": 9.400555372601322e-08,
+          "Switzerland": 0.0,
+          "Bolivia": 1.8505030261026225e-10,
+          "Kuwait": 1.8505030261026225e-10,
+          "Oman": 0.0,
+          "Zambia": 3.701006052205245e-10
+        },
+        "ore_mass_share_2020_2024": {
+          "Bosnia and Herzegovina": 0.0008384043054153456,
+          "Brazil": 0.03846024074145158,
+          "China": 0.00016841867778632385,
+          "Colombia": 0.0007845545130229305,
+          "Gabon": 0.5045328916556572,
+          "Hong Kong": 2.9047901702942137e-09,
+          "India": 0.0004520249612728291,
+          "Malaysia": 1.6742154254241196e-07,
+          "Mexico": 0.012329967060997187,
+          "Morocco": 0.004936599261488735,
+          "Norway": 0.0034249092227390796,
+          "Singapore": 4.436406805540254e-05,
+          "South Africa": 0.404307789087338,
+          "South Korea": 0.00041382961125179684,
+          "Türkiye": 0.005558068027406168,
+          "Ukraine": 0.003956311272420869,
+          "United Kingdom": 0.002202562428062261,
+          "United States": 0.00024767244464896386,
+          "Bangladesh": 0.0,
+          "Chile": 6.601795841577758e-09,
+          "Congo": 4.779700189302297e-08,
+          "Georgia": 1.2883272548922164e-05,
+          "Ghana": 0.006972740979258167,
+          "Japan": 1.0562873346524413e-09,
+          "Panama": 3.3972841400759144e-05,
+          "Peru": 1.1621273255846159e-05,
+          "Saudi Arabia": 1.8485028356417723e-09,
+          "Tanzania": 1.842693255301184e-05,
+          "Zimbabwe": 0.010075629124795935,
+          "Algeria": 5.809580340588427e-09,
+          "Australia": 1.4616375993253157e-06,
+          "Canada": 2.6407183366311035e-09,
+          "Guyana": 1.921914805400117e-05,
+          "Kyrgyzstan": 0.00011593968228245394,
+          "Nigeria": 2.6407183366311034e-10,
+          "Russia": 1.584431001978662e-09,
+          "Serbia": 2.5614967865321703e-08,
+          "United Arab Emirates": 5.281436673262207e-10,
+          "Uruguay": 0.0,
+          "Vietnam": 2.5430117581757523e-07,
+          "Argentina": 1.4523950851471068e-08,
+          "Côte d’Ivoire": 1.9013172023743944e-07,
+          "Egypt": 2.99193387540304e-07,
+          "Kazakhstan": 7.833875795899732e-05,
+          "Mauritania": 1.0562873346524413e-09,
+          "Mauritius": 5.281436673262207e-10,
+          "Senegal": 1.3414849150086006e-07,
+          "Switzerland": 0.0,
+          "Bolivia": 2.6407183366311034e-10,
+          "Kuwait": 2.6407183366311034e-10,
+          "Oman": 0.0,
+          "Zambia": 5.281436673262207e-10
+        },
+        "ore_avg_mass_2019_2024_t": 803759.0025,
+        "femn": {
+          "central": 304268.2362376727,
+          "low": 295190.3251329274,
+          "high": 311473.4424589141,
+          "mass_t": 400629.642,
+          "recorded_mass_share": 0.989347667889237
+        },
+        "simn": {
+          "central": 399512.6763979539,
+          "low": 379521.7089285442,
+          "high": 403285.3345068187,
+          "mass_t": 611871.663,
+          "recorded_mass_share": 0.8401389818897366
+        },
+        "metal_t": 109775.175,
+        "dioxide_t": 3286.0992693,
+        "alloys_central": 703780.9126356265,
+        "alloys_low": 674712.0340614716,
+        "alloys_high": 714758.7769657328,
+        "alloys_by_origin": {
+          "China": 84.86230008408135,
+          "India": 226300.11176610185,
+          "Mexico": 5724.963243771373,
+          "Norway": 249067.8644130928,
+          "South Africa": 35487.94435139657,
+          "United Kingdom": 75.88558901033973,
+          "United States": 28.98436851948642,
+          "Afghanistan": 0.0007707692307692308,
+          "Australia": 1274.235372162162,
+          "Brazil": 11842.663551750938,
+          "Chile": 268.8281215384615,
+          "Egypt": 3082.201318032042,
+          "Malaysia": 48671.4559749185,
+          "Switzerland": 591.9507692307692,
+          "Tunisia": 0.20810769230769233,
+          "Ukraine": 32809.376391546415,
+          "Zambia": 5394.208292685319,
+          "Canada": 0.003629885240313601,
+          "Japan": 1863.0589519650655,
+          "South Korea": 200.3898514851485,
+          "Thailand": 41.621538461538464,
+          "Türkiye": 403.3846989842064,
+          "Vietnam": 77.07692307692308,
+          "Angola": 7215.457831610044,
+          "Bhutan": 863.01329394387,
+          "Gabon": 177.87296898079765,
+          "Georgia": 65122.53830106101,
+          "Kazakhstan": 6052.457163958641,
+          "Kuwait": 0.0006587887740029543,
+          "Saudi Arabia": 892.2747149187592,
+          "United Arab Emirates": 166.01740620384047
+        },
+        "ore_content_share_year": {
+          "Australia": 1.3503990831960988e-09,
+          "Bosnia and Herzegovina": 3.781117432949076e-07,
+          "Brazil": 0.05872601488852729,
+          "Chile": 6.230250315654728e-08,
+          "China": 4.747987831073356e-05,
+          "Gabon": 0.5031167573390869,
+          "Georgia": 0.00010744711177999923,
+          "Ghana": 0.019165257552815337,
+          "India": 0.0005056267061778485,
+          "Japan": 2.9002889400461666e-08,
+          "Kenya": 7.089595186779517e-05,
+          "Malaysia": 9.667629800153887e-09,
+          "Mexico": 5.152224579839974e-08,
+          "Morocco": 0.003424942615851807,
+          "Nigeria": 5.3709054445299375e-09,
+          "Norway": 0.0010741832372681652,
+          "Peru": 4.4041424645145496e-08,
+          "South Africa": 0.3879518982945895,
+          "South Korea": 0.0,
+          "Togo": 2.1483621778119753e-09,
+          "Tunisia": 1.0741810889059877e-09,
+          "Türkiye": 0.0009544023782253478,
+          "Ukraine": 0.023933726794710862,
+          "United Kingdom": 2.436135291529889e-05,
+          "United States": 0.0008964202314083802,
+          "Vietnam": 1.0741810889059877e-09,
+          "Zambia": 0.0
+        }
+      },
+      "us_grades": {
+        "Gabon": {
+          "gross_t": 493000,
+          "pooled": 0.6064908722109533,
+          "low": 0.5625,
+          "high": 0.6431226765799256
+        },
+        "South Africa": {
+          "gross_t": 224600,
+          "pooled": 0.39007123775601066,
+          "low": 0.3881278538812785,
+          "high": 0.4660714285714286
+        },
+        "Brazil": {
+          "gross_t": 369,
+          "pooled": 0.4905149051490515,
+          "low": 0.4838709677419355,
+          "high": 0.4953271028037383
+        },
+        "Mexico": {
+          "gross_t": 92600,
+          "pooled": 0.38153347732181425,
+          "low": 0.3788659793814433,
+          "high": 0.3953333333333333
+        }
+      },
+      "us_grades_alloys": {
+        "femn": {
+          "Norway": {
+            "gross_t": 96800,
+            "pooled": 0.8099173553719008,
+            "low": 0.8098765432098766,
+            "high": 0.8099467140319716
+          },
+          "India": {
+            "gross_t": 78100,
+            "pooled": 0.704225352112676,
+            "low": 0.6453488372093024,
+            "high": 0.7505720823798627
+          },
+          "Malaysia": {
+            "gross_t": 175200,
+            "pooled": 0.7579908675799086,
+            "low": 0.7578347578347578,
+            "high": 0.758095238095238
+          },
+          "South Africa": {
+            "gross_t": 82100,
+            "pooled": 0.7868453105968332,
+            "low": 0.7831050228310502,
+            "high": 0.7911227154046997
+          },
+          "Georgia": null
+        },
+        "simn": {
+          "Norway": {
+            "gross_t": 35500,
+            "pooled": 0.6354929577464788,
+            "low": 0.6201834862385321,
+            "high": 0.6422764227642277
+          },
+          "India": {
+            "gross_t": 36950,
+            "pooled": 0.6395128552097429,
+            "low": 0.563076923076923,
+            "high": 0.6468842729970327
+          },
+          "Malaysia": {
+            "gross_t": 76900,
+            "pooled": 0.6605981794538361,
+            "low": 0.6558441558441559,
+            "high": 0.6677524429967426
+          },
+          "South Africa": {
+            "gross_t": 175600,
+            "pooled": 0.6492027334851936,
+            "low": 0.6491841491841492,
+            "high": 0.6492204899777283
+          },
+          "Georgia": {
+            "gross_t": 150800,
+            "pooled": 0.7148541114058355,
+            "low": 0.6929347826086957,
+            "high": 0.7219298245614035
+          }
+        }
+      },
+      "ore_members": [
+        [
+          "France",
+          371759020
+        ],
+        [
+          "Spain",
+          217699876
+        ],
+        [
+          "Slovakia",
+          31058940
+        ],
+        [
+          "Netherlands",
+          21245643
+        ],
+        [
+          "Greece",
+          20010004
+        ],
+        [
+          "Czechia",
+          14751960
+        ],
+        [
+          "Germany",
+          5053701
+        ],
+        [
+          "Italy",
+          1463765
+        ],
+        [
+          "Belgium",
+          612950
+        ],
+        [
+          "Denmark",
+          440200
+        ],
+        [
+          "Poland",
+          414906
+        ],
+        [
+          "Hungary",
+          60875
+        ],
+        [
+          "Ireland",
+          4952
+        ],
+        [
+          "Sweden",
+          1549
+        ],
+        [
+          "Romania",
+          250
+        ],
+        [
+          "Portugal",
+          1
+        ]
+      ],
+      "ore_members_total": 684578592,
+      "safeguard": {
+        "months": [
+          "2025-01",
+          "2025-10",
+          "2026-01",
+          "2026-10"
+        ],
+        "lines": {
+          "femn": {
+            "Extra-EU total": {
+              "before_kg": 355148888,
+              "after_kg": 253865232,
+              "change": -0.28518646523257596
+            },
+            "Norway": {
+              "before_kg": 127574597,
+              "after_kg": 116663325,
+              "change": -0.0855285633392987
+            },
+            "India": {
+              "before_kg": 131047878,
+              "after_kg": 73900966,
+              "change": -0.43607659179342073
+            },
+            "South Africa": {
+              "before_kg": 27536594,
+              "after_kg": 12359961,
+              "change": -0.5511441611115739
+            },
+            "Malaysia": {
+              "before_kg": 60110650,
+              "after_kg": 31327970,
+              "change": -0.47882829415419725
+            },
+            "Georgia": {
+              "before_kg": 0,
+              "after_kg": 0,
+              "change": null
+            },
+            "Gabon": {
+              "before_kg": 0,
+              "after_kg": 0,
+              "change": null
+            },
+            "China": {
+              "before_kg": 81951,
+              "after_kg": 275178,
+              "change": 2.357835779917268
+            }
+          },
+          "simn": {
+            "Extra-EU total": {
+              "before_kg": 504709762,
+              "after_kg": 495952786,
+              "change": -0.017350518375747193
+            },
+            "Norway": {
+              "before_kg": 170885663,
+              "after_kg": 130687514,
+              "change": -0.23523418111442151
+            },
+            "India": {
+              "before_kg": 154943416,
+              "after_kg": 125641437,
+              "change": -0.1891140634204167
+            },
+            "South Africa": {
+              "before_kg": 14984030,
+              "after_kg": 26850760,
+              "change": 0.7919585051551552
+            },
+            "Malaysia": {
+              "before_kg": 3243431,
+              "after_kg": 17014112,
+              "change": 4.245714183529725
+            },
+            "Georgia": {
+              "before_kg": 72615985,
+              "after_kg": 58321920,
+              "change": -0.19684460659729397
+            },
+            "Gabon": {
+              "before_kg": 270000,
+              "after_kg": 11569650,
+              "change": 41.85055555555556
+            },
+            "China": {
+              "before_kg": 146,
+              "after_kg": 0,
+              "change": -1.0
+            }
+          },
+          "ore": {
+            "Extra-EU total": {
+              "before_kg": 567761417,
+              "after_kg": 933311742,
+              "change": 0.6438449567981122
+            },
+            "Norway": {
+              "before_kg": 0,
+              "after_kg": 0,
+              "change": null
+            },
+            "India": {
+              "before_kg": 0,
+              "after_kg": 0,
+              "change": null
+            },
+            "South Africa": {
+              "before_kg": 271300880,
+              "after_kg": 470124225,
+              "change": 0.7328518248816591
+            },
+            "Malaysia": {
+              "before_kg": 0,
+              "after_kg": 0,
+              "change": null
+            },
+            "Georgia": {
+              "before_kg": 0,
+              "after_kg": 0,
+              "change": null
+            },
+            "Gabon": {
+              "before_kg": 216681160,
+              "after_kg": 416965264,
+              "change": 0.924326341985616
+            },
+            "China": {
+              "before_kg": 44201,
+              "after_kg": 78000,
+              "change": 0.7646659577837605
+            }
+          }
+        }
+      },
+      "safeguard_jan_sep": {
+        "femn": -0.25070741911097894,
+        "simn": 0.029794692281644775,
+        "simn_norway": -0.23511983966821004
+      },
+      "trade_cases": {
+        "note": "Figures and quotations from the EU trade-defence regulations on manganese products, transcribed on 16 December 2026 from the texts served by the EU Publications Office. Ranges in square brackets are as printed: the regulator gives confidential figures as ranges.",
+        "sources": {
+          "safeguard_2025": {
+            "title": "Commission Implementing Regulation (EU) 2025/2351 of 18 November 2025 imposing definitive safeguard measures on imports of certain ferro-alloys",
+            "url": "http://publications.europa.eu/resource/celex/32025R2351",
+            "vintage": "Official Journal, 18 November 2025"
+          },
+          "emd_provisional": {
+            "title": "Commission Implementing Regulation (EU) 2023/2120 of 12 October 2023 imposing a provisional anti-dumping duty on imports of electrolytic manganese dioxides originating in the People's Republic of China",
+            "url": "http://publications.europa.eu/resource/celex/32023R2120",
+            "vintage": "Official Journal, October 2023"
+          },
+          "emd_definitive": {
+            "title": "Commission Implementing Regulation (EU) 2024/844 of 13 March 2024 imposing a definitive anti-dumping duty on imports of electrolytic manganese dioxides originating in the People's Republic of China",
+            "url": "http://publications.europa.eu/resource/celex/32024R0844",
+            "vintage": "Official Journal, March 2024"
+          }
+        },
+        "safeguard": {
+          "scope": "ferro-manganese (7202 11, 7202 19), ferro-silicon, ferro-silico-manganese (7202 30), ferro-silico-magnesium, all together",
+          "union_production_t": {
+            "2019": 616707,
+            "2020": 477006,
+            "2021": 598314,
+            "2022": 415657,
+            "2023": 275573,
+            "2024": 351540,
+            "MRP": 309976
+          },
+          "union_capacity_t": {
+            "2019": 1102794,
+            "2024": 947203,
+            "MRP": 892526
+          },
+          "domestic_share_pct": {
+            "2019": 38,
+            "2024": 24
+          },
+          "producers": [
+            "Ferroglobe",
+            "OFZ",
+            "Realloys",
+            "Xeal",
+            "TDR Legure",
+            "Comilog",
+            "ASK Metallurgy"
+          ],
+          "quota_cut": "25% below the average level of imports of 2022, 2023 and 2024 (recital 109)",
+          "price_threshold_eur_t": {
+            "ferro-manganese": 1316,
+            "ferro-silico-manganese": 1392
+          },
+          "in_force": "18 November 2025 to 17 November 2028",
+          "norway_iceland_share_2024_pct": 47.4,
+          "locators": "recitals 24, 28, 95, 109, 111; tables of section 7; Annexes II and III"
+        },
+        "emd": {
+          "union_production_kg_2022": "[25,0–27,0] million kilograms",
+          "union_consumption_kg": {
+            "2019": "[38 000 000 – 40 000 000]",
+            "2020": "[37 000 000 – 39 000 000]",
+            "2021": "[39 000 000 – 41 000 000]",
+            "2022": "[36 000 000 – 38 000 000]"
+          },
+          "imports_china_kg": {
+            "2019": 6640500,
+            "2020": 5437300,
+            "2021": 10260000,
+            "2022": 12582700
+          },
+          "monthly_avg_china_kg": {
+            "investigation_period_2022": 1048558,
+            "march_august_2022": 1082617,
+            "march_august_2023": 351404
+          },
+          "duties_pct": {
+            "Xiangtan": 8.6,
+            "Guiliu": 0.0,
+            "Daxin": 17.1,
+            "other cooperating": 10.1,
+            "all other": 35.0
+          },
+          "certification_quote": "a lengthy process without any guarantees of success",
+          "certification_locator": "Regulation (EU) 2024/844, recital 188",
+          "users_union_share": "[55–65] % in the investigation period (2022), against [65–75] % in 2021",
+          "locators": "provisional regulation recitals 2, 206 to 214, table 1; definitive regulation recitals 128 and 188"
+        }
+      },
+      "sister": {
+        "note": "Figures printed on two other studies of this atlas for the same Eurostat series, read on 16 December 2026, so that the builder can show where this page agrees with them and where a later Eurostat update moved a figure.",
+        "steel_alloys_chain": {
+          "page": "../steel-alloys-chain/steel-alloys-chain",
+          "eurostat_update": "13 November 2026",
+          "imports_2025_t": {
+            "ore": 684579,
+            "femn": 400630,
+            "simn": 611835
+          },
+          "jan_sep_2026_change_pct": {
+            "femn": -24,
+            "simn": 6,
+            "simn_norway": -25
+          }
+        },
+        "battery_chain": {
+          "page": "../battery-chain/battery-chain",
+          "eurostat_update": "13 December 2026 (query date)",
+          "imports_2025_kg": {
+            "28332980": 480508178
+          },
+          "nmc_jan_sep_2026_t": 53465,
+          "nmc_jan_sep_2026_china_share_pct": 52.7
+        }
+      },
+      "quotas": [
+        {
+          "product": "Ferro-Manganese",
+          "origin": "Norway",
+          "q1_t": "28972.7",
+          "year1_t": "114946.03",
+          "year2_t": "115060.97",
+          "year3_t": "115176.03",
+          "order_number": "09.8810",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Manganese",
+          "origin": "India",
+          "q1_t": "17625.79",
+          "year1_t": "69928.41",
+          "year2_t": "69998.35",
+          "year3_t": "70068.35",
+          "order_number": "09.8815",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Manganese",
+          "origin": "South Africa",
+          "q1_t": "8272.87",
+          "year1_t": "32821.71",
+          "year2_t": "32854.52",
+          "year3_t": "32887.37",
+          "order_number": "09.8818",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Manganese",
+          "origin": "Malaysia",
+          "q1_t": "6765.92",
+          "year1_t": "26843.05",
+          "year2_t": "26869.87",
+          "year3_t": "26896.74",
+          "order_number": "09.8819",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Manganese",
+          "origin": "Korea, Republic of",
+          "q1_t": "4832.82",
+          "year1_t": "19173.69",
+          "year2_t": "19192.85",
+          "year3_t": "19212.06",
+          "order_number": "09.8820",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Manganese",
+          "origin": "Other countries",
+          "q1_t": "5557.54",
+          "year1_t": "22048.93",
+          "year2_t": "22070.96",
+          "year3_t": "22093.03",
+          "order_number": "09.8665",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silicon",
+          "origin": "Norway",
+          "q1_t": "35136.16",
+          "year1_t": "139398.89",
+          "year2_t": "139538.31",
+          "year3_t": "139677.82",
+          "order_number": "09.8840",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silicon",
+          "origin": "Iceland",
+          "q1_t": "13373.32",
+          "year1_t": "53057.2",
+          "year2_t": "53110.28",
+          "year3_t": "53163.37",
+          "order_number": "09.8845",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silicon",
+          "origin": "Kazakhstan",
+          "q1_t": "8090.25",
+          "year1_t": "32097.19",
+          "year2_t": "32129.29",
+          "year3_t": "32161.42",
+          "order_number": "09.8854",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silicon",
+          "origin": "Brazil",
+          "q1_t": "6316.02",
+          "year1_t": "25058.12",
+          "year2_t": "25083.19",
+          "year3_t": "25108.27",
+          "order_number": "09.8898",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silicon",
+          "origin": "Other countries",
+          "q1_t": "24984.27",
+          "year1_t": "99122.37",
+          "year2_t": "99221.48",
+          "year3_t": "99320.71",
+          "order_number": "09.8666",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Magnesium",
+          "origin": "China",
+          "q1_t": "468.9",
+          "year1_t": "1860.31",
+          "year2_t": "1862.18",
+          "year3_t": "1864.05",
+          "order_number": "09.8860",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Magnesium",
+          "origin": "Brazil",
+          "q1_t": "99.81",
+          "year1_t": "395.98",
+          "year2_t": "396.38",
+          "year3_t": "396.75",
+          "order_number": "09.8701",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Magnesium",
+          "origin": "India",
+          "q1_t": "78.9",
+          "year1_t": "313.03",
+          "year2_t": "313.34",
+          "year3_t": "313.65",
+          "order_number": "09.8702",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Magnesium",
+          "origin": "Thailand",
+          "q1_t": "76.83",
+          "year1_t": "304.81",
+          "year2_t": "305.13",
+          "year3_t": "305.41",
+          "order_number": "09.8703",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Magnesium",
+          "origin": "Other countries",
+          "q1_t": "18.89",
+          "year1_t": "74.95",
+          "year2_t": "75.03",
+          "year3_t": "75.11",
+          "order_number": "09.8663",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Manganese",
+          "origin": "Norway",
+          "q1_t": "37067.71",
+          "year1_t": "147062.11",
+          "year2_t": "147209.18",
+          "year3_t": "147356.38",
+          "order_number": "09.8888",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Manganese",
+          "origin": "India",
+          "q1_t": "31958.61",
+          "year1_t": "126792.31",
+          "year2_t": "126919.11",
+          "year3_t": "127046.04",
+          "order_number": "09.8704",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Manganese",
+          "origin": "Zambia",
+          "q1_t": "7882.49",
+          "year1_t": "31272.92",
+          "year2_t": "31304.19",
+          "year3_t": "31335.49",
+          "order_number": "09.8890",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        },
+        {
+          "product": "Ferro-Silico-Manganese",
+          "origin": "Other countries",
+          "q1_t": "18955.56",
+          "year1_t": "75204.12",
+          "year2_t": "75279.31",
+          "year3_t": "75354.59",
+          "order_number": "09.8664",
+          "source_file": "celex_32025R2351.txt",
+          "locator": "Annex III"
+        }
+      ],
+      "emd": {
+        "annual": {
+          "2019": {
+            "total_kg": 9603157,
+            "china_kg": 6640468,
+            "china_eur": 10690404
+          },
+          "2020": {
+            "total_kg": 9633015,
+            "china_kg": 5437332,
+            "china_eur": 8393517
+          },
+          "2021": {
+            "total_kg": 14144095,
+            "china_kg": 10259983,
+            "china_eur": 15729127
+          },
+          "2022": {
+            "total_kg": 16406046,
+            "china_kg": 12582527,
+            "china_eur": 29800117
+          },
+          "2023": {
+            "total_kg": 6831142,
+            "china_kg": 4494910,
+            "china_eur": 10466590
+          },
+          "2024": {
+            "total_kg": 5916371,
+            "china_kg": 2919333,
+            "china_eur": 6884456
+          },
+          "2025": {
+            "total_kg": 5200347,
+            "china_kg": 2621106,
+            "china_eur": 5592447
+          }
+        },
+        "monthly_avg_china_kg": {
+          "ip_2022": 1048543.9166666666,
+          "mar_aug_2023": 351425.3333333333,
+          "nov23_oct24": 243737.83333333334,
+          "last12": 262658.9166666667
+        }
+      },
+      "nmc": {
+        "months": [
+          "2026-01",
+          "2026-10"
+        ],
+        "kg": 60418938,
+        "china_share": 0.5575826076254435,
+        "jan_sep_kg": 53464921,
+        "jan_sep_china_kg": 28197276
+      },
+      "prodcom": {
+        "femn": {
+          "2019": {
+            "kg": 219761298,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              30000000,
+              30000000
+            ],
+            "n_codes": 3
+          },
+          "2020": {
+            "kg": 169200524,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              20000000,
+              9000000
+            ],
+            "n_codes": 3
+          },
+          "2022": {
+            "kg": 238401416,
+            "flags": [
+              ":E",
+              ":R"
+            ],
+            "bases": [
+              40000000,
+              30000000
+            ],
+            "n_codes": 3
+          },
+          "2023": {
+            "kg": 67000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              5000000,
+              50000000,
+              6000000
+            ],
+            "n_codes": 3
+          },
+          "2024": {
+            "kg": 96000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              20000000,
+              60000000,
+              8000000
+            ],
+            "n_codes": 3
+          },
+          "2025": {
+            "kg": 139250000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              50000,
+              50000000,
+              50000
+            ],
+            "n_codes": 3
+          }
+        },
+        "simn": {
+          "2019": {
+            "kg": 200000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              50000000
+            ],
+            "n_codes": 1
+          },
+          "2020": {
+            "kg": 240000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              30000000
+            ],
+            "n_codes": 1
+          },
+          "2021": {
+            "kg": 257580026,
+            "flags": [],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2022": {
+            "kg": 174617956,
+            "flags": [],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2023": {
+            "kg": 80000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              40000000
+            ],
+            "n_codes": 1
+          },
+          "2024": {
+            "kg": 62960000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              80000
+            ],
+            "n_codes": 1
+          },
+          "2025": {
+            "kg": 75200000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              400000
+            ],
+            "n_codes": 1
+          }
+        },
+        "dioxide": {
+          "2019": {
+            "kg": 63468988,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              8000
+            ],
+            "n_codes": 1
+          },
+          "2020": {
+            "kg": 62087565,
+            "flags": [
+              ":E"
+            ],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2021": {
+            "kg": 70000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              10000000
+            ],
+            "n_codes": 1
+          },
+          "2022": {
+            "kg": 60000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              30000000
+            ],
+            "n_codes": 1
+          },
+          "2023": {
+            "kg": 30000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              30000000
+            ],
+            "n_codes": 1
+          },
+          "2024": {
+            "kg": 45000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              9000000
+            ],
+            "n_codes": 1
+          },
+          "2025": {
+            "kg": 60000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              10000000
+            ],
+            "n_codes": 1
+          }
+        },
+        "ore": {
+          "2019": {
+            "kg": 70056000,
+            "flags": [],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2020": {
+            "kg": 68752653,
+            "flags": [],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2021": {
+            "kg": 50000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              10000000
+            ],
+            "n_codes": 1
+          },
+          "2022": {
+            "kg": 74365700,
+            "flags": [],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2023": {
+            "kg": 116216410,
+            "flags": [],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2024": {
+            "kg": 86026725,
+            "flags": [],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2025": {
+            "kg": 40000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              40000000
+            ],
+            "n_codes": 1
+          }
+        },
+        "metal": {
+          "2019": {
+            "kg": 2128620,
+            "flags": [
+              ":E"
+            ],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2020": {
+            "kg": 2574710,
+            "flags": [
+              ":E"
+            ],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2021": {
+            "kg": 3831387,
+            "flags": [
+              ":E"
+            ],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2022": {
+            "kg": 2100000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              700000
+            ],
+            "n_codes": 1
+          },
+          "2023": {
+            "kg": 1106250,
+            "flags": [
+              ":E"
+            ],
+            "bases": [],
+            "n_codes": 1
+          },
+          "2024": {
+            "kg": 800000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              200000
+            ],
+            "n_codes": 1
+          },
+          "2025": {
+            "kg": 1000000,
+            "flags": [
+              ":R"
+            ],
+            "bases": [
+              500000
+            ],
+            "n_codes": 1
+          }
+        }
+      },
+      "inside": {
+        "carbon_steel": {
+          "kg": 39833963539,
+          "exports_kg": 15823816803,
+          "low": 167302.64686379998,
+          "central": 209128.30857974995,
+          "high": 250953.97029569998
+        },
+        "stainless": {
+          "kg": 2051206382,
+          "exports_kg": 971997596,
+          "scenarios": {
+            "0.0": {
+              "low": 17435.254247,
+              "high": 24614.476584
+            },
+            "0.1": {
+              "low": 29639.9322199,
+              "high": 38357.559343400004
+            },
+            "0.25": {
+              "low": 47946.94917925,
+              "high": 58972.183482500004
+            }
+          },
+          "central": 33998.74578165
+        },
+        "nmc": {
+          "kg": 60418938,
+          "months": [
+            "2026-01",
+            "2026-10"
+          ],
+          "low": 3413.6699970000004,
+          "central": 6851.5075692,
+          "high": 11473.556326200001
+        },
+        "pig_iron_kg": 2511971305,
+        "no_factor": {
+          "850760": 1623308560,
+          "850610": 109567519,
+          "76": 9963300419,
+          "73": 12977287470,
+          "84": 16389946266,
+          "85": 16265024348,
+          "87": 13213739765
+        },
+        "no_factor_value": {
+          "850760": 28516113744,
+          "850610": 471969060,
+          "76": 32514037985,
+          "73": 35570171228,
+          "84": 308466940954,
+          "85": 350228414780,
+          "87": 140977707098
+        },
+        "steel_central": 243127.05436139996,
+        "steel_range": [
+          184737.90111079998,
+          309926.1537782
+        ],
+        "direct_central": 1142671.7920010856,
+        "steel_over_direct": 0.2127706801404694
+      },
+      "link_counts": {
+        "ore": {
+          "links": 4,
+          "named": 3,
+          "europe": 3,
+          "china_supply": 0,
+          "china_owner": 0
+        },
+        "ferro-alloys": {
+          "links": 5,
+          "named": 3,
+          "europe": 5,
+          "china_supply": 0,
+          "china_owner": 0
+        },
+        "manganese dioxide": {
+          "links": 6,
+          "named": 6,
+          "europe": 6,
+          "china_supply": 2,
+          "china_owner": 0
+        },
+        "manganese sulphate": {
+          "links": 1,
+          "named": 0,
+          "europe": 1,
+          "china_supply": 0,
+          "china_owner": 0
+        }
+      },
+      "n_links": 16,
+      "n_links_europe": 15,
+      "n_links_china": 2,
+      "ref": {
+        "note": "Figures transcribed on 16 December 2026 from the two EU reference sources (the SCRREEN factsheets and the JRC Raw Materials Information System) and from the two studies they rest on. Shares in percent as printed. Every figure was checked against the saved document.",
+        "sources": {
+          "scrreen_2025": {
+            "title": "SCRREEN3, Factsheet on manganese (temporary version, 2025 edition)",
+            "publisher": "SCRREEN3 project for the European Commission",
+            "url": "https://scrreen3.flexx.camp/factsheet-47?ressourceID=47",
+            "vintage": "averages 2020 to 2024; read 16 December 2026"
+          },
+          "scrreen_2023": {
+            "title": "SCRREEN2, Factsheets update based on the EU Factsheets 2020: Manganese",
+            "publisher": "SCRREEN2 project for the European Commission",
+            "url": "https://scrreen.eu/wp-content/uploads/2023/08/SCRREEN2_factsheets_MANGANESE.pdf",
+            "vintage": "averages 2016 to 2020"
+          },
+          "rmis": {
+            "title": "JRC Raw Materials Information System, country and material profile: manganese (dashboard)",
+            "publisher": "European Commission, Joint Research Centre",
+            "url": "https://rmis.jrc.ec.europa.eu/rmp/Manganese",
+            "vintage": "read 16 December 2026"
+          },
+          "crm_2023": {
+            "title": "Study on the critical raw materials for the EU 2023, final report",
+            "publisher": "European Commission",
+            "url": "https://op.europa.eu/en/publication-detail/-/publication/57318397-fdd4-11ed-a05c-01aa75ed71a1",
+            "vintage": "2023"
+          },
+          "msa_2020": {
+            "title": "Material System Analysis of five battery-related raw materials: cobalt, lithium, manganese, natural graphite, nickel (JRC119950)",
+            "publisher": "European Commission, Joint Research Centre",
+            "url": "https://rmis.jrc.ec.europa.eu/uploads/material_system_analyses_battery_21102020_online.pdf",
+            "vintage": "flows of 2016, EU-27 without the United Kingdom"
+          }
+        },
+        "scrreen_2025": {
+          "extraction": {
+            "global_t": 19854475,
+            "producers": {
+              "South Africa": 35,
+              "Gabon": 21,
+              "Australia": 14,
+              "Ghana": 5,
+              "India": 5,
+              "China": 5,
+              "Brazil": 3,
+              "Cote d'Ivoire": 2
+            },
+            "eu_consumption_t": 180897,
+            "eu_share": 1,
+            "eu_suppliers": {
+              "Gabon": 48,
+              "South Africa": 39,
+              "Brazil": 4,
+              "Romania": 3
+            },
+            "import_reliance": 95,
+            "basis": "manganese content, average 2020 to 2024; EU consumption is apparent consumption from selected trade codes (production + imports - exports)"
+          },
+          "processing": {
+            "global_t": 13545361,
+            "producers": {
+              "China": 66,
+              "India": 9,
+              "Norway": 3,
+              "Malaysia": 3,
+              "Russia": 3,
+              "Japan": 2,
+              "South Korea": 2,
+              "Ukraine": 2
+            },
+            "eu_consumption_t": 869263,
+            "eu_share": 6,
+            "eu_suppliers": {
+              "Norway": 25,
+              "India": 17,
+              "Ukraine": 15,
+              "France": 11,
+              "South Africa": 7,
+              "Spain": 6,
+              "Malaysia": 4,
+              "Slovakia": 3,
+              "Zambia": 3,
+              "South Korea": 3
+            },
+            "import_reliance": 78,
+            "codes": "CN 7202 11, 7202 19, 7202 30, 2820 10",
+            "basis": "manganese content, average 2020 to 2024; suppliers include EU producers (France, Spain, Slovakia)"
+          },
+          "eu_mine_output_t_per_year_2019_2023": 10500,
+          "eu_ore_imports_mn_t_per_year_2019_2024": 212000,
+          "high_purity_china_share_text": "over 90% of which is refined in China",
+          "india_share_third_country_femn_hc_imports": {
+            "2024": 30,
+            "2025": 39
+          },
+          "steel_share_of_use": "approximately 85–90%",
+          "kg_per_tonne_steel": "ranging from 6 to 9 kilograms per tonne of steel. Around 30% of this amount is used in the refining of iron ore, and the remaining 70% is used as an alloy in the final steel product.",
+          "consumption_warning": "It cannot represent an exhaustive view of consumption of materials embedded in other types of imports (semi products, finished products, etc.)."
+        },
+        "scrreen_2023": {
+          "extraction": {
+            "global_t": 18900000,
+            "eu_consumption_t": 270393,
+            "eu_suppliers": {
+              "South Africa": 42,
+              "Gabon": 40,
+              "Brazil": 8,
+              "Ukraine": 4,
+              "Australia": 1
+            },
+            "import_reliance": 97,
+            "basis": "average 2016 to 2020"
+          },
+          "processing": {
+            "global_t": 13500000,
+            "eu_consumption_t": 1034198,
+            "eu_suppliers": {
+              "Norway": 32,
+              "Ukraine": 29,
+              "South Africa": 15,
+              "India": 8,
+              "Malaysia": 5
+            },
+            "import_reliance": 66,
+            "basis": "average 2016 to 2020"
+          },
+          "end_uses_eu": {
+            "building and construction": 43,
+            "transportation": 20,
+            "engineering": 17,
+            "metalware": 14,
+            "batteries": 2,
+            "domestic appliances": 2,
+            "other": 2
+          },
+          "eol_rir": 9
+        },
+        "rmis": {
+          "import_reliance_extraction": 96,
+          "import_reliance_processing": 61,
+          "eu_sourcing_extraction": {
+            "South Africa": 41,
+            "Gabon": 39,
+            "Brazil": 8
+          },
+          "eu_sourcing_processing": {
+            "Norway": 21,
+            "Ukraine": 19,
+            "Spain": 14
+          },
+          "eol_rir": 9,
+          "eol_rir_source": "MSA 2020, reference year 2016",
+          "uses": {
+            "Construction": 43,
+            "Transportation": 20,
+            "Engineering": 17,
+            "Metalware": 14,
+            "Other": 6
+          },
+          "world_primary_2022_mt": 20.284,
+          "top_eu_primary_producer_2022": "Romania",
+          "top_eu_refined_producer_2022": "Italy"
+        },
+        "crm_2023": {
+          "import_reliance_extraction": 96,
+          "eol_rir": 9,
+          "eu_sourcing_extraction_leader": "South Africa 41%",
+          "processing_world": {
+            "China": 58.2,
+            "India": 13.1,
+            "Ukraine": 4.4,
+            "Norway": 3.4,
+            "Japan": 2.8,
+            "South Korea": 2.7,
+            "Malaysia": 2.4,
+            "South Africa": 2.1
+          }
+        },
+        "msa_2020": {
+          "year": 2016,
+          "unit": "thousand tonnes of manganese",
+          "eu_extraction_kt": 296,
+          "ore_imports_kt": 565,
+          "processed_output_kt": 697,
+          "processed_output_split_kt": {
+            "ferromanganese": 220,
+            "silicomanganese": 159,
+            "manganese oxide": 20,
+            "pig iron": 298
+          },
+          "processed_imports_kt": 704,
+          "processed_exports_kt": 93,
+          "functional_recycling_kt": 170,
+          "collection_rate": 75,
+          "eol_rr": 40,
+          "eol_rir": 9,
+          "self_sufficiency_extraction": 31,
+          "self_sufficiency_processing": 45
+        }
+      },
+      "plants": {
+        "note": "Plants in the EU and Norway that make a manganese product, as found in documents opened on 16 December 2026. Capacity is never output. The ferro-alloy plants are also in the register of the steel alloying metals note, which keeps their energy-price curtailments of 2021 to 2023.",
+        "sources": {
+          "eramet_urd_2025": {
+            "title": "Eramet, Universal Registration Document 2025",
+            "url": "https://www.eramet.com/wp-content/uploads/2026/04/2026-Eramet-URD-2025-EN.pdf"
+          },
+          "eramet_norway_about": {
+            "title": "Eramet Norway, About us",
+            "url": "https://norway.eramet.com/en/about-us/"
+          },
+          "safeguard_2025": {
+            "title": "Commission Implementing Regulation (EU) 2025/2351 (ferro-alloys safeguard)",
+            "url": "http://publications.europa.eu/resource/celex/32025R2351"
+          },
+          "emd_provisional": {
+            "title": "Commission Implementing Regulation (EU) 2023/2120 (provisional anti-dumping duty, EMD)",
+            "url": "http://publications.europa.eu/resource/celex/32023R2120"
+          },
+          "autlan_emd": {
+            "title": "Autlán, Autlán EMD",
+            "url": "https://www.autlan.com.mx/negocios/autlan-emd/"
+          },
+          "vibrantz_2023": {
+            "title": "Vibrantz Technologies, press release of 19 July 2023",
+            "url": "https://vibrantz.com/press/vibrantz-technologies-scales-up-high-purity-manganese-sulfate-for-north-american-lithium-ion-battery-market/"
+          },
+          "emn_pea_2026": {
+            "title": "Euro Manganese, Preliminary Economic Assessment release of 14 May 2026 (as republished by finanznachrichten.de)",
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-05/68491778-euro-manganese-inc-euro-manganese-announces-positive-preliminary-economic-assessment-296.htm"
+          },
+          "scrreen_2025": {
+            "title": "SCRREEN3, Factsheet on manganese, 2025",
+            "url": "https://scrreen3.flexx.camp/factsheet-47?ressourceID=47"
+          }
+        },
+        "plants": [
+          {
+            "stage": "Ore",
+            "operator": "Mines in Bulgaria and Romania (operators not named in the source)",
+            "place": "Bulgaria, Romania",
+            "country": "EU",
+            "product": "manganese ore",
+            "status": "Operating. Hungary's Úrkút mine ceased mining in 2017.",
+            "capacity": "not published",
+            "output": "about 10.5 thousand tonnes a year on average in 2019 to 2023 (EU total; the source does not say whether gross or content)",
+            "feed": "own deposits",
+            "class": "official study",
+            "sources": [
+              "scrreen_2025"
+            ]
+          },
+          {
+            "stage": "Ferro-alloys",
+            "operator": "Eramet Norway",
+            "place": "Sauda, Porsgrunn, Kvinesdal",
+            "country": "Norway (EEA)",
+            "product": "ferromanganese (high, medium and low carbon), silicomanganese",
+            "status": "Operating; relining of the Sauda furnace planned for the end of 2026 (company).",
+            "capacity": "555,000 t a year: Sauda 220,000, Porsgrunn 170,000, Kvinesdal 165,000 (company)",
+            "output": "not published by plant in the documents read; the group made 653,000 t of manganese alloys in 2025 at all its plants, including France, the United States and Gabon (company)",
+            "feed": "close to 1 million tonnes of ore a year, more than 50% from the group's Comilog mine in Gabon (company)",
+            "class": "company statement",
+            "sources": [
+              "eramet_urd_2025",
+              "eramet_norway_about"
+            ]
+          },
+          {
+            "stage": "Ferro-alloys",
+            "operator": "Comilog Dunkerque (Eramet group)",
+            "place": "Dunkirk",
+            "country": "France",
+            "product": "silicomanganese",
+            "status": "Furnace rebuilt; restart begun early in 2025, postponed after a major incident at the end of September 2025; recommissioning expected to continue in 2026 (company).",
+            "capacity": "80,000 t a year (company)",
+            "output": "not published",
+            "feed": "not stated in the documents read",
+            "class": "company statement",
+            "sources": [
+              "eramet_urd_2025"
+            ]
+          },
+          {
+            "stage": "Ferro-alloys",
+            "operator": "Seven Union producers of the ferro-alloys under the safeguard: Ferroglobe, OFZ, Realloys, Xeal, TDR Legure, Comilog, ASK Metallurgy",
+            "place": "France, Germany, Poland, Slovakia, Spain",
+            "country": "EU",
+            "product": "ferro-manganese, ferro-silico-manganese, ferro-silicon, ferro-silico-magnesium together",
+            "status": "The regulator found serious injury; quotas from 18 November 2025 to 17 November 2028.",
+            "capacity": "1,102,794 t in 2019, 947,203 t in 2024 (all the ferro-alloys together)",
+            "output": "616,707 t in 2019, 351,540 t in 2024 (all the ferro-alloys together)",
+            "feed": "not stated",
+            "class": "regulator's finding",
+            "sources": [
+              "safeguard_2025"
+            ]
+          },
+          {
+            "stage": "Manganese dioxide",
+            "operator": "Tosoh Hellas",
+            "place": "Sindos",
+            "country": "Greece",
+            "product": "electrolytic manganese dioxide",
+            "status": "Operating in 2022; one of the two Union producers, together 100% of Union production (regulator).",
+            "capacity": "not published (confidential in the regulation)",
+            "output": "the two Union producers together: [25.0 to 27.0] million kg in 2022 (regulator, range)",
+            "feed": "not stated",
+            "class": "regulator's finding",
+            "sources": [
+              "emd_provisional"
+            ]
+          },
+          {
+            "stage": "Manganese dioxide",
+            "operator": "Autlan EMD (Compañía Minera Autlán, Mexico)",
+            "place": "Oñati",
+            "country": "Spain",
+            "product": "electrolytic manganese dioxide",
+            "status": "Operating; the complainant in the anti-dumping case of 2023. The owner calls it the second largest EMD producer in Europe (company).",
+            "capacity": "not published",
+            "output": "included in the Union total above",
+            "feed": "not stated",
+            "class": "regulator's finding; company statement",
+            "sources": [
+              "emd_provisional",
+              "autlan_emd"
+            ]
+          },
+          {
+            "stage": "Manganese sulphate",
+            "operator": "Vibrantz Technologies",
+            "place": "Saint-Ghislain",
+            "country": "Belgium",
+            "product": "high-purity manganese sulphate and other manganese chemicals",
+            "status": "Producing in July 2023 (company).",
+            "capacity": "not published for Belgium",
+            "output": "not published",
+            "feed": "manganese ore under a ten-year agreement with Eramet announced in December 2023 (trade press; the plant supplied is not named)",
+            "class": "company statement",
+            "sources": [
+              "vibrantz_2023"
+            ]
+          },
+          {
+            "stage": "Manganese metal and sulphate",
+            "operator": "Euro Manganese (Mangan Chvaletice)",
+            "place": "Chvaletice",
+            "country": "Czechia",
+            "product": "high-purity manganese metal and sulphate, to be made from tailings at the site",
+            "status": "Project. Preliminary economic assessment of 14 May 2026 assumes a start of production in 2032; full feasibility study targeted for the first half of 2027. Strategic Project under the Critical Raw Materials Act (company).",
+            "capacity": "planned: 50,000 t a year of high-purity metal with full conversion to 150,000 t of high-purity sulphate; first phase at 50% (company)",
+            "output": "none",
+            "feed": "tailings at the site",
+            "class": "company statement (plan)",
+            "sources": [
+              "emn_pea_2026"
+            ]
+          }
+        ]
+      },
+      "customs_lines": {
+        "note": "The finest customs split of each manganese line, read on 16 December 2026. EU: Combined Nomenclature 2026 (Commission Implementing Regulation (EU) 2025/1926); TARIC: the Commission's TARIC consultation (codes listed; the descriptions are filled by a script the plain fetch cannot run, so only descriptions found in legal acts are given); US: Census Bureau import code file 2026; Japan: Customs Tariff Schedule of 1 April 2026; China: the 10-digit schedule could not be read (the look-up site answered with an error).",
+        "sources": {
+          "cn2026": {
+            "title": "Commission Implementing Regulation (EU) 2025/1926 amending Annex I to Council Regulation (EEC) No 2658/87 (Combined Nomenclature 2026)",
+            "url": "http://publications.europa.eu/resource/celex/32025R1926"
+          },
+          "taric": {
+            "title": "European Commission, TARIC consultation",
+            "url": "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en"
+          },
+          "census": {
+            "title": "US Census Bureau, import code descriptions (imp-code file), 2026",
+            "url": "https://www.census.gov/foreign-trade/schedules/b/2026/imp-code.txt"
+          },
+          "japan": {
+            "title": "Japan Customs, Customs Tariff Schedule of Japan, 1 April 2026, chapters 26, 28, 72 and 81",
+            "url": "https://www.customs.go.jp/english/tariff/2026_04_01/index.htm"
+          },
+          "emd_provisional": {
+            "title": "Commission Implementing Regulation (EU) 2023/2120",
+            "url": "http://publications.europa.eu/resource/celex/32023R2120"
+          }
+        },
+        "lines": [
+          {
+            "product": "Manganese ore",
+            "hs6": "2602.00",
+            "hs_text": "Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20 % or more, calculated on the dry weight",
+            "cn8": "2602 00 00 (one line)",
+            "taric10": "2602 00 00 00 (no split)",
+            "us_hts10": "2602.00.0040 (less than 47% manganese, dry weight); 2602.00.0060 (47% or more); both report manganese content in kg",
+            "japan9": "2602.00-010 (more than 39% manganese, dry weight); -019 (other); -090 (ferruginous ores)",
+            "china10": "not read",
+            "still_mixes": "Manganese ores and concentrates of every grade, with ferruginous ores included from 20% manganese on the dry weight; metallurgical, chemical and battery feed, ore and sinter. The EU line gives mass only; the US and Japanese lines split by grade, and the US records the manganese content."
+          },
+          {
+            "product": "Ferromanganese, over 2% carbon",
+            "hs6": "7202.11",
+            "hs_text": "Ferro-manganese: Containing by weight more than 2 % of carbon",
+            "cn8": "7202 11 20 (granulometry not exceeding 5 mm and manganese content exceeding 65%); 7202 11 80 (other)",
+            "taric10": "7202 11 20 00; 7202 11 80 00 (no further split)",
+            "us_hts10": "7202.11.1000 (over 2% but not over 4% carbon); 7202.11.5000 (over 4% carbon); content reported",
+            "japan9": "7202.11-000 (no split)",
+            "china10": "not read",
+            "still_mixes": "High-carbon and medium-carbon grades above 2% carbon, with manganese from about 65% to 80%; the EU splits off one class, pieces of 5 mm or less with more than 65% manganese (7202 11 20), and puts every other size and grade in 7202 11 80."
+          },
+          {
+            "product": "Ferromanganese, 2% carbon or less",
+            "hs6": "7202.19",
+            "hs_text": "Ferro-manganese: Other",
+            "cn8": "7202 19 00 (one line)",
+            "taric10": "7202 19 00 00 (no split)",
+            "us_hts10": "7202.19.1000 (not over 1% carbon); 7202.19.5000 (over 1% but not over 2% carbon); content reported",
+            "japan9": "7202.19-000 (no split)",
+            "china10": "not read",
+            "still_mixes": "Medium- and low-carbon refined grades together."
+          },
+          {
+            "product": "Ferro-silico-manganese",
+            "hs6": "7202.30",
+            "hs_text": "Ferro-silico-manganese",
+            "cn8": "7202 30 00 (one line)",
+            "taric10": "7202 30 00 00 (no split)",
+            "us_hts10": "7202.30.0060 (not more than 0.10% carbon); 7202.30.0090 (other); content reported",
+            "japan9": "7202.30-000 (no split)",
+            "china10": "not read",
+            "still_mixes": "Standard and low-carbon grades together."
+          },
+          {
+            "product": "Manganese metal",
+            "hs6": "8111.00",
+            "hs_text": "Manganese and articles thereof, including waste and scrap",
+            "cn8": "8111 00 11 (unwrought manganese; powders); 8111 00 19 (waste and scrap); 8111 00 90 (other)",
+            "taric10": "8111 00 11 00; 8111 00 19 00; 8111 00 90 00 (no further split)",
+            "us_hts10": "8111.00.3000 (waste and scrap); 8111.00.4700 (unwrought flake, at least 99.5% manganese); 8111.00.4910 (unwrought powder, at least 99.5%); 8111.00.4990 (unwrought, other); 8111.00.6000 (wrought)",
+            "japan9": "8111.00-000 (no split)",
+            "china10": "not read",
+            "still_mixes": "The EU line 8111 00 11 holds electrolytic flake, other unwrought metal and powders together, with no purity split; the US schedule separates flake and powder of 99.5% or more."
+          },
+          {
+            "product": "Manganese dioxide",
+            "hs6": "2820.10",
+            "hs_text": "Manganese dioxide",
+            "cn8": "2820 10 00 (one line)",
+            "taric10": "2820 10 00 10 (electrolytic manganese dioxides, not heat-treated after the electrolytic process, as defined in Regulation (EU) 2023/2120); 2820 10 00 90 (other)",
+            "us_hts10": "2820.10.0000 (no split)",
+            "japan9": "2820.10-000 (no split)",
+            "china10": "not read",
+            "still_mixes": "Natural ground, chemical and electrolytic dioxide in one CN line; TARIC separates the electrolytic kind, but Eurostat publishes CN8 only. The Commission itself estimated EMD imports from the line by origin."
+          },
+          {
+            "product": "Manganese sulphate",
+            "hs6": "2833.29",
+            "hs_text": "Sulphates: Other",
+            "cn8": "2833 29 80 (other sulphates; residual line)",
+            "taric10": "2833 29 80 20; 2833 29 80 40; 2833 29 80 80 (descriptions not readable by plain fetch)",
+            "us_hts10": "2833.29.5110 (other sulfates, of manganese); 2833.29.5190 (other)",
+            "japan9": "2833.29-900 (other, after zinc)",
+            "china10": "not read",
+            "still_mixes": "Manganese sulphate of every grade sits in a residual EU line with other sulphates; the United States has a manganese line, but not by grade, so battery-grade sulphate is not separated anywhere in the schedules read."
+          },
+          {
+            "product": "NMC cathode material",
+            "hs6": "2841.90",
+            "hs_text": "Other salts of oxometallic or peroxometallic acids: Other",
+            "cn8": "2841 90 40 (lithium nickel manganese cobalt oxides, from 1 January 2026)",
+            "taric10": "2841 90 40 00",
+            "us_hts10": "2841.90.5000 (salts of oxometallic or peroxometallic acids, nesoi)",
+            "japan9": "2841.90-090 (other)",
+            "china10": "not read",
+            "still_mixes": "Every nickel-manganese-cobalt ratio together, so the manganese content ranges from about 6% to 19% of the mass."
+          }
+        ]
+      },
+      "three_layers": [
+        {
+          "stage": "Ore",
+          "line": "CN 2602 00 00",
+          "layer1": {
+            "text": "South Africa 40%, Gabon 25%; China 4%",
+            "basis": "2024, manganese content of mine output, share of the world total (USGS; official statistic)"
+          },
+          "layer2": {
+            "text": "South Africa 47% and Gabon 39% of the mass; of the manganese in it (Modelled) Gabon 50%, South Africa 39%; China under 0.1%",
+            "basis": "2025, EU-27 imports from outside the EU, 684,579 tonnes of ore (Eurostat; official statistic)"
+          },
+          "layer3": {
+            "links": 4,
+            "named": 3,
+            "europe": 3,
+            "china_supply": 0,
+            "china_owner": 0
+          }
+        },
+        {
+          "stage": "Ferromanganese and ferro-silico-manganese",
+          "line": "CN 7202 11 20, 7202 11 80, 7202 19 00, 7202 30 00",
+          "layer1": {
+            "text": "China 69%, India 8%",
+            "basis": "2023, gross weight of output, share of the world total without the United States (USGS; official statistic)"
+          },
+          "layer2": {
+            "text": "of the manganese in them (Modelled) Norway 35%, India 32%; China under 0.1% of the mass",
+            "basis": "2025, EU-27 imports from outside the EU, 1,012,501 tonnes of alloy (Eurostat; official statistic)"
+          },
+          "layer3": {
+            "links": 5,
+            "named": 3,
+            "europe": 5,
+            "china_supply": 0,
+            "china_owner": 0
+          }
+        },
+        {
+          "stage": "Manganese metal",
+          "line": "CN 8111 00 11",
+          "layer1": {
+            "text": "China 68% of world exports under 8111.00; no production share found",
+            "basis": "2024, customs net weight (BACI); the industry association calls production \"mostly Chinese\""
+          },
+          "layer2": {
+            "text": "China 93.9% of the mass",
+            "basis": "2025, EU-27 imports from outside the EU, 109,775 tonnes (Eurostat; official statistic)"
+          },
+          "layer3": {
+            "links": 0,
+            "named": 0,
+            "europe": 0,
+            "china_supply": 0,
+            "china_owner": 0
+          }
+        },
+        {
+          "stage": "Manganese dioxide",
+          "line": "CN 2820 10 00 (TARIC 2820 10 00 10 for the electrolytic kind)",
+          "layer1": {
+            "text": "no world production share found",
+            "basis": "the EU regulator gives Union figures only"
+          },
+          "layer2": {
+            "text": "China 50% of the mass",
+            "basis": "2025, EU-27 imports from outside the EU, 5,200 tonnes, every kind of dioxide (Eurostat; official statistic)"
+          },
+          "layer3": {
+            "links": 6,
+            "named": 6,
+            "europe": 6,
+            "china_supply": 2,
+            "china_owner": 0
+          }
+        },
+        {
+          "stage": "High-purity manganese sulphate",
+          "line": "inside CN 2833 29 80",
+          "layer1": {
+            "text": "China 95%",
+            "basis": "2024, output of about 90 thousand tonnes (IEA, resting on a market consultancy; estimate)"
+          },
+          "layer2": {
+            "text": "not measurable: the line is a basket of other sulphates",
+            "basis": "the basket held 480,532 tonnes in 2025, 24% of it from China"
+          },
+          "layer3": {
+            "links": 1,
+            "named": 0,
+            "europe": 1,
+            "china_supply": 0,
+            "china_owner": 0
+          }
+        }
+      ]
+    }
   }
 }

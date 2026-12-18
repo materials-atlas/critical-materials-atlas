@@ -1,0 +1,115 @@
+{
+ "note": "The finest customs split of each manganese line, read on 16 December 2026. EU: Combined Nomenclature 2026 (Commission Implementing Regulation (EU) 2025/1926); TARIC: the Commission's TARIC consultation (codes listed; the descriptions are filled by a script the plain fetch cannot run, so only descriptions found in legal acts are given); US: Census Bureau import code file 2026; Japan: Customs Tariff Schedule of 1 April 2026; China: the 10-digit schedule could not be read (the look-up site answered with an error).",
+ "sources": {
+  "cn2026": {
+   "title": "Commission Implementing Regulation (EU) 2025/1926 amending Annex I to Council Regulation (EEC) No 2658/87 (Combined Nomenclature 2026)",
+   "url": "http://publications.europa.eu/resource/celex/32025R1926"
+  },
+  "taric": {
+   "title": "European Commission, TARIC consultation",
+   "url": "https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en"
+  },
+  "census": {
+   "title": "US Census Bureau, import code descriptions (imp-code file), 2026",
+   "url": "https://www.census.gov/foreign-trade/schedules/b/2026/imp-code.txt"
+  },
+  "japan": {
+   "title": "Japan Customs, Customs Tariff Schedule of Japan, 1 April 2026, chapters 26, 28, 72 and 81",
+   "url": "https://www.customs.go.jp/english/tariff/2026_04_01/index.htm"
+  },
+  "emd_provisional": {
+   "title": "Commission Implementing Regulation (EU) 2023/2120",
+   "url": "http://publications.europa.eu/resource/celex/32023R2120"
+  }
+ },
+ "lines": [
+  {
+   "product": "Manganese ore",
+   "hs6": "2602.00",
+   "hs_text": "Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20 % or more, calculated on the dry weight",
+   "cn8": "2602 00 00 (one line)",
+   "taric10": "2602 00 00 00 (no split)",
+   "us_hts10": "2602.00.0040 (less than 47% manganese, dry weight); 2602.00.0060 (47% or more); both report manganese content in kg",
+   "japan9": "2602.00-010 (more than 39% manganese, dry weight); -019 (other); -090 (ferruginous ores)",
+   "china10": "not read",
+   "still_mixes": "Manganese ores and concentrates of every grade, with ferruginous ores included from 20% manganese on the dry weight; metallurgical, chemical and battery feed, ore and sinter. The EU line gives mass only; the US and Japanese lines split by grade, and the US records the manganese content."
+  },
+  {
+   "product": "Ferromanganese, over 2% carbon",
+   "hs6": "7202.11",
+   "hs_text": "Ferro-manganese: Containing by weight more than 2 % of carbon",
+   "cn8": "7202 11 20 (granulometry not exceeding 5 mm and manganese content exceeding 65%); 7202 11 80 (other)",
+   "taric10": "7202 11 20 00; 7202 11 80 00 (no further split)",
+   "us_hts10": "7202.11.1000 (over 2% but not over 4% carbon); 7202.11.5000 (over 4% carbon); content reported",
+   "japan9": "7202.11-000 (no split)",
+   "china10": "not read",
+   "still_mixes": "High-carbon and medium-carbon grades above 2% carbon, with manganese from about 65% to 80%; the EU splits off one class, pieces of 5 mm or less with more than 65% manganese (7202 11 20), and puts every other size and grade in 7202 11 80."
+  },
+  {
+   "product": "Ferromanganese, 2% carbon or less",
+   "hs6": "7202.19",
+   "hs_text": "Ferro-manganese: Other",
+   "cn8": "7202 19 00 (one line)",
+   "taric10": "7202 19 00 00 (no split)",
+   "us_hts10": "7202.19.1000 (not over 1% carbon); 7202.19.5000 (over 1% but not over 2% carbon); content reported",
+   "japan9": "7202.19-000 (no split)",
+   "china10": "not read",
+   "still_mixes": "Medium- and low-carbon refined grades together."
+  },
+  {
+   "product": "Ferro-silico-manganese",
+   "hs6": "7202.30",
+   "hs_text": "Ferro-silico-manganese",
+   "cn8": "7202 30 00 (one line)",
+   "taric10": "7202 30 00 00 (no split)",
+   "us_hts10": "7202.30.0060 (not more than 0.10% carbon); 7202.30.0090 (other); content reported",
+   "japan9": "7202.30-000 (no split)",
+   "china10": "not read",
+   "still_mixes": "Standard and low-carbon grades together."
+  },
+  {
+   "product": "Manganese metal",
+   "hs6": "8111.00",
+   "hs_text": "Manganese and articles thereof, including waste and scrap",
+   "cn8": "8111 00 11 (unwrought manganese; powders); 8111 00 19 (waste and scrap); 8111 00 90 (other)",
+   "taric10": "8111 00 11 00; 8111 00 19 00; 8111 00 90 00 (no further split)",
+   "us_hts10": "8111.00.3000 (waste and scrap); 8111.00.4700 (unwrought flake, at least 99.5% manganese); 8111.00.4910 (unwrought powder, at least 99.5%); 8111.00.4990 (unwrought, other); 8111.00.6000 (wrought)",
+   "japan9": "8111.00-000 (no split)",
+   "china10": "not read",
+   "still_mixes": "The EU line 8111 00 11 holds electrolytic flake, other unwrought metal and powders together, with no purity split; the US schedule separates flake and powder of 99.5% or more."
+  },
+  {
+   "product": "Manganese dioxide",
+   "hs6": "2820.10",
+   "hs_text": "Manganese dioxide",
+   "cn8": "2820 10 00 (one line)",
+   "taric10": "2820 10 00 10 (electrolytic manganese dioxides, not heat-treated after the electrolytic process, as defined in Regulation (EU) 2023/2120); 2820 10 00 90 (other)",
+   "us_hts10": "2820.10.0000 (no split)",
+   "japan9": "2820.10-000 (no split)",
+   "china10": "not read",
+   "still_mixes": "Natural ground, chemical and electrolytic dioxide in one CN line; TARIC separates the electrolytic kind, but Eurostat publishes CN8 only. The Commission itself estimated EMD imports from the line by origin."
+  },
+  {
+   "product": "Manganese sulphate",
+   "hs6": "2833.29",
+   "hs_text": "Sulphates: Other",
+   "cn8": "2833 29 80 (other sulphates; residual line)",
+   "taric10": "2833 29 80 20; 2833 29 80 40; 2833 29 80 80 (descriptions not readable by plain fetch)",
+   "us_hts10": "2833.29.5110 (other sulfates, of manganese); 2833.29.5190 (other)",
+   "japan9": "2833.29-900 (other, after zinc)",
+   "china10": "not read",
+   "still_mixes": "Manganese sulphate of every grade sits in a residual EU line with other sulphates; the United States has a manganese line, but not by grade, so battery-grade sulphate is not separated anywhere in the schedules read."
+  },
+  {
+   "product": "NMC cathode material",
+   "hs6": "2841.90",
+   "hs_text": "Other salts of oxometallic or peroxometallic acids: Other",
+   "cn8": "2841 90 40 (lithium nickel manganese cobalt oxides, from 1 January 2026)",
+   "taric10": "2841 90 40 00",
+   "us_hts10": "2841.90.5000 (salts of oxometallic or peroxometallic acids, nesoi)",
+   "japan9": "2841.90-090 (other)",
+   "china10": "not read",
+   "still_mixes": "Every nickel-manganese-cobalt ratio together, so the manganese content ranges from about 6% to 19% of the mass."
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "note": "Figures and quotations for Europe's own record of tin, transcribed on 16 December 2026 from documents saved outside the repository. Trade and PRODCOM series are not typed here: they are read from the CSV and JSON files beside this one.",
+ "sources": {
+  "comext": {
+   "title": "Eurostat Comext, EU trade since 1988 by CN8 (dataset DS-045409), monthly bulk files full_v2_YYYYMM",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/files/?file=comext/COMEXT_DATA/PRODUCTS/",
+   "vintage": "files downloaded 16 December 2026 (Eurostat update of that day), January 2019 to October 2026"
+  },
+  "prodcom": {
+   "title": "Eurostat PRODCOM, sold production, datasets DS-059358 (to 2024) and DS-059367 (from 2025)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/DS-059358/default/table",
+   "vintage": "read 16 December 2026, Eurostat update of 15 December 2026"
+  },
+  "scrreen": {
+   "title": "SCRREEN2, Factsheets updates based on the EU factsheets 2020: Tin (EU Horizon 2020 project, grant 958211)",
+   "url": "https://scrreen.eu/wp-content/uploads/2023/08/SCRREEN2_factsheets_TIN.pdf",
+   "vintage": "2023, data mostly 2016 to 2020"
+  },
+  "rmis": {
+   "title": "European Commission, Joint Research Centre, Raw Materials Information System: tin profile (dashboard, production and recycling blocks)",
+   "url": "https://rmis.jrc.ec.europa.eu/rmp/Tin",
+   "vintage": "read 16 December 2026; refined output by member state to 2021"
+  },
+  "aurubis_ar": {
+   "title": "Aurubis AG, Annual Report 2024/25",
+   "url": "https://annualreport2024-25.aurubis.com/fileadmin/static/pdf_en/Aurubis-AR-24-25-Complete-report.pdf",
+   "vintage": "fiscal year October 2024 to September 2025"
+  },
+  "aurubis_release": {
+   "title": "Aurubis AG, Company Release Fiscal Year 2023/24",
+   "url": "https://aurubis.com/dam/jcr:b658e65d-6d52-467b-9c1a-c553765ffb62/Aurubis_Company%20Release_FY%202023_24.pdf",
+   "vintage": "December 2024"
+  },
+  "aurubis_lca": {
+   "title": "Aurubis, 2024 Report, Life Cycle Assessment of Aurubis Tin",
+   "url": "https://aurubis.com/dam/jcr:f736b931-bf29-4a6b-a5ca-85c38f278ce0/Aurubis_Report%20LCA%20Tin%202024.pdf",
+   "vintage": "2024, data for 2023"
+  },
+  "fenix_dd": {
+   "title": "Fenix Metals Sp. z o.o., Due Diligence Report",
+   "url": "https://fenixmetals.com/wp-content/uploads/2026/10/Due-Diligence-Report-2026-05-26.pdf",
+   "vintage": "26 May 2026"
+  },
+  "fenix_about": {
+   "title": "Fenix Metals, About us (company web page)",
+   "url": "https://fenixmetals.com/about-us/",
+   "vintage": "read 16 December 2026"
+  },
+  "paih_luna": {
+   "title": "Polish Investment and Trade Agency (PAIH), LuNa Smelter in Kigali is a success of a Polish investment on the African market",
+   "url": "https://www.paih.gov.pl/en/luna-smelter-in-kigali-is-a-success-of-a-polish-investment-on-the-african-market/",
+   "vintage": "read 16 December 2026"
+  },
+  "nokia_cmr": {
+   "title": "Nokia Corporation, Conflict Minerals Report 2022 (smelter list)",
+   "url": "https://nokia.com/sites/default/files/2023-05/conflict-minerals-report-2022.pdf",
+   "vintage": "May 2023, calendar year 2022"
+  },
+  "eu_2025_81": {
+   "title": "Commission Implementing Regulation (EU) 2025/81 imposing a provisional anti-dumping duty on imports of tinplated products originating in China",
+   "url": "http://publications.europa.eu/resource/celex/32025R0081",
+   "vintage": "January 2025; investigation period April 2023 to March 2024"
+  },
+  "eu_2017_821": {
+   "title": "Regulation (EU) 2017/821, supply chain due diligence obligations for Union importers of tin, tantalum and tungsten, their ores, and gold",
+   "url": "http://publications.europa.eu/resource/celex/32017R0821",
+   "vintage": "17 May 2017, importer obligations from 1 January 2021"
+  },
+  "taric": {
+   "title": "Combined Nomenclature and TARIC as served by the UK Online Tariff for Northern Ireland (XI), chapter 80 notes and commodity pages",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/api/v2/chapters/80",
+   "vintage": "read 16 December 2026"
+  },
+  "us_hts": {
+   "title": "US Census Bureau, import commodity code file (HTS 10-digit), 2026",
+   "url": "https://www.census.gov/foreign-trade/schedules/b/2026/imp-code.txt",
+   "vintage": "2026"
+  },
+  "jp_tariff": {
+   "title": "Japan Customs, Customs Tariff Schedules of Japan, chapters 26 and 80",
+   "url": "https://www.customs.go.jp/english/tariff/2026_12_03/data/e_80.htm",
+   "vintage": "tariff schedule of 3 December 2026"
+  },
+  "cn_tariff": {
+   "title": "Customs Tariff of the People's Republic of China (2026), Ministry of Finance",
+   "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251231_3981044.htm",
+   "vintage": "31 December 2025, in force 2026"
+  },
+  "iea_pvps_lci": {
+   "title": "IEA PVPS Task 12, Life Cycle Inventories of Photovoltaic Systems, report T12-33:2026",
+   "url": "https://iea-pvps.org/wp-content/uploads/2026/07/IEA-PVPS-T12-33-2026-REPORT-LCI-2026.pdf",
+   "vintage": "July 2026"
+  },
+  "tk_packaging": {
+   "title": "thyssenkrupp Rasselstein, Product range rasselstein packaging steel",
+   "url": "https://www.thyssenkrupp-steel.com/media/content_1/branchen/product_range_packaging_steel_thyssenkrupp.pdf",
+   "vintage": "read 16 December 2026"
+  }
+ },
+ "scrreen": {
+  "eu_consumption_t": 49000,
+  "eu_consumption_period": "2016-2020 average",
+  "eu_consumption_locator": "Table 1, p. 3",
+  "apparent_consumption_refined_t": 48900,
+  "apparent_consumption_locator": "p. 15 (CN 8001 10 00 and PRODCOM 24.43.13.30)",
+  "import_reliance": 0.727,
+  "import_reliance_period": "2008-2020",
+  "import_reliance_locator": "p. 16",
+  "import_reliance_table": 0.73,
+  "eu_suppliers": {
+   "Indonesia": 0.46,
+   "Peru": 0.15,
+   "Malaysia": 0.09
+  },
+  "eu_suppliers_locator": "Table 1, p. 3 (2016-2020 average)",
+  "eu_refined_production_kt": [
+   13,
+   14
+  ],
+  "eu_refined_imports_kt": [
+   34.6,
+   41.5
+  ],
+  "eu_refined_locator": "p. 21 (2016-2020, 'using non-primary resources')",
+  "eu_mine_t": 153,
+  "eu_mine_locator": "p. 23 (annual average; Portugal 92 t, Spain 62 t)",
+  "eol_rir": 0.307,
+  "eol_rir_year": 2016,
+  "eol_rir_locator": "p. 5 and p. 25 (ITRI 2016, 2017)",
+  "eol_rr_tinplate": 0.65,
+  "eol_rr_solder_electronics": 0.4,
+  "eol_rr_locator": "p. 5",
+  "uses": {
+   "solders": 0.47,
+   "chemicals": 0.18,
+   "tinplate": 0.13,
+   "lead-acid batteries": 0.06,
+   "copper alloys": 0.06
+  },
+  "uses_locator": "Table 2, p. 5",
+  "concentrate_tin": 0.7,
+  "concentrate_locator": "p. 27 (Geoscience Australia 2016)",
+  "tinplate_tin": [
+   0.005,
+   0.02
+  ],
+  "tinplate_locator": "p. 25 (Su et al. 2017)",
+  "solder_leadfree_tin": 0.95,
+  "solder_tinlead_tin": 0.6,
+  "solder_leadfree_share": 0.7,
+  "solder_locator": "p. 17",
+  "battery_grid_tin_max": 0.016,
+  "battery_strap_tin_max": 0.02,
+  "battery_locator": "p. 18",
+  "quote_nonprimary": "EU imports and production of refined tin (using non-primary resources) in the period 2016-2020 range between 34.6-41.5 thousand tonnes and about 13-14 thousand tonnes, respectively (Eurostat, 2021).",
+  "quote_tinplate": "Global tinned steel sheet consumption is more than 18 Mtonnes, in which the average tin content is approximately 0.5–2 wt.%.",
+  "quote_solder": "Under regulatory pressure, mainly from Europe, 70 % of solders are now lead-free tin alloys with 95 % tin content. A residual amount of tin-lead solders with 60 % tin are still used in mainly industrial markets"
+ },
+ "rmis": {
+  "refined_by_member_t": {
+   "2015": {
+    "Belgium": 8788,
+    "Poland": 2059,
+    "Spain": 10
+   },
+   "2016": {
+    "Belgium": 8474,
+    "Poland": 2903,
+    "Spain": 7
+   },
+   "2017": {
+    "Belgium": 9652,
+    "Poland": 3380,
+    "Spain": 24,
+    "Greece": 50
+   },
+   "2018": {
+    "Belgium": 9329,
+    "Poland": 3817,
+    "Spain": 81,
+    "Greece": 50
+   },
+   "2019": {
+    "Belgium": 9296,
+    "Poland": 4099,
+    "Spain": 101
+   },
+   "2020": {
+    "Belgium": 8980,
+    "Poland": 3915,
+    "Spain": 50
+   },
+   "2021": {
+    "Belgium": 9998,
+    "Poland": 4617,
+    "Spain": 50
+   }
+  },
+  "world_refined_2021_t": 382979,
+  "world_refined_2022_t": 389050,
+  "mine_by_member_t": {
+   "2019": {
+    "Spain": 101,
+    "Portugal": 108
+   },
+   "2020": {
+    "Spain": 115,
+    "Portugal": 104
+   },
+   "2021": {
+    "Spain": 220,
+    "Portugal": 60
+   }
+  },
+  "import_reliance": 0.73,
+  "eu_sourcing_refined": {
+   "Indonesia": 0.33,
+   "Belgium": 0.18,
+   "Peru": 0.1
+  },
+  "world_refined_shares": {
+   "China": 0.52,
+   "Indonesia": 0.19,
+   "Peru": 0.07,
+   "Malaysia": 0.05
+  },
+  "uses": {
+   "solder": 0.48,
+   "chemicals": 0.17,
+   "tinplate": 0.12,
+   "other": 0.09,
+   "lead-acid": 0.07
+  },
+  "rir_ita_2020": 0.33,
+  "eol_rr_graedel_2020": 0.3,
+  "eol_rir_jrc": 0.11,
+  "rir_roskill_2014": 0.27,
+  "msa_has_tin": false,
+  "locator": "API blocks dashboard/Tin (indicators eusrc2, ir2, prod2, uses), production/Tin (EuRefPrdTrend, EuExtPrdTrend), recycling/Tin"
+ },
+ "aurubis": {
+  "tin_sales_t": {
+   "2022/23": 7858,
+   "2023/24": 8874,
+   "2024/25": 7467
+  },
+  "sales_locator": "Annual Report 2024/25, PDF p. 147 (sales volumes of other metals, 2024/25 and 2023/24); Company Release FY 2023/24, p. 3 (2022/23)",
+  "quote_rmap": "Tin production at our Beerse and Berango sites has been consistently certified as conflict-free in accordance with the Responsible Minerals Assurance Process Standard (RMAP) from the Responsible Minerals Initiative (RMI) since 2015.",
+  "rmap_locator": "Annual Report 2024/25, PDF p. 219",
+  "quote_secondary": "Tin is produced by pyrometallurgical smelting and refining of secondary raw materials.",
+  "quote_berango": "The plant in Berango only operates smelting of low-grade copper-bearing materials to black copper. This black copper is further processed at the Beerse plant. The Berango plant also processes lead-tin bearing materials for the production of solder (Pb/Sn alloy), which is further refined in the Beerse plant.",
+  "lca_locator": "LCA of Aurubis Tin 2024, pp. 2-3",
+  "ingot_purity": "> 99,95% Sn"
+ },
+ "fenix": {
+  "quote_secondary": "The raw materials purchased by Fenix Metals Sp. z o.o. are exclusively secondary materials - materials commonly referred to as recycle/scrap.",
+  "quote_recycled": "The tin produced by the Company is declared as 100% recycled in accordance with ISO 14021 and is based on recycled/secondary input materials, including two tin dross streams sourced from an RMAP- conformant smelters.",
+  "dd_locator": "Due Diligence Report, 26 May 2026, pp. 1 and 4",
+  "quote_falcon": "In 1991 DAN ENGINEERING took the initiative to forming a secondary tin recycler in Dubai – Falcon Metals Ltd , now a sister company to FENIX.",
+  "quote_plant": "In 2003 a joint venture agreement was reached between DAN ENGINEERING, Stoop and Wildshaw for the formation of FENIX METALS and in 2004 the plant opened in Tarnobrzeg, Poland.",
+  "about_locator": "About us page, history"
+ },
+ "luna": {
+  "quote_owner": "The company was developed by the Polish investment group Luma Holding in cooperation with a Rwandan partner.",
+  "quote_volume": "The plant processes approximately 200-230 tons of cassiterite concentrate per month and produces refined tin with a purity of 99.97 percent SN.",
+  "locator": "PAIH news page, paragraphs 4 and 6"
+ },
+ "nokia_2022": {
+  "tin_smelters": 81,
+  "conformant": 56,
+  "active": 7,
+  "no_participation": 18,
+  "by_country": {
+   "Indonesia": 30,
+   "China": 14,
+   "Brazil": 9,
+   "Vietnam": 5,
+   "United States": 3,
+   "Bolivia": 2,
+   "Malaysia": 2,
+   "Spain": 2,
+   "Thailand": 2,
+   "Japan": 2,
+   "Myanmar": 2,
+   "Belgium": 1,
+   "Poland": 1,
+   "Philippines": 1,
+   "Taiwan": 1,
+   "Rwanda": 1,
+   "Peru": 1,
+   "India": 1,
+   "Russia": 1
+  },
+  "eu_smelters": [
+   "Aurubis Beerse (Belgium)",
+   "Aurubis Berango (Spain)",
+   "CRM Synergies (Spain)",
+   "Fenix Metals (Poland)"
+  ],
+  "locator": "Conflict Minerals Report 2022, table of smelter status (Tin 56 / 7 / 18 / 81) and smelter list (lines beginning 'Tin CID...'); counts made for this study from the list"
+ },
+ "tinplate_case": {
+  "consumption_t": {
+   "2020": 2806455,
+   "2021": 2683420,
+   "2022": 2724757,
+   "2023": 2169276,
+   "IP": 2091389
+  },
+  "china_imports_t": {
+   "2020": 287599,
+   "2021": 230420,
+   "2022": 396226,
+   "2023": 530028,
+   "IP": 486583
+  },
+  "china_share": {
+   "2020": 0.104,
+   "2021": 0.087,
+   "2022": 0.147,
+   "2023": 0.246,
+   "IP": 0.234
+  },
+  "union_production_ip_t": 2100000,
+  "union_producers": 6,
+  "sampled": [
+   "Tata Steel IJmuiden BV, IJmuiden, Netherlands",
+   "ThyssenKrupp Rasselstein GmbH, Andernach, Germany",
+   "Arcelor Mittal España SA, Aviles, Spain"
+  ],
+  "ip": "April 2023 to March 2024",
+  "locator": "Regulation (EU) 2025/81, recitals (28), (39), (228)-(231), (238), Tables 2 and 3",
+  "quote_share": "Imports from China overall increased by 69 % over the period considered, while Chinese market share rose from 10,5 % in 2022 to 23,5 % in the IP, showing an overall increase of 125 %.",
+  "taric_duty_note": "TARIC (Northern Ireland tariff, 16 December 2026) lists a definitive anti-dumping duty on China for 7212 10 10 00, one rate shown 62.30%"
+ },
+ "reg_2017_821": {
+  "thresholds_kg": {
+   "2609 00 00": 5000,
+   "2827 39 10": 10000,
+   "8001": 100000,
+   "8003 00 00": 1400,
+   "8007 00": 2100
+  },
+  "locator": "Annex I, Parts A and B",
+  "not_covered": "Solder (8311 30, 3810 10), tin scrap (8002), tin residues (2620 99 40), tinplate and goods are not in Annex I"
+ },
+ "pv": {
+  "perc_tin_share_laminate": 0.0013,
+  "topcon_tin_share_laminate": 0.0005,
+  "perc_framed_kg_m2": 11.8,
+  "perc_unframed_kg_m2": 10.3,
+  "topcon_framed_kg_m2": 12.5,
+  "topcon_unframed_kg_m2": 11.5,
+  "perc_tin_kg_m2_unit_process": 0.0129,
+  "locator": "Table 3 (bill of materials, p. 46) and Table 29 (unit process, tin 1.29E-2 kg per m2 of PERC panel)",
+  "class": "life-cycle inventory (IEA PVPS Task 12), tin input of the cell interconnection from de Wild-Scholten (2014)"
+ },
+ "tinplate_catalogue": {
+  "coating_g_m2_per_side": [
+   0.6,
+   11.2
+  ],
+  "thickness_mm": [
+   0.1,
+   0.499
+  ],
+  "locator": "pp. 3 and 14"
+ },
+ "codes": {
+  "chapter80_note": "Tin, not alloyed: Metal containing by weight at least 99 % of tin, provided that the content by weight of any bismuth or copper is less than the limit specified in the following table",
+  "chapter80_alloys": "Tin alloys: Metallic substances in which tin predominates by weight over each of the other elements",
+  "taric_381010_10": "Tin or zinc based, halide free, surface mount technology processing solder paste: with metal contents of 87,5% or more, but not more than 90,1% by weight",
+  "us_800120": {
+   "8001200010": "TIN ALLOYS UNWROUGHT CONTAINING BY WEIGHT 5 PERCENT OR LESS LEAD",
+   "8001200050": "5 PERCENT BUT NOT OVER 25 PERCENT OF LEAD",
+   "8001200090": "25 PERCENT OR MORE OF LEAD"
+  },
+  "us_2609_units": "T and CTN (gross tonnes and tonnes of tin content)",
+  "cn_800120": {
+   "8001.2010": "tin-based babbitt alloy",
+   "8001.2021": "solder, lead content under 0.1% by weight",
+   "8001.2029": "other solder",
+   "8001.2090": "other"
+  },
+  "cn_2609_export_duty": {
+   "statutory": 0.5,
+   "interim_2026": 0.2
+  },
+  "jp": "Japan: 2609.00-000, 8001.10-000, 8001.20-000, 8311.30-000: no national split"
+ },
+ "sister_checks": {
+  "solar_chain_pv_2025_t": 4467807.0,
+  "solar_chain_pv_2024_t": 4644139.2,
+  "solar_chain_cn_share_mass_2025": 0.993,
+  "solar_chain_vintage": "Comext dissemination API, update of 13 November 2026",
+  "locator": "solar-chain/data/eu_trade_annual.csv, CN 8541 43 00, imports"
+ }
+}

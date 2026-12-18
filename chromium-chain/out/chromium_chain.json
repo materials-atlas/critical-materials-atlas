@@ -1,6 +1,6 @@
 {
   "title": "Chromium chain",
-  "h1": "South Africa supplies most traded chromium ore, and China makes more than half of the ferrochromium",
+  "h1": "The EU made about half the ferrochromium it took in 2025 and bought half its imports from South Africa",
   "deck": "South Africa shipped about four-fifths of the chromium ore traded in 2024, mostly to China, which made 51% of the ferrochromium and 63% of the stainless steel that year on industry figures. South African ferrochromium output about halved in 2025, after one of its two producers suspended its smelters, citing electricity costs.",
   "published": true,
   "version": "2026-11-28",
@@ -8097,5 +8097,645 @@
       },
       "chemicals_capacity_china_share": 0.4807692307692308
     }
+  },
+  "three_layers": {
+    "definitions": {
+      "layer1": "share of world output of the stage, with year, unit and source",
+      "layer2": "share of EU-27 imports from outside the EU by declared origin, by mass (value where given), under the customs line named",
+      "layer3": "documented sourcing links for plants in the EU or the EEA (data/sourcing_links.json)"
+    },
+    "rows": [
+      {
+        "stage": "Chromite ore",
+        "line": "2610 00 00",
+        "layer1": "South Africa 46% of ore mined, 2024 (USGS, gross weight)",
+        "layer2": "South Africa 69% (71% of value), Türkiye 24% (23% of value) of 207,384 t",
+        "layer3": {
+          "links": 5,
+          "named": 5,
+          "what": "Kemi feeds Tornio in the same group; Turkish ore to the German low-carbon smelter in the same group; Kazakh and Albanian ore to Vargön in the same group"
+        }
+      },
+      {
+        "stage": "Ferrochromium",
+        "line": "7202 41 and 7202 49",
+        "layer1": "China 49% of output, 2023 (USGS, gross); 58% in 2025 on the association's regional figures",
+        "layer2": "South Africa 52%, Zimbabwe 13% of 506,610 t; value share of South Africa 40%",
+        "layer3": {
+          "links": 11,
+          "named": 6,
+          "what": "Outokumpu supplies its own melt shops (53% of the segment's 2025 sales by value were internal, a division of company figures); Aperam and Acerinox name no supplier"
+        }
+      },
+      {
+        "stage": "Chromium metal",
+        "line": "8112 21 90",
+        "layer1": "China 52% of capacity, 2023 (USGS)",
+        "layer2": "China 62% (56% of value), Russia 19% (17% of value) of 11,768 t",
+        "layer3": {
+          "links": 1,
+          "named": 0,
+          "what": "the French maker names no supplier of its chromic oxide"
+        }
+      },
+      {
+        "stage": "Chromium chemicals",
+        "line": "2841 30 00",
+        "layer1": "China 48% of capacity, 2023 (USGS, chromium content)",
+        "layer2": "South Africa 83% (81% of value), Türkiye 16% (18% of value) of 27,180 t",
+        "layer3": {
+          "links": 0,
+          "named": 0,
+          "what": "none for plants in Europe; outside it, the South African chrome-chemicals business has been owned by a Chinese company since 10 January 2020, and the record does not name the exporter of the EU's imports"
+        }
+      },
+      {
+        "stage": "Stainless steel",
+        "line": "7218 to 7223",
+        "layer1": "China 64% of melt output, 2025 (worldstainless)",
+        "layer2": "Indonesia 19%, India 19%, Taiwan 16% of 2,051,197 t",
+        "layer3": {
+          "links": 6,
+          "named": 6,
+          "what": "regulators' findings: an Italian processor's Indonesian slabs hot-rolled in Türkiye; a Spanish trader buying from its Indian and Indonesian parents; a Taiwanese owner of an Italian melt shop"
+        }
+      }
+    ]
+  },
+  "europe": {
+    "comext_updated": [
+      "2026-12-16T11:00:00+0100"
+    ],
+    "comext_updated_ferrochromium_and_ore_imports": [
+      "2026-11-13T11:00:00+0100"
+    ],
+    "imports_2025": {
+      "ore": {
+        "kg": 207383564,
+        "eur": 75110159,
+        "export_kg": 16319580,
+        "top": [
+          [
+            "South Africa",
+            144055601,
+            52988522
+          ],
+          [
+            "Türkiye",
+            50481500,
+            17249050
+          ],
+          [
+            "Singapore",
+            3453040,
+            857808
+          ]
+        ]
+      },
+      "fecr_hc": {
+        "kg": 454628004,
+        "eur": 510512376,
+        "export_kg": 181650440,
+        "top": [
+          [
+            "South Africa",
+            264349664,
+            255693797
+          ],
+          [
+            "Zimbabwe",
+            59437175,
+            63329909
+          ],
+          [
+            "Kazakhstan",
+            37393904,
+            59073201
+          ]
+        ]
+      },
+      "fecr_lc": {
+        "kg": 51982295,
+        "eur": 130448328,
+        "export_kg": 28222426,
+        "top": [
+          [
+            "Türkiye",
+            24377379,
+            67892744
+          ],
+          [
+            "Kazakhstan",
+            9495291,
+            22244317
+          ],
+          [
+            "Brazil",
+            7252645,
+            15347091
+          ]
+        ]
+      },
+      "fesicr": {
+        "kg": 18907313,
+        "eur": 23953739,
+        "export_kg": 392621,
+        "top": [
+          [
+            "Kazakhstan",
+            9327627,
+            11896769
+          ],
+          [
+            "China",
+            5367149,
+            8162118
+          ],
+          [
+            "Zimbabwe",
+            3167631,
+            2939976
+          ]
+        ]
+      },
+      "cr_metal": {
+        "kg": 11767903,
+        "eur": 100661343,
+        "export_kg": 8053594,
+        "top": [
+          [
+            "China",
+            7294644,
+            56278775
+          ],
+          [
+            "Russia",
+            2277370,
+            17464468
+          ],
+          [
+            "United Kingdom",
+            2018258,
+            24325228
+          ]
+        ]
+      },
+      "dichromate": {
+        "kg": 27180183,
+        "eur": 37084416,
+        "export_kg": 32688,
+        "top": [
+          [
+            "South Africa",
+            22440645,
+            30057928
+          ],
+          [
+            "Türkiye",
+            4478932,
+            6615189
+          ],
+          [
+            "Kazakhstan",
+            159000,
+            270765
+          ]
+        ]
+      },
+      "trioxide": {
+        "kg": 6372790,
+        "eur": 18007169,
+        "export_kg": 447772,
+        "top": [
+          [
+            "Türkiye",
+            2584267,
+            7108333
+          ],
+          [
+            "Kazakhstan",
+            1474472,
+            3764469
+          ],
+          [
+            "South Africa",
+            1306298,
+            4000380
+          ]
+        ]
+      },
+      "oxides": {
+        "kg": 6950322,
+        "eur": 27991381,
+        "export_kg": 625745,
+        "top": [
+          [
+            "Kazakhstan",
+            2869000,
+            10306570
+          ],
+          [
+            "China",
+            1206916,
+            6273056
+          ],
+          [
+            "India",
+            1085918,
+            3929094
+          ]
+        ]
+      },
+      "sulphates": {
+        "kg": 56384169,
+        "eur": 54956960,
+        "export_kg": 5786312,
+        "top": [
+          [
+            "China",
+            30727072,
+            30114655
+          ],
+          [
+            "Türkiye",
+            15282572,
+            13469151
+          ],
+          [
+            "Mexico",
+            7168192,
+            7463831
+          ]
+        ]
+      }
+    },
+    "ferrochromium": {
+      "kg": 506610299,
+      "sa_share": 0.5218008230819642,
+      "export_kg": 209872866,
+      "sa_share_value": 0.39892278950068055
+    },
+    "ferrochromium_balance": {
+      "production_kg": 516981796,
+      "apparent_kg": 813719229,
+      "import_share": 0.6225861217788673,
+      "net_import_share": 0.3646680850404237
+    },
+    "prodcom": {
+      "fi": {
+        "2022": 415499000,
+        "2023": 354511000,
+        "2024": 373697,
+        "2019": 511066000,
+        "2020": 504932000,
+        "2021": 517471000,
+        "2025": 394791000
+      },
+      "eu_2025": 516981796,
+      "eu_2025_flag": null,
+      "se_flag": ":C",
+      "de_flag": ":C",
+      "cr_unwrought_eu": {
+        "2023": 12000000,
+        "2024": 12000000,
+        "2025": 8000000
+      },
+      "cr_unwrought_fr_flag": ":C"
+    },
+    "chromium_in_materials_t": {
+      "ore": {
+        "kg": 207383564,
+        "low_t": 48243.22372619201,
+        "central_t": 63851.32551996,
+        "high_t": 68108.080554624
+      },
+      "fecr_hc": {
+        "kg": 454628004,
+        "low_t": 222464.17275000003,
+        "central_t": 247821.45653365,
+        "high_t": 271281.14846000005
+      },
+      "fecr_lc": {
+        "kg": 51982295,
+        "low_t": 28590.26225,
+        "central_t": 36335.62420499999,
+        "high_t": 38986.72125
+      },
+      "fesicr": {
+        "kg": 18907313,
+        "low_t": 4537.75512,
+        "central_t": 6050.34016,
+        "high_t": 7562.9252
+      },
+      "cr_metal": {
+        "kg": 11767903,
+        "low_t": 11650.223970000001,
+        "central_t": 11679.643727499999,
+        "high_t": 11709.063485
+      },
+      "dichromate": {
+        "kg": 27180183,
+        "low_t": 9485.883867,
+        "central_t": 10138.208259,
+        "high_t": 10790.532651000001
+      },
+      "trioxide": {
+        "kg": 6372790,
+        "low_t": 3313.8508,
+        "central_t": 3313.8508,
+        "high_t": 3313.8508
+      },
+      "oxides": {
+        "kg": 6950322,
+        "low_t": 3507.8275134000005,
+        "central_t": 4131.6189129,
+        "high_t": 4755.4103124
+      }
+    },
+    "chromium_in_materials_total_t": {
+      "low_t": 331793.19999659207,
+      "high_t": 416507.7327130241,
+      "central_t": 383322.06811801
+    },
+    "chromium_in_high_carbon_ferrochromium": {
+      "central_t": 247821.45653365,
+      "low_t": 222464.17275,
+      "high_t": 271281.14846000005,
+      "measured_share": 0.9689093789303838,
+      "all_charge_chrome_t": [
+        204582.6018,
+        254591.68224000002
+      ],
+      "all_high_carbon_t": [
+        272776.8024,
+        318239.6028
+      ]
+    },
+    "chromium_in_goods_t": {
+      "steel_export": {
+        "kg": 971997596,
+        "low_t": 134134.97845999998,
+        "high_t": 185669.03530499997
+      },
+      "steel_import": {
+        "kg": 2051197353,
+        "low_t": 349516.1327096147,
+        "high_t": 364148.68385695183,
+        "central_t": 352666.9129618406,
+        "scenarios_t": {
+          "A": 364148.68385695183,
+          "B": 352666.9129618406,
+          "C": 349636.41222194134,
+          "D": 349516.1327096147
+        },
+        "scenario_class_t": {
+          "nickel 2.5% or more": {
+            "A": 277620.78947500006,
+            "B": 267159.6682055132,
+            "C": 264069.7640185767,
+            "D": 264228.520655825
+          },
+          "nickel under 2.5%": {
+            "A": 57053.39716799999,
+            "B": 57053.39716799999,
+            "C": 57053.39716799999,
+            "D": 57053.39716799999
+          },
+          "no nickel split": {
+            "A": 29474.49721395178,
+            "B": 28453.847588327433,
+            "C": 28513.25103536466,
+            "D": 28234.21488578974
+          }
+        },
+        "band_low_t": 299730.745125,
+        "band_high_t": 394700.76187499997
+      },
+      "articles_export": {
+        "kg": 307566312,
+        "low_t": 32294.462760000006,
+        "high_t": 59975.43084000001
+      },
+      "articles_import": {
+        "kg": 732279936,
+        "low_t": 76889.39328,
+        "high_t": 142794.58752
+      },
+      "scrap_export": {
+        "kg": 205678570,
+        "low_t": 24631.059595,
+        "high_t": 37849.817985
+      },
+      "scrap_import": {
+        "kg": 318126507,
+        "low_t": 44059.506505,
+        "high_t": 60169.01397
+      }
+    },
+    "stainless_origins": [
+      [
+        "Indonesia",
+        0.19422268335971277
+      ],
+      [
+        "India",
+        0.18725916130801482
+      ],
+      [
+        "Taiwan",
+        0.1599293239727577
+      ],
+      [
+        "South Korea",
+        0.11305961986584136
+      ],
+      [
+        "United Kingdom",
+        0.09392839002946977
+      ],
+      [
+        "China",
+        0.08902006368765043
+      ]
+    ],
+    "links": {
+      "all": 33,
+      "europe": 23,
+      "europe_named": 17,
+      "silent": 6,
+      "china_supply": 0,
+      "china_owner": 2,
+      "china_owner_places": [
+        "Indonesia",
+        "South Africa"
+      ],
+      "by_stage": {
+        "chromite ore": 5,
+        "ferrochromium": 11,
+        "chromium metal": 1,
+        "chromium chemicals": 0,
+        "stainless steel": 6
+      }
+    },
+    "quarters_high_carbon": [
+      {
+        "q": "2024 Q1",
+        "kg": 99713491,
+        "eur": 135948694,
+        "sa": 59113696,
+        "sa_eur": 65291157,
+        "zw": 4906814,
+        "kz": 8381345,
+        "tr": 1685369
+      },
+      {
+        "q": "2024 Q2",
+        "kg": 93774863,
+        "eur": 137472841,
+        "sa": 47154318,
+        "sa_eur": 52992310,
+        "zw": 5871599,
+        "kz": 7306242,
+        "tr": 3643902
+      },
+      {
+        "q": "2024 Q3",
+        "kg": 90954354,
+        "eur": 117220575,
+        "sa": 50559952,
+        "sa_eur": 52222029,
+        "zw": 15260321,
+        "kz": 4914788,
+        "tr": 2102753
+      },
+      {
+        "q": "2024 Q4",
+        "kg": 76681665,
+        "eur": 93721262,
+        "sa": 41901919,
+        "sa_eur": 43080849,
+        "zw": 10793143,
+        "kz": 5718001,
+        "tr": 3439426
+      },
+      {
+        "q": "2025 Q1",
+        "kg": 108022497,
+        "eur": 121161137,
+        "sa": 64535462,
+        "sa_eur": 62486164,
+        "zw": 15731624,
+        "kz": 6444857,
+        "tr": 6411526
+      },
+      {
+        "q": "2025 Q2",
+        "kg": 87379622,
+        "eur": 97553585,
+        "sa": 48505343,
+        "sa_eur": 46684137,
+        "zw": 14800034,
+        "kz": 6724087,
+        "tr": 3908274
+      },
+      {
+        "q": "2025 Q3",
+        "kg": 79001190,
+        "eur": 88489158,
+        "sa": 46092055,
+        "sa_eur": 44352069,
+        "zw": 5774290,
+        "kz": 9058008,
+        "tr": 4798260
+      },
+      {
+        "q": "2025 Q4",
+        "kg": 180224695,
+        "eur": 203308497,
+        "sa": 105216804,
+        "sa_eur": 102171427,
+        "zw": 23131227,
+        "kz": 15166952,
+        "tr": 11419657
+      },
+      {
+        "q": "2026 Q1",
+        "kg": 59528161,
+        "eur": 74677262,
+        "sa": 22594442,
+        "sa_eur": 21513182,
+        "zw": 7726539,
+        "kz": 8073320,
+        "tr": 11781255
+      },
+      {
+        "q": "2026 Q2",
+        "kg": 93010366,
+        "eur": 114096212,
+        "sa": 52374835,
+        "sa_eur": 52084387,
+        "zw": 3216805,
+        "kz": 8356915,
+        "tr": 18573225
+      },
+      {
+        "q": "2026 Q3",
+        "kg": 59483093,
+        "eur": 78101160,
+        "sa": 30077610,
+        "sa_eur": 32687856,
+        "zw": 5709284,
+        "kz": 6154789,
+        "tr": 8664393
+      }
+    ],
+    "south_african_high_carbon": {
+      "2024": 198729885,
+      "2025": 264349664,
+      "change": 0.3301958283727684,
+      "members_2024": [
+        [
+          "Belgium",
+          142765251
+        ],
+        [
+          "Spain",
+          35020685
+        ],
+        [
+          "Netherlands",
+          9258915
+        ],
+        [
+          "Slovenia",
+          5406035
+        ]
+      ],
+      "members_2025": [
+        [
+          "Netherlands",
+          116011772
+        ],
+        [
+          "Belgium",
+          90489787
+        ],
+        [
+          "Spain",
+          52486182
+        ],
+        [
+          "Slovenia",
+          4804938
+        ]
+      ]
+    },
+    "grade_signal": {
+      "sa_eur_kg": 0.9672559939399052,
+      "kz_eur_kg": 1.5797548445329486,
+      "sa_eur_kg_cr": 1.9772199385525453,
+      "kz_eur_kg_cr": 2.275975860154082
+    },
+    "label": "Modelled where content is estimated"
   }
 }

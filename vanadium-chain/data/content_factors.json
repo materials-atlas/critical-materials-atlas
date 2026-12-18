@@ -1,0 +1,207 @@
+{
+ "note": "Factors used to turn customs mass into vanadium content (Modelled). Every factor carries its source and its class. Composition limits from a standard are limits, not average content; a typical analysis on a producer's data sheet is one grade, not a mix.",
+ "sources": {
+  "chemistry": {
+   "title": "Atomic masses: V 50.94, O 16.00 (IUPAC standard atomic weights)",
+   "url": "https://iupac.qmul.ac.uk/AtWt/"
+  },
+  "usgs_myb2023": {
+   "title": "USGS Minerals Yearbook 2023, Vanadium (advance release)",
+   "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-vanadium.pdf"
+  },
+  "czv_ar2023": {
+   "title": "Czech Vanadium a.s., annual report 2023 (Czech commercial register)",
+   "url": "https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=280991"
+  },
+  "us_census": {
+   "title": "US Census Bureau, imports for consumption by tariff line, first and second quantity (as transcribed by the steel alloying metals study, 25 November 2026)",
+   "url": "https://www.census.gov/data/developers/data-sets/international-trade.html"
+  },
+  "scrreen2": {
+   "title": "SCRREEN2, Factsheets updates based on the EU factsheets 2020: Vanadium (update 2)",
+   "url": "https://scrreen.eu/wp-content/uploads/2024/01/SCRREEN2_factsheets_VANADIUM-update2.pdf"
+  },
+  "rmis": {
+   "title": "European Commission, Joint Research Centre, Raw Materials Information System, vanadium profile (data read through its public endpoints on 16 December 2026)",
+   "url": "https://rmis.jrc.ec.europa.eu/rmp/Vanadium"
+  },
+  "vanitec_stats": {
+   "title": "Vanitec (industry association), 2025 Vanadium Production and Consumption Statistics",
+   "url": "https://vanitec.org/production-consumption"
+  },
+  "mcs2026": {
+   "title": "USGS Mineral Commodity Summaries 2026, Vanadium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-vanadium.pdf"
+  },
+  "worldsteel": {
+   "title": "worldsteel, December 2025 crude steel production and 2025 global crude steel production totals (press release, 23 January 2026)",
+   "url": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/"
+  },
+  "cindas_h13": {
+   "title": "CINDAS High Performance Alloys Database, H-13",
+   "url": "https://cindasdata.com/products/docs/hpad/hpad-example-h13.pdf"
+  },
+  "obu_13343": {
+   "title": "Wilhelm Oberste-Beulmann, Technical Data Sheet 1.3343 HS6-5-2C (EN ISO 4957), September 2018",
+   "url": "https://www.oberste-beulmann.de/Dateien/Datenblaetter/1.3343.en.pdf"
+  },
+  "vanitec_aero": {
+   "title": "Vanitec (industry association), Using vanadium: aerospace",
+   "url": "https://vanitec.org/vanadium/using-vanadium/aerospace"
+  },
+  "cn_ch72": {
+   "title": "EU Combined Nomenclature, Chapter 72, additional notes: definitions of high-speed steel and of tool steel for subheadings 7224 10 10 to 7228 60 20 (as published in the UK Trade Tariff for Northern Ireland, which applies the EU tariff; read 16 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/chapters/72"
+  }
+ },
+ "steps": [
+  {
+   "step": "Vanadium pentoxide, V2O5, to vanadium",
+   "value": 0.5601,
+   "basis": "2 x 50.94 / (2 x 50.94 + 5 x 16.00)",
+   "class": "chemistry",
+   "source": "chemistry"
+  },
+  {
+   "step": "Vanadium trioxide, V2O3, to vanadium",
+   "value": 0.6797,
+   "basis": "2 x 50.94 / (2 x 50.94 + 3 x 16.00)",
+   "class": "chemistry",
+   "source": "chemistry"
+  },
+  {
+   "step": "Ferrovanadium grades on offer",
+   "low": 0.45,
+   "high": 0.8,
+   "basis": "“FeV was available as alloys containing either 45%-to-50% or 80% vanadium.”",
+   "class": "official statement of grades available, not of the mix shipped",
+   "source": "usgs_myb2023"
+  },
+  {
+   "step": "Ferrovanadium made in Czechia, 2023",
+   "value_v_t": 2456,
+   "value_fev_t": 3073,
+   "basis": "the company gives 2023 output in both units",
+   "class": "company statement",
+   "source": "czv_ar2023"
+  },
+  {
+   "step": "Ferrovanadium content of US imports by origin, 2024",
+   "values": {
+    "Canada": 0.775,
+    "Austria": 0.7939,
+    "all origins": 0.7483
+   },
+   "basis": "contained vanadium divided by gross weight in US customs records",
+   "class": "official statistic (US imports only)",
+   "source": "us_census"
+  },
+  {
+   "step": "Vanadium slag",
+   "low": 0.09,
+   "high": 0.15,
+   "basis": "“The vanadium slag is an acid FeO–SiO2 based slag with normally 9–15 wt % of vanadium.” (PDF p. 23)",
+   "class": "EU reference factsheet",
+   "source": "scrreen2"
+  },
+  {
+   "step": "Unwrought vanadium and powders",
+   "value": 1.0,
+   "basis": "metal; an upper bound",
+   "class": "assumption",
+   "source": "chemistry"
+  }
+ ],
+ "fev_scenarios": {
+  "note": "Grade-mix scenarios for EU ferrovanadium imports by origin. Low: every origin ships 45% material. High: every origin ships 80%. Signal: each origin's grade read from its unit value in euro per kilogram against the origin with the highest unit value, which is taken as 80% material, and held between 45% and 80%. The signal assumes the price per kilogram of contained vanadium is the same for every origin; it is a labelled grade signal, not a measurement.",
+  "low": 0.45,
+  "high": 0.8
+ },
+ "oxide_scenarios": {
+  "note": "Oxide-mix scenarios for EU vanadium oxide imports. Pentoxide: all imports are V2O5. Trioxide: all imports are V2O3. Signal: the Russian oxide is pentoxide, as the Czech buyer names it (\"oxid vanadičný\", vanadium pentoxide, in its 2024 report on relations); other origins take the range."
+ },
+ "goods": [
+  {
+   "key": "steel",
+   "label": "Iron and steel products other than tool and high-speed steel",
+   "codes": "CN headings 7206 to 7229 and 7301 to 7306, less the tool-steel and high-speed-steel lines below",
+   "factor": "world vanadium used in steel per tonne of crude steel",
+   "inputs": {
+    "consumption_t": 123725,
+    "consumption_source": "vanitec_stats",
+    "consumption_alt_t": 110000,
+    "consumption_alt_source": "mcs2026",
+    "steel_share": 0.89,
+    "steel_share_basis": "high-strength low-alloy steels 64%, special steel 21%, stainless steel 4% of global uses in 2020 (Yang et al. 2021, as given in the EU factsheet)",
+    "steel_share_source": "scrreen2",
+    "steel_share_alt": 0.9,
+    "steel_share_alt_basis": "HSLA 60% and special steel 30% (RMIS dashboard)",
+    "steel_share_alt_source": "rmis",
+    "crude_steel_t": 1849400000,
+    "crude_steel_source": "worldsteel"
+   },
+   "class": "Modelled from an industry association total, an EU reference share and a world steel total; a world average applied to every steel product",
+   "limit": "no sourced factor for the vanadium content of the steel products the EU imports; flat products for cars and packaging carry little or none, rebar and high-strength sections carry more"
+  },
+  {
+   "key": "tool",
+   "label": "Tool steel",
+   "codes": "CN 7224 10 10, 7224 90 02, 7225 30 10, 7225 40 12, 7226 91 20, 7228 30 20, 7228 40 10, 7228 50 20, 7228 60 20",
+   "low": 0.0,
+   "high": 0.012,
+   "basis": "Central and high: H13 hot-work tool steel, vanadium 0.80% to 1.20% (composition limits; central at the midpoint, as if every tool steel were H13). Low: zero, because the EU's legal definition of tool steel for these lines admits compositions with no vanadium (for example 0.3% to 0.5% carbon, 1.4% to 2.1% chromium and 0.15% to 0.5% molybdenum); only two of its seven compositions require vanadium, at 0.05% or more",
+   "class": "composition limits of one grade (central, high); legal definition (low)",
+   "source": "cindas_h13",
+   "central": 0.01,
+   "h13_low": 0.008,
+   "source_low": "cn_ch72"
+  },
+  {
+   "key": "hss",
+   "label": "High-speed steel",
+   "codes": "CN 7226 20 00, 7227 10 00, 7228 10",
+   "central": 0.019,
+   "low": 0.0,
+   "high": 0.019,
+   "basis": "Central and high: HS6-5-2C (M2), vanadium 1.90% typical analysis of one grade. Low: zero, because the EU's legal definition of high-speed steel asks for at least two of molybdenum, tungsten and vanadium with 7% or more together, so a high-speed steel may carry none",
+   "class": "producer data sheet, typical analysis of one grade (central, high); legal definition (low)",
+   "source": "obu_13343",
+   "source_low": "cn_ch72"
+  },
+  {
+   "key": "titanium",
+   "label": "Titanium articles",
+   "codes": "CN 8108 90",
+   "upper": 0.04,
+   "basis": "\"A titanium alloy containing 4% vanadium and 6% aluminium (Ti6Al4V) has been used very extensively\"; no sourced share of this alloy in EU imports, so only an upper bound is shown",
+   "class": "industry association statement; upper bound",
+   "source": "vanitec_aero"
+  }
+ ],
+ "no_factor": [
+  {
+   "key": "catalysts",
+   "label": "Supported catalysts (SCR de-NOx and sulphuric acid catalysts among them)",
+   "codes": "CN 3815 19",
+   "why": "no sourced vanadium content for the mix in the line"
+  },
+  {
+   "key": "titanium_unwrought",
+   "label": "Unwrought titanium and powders",
+   "codes": "CN 8108 20",
+   "why": "mostly sponge, which carries no vanadium; alloy share not published"
+  },
+  {
+   "key": "flow_batteries",
+   "label": "Vanadium flow-battery systems",
+   "codes": "CN 8507 80 (all other accumulators)",
+   "why": "no customs line separates flow batteries; electrolyte content per MWh found only in trade press"
+  },
+  {
+   "key": "machinery",
+   "label": "Tools, vehicles and machinery made of vanadium steels",
+   "codes": "chapters 82, 84, 87",
+   "why": "no sourced factor"
+  }
+ ]
+}

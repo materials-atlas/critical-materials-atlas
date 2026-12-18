@@ -121,3 +121,105 @@ sentence would read as a mine share for a country other than China's 24% of 2024
   beyond the published numbers.
 - No estimate of stocks, of the effect of an interruption, or of substitution.
 - No expert review.
+
+## Rebuild of 16 December 2026
+
+The page now opens with the question it answers ("How far does the EU depend on any one country for tin, at each stage
+from ore to the goods that carry it?") and a three-sentence answer, then the findings with their class, a three-layer
+table, and Europe's own record. The world sections of 29 November 2026 stand under the heading "The world chain".
+All new figures are computed by `europe_section.py` from files in `data/`; the builder stops if a sentence no longer
+matches (22 new checks).
+
+### What was added, and from which evidence
+
+| Addition | Evidence | Class |
+|---|---|---|
+| EU-27 imports and exports of every tin line by origin and member state, 2019 to October 2026, monthly and annual | Eurostat Comext bulk files (DS-045409), update of 16 December 2026, checked against the API for CN 8001 10 00 (equal to the kilogram, 2019, 2024, 2025) | official statistic |
+| EU output of refined tin, alloys, solder rods, tinplate | PRODCOM DS-059358 and DS-059367 (update of 15 December 2026); RMIS refined output by member state to 2021 | official statistic |
+| Net import reliance and apparent use of refined tin | division of the above; output rounded by Eurostat from 2023, shown with a range of plus or minus 5,000 t | computed |
+| Plant register: Aurubis Beerse and Berango, Fenix Metals, CRM Synergies, mines in Spain and Portugal | Aurubis Annual Report 2024/25 (PDF p. 147, p. 219), Aurubis LCA of tin 2024 (pp. 2-3), Fenix Due Diligence Report 26 May 2026 (pp. 1, 4), Nokia CMR 2022, RMIS | company statement; official statistic |
+| Customs lines from HS6 to CN8, TARIC10, US HTS10, Japan 9-digit, China 10-digit, with legal text | UK Online Tariff for Northern Ireland (CN/TARIC), US Census import codes 2026, Japan tariff of 3 December 2026, China Customs Tariff 2026 | legal text |
+| Unit values by origin as a grade signal; tin content of the tin lines under grade scenarios | Comext; SCRREEN factsheet pp. 17, 27; chapter 80 note | Modelled |
+| Tin inside imported goods (PV modules, tinplate, other tinned steel, solder wire, solder paste), with goods lacking a factor listed | IEA PVPS Task 12 LCI 2026 (Table 3, Table 29); SCRREEN p. 25 (tinplate 0.5-2 wt%), p. 17 (solder grades); TARIC 3810 10 00 10 | Modelled |
+| The Indonesian licence delay of early 2024 in EU monthly imports | Comext monthly; ITA quotation already on the page | official statistic; industry association |
+| Three layers and 15 sourcing links (data/sourcing_links.json) | company statements, Regulation (EU) 2025/81, PAIH, Comext | per link |
+| Cross-check with SCRREEN and RMIS | SCRREEN2 factsheet (Table 1 p. 3, pp. 5, 15, 16, 21, 23); RMIS API blocks | reference sources |
+| Annex I thresholds of Regulation (EU) 2017/821 | Regulation text through the Publications Office | legal text |
+
+### Disposition of the claims of 29 November 2026
+
+- World mine, smelter, Myanmar, Wa State, Indonesia, uses, US-only figures: **Supported** (unchanged, checks unchanged).
+- "The EU bought 32% from Bolivia and 16% from Indonesia (41% in 2018)" (BACI, six-market table): **Qualified**. Comext,
+  which records what EU importers declare, gives Brazil 20.6%, Indonesia 18.4% and Bolivia 17.9% for 2024. The page
+  keeps the BACI table for the six-market comparison and states the difference.
+- "The text of the regulation on EUR-Lex could not be opened for this note, so its annexes are not quoted":
+  **Replaced** with a dated note: true on 29 November; the text was read on 16 December through the Publications
+  Office and Annex I thresholds are quoted.
+- "Concentrate is gross weight and is not converted to tin content": **Qualified**: still true for world trade; EU
+  concentrate imports are converted under stated scenarios.
+- "Solder, tin chemicals and tinplate carry tin under other headings and are not counted": **Qualified**: true of
+  the world tables; for the EU those lines are now counted.
+- Chokepoint block: `mechanism` unchanged ("governance"); `share` extended with the EU import shares.
+
+### Findings of the rebuild
+
+- EU imports of refined tin fell from 39.5 kt (2019) to 29.3 kt (2025); net import reliance 71% to 61%.
+- No origin above 30% of EU refined tin imports in any year from 2023; China 13% by mass in 2025.
+- EU refining is secondary (two company statements; SCRREEN p. 21 says "using non-primary resources").
+- EU imports from Indonesia fell to 55 t in April 2024 while total imports fell 5%.
+- Tin inside imported goods with a sourced factor: 6.2 to 19.9 kt in 2025, more than half in goods from China; the
+  EU exports more tin in tinplate than it imports.
+
+### Not found, refused, or not done (16 December 2026)
+
+- SEC EDGAR Form SD exhibits of Philips and Nokia (HTTP 403 to automated requests); NXP's report (404);
+  STMicroelectronics' report (403 on the investor site, no answer from the other address); Philips' 2026 PDF served
+  an HTML page. Listed to be opened by hand.
+- RMI smelter list export: the page loads its list by script; not read.
+- DEKSOR (German competent authority for Regulation 2017/821): HTTP 400.
+- Alphamin (Bisie, DR Congo) news page: HTTP 404; the Bisie stop of 2025 is not documented on the page.
+- No density of steel from a source opened, so the tinplate catalogue's coating masses are not converted to a tin share.
+- Tin content of lead-acid batteries, bare circuit boards, bronze and steel cans as sold: no source found.
+- World production shares for solder, tinplate and PV modules by country: not found in the sources opened.
+
+### Second reading, 16 December 2026
+
+Each item flagged in a second, errors-only reading of the page text was checked against the data files, the saved sources
+and the builder.
+
+1. Title ("much of it from Myanmar ore that world trade data leave out"): kept; the title is fixed. On USGS figures for
+   2023, Myanmar's mine output (34,000 t) equals 19% of China's smelter output (177,000 t) and Myanmar supplied 73% of
+   China's imported concentrate by gross weight; the omission is BACI's, as the body says. The body now states both shares.
+2. Net import reliance scenarios: right, the order was reversed. Now "with output of 10,000 or 20,000 tonnes, reliance in
+   2025 would read 70% or 54%" (test added).
+3. Answer, EU output "from scrap and residues by the refiners' own statements": partly right. Now sold production (PRODCOM,
+   rounded), the statements attributed to the two named refiners, with RMIS putting 99.7% of EU refined output of 2021 in
+   Belgium and Poland, where they are; origins holding 5% or more in 2025 counted by the builder (six, not "at least five").
+4. "China's feed came mostly from Myanmar": right. Now China's imported concentrate (Myanmar 99% in 2018, 73% in 2023, 48%
+   in 2024 by gross weight), with China's own mines at 40% and Myanmar's output at 19% of China's 2023 smelter output.
+5. Deck, "Most of its imported ore comes from Myanmar": right (48% in 2024). Deck rewritten with the 2018 and 2024 shares.
+6. China's shares of PV modules and tinplate: partly right. Now "by mass", of imports from outside the EU, and the tin
+   tonnages stated as covering all origins.
+7. "5% lower than in July to November 2023": right. Now the March-April average (2,175 t a month) against July-November
+   2023 (2,289 t a month), with April alone (2,295 t) (builder check and test added).
+8. "The customs record shows the Aurubis route": partly right. Now "is consistent with the route Aurubis describes";
+   customs name countries, not firms.
+9. "Goods priced like that cannot be tin-rich alloy as declared": partly right. Now the unit values (1.60 against 17.34
+   euros a kilogram) and the two readings they leave open: not tin-rich alloy, or a declared value far below the metal's.
+10. Conflict-minerals regulation "does not cover ... goods": right. Now the Annex I tin entries and all five thresholds
+    from the regulation file (5, 10, 100, 1.4 and 2.1 t), and what is outside the annex.
+11. "BACI ... is in US dollars, so its EU shares differ": right; both rankings are by weight. Now the reconciliation is
+    given as the reason, with BACI's Bolivia 32% and Comext's Brazil 21%, Indonesia 18%, Bolivia 18%.
+12. "More than a thousand times larger": right for 2022 and 2024, not 2018. Now 139 (2018), 4,802 (2022), 1,077 (2024),
+    computed by the builder (test added).
+13. Tinplate "gross and net differ in sign": partly right. Now Modelled, with the net export of tin in wide tinplate,
+    1,760 to 7,041 t (test added).
+14. "Mine output, smelter output and trade by weight are measured": right. Now names the countries whose 2024 mine figures
+    USGS marks as estimates and says all 2025 figures are estimates.
+15. "15 sourcing links ..., 14 of them for buyers with plants in the EU": partly right; the counts hold. Now the classes
+    (8 company statements, 3 regulator's findings, 1 official statement, 3 read from trade) and the kinds of relation.
+
+Two points of the rebuild re-checked: Aurubis's tin figures (7,467 t in 2024/25, 8,874 t in 2023/24) are group sales
+volumes in the annual report's table "Sales volumes of other metals", as the page says, not plant output; the PV module
+imports read here (4,467,004 t) differ from the solar study's (4,467,807 t, earlier Eurostat update) by 0.02%, as the page
+says, and the builder's 0.1% check holds.

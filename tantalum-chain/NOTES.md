@@ -5,3 +5,8 @@ claims and [README.md](README.md) for the method. The earlier reading, a capacit
 zone" with China-led processing, is not carried forward: the page now reports output shares by source and edition, how
 the Congolese and Rwandan figures are built, the two countries' records beside the trade record, each importer's own
 suppliers, and the US and EU rules as their texts state them.
+
+Rebuilt on 16 December 2026: the world reading of 29 November is kept, and the page now opens with Europe's own record,
+which shows that the EU's tantalum ore enters through Germany under a confidential customs heading and that ore from the
+DR Congo and Rwanda stopped after May 2023. A reading that takes world mine shares as Europe's suppliers is not carried
+forward.

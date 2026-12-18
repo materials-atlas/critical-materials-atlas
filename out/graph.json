@@ -1,6 +1,6 @@
 {
  "note": "Observed, not declared. See ARCHITECTURE.md section 3.",
- "recorded_at": "2026-12-16",
+ "recorded_at": "2026-12-18",
  "builders": {
   "add_canonicals.py": {
    "reads": [
@@ -6707,19 +6707,38 @@
   "chromium-chain/record_chromium.py": {
    "reads": [
     "chromium-chain/",
+    "chromium-chain/__pycache__/chain_europe.cpython-311.pyc",
     "chromium-chain/article.html.in",
     "chromium-chain/content_inputs.json",
+    "chromium-chain/data/customs_lines.json",
+    "chromium-chain/data/eu_annual.csv",
+    "chromium-chain/data/eu_members_annual.csv",
+    "chromium-chain/data/eu_monthly.csv",
+    "chromium-chain/data/eu_other_goods.csv",
+    "chromium-chain/data/eu_reference.json",
+    "chromium-chain/data/eu_stainless.csv",
+    "chromium-chain/data/eu_stainless_articles.csv",
+    "chromium-chain/data/eu_stainless_scrap.csv",
+    "chromium-chain/data/eurostat_meta.json",
+    "chromium-chain/data/plants.csv",
+    "chromium-chain/data/prodcom.json",
+    "chromium-chain/data/sourcing_links.json",
+    "chromium-chain/data/stainless_lines.json",
+    "chromium-chain/data/trade_cases.json",
+    "chromium-chain/europe_inputs.json",
     "chromium-chain/evidence_inputs.json",
     "chromium-chain/out/chromium_exposure.json",
-    "chromium-chain/out/chromium_trade.json"
+    "chromium-chain/out/chromium_trade.json",
+    "nickel-chain/data/grade_mix.json",
+    "nickel-chain/out/nickel_chain.json"
    ],
    "writes": [
     "chromium-chain/chromium-chain.html",
     "chromium-chain/out/chromium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "f4170464454e0d9b",
+   "secs": 0.7,
+   "code_sha": "f9ef1c4936d01547",
    "restored": 2
   },
   "cobalt-chain/record_cobalt.py": {
@@ -7129,8 +7148,20 @@
   },
   "fluorine-chain/record_fluorine.py": {
    "reads": [
+    "aluminium-chain/data/eu_imports_by_origin.csv",
+    "battery-chain/data/customs_annual.csv",
+    "battery-chain/data/goods_with_batteries.csv",
     "fluorine-chain/",
+    "fluorine-chain/__pycache__/europe_layer.cpython-311.pyc",
     "fluorine-chain/article.html.in",
+    "fluorine-chain/data/eu_acidspar_monthly_by_importer.csv",
+    "fluorine-chain/data/eu_imports_by_importer.csv",
+    "fluorine-chain/data/eu_imports_by_origin.csv",
+    "fluorine-chain/data/eu_monthly_by_origin.csv",
+    "fluorine-chain/data/eu_totals.csv",
+    "fluorine-chain/data/europe_inputs.json",
+    "fluorine-chain/data/prodcom.csv",
+    "fluorine-chain/data/sourcing_links.json",
     "fluorine-chain/evidence_inputs.json",
     "fluorine-chain/out/fluorine_exposure.json",
     "fluorine-chain/out/fluorine_trade.json",
@@ -7141,8 +7172,8 @@
     "fluorine-chain/out/fluorine_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "c28c32dd8bc079a1",
+   "secs": 0.5,
+   "code_sha": "3a52d645469abe15",
    "restored": 2
   },
   "gallium-chain/record_gallium.py": {
@@ -7272,6 +7303,15 @@
    "reads": [
     "helium-chain/",
     "helium-chain/article.html.in",
+    "helium-chain/data/customs_lines.json",
+    "helium-chain/data/eu_reference.json",
+    "helium-chain/data/eu_trade.json",
+    "helium-chain/data/europe_register.json",
+    "helium-chain/data/goods_practice.json",
+    "helium-chain/data/mri_units.json",
+    "helium-chain/data/prodcom.json",
+    "helium-chain/data/records_2026.json",
+    "helium-chain/data/sourcing_links.json",
     "helium-chain/evidence_inputs.json",
     "helium-chain/out/helium_exposure.json",
     "helium-chain/out/helium_trade.json"
@@ -7281,8 +7321,8 @@
     "helium-chain/out/helium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "5b987e0f03338280",
+   "secs": 0.4,
+   "code_sha": "552cff6dac75e975",
    "restored": 2
   },
   "lead-chain/record_lead.py": {
@@ -7344,6 +7384,20 @@
    "reads": [
     "magnesium-chain/",
     "magnesium-chain/article.html.in",
+    "magnesium-chain/data/aluminium_imports.csv",
+    "magnesium-chain/data/content_factors.json",
+    "magnesium-chain/data/customs_split.json",
+    "magnesium-chain/data/eu_monthly.csv",
+    "magnesium-chain/data/eu_trade_annual.csv",
+    "magnesium-chain/data/eu_trade_members.csv",
+    "magnesium-chain/data/goods_2025.json",
+    "magnesium-chain/data/members_monthly.csv",
+    "magnesium-chain/data/plants.json",
+    "magnesium-chain/data/prodcom.json",
+    "magnesium-chain/data/pull_versions.json",
+    "magnesium-chain/data/references.json",
+    "magnesium-chain/data/sourcing_links.json",
+    "magnesium-chain/data/trade_cases.json",
     "magnesium-chain/evidence_inputs.json",
     "magnesium-chain/out/magnesium_exposure.json",
     "magnesium-chain/out/magnesium_trade.json"
@@ -7353,8 +7407,8 @@
     "magnesium-chain/out/magnesium_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "0c7db2d379b82d84",
+   "secs": 0.7,
+   "code_sha": "12ee3d11e342aa09",
    "restored": 2
   },
   "magnet-chain/record_magnet.py": {
@@ -7393,7 +7447,26 @@
   "manganese-chain/record_manganese.py": {
    "reads": [
     "manganese-chain/",
+    "manganese-chain/__pycache__/europe_render.cpython-311.pyc",
+    "manganese-chain/__pycache__/europe_section.cpython-311.pyc",
     "manganese-chain/article.html.in",
+    "manganese-chain/data/content_factors.json",
+    "manganese-chain/data/customs_lines.json",
+    "manganese-chain/data/eramet_ore_estimates.json",
+    "manganese-chain/data/eu_exports_by_destination.csv",
+    "manganese-chain/data/eu_goods_trade.csv",
+    "manganese-chain/data/eu_imports_by_member_state.csv",
+    "manganese-chain/data/eu_imports_by_origin.csv",
+    "manganese-chain/data/eu_imports_monthly.csv",
+    "manganese-chain/data/eu_reference_sources.json",
+    "manganese-chain/data/eurostat_meta.json",
+    "manganese-chain/data/plants.json",
+    "manganese-chain/data/prodcom_manganese.json",
+    "manganese-chain/data/safeguard_quotas.csv",
+    "manganese-chain/data/sister_figures.json",
+    "manganese-chain/data/sourcing_links.json",
+    "manganese-chain/data/trade_cases.json",
+    "manganese-chain/data/us_import_grades.csv",
     "manganese-chain/evidence_inputs.json",
     "manganese-chain/out/manganese_exposure.json",
     "manganese-chain/out/manganese_trade.json"
@@ -7403,8 +7476,8 @@
     "manganese-chain/out/manganese_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "c3d05efef890c90a",
+   "secs": 0.4,
+   "code_sha": "1bda008b4b3d7d58",
    "restored": 2
   },
   "medical-isotopes-chain/record_medical_isotopes.py": {
@@ -7420,9 +7493,24 @@
    "reads": [
     "molybdenum-chain/",
     "molybdenum-chain/article.html.in",
+    "molybdenum-chain/data/customs_lines.json",
+    "molybdenum-chain/data/eu_exports_by_member_state.csv",
+    "molybdenum-chain/data/eu_goods_trade.csv",
+    "molybdenum-chain/data/eu_imports_by_member_state.csv",
+    "molybdenum-chain/data/eu_monthly_imports.csv",
+    "molybdenum-chain/data/eu_processing_trade.csv",
+    "molybdenum-chain/data/eu_trade_annual.csv",
+    "molybdenum-chain/data/europe_inputs.json",
+    "molybdenum-chain/data/plants.csv",
+    "molybdenum-chain/data/prodcom.json",
+    "molybdenum-chain/data/pull_versions.json",
+    "molybdenum-chain/data/sourcing_links.json",
     "molybdenum-chain/evidence_inputs.json",
     "molybdenum-chain/out/molybdenum_tonnage.json",
     "molybdenum-chain/out/molybdenum_trade.json",
+    "steel-alloys-chain/content_inputs.json",
+    "steel-alloys-chain/data/eu_imports_by_origin.csv",
+    "steel-alloys-chain/data/eu_stainless_trade.csv",
     "steel-alloys-chain/out/steel_chain.json"
    ],
    "writes": [
@@ -7430,8 +7518,8 @@
     "molybdenum-chain/out/molybdenum_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "be66b5e14dc4393f",
+   "secs": 0.4,
+   "code_sha": "39f638ecb4eff0de",
    "restored": 2
   },
   "neon-chain/record_neon.py": {
@@ -7456,15 +7544,21 @@
     "battery-chain/data/customs_annual.csv",
     "nickel-chain/",
     "nickel-chain/article.html.in",
+    "nickel-chain/data/ecb_usd_per_eur_monthly.csv",
     "nickel-chain/data/eu_imports_by_member_state.csv",
     "nickel-chain/data/eu_imports_monthly.csv",
-    "nickel-chain/data/eu_stainless_by_nickel_class.csv",
+    "nickel-chain/data/eu_reference_figures.json",
+    "nickel-chain/data/eu_stainless_annual.csv",
+    "nickel-chain/data/eu_stainless_by_member_state.csv",
+    "nickel-chain/data/eu_stainless_paired_quarterly.csv",
     "nickel-chain/data/eu_trade_annual.csv",
+    "nickel-chain/data/grade_mix.json",
     "nickel-chain/data/legal_events.csv",
     "nickel-chain/data/plants.csv",
     "nickel-chain/data/practice.json",
     "nickel-chain/data/prices_monthly.csv",
     "nickel-chain/data/prodcom.json",
+    "nickel-chain/data/stainless_lines.csv",
     "nickel-chain/data/usgs_country_nickel.csv",
     "nickel-chain/evidence_inputs.json",
     "nickel-chain/out/nickel_tonnage.json",
@@ -7480,8 +7574,8 @@
     "nickel-chain/out/nickel_chain.json"
    ],
    "exit": 0,
-   "secs": 0.3,
-   "code_sha": "fec13012ff57b052",
+   "secs": 0.8,
+   "code_sha": "b66c7c4f439041f7",
    "restored": 2
   },
   "nuclear-chain/record_nuclear.py": {
@@ -8545,6 +8639,14 @@
    "reads": [
     "tantalum-chain/",
     "tantalum-chain/article.html.in",
+    "tantalum-chain/data/eu_annual.csv",
+    "tantalum-chain/data/eu_imports_history.csv",
+    "tantalum-chain/data/eu_intra_trade.csv",
+    "tantalum-chain/data/eu_members_annual.csv",
+    "tantalum-chain/data/eu_monthly.csv",
+    "tantalum-chain/data/eurostat_meta.json",
+    "tantalum-chain/data/prodcom.json",
+    "tantalum-chain/data/sourcing_links.json",
     "tantalum-chain/evidence_inputs.json",
     "tantalum-chain/out/tantalum_exposure.json",
     "tantalum-chain/out/tantalum_trade.json"
@@ -8554,8 +8656,8 @@
     "tantalum-chain/tantalum-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "dd46ef9cf8fe2d21",
+   "secs": 2.2,
+   "code_sha": "435cb69b24219725",
    "restored": 2
   },
   "tellurium-chain/record_tellurium.py": {
@@ -8578,7 +8680,19 @@
   "tin-chain/record_tin.py": {
    "reads": [
     "tin-chain/",
+    "tin-chain/__pycache__/europe_section.cpython-311.pyc",
     "tin-chain/article.html.in",
+    "tin-chain/data/comext_meta.json",
+    "tin-chain/data/eu_annual.csv",
+    "tin-chain/data/eu_intra_trade.csv",
+    "tin-chain/data/eu_members_annual.csv",
+    "tin-chain/data/eu_members_exports.csv",
+    "tin-chain/data/eu_members_monthly.csv",
+    "tin-chain/data/eu_monthly.csv",
+    "tin-chain/data/eu_procedure.csv",
+    "tin-chain/data/europe_inputs.json",
+    "tin-chain/data/prodcom.json",
+    "tin-chain/data/sourcing_links.json",
     "tin-chain/evidence_inputs.json",
     "tin-chain/out/tin_exposure.json",
     "tin-chain/out/tin_trade.json"
@@ -8588,8 +8702,8 @@
     "tin-chain/tin-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "b6ab8f8dc316719a",
+   "secs": 0.7,
+   "code_sha": "07b7e8b17c0c396d",
    "restored": 2
   },
   "titanium-chain/record_titanium.py": {
@@ -8637,7 +8751,20 @@
   "vanadium-chain/record_vanadium.py": {
    "reads": [
     "vanadium-chain/",
+    "vanadium-chain/__pycache__/europe_tables.cpython-311.pyc",
     "vanadium-chain/article.html.in",
+    "vanadium-chain/data/code_resolution.json",
+    "vanadium-chain/data/company_records.json",
+    "vanadium-chain/data/content_factors.json",
+    "vanadium-chain/data/eu_exports_by_destination.csv",
+    "vanadium-chain/data/eu_goods_imports.csv",
+    "vanadium-chain/data/eu_imports_by_member_state.csv",
+    "vanadium-chain/data/eu_imports_by_origin.csv",
+    "vanadium-chain/data/eu_imports_monthly.csv",
+    "vanadium-chain/data/eu_reference.json",
+    "vanadium-chain/data/plants.csv",
+    "vanadium-chain/data/prodcom.json",
+    "vanadium-chain/data/sourcing_links.json",
     "vanadium-chain/evidence_inputs.json",
     "vanadium-chain/out/vanadium_exposure.json",
     "vanadium-chain/out/vanadium_trade.json"
@@ -8647,8 +8774,8 @@
     "vanadium-chain/vanadium-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "539b59a2fb5c6716",
+   "secs": 0.4,
+   "code_sha": "2f0108a26b9387bd",
    "restored": 2
   },
   "wind-chain/record_wind.py": {
@@ -8663,7 +8790,21 @@
   "zinc-chain/record_zinc.py": {
    "reads": [
     "zinc-chain/",
+    "zinc-chain/__pycache__/europe_section.cpython-311.pyc",
     "zinc-chain/article.html.in",
+    "zinc-chain/data/customs_lines.json",
+    "zinc-chain/data/eu_exports_annual.csv",
+    "zinc-chain/data/eu_goods_annual.csv",
+    "zinc-chain/data/eu_imports_annual.csv",
+    "zinc-chain/data/eu_imports_by_importer.csv",
+    "zinc-chain/data/eu_imports_procedure.csv",
+    "zinc-chain/data/eu_intra_arrivals.csv",
+    "zinc-chain/data/eu_monthly_by_importer.csv",
+    "zinc-chain/data/eu_monthly_by_origin.csv",
+    "zinc-chain/data/europe_inputs.json",
+    "zinc-chain/data/prodcom.csv",
+    "zinc-chain/data/sourcing_links.json",
+    "zinc-chain/europe.html.in",
     "zinc-chain/evidence_inputs.json",
     "zinc-chain/out/zinc_exposure.json",
     "zinc-chain/out/zinc_trade.json"
@@ -8673,8 +8814,8 @@
     "zinc-chain/zinc-chain.html"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "c7cd8ae8547829d0",
+   "secs": 0.7,
+   "code_sha": "16be0115f65cf650",
    "restored": 2
   },
   "zirconium-chain/record_zirconium.py": {

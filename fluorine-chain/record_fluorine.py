@@ -14,6 +14,8 @@ from pathlib import Path
 import re
 from string import Template
 
+import europe_layer
+
 HERE = Path(__file__).resolve().parent
 INPUTS = HERE / "evidence_inputs.json"
 TEMPLATE = HERE / "article.html.in"
@@ -23,7 +25,7 @@ MINED = HERE.parent / "out" / "mined_shares.json"
 OUT = HERE / "out" / "fluorine_chain.json"
 ARTICLE = HERE / "fluorine-chain.html"
 
-TITLE = "Fluorine: China produced 58% of fluorspar in 2024 but sold 7% of the acid grade traded, and 55% of the hydrogen fluoride"
+TITLE = "The EU buys its fluorspar mainly from Mexico and South Africa, but 85% of the fluorine salts it imported in 2025, the battery salt among them, came from China"
 PRODUCTS = ("acidspar", "metspar", "hf", "complex_salts", "ptfe", "fluoropolymers")
 MARKETS = ("United States", "European Union", "Japan", "South Korea", "India", "China")
 EU_MEMBERS = ("Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece",
@@ -250,10 +252,10 @@ def chart_trade(trade, base, last):
 def deck(r):
     m24, t = r["mine"]["2024"], r["trade_by_weight"]
     acid, hf = t["acidspar"], t["hf"]
-    return (f'On USGS figures China produced {pct(m24["share"]["China"])} of world fluorspar output in 2024, but it imported more fluorspar than it exported, '
+    return (f'On USGS estimates China produced {pct(m24["share"]["China"])} of world fluorspar output in 2024, but it imported more fluorspar than it exported, '
             f'and in {r["trade_year"]} it sold {pct(acid["china_share_by_year"][str(r["trade_year"])])} of world exports of the acid grade (252922) by weight. '
-            f'Its trade share is higher one step on: {pct(hf["leader_share"])} of traded hydrogen fluoride (281111), and {share(hf["markets"]["Japan"]["from_china"])} '
-            f'of what Japan bought. Mexico supplied most of the fluorspar and hydrogen fluoride the United States imported.')
+            f'Its trade share is higher one step on: in {r["trade_year"]} it sold {pct(hf["leader_share"])} of world exports of hydrogen fluoride (281111) by weight, '
+            f'and supplied {share(hf["markets"]["Japan"]["from_china"])} of Japan\'s imports. Mexico supplied most of the fluorspar and hydrogen fluoride the United States imported.')
 
 
 def render(inputs, r):
@@ -332,7 +334,7 @@ def render(inputs, r):
         "chart_history": chart_history(r["history"]), "chart_trade": chart_trade(trade, base, last),
         "cn24": pct(m24["share"]["China"]), "cn25": pct(m25["share"]["China"]), "cn25_rows": pct(m25["china_share_of_row_sum"]),
         "cn24_t": f'{m24["rows"]["China"] / 1000:.1f}', "w24_t": f'{m24["world"] / 1000:.1f}', "w25_t": f'{m25["world"] / 1000:.0f}',
-        "w25_rows": f'{m25["row_sum"] / 1000:.2f}', "mx24": pct(m24["share"]["Mexico"]), "mn24": pct(m24["share"]["Mongolia"]),
+        "w25_rows": f'{m25["row_sum"] / 1000:.3f}', "mx24": pct(m24["share"]["Mexico"]), "mn24": pct(m24["share"]["Mongolia"]),
         "mx24_t": kt(m24["rows"]["Mexico"]), "mn24_t": kt(m24["rows"]["Mongolia"]), "mx25_t": kt(m25["rows"]["Mexico"]),
         "q_world": q(mp["world_quote"]), "q_rev": q(mp["revision_quote"]), "q_cn_supply": q(mp["china_supply_quote"]), "q_cn_imp": q(mp["china_imports_quote"]),
         "q_xinjiang": q(mp["xinjiang_quote"]), "q_canada": q(mp["canada_quote"]), "q_cn_imp24": q(m25ed["china_imports_2024_quote"]),
@@ -383,6 +385,8 @@ def render(inputs, r):
         "cs_jp": pct(cs["markets"]["Japan"]["from_china"]), "cs_kr": pct(cs["markets"]["South Korea"]["from_china"]), "cs_in": pct(cs["markets"]["India"]["from_china"]),
         "ptfe_cn": pct(ptfe["leader_share"]), "fp_cn": pct(fp["china_share_by_year"][L]), "fp_jp_val": pct(fp["by_value"][0][1]),
         "fp_cn_val": pct(dict(fp["by_value"]).get("China", 0.0)),
+        "fp_cn_kg": f'{dict(fp["by_value"])["China"] * fp["world_usd"] / (dict(fp["top_exporters"])["China"] * fp["world_tonnes"] * 1000):.0f}',
+        "fp_jp_kg": f'{dict(fp["by_value"])["Japan"] * fp["world_usd"] / (dict(fp["top_exporters"])["Japan"] * fp["world_tonnes"] * 1000):.0f}',
         "q_hf_share": q(uses["hf_share_quote"]), "g_steel": pct(g["steel_flux"]), "g_alf3": pct(g["alf3_cryolite"]), "g_other": pct(g["other"]),
         "q_feed": q(uses["hf_feedstock_quote"]), "q_semis": q(uses["semis_quote"]), "q_batt_out": q(uses["battery_outlook_quote"]),
         "q_batt_hf": q(uses["battery_hf_quote"]), "q_pvdf": q(uses["pvdf_quote"]), "q_daikin": q(uses["daikin_quote"]), "q_hf_cap": q(uses["hf_capacity_quote"]),
@@ -407,6 +411,10 @@ def render(inputs, r):
               "ec2020": "European Commission, 2020", "iea_gcmo2025": "IEA, Global Critical Minerals Outlook 2025", "usitc_lipf6": "US International Trade Commission, 2026",
               "wco_ch25": "WCO, HS 2017, Chapter 25", "wco_ch28": "WCO, HS 2017, Chapter 28", "wco_ch39": "WCO, HS 2017, Chapter 39", "baci": "CEPII BACI V202601"}
     values.update({"s_" + k: link(src, k, v) for k, v in labels.items()})
+    values.update(europe_layer.render(r["europe"], src))
+    every = dict(src)
+    every.update(r["europe"]["inputs"]["sources"])
+    values["references"] = chr(10).join(f'    <li><a href="{escape(s["url"], quote=True)}">{escape(s["title"])}</a> · {escape(s["vintage"])}</li>' for s in every.values())
     page = Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
     left = re.findall(r"\$[a-z_][a-z0-9_]*", page)
     if left:
@@ -434,9 +442,28 @@ def miner_sentences(page, want):
     return bad
 
 
+def europe_summary(e):
+    """The European figures of the page, compact, for the JSON."""
+    L = e["lines"]
+    return {
+        "imports_kg": {line: {p: L[line][p]["kg"] for p in L[line]} for line in L},
+        "china_share_mass": {line: {p: round(L[line][p]["cn_share"], 4) for p in L[line]} for line in L},
+        "exports_kg": {line: {p: L[line][p]["export_kg"] for p in L[line]} for line in L},
+        "acid_grade_jan_sep_kg": e["acid_js"], "acid_grade_fall_2026": round(e["acid_fall"], 4),
+        "prodcom_hf_2025_kg": e["prodcom"]["hf"]["2025"][0],
+        "fluorine_in_direct_imports_2025_kg_modelled": [round(e["content_low"]), round(e["content_high"])],
+        "fluorine_in_batteries_2025_kg_modelled": {"base": round(e["inside"]["bat_base"]), "low": round(e["inside"]["bat_low"]), "high": round(e["inside"]["bat_cells"])},
+        "fgas_in_equipment_2019_t": e["inside"]["fg"]["2019"],
+        "sourcing_links": {k: v for k, v in e["links"].items() if k != "classes"},
+        "reference_crosscheck": {k: round(v, 4) for k, v in e["ref"].items()},
+        "source": "Eurostat Comext bulk files read 16 December 2026 (checked against DS-045409 of 16 December 2026); PRODCOM update of 15 December 2026",
+    }
+
+
 def build():
     inputs = load(INPUTS)
     results = evaluate(inputs)
+    results["europe"] = europe_layer.evaluate(results)
     page = render(inputs, results)
     bad = miner_sentences(page, round(100 * results["mine"]["2024"]["share"]["China"]))
     if bad:
@@ -460,7 +487,16 @@ def build():
                     {"href": "../aluminium-chain/aluminium-chain", "label": "Aluminium chain"}],
         "sources": inputs["sources"],
         "inputs": {k: inputs[k] for k in inputs if k not in ("sources", "version", "note")},
-        "results": {k: v for k, v in results.items() if k != "value"},
+        "results": {k: v for k, v in results.items() if k not in ("value", "europe")},
+        "three_layers": {
+            "definitions": {
+                "layer1": "share of world production of the stage held by the leading country, or of world exports by weight where no production record exists (marked), with stage, year, unit and denominator",
+                "layer2": "China's share of EU-27 imports from outside the EU under the customs line that holds the good, by mass and value, with the leading origin; what the line mixes is stated on the page",
+                "layer3": "documented sourcing links of buyers with plants in the EU or the European Economic Area: links recorded, links naming a seller, origin or owner, links naming a Chinese seller or origin, links naming a Chinese owner (data/sourcing_links.json)",
+            },
+            "rows": results["europe"]["three_layers"],
+        },
+        "europe": europe_summary(results["europe"]),
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     ARTICLE.write_text(page, encoding="utf-8", newline="\n")

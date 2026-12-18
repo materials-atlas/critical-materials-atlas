@@ -269,7 +269,14 @@ def derive(cache):
         for (rep, origin, prod, flow, t), (kg, eur) in grid.items():
             if kg or eur:
                 st.append([prod, nickel_class(texts.get(prod, "")), t, origin, kg, eur])
-    write_csv("eu_stainless_by_nickel_class.csv", ["cn8", "nickel_class", "year", "origin", "kg", "eur"], sorted(st))
+    # From 16 December 2026 the stainless tables come from fetch_stainless.py (Comext bulk files, 2019 onwards); this
+    # table of 2023 to 2025 stays with the downloads, outside the repository.
+    with (cache / "eu_stainless_by_nickel_class.csv").open("w", encoding="utf-8", newline="
+") as f:
+        w = csv.writer(f, lineterminator="
+")
+        w.writerow(["cn8", "nickel_class", "year", "origin", "kg", "eur"])
+        w.writerows(sorted(st))
 
     prod = {"note": "Eurostat PRODCOM sold production (PRODQNT, PRODVAL) with Eurostat's flags: C confidential, E estimate, "
                     "R rounded with the rounding base given (PQNTBASE, PVALBASE).", "datasets": {}, "codes": {}}

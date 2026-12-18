@@ -1,6 +1,7 @@
 """Build the static chromium study and its evidence JSON.
 
 Inputs: evidence_inputs.json (source tables and quotations transcribed on 26 November 2026 and checked again on 28 November 2026), article.html.in,
+europe_inputs.json and data/ (the EU sections, computed and checked by chain_europe.py; see data/README.md),
 content_inputs.json (chromium content of ferrochromium by origin, from US import records),
 out/chromium_exposure.json (trade by weight and each market's suppliers, written by extract_exposure.py) and
 out/chromium_trade.json (trade by value, frozen). No network access. Run from the repository root:
@@ -12,6 +13,10 @@ from html import escape
 import json
 from pathlib import Path
 from string import Template
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import chain_europe  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 INPUTS = HERE / "evidence_inputs.json"
@@ -22,7 +27,7 @@ CONTENT = HERE / "content_inputs.json"
 OUT = HERE / "out" / "chromium_chain.json"
 ARTICLE = HERE / "chromium-chain.html"
 
-TITLE = "South Africa supplies most traded chromium ore, and China makes more than half of the ferrochromium"
+TITLE = "The EU made about half the ferrochromium it took in 2025 and bought half its imports from South Africa"
 DECK = ("South Africa shipped about four-fifths of the chromium ore traded in 2024, mostly to China, which made 51% of the "
         "ferrochromium and 63% of the stainless steel that year on industry figures. South African ferrochromium output about "
         "halved in 2025, after one of its two producers suspended its smelters, citing electricity costs.")
@@ -338,6 +343,17 @@ def render(inputs, r):
     def names(pairs, n=3):
         return ", ".join(f"{name} {pct(share)}" for name, share in pairs[:n])
 
+    def sa_t(key, market):
+        """Tonnes a market imported from South Africa in the trade year (share of the market's imports times its imports)."""
+        m = trade[key][year]["markets"][market]
+        return among(m["suppliers"], "South Africa") * m["tonnes"]
+    five = [m for m in MARKETS if m != "China"]
+    more_alloy = [m for m in five if sa_t("ferrochromium", m) > sa_t("chromium_ore", m)]
+    if sorted(set(five) - set(more_alloy)) != ["India"]:
+        raise SystemExit("chromium: India is no longer the only one of the five markets buying more South African ore than alloy")
+    if max(five, key=lambda m: trade["chromium_ore"][year]["markets"][m]["tonnes"]) != "European Union":
+        raise SystemExit("chromium: the EU is no longer the largest buyer of ore among the five markets")
+
     both = lambda pair: f"{pct(pair[0])} to {pct(pair[1])}"  # noqa: E731
     stage_rows = [
         row("Ore reserves", ["2026 edition", "USGS", f'at most {pct(mine["south_africa_reserve_share_at_most"])}', "not listed"], numeric=False),
@@ -434,6 +450,8 @@ def render(inputs, r):
         "cn_from_sa_cru_2024": f'{cm["china_ore_imports_from_south_africa_mt"]["2024"]:.1f}', "cn_from_sa_cru_2025": f'{cm["china_ore_imports_from_south_africa_mt"]["2025"]:.1f}',
         "cn_share_sars_2026": cm["china_share_of_south_african_ore_exports_2026_to_may_pct"], "world_ore_t": mt(ore[year]["world_tonnes"]),
         "world_ore_direct_t": mt(ore[year]["without_transit"]["world_tonnes"]), "world_ore_oecd_t": f'{r["restrictions"]["ore_world_exports_mt_implied"]:.1f}',
+        "in_ore_sa_t": f'{sa_t("chromium_ore", "India") / 1000:,.0f}', "in_fc_sa_t": f'{sa_t("ferrochromium", "India") / 1000:,.0f}',
+        "eu_ore_sa_t": f'{sa_t("chromium_ore", "European Union") / 1000:,.0f}', "eu_fc_sa_t": f'{sa_t("ferrochromium", "European Union") / 1000:,.0f}',
         "eu_ore_tr": pct(among(ore[year]["markets"]["European Union"]["suppliers"], "Turkey")), "eu_ore_t": f'{ore[year]["markets"]["European Union"]["tonnes"] / 1000:,.0f}',
         # ferrochromium
         "cn_fe_2023": pct(alloy["share_2023"]["China"]), "cn_fe_2019": pct(alloy["share_2019"]["China"]), "sa_fe_2023": pct(alloy["share_2023"]["South Africa"]),
@@ -523,12 +541,30 @@ def render(inputs, r):
               "itac_notices": "South African trade commission, list of gazette notices", "india_dgft": "India, Notification 13/2023, 22 June 2023",
               "maputo_2023": "Maputo Port Development Company, 16 January 2024", "census": "US Census Bureau, import records by tariff line", "baci": "CEPII BACI V202601"}
     values.update({"s_" + k: link(src, k, v) for k, v in labels.items()})
+    eu_v, eu_r = EUROPE
+    values.update(eu_v)
+    values["date"] = PUBLISHED
+    values["eu_fc_comext"] = f'{(eu_r["lines"]["fecr_hc"]["2024"]["kg"] + eu_r["lines"]["fecr_lc"]["2024"]["kg"]) / 1e6:,.0f}'
+    values["eu_last_month"] = month_name(eu_r["meta"]["last_month"])
+    values["n_links"] = str(eu_r["links"]["all"])
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(values)
 
 
+PUBLISHED = "2026-12-16"
+EUROPE = None
+
+
+def month_name(ym):
+    y, m = ym.split("-")
+    return ("January February March April May June July August September October November December".split()[int(m) - 1]) + " " + y
+
+
 def build():
+    global EUROPE
     inputs = load(INPUTS)
     results = evaluate(inputs)
+    EUROPE = chain_europe.run()
+    eu = EUROPE[1]
     el, a24, flows = inputs["electricity"], inputs["association_2024"], results["flows"]
     data = {
         "title": "Chromium chain", "h1": TITLE, "deck": DECK, "published": True, "version": inputs["version"],
@@ -548,6 +584,18 @@ def build():
         "inputs": {k: inputs[k] for k in inputs if k not in ("sources", "version", "note")},
         "content_inputs": load(CONTENT),
         "results": results,
+        "three_layers": eu["three_layers"],
+        "europe": {"comext_updated": eu["meta"]["comext_updated"], "comext_updated_ferrochromium_and_ore_imports": eu["meta"]["comext_updated_ferrochromium_and_ore_imports"],
+                   "imports_2025": {k: {"kg": v["2025"]["kg"], "eur": v["2025"]["eur"], "export_kg": v["2025"]["export_kg"],
+                                        "top": [[o, x[0], x[1]] for o, x in v["2025"]["top"]]} for k, v in eu["lines"].items()},
+                   "ferrochromium": eu["fecr"], "ferrochromium_balance": eu["fecr_balance"], "prodcom": eu["prodcom"],
+                   "chromium_in_materials_t": {k: {x: v[x] for x in ("kg", "low_t", "central_t", "high_t")} for k, v in eu["material_cr"].items()},
+                   "chromium_in_materials_total_t": eu["material_cr_total"],
+                   "chromium_in_high_carbon_ferrochromium": {k: v for k, v in eu["hc_cr"].items() if k != "rows"},
+                   "chromium_in_goods_t": {k: {x: v[x] for x in ("kg", "low_t", "high_t", "central_t", "scenarios_t", "scenario_class_t", "band_low_t", "band_high_t") if x in v}
+                                           for k, v in eu["goods"].items() if isinstance(v, dict) and "kg" in v},
+                   "stainless_origins": eu["goods"]["steel_origins"], "links": eu["links"], "quarters_high_carbon": eu["quarters"],
+                   "south_african_high_carbon": eu["sa_hc"], "grade_signal": eu["grade_signal"], "label": "Modelled where content is estimated"},
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     ARTICLE.write_text(render(inputs, results), encoding="utf-8", newline="\n")

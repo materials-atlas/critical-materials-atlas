@@ -1,13 +1,18 @@
 # The DR Congo and Rwanda produced 66% of tantalum in 2024 on USGS figures; China bought most of what they shipped, and the United States bought its tantalum ore from Australia
 
 The [research note](tantalum-chain.html) follows tantalum from coltan and tin concentrate through unwrought metal and
-powder to capacitors. It sets out what USGS, World Mining Data and the European Commission say about output by country
+powder to capacitors. Since 16 December 2026 it opens with Europe's own record: EU imports by customs line, origin and
+member state (Eurostat Comext, including the confidential trade of heading 2615 that carries the EU's tantalum ore),
+PRODCOM sold production, a register of the EU's plants, documented sourcing links (`data/sourcing_links.json`), a
+Modelled estimate of the tantalum in imported goods, the record of 2023 to 2025 and a cross-check with SCRREEN and the
+JRC's Raw Materials Information System. It sets out what USGS, World Mining Data and the European Commission say about output by country
 and how the USGS figures for the DR Congo and Rwanda are built, sets the two countries' reported coltan exports beside the
 trade record, shows who exports each traded form and where six importing markets buy it, reads the US tariff lines that
 isolate tantalum, and quotes the US and EU conflict-minerals texts. The [claim register](PRODUCTION.md) records the
 audit of the previous page.
 
-Run from the repository root. Neither script needs network access.
+Run from the repository root. Neither script below needs network access; `fetch_tantalum_eu.py` (network, run by hand)
+writes the Eurostat tables in `data/` (see `data/README.md`).
 
 - `python tantalum-chain/extract_exposure.py` reads the local BACI extract through `baci.py` (HS 2002 edition before 2017,
   HS 2017 from 2017) and writes `out/tantalum_exposure.json`: trade by customs net weight and by value for five codes
@@ -17,8 +22,10 @@ Run from the repository root. Neither script needs network access.
 - `python tantalum-chain/record_tantalum.py` reads `evidence_inputs.json` (USGS, World Mining Data, European Commission
   and US Census figures, legal texts and quotations, with source links), `article.html.in` (the page text),
   `out/tantalum_exposure.json` and `out/tantalum_trade.json` (trade by value, written earlier by `extract_baci.py`,
-  unchanged). It writes the page and `out/tantalum_chain.json` (inputs without the Census block, results and the
-  chokepoint-map entry).
+  unchanged), and the tables in `data/` (Eurostat Comext and PRODCOM, the sourcing links). It writes the page and
+  `out/tantalum_chain.json` (inputs without the Census block, results, the `three_layers` block and the chokepoint-map
+  entry).
+- `python -m pytest tantalum-chain -q` runs the tests.
 
 ## Calculations
 
@@ -48,3 +55,25 @@ Run from the repository root. Neither script needs network access.
 The builder stops if the USGS country rows do not add to the printed world totals within 3%, if the World Mining Data rows
 do not add to its total, if the frozen value extract and the exposure extract disagree on the value leaders, or if any
 sentence that states a result in words no longer matches the data.
+
+## Calculations for Europe's record (16 December 2026)
+
+- EU imports = EU-27 imports from countries outside the EU (Comext partner rows; the extra-EU total for shares), net mass
+  and statistical value, by CN8 line; the 2022 renumbering of 8103 90 is bridged by summing 8103 90 10 with 8103 99 10 and
+  8103 90 90 with 8103 91 00 and 8103 99 90.
+- Tantalum-grade ore = the origins under 2615 90 00 and under the confidential trade of heading 2615 (`2615XXXX`), each
+  line classified on its own, whose unit value is at least 15 euros a kilogram (a grade signal; basis in
+  `evidence_inputs.json`, `europe.ore_grade_scenarios`). The DR Congo and Rwanda share = their tonnage over that total.
+- Last month of ore from the DR Congo or Rwanda = latest month of `eu_monthly.csv` with such a flow at that unit value.
+- Tantalum content (Modelled) = ore tonnage x Ta2O5 grade (20%, 27%, 35%) x 0.81897; metal, powder and articles = product
+  mass; capacitors = product mass x 22%, 36.7% or 42.6%; notebooks = supplementary units x 1.7 g (range: 4.63 g of
+  capacitors x 24.4% to 42.6%). Each range moves one input at a time.
+- PRODCOM: sold production quantity by reporting country, with Eurostat's flags; EU aggregates left out.
+- Sourcing links: counted by stage and by whether a seller, origin or owner is named; links of class "inference from
+  trade" are recomputed from the Comext tables and the builder stops if one no longer has a record.
+
+The builder also stops if Germany is no longer the only member state under the confidential ore heading, if ore from the DR
+Congo or Rwanda reappears in 2024 or 2025, if the last such month moves, if Brazil is no longer the largest origin, if
+Czechia is no longer the largest importer of 8103 20 00 or Japan its largest origin by value, if another country reports
+sold production of unwrought tantalum, if confidential trade grows to 2% of a product line, or if any other sentence of
+the Europe sections no longer matches the tables.

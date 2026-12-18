@@ -1,0 +1,209 @@
+{
+ "note": "The finest customs split of every line through which vanadium enters the EU, read on 16 December 2026. EU CN8 texts from Eurostat's CN list with validity dates; TARIC10 from the Northern Ireland (XI) online tariff, the UK government's publication of the EU tariff applied in Northern Ireland; US HTS10 from the US International Trade Commission's HTS search (2026 HTS Revision 23, results saved on 26 November 2026); Japan from Japan Customs, Japan's Tariff Schedule (Statistical Code for Import) as of 1 April 2026; China 10-digit codes from hsbianma.com, a third-party compilation of China's customs codes (the official schedule was not opened). Second units are the units each schedule asks importers to report.",
+ "sources": {
+  "cn": {
+   "title": "Eurostat, Combined Nomenclature codes with validity dates (CN list)",
+   "url": "https://ec.europa.eu/eurostat/web/international-trade-in-goods/methodology/classifications"
+  },
+  "taric_xi": {
+   "title": "UK Trade Tariff for Northern Ireland (XI), commodity codes",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/find_commodity"
+  },
+  "hts": {
+   "title": "US Harmonized Tariff Schedule, 2026 Revision 23 (search results)",
+   "url": "https://hts.usitc.gov/"
+  },
+  "japan": {
+   "title": "Japan Customs, Japan's Tariff Schedule (Statistical Code for Import) as of April 1, 2026",
+   "url": "https://www.customs.go.jp/english/tariff/2026_04_01/index.htm"
+  },
+  "china": {
+   "title": "hsbianma.com, China customs commodity codes (third-party compilation)",
+   "url": "https://www.hsbianma.com/"
+  }
+ },
+ "lines": [
+  {
+   "key": "ores",
+   "hs6": "2615 90",
+   "cn8": "2615 90 00",
+   "cn8_text": "Niobium, tantalum or vanadium ores and concentrates",
+   "cn8_valid": "from 1 January 2010 (the vanadium line 2615 90 90 ran until 31 December 2009)",
+   "taric10": "2615 90 00 10 Tantalum or niobium ores and concentrates; 2615 90 00 90 Other (from 9 July 2017)",
+   "us_hts10": "2615.90.60.90 Vanadium ores and concentrates (units kg and V2O5 kg)",
+   "japan": "2615.90-000 Other (no split)",
+   "china": "2615.90.90.00 niobium, tantalum and vanadium concentrates and ores (export duty 30% listed); the vanadium-only code 2615.90.90.90 is marked expired",
+   "mixes": "three elements in one CN8 line; the TARIC subdivision leaves vanadium ores as the remainder, but Eurostat publishes CN8 only",
+   "used": "listed, not converted"
+  },
+  {
+   "key": "slag_old",
+   "hs6": "2619 00",
+   "cn8": "2619 00 90",
+   "cn8_text": "Slag, dross, scalings and other waste from the manufacture of iron or steel (excl. granulated slag, waste suitable for the recovery of iron or manganese)",
+   "cn8_valid": "1 January 2010 to 31 December 2022",
+   "taric10": "none",
+   "us_hts10": "2619.00 has no vanadium line; US vanadium residues fall in 2620.40.00.30 and 2620.99.75.20 'Vanadium bearing materials' and 2620.99.10.00 'Containing mainly vanadium' (units kg and V2O5 kg)",
+   "japan": "not checked",
+   "china": "2619.00.00.00 one code today; the vanadium slag codes 2619.00.00.21 (V2O5 above 20%) and 2619.00.00.29 are marked expired",
+   "mixes": "all steelmaking slag and waste except granulated slag and iron or manganese waste: vanadium slag cannot be told apart before 2023",
+   "used": "Austria's imports from Russia shown as a route, never as vanadium"
+  },
+  {
+   "key": "slag_v",
+   "hs6": "2619 00",
+   "cn8": "2619 00 95",
+   "cn8_text": "Waste from the manufacture of iron or steel suitable for the extraction of vanadium",
+   "cn8_valid": "from 1 January 2023",
+   "taric10": "2619 00 95 00 Waste suitable for the extraction of vanadium (from 1 January 2023)",
+   "us_hts10": "no equivalent line in 2619",
+   "japan": "not checked",
+   "china": "2619.00.00.00 (no split today)",
+   "mixes": "one purpose, many grades: the vanadium content of slag varies (the EU reference factsheet gives normally 9% to 15% vanadium for vanadium slag)",
+   "used": "converted with the slag grade range"
+  },
+  {
+   "key": "slag_other",
+   "hs6": "2619 00",
+   "cn8": "2619 00 97",
+   "cn8_text": "Slag, dross, scalings and other waste from the manufacture of iron or steel (excl. granulated slag, waste suitable for the recovery of iron or manganese or extraction of vanadium)",
+   "cn8_valid": "from 1 January 2023",
+   "taric10": "2619 00 97 00 Other",
+   "us_hts10": "n/a",
+   "japan": "not checked",
+   "china": "2619.00.00.00",
+   "mixes": "excludes vanadium slag by definition",
+   "used": "not vanadium; listed to show where the 2019-2022 basket went"
+  },
+  {
+   "key": "residues",
+   "hs6": "2620 99",
+   "cn8": "2620 99 95",
+   "cn8_text": "Slag, ash and residues containing metals or metal compounds (excl. those from the manufacture of iron or steel and those containing primarily zinc, lead, copper, aluminium, nickel, niobium, tantalum, tin or titanium, those containing arsenic, mercury, thallium or their mixtures [...] and those containing antimony, beryllium, cadmium, chromium or their mixtures)",
+   "cn8_valid": "from 1 January 2004 (the vanadium line 2620 50 00 ran until 31 December 2001)",
+   "taric10": "2620 99 95 00 Other",
+   "us_hts10": "2620.99.10.00 Containing mainly vanadium; 2620.99.75.20 Vanadium bearing materials; 2620.40.00.30 Vanadium bearing materials (aluminium residues); units kg and V2O5 kg",
+   "japan": "not checked",
+   "china": "2620.99.90.00 one code today; codes for residues with more than 10% or 20% V2O5 are marked expired",
+   "mixes": "ash, residues and spent catalysts of every metal not named elsewhere: no EU line names vanadium residues",
+   "used": "not converted"
+  },
+  {
+   "key": "oxide",
+   "hs6": "2825 30",
+   "cn8": "2825 30 00",
+   "cn8_text": "Vanadium oxides and hydroxides",
+   "cn8_valid": "from 1 January 1988",
+   "taric10": "2825 30 00 00 (no split)",
+   "us_hts10": "2825.30.00.10 Vanadium pentoxide (anhydride); 2825.30.00.50 Other; both report kg and V kg",
+   "japan": "2825.30-000 (no split)",
+   "china": "2825.30.10.00 vanadium pentoxide; 2825.30.90.00 other vanadium oxides and hydroxides",
+   "mixes": "pentoxide (56% vanadium) and trioxide (68%) and other oxides, at any purity, in one line; the US and China split pentoxide out, the EU and Japan do not",
+   "used": "converted with an oxide-mix range"
+  },
+  {
+   "key": "vanadates",
+   "hs6": "2841 90",
+   "cn8": "2841 90 30",
+   "cn8_text": "Zincates and vanadates",
+   "cn8_valid": "from 1 January 1988",
+   "taric10": "2841 90 30 10 Potassium metavanadate (CAS RN 13769-43-2); 2841 90 30 90 Other (from 1 January 2018)",
+   "us_hts10": "not checked",
+   "japan": "not checked",
+   "china": "not checked",
+   "mixes": "zinc and vanadium salts together",
+   "used": "listed, not converted"
+  },
+  {
+   "key": "carbides",
+   "hs6": "2849 90",
+   "cn8": "2849 90 50",
+   "cn8_text": "Carbides of aluminium, of chromium, of molybdenum, of vanadium, of tantalum, and of titanium",
+   "cn8_valid": "from 1 January 1988",
+   "taric10": "2849 90 50 10 Of tantalum; 2849 90 50 90 Other",
+   "us_hts10": "not checked",
+   "japan": "not checked",
+   "china": "not checked",
+   "mixes": "carbides of six elements",
+   "used": "listed, not converted"
+  },
+  {
+   "key": "nitrides",
+   "hs6": "2850 00",
+   "cn8": "2850 00 20",
+   "cn8_text": "Hydrides; nitrides",
+   "cn8_valid": "from 1 January 1998",
+   "taric10": "2850 00 20 10 Silane; 20 40 Germanium tetrahydride; 20 60 Disilane; 20 70 Cubic boron nitride; 20 80 Arsine; 20 90 Other",
+   "us_hts10": "not checked",
+   "japan": "not checked",
+   "china": "a code for vanadium-nitrogen alloy, 8112.92.20.01, is marked expired",
+   "mixes": "every hydride and nitride, including vanadium nitride and the silanes used in chip making",
+   "used": "listed, not converted"
+  },
+  {
+   "key": "fev",
+   "hs6": "7202 92",
+   "cn8": "7202 92 00",
+   "cn8_text": "Ferro-vanadium",
+   "cn8_valid": "from 1 January 1988",
+   "taric10": "7202 92 00 00 (no split)",
+   "us_hts10": "7202.92.00.00 Ferrovanadium; reports kg and V kg",
+   "japan": "7202.92-000 Ferro-vanadium (no split)",
+   "china": "7202.92.10.00 ferrovanadium containing 75% or more vanadium by weight; 7202.92.90.00 other ferrovanadium",
+   "mixes": "every grade, from about 40% to 80% vanadium; China alone splits at 75%, and the US records the contained vanadium",
+   "used": "converted with grade-mix scenarios"
+  },
+  {
+   "key": "vmetal",
+   "hs6": "8112 92",
+   "cn8": "8112 92 91",
+   "cn8_text": "Unwrought vanadium; vanadium powders (excl. ash and residues containing vanadium)",
+   "cn8_valid": "from 1 January 2007",
+   "taric10": "8112 92 91 00",
+   "us_hts10": "8112.92.70.00 Vanadium (kg and V kg)",
+   "japan": "8112.92-200 Of vanadium",
+   "china": "8112.92.20.90 unwrought vanadium; vanadium powders",
+   "mixes": "metal and powders only; aluminium-vanadium master alloy is not named in this line",
+   "used": "counted at 100% vanadium as an upper bound"
+  },
+  {
+   "key": "scrap",
+   "hs6": "8112 92",
+   "cn8": "8112 92 21",
+   "cn8_text": "Niobium, rhenium, gallium, indium, vanadium and germanium waste and scrap (excl. ashes and residues containing these metals)",
+   "cn8_valid": "from 1 January 2022 (same text 2007-2021)",
+   "taric10": "8112 92 21 00",
+   "us_hts10": "8112.92.07.00 Waste and scrap (several metals)",
+   "japan": "8112.92-200 Of vanadium (unwrought, waste and scrap, powders together)",
+   "china": "8112.92.20.10 vanadium waste and scrap",
+   "mixes": "scrap of six metals",
+   "used": "listed, not converted"
+  },
+  {
+   "key": "articles",
+   "hs6": "8112 99",
+   "cn8": "8112 99 70",
+   "cn8_text": "Articles of gallium, indium and vanadium, n.e.s.",
+   "cn8_valid": "from 1 January 2007",
+   "taric10": "8112 99 70 00",
+   "us_hts10": "not checked",
+   "japan": "8112.99-910 Of vanadium",
+   "china": "not checked",
+   "mixes": "articles of three metals",
+   "used": "listed, not converted"
+  },
+  {
+   "key": "pig_iron",
+   "hs6": "7201 50",
+   "cn8": "7201 50 10",
+   "cn8_text": "Alloy pig iron in pigs, blocks or other primary forms, containing by weight >= 0,3% but <= 1% titanium and >= 0,5% but <= 1% vanadium",
+   "cn8_valid": "from 1 January 1996",
+   "taric10": "7201 50 10 00",
+   "us_hts10": "not checked",
+   "japan": "not checked",
+   "china": "not checked",
+   "mixes": "a defined composition: 0.5% to 1% vanadium",
+   "used": "converted at 0.5% to 1% if any import is recorded"
+  }
+ ]
+}

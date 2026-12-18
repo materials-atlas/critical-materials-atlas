@@ -99,3 +99,121 @@ the numbers.
 - The trade record ends in 2024, so the six-market tables do not show 2025, the year South African output fell.
   US records for 2025 are given for the United States only.
 - No expert review.
+
+## Rebuild of 16 December 2026
+
+The page was rebuilt around the European Union. Every new figure is computed by `chain_europe.py` from the files in
+`data/` and `europe_inputs.json` (sources and dates in `data/README.md`); the builder stops when a sentence would no
+longer match. The world sections of 28 November 2026 are kept unchanged except where a row below says otherwise.
+
+What was added, and from which evidence:
+
+- A question and a three-sentence answer at the head of the page, and a findings list with the class of each figure.
+- Three layers by stage (share of world output, share of EU imports, documented sourcing links), also written to
+  `out/chromium_chain.json` as `three_layers`.
+- EU imports and exports by CN8 line, origin and member state, 2019 to 2025, monthly to September or October 2026
+  (Eurostat Comext DS-045409; ferrochromium and ore from the same answers as the steel alloys study).
+- PRODCOM sold production of ferrochromium (EU 516,982 t in 2025, Finland 394,791 t), unwrought chromium and
+  chemicals. Finland's 2024 entry (373,697 kg) is a thousandth of the neighbouring years and is not used.
+- Chromium content of the imports, Modelled, with one table of conversion steps (source and class for each), an
+  origin-by-origin table for high-carbon ferrochromium with unit values as a labelled grade signal, and grade-mix
+  scenarios. The central figure, 248 thousand tonnes (222 to 271), equals the steel alloys study's.
+- Chromium inside imported stainless steel, stainless articles and scrap, Modelled on grade bands read from the
+  nickel split in each line's legal text; goods with no sourced factor listed with their import tonnage.
+- A plant register (41 rows in `data/plants.csv`, 37 plants on the page; mines, ferrochromium smelters, stainless melt shops, chromium metal and chemicals,
+  EU and neighbours), capacity and output in separate columns.
+- 33 documented sourcing links in `data/sourcing_links.json` (schema of the silicon study).
+- The EU's trade-remedy findings on stainless steel (Union consumption, production, capacity, import shares) and the
+  scope of the 2025 ferro-alloy safeguard.
+- The 2025 South African suspension in the EU's monthly import record, by quarter and member state, with the dates
+  of the carbon border adjustment mechanism, and no causal claim.
+- The customs lines from HS6 to CN8, TARIC10, US HTS10, Japan's and China's national lines.
+- A cross-check against SCRREEN's factsheets (2023 and 2025), the Commission's criticality studies (2020, 2023) and
+  material-flow studies (data 2013 and 2020), and the JRC information system.
+- A gap in the EU record: Italy publishes nothing under the high-carbon ferrochromium lines for 2019 to 2025.
+
+Claims of the page of 28 November 2026 affected by the rebuild:
+
+| Claim | Evidence now | Disposition |
+| --- | --- | --- |
+| "The EU row counts imports from outside the EU, 799 thousand tonnes, 56% of them from South Africa" (BACI, 2024). | Eurostat records 424 thousand tonnes for 2024 (361 high-carbon, 63 low-carbon); Italy publishes no high-carbon imports; BACI puts 147 thousand tonnes into Italy and 714 into the EU under the high-carbon code. | **Qualified.** Kept in the six-market table (one source for six markets) with Eurostat's figure beside it and the gap explained in the EU section. |
+| "The OECD reports that the integrated producer there meets about 23% of EU demand." | SCRREEN 2025 factsheet: Finland 38% of EU ferrochromium sourcing, 2020 to 2024, chromium content; CRM 2023 study: 34%, 2016 to 2020. The OECD gives no year or basis. | **Qualified.** Both reference figures added beside it. |
+| "Chromium also crosses borders inside stainless steel and the goods made from it, and that trade is not counted on this page." | Eurostat stainless lines with their nickel split; Modelled 350 to 364 thousand tonnes of chromium in 2025 imports of stainless steel on the nickel study's grade-mix scenarios (287 to 395 on this page's grade bands before the second reading below). | **Replaced** for the EU; the world flow is still not counted. |
+| "The trade record ends in 2024, so the six-market tables do not show the year in which South African output fell." | Eurostat monthly record to September 2026: EU imports of South African high-carbon ferrochromium rose by 33% in 2025. | **Qualified.** The world record still ends in 2024; the EU record now shows 2025 and 2026. |
+| "In the United States ... recycled chromium accounted for 21% of apparent consumption"; "95% of stainless steel is recycled at the end of its life" (association summary). | Commission material-flow update: EU end-of-life recycling input rate 30% in 2020 (21% on 2013 data), collection rate 83%; industry model: stainless scrap 81% of EU melt-shop input by mass in 2023. | **Supported** as US and industry figures; EU figures added beside them. |
+| OECD, citing a consultancy: "chromium is not listed as a critical raw material by the European Commission". | Regulation (EU) 2024/1252, Annexes I and II: chromium absent; CRM 2023 study: supply risk 0.7 against a threshold of 1.0. | **Supported**, with the legal text. |
+| World trade table label "Chromium metal, unwrought, and powders" for HS 811221. | The EU splits the code into chromium-nickel alloys (8112 21 10) and other (8112 21 90). | **Qualified.** The world table keeps the HS label; the EU section uses 8112 21 90 only and the customs table states the split. |
+| Chokepoint block. | Unchanged; mechanism "thermodynamic" is not contradicted by the EU record. | **Supported.** |
+
+Not found or not opened in this rebuild: the US International Trade Commission's reports (the site refuses automated
+requests); Merafe's full financial statements on the exchange's site (refused); the stainless output of most melt
+shops; the ferrochromium each melt shop consumes; the share of chromium units from scrap; a current grade of
+ferrochromium by exporter in producers' documents (except Kazakhstan); the end-use split of worldstainless (sold);
+China's official 10-digit schedule (a commercial copy was read).
+
+Not done: a mass balance of chromium in EU melt shops (no producer publishes alloy consumption); an estimate of
+chromium inside alloy steel, nickel alloys, refractories, hides, vehicles and machinery (no sourced factor for the
+traded mix).
+
+### Second reading, 16 December 2026
+
+Each sentence questioned in a second, errors-only reading of the page text was checked against the data files, the
+saved sources and the builder. 12 were correct and fixed, 3 partly correct and fixed in the part that was right, none
+wrong.
+
+1. SCRREEN's 2024 figure "the difference is the factor and the Comext update read, not the tonnage of alloy". **Correct.**
+   220.2 thousand tonnes of chromium at SCRREEN's 56% imply about 393 thousand tonnes of alloy, against 361,124 t in
+   the Comext update read here, which at 56% would hold 202 thousand. The sentence now says the difference is mostly
+   in the tonnage (SCRREEN's figure and factor moved to `europe_inputs.json`, `scrreen3_hc_2024`; test added).
+2. "Most of the chromium European melt shops use comes back as scrap." **Correct.** The model compares scrap mass
+   with steel output; it gives no share of chromium. Now: "By mass, most of what European melt shops charge is scrap."
+3. The single-factor comparison with the steel alloys study ("63% of the tonnage is in lines of 2.5% nickel or more,
+   which hold the austenitic grades"). **Correct**, and the check found more: twelve lines whose legal text reads
+   "2,5 %" had been read as having no nickel split, so the 63% was 75% (and the tonnage split at 2.5% nickel 92%, not 79%). `data/stainless_lines.json` corrected.
+   Chromium inside imported stainless steel now uses the nickel study's four grade-mix scenarios (below).
+4. "Customs records ore and alloy by gross weight." **Correct.** Eurostat and BACI record net weight. Fixed in the
+   text, two table captions (South African exports, small chains) and the reference table ("by mass of alloy").
+5. "No schedule read splits ferrochromium by chromium content." **Correct.** The page's own TARIC column marks
+   super-refined low-carbon alloy of more than 30% to 90% chromium. Now: no schedule splits high-carbon
+   ferrochromium by content; the TARIC split of low-carbon alloy is stated.
+6. "Value shares fall below mass shares where an origin ships a lower grade." **Partly correct.** The unit value is not
+   a grade measurement; but South African alloy also has the lowest US-measured content of the large origins (48.9%).
+   Both facts are now stated, and the unit value is called consistent with, not proof of, a lower grade.
+7. "The first quarter of 2026 was the smallest." **Correct.** The third quarter of 2026, 59,483 t, is 45 t smaller.
+   Both are now named as the two smallest; builder check and test added.
+8. "What those five markets buy from South Africa is alloy." **Correct.** India bought 227 thousand tonnes of South
+   African ore and 25 thousand of alloy in 2024. Now: four of the five bought more alloy than ore; India the
+   exception; the EU's 192 thousand tonnes of ore against 450 of alloy stated (builder check).
+9. "China's share of what reached an importer is nearer 79%." **Partly correct.** The 79% is the share with the
+   Mozambique tonnage left out of world imports; the text no longer says that tonnage did not reach an importer.
+10. "The strongest links are the integrated ones ... the group's Albanian unit shipped 61,702 tonnes of ore to
+    Sweden." **Correct.** Now: links as the companies describe them; the Albanian tonnage reported without a buyer.
+11. "Of the 23 links ... 2 record a Chinese owner, both of plants outside the EU." **Correct.** The two ownership links
+    are not among the 23; they concern plants in Indonesia and South Africa. Sentence rewritten from the file
+    (builder check that no Chinese ownership or supply link concerns a plant in Europe).
+12. "Output is the operator's or an official figure." **Correct.** Two melt-shop outputs (Acerinox Europa, SIJ Acroni)
+    come from Global Energy Monitor's compilation. The sentence now says so (builder check on the count).
+13. "Exports of the same goods carried 185 to 284 thousand tonnes out." **Partly correct.** The figure is Modelled;
+    the sentence now says so. With the corrected nickel classes it is 191 to 283.
+14. Stainless scrap: "the EU split at 8% nickel separates austenitic scrap from the rest." **Correct.** Type 201 and
+    duplex fall under 8%. `data/customs_lines.json` corrected.
+15. "South Africa supplied 83% of sodium dichromate imports." **Correct** (incomplete). Now with the year, the market
+    (EU-27, from outside the EU), the basis (mass) and the tonnage (27,180 t); test added.
+
+Further checks of this reading:
+
+- Chromium inside imported stainless steel is now the nickel study's figure on its four grade-mix scenarios
+  (`../nickel-chain/out/nickel_chain.json`, built from `../nickel-chain/data/grade_mix.json`), stated on the page as
+  that study's: 2025 imports 350 to 364 thousand tonnes, 353 under scenario B (was 287 to 395 on grade bands). The
+  builder stops if the nickel study's tonnage by class of line differs from this page's; a test checks the printed
+  figures on both pages are equal. Total chromium in stainless imports with articles and scrap: 470 to 567 (was 408
+  to 598). The answer now reads "somewhat more" than the 284 thousand tonnes in imported alloy (was "about as much
+  again").
+- Italy: re-queried Comext (reporter Italy, all 278 partners, lines 7202 41 10, 7202 41 90 and subheading 7202 41,
+  2019 to 2025): no cell published; heading 7201 from South Africa in 2024, 274,905.8 t, and heading 7202, 5,918.6 t,
+  confirmed. Kept.
+- Kemi: the Tukes table for 2025, row Kemi (Outokumpu Chrome Oy), read on the rendered page: total hoisted
+  2,307,587 t, ore 2,096,206 t, waste rock 211,381 t. Kept.
+- Outokumpu ferrochrome segment, 2025: external sales EUR 217 million, internal EUR 245 million, total EUR 462
+  million (Annual Report 2025, segment table; external sales of the three business areas add to 5,449). 53% internal.
+  Kept.

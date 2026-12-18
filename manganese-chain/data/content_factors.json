@@ -1,0 +1,129 @@
+{
+ "note": "Factors used to turn customs mass into manganese content. Each carries its source and class. The builder applies them; every result built on them is labelled Modelled on the page.",
+ "sources": {
+  "eramet_urd_2025": {
+   "title": "Eramet, Universal Registration Document 2025, section 1.2.1.2.3 Manganese supply and 1.2.1.3.2",
+   "url": "https://www.eramet.com/wp-content/uploads/2026/04/2026-Eramet-URD-2025-EN.pdf",
+   "class": "company statement"
+  },
+  "usgs_myb2023_t5": {
+   "title": "USGS Minerals Yearbook 2023, Manganese, table 5: US imports by country with gross weight and manganese content",
+   "url": "https://pubs.usgs.gov/myb/vol1/2023/myb1-2023-manganese.xlsx",
+   "class": "official statistic (US Census Bureau records)"
+  },
+  "scrreen_2025": {
+   "title": "SCRREEN3, Factsheet on manganese, 2025",
+   "url": "https://scrreen3.flexx.camp/factsheet-47?ressourceID=47",
+   "class": "official study (quoting USGS)"
+  },
+  "aperam_301": {
+   "title": "Aperam, data sheet Aperam 301 17-7A / 17-7C / 17-7E (typical analysis)",
+   "url": "https://www.aperam.com/sites/default/files/documents/FT_301_en_web-2.pdf",
+   "class": "company specification"
+  },
+  "outokumpu_grades": {
+   "title": "Outokumpu, Steel grades, properties and global standards, table 4 (typical chemical composition)",
+   "url": "https://www.outokumpu.com/-/media/from-sharepoint/documents/product/outokumpu-steel-grades-properties-global-standards.pdf",
+   "class": "company specification"
+  }
+ },
+ "ore": {
+  "grade_classes": {
+   "seaborne_floor": {
+    "value": 0.25,
+    "quote": "medium- to high-grade ore with more than 25% manganese content, which is profitable to transport and export",
+    "source": "eramet_urd_2025"
+   },
+   "medium": {
+    "low": 0.3,
+    "high": 0.4,
+    "quote": "the supply of medium-grade ore (between 30% and 40% manganese content), most of which is commonly known as \"semi-carbonate\"",
+    "source": "eramet_urd_2025"
+   },
+   "high": {
+    "low": 0.4,
+    "quote": "the supply of \"high-grade\" ore (more than 40% manganese content)",
+    "source": "eramet_urd_2025"
+   },
+   "sinter": {
+    "value": 0.56,
+    "quote": "to achieve a product with a manganese content of approximately 56%",
+    "source": "eramet_urd_2025"
+   },
+   "benchmark": {
+    "value": 0.44,
+    "quote": "CIF China monthly price of 44% manganese ore",
+    "source": "eramet_urd_2025"
+   }
+  },
+  "high_grade_origins": [
+   "Gabon",
+   "Australia",
+   "Brazil"
+  ],
+  "high_grade_origins_basis": "Eramet: 'Australia and Gabon are the main producers of high-grade ore'; Brazil's ore entered the United States in 2022 and 2023 under the line for ore of 47% manganese or more (USGS table 5). Every other origin is put in the medium class: an assumption, since South Africa ships both classes.",
+  "us_record_min_tonnes": 1000,
+  "scenarios": {
+   "floor": "high-grade origins at 40% manganese, all others at 30% (the lower edge of each class)",
+   "us_record": "each origin at the manganese content of US imports from it in 2022 and 2023 together, where the United States imported at least 1,000 tonnes; other origins at 44% (high class, the benchmark grade) or 35% (medium class, middle of 30% to 40%)",
+   "ceiling": "high-grade origins at 56% (the sinter grade), all others at 40% (the upper edge of the medium class)"
+  }
+ },
+ "alloys": {
+  "basis": "US imports of 2022 and 2023 by origin, manganese content over gross weight, all ferromanganese grades together and silicomanganese; origins the United States did not record take the content of all US imports of the alloy. The range is the lower and higher of the two years for each origin.",
+  "scrreen_femn_typical": {
+   "value": 0.76,
+   "quote": "typical manganese content of ca. 76%",
+   "source": "scrreen_2023 (SCRREEN2 factsheet, ferro-manganese)"
+  }
+ },
+ "chemicals": {
+  "manganese_dioxide": {
+   "value": 0.6319,
+   "basis": "stoichiometry of MnO2: 54.938 / (54.938 + 2 x 15.999)",
+   "class": "Modelled (chemistry)"
+  },
+  "metal": {
+   "value": 1.0,
+   "basis": "counted at its mass; the US schedule's lines for flake and powder state 99.5% manganese or more, the EU line states no content",
+   "class": "Modelled (assumption)"
+  },
+  "nmc": {
+   "NMC811": 0.0565,
+   "NMC622": 0.1134,
+   "NMC111": 0.1899,
+   "basis": "stoichiometry of LiNi(x)Mn(y)Co(z)O2 with atomic masses Li 6.94, Ni 58.693, Mn 54.938, Co 58.933, O 15.999",
+   "class": "Modelled (chemistry)"
+  }
+ },
+ "steel": {
+  "carbon_and_alloy_steel": {
+   "low": 0.0042,
+   "high": 0.0063,
+   "basis": "6 to 9 kg of manganese per tonne of steel, of which 70% stays in the steel as an alloy (SCRREEN 2025, quoting USGS): 4.2 to 6.3 kg per tonne",
+   "quote": "ranging from 6 to 9 kilograms per tonne of steel. Around 30% of this amount is used in the refining of iron ore, and the remaining 70% is used as an alloy in the final steel product.",
+   "source": "scrreen_2025",
+   "class": "Modelled (from a quoted consumption range)"
+  },
+  "stainless_300": {
+   "low": 0.0085,
+   "high": 0.012,
+   "basis": "typical analyses of grade 301 (17-7C 0.85%, 17-7A 1.20% manganese)",
+   "source": "aperam_301",
+   "class": "company specification"
+  },
+  "stainless_200": {
+   "low": 0.068,
+   "high": 0.079,
+   "basis": "typical compositions of the chromium-manganese grades 1.4376 (6.8%) and 1.4618 (7.9%)",
+   "source": "outokumpu_grades",
+   "class": "company specification"
+  },
+  "share_200_series_scenarios": [
+   0.0,
+   0.1,
+   0.25
+  ],
+  "share_200_series_basis": "assumption: no record gives the share of chromium-manganese grades in EU stainless imports; three stated scenarios"
+ }
+}

@@ -116,3 +116,94 @@ weight in tonnes. HS 2804.29 is a basket of helium, neon, krypton and xenon wher
 - No estimate of stocks held by producers and distributors, of how fast idle capacity could return, or of the effect of
   the 2026 halt at Ras Laffan.
 - No expert review.
+
+
+## Rebuild of 16 December 2026
+
+The page now opens with the question it answers and a three-sentence answer, and adds Europe's own record. Every new
+figure is computed by the builder from the files in `data/`; every new quotation was checked against the saved text of
+its source. Sources were opened on 16 December 2026.
+
+### What was added, and from which evidence
+
+| Added | Evidence | Class |
+| --- | --- | --- |
+| The question, the three-sentence answer and a findings list with classes | computed from the sections below | as each finding states |
+| The finest customs split: HS 2804.29, CN 2804 29 10, TARIC 2804 29 10 00 (supplementary unit m3 since 2008), US 2804.29.0010, Japan 2804.29-100, China 2804.2900.10 (third-party list), the Eurasian code 2804 29 100 0, helium-3 under 2845 40 | Combined Nomenclature 2026; TARIC; US Census and Schedule B 2026; Japan Customs 2026; China tariff 2026; Global Trade Alert; Regulation (EU) 2024/1745 | legal text; official schedules |
+| EU imports of CN 2804 29 10 by origin in value, net mass and declared volume, 2024 and 2025, with value and volume per kilogram | Eurostat Comext DS-045409, update of 16 December 2026 | official statistic |
+| Four readings of the helium content and a bound of 22 to 30 million m3 for 2024 | Comext; NIST; SCRREEN factor | Modelled, assumptions stated |
+| Apparent use 18 to 26 million m3 in 2024 and import reliance of about 95% | Comext; JRC RMIS (EU output 1.1 million m3, 2021) | Modelled |
+| PRODCOM 20.11.11.40 read and set aside as a measure of extraction | Eurostat PRODCOM | official statistic (estimates and confidential cells) |
+| Member states of entry (Netherlands for Qatar, France for Algeria, Belgium, Germany, Ireland and Italy for the United States) | Comext by declarant | official statistic |
+| Register of European plants and stores (Odolanów; air-separation helium at Leuna, Le Blanc-Mesnil and IJmuiden; Air Liquide's Gronau-Epe cavern; transfill centres) | JRC MSA 2021; JRC RMIS; Parkiet 2018; Air Liquide 2016 and H1 2026; European Commission M.4141 | official study; company statement; press report; regulator's finding |
+| Three layers and 28 documented sourcing links (20 in Europe) | European Commission merger decisions M.4141, M.8480, M.9046, M.9059; US FTC analyses; QatarEnergy, Messer, Air Liquide, Uniper, Linde documents | regulator's finding; contract announced; company statement; press report |
+| The monthly record of 2026 by origin and member state, to October 2026, with dated statements | Comext monthly; Air Liquide Q1 and H1 2026; Interfax; trade press; Euronews | official statistic; company statement; press report |
+| Earlier episodes: the 2024 ban on Russian helium (legal text), rationing in 2017 and 2022 (press reports) | Regulation (EU) 2024/1745; Physics World; Innovation News Network; gasworld | legal text; press report |
+| Helium inside goods: MRI upper bound of about 1.9 million m3 a year, one-at-a-time range; goods with no sourced factor and their import size | Philips, Siemens Healthineers, GE HealthCare statements; JRC MSA; Eurostat hlth_rs_medim; Comext | Modelled; company statements; official statistic |
+| Parameters as practice: transport tanks, heel, losses at the LHC, deliveries to CERN, recovery at laboratories and fibre plants | Linde Engineering; CERN; APS report; BOC 2002 | company statement; operator's statement; learned-society report |
+| Cross-check with the SCRREEN factsheet and the JRC's RMIS, with the reasons for each difference | SCRREEN 2023; RMIS; JRC MSA; CRM study 2020; Regulation (EU) 2024/1252 | official reference compilations; legal text |
+
+### Disposition of the claims of 29 November 2026 that this rebuild touches
+
+| Claim of 29 November 2026 | Check on 16 December 2026 | Disposition |
+| --- | --- | --- |
+| "Trade cannot be read for helium from world customs data, because helium shares a six-digit line with neon, krypton and xenon" | True of HS6 and BACI; national lines isolate helium (already said). | **Qualified.** Now "World customs data cannot isolate helium". |
+| "The trade records used in this note end in 2024 (BACI) and 2025 (Census and Eurostat), so they do not show 2026" | Comext monthly data now run to October 2026. | **Replaced** by the monthly record. |
+| The 2026 section of IEA quotations | Quotations unchanged and still in the IEA outlook. | **Supported**, moved into the 2026 section with the record. |
+| "The unit of Eurostat's supplementary quantity for CN 2804 29 10 was not confirmed, so that column is not used" | TARIC: supplementary unit cubic metre since 2008; CN 2026 prints m3. | **Corrected.** The declared volume is now used, with its limits. |
+| EU suppliers by value 2019, 2021, 2024, 2025 (Algeria 37%, Qatar 31%, United States 21%, China 4%, Russia 4% in 2024) | Comext update of 16 December 2026: same shares; 2024 total EUR 483,370,539 against 483,370,543 transcribed (a revision of EUR 4); 2025 mass revised by 305 kg. | **Supported.** |
+| China at 32% of the EU's 2024 tonnage at about EUR 8.6 a kilogram | Comext: same. In 2025 China was 52% of the tonnage at EUR 5.0 a kilogram. | **Supported**, extended to 2025. |
+| BACI: the EU bought 19% of the basket from Qatar and 59% from Algeria by value (2024) | BACI unchanged; Eurostat gives 31% and 37% for helium alone. | **Qualified.** Both printed; the gap is not explained by the sources read. |
+| "What remains open" | Several items now measured (EU imports by content, member states, 2026). | **Replaced.** |
+| Byline date 29 November 2026 | Rebuilt. | **Replaced** by 16 December 2026; the revision note of 29 November is kept. |
+
+The title, deck, chokepoint block (mechanism "byproduct"), world sections, US sections, basket sections and the trade
+appendix are unchanged in substance; table captions now state the question each table answers.
+
+### Not found, refused or not opened (16 December 2026)
+
+- The EU's 2023 criticality study (supply risk and economic importance of helium): HTTP 403 at both official addresses.
+- Philips BlueSeal brochure (magnet weight): the address returned a web page, not the document; not used.
+- QatarEnergy's own press releases: the site loads them by script; press reproductions are used and labelled.
+- The European Commission's main decision in M.8480 (2018): not reachable as a file; the follow-up decisions redact
+  every source name.
+- Polish Geological Institute helium page (Odolanów output): refused automated access.
+- Air Products' filings and Western Digital's pages on helium drives: refused.
+- gasworld articles: only the opening paragraphs are public; only those are quoted.
+
+### Not done
+
+- No estimate of helium inside hard disk drives or other goods without a sourced factor.
+- No allocation of the Qatar contracts to Europe: no document states one.
+- No stock estimate for Europe: no volume is published for the Gronau-Epe cavern or any other store.
+
+### Second reading, 16 December 2026
+
+Each point raised on the page text, checked against the data files, the saved sources and the builder.
+
+| # | Point | Disposition |
+| --- | --- | --- |
+| 1 | Answer: EU output without its year; import range not marked Modelled; reliance said of imports, computed on net imports | **Corrected, with new data.** EU output is now the Polish 2024 figure (2.66 million m³ of purified helium, Polish Geological Institute via the Polish ministry's reply to Sejm interpellation 16282 of 4 May 2026), with the JRC's 1.1 million a year for 2019-2021 beside it; the import range is labelled Modelled and set against 2024 world output; reliance is net imports over apparent use. Reliance 95% -> 90% (range 87% to 90%); apparent use 18-26 -> 20-28 million m³ (24 -> 26 on the declared volume). |
+| 2 | Deck: "extracted in Canada and purified there" | **Corrected.** USGS footnote: purified in the United States. |
+| 3 | Qatar's 35% world share given beside 2025 import shares without its year | **Corrected** (2024 stated, findings and three-layers finding). |
+| 4 | Qatar 4 capacity and the six US operations presented as capacity under construction | **Partly corrected.** The yearbook (re-read 16 Dec) writes "a liquid helium capacity of 38 million cubic meters per year (1.34 billion cubic feet per year)", so the gas measure is now stated; the six US operations are now described as already producing. |
+| 5 | RMIS's 13.83 kt said to be the low-value mass | **Partly corrected.** The sentence spoke of the rise; now stated with numbers: total 7.74 -> 13.83 kt (all origins), China and Switzerland +6,294 t to 8,905 t, more than the whole rise of 6,089 t. |
+| 6 | MRI finding without its scope | **Corrected:** 26 member states, replacement every ten years assumed, 2024. |
+| 7 | "Imports less exports ... of which imports were 95%" | **Corrected:** net imports; recomputed with the 2024 Polish output (see 1). |
+| 8 | "€5 a kilogram cannot be Grade-A helium" stated as fact | **Corrected with data:** €5.0/kg is about €0.84 per m³ of pure gas, against USGS US$14/m³ (US$83/kg) and €71-114/kg for the three producing countries in 2024; the €15/kg cut-off is stated as an assumption. |
+| 9 | "over 46 million m³" at NIST's factor | **Corrected:** 7,745 t x 5.91 m³/kg = 45.8 million m³ (46 was the factsheet's factor 5.988). |
+| 10 | Question: "the largest exporting plant" | **Corrected:** helium production at Ras Laffan, which the IEA says accounts for most of Qatar's helium supply, stopped in March 2026. |
+| 11 | Tank holding time "40 to 48 days" | **Corrected:** two Linde statements, more than 48 days at 30 °C, and up to 40 days. |
+| 12 | Volume-to-mass ratios without their year | **Corrected** (2024 for Qatar, US, Algeria; 2025 for China). |
+| 13 | "Two national lines separate helium" | **Corrected:** five schedules separate it (customs table); two are read for trade. |
+| 14 | US helium entry shares without year and basis | **Corrected:** 2025, shares of value by declaring member state; the Algeria-France sentence aligned the same way. |
+| 15 | Three-layers sentence garbled | **Corrected** wording. |
+
+Extra check (Polish output). The PGI helium page and its balance PDFs return a script wall to plain HTTP (listed for
+opening by hand). The figure was found in an official document instead: the Polish Ministry of Climate and
+Environment's reply of 4 May 2026 to Sejm interpellation 16282 (api.sejm.gov.pl), which cites the PGI: 2.66 million m³
+of purified helium produced at ORLEN's Odolanów installations in 2024 from Polish gas; 0.61 million m³ extracted in
+2024 from deposits where helium is formally documented; ORLEN sales 2.651 (2024) and 2.742 (2025) million m³, about
+90% to other member states or exported; tanks for about 20 days of output. It differs from the JRC's 1.1 million m³
+(2019-2021); both are printed with years and sources, and the sources read do not show which measure the JRC used.
+New test: `test_second_reading_numbers`.

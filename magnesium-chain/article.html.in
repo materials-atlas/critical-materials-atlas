@@ -13,6 +13,7 @@
   caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
   th[scope="row"] { font-weight: 600; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
   #trade-slider { min-width: 0; }
   #static-trade[hidden] { display: none; }
   figure.plot { margin: 1.2rem 0; }
@@ -29,9 +30,155 @@
   <div class="eyebrow">Magnesium · Research note</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
-  <p class="byline">Evidence review · <time datetime="$date">29 November 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
+  <p class="byline">Evidence review · <time datetime="$date">16 December 2026</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
+  <h2>The question and the short answer</h2>
+  <p><strong>Question.</strong> How far does the European Union depend on China for magnesium metal, both as metal and inside the goods it imports, and what do records other than customs statistics show about who supplies Europe's buyers?</p>
+  <p><strong>Answer.</strong> In $eu_year the EU imported $eu_metal_kt thousand tonnes of magnesium metal from outside the EU in its three primary forms, by mass of goods, and $eu_metal_cn of it came from China; the EU has had no primary magnesium output since 2002, and its own plants remelt and recycle scrap. Converted to magnesium content those imports held an estimated $eu_mg_kt thousand tonnes (Modelled), and about $in_kt thousand tonnes more entered inside aluminium alloys, other aluminium goods and cars (Modelled, $in_lo to $in_hi thousand tonnes when one factor at a time is moved), $in_cn of it in goods declared as made in China. Records beyond customs statistics point the same way: $ln_eu_cn of the $ln_eu documented links that concern a plant in Europe name China as the source or the owner, trade-defence findings show China's share of Community consumption rising from $rc_cn_93 in 1993 to $rc_cn_97 in 1996-97 before the last smelter in the Community closed, and the disturbance of the autumn of 2021 appears in the monthly EU record as a $ep_dip fall in imports of pure magnesium from China from September to October and a rise in their unit value from $ep_uv_jan euros a kilogram in January to $ep_uv_dec in December, not as a stop.</p>
+
+  <h2>Findings</h2>
+  <ul>
+    <li><strong>EU imports of the metal ($eu_year).</strong> $eu_metal_kt thousand tonnes from outside the EU in the three primary forms, by mass of goods, $eu_metal_cn from China: pure unwrought magnesium $eu_pure_kt thousand tonnes ($eu_pure_cn from China, $eu_pure_il from Israel), alloys $eu_alloy_kt thousand ($eu_alloy_cn from China), powders and granules $eu_pow_kt thousand ($eu_pow_cn from China). Class: official statistic (Eurostat Comext, update of $comext_update).</li>
+    <li><strong>Magnesium content ($eu_year).</strong> $eu_mg_kt thousand tonnes of magnesium in those imports, $eu_mg_lo to $eu_mg_hi thousand on the stated grade mixes. Class: Modelled.</li>
+    <li><strong>Magnesium inside goods ($eu_year).</strong> About $in_kt thousand tonnes in imported aluminium alloys, semi-finished aluminium, aluminium goods and cars, $in_share of all magnesium imported in metal and in these goods together; $in_cn of it in goods declared as made in China. Class: Modelled, one-at-a-time range $in_lo to $in_hi thousand tonnes.</li>
+    <li><strong>Europe's own plants.</strong> No primary output in the EU since 2002 (USGS, official statement); scrap is recycled at plants whose published capacities add to $pl_eu_cap thousand tonnes a year for the $pl_n_cap plants that state one, and Magontec, which describes its plants as Europe's largest magnesium alloy recycling facilities, puts regional capacity at about $pl_regional thousand tonnes (company statements); none publishes a yearly output figure, and one gives an upper bound. PRODCOM records $pc_pure_25 tonnes of sold production of pure unwrought magnesium in $eu_year, flagged as an estimate. Class: company statement; official statistic.</li>
+    <li><strong>Documented links.</strong> $ln_n links between named buyers or plants and their suppliers or owners, transcribed from regulations, company reports, official and association statements and the press; $ln_eu_cn of the $ln_eu that concern a plant in Europe name China; $ln_silent record a buyer or seller that names no counterpart. Class: as stated for each link.</li>
+    <li><strong>2021 in the monthly record.</strong> EU imports of pure magnesium from China fell from $ep_sep thousand tonnes in September 2021 to $ep_low thousand in $ep_low_month, then reached $ep_peak thousand in $ep_peak_month, the largest month since 2019; their unit value rose from $ep_uv_jan euros a kilogram in January 2021 to $ep_uv_dec in December. Class: official statistic.</li>
+    <li><strong>World production.</strong> On USGS figures China made $m_cn24 of primary magnesium in 2024 and held $cap_cn25 of smelter capacity in 2025. Class: official statistic (estimates for most countries).</li>
+  </ul>
+
+  <h2>Three layers: world production, EU imports and documented links</h2>
+  <p>A share of world production is not by itself dependence. The table sets three things side by side for each stage: China's share of world production (or, where no production table exists, of world exports), China's share of what the EU imported from outside the EU, and the links between named European buyers and their suppliers that documents record. The links are a list of what was found in public documents, not a census of supply relations.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Three layers of the magnesium chain">
+    <table>
+      <caption>Which stage of the chain does the EU source from China, on three kinds of evidence? Layer 1: China's share of world output (USGS, 2024) or of world exports by weight (CEPII BACI, 2024). Layer 2: China's share of EU-27 imports from outside the EU by mass of goods, $eu_year (Eurostat Comext). Layer 3: links in data/sourcing_links.json, with the number that name China.</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">Layer 1: world production or exports</th><th scope="col">Layer 2: EU imports from outside the EU</th><th scope="col">Layer 3: documented links</th></tr></thead>
+      <tbody>
+$three_layer_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the EU imports: lines, origins and member states</h2>
+  <p>Eurostat's Comext records every import into the EU by eight-digit line, declared origin and importing member state. The figures below are EU-27 imports from outside the EU, by mass of goods (customs net mass), on the update of $comext_update. Declared origin is where the good was made, not where its inputs came from. The importing member state is the one whose customs recorded the import, not necessarily where the metal is used: the Netherlands, whose ports serve as a point of entry, recorded $nl_pure of the EU's imports of pure magnesium in $eu_year.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="EU imports of magnesium by customs line">
+    <table>
+      <caption>How much magnesium metal, scrap, magnesite and magnesia did the EU import from outside the EU, and how much from China? Thousand tonnes, mass of goods; share from China by mass; exports to outside the EU; average value per kilogram of imports, euros. Eurostat Comext DS-045409, EU27_2020, update of $comext_update.</caption>
+      <thead><tr><th scope="col">Customs line</th><th scope="col" class="n">2019</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2024</th><th scope="col" class="n">$eu_year</th><th scope="col" class="n">From China, $eu_year</th><th scope="col" class="n">Exports, $eu_year</th><th scope="col" class="n">Euros per kg, $eu_year</th></tr></thead>
+      <tbody>
+$eu_line_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The three primary forms came to $eu_metal_kt thousand tonnes in $eu_year against $eu_metal_19 thousand in 2019 and a peak of $eu_metal_22 thousand in 2022, the year after the price peak. From January to $ytd_month_name $ytd_year the EU imported $ytd_pure thousand tonnes of pure magnesium, against $ytd_pure_prev thousand in the same months of $ytd_prev_year, and $ytd_alloy thousand tonnes of alloys against $ytd_alloy_prev thousand. The EU is a net exporter of magnesium scrap: in $eu_year it sent $eu_scrap_x thousand tonnes outside the EU and received $eu_scrap_m thousand. Magnesite came mainly from Turkey ($mgs_tr of imports from outside the EU); China supplied $mgo_cn of magnesium oxide, $dbm_cn of dead-burned magnesia and $fm_cn of fused magnesia, by mass.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Origins and unit values of EU magnesium imports">
+    <table>
+      <caption>Who supplies each metal line, and at what price? The largest origins of EU imports from outside the EU in $eu_year, thousand tonnes, share of the line by mass, and average value in euros per kilogram. Unit value is a signal of grade and form, not a measure of it. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Customs line</th><th scope="col">Origin</th><th scope="col" class="n">Thousand tonnes</th><th scope="col" class="n">Share</th><th scope="col" class="n">Euros per kg</th></tr></thead>
+      <tbody>
+$origin_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Israel's pure magnesium entered at $uv_il euros a kilogram against $uv_cn for China's in $eu_year. Within the alloy line the value per kilogram of the small non-Chinese flows ranges widely, from $uv_alloy_min to $uv_alloy_max euros, which fits a line that holds standard die-casting alloys, special alloys and remelted material together.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Member states importing magnesium">
+    <table>
+      <caption>Which member states' customs record the imports, and how much of each comes from China? Share of EU-27 imports from outside the EU recorded by each member state, $eu_year, by mass, and the share of that member state's imports from China. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Customs line</th><th scope="col">Member state</th><th scope="col" class="n">Share of EU imports</th><th scope="col" class="n">Of which from China</th></tr></thead>
+      <tbody>
+$member_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the customs lines hold</h2>
+  <p>A customs code is not a product. The Harmonized System splits magnesium metal into five six-digit lines; the table follows each to the finest national line that exists. No schedule read separates primary metal from remelted metal, and none separates die-casting alloys by family. Of the six schedules read, only the United States records the magnesium content of alloys, powders and articles, as content kilograms beside the mass of goods; the EU records mass only. In 1998 the Commission met the same problem when it set the duty on Chinese metal: it wrote that “$ad_alloy” and extended the duty to part of the alloy line ($ad_scope).</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Customs lines of magnesium metal in six schedules">
+    <table>
+      <caption>How finely does each schedule split the magnesium metal lines, and what does each line still mix? Legal texts opened on 16 December 2026; sources in data/customs_split.json.</caption>
+      <thead><tr><th scope="col">HS 2022</th><th scope="col">EU CN8</th><th scope="col">TARIC ten digits</th><th scope="col">United States</th><th scope="col">Japan</th><th scope="col">China</th><th scope="col">Still mixes</th></tr></thead>
+      <tbody>
+$customs_rows
+      </tbody>
+    </table>
+  </div>
+  <p class="note">$customs_russia</p>
+
+  <h2>Weight is not content: from mass of goods to magnesium</h2>
+  <p>Customs mass is the weight of the goods: pure ingot is almost all magnesium, an AZ91 alloy about 91%, and the powder line holds pure granules and alloy turnings together. No record of which alloys the EU imports was found, so the conversion is built on stated grade mixes, one line at a time. SCRREEN3, the EU-funded assessment, uses 99.8% for pure metal and powders and 90% for alloys.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Conversion from mass of goods to magnesium content">
+    <table>
+      <caption>How much magnesium did the EU's metal imports hold in $eu_year? Each step with its source and class. Mass of goods from Eurostat Comext; content factors from the legal text, an industry-association study and SCRREEN3. Thousand tonnes. Content is Modelled.</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col" class="n">Mass of goods</th><th scope="col">Grade-mix scenarios (magnesium share)</th><th scope="col" class="n">Magnesium, central</th><th scope="col" class="n">Three-line total if this line moves (last row: all lines)</th><th scope="col">Source and class</th></tr></thead>
+      <tbody>
+$content_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On the central case the three lines held $eu_mg_kt thousand tonnes of magnesium in $eu_year, $eu_mg_cn of it from China; moving one line at a time to its low or high case gives $eu_mg_oat_lo to $eu_mg_oat_hi thousand tonnes, and moving all three together $eu_mg_all_lo to $eu_mg_all_hi. The grade mix moves the total by $eu_mg_span thousand tonnes from the lowest to the highest case, $eu_mg_span_pct of the central figure: pure metal is half the mass and its factor is fixed by law within a fifth of a point, while the alloy factor spans five points. Applying SCRREEN3's own factors to Comext imports minus exports of the same three lines gives an average of $scr_ours thousand tonnes a year in 2020 to 2024, against $scr_theirs thousand in its factsheet.</p>
+
+  <h2>Magnesium inside goods (Modelled)</h2>
+  <p>Magnesium also enters the EU inside goods that are not classified as magnesium: aluminium alloys, which carry from a tenth of a per cent to about 5% magnesium, aluminium sheet and profiles, and cars, which hold magnesium castings and magnesium in their aluminium. The estimate multiplies EU imports from outside the EU in $eu_year by a sourced factor for each good. The aluminium figures are those of the <a href="../aluminium-chain/aluminium-chain">aluminium study</a> (Comext update of $al_update). Since 2023 the Combined Nomenclature splits unwrought aluminium alloys into slabs, which feed rolling mills, billets, which feed extrusion presses, and other forms, mostly foundry ingot; the factors follow those forms, with the alloy families each form usually carries as stated scenarios.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Magnesium inside imported goods">
+    <table>
+      <caption>How much magnesium entered the EU inside goods in $eu_year, and how much of it in goods declared as made in China? EU-27 imports from outside the EU (thousand tonnes of goods; cars in thousands); magnesium factor, central and range; magnesium in thousand tonnes. Modelled: factors from the Aluminum Association's composition limits, an industry-association study of EU magnesium flows (2017, data for 2012) and the JRC's vehicle study (2021).</caption>
+      <thead><tr><th scope="col">Good</th><th scope="col" class="n">Imports</th><th scope="col" class="n">Factor, central</th><th scope="col" class="n">Factor range</th><th scope="col" class="n">Magnesium, central</th><th scope="col" class="n">Total if this factor moves</th><th scope="col" class="n">Of which in goods from China</th></tr></thead>
+      <tbody>
+$inside_rows
+      </tbody>
+    </table>
+  </div>
+  <p>On the central factors about $in_kt thousand tonnes of magnesium entered inside these goods in $eu_year, $in_share of the magnesium imported in metal and in these goods together. Moving one factor at a time between its low and high case gives $in_lo to $in_hi thousand tonnes; the widest single range comes from $in_widest. Unwrought aluminium alloys carried about $in_alloys thousand tonnes. Most of these goods were made outside China: the EU bought $in_al_cn of its unwrought aluminium alloys from China, by mass, and goods declared as made in China carried $in_cn of the magnesium inside these goods, the largest parts in $in_cn_top. Declared origin is where a good was made; where the magnesium inside it was first made is not recorded, and China made $m_cn24 of all primary magnesium in 2024. Of the $cars_m million cars imported from outside the EU, $cars_cn came from China.</p>
+  <p>Two checks against published estimates. The industry-association study applied 0.9% magnesium to all imported primary aluminium alloys; that factor on the EU's 2020 imports ($al20_kt thousand tonnes) gives $bench20 thousand tonnes, and the Commission's material system analysis for 2020 gives 25 thousand tonnes of magnesium in imported aluminium alloys. The same analysis puts magnesium imported in finished products at 39 thousand tonnes in 2020, of which 11 thousand in automotive parts; this page's estimate leaves out parts, for which no factor was found.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Goods that carry magnesium with no sourced factor">
+    <table>
+      <caption>Which goods carry magnesium but have no sourced factor, and how large are their imports? EU-27 imports from outside the EU in $eu_year, thousand tonnes of goods, million euros, and the share from China by value. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Heading</th><th scope="col" class="n">Thousand tonnes</th><th scope="col" class="n">Million euros</th><th scope="col" class="n">From China, by value</th></tr></thead>
+      <tbody>
+$nofactor_rows
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Europe's own plants: no primary output, recycling with unpublished output</h2>
+  <p>The EU's last primary smelter, at Marignac in France, made no magnesium after June 2001 and was closed in 2002. USGS wrote in 2002: “$pl_usgs_2002” Norway's plant at Porsgrunn closed in April 2002; its remelting casthouse, which worked imported Chinese metal and returned scrap, closed in 2006, and the owner gave the reason: “$pl_hydro” What remains in the EU are plants that remelt and recycle magnesium alloy scrap from die casters, plants that turn turnings into reagents for steel, and die casters. None of the plants in the register publishes a yearly output figure; Speira gives an upper bound for its plant at Töging am Inn: “we recycle up to 4,500 tonnes of magnesium every year”. The register keeps capacity apart from output.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Register of magnesium plants">
+    <table>
+      <caption>Which plants in and near the EU make, remelt or recycle magnesium, and what do they publish? Capacity as stated by the source; output only where published; status as of the latest dated document. Sources and classes in data/plants.json.</caption>
+      <thead><tr><th scope="col">Operator and place</th><th scope="col">Stage</th><th scope="col">Status</th><th scope="col">Capacity</th><th scope="col">Output</th><th scope="col">Inputs</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$plant_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The published capacities of the $pl_n_cap EU recycling plants that state one add to $pl_eu_cap thousand tonnes a year. Magontec, the operator of two of them, writes that it has “$pl_mgt_share” and an installed capacity of $pl_mgt_t thousand tonnes, which puts regional capacity at about $pl_regional thousand tonnes on its count; SCRREEN2 puts EU recycling capacity at about $pl_scrreen thousand tonnes, mostly for new scrap. Magontec also writes that “$pl_mgt_peak”, and that “$pl_mgt_cn” In 2025, it writes, it began to import primary magnesium alloy from a new supplier in China, which it calls the largest magnesium producer in the world, and: “$pl_mgt_700”</p>
+  <p>Eurostat's PRODCOM survey records sold production of three magnesium products. For pure unwrought magnesium (code 24.45.30.24) the EU total was $pc_pure_25 tonnes in $eu_year, flagged as an estimate, against $pc_pure_19 tonnes in 2019, rounded by Eurostat to protect confidential national figures; for other unwrought magnesium (24.45.30.26) it was $pc_alloy_25 tonnes, give or take $pc_alloy_25_base; for other articles, which include granules and powders (24.45.30.28), $pc_art_25 tonnes, give or take $pc_art_25_base. These are remelted and recycled metal and products made from imported metal: no source read records primary output in the EU. Germany's figures for the first two codes are the same estimate in every year, and Romania reports $pc_ro_25 tonnes of pure metal for $eu_year.</p>
+
+  <h2>Documented sourcing links</h2>
+  <p>Customs statistics name countries, never firms. The links below are statements, in documents opened for this page, of who supplies, owns or controls whom, or of where a buyer's metal comes from. $ln_eu of the $ln_n concern a plant or a market in Europe; the others, outside Europe, are kept for contrast. Some concern a whole market or leave the buyer or seller unnamed, and $ln_silent record that a firm does not name its supplier or its customers, so that silence can be counted. The full list, with the exact words of each source, is in <a href="data/sourcing_links.json">data/sourcing_links.json</a>, on the schema of the silicon study.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Sourcing links by class of evidence">
+    <table>
+      <caption>What kinds of evidence document who supplies Europe's magnesium buyers? Number of links by class of evidence and by stage; links naming China in brackets.</caption>
+      <thead><tr><th scope="col">Class of evidence</th><th scope="col" class="n">Links</th></tr></thead>
+      <tbody>
+$link_class_rows
+      </tbody>
+    </table>
+  </div>
+  <p>The Community's anti-dumping cases are the richest record. In 1993, by the Council's findings, Russian and Ukrainian metal held 23% of Community consumption of $rc_cons_93 thousand tonnes, and Norway and the United States around 16% each. In the case against China the Commission found that China's share of Community consumption “$rc_cn_share” and that imports from China had risen “$rc_cn_tonnes”. A duty of $rc_duty ad valorem, with a minimum price of ECU $rc_minprice a tonne, followed in November 1998 and was raised to $rc_duty2 in October 2000, when the Council found that importers and users had kept buying: “$rc_importers” It was repealed on 27 March 2003: “$rc_repeal” and “$rc_users” The aluminium industry did not take part in the original investigation. The Commission counted “$rc_al_users” and found: “$rc_al_silent”</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Selected sourcing links">
+    <table>
+      <caption>Which named European buyers are documented as buying from, or owned by, a supplier in China, and which name no supplier? A selection; the full list holds $ln_n links.</caption>
+      <thead><tr><th scope="col">Buyer</th><th scope="col">Seller or origin</th><th scope="col">Relation and period</th><th scope="col">What the source says</th><th scope="col">Class</th></tr></thead>
+      <tbody>
+$link_rows
+      </tbody>
+    </table>
+  </div>
+  <p>Silence is a finding too. The two aluminium groups whose reports were read, AMAG and Constellium, list magnesium among their alloying elements without naming a supplier or an origin; Reuters wrote in 2021 that carmakers “do not ordinarily purchase large quantities of magnesium themselves” and that the makers of their parts rely on it; one of them, ZF, told Reuters it was “seeking new sources of magnesium from other countries”. One producer outside China, Dead Sea Magnesium in Israel, had Volkswagen as a 35% shareholder until 2009, by press reports of the time.</p>
+
+  <h2>The world picture: three products, one metal made mostly in China</h2>
   <p>Three things are sold under the name magnesium, and different industries make them. Magnesite, natural magnesium carbonate, is dug from the ground and burned into magnesia, which lines furnaces and kilns or goes to farms, paper and chemical uses. Magnesium compounds, magnesia among them, are also made from seawater and brines. Magnesium metal is made in China by reducing calcined dolomite with ferrosilicon, the Pidgeon process, and elsewhere also by electrolysis of brines. USGS reports the metal and magnesite in separate chapters, with separate tables by country, and this note keeps them apart. The share this atlas's explorer gives for magnesium under mining, China $wmd_cn, is World Mining Data's figure for magnesite output in 2024: it describes the mineral, not the metal. Magnesium is an alloying element of aluminium, whose production and trade are set out in the <a href="../aluminium-chain/aluminium-chain">aluminium study</a>. $s_mcs2026_metal $s_mcs2026_comp $s_wmd</p>
   <p><strong>Finding.</strong> On USGS figures China made $m_cn24 of primary magnesium in 2024 and held $cap_cn25 of smelter capacity in 2025. Its share of the metal that crossed borders was smaller: in $trade_year it shipped $u_cn of unwrought magnesium of at least 99.8% purity, by weight, $a_cn of other unwrought magnesium, mainly alloys, and $p_cn of powders and granules. Four large importers bought most of theirs from China: the EU bought $u_eu of its unwrought magnesium of that purity from China, Japan $u_jp, South Korea $u_kr and India $u_in. The United States bought $u_us from China and most of the rest from Israel and Turkey. Magnesite is a separate industry: in 2024 China's share of its output was $g_cn24 on USGS figures and $wmd_cn on World Mining Data's, and the EU met its own needs for the mineral in 2016 to 2020, by an EU-funded assessment, while it imported all its primary metal. $s_mcs2026_metal $s_baci $s_scrreen_mg $s_scrreen_mgs</p>
   <figure class="plot">
@@ -59,7 +206,7 @@ $metal_rows
 
   <h2>How the metal is made, and where in China</h2>
   <p>USGS writes: “$myb_recovered” The EU-funded SCRREEN2 assessment, which updates the European Commission's 2020 factsheets, writes: “$scr_pidgeon.” It describes the process: “$scr_silico” And: “$scr_dolomite.” The 2019 USGS yearbook calls dolomite “the ore used for magnesium production in the Pidgeon process”. On the studies SCRREEN2 cites, made for the International Magnesium Association (an industry association), a modern Pidgeon plant uses about $in_dol kg of dolomite and $in_fesi kg of ferrosilicon for each kilogram of magnesium and $in_kwh kWh of electricity a tonne directly, and the process emits $in_co2 kg of CO2 equivalent per kilogram including all upstream stages. $s_myb2022 $s_scrreen_mg $s_myb2019</p>
-  <p>Many smelters burn gas left over from processing coal. USGS writes: “$semicoke” Of one county in Shaanxi Province it wrote in 2019: “$fugu” In 2019 Shaanxi produced $shaanxi19_t tonnes of China's estimated $china19_t, or $shaanxi19. SCRREEN2 gives an earlier picture: “$scr_prov” China's magnesite and magnesia are made elsewhere. USGS writes: “$liaoning” It adds: “$consolidation” On the sources read, the metal and the mineral are made in different provinces from different rocks. $s_myb2022 $s_myb2019 $s_scrreen_mg $s_mcs2026_comp</p>
+  <p>Many smelters burn gas left over from processing coal. USGS writes: “$semicoke” Of one county in Shaanxi Province it wrote in 2019: “$fugu” In 2019 Shaanxi produced $shaanxi19_t tonnes of China's estimated $china19_t, or $shaanxi19. SCRREEN2 gives an earlier picture: “$scr_prov” China's magnesite and magnesia are made elsewhere. USGS writes: “$liaoning” It adds: “$consolidation” On the sources read, the metal is smelted from dolomite mainly in Shaanxi and Shanxi, while magnesite is mined, and made into magnesia, mainly in Liaoning. $s_myb2022 $s_myb2019 $s_scrreen_mg $s_mcs2026_comp</p>
   <p>Europe has had no primary magnesium output for years, and the sources disagree on when it ended. The Geological Survey of Norway writes: “$ngu” European Aluminium, an industry association, wrote in 2021: “$ea_closure” SCRREEN2 writes: “$no_ore” On raw material, USGS writes: “$resources” $s_ngu $s_ea2021 $s_scrreen_mg $s_mcs2026_metal</p>
 
   <h2>Magnesite: a separate industry with a different set of countries</h2>
@@ -95,15 +242,30 @@ $exposure_rows
     <div class="plot-wrap">$chart_markets</div>
     <figcaption class="note">Share of each market's imports, by weight, that came from China in $trade_year, for unwrought magnesium of at least 99.8%, other unwrought magnesium, powders and granules, and magnesia. CEPII BACI.</figcaption>
   </figure>
-  <p>In $trade_year China shipped $u_cn of the $u_world thousand tonnes of unwrought magnesium of at least 99.8% traded, by weight, against $u_cn_base in $base_year; Israel shipped $u_il. That is below China's $m_cn24 of output. The EU bought $u_eu from China and $u_eu_il from Israel, against $u_eu_base from China in $base_year. Japan bought $u_jp from China, South Korea $u_kr and India $u_in. Of other unwrought magnesium, mainly alloys ($a_world thousand tonnes), China shipped $a_cn and the EU bought $a_eu from China; of powders and granules ($p_world thousand tonnes) China shipped $p_cn, the EU bought $p_eu and India $p_in from China. $s_baci</p>
+  <p>In $trade_year China shipped $u_cn of the $u_world thousand tonnes of unwrought magnesium of at least 99.8% traded, by weight, against $u_cn_base in $base_year; Israel shipped $u_il. That is below China's $m_cn24 of output. The EU bought $u_eu from China and $u_eu_il from Israel, against $u_eu_base from China in $base_year; Eurostat's Comext, the EU's own record, gives $cx_pure_cn_24 from China for 2024, and the sections on Europe above use it. Japan bought $u_jp from China, South Korea $u_kr and India $u_in. Of other unwrought magnesium, mainly alloys ($a_world thousand tonnes), China shipped $a_cn and the EU bought $a_eu from China; of powders and granules ($p_world thousand tonnes) China shipped $p_cn, the EU bought $p_eu and India $p_in from China. $s_baci</p>
   <p>The United States took $u_us_imp of world imports of unwrought magnesium and bought $u_us of them from China, $u_us_il from Israel and $u_us_tr from Turkey. It bought $a_us_kr of its other unwrought magnesium from South Korea and $a_us_cn from China, and $p_us_at of its powders from Austria. USGS records the duties: “$ad97” A review in 2022 retained them: “$ad_review” The 2021 yearbook writes: “$ad01” USGS gives the import sources for 2021 to 2024, by its own count: “$us_src_metal” and “$us_src_alloys” $s_baci $s_myb2022 $s_myb2021 $s_mcs2026_metal</p>
-  <p>World trade counts re-exports twice, and some exporters make no primary metal. The Netherlands shipped $u_nl of unwrought magnesium of at least 99.8%, and no source read records primary output there. Czechia shipped $a_cz of other unwrought magnesium and South Korea $a_kr; the 2023 yearbook lists South Korea's primary capacity as idle, so the record does not show where the metal in those alloys was first made. In $trade_year China exported $cn_metal_x thousand tonnes in the three primary forms, by weight of goods, equal to $cn_x_ratio of its 2024 output; alloys are not pure metal, so the two figures differ in basis. For 2022 the yearbook cites market-information companies: “$cn_cons”, and “$cn_exp”. $s_baci $s_myb2023 $s_myb2022</p>
-  <p>The EU's own records give a similar picture. SCRREEN2 puts China at $mg_eu_cn of EU supply of unwrought magnesium in 2016 to 2020, by magnesium content from Eurostat, and average EU use at $mg_eu_cons thousand tonnes a year. By weight in the three primary forms, the EU bought $eu_cn24 of its $eu_t24 thousand tonnes of imports from China in $trade_year. European Aluminium wrote: “$ea_imports” The figures used here give $eu_t20 thousand tonnes for 2020, $eu_cn20 from China; the association does not say which codes it counted. $s_scrreen_mg $s_baci $s_ea2021</p>
+  <p>World trade counts a shipment each time it crosses a border, so metal shipped on by a trading country is counted again, and some exporters make no primary metal. The Netherlands shipped $u_nl of unwrought magnesium of at least 99.8%, and no source read records primary output there. Czechia shipped $a_cz of other unwrought magnesium and South Korea $a_kr; the 2023 yearbook lists South Korea's primary capacity as idle, so the record does not show where the metal in those alloys was first made. In $trade_year China exported $cn_metal_x thousand tonnes in the three primary forms, by weight of goods, equal to $cn_x_ratio of its 2024 output; alloys are not pure metal, so the two figures differ in basis. For 2022 the yearbook cites market-information companies: “$cn_cons”, and “$cn_exp”. $s_baci $s_myb2023 $s_myb2022</p>
+  <p>The EU's own records give a similar picture. SCRREEN2 puts China at $mg_eu_cn of EU supply of unwrought magnesium in 2016 to 2020, by magnesium content from Eurostat, and average EU use at $mg_eu_cons thousand tonnes a year. By weight in the three primary forms, the EU bought $eu_cn24 of its $eu_t24 thousand tonnes of imports from China in $trade_year. European Aluminium wrote: “$ea_imports” The figures used here give $eu_t20 thousand tonnes for 2020, $eu_cn20 from China; the association does not say which codes it counted. Eurostat's Comext, the EU's own customs record, gives $cx_metal_24 thousand tonnes for 2024 in the same three lines, $cx_cn_24 from China, and $cx_metal_20 thousand for 2020: BACI reconciles each flow with the exporting country's report, so the two need not agree, and the sections on Europe above use Comext. $s_scrreen_mg $s_baci $s_ea2021</p>
 
   <h2>2021: output cuts in China, a price peak and a warning on stocks</h2>
   <p>USGS describes the events of 2021 in its 2022 edition: “$e_china” “$e_smelters” The 2021 yearbook adds: “$e_mandate” and “$e_fugu” It also writes: “$e_restart” $s_mcs2022_metal $s_myb2021</p>
   <p>Prices in Europe followed. USGS writes: “$e_q1” And later: “$e_prices” The yearbook writes: “$e_133” USGS put the 2020 average at $p20 dollars a tonne and the 2025 average at an estimated $p25; at the end of the second quarter of 2026 the range was $p26q2 dollars a tonne. $s_mcs2022_metal $s_myb2021 $s_mcs2025_metal $s_mcs2026_metal $s_mis2026q2</p>
-  <p>On 27 September 2021 European Aluminium, an industry association, wrote: “$ea_stocks” It added: “$ea_nov” This was a forecast by buyers of the metal. The yearly figures that followed do not show a fall in China's exports or in EU purchases. For 2021 the yearbook writes: “$e_exports”, although “$e_q3”. By weight, the EU bought $eu_cn20_t thousand tonnes of the three primary forms from China in 2020, $eu_cn21_t thousand in 2021 and $eu_cn22_t thousand in 2022. Yearly totals cannot show the weeks of a shortage, and no official record of whether European plants stopped was found. In the United States the yearbook reports a force majeure declared by an aluminium rolling mill after deliveries from the domestic smelter stopped: “$kaiser” “$kaiser_end” Of China it wrote in its 2022 outlook: “$outlook” $s_ea2021 $s_myb2021 $s_baci $s_myb2022</p>
+  <p>On 27 September 2021 European Aluminium, an industry association, wrote: “$ea_stocks” It added: “$ea_nov” This was a forecast by buyers of the metal. The yearly figures that followed do not show a fall in China's exports or in EU purchases. For 2021 the yearbook writes: “$e_exports”, although “$e_q3”. By weight, the EU bought $eu_cn20_t thousand tonnes of the three primary forms from China in 2020, $eu_cn21_t thousand in 2021 and $eu_cn22_t thousand in 2022 on BACI's figures, and $cx_cn20, $cx_cn21 and $cx_cn22 thousand on Comext's. Yearly totals cannot show when, within the year, imports fell and recovered; the monthly record below shows it month by month, though not the stocks held at plants. No official record of whether European plants stopped was found. In the United States the yearbook reports a force majeure declared by an aluminium rolling mill after deliveries from the domestic smelter stopped: “$kaiser” “$kaiser_end” Of China it wrote in its 2022 outlook: “$outlook” $s_ea2021 $s_myb2021 $s_baci $s_myb2022</p>
+
+  <p>The monthly record shows what the yearly totals hide. EU imports of pure magnesium from China were $ep_sep thousand tonnes in September 2021, fell to $ep_low thousand in $ep_low_month, a fall of $ep_dip, and rose again to $ep_dec thousand in December and $ep_peak thousand in $ep_peak_month, the largest month in the record from 2019. Lower months had occurred before: $ep_min20 thousand tonnes in $ep_min20_month. The unit value of those imports, the customs value divided by mass, rose from $ep_uv_jan euros a kilogram in January 2021 to $ep_uv_dec in December and peaked in $ep_uv_peak_month. Across the member states, imports of pure magnesium from China were $ep_q3 thousand tonnes in the third quarter of 2021 and $ep_q4 thousand in the fourth. The record does not show whether any plant in Europe stopped; the unit value peaked after the mid-October high of the European price range that USGS reports.</p>
+  <figure class="plot">
+    <div class="plot-wrap">$chart_monthly</div>
+    <figcaption class="note">Did EU imports of pure magnesium from China stop in 2021? Monthly EU-27 imports from China under CN 8104 11 00, thousand tonnes by mass, January 2020 to December 2022, with the unit value in euros a kilogram for each quarter's last month above the bars. Amber bars: September 2021 to January 2022. Eurostat Comext, update of $comext_update.</figcaption>
+  </figure>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Monthly EU imports from China, July 2021 to March 2022">
+    <table>
+      <caption>How much pure magnesium and alloy did the EU import from China each month around the 2021 price peak, and at what unit value? Thousand tonnes by mass and euros per kilogram. Eurostat Comext.</caption>
+      <thead><tr><th scope="col">Month</th><th scope="col" class="n">Pure, from China</th><th scope="col" class="n">Euros per kg</th><th scope="col" class="n">Pure, all origins outside the EU</th><th scope="col" class="n">Alloys, from China</th><th scope="col" class="n">Euros per kg</th></tr></thead>
+      <tbody>
+$episode_rows
+      </tbody>
+    </table>
+  </div>
 
   <h2>Figures for the United States only</h2>
   <p>Several USGS figures describe the United States alone. Net import reliance for magnesium metal was $us_nir25 of apparent consumption in 2025, when imports were an estimated $us_imp25 thousand tonnes. On use: “$us_uses25” And: “$us_sec25” For 2022 the yearbook gives: “$us_uses22” USGS writes of the only primary smelter: “$us_bank” Of the period since 1998 the 2022 yearbook writes: “$us_cap_hist” The USGS table for the government stockpile lists potential acquisitions of $us_stock thousand tonnes of magnesium, gross weight, for fiscal year 2025. Of a pilot plant to make the metal from brines, USGS writes: “$us_pilot” Net import reliance for magnesium compounds was $us_comp_nir in 2025, by MgO content. The use shares quoted above for the United States do not describe other markets. $s_mcs2026_metal $s_mcs2026_comp $s_myb2022</p>
@@ -123,8 +285,24 @@ $trade_rows
     </div>
   </div>
 
+  <h2>Cross-check against the two EU reference sources</h2>
+  <p>The EU's own assessments of magnesium are the SCRREEN factsheets, made by an EU-funded project for the Commission's criticality assessment (the third edition was served as “a temporary version” on 16 December 2026), and the Raw Materials Information System of the Commission's Joint Research Centre, with the material system analyses made for the Commission in 2015 and 2023. The table sets each comparable figure beside this page's.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Cross-check against SCRREEN and the JRC">
+    <table>
+      <caption>Where do this page's figures agree with the EU reference sources, and where and why do they differ? Each figure with its own period, scope and unit.</caption>
+      <thead><tr><th scope="col">Figure</th><th scope="col">This page</th><th scope="col">EU reference source</th><th scope="col">Agreement, or why they differ</th></tr></thead>
+      <tbody>
+$xcheck_rows
+      </tbody>
+    </table>
+  </div>
+  <p>What the reference sources hold that this page did not have before: the end-of-life recycling input rate, which the JRC gives as $rmis_eolrir for the EU on one study and $rmis_eolrir2 on the other, both for 2012, with end-of-life collection rates of $rmis_cr1 and $rmis_cr2 on the same two studies, the higher collection rate going with the lower input rate (recovery is collection times recycling, and the two studies split it differently; no figure after 2012 was found); the material system analyses' estimates of magnesium inside imported goods, used above as a check; and SCRREEN3's note that “$scr3_dual” The JRC's dashboard gives EU end uses of automotive products $rmis_auto, aluminium packaging $rmis_pack and construction elements $rmis_constr, against SCRREEN2's $eu_auto, $eu_pack and $eu_constr for 2016 to 2020; SCRREEN3 writes: “$scr3_uses_note”</p>
+
   <h2>What remains open</h2>
-  <p>Metal output, capacity and magnesite output are estimated by USGS and World Mining Data, and trade is recorded in customs data. Several things are not measured. Country figures for the metal are revised often and by large amounts, China's 2021 output among them, and an EU-funded assessment questions whether China's figures report output or capacity. The two sources for magnesite differ on Russia by $g_ru_diff million tonnes. No official world split of use was found; the figures above come from industry associations and an EU assessment that cites them. The magnesium carried in aluminium alloys and finished goods is not recorded in trade. What China's magnesite shipments to Indonesia were used for is not known from the sources read. Stocks held by producers and users are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one.</p>
+  <p>Metal output, capacity and magnesite output are estimated by USGS and World Mining Data, and trade is recorded in customs data. Several things are not measured. Country figures for the metal are revised often and by large amounts, China's 2021 output among them, and an EU-funded assessment questions whether China's figures report output or capacity. The two sources for magnesite differ on Russia by $g_ru_diff million tonnes. No official world split of use was found; the figures above come from industry associations and an EU assessment that cites them. The magnesium carried in aluminium alloys and finished goods is not recorded in trade: this page estimates it from composition factors (Modelled), and no factor was found for vehicle parts, cycle parts, computers and telephones. No record of which alloys the EU imports under the alloy line was found, and of the six schedules read only the United States records the magnesium content of alloys at the border. None of the recycling plants in the register publishes a yearly output figure. The links between buyers and suppliers are those that documents name; most purchases are not documented. What China's magnesite shipments to Indonesia were used for is not known from the sources read. Stocks held by producers and users are not published, so this note says nothing about how long an interruption could be absorbed, and it makes no estimate of the effect of one.</p>
+
+  <h2>Revision note · 16 December 2026</h2>
+  <p>This revision opens with the question the page answers and adds, on records fetched on 16 December 2026: EU imports by customs line, origin, member state and month from Eurostat Comext (2019 to October 2026); the finest customs split of the metal lines in six schedules; a conversion from mass of goods to magnesium content on stated grade mixes; an estimate of the magnesium inside imported aluminium alloys, aluminium goods and cars (Modelled); a register of plants in and near the EU with capacity kept apart from output, and PRODCOM; $ln_n documented sourcing links between named buyers and suppliers, with the Community's anti-dumping cases of 1995 to 2003; the monthly record of 2021; and a cross-check against SCRREEN and the JRC. The world sections of 29 November 2026 are kept, under a heading of their own. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
 
   <h2>Revision note · 29 November 2026</h2>
   <p>The previous overview was headed “One country makes almost all the magnesium — and once switched it off”. It gave China about 87% of primary magnesium and showed a share history that the atlas's data labelled as mine and metal output together; called magnesium nearly unsubstitutable in aluminium alloys; placed the Pidgeon plants in one province; and said that energy curbs in 2021 cut output and left European industry weeks from running out, with no alternative supply. This revision reports metal output and capacity with their revisions, keeps magnesite apart and says that the atlas's mine share for magnesium is magnesite, quotes the sources on substitution, reports the 2021 episode as price and output records and a forecast by an industry association, and adds trade by weight for five forms with the suppliers of six markets. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
@@ -133,7 +311,7 @@ $trade_rows
   <ul>
 $references
   </ul>
-  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/magnesium_chain.json">evidence and calculations</a>, the <a href="out/magnesium_exposure.json">trade by weight and by market</a> and the <a href="out/magnesium_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+  <p>The <a href="PRODUCTION.md">claim register</a> records the audit of the previous page. The <a href="README.md">methods and rebuild commands</a>, the <a href="evidence_inputs.json">transcribed source tables</a>, the <a href="out/magnesium_chain.json">evidence and calculations</a>, the <a href="out/magnesium_exposure.json">trade by weight and by market</a> and the <a href="out/magnesium_trade.json">frozen trade extract by value</a> and the <a href="data/README.md">European data tables</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../aluminium-chain/aluminium-chain">Aluminium chain</a><br><a href="../titanium-chain/titanium-chain">Titanium chain</a></div><div><h4>Evidence</h4><a href="out/magnesium_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>

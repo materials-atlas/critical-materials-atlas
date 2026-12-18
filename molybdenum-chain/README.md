@@ -1,32 +1,42 @@
 # China mines the most molybdenum and imports the most concentrate; traded ferromolybdenum comes from elsewhere
 
-The [research note](molybdenum-chain.html) keeps four stages apart (mine output, roasted concentrate, ferromolybdenum,
-chemicals and metal), sets out where each is shipped from and where six importing markets buy, and reports what
-public sources say about by-product supply, China's output, the February 2025 export control and use. The
-[claim register](PRODUCTION.md) records the audit of the previous page.
+The [research note](molybdenum-chain.html) answers one question: where does the European Union's molybdenum come
+from, at each stage of the chain, and how much of it is Chinese? It follows EU imports by customs line, origin and
+member state, estimates their molybdenum content on stated grade scenarios, registers Europe's plants, sets world
+production, EU imports and documented sourcing links side by side for each stage, gives the EU trade cases as the
+record of when China did supply the EU, estimates the molybdenum inside imported steel, and compares its figures
+with the EU's two reference sources (SCRREEN and the JRC's RMIS). The world tables of the version of 29 November 2026
+are kept below the European sections. The [claim register](PRODUCTION.md) records each change.
 
-Run `python molybdenum-chain/extract_trade.py`, then `python molybdenum-chain/record_molybdenum.py`, from the
-repository root. Neither needs network access. The builder reads:
+Run from the repository root; nothing below needs network access except the two `fetch_*.py` scripts:
 
-- `evidence_inputs.json`: USGS tables and quotations, industry association and company figures, the export-control text, as transcribed and checked on 29 November 2026, with source links;
+    python molybdenum-chain/extract_trade.py          # world trade by weight from the local BACI extract
+    python molybdenum-chain/record_molybdenum.py      # the page and out/molybdenum_chain.json
+    python -m pytest molybdenum-chain -q
+
+The EU tables in `data/` are rebuilt with the commands in [data/README.md](data/README.md).
+
+The builder reads:
+
+- `evidence_inputs.json`: USGS tables and quotations, industry association and company figures, the export-control text (world sections, checked 29 November 2026);
+- `data/europe_inputs.json` and the other files in `data/` (EU sections, checked 16 December 2026);
 - `article.html.in`: the page text;
-- `out/molybdenum_tonnage.json`: trade by weight, each market's suppliers and named countries' exports and imports, written by `extract_trade.py` from the local BACI extract through `baci.py`;
-- `out/molybdenum_trade.json`: trade by value, written by `extract_baci.py` (not re-run);
-- `../steel-alloys-chain/out/steel_chain.json`, read only: the published ferromolybdenum figures, which this page repeats.
+- `out/molybdenum_tonnage.json` (world trade by weight, `extract_trade.py`) and `out/molybdenum_trade.json` (trade by value, not re-run);
+- read only, from the steel alloying metals study: `out/steel_chain.json` (ferromolybdenum figures this page repeats), `data/eu_imports_by_origin.csv` (the same EU ferromolybdenum series), `data/eu_stainless_trade.csv` (EU stainless trade) and `content_inputs.json` (ferromolybdenum content by origin, from US customs).
 
-It writes the page and `out/molybdenum_chain.json` (inputs, results and the chokepoint-map entry).
+It writes the page and `out/molybdenum_chain.json` (inputs, results, the `three_layers` block and the chokepoint-map entry).
 
-## Calculations
+## Calculations, one line each
 
-- Mine shares divide each country's figure by the published USGS world total, tonnes of molybdenum content, 2024 (and the 2025 estimate).
-- By-product-only share = world total minus China minus the United States, over the world total (USGS states that all other countries produce only as a copper by-product).
-- Modelled by-product range = by-product-only countries plus 70% of US output (the 2019 US split), plus between none and half of China's output, over the world total. The lower end is also given on the industry association's world total.
-- Industry association figures are read from the bar heights of its two 2025 charts (million lb, converted at 453.59 tonnes per million lb); China's share = China's bar over the sum of the regional bars.
-- The consultancy figures quoted by CMOC: China over world, as printed (thousand tonnes).
-- Trade shares are by customs net weight from BACI for 2024, with 2019 for China's concentrate imports. Products: 261390 unroasted concentrate, 261310 roasted concentrate, 720270 ferromolybdenum, 282570 oxides and hydroxides, 284170 molybdates, 810210 powder, 810294 unwrought metal, 810297 waste and scrap.
-- A market's share from the leading world exporter = that exporter's tonnage in the market's imports over the market's total imports. The EU is the 27 member states as one market; trade between them is left out.
-- Australia's concentrate exports in content = its 2024 exports of 261390 times the content of US imports of that code in 2023 (14,800 of 30,100 tonnes), over its USGS mine output.
-- Ferromolybdenum in contained molybdenum is taken from the steel alloying metals study, unchanged.
+- EU shares divide an origin's (or member state's) net mass, or value, by the extra-EU total of the line and year.
+- Molybdenum content = mass of product x factor, computed twice, once at the low and once at the high grade scenario of each line (`content_factors` in the builder; the steps and their sources are a table on the page). Ferromolybdenum: the content measured in US imports from that origin; other origins the range of the measured ones. Scrap is not converted.
+- Net imports in content = imports at the low (high) grade minus exports at the high (low) grade.
+- China's share of imported molybdenum = China's content at the mid-point of the two scenarios over total content at the mid-point.
+- Unit value = statistical value over net mass, euros per kilogram of product; ratio to the line's average.
+- Molybdenum inside stainless steel (Modelled) = imports x (stainless share of new molybdenum x new molybdenum used) / world stainless melt output; one input moved at a time: the 23% share of SCRREEN, and recycled molybdenum added at the 39% share of 2013. High-speed steel: 5% to 10% molybdenum (SCRREEN). Other goods: no factor, listed with their size.
+- Three layers: China's share of world production (USGS mine output 2024; RMIS ferromolybdenum output 2021; for metal, BACI exports of unwrought metal 2024), China's share of EU imports by mass, and counts of the documented links of EU plants by stage.
+- The world calculations (mine shares, the modelled by-product range, industry chart readings, world trade by weight and six markets) are as described in the version of 29 November 2026 and unchanged.
 
-The builder stops if country rows do not add to the world totals, if its ferromolybdenum figures differ from the
-steel study's, or if any sentence that states a result in words no longer matches the data.
+The builder stops with a plain message if the EU ferromolybdenum series no longer equals the steel study's, if named
+origins or member states no longer add to the EU totals, if a link's stated trade share no longer matches the data,
+or if any sentence that states a result in words no longer matches the numbers.

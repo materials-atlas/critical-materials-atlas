@@ -1,0 +1,230 @@
+{
+  "note": "Figures for nickel and chromium in the Commission's criticality study of 2023, the SCRREEN factsheets (2023 PDF edition and 2025 web edition) and the Commission's Material System Analysis of 2020, as read on 16 December 2026 in the saved documents; the 2025 SCRREEN tonnages were read from the data embedded in the factsheet page (kilograms of contained metal). Each row says what the source counts. The builder compares the rows marked `compare` with this study's own data.",
+  "rows": [
+    {
+      "id": "ir_processing",
+      "item": "EU import reliance for nickel, processing stage",
+      "source": "Criticality study 2023, Annex 10 (2016 to 2020 average): 75%; extraction stage 31%. SCRREEN 2025 factsheet (2020 to 2024 average): 73%; extraction 40%",
+      "values": {
+        "crm2023_processing": 0.75,
+        "crm2023_extraction": 0.31,
+        "scrreen2025_processing": 0.73,
+        "scrreen2025_extraction": 0.4
+      },
+      "page": "The previous text gave 75% and said the study did not state its years. The study states them: “The reference period for data used in the assessments is the 5-year average for 2016-2020, where possible.”",
+      "verdict": "same value; the years are now stated",
+      "why": "The 75% is the processing stage. The study itself prints both stages."
+    },
+    {
+      "id": "russia_sourcing",
+      "item": "Russia's share of the EU's nickel",
+      "source": "Criticality study 2023: 29% of EU sourcing of refined nickel (domestic output plus imports, 2016 to 2020). SCRREEN 2023 factsheet: 38% of the EU's suppliers (imports only, same years). SCRREEN 2025: 25.9% of EU sourcing (2020 to 2024)",
+      "values": {
+        "crm2023": 0.29,
+        "scrreen2023_imports_only": 0.38,
+        "scrreen2025": 0.259
+      },
+      "page": "Russian share of EU imports of unwrought nickel by mass, and the Modelled Russian share of the nickel in four forms",
+      "verdict": "different bases",
+      "why": "The study counts EU output in the denominator; the 2023 factsheet counts imports only; this page counts one line, or four forms, by year."
+    },
+    {
+      "id": "metal_imports",
+      "item": "EU imports of unwrought nickel, not alloyed (7502 10 00), tonnes",
+      "compare": "metal_kg",
+      "source": "SCRREEN 2025 factsheet data: 186,596 (2019), 165,954 (2022), 143,844 (2024); Russia 59,057 (2022) and 18,950 (2024)",
+      "values": {
+        "2019": 186596,
+        "2022": 165954,
+        "2024": 143844,
+        "russia_2022": 59057,
+        "russia_2024": 18950
+      },
+      "verdict": "same to within 0.1%",
+      "why": "Same Eurostat records. In 2024 this page has 136 tonnes more (143,980 against 143,844, 0.09%); the factsheet does not say which Comext update it read, so the difference is most likely a revision but this is not shown."
+    },
+    {
+      "id": "matte_imports",
+      "item": "EU imports of nickel matte (7501 10 00) in 2024",
+      "compare": "matte_kg",
+      "source": "SCRREEN 2025 factsheet data: 37,156 t of nickel, at 45% nickel, i.e. 82,569 t of matte",
+      "values": {
+        "2024_ni": 37156,
+        "content": 0.45
+      },
+      "verdict": "same tonnage, different content",
+      "why": "SCRREEN applies 45% nickel to all matte; this page uses 40% (the USGS estimate for Russian matte shipped to Finland) to 78%."
+    },
+    {
+      "id": "ferronickel",
+      "item": "EU imports under the ferronickel line (7202 60 00) in 2024",
+      "compare": "fn_kg",
+      "source": "SCRREEN 2025 factsheet data: 51,136 t of nickel at a flat 25% (204,544 t of product); of Indonesian origin 19,014 t of nickel",
+      "values": {
+        "2024_ni": 51136,
+        "content": 0.25,
+        "indonesia_2024_ni": 19014
+      },
+      "verdict": "different tonnage and content",
+      "why": "The factsheet's product tonnage is lower than the Eurostat figure on this page; the factsheet does not state its extraction date. It applies 25% to every origin; this page applies each origin's content, 12.2% to 14.6% for Indonesian goods."
+    },
+    {
+      "id": "eol_rir",
+      "item": "End-of-life recycling input rate, nickel",
+      "source": "16%, reference year 2016, EU without the United Kingdom (Material System Analysis 2020, Table 7), taken unchanged into the 2023 study. Recycling input rate counting old and new scrap: 47% (same analysis) or 40% (a second study), 2016",
+      "values": {
+        "eol_rir": 0.16,
+        "rir": 0.47,
+        "rir_second": 0.4,
+        "year": 2016
+      },
+      "verdict": "same value; year added",
+      "why": "The 16% counts old scrap only. The 47% counts all scrap and is the EU figure closest in kind to the US figure of about 60%.",
+      "page": "This page: 16%, given before as the 2023 study's figure, now dated 2016; the 47% is added in the recycling section"
+    },
+    {
+      "id": "first_use",
+      "item": "World first use of nickel",
+      "source": "SCRREEN 2025: stainless steel 65%, batteries 17%, plating 5%, nickel alloys 5%, alloy steels 3%, other 5% (chart labelled 2020). SCRREEN 2023: stainless 72%, batteries 7% (2020)",
+      "values": {
+        "scrreen2025_stainless": 0.65,
+        "scrreen2025_batteries": 0.17
+      },
+      "verdict": "close to the 2024 figures on this page",
+      "why": "The 2025 chart carries the label 2020 but its battery share matches recent years, not 2020."
+    },
+    {
+      "id": "eu_end_use",
+      "item": "Nickel in finished products made in the EU, 2016",
+      "source": "Material System Analysis 2020: 413 kt of nickel; engineering 39%, metal goods 21%, transport 18%, electrical and electronics 11%, building 10%, batteries 1%; 350 kt entered use in the EU",
+      "values": {
+        "made_kt": 413,
+        "used_kt": 350
+      },
+      "verdict": "added",
+      "why": "Not on the page before.",
+      "page": "Not on the page before; added here"
+    },
+    {
+      "id": "apparent_consumption",
+      "item": "EU apparent consumption of nickel, processing stage, 2024",
+      "source": "SCRREEN 2025 factsheet data: 250,563 t of nickel = EU output 63,500 + imports 245,907 - exports 58,844, over eight customs lines of nickel products (matte, ferronickel, unwrought metal and alloys, powders, oxides, chloride, sulphate)",
+      "values": {
+        "2024": 250563,
+        "production_2024": 63500,
+        "imports_2024": 245907,
+        "exports_2024": 58844
+      },
+      "verdict": "added; set beside the nickel inside stainless steel",
+      "why": "The eight lines are nickel products; nickel inside imported steel is outside them."
+    },
+    {
+      "id": "embedded_2016",
+      "item": "Nickel inside imported semi-finished and finished goods, 2016",
+      "source": "Material System Analysis 2020: imports of intermediate products 158 kt of nickel and of finished products 102 kt; exports of finished products 315 kt",
+      "values": {
+        "intermediate_kt": 158,
+        "finished_kt": 102
+      },
+      "verdict": "same order as the stainless estimate",
+      "why": "The analysis counts all semi-finished goods (stainless steel among them) without publishing the content it applied; this page counts stainless lines only, from 2019."
+    },
+    {
+      "id": "scrap_flows",
+      "item": "Recycled nickel in the EU, 2016",
+      "source": "Material System Analysis 2020: functional recycling 81 kt; imported secondary material 45 kt; 26 kt of recovered nickel exported; 77 kt lost to non-functional recycling",
+      "values": {
+        "functional_kt": 81,
+        "imported_secondary_kt": 45,
+        "exported_kt": 26
+      },
+      "verdict": "added",
+      "why": "The page's scrap figures were lines of nickel scrap only.",
+      "page": "This page: the two lines of nickel waste and scrap, and the stainless scrap line at 8% nickel or more"
+    },
+    {
+      "id": "finland_mine",
+      "item": "Finland's mine output of nickel, 2020 to 2024",
+      "compare": "finland_mine",
+      "source": "SCRREEN 2025 factsheet mine series: 41,429; 42,163; 44,921; 41,941; 41,958 t",
+      "values": {
+        "2020": 41429,
+        "2021": 42163,
+        "2022": 44921,
+        "2023": 41941,
+        "2024": 41958
+      },
+      "verdict": "same",
+      "why": "Both take the USGS series."
+    },
+    {
+      "id": "eu_production",
+      "item": "EU output of processed nickel, 2024",
+      "source": "SCRREEN 2025 factsheet data: 63,500 t (EU production at the processing stage)",
+      "values": {
+        "2024": 63500
+      },
+      "verdict": "different scope",
+      "why": "USGS refinery metal for Finland and France adds to a figure of the same order; the factsheet's stage also counts salts and oxides.",
+      "compare_text": "usgs_refinery"
+    },
+    {
+      "id": "stainless_content_cr",
+      "item": "Chromium in stainless steel and its uses",
+      "source": "SCRREEN 2023 chromium factsheet: chromium in stainless steel “ranges from 12.5% to 26%”; stainless steel products 74% of EU chromium use (2012 to 2016); import reliance 7% at extraction and 42% at processing (2016 to 2020)",
+      "values": {
+        "stainless_use_share": 0.74,
+        "ir_extraction": 0.07,
+        "ir_processing": 0.42
+      },
+      "verdict": "added",
+      "why": "Not on the page before.",
+      "page": "This page, Modelled: about 17% chromium in the stainless steel imported in the latest year; family contents 11.5% to 25%"
+    },
+    {
+      "id": "grade_mix",
+      "item": "Grade mix of stainless steel",
+      "source": "None of the SCRREEN factsheets (2017, 2020, 2023, 2025) or Material System Analyses opened gives a mix by 200, 300 or 400 series or duplex, for the EU or for any exporter; the nickel factsheets state only that “The addition of nickel (8-10%) results in the most important class of corrosion- and heat-resistant steels”",
+      "values": {},
+      "verdict": "not in the sources",
+      "why": "The scenarios on this page rest on producers', association and regulators' records instead."
+    }
+  ],
+  "sources": {
+    "crm2023_pdf": {
+      "title": "European Commission, Study on the Critical Raw Materials for the EU 2023, Final Report (Publications Office copy)",
+      "url": "http://publications.europa.eu/resource/cellar/57318397-fdd4-11ed-a05c-01aa75ed71a1.0001.01/DOC_1",
+      "vintage": "2023"
+    },
+    "scrreen2023_ni": {
+      "title": "SCRREEN2, factsheet update: Nickel",
+      "url": "https://scrreen.eu/wp-content/uploads/2023/12/SCRREEN2_factsheets_NICKEL-update.pdf",
+      "vintage": "2023 (2016 to 2020 averages)"
+    },
+    "scrreen2025_ni": {
+      "title": "SCRREEN3, Factsheets 2025: Nickel (web edition, marked temporary)",
+      "url": "https://scrreen3.flexx.camp/factsheet-696",
+      "vintage": "2025 edition (2020 to 2024 averages), read 16 December 2026"
+    },
+    "scrreen2023_cr": {
+      "title": "SCRREEN2, factsheet: Chromium",
+      "url": "https://scrreen.eu/wp-content/uploads/2023/08/SCRREEN2_factsheets_CHROMIUM.pdf",
+      "vintage": "2023 (2016 to 2020 averages)"
+    },
+    "scrreen2025_cr": {
+      "title": "SCRREEN3, Factsheets 2025: Chromium (web edition)",
+      "url": "https://scrreen3.flexx.camp/factsheet-20",
+      "vintage": "2025 edition, read 16 December 2026"
+    },
+    "msa2020": {
+      "title": "JRC, Material System Analysis of five battery-related raw materials: cobalt, lithium, manganese, natural graphite, nickel (EUR 30103 EN)",
+      "url": "https://rmis.jrc.ec.europa.eu/uploads/material_system_analyses_battery_21102020_online.pdf",
+      "vintage": "2020 (year 2016)"
+    },
+    "rmis_nickel": {
+      "title": "JRC Raw Materials Information System, nickel profile",
+      "url": "https://rmis.jrc.ec.europa.eu/rmp/Nickel",
+      "vintage": "no update date shown; read 16 December 2026"
+    }
+  }
+}
