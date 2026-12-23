@@ -49,7 +49,7 @@ import baci
 import duckdb
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-UPDATED = '22 November 2026'
+UPDATED = '23 December 2026'
 
 
 def load(*parts):
