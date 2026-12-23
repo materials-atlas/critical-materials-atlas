@@ -1,0 +1,884 @@
+{
+ "note": "Magnet factors of the Modelled estimate of magnets inside imported goods. kg is magnet mass per unit, share the share of units that carry rare-earth magnets, per_tonne the tonnes of magnet per tonne of declared mass. Group 1: a factor for that good from an official body, a peer-reviewed study or a measurement. Group 2: a factor transferred from another good, an assumption, or a model input from industry press. Every figure was read in the source named, in a copy saved on 11 or 16 December 2026; the sources are in evidence_inputs.json.",
+ "rare_earth_share_of_ndfeb": {
+  "central": 0.3,
+  "low": 0.28,
+  "high": 0.34
+ },
+ "car_cleaning": {
+  "keys": [
+   "bev",
+   "phev",
+   "hev",
+   "ice"
+  ],
+  "min_kg_per_unit": 400,
+  "china_cell_min_kg": 700,
+  "rule_china": "Cars declared from China are counted by mass: the declared mass divided by the average mass per car, in that year, of the member-state cells that average 700 kg a unit or more. For the months of the latest year the mass per car of the last full year is used.",
+  "rule": "For other origins, where an origin's cars of one line average under 400 kg each in a year, the count is replaced by mass divided by the average mass of the other origins' cars of that line; in the provisional months of the latest year the check is made month by month, and a count is also replaced where the cars average under half of that origin's own mass per car of the year before."
+ },
+ "motor_magnet_share": {
+  "magnet_kg": 1.8,
+  "motor_kg": 63.5,
+  "source": "jrc2025_motors",
+  "page": 65
+ },
+ "industrial_motor_adoption": {
+  "value": 0.02,
+  "source": "jrc2025_motors",
+  "page": 76,
+  "quote": "by applying a 2% adoption rate"
+ },
+ "motor_concentration": {
+  "nd_per_g_product": 9.57e-05,
+  "nd_share_of_component": 0.2513,
+  "source": "vannielen2023",
+  "page": "printed p. 53"
+ },
+ "servo": {
+  "kg_low": 0.05,
+  "kg_high": 0.2,
+  "kg_average": 0.175,
+  "europe_units_2012_million": [
+   1.5,
+   2.0
+  ],
+  "source": "oeko2014",
+  "page": 42,
+  "quote": "durchschnittlichen Magnetgewicht von 0,175 kg pro Motor gerechnet"
+ },
+ "multi_motor": {
+  "quote": "approximately 21% of the M1 and N1 vehicles registered in the EU had more than one e-drive motor",
+  "bev_share": 0.38
+ },
+ "goods": [
+  {
+   "key": "bev",
+   "label": "Battery-electric cars",
+   "lines": "CN 8703 80 10, 8703 80 90",
+   "group": 1,
+   "basis": "units",
+   "kg": 2.484,
+   "share": 0.66,
+   "factor_text": "1.8 kg per magnet motor × 1.38 drive motors per car × 66% of drive motors with magnets",
+   "evidence_class": "Official model inputs, EU registrations of 2023",
+   "sources": [
+    "jrc2025_motors"
+   ],
+   "where": "Table 10, p. 65 of the file; p. 63",
+   "quote": "The magnet weight for an e-drive motor of a Light Duty Vehicle (LDV) ranges between 0.84 and 1.8 kg […] with PM motors covering a share of 66%, ACIMs of 23% and WRSMs of 11% in 2023 […] as 38% of them featured more than one e-drive motor in 2023",
+   "limit": "The 66% is a share of drive motors, not of cars. The same page says that 38% of battery-electric cars registered in 2023 had more than one drive motor; two are counted for those cars. Magnets outside the drive motors are not added.",
+   "alts": [
+    {
+     "label": "one drive motor per car",
+     "kg": 1.8
+    },
+    {
+     "label": "1.5 kg, one motor, 77% of cars (Joint Research Centre, 2023)",
+     "kg": 1.5,
+     "share": 0.77
+    },
+    {
+     "label": "1 kg per motor, one motor (US Department of Energy, low end)",
+     "kg": 1.0
+    },
+    {
+     "label": "2.5 kg per motor, one motor (DERA 2021, compact class)",
+     "kg": 2.5
+    },
+    {
+     "label": "4 kg per motor, one motor (IEA 2026, top of 2 to 4 kg)",
+     "kg": 4.0
+    },
+    {
+     "label": "98% of motors with magnets (US Department of Energy, 2023)",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "key": "phev",
+   "label": "Plug-in hybrid cars",
+   "lines": "CN 8703 60 10, 8703 60 90, 8703 70 00",
+   "group": 1,
+   "basis": "units",
+   "kg": 1.1,
+   "share": 0.95,
+   "factor_text": "1.1 kg per magnet motor × 95% of drive motors",
+   "evidence_class": "Official model inputs, EU registrations of 2023",
+   "sources": [
+    "jrc2025_motors"
+   ],
+   "where": "Table 10, p. 65 of the file; p. 63",
+   "quote": "PHEVs predominantly use PM motors, with a 95% share in 2023 for M1 and N1 vehicles",
+   "limit": "One drive motor per car.",
+   "alts": [
+    {
+     "label": "1.5 kg and all cars (Joint Research Centre, 2023)",
+     "kg": 1.5,
+     "share": 1.0
+    },
+    {
+     "label": "2.3 kg per motor (DERA 2021, compact class)",
+     "kg": 2.3
+    },
+    {
+     "label": "2.8 kg per motor (DERA 2021, upper class)",
+     "kg": 2.8
+    }
+   ]
+  },
+  {
+   "key": "hev",
+   "label": "Hybrid cars that do not plug in",
+   "lines": "CN 8703 40 10, 8703 40 90, 8703 50 00",
+   "group": 1,
+   "basis": "units",
+   "kg": 0.63,
+   "share": 1.0,
+   "factor_text": "0.63 kg per car",
+   "evidence_class": "Official report",
+   "sources": [
+    "jrc2016",
+    "jrc2025_motors"
+   ],
+   "where": "p. 69 of the 2016 report",
+   "quote": "",
+   "limit": "The customs lines hold full and mild hybrids together. No source opened gives a mass for mild hybrids, which carry less, so the lowest official figure is the central one.",
+   "alts": [
+    {
+     "label": "0.91 kg and 95% of motors, full hybrids (Joint Research Centre, 2025)",
+     "kg": 0.91,
+     "share": 0.95
+    },
+    {
+     "label": "1.5 kg (DERA 2021, compact class)",
+     "kg": 1.5
+    },
+    {
+     "label": "1.4 kg (Japan's environment ministry, in Nguyen and others 2019)",
+     "kg": 1.4
+    }
+   ]
+  },
+  {
+   "key": "ice",
+   "label": "Cars with a combustion engine only",
+   "lines": "CN 8703 21 to 8703 33",
+   "group": 1,
+   "basis": "units",
+   "kg": 0.15,
+   "share": 1.0,
+   "factor_text": "0.15 kg per car",
+   "evidence_class": "Research institute's planning figure",
+   "sources": [
+    "fraunhofer2015",
+    "nguyen2019",
+    "reimer2018"
+   ],
+   "where": "p. 38 (Fraunhofer ISI)",
+   "quote": "",
+   "limit": "A planning figure for a mid-size car. The one study that took cars apart found 16 to 114 g, in loudspeakers only.",
+   "alts": [
+    {
+     "label": "0.25 kg (Guyonnet and others 2015; Yang and others 2017)",
+     "kg": 0.25
+    },
+    {
+     "label": "0.175 kg (Reimer and others 2018)",
+     "kg": 0.175
+    },
+    {
+     "label": "0.114 kg, the highest car taken apart (Nguyen and others 2019)",
+     "kg": 0.114
+    },
+    {
+     "label": "0.016 kg, the lowest car taken apart",
+     "kg": 0.016
+    }
+   ]
+  },
+  {
+   "key": "ebus",
+   "label": "Battery-electric buses",
+   "lines": "CN 8702 40 00",
+   "group": 1,
+   "basis": "units",
+   "kg": 3.75,
+   "share": 0.67,
+   "factor_text": "2.5 kg per magnet motor × 1.5 motors × 67% of motors",
+   "evidence_class": "Official model inputs",
+   "sources": [
+    "jrc2025_motors"
+   ],
+   "where": "Tables C.2 and C.4, p. 170 to 172 of the file",
+   "quote": "",
+   "limit": "Model inputs for buses registered in the EU.",
+   "alts": [
+    {
+     "label": "one car-sized motor of 1.8 kg in every bus",
+     "kg": 1.8,
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "key": "etruck",
+   "label": "Battery-electric vans and trucks",
+   "lines": "CN 8704 60 00",
+   "group": 1,
+   "basis": "units",
+   "kg": 1.2,
+   "share": 0.66,
+   "factor_text": "1.2 kg per magnet motor × 66% of drive motors (vans)",
+   "evidence_class": "Official model inputs, EU registrations of 2023",
+   "sources": [
+    "jrc2025_motors"
+   ],
+   "where": "Table 10, p. 65 of the file; p. 63",
+   "quote": "",
+   "limit": "The line holds vans and heavy trucks together; the van figure is used for all.",
+   "alts": [
+    {
+     "label": "every unit a heavy truck: 2.55 kg × 1.75 motors × 96%",
+     "kg": 4.4624999999999995,
+     "share": 0.96
+    }
+   ]
+  },
+  {
+   "key": "ebike",
+   "label": "Pedal-assist electric bicycles",
+   "lines": "CN 8711 60 10",
+   "group": 1,
+   "basis": "units",
+   "kg": 0.35,
+   "share": 1.0,
+   "factor_text": "0.35 kg per bicycle",
+   "evidence_class": "Official report, citing a consultant",
+   "sources": [
+    "ec_crm2020",
+    "reimer2018",
+    "vannielen2023"
+   ],
+   "where": "p. 605",
+   "quote": "350 g of NdFeB or 86 g of neodymium per electric bicycle.",
+   "limit": "The figure goes back to consultants, not to a bicycle taken apart.",
+   "alts": [
+    {
+     "label": "0.27 kg (Reimer and others 2018)",
+     "kg": 0.27
+    },
+    {
+     "label": "0.05 kg (US Department of Energy 2011, low)",
+     "kg": 0.05
+    },
+    {
+     "label": "half of the bicycles with rare-earth motors (US Department of Energy 2011, low)",
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "key": "hdd",
+   "label": "Hard disk drives",
+   "lines": "CN 8471 70 50",
+   "group": 1,
+   "basis": "units",
+   "kg": 0.0166,
+   "share": 1.0,
+   "factor_text": "16.6 g per drive",
+   "evidence_class": "Measurement study",
+   "sources": [
+    "ueberschaar2015",
+    "reimer2018",
+    "sprecher2014"
+   ],
+   "where": "p. 12 of the postprint",
+   "quote": "",
+   "limit": "The 49 drives measured were made from 1994 to 2008. Imports average about 0.6 kg a drive, the mass of a 3.5 inch drive.",
+   "alts": [
+    {
+     "label": "10.9 g (Sprecher and others 2014, rule for a 2010 drive)",
+     "kg": 0.01087
+    },
+    {
+     "label": "5.67 g (Reimer and others 2018)",
+     "kg": 0.00567
+    },
+    {
+     "label": "2.5 g (Sprecher and others 2014, 2.5 inch drive)",
+     "kg": 0.0025
+    },
+    {
+     "label": "22 g (Oeko-Institut 2011)",
+     "kg": 0.022
+    }
+   ]
+  },
+  {
+   "key": "laptop",
+   "label": "Portable computers",
+   "lines": "CN 8471 30 00",
+   "group": 1,
+   "basis": "units",
+   "kg": 0.0025,
+   "share": 1.0,
+   "factor_text": "2.5 g per computer (loudspeakers only)",
+   "evidence_class": "Teardown by a research institute",
+   "sources": [
+    "oeko2012",
+    "vannielen2023"
+   ],
+   "where": "p. 33",
+   "quote": "",
+   "limit": "Assumes a solid-state drive and no optical drive. Tablets are in the same line.",
+   "alts": [
+    {
+     "label": "8.2 g, with hard disk and optical drive (Oeko-Institut 2012)",
+     "kg": 0.0082
+    },
+    {
+     "label": "11.4 g (van Nielen 2023)",
+     "kg": 0.0114
+    }
+   ]
+  },
+  {
+   "key": "desktop",
+   "label": "Desktop computers",
+   "lines": "CN 8471 41 00, 8471 49 00",
+   "group": 1,
+   "basis": "units",
+   "kg": 0.0006241660489251297,
+   "share": 1.0,
+   "factor_text": "0.6 g per computer with a solid-state drive",
+   "evidence_class": "Measurement study, converted",
+   "sources": [
+    "thiebaud2018",
+    "vannielen2023"
+   ],
+   "where": "Table S6, p. 8 of the supplement",
+   "quote": "",
+   "limit": "The study gives 168 mg of neodymium per desktop computer with a solid-state drive; divided here by the neodymium share of desktop-computer magnets in van Nielen's table (27%).",
+   "alts": [
+    {
+     "label": "18.9 g, a computer with a hard disk (van Nielen 2023)",
+     "kg": 0.01886
+    }
+   ]
+  },
+  {
+   "key": "phone",
+   "label": "Smartphones",
+   "lines": "CN 8517 13 00",
+   "group": 1,
+   "basis": "units",
+   "kg": 0.0005,
+   "share": 1.0,
+   "factor_text": "0.5 g per phone",
+   "evidence_class": "Official network report; a measurement study agrees",
+   "sources": [
+    "erecon2015",
+    "thiebaud2018",
+    "vannielen2023"
+   ],
+   "where": "p. 51 (ERECON); Table S6 (Thiébaud)",
+   "quote": "",
+   "limit": "“Up to” 0.5 g in its source. A Swiss measurement study gives 103 mg of neodymium per smartphone, about 0.46 g of magnet at 22% neodymium.",
+   "alts": [
+    {
+     "label": "0.2 g (van Nielen 2023)",
+     "kg": 0.0002008
+    },
+    {
+     "label": "2 g (Fraunhofer ISI 2015, high)",
+     "kg": 0.002
+    }
+   ]
+  },
+  {
+   "key": "washer",
+   "label": "Household washing machines",
+   "lines": "CN 8450 11",
+   "group": 1,
+   "basis": "mass",
+   "per_tonne": 0.00048684210526315786,
+   "factor_text": "0.49 kg of magnet per tonne of machines",
+   "evidence_class": "Peer-reviewed compilation (average over all machines)",
+   "sources": [
+    "vannielen2023",
+    "jrc2017_wash"
+   ],
+   "where": "printed p. 51 and p. 52",
+   "quote": "to not use rare earths, but permanent magnets based on ferrites",
+   "limit": "van Nielen (2023), Table 3.1: neodymium per gram of product, divided by the neodymium share of the magnet component printed in the same row. An official EU study says that magnet motors of washing machines often use ferrite and not rare earths.",
+   "alts": [
+    {
+     "label": "130 g in 25% of machines (think-tank assumption)",
+     "basis": "units",
+     "kg": 0.13,
+     "share": 0.25
+    },
+    {
+     "label": "130 g in 2% of machines (a dismantling trial in Slovenia)",
+     "basis": "units",
+     "kg": 0.13,
+     "share": 0.02
+    }
+   ]
+  },
+  {
+   "key": "fridge",
+   "label": "Household refrigerators",
+   "lines": "CN 8418 10, 8418 21",
+   "group": 1,
+   "basis": "mass",
+   "per_tonne": 0.0004561403508771929,
+   "factor_text": "0.46 kg of magnet per tonne of refrigerators",
+   "evidence_class": "Peer-reviewed compilation (average over all units)",
+   "sources": [
+    "vannielen2023"
+   ],
+   "where": "printed p. 51 and p. 52",
+   "quote": "",
+   "limit": "van Nielen (2023), Table 3.1: neodymium per gram of product, divided by the neodymium share of the magnet component printed in the same row.",
+   "alts": [
+    {
+     "label": "112.5 g in 10% of units (think-tank assumption for the share)",
+     "basis": "units",
+     "kg": 0.1125,
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "key": "vacuum",
+   "label": "Vacuum cleaners",
+   "lines": "CN 8508 11 00, 8508 19 00, 8508 60 00",
+   "group": 1,
+   "basis": "mass",
+   "per_tonne": 0.00013859649122807018,
+   "factor_text": "0.14 kg of magnet per tonne of vacuum cleaners",
+   "evidence_class": "Peer-reviewed compilation (average over all units)",
+   "sources": [
+    "vannielen2023"
+   ],
+   "where": "printed p. 51 and p. 52",
+   "quote": "",
+   "limit": "van Nielen (2023), Table 3.1: neodymium per gram of product, divided by the neodymium share of the magnet component printed in the same row. Robot vacuum cleaners carry more (55 g in one Chinese model input) and are not separated by customs.",
+   "alts": [
+    {
+     "label": "16.8 g in 8% of units (think-tank assumption for the share)",
+     "basis": "units",
+     "kg": 0.0168,
+     "share": 0.08
+    }
+   ]
+  },
+  {
+   "key": "speaker",
+   "label": "Loudspeakers",
+   "lines": "CN 8518 21 00, 8518 22 00, 8518 29 00",
+   "group": 1,
+   "basis": "mass",
+   "per_tonne": 0.00018927038626609442,
+   "factor_text": "0.19 kg of magnet per tonne of loudspeakers",
+   "evidence_class": "Peer-reviewed compilation (average over all units)",
+   "sources": [
+    "vannielen2023"
+   ],
+   "where": "printed p. 51 and p. 52",
+   "quote": "",
+   "limit": "van Nielen (2023), Table 3.1: neodymium per gram of product, divided by the neodymium share of the magnet component printed in the same row. The customs count includes very small loudspeakers, so a mass per unit fits it badly.",
+   "alts": [
+    {
+     "label": "47 g in 15% of units (think-tank assumption for the share)",
+     "basis": "units",
+     "kg": 0.04719,
+     "share": 0.15
+    }
+   ]
+  },
+  {
+   "key": "fan",
+   "label": "Household fans",
+   "lines": "CN 8414 51 00",
+   "group": 1,
+   "basis": "mass",
+   "per_tonne": 0.0001206140350877193,
+   "factor_text": "0.12 kg of magnet per tonne of fans",
+   "evidence_class": "Peer-reviewed compilation (average over all units)",
+   "sources": [
+    "vannielen2023"
+   ],
+   "where": "printed p. 51 and p. 52",
+   "quote": "",
+   "limit": "van Nielen (2023), Table 3.1: neodymium per gram of product, divided by the neodymium share of the magnet component printed in the same row. Industrial fans with electronically commutated motors are a different line and have no factor.",
+   "alts": []
+  },
+  {
+   "key": "two_wheel",
+   "label": "Other electric two-wheelers (stand-up scooters, mopeds, motorcycles)",
+   "lines": "CN 8711 60 90",
+   "group": 2,
+   "basis": "units",
+   "kg": 0.3,
+   "share": 1.0,
+   "factor_text": "0.30 kg per unit",
+   "evidence_class": "Assumption of a research project, by analogy with e-bikes",
+   "sources": [
+    "passenger2021",
+    "fraunhofer2015",
+    "jrc2025_motors"
+   ],
+   "where": "p. 40 (PASSENGER); p. 17 (Fraunhofer ISI)",
+   "quote": "average magnet weight of 300g (comparable with that in e-bikes)",
+   "limit": "Imports average about 22 kg a unit, less than a moped weighs. No measured figure for a stand-up scooter was found.",
+   "alts": [
+    {
+     "label": "0.05 kg (US Department of Energy 2011, low, all two-wheelers)",
+     "kg": 0.05
+    },
+    {
+     "label": "0.20 kg (Fraunhofer ISI 2015, low)",
+     "kg": 0.2
+    },
+    {
+     "label": "0.50 kg (Fraunhofer ISI 2015, high)",
+     "kg": 0.5
+    },
+    {
+     "label": "0.92 kg, the motorcycle motor of the Joint Research Centre's model",
+     "kg": 0.92
+    },
+    {
+     "label": "half of the units with rare-earth motors",
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "key": "traction",
+   "label": "AC traction motors over 75 kW",
+   "lines": "CN 8501 53 50",
+   "group": 2,
+   "basis": "units",
+   "kg": 1.8,
+   "share": 0.66,
+   "factor_text": "1.8 kg × 66%, transferred from battery-electric cars",
+   "evidence_class": "Transferred from another good",
+   "sources": [
+    "jrc2025_motors"
+   ],
+   "where": "Table 10, p. 65 of the file; p. 63",
+   "quote": "",
+   "limit": "The line also holds rail and industrial traction motors, many of them induction machines.",
+   "alts": [
+    {
+     "label": "1 kg per motor",
+     "kg": 1.0
+    },
+    {
+     "label": "2.55 kg per motor (truck motor of the same model)",
+     "kg": 2.55
+    },
+    {
+     "label": "half of the motors with magnets",
+     "share": 0.5
+    },
+    {
+     "label": "98% of the motors with magnets",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "key": "aircon",
+   "label": "Room air conditioners (window, wall and split units)",
+   "lines": "CN 8415 10 10, 8415 10 90",
+   "group": 2,
+   "basis": "mass",
+   "per_tonne": 0.002292134831460674,
+   "factor_text": "90 g per compressor × 68% of units, at 26.7 kg per unit: 2.3 kg of magnet per tonne",
+   "evidence_class": "Measured mass (Japan); share from industry press (China); unit mass from a compilation",
+   "sources": [
+    "meti2014",
+    "smm2024_ac",
+    "vannielen2023",
+    "aeha2011"
+   ],
+   "where": "p. 4 (measurement); Table 3.1 (26.7 kg per unit)",
+   "quote": "the market penetration rate of inverter air conditioners has reached 85% […] the penetration rate of NdFeB air conditioners within inverter air conditioners has reached 80%",
+   "limit": "Customs publish no count of air conditioners, so declared mass is divided by an average unit mass. The 90 g were recovered from 25,100 compressors of old Japanese units. The share (85% inverter units, 80% of them with NdFeB) is a statement about China's market in 2024.",
+   "alts": [
+    {
+     "label": "70 g per unit (Japanese appliance association, low)",
+     "per_tonne": 0.0017827715355805246
+    },
+    {
+     "label": "152 g per unit (van Nielen 2023)",
+     "per_tonne": 0.0038711610486891392
+    },
+    {
+     "label": "60% of units, the share of Japan's shipments in 2008",
+     "per_tonne": 0.0020224719101123597
+    },
+    {
+     "label": "91% of units (China, a 2026 model input)",
+     "per_tonne": 0.003070112359550562
+    }
+   ]
+  },
+  {
+   "key": "tools",
+   "label": "Electric hand tools",
+   "lines": "CN 8467 21, 8467 22, 8467 29",
+   "group": 2,
+   "basis": "units",
+   "kg": 0.08,
+   "share": 0.6,
+   "factor_text": "80 g per tool × 60% of tools",
+   "evidence_class": "Model inputs of a price reporter, for China's output",
+   "sources": [
+    "smm2026_model",
+    "leadleo2021"
+   ],
+   "where": "article of 23 March 2026",
+   "quote": "Specific Consumption: 80g/unit […] NdFeB Penetration: 60%",
+   "limit": "Inputs of one agency's demand model, not measurements. Corded and cordless tools together.",
+   "alts": [
+    {
+     "label": "32% of tools, the world share of brushless tools in 2019 (market research)",
+     "share": 0.32
+    },
+    {
+     "label": "all tools",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "key": "drone",
+   "label": "Drones",
+   "lines": "CN 8806 21 to 8806 29",
+   "group": 2,
+   "basis": "units",
+   "kg": 0.01,
+   "share": 1.0,
+   "factor_text": "10 g per drone (0.1 kg of motors, 10% of it magnet)",
+   "evidence_class": "Assumptions of an official report, multiplied here",
+   "sources": [
+    "dera2021",
+    "smm2026_model"
+   ],
+   "where": "p. 90 and p. 91",
+   "quote": "der Magnetwerkstoffanteil Nd2Fe14B 10 %",
+   "limit": "A camera drone of 1 kg. A price reporter gives 100 to 300 g per consumer drone and says it cannot confirm the figure.",
+   "alts": [
+    {
+     "label": "100 g per drone (industry press, low)",
+     "kg": 0.1
+    },
+    {
+     "label": "300 g per drone (industry press, high)",
+     "kg": 0.3
+    }
+   ]
+  },
+  {
+   "key": "lift",
+   "label": "Electric lifts",
+   "lines": "CN 8428 10 20",
+   "group": 2,
+   "basis": "mass",
+   "per_tonne": 0.0007441305212892955,
+   "factor_text": "0.74 kg of magnet per tonne of lifts",
+   "evidence_class": "Peer-reviewed compilation, a figure for lifting and conveying machines as a whole",
+   "sources": [
+    "vannielen2023",
+    "smm2026_model"
+   ],
+   "where": "printed p. 53; article of 23 March 2026",
+   "quote": "Specific Consumption: 6 kg/unit (for energy-saving models).",
+   "limit": "van Nielen (2023), Table 3.1: neodymium per gram of product, divided by the neodymium share of the magnet component printed in the same row. The group in the compilation is wider than lifts. A price reporter's model for China takes 6 kg of NdFeB per lift with a magnet machine and 90% of lifts; customs publish no count of lifts to apply it to.",
+   "alts": []
+  },
+  {
+   "key": "headphone",
+   "label": "Headphones and earphones",
+   "lines": "CN 8518 30 00",
+   "group": 2,
+   "basis": "mass",
+   "per_tonne": 0.010333333333333333,
+   "factor_text": "0.93 g per 90 g headphone: 10.3 kg of magnet per tonne",
+   "evidence_class": "Peer-reviewed compilation, mass per unit converted with the same table's unit mass",
+   "sources": [
+    "vannielen2023",
+    "thiebaud2018"
+   ],
+   "where": "printed p. 51 and p. 52",
+   "quote": "",
+   "limit": "Customs publish no count for this line. The same table's neodymium concentration for headphones gives three times as much; a Swiss measurement gives about 0.5 g of magnet per headset.",
+   "alts": [
+    {
+     "label": "neodymium concentration of the same table",
+     "per_tonne": 0.031581920903954806
+    },
+    {
+     "label": "0.5 g per 90 g headset (Swiss measurement, converted)",
+     "per_tonne": 0.0061173885750156936
+    }
+   ]
+  }
+ ],
+ "scenario": {
+  "key": "wind",
+  "label": "Wind generating sets",
+  "lines": "CN 8502 31 00",
+  "basis": "mass",
+  "per_tonne": 0.0008924050632911391,
+  "factor_text": "141 kg of magnets per MW over 158 tonnes of turbine per MW",
+  "sources": [
+   "jrc2020_wind",
+   "doe2023",
+   "smm2026_model"
+  ],
+  "limit": "A scenario and not an estimate: the drivetrain mix of imported sets is not known, and customs do not say whether towers are in the declared mass.",
+  "alts": [
+   {
+    "label": "no imported set has magnets",
+    "per_tonne": 0.0
+   },
+   {
+    "label": "every set direct drive, 650 kg per MW",
+    "per_tonne": 0.004113924050632912
+   },
+   {
+    "label": "every set geared with magnets, 200 kg per MW",
+    "per_tonne": 0.0012658227848101266
+   },
+   {
+    "label": "China's mix of 2025 in one agency's model: 10% direct drive at 670 kg per MW, 30% semi-direct at 175",
+    "per_tonne": 0.0007563291139240506
+   }
+  ]
+ },
+ "walls": [
+  {
+   "keys": [
+    "aircon_other"
+   ],
+   "label": "Other air-conditioning machines",
+   "lines": "CN 8415 81 00, 8415 82 00, 8415 83 00",
+   "why": "The mass measured in Japan is for the compressor of a room air conditioner. These lines hold larger machines, and units with no compressor at all. No magnet mass and no unit mass was found for them.",
+   "tried": "Ecodesign study of air conditioners (2018); a compilation of product properties (van Nielen 2023).",
+   "illustration": {
+    "label": "if they held magnets at the rate used here for room air conditioners",
+    "per_tonne": 0.002292134831460674
+   }
+  },
+  {
+   "keys": [
+    "motor_dc_small",
+    "motor_other_small",
+    "motor_universal",
+    "motor_dc_750w",
+    "motor_dc_75kw",
+    "motor_dc_large",
+    "motor_ac_single",
+    "motor_ac_750w",
+    "motor_ac_75kw",
+    "motor_ac_large",
+    "generator"
+   ],
+   "label": "Electric motors and generators other than traction motors",
+   "lines": "CN 8501, eleven groups of lines",
+   "why": "Customs do not say which motors hold permanent magnets, or of which kind. The one adoption figure in an official report, 2% of industrial motors, repeats an estimate gathered by a think-tank. Magnet mass per servo motor is published (0.05 to 0.2 kg, from interviews in Germany), but servo motors are not a customs line.",
+   "tried": "Ecodesign studies for motors, the Joint Research Centre's 2025 report, an Oeko-Institut study of 2014, a Danish municipal roadmap, Chinese prospectuses.",
+   "illustration": {
+    "label": "at the neodymium concentration that one compilation gives for industrial machines and motors, 0.0096% of their mass",
+    "per_tonne": 0.0003808197373656983
+   }
+  },
+  {
+   "keys": [
+    "robot"
+   ],
+   "label": "Industrial robots",
+   "lines": "CN 8479 50 00",
+   "why": "Customs publish no count of robots. A compilation gives 1.99 kg of magnets per robot, from a Japanese study, and two Chinese company statements give about 20 kg; neither can be applied to a mass without knowing what a robot weighs.",
+   "tried": "van Nielen 2023; a Chinese magnet maker's annual report; a price reporter's model.",
+   "illustration": {
+    "label": "if each 30.81 kg of declared mass were one robot holding 1.99 kg, the unit mass and the magnet mass of the same compilation; the unit mass is low for an industrial robot, so this reads high",
+    "per_tonne": 0.06458941901979877
+   }
+  },
+  {
+   "keys": [
+    "motor_parts"
+   ],
+   "label": "Parts of motors and generators",
+   "lines": "CN 8503 00",
+   "why": "Rotors with magnets already fitted are declared here with stators, housings and laminations. No source gives the share.",
+   "tried": "The same sources as for motors.",
+   "illustration": null
+  },
+  {
+   "keys": [
+    "compressor"
+   ],
+   "label": "Refrigeration and air-conditioning compressors",
+   "lines": "CN 8414 30",
+   "why": "The mass measured in Japan applies to compressors of inverter air conditioners. Customs do not separate them from refrigerator compressors, and no share was found.",
+   "tried": "Ecodesign study of air conditioners (2018), which names no magnet type; DERA 2021.",
+   "illustration": {
+    "label": "if every compressor held the 90 g measured in Japanese air conditioners",
+    "basis": "units",
+    "kg": 0.09,
+    "share": 1.0
+   }
+  },
+  {
+   "keys": [
+    "heatpump"
+   ],
+   "label": "Heat pumps",
+   "lines": "CN 8418 61 00",
+   "why": "No magnet mass per heat pump and no share with rare-earth motors was found in any source opened, and customs publish no count of heat pumps.",
+   "tried": "Ecodesign studies, DERA 2021, Joint Research Centre reports.",
+   "illustration": null
+  },
+  {
+   "keys": [
+    "dryer",
+    "dishwasher"
+   ],
+   "label": "Tumble dryers and dishwashers",
+   "lines": "CN 8451 21 00, 8422 11 00",
+   "why": "A compilation gives 102 g and 35 g for a unit that holds NdFeB, and no share of units that do.",
+   "tried": "van Nielen 2023; ecodesign studies.",
+   "illustration": null
+  },
+  {
+   "keys": [
+    "fan_other"
+   ],
+   "label": "Fans other than household fans",
+   "lines": "CN 8414 59 15, 8414 59 25, 8414 59 35, 8414 59 95",
+   "why": "The compilation's figure is for household fans (CN 8414 51 00, the line of table, floor, wall, window, ceiling and roof fans). These lines hold fans for cooling computers and telecommunication equipment, and axial, centrifugal and other fans for buildings and industry, many with electronically commutated motors. No magnet mass per fan, unit mass or share with rare-earth magnets was found for them.",
+   "tried": "van Nielen 2023 (household fans only); the Ecodesign study of air conditioners and comfort fans (2018), whose bill of materials of household fans names no magnet; the Joint Research Centre's 2025 report on motors.",
+   "illustration": null
+  },
+  {
+   "keys": [
+    "circulator"
+   ],
+   "label": "Glandless circulation pumps",
+   "lines": "CN 8413 70 30",
+   "why": "A compilation gives 200 g for a household circulator that holds NdFeB, and no share of units that do.",
+   "tried": "van Nielen 2023; the PASSENGER project.",
+   "illustration": null
+  }
+ ]
+}

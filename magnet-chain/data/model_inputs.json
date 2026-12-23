@@ -1,0 +1,124 @@
+{
+ "note": "Inputs of the Modelled estimate of rare-earth elements inside EU imports under CN 8505 11 10. Every value was read in the source named on 11 December 2026. 'p' is the page of the PDF file. Nothing here is a measurement of the imports themselves.",
+ "import_mass_tonnes": {
+  "2024": 20028.2,
+  "2025": 20887.7,
+  "source": "Eurostat Comext DS-045409, reporter EU27_2020, flow 1, CN 85051110, extra-EU partners; (update stamp 2026-11-13); sums in"
+ },
+ "smco_mass_share": {
+  "central": 0.02,
+  "low": 0.01,
+  "high": 0.04,
+  "source": "This task, part A (): China output mix 1.2-1.3% (2021, first half 2022), world output 2.1% (2020 expert table), US customs split by shipped weight 1.1-4.2% (2016-2024)"
+ },
+ "non_alloy_share_of_declared_mass": {
+  "central": 0.0,
+  "alt": 0.09,
+  "source": "Vacuumschmelze safety data sheet, sintered NdFeB, p.4: 'nickel (as coating) <9%' (company statement). Housings and steel in assemblies: no figure found; not modelled."
+ },
+ "ndfeb_total_rare_earth_share": {
+  "central": 0.3,
+  "low": 0.28,
+  "high": 0.34,
+  "source": "US DOE 2022 p.28 'The total RE fraction is about 30 percent'; Vacuumschmelze SDS p.4 '28-34%' (company statement)"
+ },
+ "application_shares_central": {
+  "basis": "CEPS 2022 (Rizos, Righetti, Kassab), Figure 9 p.39 (read from image) and p.38: shares of NdFeB demand in the EU in 2020 for the assessed applications ('about 12 kt ... roughly 68 % of the overall EU NdFeB magnet market'); here multiplied by 0.68, the other 32% kept as 'not assessed'. Demand in products put on the EU market, NOT imports of loose magnets.",
+  "assessed_share_of_market": 0.68,
+  "shares_of_assessed": {
+   "conventional vehicles": 0.19,
+   "electric vehicles": 0.19,
+   "electric bicycles": 0.1,
+   "home appliances": 0.18,
+   "wind offshore": 0.12,
+   "wind onshore": 0.06,
+   "audio devices": 0.04,
+   "consumer electronics": 0.06,
+   "industrial applications": 0.04,
+   "MRI": 0.02
+  },
+  "class_of": {
+   "conventional vehicles": "SH",
+   "electric vehicles": "traction",
+   "electric bicycles": "SH",
+   "home appliances": "M",
+   "wind offshore": "SH",
+   "wind onshore": "SH",
+   "audio devices": "N",
+   "consumer electronics": "M",
+   "industrial applications": "SH",
+   "MRI": "M",
+   "not assessed": "SH"
+  },
+  "class_note": "Classes follow the example applications of US DOE 2022 Table 4 (p.32): EH/AH 'Hybrid and electric traction drives'; SH 'Wind power generators, electric bicycles, ... industrial motors, general automotive applications'; M 'Hard disk drives, CD/DVD, MRI machines, sensors, refrigeration'; loudspeakers 'very little if any Dy' (p.31). 'Not assessed' is put in SH with industrial motors; that is an assumption."
+ },
+ "application_shares_alt_world_doe": {
+  "basis": "US DOE 2022 Table 9 p.45, world demand 2020",
+  "shares": {
+   "offshore wind": [
+    0.142,
+    "SH"
+   ],
+   "electric vehicles": [
+    0.061,
+    "traction"
+   ],
+   "consumer electronics": [
+    0.294,
+    "M"
+   ],
+   "industrial motors": [
+    0.302,
+    "SH"
+   ],
+   "non-drivetrain motors in vehicles": [
+    0.079,
+    "SH"
+   ],
+   "other sintered (power tools, electric bikes)": [
+    0.055,
+    "SH"
+   ],
+   "bonded": [
+    0.067,
+    "bonded"
+   ]
+  }
+ },
+ "dy_table_by_class_pct": {
+  "traction": 9.75,
+  "traction_low": 8.5,
+  "traction_high": 11.0,
+  "SH": 4.2,
+  "M": 1.4,
+  "N": 0.25,
+  "bonded": 0.0,
+  "source": "US DOE 2022 Table 4 p.32 (same values Table 2 p.29): EH/AH 8.5%-11% (midpoint used), SH 4.2%, M 1.4%, no suffix '<0.5%' (0.25 used). Printed as 'Approx. Dy content'; p.28 says 'Dy or Tb'. p.29: 'Dy contents for a given grade can be reduced below the levels shown in Table 2.'"
+ },
+ "grain_boundary_diffusion": {
+  "share_of_output": 0.9,
+  "reduction_central": 0.65,
+  "reduction_low": 0.5,
+  "reduction_high": 0.8,
+  "applies_to": [
+   "traction",
+   "SH"
+  ],
+  "source": "Company statements. JL MAG annual report 2025 p.13: '公司使用晶界渗透技术生产的磁材产品占比约 90%' (2024 report p.16: '超 90%'). Tianhe Magnetics prospectus 25 Dec 2024 p.142: '矫顽力>20KOe 的产品，重稀土镝的使用量可减少 50%-80%；52SH、48UH 重稀土含量可降至 0.4wt%'. One maker's share of output and another maker's claimed saving, applied to all imports: an assumption."
+ },
+ "tb_share_of_dy_plus_tb": {
+  "central": 0.153,
+  "alt": 0.038,
+  "source": "Central: IEA Global Critical Minerals Outlook 2025 p.166, world demand 2024: dysprosium 2.0 kt of which magnets 97%, terbium 0.6 kt of which magnets 59% (bar lengths measured on the page image with scripts/read_iea_chart.py): 0.35/(0.35+1.94). Alt: USGS SIR 2011-5094 p.15, oxides used in NdFeB in 2008: dysprosium oxide 5.0%, terbium oxide 0.2%."
+ },
+ "pr_share_of_nd_plus_pr": {
+  "central": 0.25,
+  "source": "US DOE 2022 p.78: 'the typical 3:1 of didymium'; USGS SIR 2011-5094 p.15: neodymium oxide 69%, praseodymium oxide 23% of oxides used in NdFeB in 2008 (25%)."
+ },
+ "sm_share_of_smco_mass": {
+  "central": 0.25,
+  "low": 0.23,
+  "high": 0.38,
+  "source": "Vacuumschmelze SDS: Sm2Co17 grades 'rare earths (samarium and gadolinium) is 23-27% in total', SmCo5 grades '33-38%' (company statements, total rare earths, so samarium alone is a little lower); IEA Rare Earth Elements 2026 p.88 chart (indicative, read from image): about 25% and about 36%."
+ }
+}

@@ -14,22 +14,29 @@
 <meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png">
 <meta name="robots" content="index,follow">
 <title>$title — Critical Materials Atlas</title>
-<meta name="description" content="Where rare-earth magnet production is concentrated, what EU imports show, and how much one planned expansion could replace under a six-month disruption.">
+<meta name="description" content="$deck">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../chain-assets/chainview.css">
 <style>
-  :root{--acc:#76538a}
+  :root{--acc:#15323a}
   .table-wrap{overflow-x:auto;margin-bottom:1rem}
   .table-wrap table{min-width:35rem}
+  caption{text-align:left;color:var(--mut);padding:.35rem .5rem}
+  th[scope="row"]{font-weight:600}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  td.n{white-space:nowrap}.table-wrap th[scope="row"]{min-width:9rem}
   #static-trade[hidden]{display:none}
   .stages{list-style:none;grid-template-columns:repeat(5,minmax(0,1fr));padding:0}
   .stages li{min-width:0}.stages span,.stages strong{display:block;margin-top:.35rem}
   .stages span{color:var(--mut);font-size:.8rem}.stages strong{font-size:.75rem;color:var(--acc)}
-  .comparison,.scenario-line{display:grid;grid-template-columns:4rem 1fr;gap:.65rem;align-items:center;margin:.55rem 0}
-  .scenario-line{grid-template-columns:8rem 1fr}.bar{display:block;height:.53rem;border-radius:.18rem}
-  .baseline{background:#9aa9b9}.event{background:var(--acc);margin-top:.16rem}
-  .scenario-track{background:var(--bg-soft);padding:2px 0}.scenario-track .bar{margin:0;height:.72rem}
-  .key{display:inline-block;width:.65rem;height:.65rem;border-radius:.12rem;margin-right:.25rem;vertical-align:baseline}
+  figure.plot{margin:1.2rem 0}
+  ol.answer{padding-left:1.3rem}ol.answer li{margin:.5rem 0}
+  ol.steps{padding-left:1.3rem}ol.steps li{margin:.3rem 0}
+  .plot-wrap{overflow-x:auto}
+  .plot-wrap svg{display:block;width:100%;min-width:32rem;max-width:44rem;height:auto}
+  ul.plain{padding-left:1.1rem}ul.plain li{margin:.35rem 0}
+  .filed{border-top:1px solid var(--line,#d9dee0);margin-top:2.5rem;padding-top:1rem}
+  .filed details{margin:.6rem 0 1.2rem}
   @media(max-width:820px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media print{
     .topbar,.draftbar,.siteftr,.skip,#static-trade{display:none}
@@ -53,156 +60,530 @@
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Value chains · rare-earth magnets</div>
   <h1>$title</h1>
-  <p class="deck">China’s share of output is higher at separation and magnet production than at the mine. EU customs records show how direct imports changed around the 2025 licensing episode. A six-month stress test puts a planned European expansion in scale and identifies the evidence needed to estimate automotive deliveries.</p>
-  <p class="byline">Research briefing · revised 24 November 2026</p>
+  <p class="deck">$deck</p>
+  <p class="byline">Research briefing · revised <time datetime="$revision">$revision_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
 </div></section>
 <article>
 
+<p><strong>The question.</strong> How exposed is the EU's supply of rare-earth magnets, counting the magnets that arrive as magnets and the magnets that arrive inside imported goods, and what does Europe make itself? Rare-earth supply in general, from the mine to separated oxides, is the subject of <a href="../rare-earths-chain/rare-earths-chain">the rare-earths study</a>; this note keeps to magnets.</p>
+<h2 id="answer">The answer in three sentences</h2>
+<ol class="answer">
+<li>$answer_1</li>
+<li>$answer_2</li>
+<li>$answer_3</li>
+</ol>
+<p class="note"><strong>Three kinds of mass.</strong> Imported magnets are counted on this page in three kinds of mass, and each figure says which. <em>Line mass</em> is the declared net mass of a customs line: for the magnet line, whole magnets and blanks, with their iron, boron, cobalt and coating. <em>Magnet mass</em> is the mass of rare-earth magnets inside a good, again with iron, boron and coating. <em>Rare-earth mass</em> is the mass of the rare-earth elements alone, about 30% of an NdFeB magnet. Other tonnages, of goods imported, of sold production, of plant capacity and of trade in compounds, metal and alloy, are the mass of the product named. Figures marked Modelled are computed from stated assumptions and carry a range that changes one assumption at a time.</p>
+<h2 id="findings">Findings</h2>
+<ul class="plain">
+<li><strong>Declared as magnets</strong> (official statistic, line mass). $find_declared</li>
+<li><strong>Inside imported goods</strong> (Modelled, magnet mass). $find_inside</li>
+<li><strong>From China, both ways</strong> (official statistic plus Modelled). $find_china</li>
+<li><strong>Not estimated</strong> (official statistic for the goods; no factor for the magnets). $find_wall</li>
+<li><strong>Rare earths inside the declared magnets</strong> (Modelled, rare-earth mass). $find_content</li>
+<li><strong>Samarium-cobalt against NdFeB</strong> (one paper's estimate, association figures, official price series). $find_types</li>
+<li><strong>What Europe makes</strong> (official statistics and company statements). $find_chain</li>
+<li><strong>The Estonian plants</strong> (company statements, register, public broadcaster). $find_estonia</li>
+<li><strong>The 2025 licensing</strong> (official statistic, line mass). From April to September 2025 China-origin line mass was $china_decline lower than a year earlier for the EU as a whole. Poland's was $pl_change lower, a fall of $pl_t tonnes out of the EU's fall of $eu_fall_t tonnes; Germany's was $de_change lower and France's $fr_change higher. For 2025 as a whole China-origin line mass was $annual_gain higher. The line does not separate the licensed grades, and the record does not show the cause.</li>
+<li><strong>Not known.</strong> The magnets inside ordinary motors and their parts, the split by magnet type in the EU before 2027, the output of the plants at Narva, Hanau and La Rochelle in tonnes, who sells the Narva plant its metal, and stocks. <a href="#unknown">The list is below</a>.</li>
+</ul>
+<p class="note">Two updates of the same dataset are used. The series of the magnet line, by month and origin, is Eurostat Comext as updated on $comext_vintage, to September 2026, and every comparison filed earlier on this page is checked against it. The goods of the next section, and the magnet line beside them, are from the update of $goods_vintage, to $goods_last_month; in that update the magnet line of 2025 is $declared_new tonnes, against $t2025 in the earlier one. For 2025 the findings above use the earlier figure and the next section the later one; each share of the declared line mass printed here is the same per cent on both. $s_comext · <a href="out/comext_monthly.json">monthly cells</a> · <a href="out/comext_origins.json">annual cells by origin</a> · <a href="data/README.md">data tables</a>.</p>
 
-<aside class="panel" id="scope-addendum" aria-labelledby="scope-addendum-heading">
-<h2 id="scope-addendum-heading">Scope clarification · 24 November 2026</h2>
-<p>This briefing asks how large the EU’s direct-import exposure is and how much of that historical import mass Narva Phase 1B could nominally offset. The question below about the binding stage for qualified automotive magnets defines follow-on research.</p>
-<p><strong>Modelled maximum nominal mass offset.</strong> The <strong>$gap_offset</strong> ratio compares up to $block_ceiling tonnes of proposed future magnet block capacity for six months with $gross_gap tonnes of China-origin CN 85051110 import mass recorded in April–September 2024. The comparison prorates the annual increment and the minimum offshore-wind allocation. The import basket includes finished magnets and articles for magnetisation across different end uses. The nominal ratio precedes adjustments for machining and coating yields, grade compatibility, qualification and customer allocations. The future capacity is compared with a fixed historical benchmark. Phase 1A’s existing nameplate capacity is outside the calculation because the scenario measures only the proposed Phase 1B increment. <a href="$comext">Eurostat Comext</a> · <a href="$expansion">Neo project disclosure</a> · <a href="$blocks">Neo earnings call, November 2026</a>.</p>
-<p><a href="#origin-addendum">See the detailed origin concentration and the 2025 import comparison</a>.</p>
-</aside>
+<h2 id="inside">Magnets inside imported goods</h2>
+<p><span class="conf estimate">Modelled</span> A magnet inside a car, a tool or an air conditioner is declared as that good and is in no magnet statistic. This section estimates that magnet mass for $n_goods goods, from the $n_lines customs lines of those goods that carry imports, in four steps; the table of customs lines at the end of the section lists $n_lines_all, with those of the magnet line, the wind scenario and the goods without a factor. All tonnages in this section are magnet mass unless the text says line mass or rare-earth mass.</p>
+<ol class="steps">
+<li>$step_imports Eurostat Comext, 2019 to $goods_last_month.</li>
+<li>Multiply by the magnet mass per unit or per tonne of the good. In group 1 it comes from a teardown or measurement where one exists, otherwise from an official report; for appliances and other goods taken by mass a compilation gives the neodymium per kilogram of product, which is divided by the neodymium share of the magnet in the same table to give magnet mass. In group 2 the factor is transferred from another good, assumed, or a price reporter's model input. Each row of the table names which.</li>
+<li>Where the factor is a magnet mass per motor or per equipped unit, multiply by the number of motors and the share of units, or of drive motors, that carry rare-earth magnets rather than ferrite magnets or none, as the source gives them. A factor that is already an average over all units, with magnets or without, is used as it is.</li>
+<li>Add the goods up. Each good also has alternatives from other sources; the range of a total changes one good's factor at a time.</li>
+</ol>
+<p>The goods fall in two groups. Group 1 has a factor for that very good from an official body, a peer-reviewed study or a measurement. Group 2 has a factor transferred from another good, an assumption, or a model input published by industry press. Goods with no usable factor are listed after the table with their import mass; they are in no total.</p>
+<figure class="plot">
+  <div class="plot-wrap">$chart_goods</div>
+  <figcaption class="note">Modelled. Magnet mass inside EU-27 imports in $ref_year by good, tonnes. Teal: group 1. Navy: group 2. The amber line is the range of that good's alternative factors. Eurostat Comext and the sources of the table below.</figcaption>
+</figure>
+<p>$lead_summary</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modelled magnet mass inside imported goods, by good">
+<table style="min-width:72rem">
+<caption>Modelled. Magnet mass inside EU-27 imports in $ref_year, by good. Imports and origins: Eurostat Comext, update of $goods_vintage. “From China” is the declared origin of the good; where the magnets in it were made is not recorded. The range is that good's own alternatives.</caption>
+<thead><tr><th scope="col">Good and customs lines</th><th scope="col" class="n">Imports, $ref_year</th><th scope="col" class="n">Declared from China</th><th scope="col">Factor</th><th scope="col" class="n">Magnet mass, tonnes</th><th scope="col" class="n">Magnets as a share of the declared mass of the good</th><th scope="col" class="n">Range, tonnes</th><th scope="col" class="n">In goods from China, tonnes</th><th scope="col">Class of the factor and source</th></tr></thead>
+<tbody>
+$good_rows
+</tbody></table>
+</div>
+<p>$lead_top</p>
+<h3>Beside the magnets declared as magnets, 2019 to $goods_last_month</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Declared magnets and Modelled magnets inside goods, by period">
+<table style="min-width:54rem">
+<caption>Line mass declared as magnets, and Modelled magnet mass inside the goods of the table above, EU-27 imports from outside the EU, tonnes. Until the end of 2022 the customs line held all metal magnets, rare-earth or not, so the first column is not comparable before 2023. Eurostat Comext, update of $goods_vintage.</caption>
+<thead><tr><th scope="col">Period</th><th scope="col" class="n">Declared as magnets (line mass)</th><th scope="col" class="n">of which from China</th><th scope="col" class="n">Inside goods, group 1</th><th scope="col" class="n">Inside goods, both groups</th><th scope="col" class="n">of which in goods from China</th><th scope="col" class="n">One assumption changed</th><th scope="col" class="n">Rare-earth mass inside goods</th></tr></thead>
+<tbody>
+$period_rows
+</tbody></table>
+</div>
+<figure class="plot">
+  <div class="plot-wrap">$chart_years</div>
+  <figcaption class="note">Modelled. Magnet mass inside the goods of both groups, by year, tonnes: in goods declared from China (teal) and in goods of all other origins (grey). Eurostat Comext and the factors of the table above.</figcaption>
+</figure>
+<p>$lead_time</p>
+<figure class="plot">
+  <div class="plot-wrap">$chart_cars</div>
+  <figcaption class="note">Modelled. Magnet mass in battery-electric, plug-in hybrid and hybrid cars declared from China, by month from January 2019 to $goods_last_month, tonnes a month. Eurostat Comext, monthly units, times the central factors.</figcaption>
+</figure>
+<p>$lead_cars</p>
+<h3>Where the goods are declared</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modelled magnet mass inside imported goods by member state">
+<table>
+<caption>Modelled. Magnet mass inside the goods of both groups imported from outside the EU in $ref_year, by member state of declaration, tonnes. The member state is where the goods cleared customs, not where they were used. The ten largest.</caption>
+<thead><tr><th scope="col">Member state</th><th scope="col" class="n">Magnet mass inside goods</th><th scope="col" class="n">of which in goods from China</th><th scope="col" class="n">Share of the EU total</th></tr></thead>
+<tbody>
+$state_goods_rows
+</tbody></table>
+</div>
+<p>$lead_states</p>
+<h3>Goods for which no factor could be sourced</h3>
+<p>$wall_intro</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Imported goods without a magnet factor">
+<table style="min-width:60rem">
+<caption>Official statistic: line mass of EU-27 imports from outside the EU in $ref_year, for goods that can carry rare-earth magnets and have no usable factor. The last column is an illustration of scale under the stated condition, not an estimate; it is in no total.</caption>
+<thead><tr><th scope="col">Good and customs lines</th><th scope="col" class="n">Imports, tonnes of goods</th><th scope="col" class="n">of which from China</th><th scope="col">Why no factor, and what was tried</th><th scope="col">Illustration of scale</th></tr></thead>
+<tbody>
+$wall_rows
+</tbody></table>
+</div>
+<p>$wall_text</p>
+<h3 id="larger">Is the flow inside goods larger than the flow of magnets?</h3>
+<p>$bench_text</p>
+<p><strong>Wind generating sets</strong> are a scenario and not an estimate. $wind_text</p>
+<p><strong>What the section does not show.</strong> The figures are gross: magnets leaving the EU inside exported cars and machines are not subtracted. The declared origin is that of the good; a car assembled in one country can carry magnets made in another, and for most goods made outside China the origin of the magnets is not recorded anywhere public. A factor can overstate as well as understate. Goods made in the EU with imported magnets are not here; their magnets are in the magnet line.</p>
+<details><summary>The customs lines of each good, with Eurostat's description</summary>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Customs lines of the goods">
+<table style="min-width:52rem">
+<caption>Customs lines used. The description is Eurostat's label of the line; the legal text is in the Combined Nomenclature. A unit count is the supplementary quantity that customs publish for the line.</caption>
+<thead><tr><th scope="col">Good</th><th scope="col">Line</th><th scope="col">Eurostat's description</th><th scope="col">Unit count</th><th scope="col">Data</th></tr></thead>
+<tbody>
+$line_rows
+</tbody></table>
+</div></details>
+<p class="note">Tables behind this section: <a href="data/goods_imports.csv">imports by line, period and origin</a> · <a href="data/goods_memberstates.csv">by member state</a> · <a href="data/goods_monthly.csv">by month</a> · <a href="data/goods_factors.json">factors with their sources and alternatives</a> · <a href="data/goods_lines.csv">customs lines</a>. Script: <a href="fetch_comext_goods.py">fetch_comext_goods.py</a>. $s_comext_goods.</p>
 
-<h2>Where production is concentrated</h2>
-<p>Which stage would restrict qualified magnet deliveries to EU automotive customers if Chinese supply were interrupted for six months? The International Energy Agency (IEA) has already established the concentration of downstream production and identified magnet manufacturing and metallisation as major obstacles to global diversification. This study checks the scale and timing of direct EU import exposure and asks how much a named European expansion could replace under stated assumptions. <a href="$iea">IEA, Rare Earth Elements</a>.</p>
+<h2 id="exposure">Magnets declared as magnets: imports by declared origin</h2>
+<p>All tonnages in this section are line mass under CN 8505 11 10: whole magnets and blanks, with their iron, boron, cobalt and coating.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Declared net mass under CN 8505 11 10 by declared origin">
+<table>
+<caption>Declared net mass under CN 8505 11 10, EU-27 gross imports from outside the EU, by declared origin. Tonnes, with the share of the period's total in brackets. $rounding $embedded</caption>
+<thead><tr><th scope="col">Declared origin</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">$latest_label</th></tr></thead>
+<tbody>
+$origin_rows
+</tbody></table>
+</div>
+<p>China's share of declared mass was $s2023 in 2023, $s2024 in 2024, $s2025 in 2025 and $s2026 in the first nine months of 2026. The row for all origins other than China is everything not declared as of Chinese origin, including the mass with no named origin, $unnamed2025 tonnes in 2025. The concentration index is the sum of the squared shares of the period's total mass. Every named origin enters separately, $origins2025 of them in 2025 and not only the six shown, and the mass without a named origin adds nothing to the sum. The index runs from zero to one, where one means a single origin. It was $hhi2024 in 2024 and $hhi2025 in 2025. The second origin, the Philippines, went from $ph2023 tonnes in 2023 to $ph2025 tonnes in 2025. Shares by value are close to shares by mass in the three full years. In the first nine months of 2026 China's share by value was $v2026. $s_comext.</p>
+<h3>Net of exports, and who makes the magnets of other origins</h3>
+<p>The EU exported $exp_t tonnes under the line in 2025, at about €$exp_price per kilogram against about €$imp_price for imports. Net imports were about $net_t tonnes. The largest destinations were $exp_dest; the United States took $exp_us_share of that tonnage. <a href="data/exports_by_destination_2025.csv">Exports by destination</a>.</p>
+<p>Magnets declared with Viet Nam or the Philippines as origin are linked in the sources to Japanese groups. The US Department of Commerce wrote in 2022: “$ph_quote” (p. 7) and “$hitachi_quote” (p. 197). One Japanese maker wrote in 2017 of its plant at Hai Phong in Viet Nam, for which it stated a capacity of $shinetsu_t tons a year from 2018: “$shinetsu_quote”. What is not established is whether the Philippine plants sinter magnets or machine and finish blocks made elsewhere, and what share of each origin's shipments to the EU these plants account for. $s_commerce232 · $s_shinetsu2017.</p>
+<h3>What a share of the China-origin line mass amounts to</h3>
+<p><span class="conf estimate">Modelled</span> In $reference_year, $cn_reference tonnes of line mass under CN 8505 11 10 (magnets and blanks) had China as declared origin and $other2025 tonnes did not. One tenth of the China-origin mass is $cut10_year tonnes a year, a quarter is $cut25_year tonnes and a half is $cut50_year tonnes. The first figure, $cut10_year tonnes, is $cut10_multiple times the $other2025 tonnes of all other origins. If those origins alone were to make it up, with demand unchanged and magnets interchangeable, they would have to go from $other2025 to about $other_needed tonnes a year, $other_needed_multiple times their $reference_year mass. The page establishes neither condition, nor that such an increase is feasible. This is arithmetic on recorded gross imports and not a forecast. It does not model stocks, magnets inside imported products or substitution. Nor is it a model of China's measure of April 2025, Announcement No. 18, which put under licence samarium-cobalt magnets and NdFeB magnets containing terbium or dysprosium, a subset that the customs line cannot separate. A further measure announced in October 2025 was suspended before it took effect.</p>
+<h3>What the sources say about the inputs of makers outside China</h3>
+<p>Whether magnets declared with another origin could stand in for China-origin magnets depends on what a disruption blocks and on what those suppliers can deliver. One part of that is where their makers buy metal and alloy. The table gives what the sources opened state. In $rows_not_established of its $rows_inputs rows the source of the metal or alloy is not established.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="What sources state about the inputs of magnet makers outside China">
+<table>
+<thead><tr><th scope="col">Origin</th><th scope="col">What the sources state</th><th scope="col">Status</th></tr></thead>
+<tbody>
+$independence_rows
+</tbody></table>
+</div>
+<p><strong>From a mine to a magnet alloy.</strong> $mine_steps</p>
+<p>The trade record adds one observation. From April to September 2025, a window that opens three days before China's first licensing measure took effect on 4 April, total mass from other origins did not rise. It was $other_drop tonnes lower than in the same months of 2024, while China-origin mass was lower too. The record does not show why. Mirror data and shipments routed through third countries were not examined.</p>
 
+<h2 id="elements">From line mass to rare-earth mass: the chain of conversions</h2>
+<p><span class="conf estimate">Modelled</span> The $t2025 tonnes of 2025 are line mass: magnets and blanks as declared, most of it iron. The table turns that mass into tonnes of each rare-earth element, one step a row. In short: the line is taken to be $ndfeb_share NdFeB and $type_central samarium-cobalt, as shares of its mass. Rare earths are 30% of the mass of an NdFeB magnet: dysprosium and terbium together $heavy_share of the magnet's mass, neodymium and praseodymium the other $light_share; praseodymium is $pr_split of neodymium plus praseodymium; terbium is $tb_split of dysprosium plus terbium; samarium is 25% of a samarium-cobalt magnet.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Chain of conversions from line mass to rare-earth mass">
+<table style="min-width:58rem">
+<caption>Modelled. From the line mass of 2025 to the mass of each element, central case, tonnes. Each step names what the mass is, the factor used with its range, and where the factor comes from.</caption>
+<thead><tr><th scope="col">Step</th><th scope="col">Factor, central (range)</th><th scope="col" class="n">Result, tonnes</th><th scope="col">What the result is</th><th scope="col">Source and class of the factor</th></tr></thead>
+<tbody>
+$conversion_rows
+</tbody></table>
+</div>
+<p><strong>The one step that is not a single published number</strong> is the share of dysprosium and terbium. It depends on the grade of each magnet, and customs do not record grades. The model takes the EU's mix of applications in 2020, gives each application the grade that the US Department of Energy's table assigns to it, and reads the dysprosium content of that grade from the same table. That table predates the wide use of grain-boundary diffusion, a process that puts dysprosium and terbium only at the edges of the grains, where they are needed. The central case assumes that $diffusion_share of high-grade magnets are made that way and that it saves $diffusion_saving of the dysprosium and terbium in them. Both figures are company statements from two Chinese makers. Without that assumption the model gives $dy25_no_diffusion tonnes of dysprosium and $tb25_no_diffusion of terbium in 2025, against $dy25_plain and $tb25_plain in the central case. $s_doe, Table 4, p. 32 · $s_ceps2022 · $s_jlmag2025, p. 13 · $s_tianhe2024, p. 142 and p. 155.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modelled rare-earth content of EU imports under CN 8505 11 10">
+<table>
+<caption>Modelled. Rare-earth mass, by element, inside EU imports under CN 8505 11 10, tonnes of the element. The range is the lowest and the highest of 17 runs that each change one input. It is not a joint interval.</caption>
+<thead><tr><th scope="col">Element</th><th scope="col" class="n">2024, central</th><th scope="col" class="n">2024, range</th><th scope="col" class="n">2025, central</th><th scope="col" class="n">2025, range</th></tr></thead>
+<tbody>
+$element_rows
+</tbody></table>
+</div>
+<figure class="plot">
+  <div class="plot-wrap">$chart_elements</div>
+  <figcaption class="note">Modelled. Rare-earth mass by element inside EU imports under CN 8505 11 10 in 2025, tonnes of the element. The amber line is the range when one input is changed.</figcaption>
+</figure>
+<details><summary>Each input changed in turn, 2025</summary>
+<div class="table-wrap" tabindex="0" role="region" aria-label="One-at-a-time changes to the element model, 2025">
+<table>
+<caption>Modelled. Tonnes in 2025 when one input is changed and the others stay at their central value. <a href="data/model_inputs.json">Inputs with their sources</a>.</caption>
+<thead><tr><th scope="col">Change</th><th scope="col" class="n">Nd</th><th scope="col" class="n">Pr</th><th scope="col" class="n">Dy</th><th scope="col" class="n">Tb</th><th scope="col" class="n">Sm</th></tr></thead>
+<tbody>
+$element_change_rows
+</tbody></table>
+</div></details>
+<p>What the range does not cover: the application mix is demand for products sold in the EU in 2020, not the mix of loose magnets imported in 2024 and 2025, and $assessed of that market was assessed by its source; praseodymium is held at $pr_split of neodymium plus praseodymium in every run; housings and steel in assemblies; cerium, lanthanum, gadolinium or holmium used in cheaper grades; bonded magnets if they are declared under the line. A check made after the fact: the IEA's figures for Europe in 2024, read from its chart, are about $iea_dy tonnes of dysprosium, $iea_tb of terbium ($iea_tb_magnets in magnets) and $iea_sm of samarium for all uses (about $sm_magnets_europe in magnets, the figure used in the samarium balance of the next section), against $dy24, $tb24 and $sm24 in the model for 2024. The diffusion assumption was fixed after that chart had been read, so the agreement is a consistency check and not a confirmation. $s_iea_gcmo2025, p. 166.</p>
+<p><strong>Finding.</strong> Official figures for EU consumption of these elements count raw metal and compounds only. The EU's criticality accounts give $raw_nd tonnes of neodymium, $raw_pr of praseodymium, $raw_dy of dysprosium and $raw_tb of terbium a year for 2016 to 2020, $raw_four tonnes together. A public bank's research note writes: “$kfw_quote” On the central assumptions the gross imports under one customs line ($t2024 tonnes of line mass in 2024) are modelled to contain about $four24 tonnes of the same four elements, as rare-earth mass, ($four24_low to $four24_high). That is $kfw_multiple times the second figure, which is net imports of raw metal and compounds in the same year, and $raw_multiple times the first. $s_scrreen2023, Table 1, p. 3 · $s_kfw2025, p. 7.</p>
+
+<h2 id="contents">Samarium-cobalt against NdFeB: output, price and use</h2>
+<p>The model above gives about $sm25 tonnes of samarium in 2025, beside about $nd25 tonnes of neodymium. A samarium figure that small is right only if samarium-cobalt is a small part of the rare-earth magnets traded. The records opened agree that it is, by mass and by value, and that it costs more per kilogram than NdFeB; they also show in which senses samarium-cobalt came first and is the usual choice.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Output of permanent magnets by type">
+<table style="min-width:54rem">
+<caption>Output of permanent magnets by type, tonnes of magnets, and samarium-cobalt as a share of rare-earth magnets (NdFeB, bonded NdFeB and samarium-cobalt together). World: the estimate of one published paper, with value in million US dollars. China: association figures; sintered NdFeB is counted there as blanks before machining.</caption>
+<thead><tr><th scope="col">Where and when</th><th scope="col" class="n">NdFeB, not bonded</th><th scope="col" class="n">Bonded NdFeB</th><th scope="col" class="n">Samarium-cobalt</th><th scope="col" class="n">Ferrite</th><th scope="col" class="n">Samarium-cobalt, share of rare-earth magnets by mass</th><th scope="col" class="n">by value</th></tr></thead>
+<tbody>
+$output_rows
+</tbody></table>
+</div>
+<p>$types_quantity $s_cui2022, p. 5 of the file · <a href="data/china_output_by_type.csv">China's output by type</a> · $s_iea_ree, p. 23.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Prices of magnets and of their raw materials">
+<table>
+<caption>Prices. Magnets: average price in 2020 from the same paper, US dollars per kilogram of magnet. Raw materials: annual averages, US Geological Survey; cobalt converted from dollars per pound.</caption>
+<thead><tr><th scope="col">What</th><th scope="col" class="n">2020</th><th scope="col" class="n">2021</th><th scope="col" class="n">2022</th><th scope="col" class="n">2023</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025 (estimate)</th></tr></thead>
+<tbody>
+$price_rows
+</tbody></table>
+</div>
+<p>$types_price $s_cui2022_t1, p. 4 · $s_usgs_mcs2026_ree · $s_usgs_mcs2026_co · $s_ec_crm2020, p. 627 · $s_scrreen2023, p. 36 · $s_vac_sds_smco5.</p>
+<p><strong>Where samarium-cobalt leads.</strong> It is the older type. A maker's technical director writes that the samarium-cobalt type known as 2:17 “$q_history_1975”, and that the first NdFeB magnet followed nine years later: “$q_history_1984” The German maker at Hanau “$q_vac_1973”. Today the IEA describes samarium-cobalt magnets as “$smco_use_quote” (p. 23), and the US Department of Energy wrote in 2022 that “$q_doe_us” The same technical director sums up the market: “$q_two_major” $s_constantinides2016 · $s_erma2021, p. 13 · $s_iea_ree · $s_doe, p. 16.</p>
+<p><strong>What samarium itself allows.</strong> The EU's criticality accounts put world samarium output at $sm_world tonnes a year (average of 2016 to 2020, metal content), against $nd_world tonnes of neodymium. <span class="conf estimate">Modelled</span> If every tonne of that samarium went into magnets, the world could make $smco_bound_low tonnes of samarium-cobalt a year at 36% samarium and $smco_bound_high tonnes at 25%, against about $world_ndfeb tonnes of NdFeB magnets, bonded ones included, made in 2020 in the estimate above. A network set up by the Commission wrote in 2015: “$q_erecon_sm” $s_scrreen2023, Table 1, p. 3 · $s_erecon2015, p. 86.</p>
+<p><strong>Result.</strong> $types_verdict</p>
+<h3>The share of samarium-cobalt in the EU's customs line</h3>
+<p>No customs record separates the two magnet types for the EU up to the end of 2026: neither the EU nomenclature nor the published statistics do. From 1 January 2027 the Combined Nomenclature replaces this line with three: 8505 11 20, “$cn2027_20”, 8505 11 30, “$cn2027_30”, and 8505 11 80 for the rest ($s_cn2027). A magnet with 5% or more of neodymium and praseodymium goes to the first line whatever else it holds. The first monthly figures under the new lines are due in about mid-March 2027. The schedules of $schedules were checked. Only the United States keeps a line for sintered samarium-cobalt. The share in the EU line therefore has to be estimated from other records. Four routes give it.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Routes to the share of samarium-cobalt in the customs line">
+<table>
+<caption>Share of samarium-cobalt magnets by four routes. None is a record of the EU line itself.</caption>
+<thead><tr><th scope="col">Route</th><th scope="col">Samarium-cobalt share</th><th scope="col">What the share is of</th><th scope="col">Status and source</th></tr></thead>
+<tbody>
+$route_rows
+</tbody></table>
+</div>
+<p><strong>Estimate.</strong> Samarium-cobalt is about $type_central of the mass of the line, within $type_low to $type_high: about $type_t tonnes of the $t2025 tonnes imported in 2025 ($type_t_low to $type_t_high). By value it is about $type_value of the line's customs value ($type_value_low to $type_value_high). The range is in round figures. Its low end, $type_low of the line's mass, is just below the share of samarium-cobalt in China's magnet output ($china_mix_low to $china_mix_high in 2021 and early 2022). Its high end, $type_high, is close to the highest US share by shipped weight in 2016 to 2024 ($us_wt_max). By value the high end is the highest US share since 2022 ($us_val_max). The estimate is an inference from the records of other countries, and the EU mix may differ from them. <a href="data/china_output_by_type.csv">China's output by type</a>.</p>
+<p>The US record behind the third route: the customs schedule keeps sintered samarium-cobalt and sintered NdFeB apart, in statistical lines 8505.11.0050 and 8505.11.0070. By customs value, all origins, samarium-cobalt was between $us_val_min ($us_val_min_period) and $us_val_max ($us_val_max_period) of the two lines in the years from 2022. $s_census · $s_iea_ree, p. 68.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Samarium-cobalt as a share of US imports of sintered rare-earth magnets">
+<table>
+<caption>US imports, all origins: sintered samarium-cobalt as a share of sintered samarium-cobalt plus sintered NdFeB. US Census Bureau.</caption>
+<thead><tr><th scope="col">Period</th><th scope="col" class="n">By customs value</th><th scope="col" class="n">By shipped weight (see the note)</th></tr></thead>
+<tbody>
+$us_rows
+</tbody></table>
+</div>
+<p class="note">Note on shipped weight. Shipped weight is gross weight by air and by vessel. By that measure, all origins, the share was between $us_wt_min and $us_wt_max from 2016 to 2024. The two shares marked † are not used. In 2025 and in January to September 2026 the samarium-cobalt line shows $us_ship_2025 and $us_ship_2026 tonnes shipped for USD $us_usd_2025 million and USD $us_usd_2026 million, against $us_ship_2024 tonnes for USD $us_usd_2024 million in 2024. That is USD $us_uv_2025 and USD $us_uv_2026 per shipped kilogram, against USD $us_uv_2024. Value and shipped weight are taken for the same line and period and need not cover exactly the same shipments. The break is unexplained. Declared kilograms are not used either: in 2022 the declared total for the line was $us_decl_2022 tonnes against $us_ship_2022 tonnes shipped.</p>
+<p>$japan_china</p>
+<h2 id="measure">What the customs line measures</h2>
+<p>The legal text of the line reads “$line_wording”. It sits under “$line_parent” and “Of metal”, beside one other line, “Other”. The line is defined by what a magnet contains and not by its type. Sintered neodymium-iron-boron (NdFeB) magnets and samarium-cobalt magnets are both in it. Where bonded NdFeB magnets, which are magnet powder held in resin or plastic, are declared is not verified: no ruling or explanatory note opened says whether they count as “Of metal”. The IEA's table of customs codes describes the line as “$iea_label” (p. 68). $s_cn2026 · $s_iea_ree.</p>
+<ul class="plain">
+<li><strong>It exists since 1 January 2023.</strong> Before that date the Combined Nomenclature had a single line for all metal magnets. No series under this line can start earlier. $s_cn2023 · $s_cn2022.</li>
+<li><strong>It includes pieces that are not yet magnetised.</strong> The explanatory note to the heading, as quoted by US customs, describes them: “$blanks_quote”. Blocks and blanks cannot be told apart from finished magnets in the record. $s_cbp, p. 85.</li>
+<li><strong>It may include magnets in a simple housing.</strong> Three UK rulings place a neodymium magnet in a plastic or stainless-steel housing under code 8505 11 10 99 of the UK tariff: “$housing_quote_uk” US customs reasons in the same way: “$housing_quote_us” (p. 86). On that reasoning declared mass may include some plastic or steel. These are UK and US rulings. No EU ruling was opened, and EU practice was not verified. $s_uk_ruling · $s_cbp.</li>
+<li><strong>It has no count of pieces.</strong> The line has no supplementary unit. The record holds net mass and customs value.</li>
+<li><strong>Magnets inside goods classified under another line are not in it.</strong> A magnet built into a motor, a generator, a vehicle or a device is declared as that product, under that product's line. Such magnets are not in the customs figures. <a href="#inside">The first section of this note</a> gives a Modelled mass for the goods that can be estimated.</li>
+<li><strong>Origin is the declared origin of the product.</strong> It does not show where the rare earths, the metal or the alloy came from.</li>
+</ul>
+<p>The EU-wide figures for the magnet line are for the EU-27 as one market, for imports from outside the EU, by declared origin. Figures by member state, further down, are labelled as such. The EU-wide figures are gross imports: exports under the same line are not subtracted. No cell in the download carries a confidentiality or estimate flag, and in every month the origins add up to the published total. Printed figures are rounded to the tonne. $s_comext, update of $comext_vintage.</p>
+
+<h2 id="capacity">Europe's chain, stage by stage</h2>
+<p>A sintered magnet is made in four steps after the mine: separation of the rare earths into single oxides, reduction of oxide to metal, casting of metal into alloy, and pressing and sintering of alloy powder into magnets. The table follows one thread through them: what each stage in Europe produced in the latest record, from what, and for whom. Tonnages are of the product named in the row. Production statistics are Eurostat's sold production (PRODCOM), now with 2025; company statements follow in the plant register. $s_prodcom_db · $s_comext.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Europe's magnet chain by stage">
+<table style="min-width:58rem">
+<caption>The EU's magnet chain in the latest records, stage by stage. Each tonnage names its product and its year. Official statistics unless the row says company statement.</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">What was produced in the EU</th><th scope="col">From what</th><th scope="col">For whom</th></tr></thead>
+<tbody>
+$thread_rows
+</tbody></table>
+</div>
+<p>$thread_text</p>
+<h3>Separation</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Estonia's sold production of rare-earth compounds">
+<table>
+<caption>Estonia, sold production of rare-earth compounds, tonnes of compounds as sold (oxides, carbonates and other compounds; the statistics give no rare-earth content and no purity). From 2019 they separate cerium compounds from compounds of lanthanum, praseodymium, neodymium and samarium. Eurostat PRODCOM.</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">All compounds, tonnes</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">Of which La, Pr, Nd, Sm compounds, tonnes</th><th scope="col" class="n">EUR million</th></tr></thead>
+<tbody>
+$estonia_rows
+</tbody></table>
+</div>
+<p>Estonia is the only member state with a published figure above zero for these products in 2024; the figures of several others, Germany and France among them, are confidential. Estonia sold $es22 tonnes of rare-earth compounds worth EUR $es22_eur million in 2022, $es24 tonnes worth EUR $es24_eur million in 2024 and $es25 tonnes worth EUR $es25_eur million in 2025. Of the 2025 tonnage, $es25_light tonnes were compounds of lanthanum, praseodymium, neodymium or samarium, worth EUR $es25_light_eur million, or EUR $es25_light_price per kilogram; the cerium compounds sold for EUR $es25_ce_price per kilogram. The statistics do not say how much of the first group is neodymium or praseodymium, the two that NdFeB magnets use, or samarium, which samarium-cobalt magnets use. Its exports of rare-earth compounds in 2024 were $ee_exp24 tonnes worth EUR $ee_exp24_eur million (the table further down). The values are close and the weights are not, so the two sources do not weigh the same thing. Tonnes of compounds say little about value without the grade: <a href="#grades">the section on grades</a> gives what public records show. <a href="data/prodcom_selected.csv">PRODCOM rows</a>.</p>
+<h3>Metal</h3>
+<p>The production statistics hold no usable figure for rare-earth metal. For the EU-27 they print about $metal_light24 tonnes of metal for 2024 under the code for cerium, lanthanum, praseodymium, neodymium and samarium, and $metal_heavy24 tonnes under the code for europium, gadolinium, terbium, dysprosium, holmium, erbium, thulium, ytterbium, lutetium and yttrium. For 2025 they print the same rounded $metal_2025 tonnes under each of those two codes and under scandium metal as well, with the same value. All are flagged as estimated or rounded, Germany's cells are confidential, and no member state's figure is published. Identical entries under three codes are not three measurements, so they are not added here, and the statistics give neither a total of rare-earth metal sold in the EU nor its split by element. No operating commercial plant making rare-earth metal was identified in the sources opened. <a href="data/prodcom_2025.csv">PRODCOM rows for 2025</a>.</p>
+<h3>The metal that Estonia now imports</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Estonia's imports of rare-earth metal by origin">
+<table>
+<caption>Estonia, imports of rare-earth metal (HS 2805 30) by origin, tonnes. Eurostat Comext.</caption>
+<thead><tr><th scope="col">Period</th><th scope="col" class="n">All origins</th><th scope="col" class="n">Viet Nam</th><th scope="col" class="n">Thailand</th><th scope="col" class="n">China</th><th scope="col" class="n">Other</th><th scope="col" class="n">EUR million</th></tr></thead>
+<tbody>
+$metal_rows
+</tbody></table>
+</div>
+<p>Estonia imported almost no rare-earth metal before November 2024. It imported $metal25 tonnes of rare-earth metal in 2025 and $metal26 tonnes in the first nine months of 2026, worth EUR $metal26_eur million, $metal26_vn tonnes of it from Viet Nam. The metal from China is of the gadolinium, terbium and dysprosium line. In those nine months $grade_eu tonnes entered the EU from outside under three customs lines: CN 2805 30 29 (praseodymium, neodymium and samarium), CN 2805 30 31 (gadolinium, terbium and dysprosium) and, at EUR 30 per kilogram or more, CN 2805 30 10 (intermixtures or interalloys of rare-earth metals). Estonia took $grade_ee tonnes of them and Germany $grade_de. Customs data do not show a grade. The statistics are Estonia's trade and do not name the importer. The only user of such metal identified in the country, in the sources opened, is the new magnet plant at Narva.</p>
+<p><span class="conf estimate">Modelled</span> If all $metal26 tonnes went into NdFeB alloy, they would make $alloy_low tonnes of alloy in nine months at 32% rare earths and $alloy_high tonnes at 30%. Scaled to twelve months that is $alloy_year_low to $alloy_year_high tonnes, $alloy_share_low to $alloy_share_high of the nameplate of $nameplate tonnes of the plant at Narva. This is a comparison of scale, not a production rate and not a rate of utilisation: commercial production was announced in September 2026, the last month of the window, and stock, scrap and yield are not known. <a href="data/rare_earth_metal_imports_selected.csv">Metal imports by origin</a>.</p>
+<h3>Magnets</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Sold production of permanent magnets of metal">
+<table>
+<caption>Sold production of permanent magnets of metal (PRODCOM 25.99.29.95), tonnes. The code holds every metal magnet: NdFeB, samarium-cobalt, alnico and others, sintered or bonded. It is a ceiling for rare-earth magnets.</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">EU-27</th><th scope="col" class="n">Germany</th><th scope="col" class="n">Germany, EUR per kg</th><th scope="col" class="n">Finland</th></tr></thead>
+<tbody>
+$magnet_rows
+</tbody></table>
+</div>
+<p>German sold production of metal magnets of all kinds fell from $de17 tonnes in 2017 to $de24 tonnes in 2024, by $de_fall, while its value per kilogram doubled; in 2025 it was $de25 tonnes at EUR $de25_price per kilogram. Estonia, where the Narva plant opened in September 2025, sold $ee_mag25 tonnes of metal magnets in 2025, worth EUR $ee_mag25_eur million, against $ee_mag24_kg kilograms in 2024. Finland, where one maker sinters NdFeB, sold $fi24 tonnes in 2024 at about EUR $fi_eur_kg per kilogram. In the years shown it sold $fi_t_low to $fi_t_high tonnes a year. The proposed acquirer's slide prints “500 tons” for that plant with no time unit; read as a year's capacity, those tonnages are $fi_share_low to $fi_share_high of it. The EU-27 total of 2024 is published as $eu24_published tonnes. It includes an entry for Hungary of $hu_t tonnes worth EUR $hu_eur, which implies about EUR $hu_eur_per_t a tonne. With that entry the total is $eu24_published tonnes; without it, about $eu24_without tonnes, a subtraction from a rounded figure. The total was $eu23 tonnes in 2023 and $eu17 in 2017. For 2025 the published total is $eu25_published tonnes with a Hungarian entry of $hu25_t tonnes worth EUR $hu25_eur; without it, about $eu25_without tonnes.</p>
+<p><span class="conf estimate">Modelled</span> The German group that owns the plants at Hanau and Ulvila reported EUR $group_revenue million of revenue for its permanent-magnet division in 2024, in accounts filed by its proposed acquirer. Divided by Finland's value per kilogram of sold production in 2024 (EUR $fi_eur_kg), that is about $group_high tonnes of magnets, Finland included, and divided by its value per kilogram of exports (EUR $fi_export_eur_kg), about $group_low tonnes. The division's prices are not published, so this is an order of magnitude. $s_efr_8k.</p>
+<h3>Alloy</h3>
+<p>NdFeB alloy has no line of its own. For an alloy in which iron predominates the candidate line is the ferro-alloy line CN 7202 99 80, a basket; no EU ruling on it was retrieved. UK statistics record exports under that line to Germany of $hmrc21 tonnes in 2021, $hmrc22 in 2022 and $hmrc23 in 2023, at prices of GBP 50 to 70 per kilogram that fit magnet alloy. The EU's record of the same flow, counting monthly cells at EUR 20 per kilogram or more, shows $mirror21, $mirror22 and $mirror23 tonnes. The two records differ by a factor of more than two and are not reconciled; both show the flow shrinking. What feeds the older sintering plants is not visible under the lines where metal and alloy belong. The acquirer's filing speaks of “$group_alloy_quote”. $s_hmrc · <a href="data/uk_alloy_exports_hmrc.csv">UK record</a> · <a href="data/germany_alloy_from_uk_comext.csv">EU record</a> · $s_efr_8k, printed p. 24.</p>
+<p class="note">An observation, not an identification. Estonia's exports under the magnet line were $ee_magnet_exports tonnes in 2025. Under a neighbouring line, CN 8505 19 90, magnets of materials other than metal or ferrite, a new flow from Estonia to Germany, Hungary and Czechia begins in September 2025: $candidate_t tonnes and EUR $candidate_eur million to September 2026. Nothing in the statistics identifies the exporter. <a href="data/estonia_85051990_exports.csv">The series</a>.</p>
+<h3 id="russia">The feed of the Sillamäe plant: Estonia's imports of rare-earth compounds from Russia</h3>
+<p>The statistics here are Estonia's trade in rare-earth compounds (HS 2846), in tonnes of compounds as declared. They do not name a company. The link to the separation plant at Sillamäe rests on the statements of the company that runs it, quoted below. The same series, with the split between cerium compounds and the others, is in <a href="../rare-earths-chain/rare-earths-chain#sillamae">the rare-earths study</a>.</p>
+<figure class="plot">
+  <div class="plot-wrap">$chart_russia</div>
+  <figcaption class="note">Estonia's imports of rare-earth compounds from Russia, tonnes a year. The grey bar is the first nine months of 2026. Eurostat Comext.</figcaption>
+</figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Estonia's trade in rare-earth compounds with Russia">
+<table>
+<caption>Estonia's trade in rare-earth compounds, 2019 to September 2026. Eurostat Comext.</caption>
+<thead><tr><th scope="col">Period</th><th scope="col" class="n">Imports from Russia, tonnes</th><th scope="col" class="n">EUR million</th><th scope="col" class="n">Russia's share of import weight</th><th scope="col" class="n">Exports to Russia, tonnes</th><th scope="col" class="n">Exports to all destinations, tonnes</th><th scope="col" class="n">EUR million</th></tr></thead>
+<tbody>
+$russia_rows
+</tbody></table>
+</div>
+<p>In this table, from the update of $comext_vintage_day, which ends with September 2026, imports from Russia arrived in every month from January 2019 to September 2026 except June 2023. They were $ru22 tonnes in 2022, $ru24 in 2024 ($ru_fall lower), $ru25 in 2025 and $ru26 in the first nine months of 2026; September 2026 shows $ru_last tonnes. $russia_update_note Russia supplied nine tenths or more of the weight of these imports in every year. Exports of compounds to Russia were $ru_exp21 tonnes in 2021 and $ru_exp22 in 2022, when they ran down between January and June. Two later lots are recorded, 2 tonnes in October 2022 and 22 tonnes in February 2023, and nothing since. Imports from Russia continued after February 2022, with one month without any up to September 2026 (June 2023). <a href="data/estonia_rare_earth_trade_monthly.csv">Monthly table</a>.</p>
+<p>The company's own statements, in date order:</p>
+<ul class="plain">
+$neo_quotes
+</ul>
+
+<h3 id="estonia">The two Estonian plants: what the records show on $status_read</h3>
+<p>One company owns both plants: a separation plant at Sillamäe, which also makes niobium and tantalum products, and a magnet plant at Narva. $estonia_text</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Dated record of the two Estonian plants">
+<table style="min-width:54rem">
+<caption>The dated record, in date order. Quotations are exact; a row without quotation marks gives figures from the document named.</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Plant</th><th scope="col">Whose record</th><th scope="col">What it says</th></tr></thead>
+<tbody>
+$status_rows
+</tbody></table>
+</div>
+<p>$estonia_verdict</p>
+<h3 id="silmet-feed">The Russian feed of the Sillamäe plant: the law, the dates and the customs record on $feed_read</h3>
+<p>$silmet_feed_text</p>
+<p>$silmet_law_text</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Dated statements on the end of the Russian feed">
+<table style="min-width:50rem">
+<caption>Dated statements on the Russian feed of the Sillamäe plant, in date order. Quotations are exact.</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Whose statement</th><th scope="col">What it says</th></tr></thead>
+<tbody>
+$silmet_statement_rows
+</tbody></table>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Estonia's imports of rare-earth compounds from Russia by month">
+<table style="min-width:62rem">
+<caption>$silmet_month_caption</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">Jan</th><th scope="col" class="n">Feb</th><th scope="col" class="n">Mar</th><th scope="col" class="n">Apr</th><th scope="col" class="n">May</th><th scope="col" class="n">Jun</th><th scope="col" class="n">Jul</th><th scope="col" class="n">Aug</th><th scope="col" class="n">Sep</th><th scope="col" class="n">Oct</th><th scope="col" class="n">Nov</th><th scope="col" class="n">Dec</th><th scope="col" class="n">From Russia, tonnes</th><th scope="col" class="n">From outside the EU, tonnes</th><th scope="col" class="n">Russia's share</th></tr></thead>
+<tbody>
+$silmet_month_rows
+</tbody></table>
+</div>
+<p>$silmet_record_text</p>
+<p>$silmet_funding_text</p>
+<h3 id="narva-feed">The feed of the Narva magnet plant: the sourcing links on record on $feed_read</h3>
+<p>$narva_feed_text</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Sourcing links of the Estonian plants named in the records">
+<table style="min-width:70rem">
+<caption>Named sellers of rare-earth feed to the owner's Estonian plants, and three suppliers asked about for which no link to Narva was found. The plant fed and the product are as the documents state them; quotations are exact. Status as of $feed_read, as each document states it: the heads of agreement and the memoranda are not binding; the definitive agreement of 7 July 2021 and the term sheet of 31 August 2026 are; deliveries are documented only where a record shows them.</caption>
+<thead><tr><th scope="col">Seller</th><th scope="col">Plant fed, as stated</th><th scope="col">Date</th><th scope="col">Product and quantity, as stated</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead>
+<tbody>
+$narva_link_rows
+</tbody></table>
+</div>
+<p>$narva_record_text</p>
+<p>$narva_funding_text</p>
+<p>$narva_verdict</p>
+<h3 id="plants">The plant register</h3>
+<p>$plants_text</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="European plants in the rare-earth magnet chain, by stage">
+<table style="min-width:74rem">
+<caption>Plants in the EU-27 and, where marked, outside it, by stage. Capacity and output are kept apart. Each capacity is given as its source prints it, in that source's unit and for that source's product (oxide, concentrate, metal, alloy, blocks or magnets). Figures are not added. The origin of inputs is what a source states, not a customs record. The last column says whose statement it is and what it reports: production, sales, a process described at the site, or a plan.</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">Operator and place</th><th scope="col">Status, with dates</th><th scope="col">Published capacity</th><th scope="col">Published output</th><th scope="col">Origin of inputs, as stated</th><th scope="col">Whose figure, and source</th></tr></thead>
+<tbody>
+$plant_rows
+</tbody></table>
+</div>
+<p>The Commission wrote in December 2025 that recyclers in the EU “$commission_quote” (p. 11). That implies a demand of about $implied_demand tonnes a year, which the sentence does not define. It is of the same order as the customs figure and measures something else: the customs figure is gross imports declared as magnets and leaves out magnets inside imported goods. No source opened reconciles this figure, the Joint Research Centre's and the table. $s_com945.</p>
+
+<h2 id="grades">Grades and specifications: what public records show</h2>
+<p>A tonne of “rare-earth compounds” or of “magnets” is not one product. Price depends on which element it is, how pure it is, which impurities remain and, for a magnet, its grade. Customs and production statistics record the group of elements a compound or a metal belongs to and, for metals, one purity threshold; they record no purity beyond it, no impurity and no magnet grade. $grades_customs</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Prices of rare-earth oxides at two purities">
+<table>
+<caption>One product at two purities on one date: reference prices of the Association of China Rare Earth Industry for $grades_date, yuan per kilogram, from member firms. The table is published as an image and was read by eye.</caption>
+<thead><tr><th scope="col">Oxide</th><th scope="col" class="n">Purity</th><th scope="col" class="n">Yuan per kg</th><th scope="col" class="n">Purity</th><th scope="col" class="n">Yuan per kg</th><th scope="col" class="n">Ratio of mid-points</th></tr></thead>
+<tbody>
+$grade_pair_rows
+</tbody></table>
+</div>
+<p>$grades_pairs_text $s_acrei_prices · $s_smm_spec.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Prices of NdFeB magnet blanks by grade">
+<table>
+<caption>Sintered NdFeB blanks by grade on one date: closing prices reported by a price reporter for $blank_date, yuan per kilogram. The letter gives the coercivity class, which rises with dysprosium and terbium content; “(Ce)” is the reporter's mark for grades that contain cerium.</caption>
+<thead><tr><th scope="col">Grade</th><th scope="col" class="n">Low</th><th scope="col" class="n">High</th><th scope="col" class="n">Mid-point against the first row</th></tr></thead>
+<tbody>
+$blank_rows
+</tbody></table>
+</div>
+<p>$grades_blank_text $s_smm_weekly · $s_gbt13560 · $s_doe, p. 29.</p>
+<p><strong>European makers.</strong> $grades_makers $s_carester · $s_lcm_products.</p>
+<p><strong>The data wall.</strong> $grades_wall</p>
+
+<h2 id="monthly">The 2025 licensing, by member state</h2>
+<p>The chart shows declared net mass by month from January 2023, the first month of the line, to September 2026, for China and for all other origins together. The dashed lines mark three Chinese measures, each dated from the official text. The list keeps the date a measure was issued apart from the date it took effect.</p>
+<figure class="plot">
+  <div class="plot-wrap">$chart_monthly</div>
+  <figcaption class="note">Declared net mass under CN 8505 11 10 by month, EU-27 gross imports from outside the EU, tonnes. $embedded Eurostat Comext, update of $comext_vintage.</figcaption>
+</figure>
+<ul class="plain">
+$measure_items
+</ul>
+<p>China-origin mass arriving in the EU under this line was $apr25 tonnes in April 2025, the month the first measure took effect. It was lower in each of the next three months, at $jul25 tonnes in July, and reached $sep25 tonnes in September. The IEA's account is about a different series, Chinese export volumes: “$fall_quote” (p. 34) and “$recovery_quote” (p. 8). Over April to September 2025 total China-origin mass was $china_decline lower than in the same months of 2024, and total mass from other origins was $other_decline lower. Over the whole of 2025 total China-origin mass was $annual_gain higher than in 2024. In October 2025, the month the second measure shown was announced, China-origin mass was $oct25 tonnes, the highest month in the series to that date. That measure was due to take effect on 8 November 2025 and was suspended the day before, so it was announced and not in force during the period shown. $s_iea_ree.</p>
+<p>The comparison of April to September was published on this page on 24 November 2026. Its cells reproduce exactly from the download used here.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Six-month totals, April to September">
+<table><caption>April to September, declared net mass under CN 8505 11 10, tonnes. $rounding</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">China-origin</th><th scope="col" class="n">Other origins</th><th scope="col" class="n">All from outside the EU</th></tr></thead><tbody>
+$window_rows
+</tbody></table>
+</div>
+<details><summary>China-origin mass by month, April to September</summary>
+<div class="table-wrap" tabindex="0" role="region" aria-label="China-origin mass by month, April to September 2024 and 2025">
+<table><caption>China-origin declared net mass under CN 8505 11 10, tonnes. $rounding</caption><thead><tr><th scope="col">Month</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th><th scope="col" class="n">Change</th></tr></thead><tbody>
+$month_rows
+</tbody></table>
+</div></details>
+<p>These are sequences in time. The record does not show what caused them. Time in transit, orders placed before a measure, demand and product mix all move the same series, and the customs line is wider than the goods placed under licence. An earlier Atlas study compared this line with ferrite magnets over an early window and found no fall of the size it had set out to test. $s_export_controls.</p>
+<h3>By member state</h3>
+<figure class="plot">
+  <div class="plot-wrap">$chart_states</div>
+  <figcaption class="note">China-origin declared net mass under CN 8505 11 10 by member state, April to September 2025 against the same months of 2024, per cent and tonnes. The twelve largest importers of 2025. Eurostat Comext.</figcaption>
+</figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="China-origin mass by member state, April to September 2025 against 2024">
+<table>
+<caption>China-origin declared net mass under CN 8505 11 10 by member state, tonnes. The member state is where the goods were declared, not where they were used.</caption>
+<thead><tr><th scope="col">Member state</th><th scope="col" class="n">2025</th><th scope="col" class="n">April to September 2024</th><th scope="col" class="n">April to September 2025</th><th scope="col" class="n">Change</th><th scope="col" class="n">Change, tonnes</th></tr></thead>
+<tbody>
+$state_rows
+</tbody></table>
+</div>
+<p>The fall of April to September 2025 was uneven. Poland went from $pl_from to $pl_to tonnes, $pl_change lower, which is $pl_t of the EU's fall of $eu_fall_t tonnes. Slovakia was $sk_change lower, Denmark $dk_change and the Netherlands $nl_change. Germany, which received $de_share of the EU's China-origin mass in 2025 ($de_2025 tonnes), was $de_change lower. France was $fr_change higher. The value per kilogram of China-origin mass was €$price24 in 2024 and €$price25 in 2025, $price_year_change lower. It was €$price_may25 in May 2025 and €$price_jul25 in July 2025, $price_jul_change higher than in July 2024 (€$price_jul24). It was €$price_sep26 in September 2026. Two limits apply. The line does not separate the products that the April 2025 measure put under licence, samarium-cobalt magnet materials and NdFeB magnets, materials and powders that hold terbium or dysprosium, from the other rare-earth magnets, so tonnage can hold up while those products are short. And the member state of declaration is not the place of use. <a href="data/memberstates_china.csv">Table by member state</a>.</p>
+<h3>The dated record</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Dated statements on the 2025 licensing">
+<table style="min-width:56rem">
+<caption>Statements on the effects of the 2025 licensing, in date order, quoted exactly. A news agency's report of a company's words is marked as such in the second column.</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Body</th><th scope="col">Exact words</th><th scope="col">What it states</th><th scope="col">Link</th></tr></thead>
+<tbody>
+$statement_rows
+</tbody></table>
+</div>
+<p>The record holds statements of stoppages by an association, by the European Parliament and by the European Central Bank. It holds counts of licences from several bodies, which cover different periods and different groups of firms. One figure, a further 46 stoppages expected in September 2025, is a forecast. One carmaker said, through a news agency, that its own plants were running as normal and that part of its supplier network was affected. Another, also through a news agency, reported a stable supply of components containing rare earths and no shortages. The joint statement of October 2026 records China's stated willingness to go on facilitating licences. No company document found states a stoppage at a named plant in the EU. The page draws no causal link beyond what each source states.</p>
+<h3>The level in 2026</h3>
+<p>In the first nine months of 2026 total declared mass under the line was $t2026 tonnes, against $t2025_same tonnes in the same months of 2025, a rise of $g_total. China-origin mass was $cn2026 tonnes against $cn2025_same ($g_china more), and mass from all other origins $other2026 tonnes against $other2025_same ($g_other more). China-origin mass was higher than a year earlier in each of the nine months. Its customs value averaged €$uv2026 per kilogram, against €$uv2025 in the same months of 2025.</p>
+<p>What the data can say: more mass was declared, with China's share nearly unchanged ($s2025_same in January to September 2025, $s2026 in the same months of 2026). What they cannot say: whether the magnets were used, held in stock or sent on inside products, or why more was bought. No source opened for this note states that buyers in the EU built stocks in 2026, so the note does not say so.</p>
+
+<h2 id="unknown">What is not known</h2>
+<ul class="plain">
+<li><strong>Magnets inside the $wall_groups groups of goods without a factor.</strong> $wall_mt million tonnes of goods imported in $ref_year, $wall_motors_mt million of them electric motors other than traction motors, generators and their parts. What would close it: a count of imported motors by magnet type, which no public record holds.</li>
+<li><strong>The split by magnet type in the EU.</strong> It is not recorded before 2027. The 2% is an estimate from other countries' records. The first monthly figures under the new lines are due in about mid-March 2027.</li>
+<li><strong>Output in tonnes of the plants at Narva, Hanau, Ulvila and La Rochelle.</strong> No company publishes it. Production statistics give Estonia's metal magnets for 2025 and mix all metal magnets for Germany.</li>
+<li><strong>Whether the light rare-earth lines at Sillamäe are running today, and on what feed.</strong> The owner announced intermittent stoppages and a partial idling in October and November 2026 and has published nothing since. Estonia's customs record shows no rare-earth compounds from Russia in October 2026; November and December are not yet published, and the owner has not said what replaces the Russian feed.</li>
+<li><strong>Who sells the Narva plant its metal and alloy, and who owns the sellers.</strong> The owner names none. Whether any of it comes from the owner's plants in China is not stated either way. What would close it: the owner's statement of its suppliers, the plant's import declarations, which are not public, or the terms of the Innovation Fund grant agreement, due to be signed by 23 March 2027. <a href="#narva-feed">The sourcing links on record</a>.</li>
+<li><strong>The source of alloy and metal for the plants at Hanau and Ulvila.</strong> The acquirer's filing speaks of oxides from European and US suppliers processed by intermediaries; no country and no tonnage are given.</li>
+<li><strong>Where the magnets inside goods were made.</strong> The declared origin is that of the good.</li>
+<li><strong>Stocks and qualification times.</strong> No measured figure for stocks held by EU users was found, and no official figure for the time it takes to qualify a new magnet supplier.</li>
+<li><strong>China's own export record by destination.</strong> The customs query site refused automated requests, so no mirror comparison for 2025 was made.</li>
+<li><strong>Grades.</strong> Nothing in customs data separates magnets by dysprosium or terbium content, or compounds by purity.</li>
+</ul>
+
+<h2 id="stages">Where the magnets and their inputs are made</h2>
+<p>The IEA gives China's share of world output in 2024 at three stages of the chain, for the four magnet rare earths (neodymium, praseodymium, dysprosium and terbium) and for sintered magnets. It gives no comparable share for metal or alloy. It names that step as a constraint on supply from other countries: ‘the “metallisation” stage, where refined rare earth oxides are converted into metallic alloys or powders, remains a critical bottleneck’ (p. 48). $s_iea_ree · $s_iea.</p>
 <figure class="panel">
   <figcaption><strong>The physical route to a sintered magnet</strong> · China’s share of global output where the IEA reports a comparable estimate for 2024</figcaption>
   <ol class="chain stages">
 $stage_map
   </ol>
-  <p class="note">The nodes show successive production steps. The market shares use different denominators. The diagram depicts processing order rather than measured transfers between sites. <a href="$iea">IEA</a> · <a href="$doe">US Department of Energy supply-chain assessment</a>.</p>
+  <p class="note">The nodes show successive production steps. The market shares use different denominators. The diagram depicts processing order rather than measured transfers between sites. $s_iea_ree, p. 29 and p. 30.</p>
 </figure>
+<p class="note">How the mining and refining shares are counted by different agencies, and where the EU buys separated rare earths, is in <a href="../rare-earths-chain/rare-earths-chain#world">the rare-earths study</a>.</p>
 
-<p>Neodymium (Nd) and praseodymium (Pr) are the main rare-earth inputs in many neodymium–iron–boron (NdFeB) magnets. Some grades use dysprosium (Dy) or terbium (Tb) to preserve coercivity at higher temperatures. The requirement depends on design, grade and process. Manufacturers can reduce heavy rare-earth use in some grades, and changing the magnet or motor design requires the customer to validate it. <a href="$doe">US Department of Energy assessment (2022), sections 2.1–2.2 and table 2</a>.</p>
-
-<h3>How to read the mining and refining figures</h3>
-<p>The IEA’s 2024 mining estimate covers Nd, Pr, Dy and Tb. The USGS’s broader mine tally includes lanthanides and yttrium and excludes most scandium. In its 2026 summaries, USGS estimates China’s output at 270,000 tonnes of rare-earth-oxide equivalent in both years, against rounded world totals of 380,000 in 2024 and 390,000 in 2025. Those ratios are about 71% and 69%, respectively. The Atlas’s earlier BGS panel uses its own broader series and country estimates. The IEA's July 2026 announcement of its critical-minerals outlook puts the top supplier at 85% of all rare-earth refining in 2025, a broader scope than the April report's magnet rare earths, so the two figures are not a trend. Keep that vintage separate from the April report’s 2024 estimate and from the Atlas validation snapshot. <a href="$usgs">USGS mine table</a> · <a href="$bgs">BGS World Mineral Statistics</a> · <a href="$outlook">IEA 2026 outlook</a> · <a href="../casestudies#magnet-audit-note">Atlas validation note</a>.</p>
-
-<h2>Direct EU imports fell midyear and recovered</h2>
-<p>Eurostat records gross EU-27 imports from outside the EU by declared origin. CN 85051110 covers metal magnets and articles for magnetisation containing neodymium, praseodymium, dysprosium or samarium. The line includes products beyond automotive sintered NdFeB, including samarium-containing magnets, and excludes magnets classified as part of imported motors or other goods. Customs origin gives the origin of the declared product. It gives no upstream provenance for the rare earths. <a href="$comext">Eurostat Comext</a>.</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="EU annual import evidence">
+<h2 id="example">Appendix: a worked example of magnet mass in EU vehicle production and wind installations, $ex_year</h2>
+<p><strong>What it cannot show.</strong> Whether imports cover what the EU uses. The example is about magnets in vehicles and turbines wherever those magnets were made: they can cross the border inside an imported motor, generator or nacelle, which this customs line does not record, and the line also supplies uses that are not counted here. <strong>What it shows.</strong> The size of two uses under one set of published inputs, and how far each input moves the result.</p>
+<p><span class="conf estimate">Modelled</span> The central example takes one published figure for each input. It is an example and not an estimate of the actual mix. Vehicle inputs are EU production. Wind inputs are capacity installed in the EU, wherever the turbines and their generators were made. The same mass per motor is applied to battery-electric cars and to plug-in hybrids because the sources do not separate them, and one traction motor is counted per vehicle. All plug-in hybrids and 77% of battery-electric cars are taken to have a permanent-magnet motor, as the Joint Research Centre assumes in its demand forecast. The shares of turbines with permanent magnets are for 2020.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Central worked example">
 <table>
-<caption>Reported annual imports and calculated shares · gross extra-EU flows</caption>
-<thead><tr><th scope="col">Year</th><th scope="col">China-origin tonnes</th><th scope="col">All extra-EU tonnes</th><th scope="col">China mass share</th><th scope="col">China value share</th><th scope="col">Mass HHI bounds</th></tr></thead>
+<caption>Modelled. Central example for $ex_year. Page numbers are pages of the file. $rounding</caption>
+<thead><tr><th scope="col">Input</th><th scope="col">Value</th><th scope="col">Source</th><th scope="col">Implied magnet mass, tonnes</th></tr></thead>
 <tbody>
-$annual_rows
+$example_rows
 </tbody></table>
 </div>
-<p>The import share uses matching net tonnes or nominal euros. The bounds on the Herfindahl–Hirschman Index (HHI) follow from China’s share <i>s</i> of import mass. China alone contributes <i>s</i>². If all other mass belonged to one origin, it would add (1 − <i>s</i>)². The interval describes possible origin concentration on a zero-to-one scale. The index measures concentration of this import basket. A disruption assessment also needs production routes and EU demand. <a href="out/comext_audit.json">Eurostat inputs · source update $comext_vintage</a>.</p>
-
-<p>China introduced licensing for specified medium and heavy rare-earth items on 4 April 2025, including covered magnets and powders. EU imports recorded under the broader basket from China fell <strong>$china_decline</strong> in April–September against the same months in 2024. Other origins also fell, by <strong>$other_decline</strong>. The decrease in China-origin arrivals was concentrated later in the window, with July at its lowest and September above its year-earlier level. Full-year China-origin mass rose <strong>$annual_gain</strong>. The comparison describes arrivals. Timing in transit, orders, demand, shifts in product mix and the scope of licensing limit causal interpretation. <a href="$licensing">April licensing notice</a> · <a href="$comext">Eurostat Comext</a> · <a href="$iea">IEA discussion of the 2025 episode</a>.</p>
-<p>The Atlas’s earlier filed study compared the same magnet product code with ferrite and found no decline of the size it set out to test. Its early event window, benchmark and origin filters differ from this comparison. The matched-month figures here provide an absolute mass benchmark, while the filed result compares two product series. <a href="../export-controls">Atlas export-controls study</a>.</p>
-
-<figure class="panel">
-<figcaption><strong>China-origin EU import mass by month</strong> · net tonnes</figcaption>
-<p class="note" aria-hidden="true"><span class="key baseline"></span>2024 &nbsp; <span class="key event"></span>2025</p>
-<div aria-hidden="true">$history_chart</div>
-<details><summary>Monthly values</summary>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Monthly import comparison">
-<table><thead><tr><th scope="col">Month</th><th scope="col">2024 tonnes</th><th scope="col">2025 tonnes</th><th scope="col">Year-on-year change</th></tr></thead><tbody>
-$month_rows
-</tbody></table>
-</div></details>
-</figure>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Six-month historical import totals">
-<table><caption>April–September observed totals · net tonnes</caption>
-<thead><tr><th scope="col">Year</th><th scope="col">China-origin</th><th scope="col">Other origins</th><th scope="col">All extra-EU</th></tr></thead><tbody>
-$window_rows
-</tbody></table>
-</div>
-
-
-<section id="origin-addendum" aria-labelledby="origin-addendum-heading">
-<h2 id="origin-addendum-heading">Import concentration by declared origin · 24 November 2026</h2>
-<p>The country and territory records reconcile to Eurostat’s official extra-EU total, including a small mass without a named origin. The named-origin HHI sums squared shares of the named mass. The all-import range uses the official total and allows the unnamed mass to be dispersed or wholly assigned to the largest origin. Both measures show higher concentration in 2025 than in 2024. They describe declared origins of direct imports of CN 85051110. <a href="out/comext_origins.json">Eurostat origin extract</a> · <a href="https://ec.europa.eu/eurostat/documents/3859598/23532096/KS-01-26-020-EN-N.pdf/db644144-6a01-6dc3-217f-b1e65c4ccf8e?t=1776338334640&amp;version=1.0">Eurostat geonomenclature</a>.</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Detailed import concentration estimates">
+<p>The central example gives $ex_total tonnes, $ex_vehicles for vehicles and $ex_wind for wind installations. The next table changes one input at a time and leaves the others at their central value.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="One-at-a-time changes to the central example">
 <table>
-<caption>EU-27 gross extra-EU imports · net mass · HHI on a zero-to-one scale</caption>
-<thead><tr><th scope="col">Year</th><th scope="col">Tonnes without a named origin</th><th scope="col">Named-origin HHI</th><th scope="col">All-import HHI range</th></tr></thead>
+<caption>Modelled. One input changed at a time. Tonnes.</caption>
+<thead><tr><th scope="col">Change</th><th scope="col">Source of the changed figure</th><th scope="col">Total, tonnes</th><th scope="col">Difference from the central example</th></tr></thead>
 <tbody>
-$origin_rows
-</tbody>
-</table>
-</div>
-<p>In April–September 2025 other origins provided no aggregate offset in the customs basket. Their recorded net mass fell by about $other_origin_drop tonnes year on year while China-origin mass fell as well. Which factors explain the absence of an aggregate offset? Testing limits on capacity, product compatibility, contracts, overall demand or classification requires more detailed product, supplier and buyer records. This episode gives historical context and a plausibility check for timing and scale. Validation of the hypothetical interruption and expansion would require observed access to qualified supply, inventory drawdowns and unfilled orders. <a href="out/comext_audit.json">Monthly Eurostat inputs</a> · <a href="../export-controls">Atlas comparison with ferrite</a>.</p>
-</section>
-
-<h2>How much could a planned expansion replace?</h2>
-<p><span class="conf estimate">Modelled</span> Use April–September 2024 as a six-month import reference. Remove all China-origin entries in the basket and hold other recorded origins fixed. The gross volume to replace is <strong>$gross_gap tonnes</strong>. This screen counts direct import mass only. The historical licensing episode covered selected products, and this scenario assumes a complete interruption of the customs basket. It assigns no credit to stocks, existing EU production, embedded magnets or new imports, and holds flows of rare-earth oxides and alloys outside the screen. <a href="out/magnet_chain.json">Scenario calculations</a> · <a href="../shock-methods">Atlas shock methods</a>.</p>
-<p>Neo’s planned Phase 1B at Narva would add up to 3,000 tonnes a year of permanent-magnet capacity (described as block capacity on the company's November call), with a third allocated to EU offshore wind under the proposed project. Prorating nameplate and the wind allocation across the year leaves up to <strong>$block_ceiling tonnes of blocks</strong> for other applications. Under full effective availability and a one-for-one replacement assumption, that could offset at most <strong>$gap_offset</strong> of the historical direct-import gap. Actual replacement requires qualified grades, machining and coating yield, usable feedstocks, time to deliver and uncommitted slots. The ceiling assigns all non-wind volume to this exercise and allows that its actual contribution could be zero. Automotive demand coverage requires a verified grade-level demand denominator. <a href="$expansion">Neo, October EU grant announcement</a> · <a href="$blocks">November capacity basis</a>.</p>
-<figure class="panel">
-<figcaption><strong>Retained or replaced import mass as a share of the reference</strong></figcaption>
-<div aria-hidden="true">$scenario_chart</div>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Six-month disruption and intervention comparison">
-<table>
-<thead><tr><th scope="col">Case</th><th scope="col">Retained or replaced tonnes</th><th scope="col">Share of reference imports</th><th scope="col">Gross gap still open, tonnes</th></tr></thead>
-<tbody>
-$model_rows
+$change_rows
 </tbody></table>
 </div>
-<p class="note">The availability factor combines uptime, feedstock, machining yield, grade qualification and customer allocation. The half and full cases are sensitivity points. They carry no probability and make no claim about a startup date.</p>
-</figure>
-
-<h2>What determines whether a stage binds?</h2>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Operational definitions for concentration, dependency, vulnerability and binding constraints">
-<table><thead><tr><th scope="col">Measure</th><th scope="col">How to test it</th></tr></thead>
-<tbody>
-<tr><th scope="row">Concentration</th><td>Country shares or HHI within a defined production stage or customs basket. State the denominator and year.</td></tr>
-<tr><th scope="row">Dependency</th><td>Share of the target market’s required grade sourced from a disrupted route, including embedded and upstream inputs where traceable.</td></tr>
-<tr><th scope="row">Vulnerability</th><td>Demand left unserved during a named disruption after considering accessible stocks and independent, qualified supply that can deliver in time.</td></tr>
-<tr><th scope="row">Binding constraint</th><td>A stage whose relaxation raises feasible deliveries with the rest held fixed. When stages tie or depend on each other, test a joint relaxation too.</td></tr>
-</tbody></table>
-</div>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Evidence needed to compare supply options by stage">
-<table><caption>Capacity and substitution questions alongside the output shares above</caption>
-<thead><tr><th scope="col">Stage</th><th scope="col">What an alternative route must demonstrate</th></tr></thead>
-<tbody>
-$stage_rows
-</tbody></table>
-</div>
-<p>For a single qualified route, express each stage’s usable output as finished-magnet equivalents after material and yield conversions. Deliveries through that route are capped by its smallest stage limit. Grade-compatible scrap can enter later as recycled alloy if the process and customer accept it. Finished-magnet stock and qualified direct imports enter at the delivery stage. In a multi-route model, allocate each stock draw, processing slot and shipment once. Plant-level throughput and buyer allocations are needed to put numbers on those limits. <a href="$doe">US Department of Energy supply-chain assessment</a> · <a href="out/magnet_chain.json">Facility observations and scenario inputs</a>.</p>
-
-<div class="table-wrap" tabindex="0" role="region" aria-label="Intervention comparison">
-<table><caption>How investment options affect the same disruption model</caption>
-<thead><tr><th scope="col">Option</th><th scope="col">When it can reduce the gap</th><th scope="col">Cost and time evidence</th></tr></thead>
-<tbody>
-<tr><th scope="row">More separation</th><td>Raises throughput if separated feed is limiting and qualified metal, alloy and finishing slots are available.</td><td>Project-specific cost, ramp and available tonnes need verification.</td></tr>
-<tr><th scope="row">More metal or alloy</th><td>Raises throughput if conversion is limiting and compatible separated feed and downstream slots are available.</td><td>Project-specific cost, ramp and available tonnes need verification.</td></tr>
-<tr><th scope="row">More sintered-magnet capacity</th><td>Raises throughput only where compatible feed, finishing steps and customer approvals support incremental deliveries. The Narva screen gives an optimistic scale for one planned increment.</td><td>Operator gives a bundled estimate. Stand-alone cost and first qualified delivery timing are unresolved.</td></tr>
-<tr><th scope="row">Recycle production scrap</th><td>Can bridge constrained upstream stages if traceable scrap yields compatible alloy or powder and the magnet maker has usable slots.</td><td>Recoverable yield, delivered cost, qualification and time need confirmation.</td></tr>
-<tr><th scope="row">Expand linked stages</th><td>Can relieve bottlenecks that bind together. The proposed Estonian project combines separation, metallisation and magnet manufacturing.</td><td>Operator estimates about €400 million for the package and two to three years to complete, subject to investment and grant conditions. <a href="$expansion">October project disclosure</a>.</td></tr>
-</tbody></table>
-</div>
-
-<h2>Facility evidence and open questions</h2>
-<p>These plant records illustrate different milestones. A commissioning run establishes capability at a stated stage. A commercial shipment establishes qualification for an initial programme. Estimating available supply requires operating output, product-grade coverage, independent feed and uncommitted allocations for the six-month window.</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Selected facility evidence">
-<table>
-<thead><tr><th scope="col">Facility</th><th scope="col">Evidence date</th><th scope="col">Product</th><th scope="col">Status</th><th scope="col">Nameplate tonnes per year</th></tr></thead>
-<tbody>
-$facility_rows
-</tbody></table>
-</div>
-<p class="note">The facility list is illustrative. The UK site is outside the EU-27. <a href="$solvay">La Rochelle</a> · <a href="$silmet">Sillamäe</a> · <a href="$lcm">Ellesmere Port</a> · <a href="$narva">Narva commercial launch</a> · <a href="$expansion">Narva expansion</a>.</p>
-<p>The direct-import gap in the scenario exceeds the nominal scale of the announced expansion. Estimating automotive deliveries requires buyer-grade demand, yields, inventories and alternative capacity by route. The 2025 import series provides a historical timing check. Plant delivery records are needed to validate the predicted shortfall or determine which stage bound first.</p>
+<p>The two large swings, $ex_wind_doe_low and $ex_wind_doe_high tonnes, come from the US Department of Energy's wind figure, which is not adopted. The report's own wording is: “$doe_type_quote”. It gives the size of the magnet per MW of turbine capacity. Generators with permanent magnets can also be geared (the Joint Research Centre lists a gearbox type, p. 48), which is why the split by design matters. The figure is $doe_low to $doe_high times the Commission's range for direct-drive turbines, no source opened reconciles the two, and the report it cites was not opened. Among the figures that are adopted the largest change is $ex_kg4 tonnes, for the high end of the mass per motor. In the wind rows a direct-drive figure is applied to all capacity with permanent-magnet generators, because the split of EU installations between direct-drive and geared turbines was not found and no magnet mass was found in print for geared designs. The IEA relays a maker's statement that “$geared_quote” (p. 88). That is about rare-earth material and not magnet mass, and no figure is derived from it. $s_iea_ree · $s_doe, p. 33 and p. 44 · $s_ec_crm2020, p. 605 · $s_jrc2023.</p>
+<p>The example leaves out the other motors of a vehicle (“$conventional_quote”, according to the IEA, p. 28), industrial motors, appliances, electronics and every other use. The example counts magnets in vehicles made and turbines installed in the EU. It is a different quantity from the <a href="#inside">Modelled mass inside imported goods</a>, which counts imports, and the two are not added. The IEA notes that “$embedded_quote” (p. 66). For scale only, declared net mass under the line was $ex_imports tonnes in $ex_year. The two figures cannot be divided into a rate of coverage.</p>
 
 <h2>Global customs context</h2>
-<p>The BACI series tracks reconciled gross export values. The broad metal-magnet and rare-earth-metal baskets measure a different market from the EU customs screen. Products containing finished magnets can be traded under other codes. An em dash indicates an unavailable value in the extract. <a href="$baci">CEPII BACI V202601</a>.</p>
+<p>The BACI series tracks reconciled gross export values. The broad metal-magnet and rare-earth-metal baskets measure a different market from the EU customs line. Products containing finished magnets can be traded under other codes. An em dash indicates an unavailable value in the extract. $s_baci.</p>
 <div id="static-trade" class="control" hidden><label for="trade-slider" class="note">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"></div>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Global customs trade">
 <table><caption>World trade by product in <b id="trade-year" aria-live="polite">$trade_year</b></caption>
-<thead><tr><th scope="col">Traded good</th><th scope="col">World export value</th><th scope="col">Leading exporter</th><th scope="col">Product boundary</th></tr></thead>
+<thead><tr><th scope="col">Traded good</th><th scope="col">World export value</th><th scope="col">Leading exporter, share of world export value</th><th scope="col">Product boundary</th></tr></thead>
 <tbody id="trade-body">
 $trade_rows
 </tbody></table>
 </div>
 
-<aside class="panel" aria-labelledby="revision"><h2 id="revision">Revision note · 24 November 2026</h2>
-<p>The earlier overview treated separation as a universal bottleneck and applied conclusions to unmeasured stages. This revision gives separation, metal and alloy production, and magnet-making separate roles. It also documents limits on what direct imports and plant nameplates can establish.</p></aside>
+<aside class="panel" aria-labelledby="revision"><h2 id="revision">Revision notes</h2>
+<p><strong>$revision_text.</strong> Two sections follow the feed of the Estonian plants: the end of the Russian feed at Sillamäe, with the EU sanctions texts that apply, the dated statements and Estonia's customs record month by month to October 2026; and the sourcing links on record for the magnet plant at Narva, with their status, the customs record of the metal Estonia imports, the EU grants and a verdict on the ownership and control of the plant's feed. The plant register, the chain table and the table on makers' inputs were brought into line. The same day the page was checked once more against its own tables and sources: the factor for household fans now applies to the household-fan line alone, and the four other fan lines, 75,133 tonnes in 2025, join the goods without a factor, which moves the Modelled magnet mass inside goods of 2025 from 12,072 to 12,063 tonnes; the other corrections are of wording, of rounding or of which figure goes with which assumption. The <a href="PRODUCTION.md">claim register</a> lists each change.</p>
+<p><strong>16 December 2026.</strong> The note now answers one question, how exposed the EU's supply of rare-earth magnets is and what Europe makes, and opens with the answer. The Modelled magnet mass inside imported goods comes first and covers more goods, from 2019 to the latest month, by origin and member state. Every tonnage of imported magnets says whether it is line mass, magnet mass or rare-earth mass, and one table gives the chain of conversions. New sections set samarium-cobalt against NdFeB in output, price and use, follow Europe's chain stage by stage with production statistics for 2025, give the dated record of the two Estonian plants, extend the plant register with dates and input origins, and set out what public records show on grades. The reading of mining and refining statistics is left to the rare-earths study. The <a href="PRODUCTION.md">claim register</a> lists every changed claim.</p>
+<p><strong>11 December 2026.</strong> That revision added data: an estimate of the two magnet types in the customs line, the Modelled rare-earth content of the imports, the Modelled magnet mass inside imported goods, Europe's chain in production statistics and trade by member state, Estonia's rare-earth trade with Russia, the 2025 licensing by member state with a dated record of statements, and a list of what is not known. The <a href="PRODUCTION.md">claim register</a> lists what was added and from which evidence.</p>
+<p><strong>6 December 2026.</strong> The page was rebuilt around the customs line: what it legally covers, imports by declared origin from January 2023, and a table of European plants by stage.</p>
+<p><strong>24 November 2026.</strong> The earlier overview treated separation as a universal bottleneck and applied conclusions to unmeasured stages. This revision gives separation, metal and alloy production, and magnet-making separate roles. It also documents limits on what direct imports and plant nameplates can establish.</p></aside>
+
+
+<p class="note"><strong>Evidence and reproduction.</strong> <a href="PRODUCTION.md">Claim register</a> · <a href="README.md">method and files</a> · <a href="evidence_inputs.json">transcribed figures and quotations</a> · <a href="out/magnet_chain.json">record with every computed figure</a> · <a href="out/comext_monthly.json">monthly Eurostat cells</a> · <a href="out/comext_origins.json">annual Eurostat cells by origin</a> · <a href="out/comext_audit.json">cells filed on 24 November 2026</a> · <a href="us_census_magnets.json">US import table</a> · <a href="out/prodcom_vehicles.json">EU vehicle output</a> · <a href="data/README.md">data tables</a> · <a href="data/goods_factors.json">magnet factors of the goods</a>.</p>
+
+<section class="filed" id="filed" aria-labelledby="filed-heading">
+<h2 id="filed-heading">Archive: two notes filed on 24 November 2026</h2>
+<p>The page that this one replaces carried two dated addenda. They are kept here for the record, each with its status. Neither is a statement of this revision.</p>
+<div id="scope-addendum">
+<h3>Scope clarification of 24 November 2026</h3>
+<p class="note"><strong>Status on $revision_text: superseded by the sections on imports by declared origin and on Europe's chain.</strong> Its arithmetic reproduces ($filed_ceiling tonnes against $filed_gap tonnes is $filed_offset); its comparison of one planned expansion with one six-month window is no longer used.</p>
+<details><summary>Text as filed</summary>
+<p>This briefing asks how large the EU’s direct-import exposure is and how much of that historical import mass Narva Phase 1B could nominally offset. The question below about the binding stage for qualified automotive magnets defines follow-on research.</p>
+<p><strong>Modelled maximum nominal mass offset.</strong> The <strong>11.1%</strong> ratio compares up to 1,000 tonnes of proposed future magnet block capacity for six months with 9,047 tonnes of China-origin CN 85051110 import mass recorded in April–September 2024. The comparison prorates the annual increment and the minimum offshore-wind allocation. The import basket includes finished magnets and articles for magnetisation across different end uses. The nominal ratio precedes adjustments for machining and coating yields, grade compatibility, qualification and customer allocations. The future capacity is compared with a fixed historical benchmark. Phase 1A’s existing nameplate capacity is outside the calculation because the scenario measures only the proposed Phase 1B increment. $s_comext · $s_neo_fund · $s_neo_call.</p>
+</details>
+</div>
+<div id="origin-addendum">
+<h3>Import concentration by declared origin, note of 24 November 2026</h3>
+<p class="note"><strong>Status on $revision_text: still right.</strong> Every cell of its table matches the download used for this revision. Its index divides by the mass with a named origin; the index in the section on imports divides by the total, so the two differ in the fourth decimal.</p>
+<details><summary>Text as filed</summary>
+<p>The country and territory records reconcile to Eurostat’s official extra-EU total, including a small mass without a named origin. The named-origin HHI sums squared shares of the named mass. The all-import range uses the official total and allows the unnamed mass to be dispersed or wholly assigned to the largest origin. Both measures show higher concentration in 2025 than in 2024. They describe declared origins of direct imports of CN 85051110. <a href="out/comext_origins.json">Eurostat origin extract</a> · $s_geonom.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Detailed import concentration estimates">
+<table>
+<caption>EU-27 gross extra-EU imports · net mass · HHI on a zero-to-one scale</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="n">Tonnes without a named origin</th><th scope="col" class="n">Named-origin HHI</th><th scope="col" class="n">All-import HHI range</th></tr></thead>
+<tbody>
+$addendum_rows
+</tbody>
+</table>
+</div>
+<p>In April–September 2025 other origins provided no aggregate offset in the customs basket. Their recorded net mass fell by about $other_drop tonnes year on year while China-origin mass fell as well. Which factors explain the absence of an aggregate offset? Testing limits on capacity, product compatibility, contracts, overall demand or classification requires more detailed product, supplier and buyer records. This episode gives historical context and a plausibility check for timing and scale. Validation of the hypothetical interruption and expansion would require observed access to qualified supply, inventory drawdowns and unfilled orders. <a href="out/comext_audit.json">Monthly Eurostat inputs</a> · $s_export_controls.</p>
+</details>
+</div>
+</section>
 </article>
 </main>
 <footer class="siteftr"><div class="wrap">

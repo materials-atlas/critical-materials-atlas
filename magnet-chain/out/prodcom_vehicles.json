@@ -1,0 +1,63 @@
+{
+ "dataset": "Eurostat PRODCOM DS-059358, sold production, exports and imports",
+ "updated": "2026-10-20T11:00:00+0200",
+ "query": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059358?format=JSON&lang=EN&freq=A&reporter=EU27_2020&product=29102410&product=29102430&product=29102450&indicators=PRODQNT&indicators=QNTUNIT&indicators=PQNTFLAG&indicators=PQNTBASE&time=2023&time=2024&time=2025",
+ "reporter": "EU27_2020",
+ "measure": "Sold production quantity (PRODQNT)",
+ "products": {
+  "29102410": {
+   "key": "hybrid_not_plug_in",
+   "label": "Motor vehicles, with both spark-ignition or compression-ignition internal combustion reciprocating piston engine and electric motor as motors for propulsion, other than those capable of being charged by plugging to external source of electric power"
+  },
+  "29102430": {
+   "key": "hybrid_plug_in",
+   "label": "Motor vehicles, with both spark-ignition or compression-ignition internal combustion reciprocating piston engine and electric motor as motors for propulsion, capable of being charged by plugging to external source of electric power"
+  },
+  "29102450": {
+   "key": "battery_electric",
+   "label": "Motor vehicles, with only electric motor for propulsion"
+  }
+ },
+ "years": {
+  "2023": {
+   "hybrid_not_plug_in": {
+    "units": 1200000,
+    "unit": "P/ST",
+    "flag": ":R",
+    "rounding_base": 300000
+   },
+   "hybrid_plug_in": {
+    "units": 600000,
+    "unit": "P/ST",
+    "flag": ":R",
+    "rounding_base": 200000
+   },
+   "battery_electric": {
+    "units": 1786673,
+    "unit": "P/ST",
+    "flag": ":E",
+    "rounding_base": null
+   }
+  },
+  "2024": {
+   "hybrid_not_plug_in": {
+    "units": 1500000,
+    "unit": "P/ST",
+    "flag": ":R",
+    "rounding_base": 300000
+   },
+   "hybrid_plug_in": {
+    "units": 600000,
+    "unit": "P/ST",
+    "flag": ":R",
+    "rounding_base": 200000
+   },
+   "battery_electric": {
+    "units": 1629320,
+    "unit": "P/ST",
+    "flag": ":E",
+    "rounding_base": null
+   }
+  }
+ }
+}

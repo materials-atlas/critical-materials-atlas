@@ -1,6 +1,6 @@
 {
  "note": "Observed, not declared. See ARCHITECTURE.md section 3.",
- "recorded_at": "2026-12-18",
+ "recorded_at": "2026-12-23",
  "builders": {
   "add_canonicals.py": {
    "reads": [
@@ -7414,19 +7414,50 @@
   "magnet-chain/record_magnet.py": {
    "reads": [
     "magnet-chain/",
+    "magnet-chain/__pycache__/chain_data.cpython-311.pyc",
+    "magnet-chain/__pycache__/goods_model.cpython-311.pyc",
+    "magnet-chain/__pycache__/revision_text.cpython-311.pyc",
+    "magnet-chain/data/china_output_by_type.csv",
+    "magnet-chain/data/estonia_85051990_exports.csv",
+    "magnet-chain/data/estonia_feed_annual.csv",
+    "magnet-chain/data/estonia_feed_meta.json",
+    "magnet-chain/data/estonia_feed_monthly.csv",
+    "magnet-chain/data/estonia_rare_earth_trade_annual.csv",
+    "magnet-chain/data/estonia_rare_earth_trade_monthly.csv",
+    "magnet-chain/data/exports_by_destination_2025.csv",
+    "magnet-chain/data/germany_alloy_from_uk_comext.csv",
+    "magnet-chain/data/goods_cars_memberstates.csv",
+    "magnet-chain/data/goods_factors.json",
+    "magnet-chain/data/goods_imports.csv",
+    "magnet-chain/data/goods_latest_months.csv",
+    "magnet-chain/data/goods_lines.csv",
+    "magnet-chain/data/goods_memberstates.csv",
+    "magnet-chain/data/goods_meta.json",
+    "magnet-chain/data/goods_monthly.csv",
+    "magnet-chain/data/magnet_exports_selected_member_states.csv",
+    "magnet-chain/data/memberstates_china.csv",
+    "magnet-chain/data/model_inputs.json",
+    "magnet-chain/data/prodcom_2025.csv",
+    "magnet-chain/data/prodcom_selected.csv",
+    "magnet-chain/data/rare_earth_metal_imports_selected.csv",
+    "magnet-chain/data/statements_selected.csv",
+    "magnet-chain/data/uk_alloy_exports_hmrc.csv",
+    "magnet-chain/evidence_inputs.json",
     "magnet-chain/out/comext_audit.json",
+    "magnet-chain/out/comext_monthly.json",
     "magnet-chain/out/comext_origins.json",
-    "magnet-chain/out/magnet_pilot_evidence.json",
     "magnet-chain/out/magnet_trade.json",
-    "magnet-chain/study.template"
+    "magnet-chain/out/prodcom_vehicles.json",
+    "magnet-chain/study.template",
+    "magnet-chain/us_census_magnets.json"
    ],
    "writes": [
     "magnet-chain/magnet-chain.html",
     "magnet-chain/out/magnet_chain.json"
    ],
    "exit": 0,
-   "secs": 0.1,
-   "code_sha": "e3e1abd0c0ab7d3c",
+   "secs": 0.4,
+   "code_sha": "6f78b6c63dc76879",
    "restored": 2
   },
   "magnet-chain/record_magnets.py": {
@@ -7440,7 +7471,7 @@
     "magnet-chain/out/magnet_pilot_evidence.json"
    ],
    "exit": 0,
-   "secs": 2.0,
+   "secs": 2.2,
    "code_sha": "fbcffc75214f62d0",
    "restored": 1
   },
