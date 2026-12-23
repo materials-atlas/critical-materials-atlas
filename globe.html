@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://criticalmaterialsatlas.org/globe">
 <title>The atlas on a globe · Critical Materials Atlas</title>
-<meta name="description" content="Every material of the atlas on one globe: each country's share of world mining, refining and reserves, where the EU buys, modelled sea routes of world trade, mines seen from orbit, ports, railways and sea chokepoints.">
+<meta name="description" content="Every material of the atlas on one globe: each country's share of world mining, refining and reserves, modelled sea routes of world trade, mines seen from orbit, ports, railways and sea chokepoints.">
 <meta property="og:title" content="The atlas on a globe">
 <meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -95,7 +95,6 @@
 
   <details id="more" open><summary>Layers and sources</summary>
   <h2>Trade</h2>
-  <label class="row"><input type="checkbox" id="L_arcs" checked><span class="dot" style="background:#f4f1d0"></span>Where the EU buys it<span class="n" id="N_arcs"></span></label>
   <label class="row"><input type="checkbox" id="L_route" checked><span class="dot" style="background:#ffc857"></span>Sea routes of world trade<span class="n" id="N_route"></span></label>
   <p class="gnote" id="routeNote">Modelled: each of the largest 2024 flows follows the shortest sea path between the exporter&rsquo;s and the importer&rsquo;s main ports. Thicker = more tonnes. Not ship tracks.</p>
 
@@ -123,7 +122,7 @@
 
   <details class="srcs"><summary>Sources and licences</summary>
   <ul>
-    <li>Shares of mining, refining and reserves, and where the EU buys: the atlas&rsquo;s own stores, as on the <a href="explorer">explorer</a>. The source of each series is named under the colour scale.</li>
+    <li>Shares of mining, refining and reserves: the atlas&rsquo;s own stores, as on the <a href="explorer">explorer</a>. The source of each series is named under the colour scale.</li>
     <li>Sea routes of world trade: the atlas&rsquo;s reconciled trade for 2024, in tonnes, routed by the atlas on the sea network below. Modelled paths, not ship tracks.</li>
     <li>Sea network: <a href="https://github.com/eurostat/searoute" target="_blank" rel="noopener">Eurostat SeaRoute</a> maritime network, 100 km version, EUPL-1.2. The network file this page loads is derived from it and is passed on under the same licence.</li>
     <li>Sea chokepoints and port sizes: Source: International Monetary Fund, <a href="https://portwatch.imf.org" target="_blank" rel="noopener">PortWatch</a>. Only names and places are shown; each port&rsquo;s share of its country&rsquo;s sea trade is used to choose the country&rsquo;s main port.</li>
@@ -283,34 +282,6 @@
     });
   }
 
-  // ---- trade arcs: where the EU buys the selected material ------------------------------------------
-  const arcs = scene.primitives.add(new C.PolylineCollection());
-  const EU = cent.EU;
-  function arcPositions(a, b) {
-    const s = C.Cartographic.fromDegrees(a[0], a[1]), e = C.Cartographic.fromDegrees(b[0], b[1]);
-    const g = new C.EllipsoidGeodesic(s, e);
-    const peak = Math.min(1.6e6, Math.max(6e4, g.surfaceDistance * 0.18));
-    const out = [], N = 64;
-    for (let i = 0; i <= N; i++) {
-      const t = i / N, p = g.interpolateUsingFraction(t);
-      out.push(C.Cartesian3.fromRadians(p.longitude, p.latitude, 4000 + Math.sin(Math.PI * t) * peak));
-    }
-    return out;
-  }
-  function rearc() {
-    arcs.removeAll();
-    const m = atlas.materials[state.mat];
-    let n = 0;
-    (m.origins || []).forEach(([c, v]) => {
-      if (!cent[c] || v < 0.5) return;
-      n++;
-      arcs.add({positions: arcPositions(cent[c], EU), width: 3 + 6 * Math.sqrt(v / 100),
-        material: C.Material.fromType('PolylineGlow', {color: css('#f4f1d0', 0.5 + 0.5 * Math.sqrt(v / 100)), glowPower: 0.22}),
-        id: {t: 'arc', iso: c, v: v}});
-    });
-    $('N_arcs').textContent = n ? n + ' origins' : 'none on file';
-  }
-
   // ---- sea routes of world trade (build_routes.py): tonnes added up on each stretch of the network -----
   const routeLines = scene.primitives.add(new C.PolylineCollection());
   const PASS = {suez: 'Suez', panama: 'Panama', malacca: 'Malacca', gibraltar: 'Gibraltar', babelmandeb: 'Bab el-Mandeb',
@@ -450,7 +421,7 @@
   });
 
   // ---- layer switches -------------------------------------------------------------------------------
-  const layers = {arcs: [arcs], route: [routeLines], flag: [flagPts, flagLabels], orbit: [orbitPts], fac: [facPts],
+  const layers = {route: [routeLines], flag: [flagPts, flagLabels], orbit: [orbitPts], fac: [facPts],
     ports: [portPts], chk: [chkPts, chkLabels]};
   Object.keys(layers).forEach((k) => {
     const box = $('L_' + k);
@@ -478,7 +449,7 @@
   atlas.materials.forEach((m, i) => { const o = document.createElement('option'); o.value = i; o.textContent = m.short; sel.appendChild(o); });
   function refresh() {
     const m = atlas.materials[state.mat];
-    recolor(); relabel(); rearc(); reroute(); refac();
+    recolor(); relabel(); reroute(); refac();
     $('tip').style.display = 'none';
     const s = state.stage === 'mined' ? m.mined_source : state.stage === 'refined' ? m.refined_source : null;
     const has = (m[state.stage] || []).length;
@@ -504,13 +475,11 @@
     const find = (k, iso) => { const r = (m[k] || []).find((x) => x[0] === iso); return r ? r[1] : null; };
     if (id.t === 'country') {
       const rows = [['Mined', find('mined', id.iso)], ['Refined', find('refined', id.iso)],
-        ['Reserves', find('reserves', id.iso)], ['Share of EU purchases', find('origins', id.iso)]].filter((r) => r[1] != null);
+        ['Reserves', find('reserves', id.iso)]].filter((r) => r[1] != null);
       return {title: id.name, kind: 'Country · ' + m.short,
         html: rows.length ? '<table>' + rows.map((r) => '<tr><td>' + r[0] + '</td><td>' + r[1] + '%</td></tr>').join('') + '</table>'
           : '<p>No share on file for this material.</p>'};
     }
-    if (id.t === 'arc') return {title: cname(id.iso) + ' → EU', kind: 'Trade · ' + m.short,
-      html: '<p>' + id.v + '% of what the EU buys, by value' + (m.year ? ', ' + m.year : '') + '.</p>'};
     if (id.t === 'route') {
       const r = routes.materials[m.label], top = id.who.map((j) => r.flows[j]);
       return {title: 'About ' + tn(id.v) + ' a year pass here', kind: 'Sea route, modelled · ' + m.short + ' · 2024',
