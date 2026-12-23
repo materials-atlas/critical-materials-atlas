@@ -25,6 +25,8 @@ import struct
 import fiona
 from shapely.geometry import shape, mapping
 
+from borders import crimea_to_ukraine      # Crimea is drawn in Ukraine: see borders.py
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ATLAS = os.path.dirname(HERE)
 OUT = os.path.join(HERE, 'data')
@@ -65,9 +67,14 @@ with fiona.open(shp) as src:
         g = shape(f['geometry'])
         feats.append({'type': 'Feature',
                       'properties': {'iso2': iso2, 'name': p.get('NAME_LONG') or p.get('NAME')},
-                      'geometry': rnd(mapping(g))})
+                      'geometry': g})
         if iso2:
             cent[iso2] = [round(p['LABEL_X'], 2), round(p['LABEL_Y'], 2), p.get('NAME_LONG') or p.get('NAME')]
+_ru = next(f for f in feats if f['properties']['iso2'] == 'RU')
+_ua = next(f for f in feats if f['properties']['iso2'] == 'UA')
+_ru['geometry'], _ua['geometry'] = crimea_to_ukraine(_ru['geometry'], _ua['geometry'])
+for f in feats:
+    f['geometry'] = rnd(mapping(f['geometry']))
 dump('countries.geojson', {'type': 'FeatureCollection', 'features': feats})
 
 # small places the 110m file has no shape for, but the atlas names as origins (label points only)

@@ -41,6 +41,13 @@ conflict data again on 23 December 2026).
 - **Mine areas seen from orbit** are mapped from satellite pictures; the product mined is not known from orbit.
 - **Armed conflict** covers the releases held when the data were built; the period is shown beside the layer.
 
+## Borders
+
+Natural Earth's default country file follows de facto control and draws Crimea as part of Russia. The globe
+does not: it follows the United Nations General Assembly (resolution 68/262 of 27 March 2014, on the
+territorial integrity of Ukraine) and draws Crimea inside Ukraine. `borders.py` makes the change and stops
+the build if it cannot.
+
 ## Not used
 
 Looked at and rejected: "Global Shipping Lanes" (Benden, Zenodo 6361763), CC BY-NC 4.0.

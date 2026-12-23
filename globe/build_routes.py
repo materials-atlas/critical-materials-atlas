@@ -32,6 +32,8 @@ from scipy.spatial import cKDTree
 from shapely.geometry import shape, Point
 from shapely.strtree import STRtree
 
+from borders import crimea_to_ukraine      # Crimea is drawn in Ukraine: see borders.py
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ATLAS = os.path.dirname(HERE)
 RAW = os.path.join(HERE, 'raw')
@@ -112,6 +114,7 @@ with fiona.open(shp) as src:
             continue
         poly[iso] = shape(f['geometry'])
         cent[iso] = (p['LABEL_X'], p['LABEL_Y'])
+poly['RU'], poly['UA'] = crimea_to_ukraine(poly['RU'], poly['UA'])
 atlas_cent = json.load(io.open(os.path.join(OUT, 'atlas.json'), encoding='utf-8'))['centroids']
 isos = list(poly)
 grown = [poly[i].buffer(0.3) for i in isos]
