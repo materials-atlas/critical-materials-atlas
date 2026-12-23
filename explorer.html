@@ -1034,6 +1034,14 @@ function renderGlobe(){
       try{ const ct=globeInstance.controls(); ct.autoRotate=true; ct.autoRotateSpeed=0.42; }catch(e){}   // gentle spin = first impression of the trade web
       fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(r=>r.json())
         .then(topo=>{ const feats=(window.topojson&&topo.objects)?topojson.feature(topo,topo.objects.countries).features:[];
+          // The world file follows de facto control and draws Crimea inside Russia. The atlas follows the UN General
+          // Assembly (resolution 68/262): Crimea is drawn in Ukraine, merged with it so that no border is left between them.
+          try{ const gs=topo.objects.countries.geometries, ru=gs.find(g=>parseInt(g.id,10)===643), ua=gs.find(g=>parseInt(g.id,10)===804);
+            const inBox=p=>{ const r=topojson.feature(topo,{type:'Polygon',arcs:p}).geometry.coordinates[0], x=r.reduce((t,c)=>t+c[0],0)/r.length, y=r.reduce((t,c)=>t+c[1],0)/r.length; return x>32.3&&x<36.8&&y>44.2&&y<46.3; };
+            const cr=(ru&&ua&&ru.type==='MultiPolygon')?ru.arcs.filter(inBox):[];
+            if(cr.length===1){ feats.find(f=>parseInt(f.id,10)===804).geometry=topojson.merge(topo,[ua,{type:'Polygon',arcs:cr[0]}]);
+              feats.find(f=>parseInt(f.id,10)===643).geometry=topojson.feature(topo,{type:'MultiPolygon',arcs:ru.arcs.filter(p=>p!==cr[0])}).geometry; }
+          }catch(e){ console.error(e); }
           globeInstance.polygonsData(feats).polygonCapColor(polyColor).polygonSideColor(()=>'rgba(0,0,0,0.05)').polygonStrokeColor(()=>'#5e7488').polygonAltitude(0.006); })
         .catch(()=>{});
     } else { globeInstance.polygonCapColor(polyColor); }
