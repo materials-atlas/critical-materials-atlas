@@ -9,7 +9,8 @@ the small JSON files the globe page loads (globe/data/).
     python globe/build_density.py
 
 Inputs
-  the atlas    out/data.json, out/satellite.json, raw/maus/maus_v2.gpkg, raw/jasansky/facilities.gpkg
+  the atlas    out/data.json, out/satellite.json, out/flows_2024.json, out/stockpiles.json,
+               raw/maus/maus_v2.gpkg, raw/jasansky/facilities.gpkg
   globe/raw/   countries, ports, airports, railways (Natural Earth), sea network (Eurostat SeaRoute),
                chokepoints (IMF PortWatch), armed conflict (UCDP). Licences: globe/SOURCES.md.
 Re-run after an atlas rebuild, or the globe shows old shares.
@@ -112,8 +113,41 @@ for m in d['materials']:
             rows.append([c, v])
         rec[k] = rows
     mats.append(rec)
+# ---- trade: each country's share of the world's exports and imports of each material ----------------
+# The atlas's reconciled trade (out/flows_<year>.json, tonnes). A flow with no tonnage on file is left out
+# of the shares; its weight in trade VALUE is kept (no_t_pct) so the page can say how much that is.
+TRADE_YEAR = 2024
+fl = json.load(io.open(os.path.join(ATLAS, 'out', 'flows_%d.json' % TRADE_YEAR), encoding='utf-8'))
+for rec in mats:
+    ex, im, tv, nv = {}, {}, 0.0, 0.0
+    for f in fl['materials'].get(rec['label']) or []:
+        v, q = f.get('value') or 0, f.get('qty') or 0
+        tv += v
+        if q <= 0:
+            nv += v
+            continue
+        ex[f['from']] = ex.get(f['from'], 0) + q
+        im[f['to']] = im.get(f['to'], 0) + q
+    world = sum(ex.values())
+
+    def shares(dct):
+        rows = [[c, round(100.0 * t / world, 1), int(round(t))] for c, t in dct.items()
+                if world and 100.0 * t / world >= 0.1]
+        missing.update(r[0] for r in rows if r[0] not in cent)
+        return sorted(rows, key=lambda r: -r[2])
+    rec['exports'], rec['imports'] = shares(ex), shares(im)
+    rec['trade'] = {'year': TRADE_YEAR, 'world_t': int(round(world)),
+                    'no_t_pct': round(100.0 * nv / tv, 1) if tv else 0}
+
+# ---- strategic stockpiles: what each holder publishes (the atlas's stockpiles page) ------------------
+sp = json.load(io.open(os.path.join(ATLAS, 'out', 'stockpiles.json'), encoding='utf-8'))
+sp_note = {m['label']: m for m in sp['materials']}
+for rec in mats:
+    n = sp_note.get(rec['label'])
+    rec['stock'], rec['stock_note'] = (n['buffer'], n['note']) if n else (None, None)
+
 dump('atlas.json', {'generated': d.get('generated'), 'headlineYear': d.get('headlineYear'),
-                    'centroids': cent, 'materials': mats})
+                    'trade_source': fl.get('source'), 'centroids': cent, 'materials': mats})
 print('country codes in the atlas with no place on the globe:', sorted(missing))
 
 # ---- mines seen from orbit: one point per mapped polygon (centre of its bounding box) ----------------
@@ -176,6 +210,11 @@ with fiona.open(ne('airports')) as src:                    # Natural Earth, publ
 pw = json.load(io.open(os.path.join(RAW, 'portwatch_chokepoints.json'), encoding='utf-8'))
 chokes = [[round(a['lon'], 3), round(a['lat'], 3), a['portname']] for a in (f['attributes'] for f in pw['features'])]
 INFRA = {'ports': ports, 'airports': airports, 'chokepoints': chokes}      # written below, with the conflict period
+# stockpile holders are drawn at their seat of government, so the marker does not sit on the country's share label
+SEATS = {'United States': (-77.04, 38.90), 'Japan': (139.69, 35.69), 'South Korea': (126.98, 37.57),
+         'China': (116.40, 39.90), 'European Union': (4.35, 50.85)}
+INFRA['stockpiles'] = [[SEATS[r['who'].split(' (')[0]][0], SEATS[r['who'].split(' (')[0]][1],
+                        r['who'], r['fact'], r['verdict']] for r in sp['regimes']]
 print('ports %d, airports %d, chokepoints %d' % (len(ports), len(airports), len(chokes)))
 
 # railways (Natural Earth, public domain): the main lines, thinned to what a globe can show
@@ -237,22 +276,63 @@ for name in sorted(n for n in os.listdir(RAW) if n.startswith('ucdp_candidate_')
     with io.open(os.path.join(RAW, name), encoding='utf-8-sig', newline='') as f:
         for r in csv.DictReader(f):
             ev[r['id']] = r
-cells, d0, d1 = {}, None, None
+# WHAT IS KEPT. The candidate releases hold every event that MAY be organised violence: a gang shooting in a
+# European town is in them. An armed conflict is something else, so two of the dataset's own fields are used:
+#   - code_status: UCDP marks an event "Clear" or "Check ..." (sides not identified, deaths or place unsure);
+#     only "Clear" events are kept;
+#   - dyad_new_id: the pair of sides. A pair is kept when its clear events add up to at least 25 deaths over
+#     the period held - the UCDP threshold for an active conflict, applied here to the period, not the year.
+ev_all = len(ev)
+ev = {k: r for k, r in ev.items() if r['code_status'] == 'Clear'}
+dyad_deaths = {}
+for r in ev.values():
+    dyad_deaths[r['dyad_new_id']] = dyad_deaths.get(r['dyad_new_id'], 0) + int(r['best'])
+ev = {k: r for k, r in ev.items() if dyad_deaths[r['dyad_new_id']] >= 25}
+# Each half-degree square carries: events, deaths, its country, the kind of violence that killed most there
+# (UCDP: 1 state-based, 2 non-state, 3 one-sided), the pairs of sides with most deaths there, and the same
+# counts month by month, so the page can show one month at a time.
+months = sorted({r['date_start'][:7] for r in ev.values()})
+mi = {m: k for k, m in enumerate(months)}
+cells, dy, d0, d1 = {}, {}, None, None
 for r in ev.values():
     try:
         la, lo = float(r['latitude']), float(r['longitude'])
     except ValueError:
         continue
+    n, typ, did = int(r['best']), int(r['type_of_violence']), r['dyad_new_id']
     key = (math.floor(lo * 2) / 2 + 0.25, math.floor(la * 2) / 2 + 0.25)
-    c = cells.setdefault(key, [0, 0, {}])
-    c[0] += 1
-    c[1] += int(r['best'])
-    c[2][r['country']] = c[2].get(r['country'], 0) + 1
+    c = cells.setdefault(key, {'n': 0, 'd': 0, 'country': {}, 'type': {}, 'dy': {}, 'm': {}})
+    c['n'] += 1
+    c['d'] += n
+    c['country'][r['country']] = c['country'].get(r['country'], 0) + 1
+    t = c['type'].setdefault(typ, [0, 0])
+    t[0] += n
+    t[1] += 1
+    q = c['dy'].setdefault(did, [0, 0])
+    q[0] += n
+    q[1] += 1
+    w = c['m'].setdefault(mi[r['date_start'][:7]], [0, 0])
+    w[0] += 1
+    w[1] += n
+    g = dy.setdefault(did, {'name': r['dyad_name'], 'type': typ, 'n': 0, 'd': 0})
+    g['n'] += 1
+    g['d'] += n
     a = b = r['date_start'][:10]
     d0 = a if d0 is None or a < d0 else d0
     d1 = b if d1 is None or b > d1 else d1
-conf = [[k[0], k[1], v[0], v[1], max(v[2], key=v[2].get)] for k, v in sorted(cells.items())]
-dump('conflict.json', {'from': d0, 'to': d1, 'events': len(ev), 'cells': conf})
+used, dyads, conf = {}, [], []
+for k, v in sorted(cells.items()):
+    top = sorted(v['dy'], key=lambda x: (-v['dy'][x][0], -v['dy'][x][1], x))[:3]
+    for x in top:
+        if x not in used:
+            used[x] = len(dyads)
+            dyads.append([dy[x]['name'], dy[x]['type'], dy[x]['n'], dy[x]['d']])
+    kind = max(v['type'], key=lambda x: (v['type'][x][0], v['type'][x][1]))
+    conf.append([k[0], k[1], v['n'], v['d'], max(v['country'], key=v['country'].get), kind,
+                 [used[x] for x in top], [[m, w[0], w[1]] for m, w in sorted(v['m'].items())]])
+dump('conflict.json', {'from': d0, 'to': d1, 'months': months, 'events': len(ev), 'events_in_releases': ev_all,
+                       'min_deaths': 25, 'dyads': dyads, 'cells': conf})
 INFRA['conflict'] = {'from': d0, 'to': d1}
 dump('infra.json', INFRA)
-print('conflict: %d events %s to %s, %d cells, %d deaths (best estimate)' % (len(ev), d0, d1, len(conf), sum(c[3] for c in conf)))
+print('conflict: %d of %d events kept, %s to %s, %d cells, %d deaths (best estimate)' % (len(ev), ev_all, d0, d1, len(conf), sum(c[3] for c in conf)))
+print('conflict: %d months, %d pairs of sides named' % (len(months), len(dyads)))

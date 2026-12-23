@@ -40,6 +40,10 @@ conflict data again on 23 December 2026).
   the check on the modelled routes.
 - **Mine areas seen from orbit** are mapped from satellite pictures; the product mined is not known from orbit.
 - **Armed conflict** covers the releases held when the data were built; the period is shown beside the layer.
+  The releases hold every event that may be organised violence, a gang shooting in a European town included.
+  The layer keeps the events the dataset marks `Clear` (not the `Check ...` ones, where the sides, the deaths
+  or the place are unsure), and only between sides whose clear events add up to at least 25 deaths over the
+  period: the UCDP threshold for an active conflict, applied to the period held instead of the calendar year.
 
 ## Borders
 
