@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/globe">
+<title>The atlas on a globe · Critical Materials Atlas</title>
+<meta name="description" content="Every material of the atlas on one globe: each country's share of world mining, refining and reserves, where the EU buys, modelled sea routes of world trade, mines seen from orbit, ports, railways and sea chokepoints.">
+<meta property="og:title" content="The atlas on a globe">
+<meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css"><script src="assets/nav.js" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.124.0/Build/Cesium/Widgets/widgets.css">
+<style>
+  html,body{height:100%}
+  body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+  .topbar{flex:none}
+  #main{flex:1;min-height:0;position:relative;overflow:hidden;font-size:14px;line-height:1.45;color:#e9f4f2;background:#050d10;
+    --gbg:#050d10; --gpanel:rgba(9,26,31,.92); --gline:rgba(127,210,200,.18);
+    --gink:#e9f4f2; --gink2:#a9c3bf; --gmut:#7f9d99; --gteal:#2bb8a8; --gteal-hi:#7ff5e1}
+  #main *{box-sizing:border-box}
+  #main a{color:var(--gteal-hi)}
+  #globe{position:absolute;inset:0}
+  #main .panel{position:absolute;background:var(--gpanel);border:1px solid var(--gline);border-radius:10px;
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px 16px}
+  #left{top:14px;left:14px;width:300px;max-height:calc(100% - 28px);overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(127,210,200,.35) transparent}
+  #info{right:14px;bottom:34px;width:320px;display:none}
+  #left h1{font-family:inherit;font-weight:700;font-size:16px;line-height:1.3;margin:0 0 4px;letter-spacing:.01em;color:var(--gink)}
+  #left .sub{color:var(--gink2);font-size:12.5px;margin:0 0 12px}
+  #left h2{font-family:inherit;font-weight:600;font-size:11px;line-height:1.4;text-transform:uppercase;letter-spacing:.09em;color:var(--gmut);
+    margin:14px 0 6px;padding:0;border:0}
+  #left select{width:100%;background:#0c2228;color:var(--gink);border:1px solid var(--gline);border-radius:6px;
+    padding:7px 8px;font:inherit}
+  #main .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;margin-top:8px}
+  #main .seg button{background:#0c2228;color:var(--gink2);border:1px solid var(--gline);border-radius:6px;
+    padding:6px 4px;font:inherit;font-size:12.5px;cursor:pointer}
+  #main .seg button[aria-pressed="true"]{background:var(--gteal);border-color:var(--gteal);color:#04201c;font-weight:600}
+  #left label.row{display:flex;align-items:center;gap:8px;padding:3px 0;cursor:pointer;color:var(--gink2)}
+  #left label.row input{accent-color:var(--gteal);width:15px;height:15px;margin:0;flex:none}
+  #left label.row .dot{width:9px;height:9px;border-radius:50%;flex:none}
+  #left label.row .n{margin-left:auto;padding-left:6px;white-space:nowrap;color:var(--gmut);font-size:12px;font-variant-numeric:tabular-nums}
+  #left .ramp{height:8px;border-radius:4px;margin:8px 0 3px;background:linear-gradient(90deg,#1f5a5c,#7ff5e1)}
+  #left .rampl{display:flex;justify-content:space-between;color:var(--gmut);font-size:11px}
+  #left .src{color:var(--gmut);font-size:11.5px;margin-top:8px}
+  #left .gnote{color:var(--gmut);font-size:11.5px;margin:.2rem 0 .4rem}
+  #left details>summary{cursor:pointer;color:var(--gink2);font-size:12.5px;margin-top:12px;padding-top:10px;border-top:1px solid var(--gline)}
+  #left details.srcs ul{margin:8px 0 0;padding-left:16px;color:var(--gmut);font-size:11.5px}
+  #left details.srcs li{margin:0 0 6px}
+  #info h3{margin:0 0 2px;font-size:15px;color:var(--gink)}
+  #info .k{color:var(--gmut);font-size:12px;margin-bottom:8px}
+  #info p{margin:6px 0;color:var(--gink2)}
+  #info table{border-collapse:collapse;width:100%;margin:6px 0 0;font-size:inherit}
+  #info td{padding:2px 0;color:var(--gink2);border:0} #info td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--gink)}
+  #info .btns{display:flex;gap:8px;margin-top:10px}
+  #info button{background:var(--gteal);border:0;border-radius:6px;color:#04201c;font:inherit;font-weight:600;
+    padding:7px 10px;cursor:pointer}
+  #info button.ghost{background:transparent;border:1px solid var(--gline);color:var(--gink2);font-weight:400}
+  #tip{position:absolute;pointer-events:none;background:rgba(5,16,19,.95);border:1px solid var(--gline);
+    border-radius:6px;padding:5px 8px;font-size:12.5px;display:none;max-width:280px;z-index:5}
+  #load{position:absolute;inset:0;display:grid;place-items:center;color:var(--gink2);background:var(--gbg);z-index:9}
+  #main .cesium-viewer-bottom{left:auto;right:10px;bottom:4px;text-align:right}
+  #main .cesium-widget-credits{opacity:.75}
+  /* phone: the globe above, the controls in a sheet below it */
+  @media (max-width:720px){
+    #globe{inset:0 0 auto 0;height:54%}
+    #left{top:54%;bottom:0;left:0;right:0;width:auto;max-height:none;border-radius:12px 12px 0 0;border-width:1px 0 0}
+    #info{left:8px;right:8px;top:8px;bottom:auto;width:auto;max-height:50%;overflow:auto}
+    #left .sub{display:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap">
+  <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+</div></header>
+<main id="main">
+<div id="globe"></div>
+<div id="load">Loading the globe&hellip;</div>
+
+<div id="left" class="panel">
+  <h1>The atlas on a globe</h1>
+  <p class="sub">Choose a material. The countries light up by their share of the world&rsquo;s mining, refining or reserves. Turn the globe, and click anything for its figures.</p>
+
+  <h2>Material</h2>
+  <select id="mat" aria-label="Material"></select>
+  <div class="seg" id="stage" role="group" aria-label="What the countries show">
+    <button data-s="mined" aria-pressed="true">Mined</button>
+    <button data-s="refined" aria-pressed="false">Refined</button>
+    <button data-s="reserves" aria-pressed="false">Reserves</button>
+  </div>
+  <div class="ramp"></div>
+  <div class="rampl"><span>small share</span><span>large share of the world</span></div>
+  <div class="src" id="src"></div>
+
+  <details id="more" open><summary>Layers and sources</summary>
+  <h2>Trade</h2>
+  <label class="row"><input type="checkbox" id="L_arcs" checked><span class="dot" style="background:#f4f1d0"></span>Where the EU buys it<span class="n" id="N_arcs"></span></label>
+  <label class="row"><input type="checkbox" id="L_route" checked><span class="dot" style="background:#ffc857"></span>Sea routes of world trade<span class="n" id="N_route"></span></label>
+  <p class="gnote" id="routeNote">Modelled: each of the largest 2024 flows follows the shortest sea path between the exporter&rsquo;s and the importer&rsquo;s main ports. Thicker = more tonnes. Not ship tracks.</p>
+
+  <h2>Mines</h2>
+  <label class="row"><input type="checkbox" id="L_flag" checked><span class="dot" style="background:#fff;box-shadow:0 0 0 2px #2bb8a8"></span>Flagship mines<span class="n" id="N_flag"></span></label>
+  <label class="row"><input type="checkbox" id="L_orbit" checked><span class="dot" style="background:#f59e42"></span>Mine areas seen from orbit<span class="n" id="N_orbit"></span></label>
+  <label class="row"><input type="checkbox" id="L_fac"><span class="dot" style="background:#e879f9"></span>Mines, product named<span class="n" id="N_fac"></span></label>
+
+  <h2>Transport</h2>
+  <label class="row"><input type="checkbox" id="L_ports"><span class="dot" style="background:#7aa7ff"></span>Ports<span class="n" id="N_ports"></span></label>
+  <label class="row"><input type="checkbox" id="L_lanes"><span class="dot" style="background:#4f7fd6"></span>Sea network (every possible path)<span class="n" id="N_lanes"></span></label>
+  <label class="row"><input type="checkbox" id="L_dens"><span class="dot" style="background:#bfe9ff"></span>Ship traffic, recorded 2015&ndash;2021<span class="n" id="N_dens"></span></label>
+  <label class="row"><input type="checkbox" id="L_chk"><span class="dot" style="background:#ff6b6b"></span>Sea chokepoints<span class="n" id="N_chk"></span></label>
+  <label class="row"><input type="checkbox" id="L_rail"><span class="dot" style="background:#e0c07a"></span>Railways<span class="n" id="N_rail"></span></label>
+  <label class="row"><input type="checkbox" id="L_air"><span class="dot" style="background:#cbd5e1"></span>Airports<span class="n" id="N_air"></span></label>
+
+  <h2>Security</h2>
+  <label class="row"><input type="checkbox" id="L_conf"><span class="dot" style="background:#ff2d75"></span>Armed conflict<span class="n" id="N_conf"></span></label>
+
+  <h2>Background</h2>
+  <div class="seg" id="base" role="group" aria-label="Background">
+    <button data-b="map" aria-pressed="true">Map</button>
+    <button data-b="sat" aria-pressed="false">Satellite</button>
+  </div>
+
+  <details class="srcs"><summary>Sources and licences</summary>
+  <ul>
+    <li>Shares of mining, refining and reserves, and where the EU buys: the atlas&rsquo;s own stores, as on the <a href="explorer">explorer</a>. The source of each series is named under the colour scale.</li>
+    <li>Sea routes of world trade: the atlas&rsquo;s reconciled trade for 2024, in tonnes, routed by the atlas on the sea network below. Modelled paths, not ship tracks.</li>
+    <li>Sea network: <a href="https://github.com/eurostat/searoute" target="_blank" rel="noopener">Eurostat SeaRoute</a> maritime network, 100 km version, EUPL-1.2. The network file this page loads is derived from it and is passed on under the same licence.</li>
+    <li>Sea chokepoints and port sizes: Source: International Monetary Fund, <a href="https://portwatch.imf.org" target="_blank" rel="noopener">PortWatch</a>. Only names and places are shown; each port&rsquo;s share of its country&rsquo;s sea trade is used to choose the country&rsquo;s main port.</li>
+    <li>Ship traffic: World Bank, <a href="https://datacatalog.worldbank.org/search/dataset/0037580" target="_blank" rel="noopener">Global Shipping Traffic Density</a>, commercial ships, positions recorded from January 2015 to February 2021, CC BY 4.0. Averaged here to cells of about 14 km and drawn on a log scale.</li>
+    <li>Countries, ports, airports, railways: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>, public domain.</li>
+    <li>Armed conflict: <a href="https://ucdp.uu.se/downloads/" target="_blank" rel="noopener">UCDP Candidate Events Dataset</a>, monthly releases, CC BY 4.0. Hegre, H&aring;vard, Mihai Croicu, Kristine Eck and Stina H&ouml;gbladh (2020), Introducing the UCDP Candidate Events Dataset, <i>Research &amp; Politics</i>. Events are added up on half-degree squares; the counts are provisional.</li>
+    <li>Mine areas seen from orbit: Maus et al. (2022), global-scale mining polygons, version 2, <a href="https://doi.pangaea.de/10.1594/PANGAEA.942325" target="_blank" rel="noopener">PANGAEA</a>, CC BY-SA 4.0. The points this page loads are derived from it and are passed on under the same licence.</li>
+    <li>Mines with a named product: Jasansky et al. (2023), an open database on global coal and metal mine production, <i>Scientific Data</i>, CC BY 4.0.</li>
+    <li>Satellite picture: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY-NC-SA 4.0.</li>
+    <li>Globe engine: <a href="https://cesium.com/platform/cesiumjs/" target="_blank" rel="noopener">CesiumJS</a>, Apache 2.0.</li>
+  </ul>
+  </details>
+  </details>
+</div>
+
+<div id="info" class="panel" aria-live="polite"></div>
+<div id="tip"></div>
+<noscript><p style="position:absolute;inset:0;display:grid;place-items:center;margin:0">The globe needs JavaScript. The same figures are on the <a href="explorer">explorer</a>.</p></noscript>
+</main>
+
+<script>window.CESIUM_BASE_URL = 'https://cdn.jsdelivr.net/npm/cesium@1.124.0/Build/Cesium/';</script>
+<script src="https://cdn.jsdelivr.net/npm/cesium@1.124.0/Build/Cesium/Cesium.js"></script>
+<script>
+(async function () {
+  const C = Cesium;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const css = (hex, a) => C.Color.fromCssColorString(hex).withAlpha(a == null ? 1 : a);
+
+  // ---- the globe: draws only when something changes, nothing at rest --------------------------------
+  const viewer = new C.Viewer('globe', {
+    baseLayer: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false,
+    navigationHelpButton: false, animation: false, timeline: false, fullscreenButton: false,
+    infoBox: false, selectionIndicator: false, skyBox: false,
+    terrainProvider: new C.EllipsoidTerrainProvider(),
+    requestRenderMode: true, maximumRenderTimeChange: Infinity, msaaSamples: 1,
+    orderIndependentTranslucency: false
+  });
+  const scene = viewer.scene;
+  scene.backgroundColor = css('#050d10');
+  scene.globe.baseColor = css('#0a1f25');
+  scene.globe.enableLighting = false;
+  if (scene.sun) scene.sun.show = false;
+  if (scene.moon) scene.moon.show = false;
+  scene.screenSpaceCameraController.minimumZoomDistance = 1500;
+  scene.screenSpaceCameraController.maximumZoomDistance = 4.2e7;
+  // The frame drawn right after new label letters are made comes out without the globe (seen in testing),
+  // so every change is followed by three more frames. At rest nothing is drawn.
+  let settle = 0;
+  const redraw = () => { settle = 3; scene.requestRender(); };
+  scene.postRender.addEventListener(() => { if (settle > 0) { settle--; scene.requestRender(); } });
+  viewer.camera.moveEnd.addEventListener(redraw);
+
+  const sat = viewer.imageryLayers.addImageryProvider(new C.UrlTemplateImageryProvider({
+    url: 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg',
+    maximumLevel: 14,
+    credit: new C.Credit('<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)', true)
+  }));
+  sat.show = false;
+
+  // ---- data -----------------------------------------------------------------------------------------
+  const get = (f) => fetch('globe/data/' + f).then((r) => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
+  const [world, atlas, orbit, fac, flag, infra] = await Promise.all(
+    ['countries.geojson', 'atlas.json', 'mines_orbit.json', 'facilities.json', 'flagship.json', 'infra.json'].map(get));
+  const routes = await get('routes.json');
+  const cent = atlas.centroids;
+  const cname = (c) => (cent[c] ? cent[c][2] : c);
+
+  const state = {mat: 0, stage: 'mined', base: 'map'};
+  const nf = (n) => n.toLocaleString('en');
+
+  // ---- countries: one batch, recoloured in place ----------------------------------------------------
+  const instIds = {};            // iso2 -> [instance ids]
+  const instances = [];
+  const borders = scene.primitives.add(new C.PolylineCollection());
+  const borderMat = C.Material.fromType('Color', {color: css('#7fd2c8', 0.28)});
+  world.features.forEach((f, fi) => {
+    const iso = f.properties.iso2 || ('_' + fi);
+    const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+    polys.forEach((rings, k) => {
+      const toPos = (ring) => C.Cartesian3.fromDegreesArray(ring.flat());
+      const hier = new C.PolygonHierarchy(toPos(rings[0]), rings.slice(1).map((h) => new C.PolygonHierarchy(toPos(h))));
+      const id = {t: 'country', iso: iso, name: f.properties.name, k: iso + '#' + k};
+      (instIds[iso] = instIds[iso] || []).push(id);
+      instances.push(new C.GeometryInstance({
+        id: id,
+        geometry: new C.PolygonGeometry({polygonHierarchy: hier, height: 0,
+          vertexFormat: C.PerInstanceColorAppearance.FLAT_VERTEX_FORMAT}),
+        attributes: {color: C.ColorGeometryInstanceAttribute.fromColor(css('#14323a', 1))}
+      }));
+      borders.add({positions: C.Cartesian3.fromDegreesArrayHeights(rings[0].flatMap((p) => [p[0], p[1], 1500])),
+        width: 1, material: borderMat});
+    });
+  });
+  const land = scene.primitives.add(new C.Primitive({
+    geometryInstances: instances, asynchronous: false,
+    // not 'translucent': that would sort it among the points and labels and paint over them
+    appearance: new C.PerInstanceColorAppearance({flat: true, translucent: false,
+      renderState: {depthTest: {enabled: true}, depthMask: false, blending: C.BlendingState.ALPHA_BLEND}})
+  }));
+  scene.primitives.lowerToBottom(land);
+
+  const LOW = css('#1f5a5c'), HIGH = css('#7ff5e1');
+  function shareColor(v, a) {
+    const t = Math.max(0.04, Math.min(1, Math.sqrt(v / 100)));
+    return C.Color.lerp(LOW, HIGH, t, new C.Color()).withAlpha(a);
+  }
+  // on the satellite picture the fill fades as the camera comes down: 1 above 5,000 km, 0 below 600 km
+  function fillK() {
+    if (state.base !== 'sat') return 1;
+    const h = viewer.camera.positionCartographic.height;
+    return Math.round(10 * Math.max(0, Math.min(1, (h - 6e5) / (5e6 - 6e5)))) / 10;
+  }
+  let fillNow = 1;
+  scene.preRender.addEventListener(() => { if (state.base === 'sat' && fillK() !== fillNow) recolor(); });
+  function recolor() {
+    if (!land.ready) { const off = scene.postRender.addEventListener(() => { if (land.ready) { off(); recolor(); } }); redraw(); return; }
+    const m = atlas.materials[state.mat];
+    const share = {};
+    (m[state.stage] || []).forEach(([c, v]) => { share[c] = v; });
+    const satOn = state.base === 'sat';
+    const k = fillNow = fillK();
+    const baseCol = satOn ? css('#14323a', k >= 0.3 ? 0.02 : 0) : css('#14323a', 1);
+    Object.keys(instIds).forEach((iso) => {
+      const col = share[iso] != null ? shareColor(share[iso], satOn ? 0.5 * k : 0.96) : baseCol;
+      const val = C.ColorGeometryInstanceAttribute.toValue(col);
+      instIds[iso].forEach((id) => { land.getGeometryInstanceAttributes(id).color = val; });
+    });
+    redraw();
+  }
+
+  // ---- labels for the countries that carry the selected stage ---------------------------------------
+  const shareLabels = scene.primitives.add(new C.LabelCollection());
+  function labelStyle(extra) {
+    return Object.assign({font: '600 13px system-ui, sans-serif', fillColor: C.Color.WHITE,
+      outlineColor: css('#04141a'), outlineWidth: 3, style: C.LabelStyle.FILL_AND_OUTLINE,
+      horizontalOrigin: C.HorizontalOrigin.CENTER, verticalOrigin: C.VerticalOrigin.CENTER,
+      disableDepthTestDistance: Number.POSITIVE_INFINITY}, extra || {});
+  }
+  const occl = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, viewer.camera.positionWC);
+  const whole = [];   // batches drawn whole: a label or marker behind the globe is switched off, not cut in half
+  scene.preRender.addEventListener(() => {
+    occl.cameraPosition = viewer.camera.positionWC;
+    whole.forEach((col) => {
+      if (!col.show) return;
+      for (let i = 0; i < col.length; i++) { const l = col.get(i), v = occl.isPointVisible(l.position); if (l.show !== v) l.show = v; }
+    });
+  });
+  whole.push(shareLabels);
+  function relabel() {
+    shareLabels.removeAll();
+    const m = atlas.materials[state.mat];
+    (m[state.stage] || []).slice().sort((a, b) => b[1] - a[1]).slice(0, 6).forEach(([c, v]) => {
+      if (!cent[c]) return;
+      shareLabels.add(labelStyle({position: C.Cartesian3.fromDegrees(cent[c][0], cent[c][1], 3000),
+        text: cname(c) + '  ' + (v >= 10 ? Math.round(v) : v) + '%', id: {t: 'country', iso: c, name: cname(c)}}));
+    });
+  }
+
+  // ---- trade arcs: where the EU buys the selected material ------------------------------------------
+  const arcs = scene.primitives.add(new C.PolylineCollection());
+  const EU = cent.EU;
+  function arcPositions(a, b) {
+    const s = C.Cartographic.fromDegrees(a[0], a[1]), e = C.Cartographic.fromDegrees(b[0], b[1]);
+    const g = new C.EllipsoidGeodesic(s, e);
+    const peak = Math.min(1.6e6, Math.max(6e4, g.surfaceDistance * 0.18));
+    const out = [], N = 64;
+    for (let i = 0; i <= N; i++) {
+      const t = i / N, p = g.interpolateUsingFraction(t);
+      out.push(C.Cartesian3.fromRadians(p.longitude, p.latitude, 4000 + Math.sin(Math.PI * t) * peak));
+    }
+    return out;
+  }
+  function rearc() {
+    arcs.removeAll();
+    const m = atlas.materials[state.mat];
+    let n = 0;
+    (m.origins || []).forEach(([c, v]) => {
+      if (!cent[c] || v < 0.5) return;
+      n++;
+      arcs.add({positions: arcPositions(cent[c], EU), width: 3 + 6 * Math.sqrt(v / 100),
+        material: C.Material.fromType('PolylineGlow', {color: css('#f4f1d0', 0.5 + 0.5 * Math.sqrt(v / 100)), glowPower: 0.22}),
+        id: {t: 'arc', iso: c, v: v}});
+    });
+    $('N_arcs').textContent = n ? n + ' origins' : 'none on file';
+  }
+
+  // ---- sea routes of world trade (build_routes.py): tonnes added up on each stretch of the network -----
+  const routeLines = scene.primitives.add(new C.PolylineCollection());
+  const PASS = {suez: 'Suez', panama: 'Panama', malacca: 'Malacca', gibraltar: 'Gibraltar', babelmandeb: 'Bab el-Mandeb',
+    dover: 'Dover Strait', magellan: 'Strait of Magellan', kiel: 'Kiel Canal', corinth: 'Corinth Canal', bering: 'Bering Strait'};
+  const tn = (t) => t >= 1e6 ? (t / 1e6).toFixed(t >= 1e7 ? 0 : 1) + ' million t' : t >= 1e3 ? Math.round(t / 1e3) + ' thousand t' : Math.round(t) + ' t';
+  function reroute() {
+    routeLines.removeAll();
+    const m = atlas.materials[state.mat], r = routes.materials[m.label];
+    if (!r || !r.edges.length) { $('N_route').textContent = 'none on file'; return; }
+    const tmax = Math.max(...r.edges.map((e) => e[1]));
+    r.edges.forEach(([i, t, who]) => {
+      const k = Math.sqrt(t / tmax);
+      routeLines.add({positions: C.Cartesian3.fromDegreesArrayHeights(routes.edges[i].flatMap((v, j) => j % 2 ? [v, 3000] : [v])),
+        width: 1.2 + 7 * k, material: C.Material.fromType('Color', {color: css('#ffc857', 0.3 + 0.65 * k)}),
+        id: {t: 'route', i: i, v: t, who: who}});
+    });
+    const sea = r.shown_t - r.overland_t - r.unplaced_t;
+    $('N_route').textContent = r.flows.length + ' flows';
+    $('routeNote').innerHTML = 'Modelled: the largest 2024 flows, ' + Math.round(100 * sea / r.world_t) + '% of world tonnes, each on the shortest sea path ' +
+      'between the exporter&rsquo;s and the importer&rsquo;s main ports' + (r.overland_t ? '; ' + Math.round(100 * r.overland_t / r.world_t) + '% goes between neighbours, overland, and is not drawn' : '') +
+      '. Thicker = more tonnes. Not ship tracks.' + (m.label === 'cokingcoal' ? ' <b>Includes steam coal:</b> world trade has one code for all bituminous coal.' : '') +
+      (/(gallium|germanium|hafnium)/i.test(m.label) ? ' <b>A shared customs code:</b> these flows are the basket of several minor metals.' : '');
+  }
+
+  // ---- points: one batch per layer ------------------------------------------------------------------
+  const fade = new C.NearFarScalar(2e5, 1.6, 2.2e7, 0.55);
+  const orbitPts = scene.primitives.add(new C.PointPrimitiveCollection());
+  orbit.forEach((r, i) => {
+    orbitPts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]), pixelSize: Math.min(9, 2.2 + Math.sqrt(r[2]) * 0.55),
+      color: css('#f59e42', 0.72), scaleByDistance: fade, id: {t: 'orbit', i: i}});
+  });
+
+  const FAC_KEYS = [[/rare-earth/i, /rare earth|monazite/i], [/lithium/i, /lithium|spodumene/i], [/cobalt/i, /cobalt/i],
+    [/nickel/i, /nickel/i], [/copper/i, /copper|coper/i], [/manganese/i, /mangan/i], [/bauxite/i, /bauxite/i],
+    [/platinum/i, /platinum|pgm/i], [/palladium/i, /palladium|pgm/i], [/niobium/i, /niob/i],
+    [/titanium/i, /ilmenite|rutile|leucoxene|titanium/i], [/coking coal/i, /coking|metallurgical coa/i],
+    [/phosph/i, /phosph/i], [/fluorspar/i, /fluorspar/i], [/antimony/i, /antimony/i], [/gallium/i, /gallium/i]];
+  const facPts = scene.primitives.add(new C.PointPrimitiveCollection());
+  const facPrims = fac.map((r, i) => facPts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]), pixelSize: 4,
+    color: css('#e879f9', 0.75), scaleByDistance: fade, disableDepthTestDistance: Number.POSITIVE_INFINITY, id: {t: 'fac', i: i}}));
+  whole.push(facPts);
+  function refac() {
+    const title = atlas.materials[state.mat].title;
+    const hit = FAC_KEYS.find(([m]) => m.test(title));
+    let n = 0;
+    fac.forEach((r, i) => {
+      const on = hit && hit[1].test((r[4] || '') + ' ' + (r[3] || ''));
+      if (on) n++;
+      facPrims[i].color = on ? css('#fde047', 1) : css('#e879f9', hit ? 0.28 : 0.75);
+      facPrims[i].pixelSize = on ? 8 : 4;
+      facPrims[i].outlineWidth = on ? 1.5 : 0;
+      facPrims[i].outlineColor = css('#3a2c00', 1);
+    });
+    $('N_fac').textContent = hit ? nf(n) + ' match' : nf(fac.length);
+  }
+
+  const flagPts = scene.primitives.add(new C.PointPrimitiveCollection());
+  const flagLabels = scene.primitives.add(new C.LabelCollection());
+  whole.push(flagLabels, flagPts);
+  flag.forEach((r, i) => {
+    const pos = C.Cartesian3.fromDegrees(r.lon, r.lat, 500);
+    flagPts.add({position: pos, pixelSize: 9, color: C.Color.WHITE, outlineColor: css('#2bb8a8'), outlineWidth: 3,
+      disableDepthTestDistance: Number.POSITIVE_INFINITY, id: {t: 'flag', i: i}});
+    flagLabels.add(labelStyle({position: pos, text: r.name, font: '12px system-ui, sans-serif', showBackground: true, backgroundColor: css('#04141a', 0.72), backgroundPadding: new C.Cartesian2(5, 3), 
+      horizontalOrigin: C.HorizontalOrigin.LEFT, pixelOffset: new C.Cartesian2(13, 0),
+      distanceDisplayCondition: new C.DistanceDisplayCondition(0, 9e6), id: {t: 'flag', i: i}}));
+  });
+
+  const portPts = scene.primitives.add(new C.PointPrimitiveCollection());
+  infra.ports.forEach((r, i) => portPts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]), pixelSize: 5,
+    color: css('#7aa7ff', 0.9), outlineColor: css('#0b1f3f'), outlineWidth: 1, scaleByDistance: fade, disableDepthTestDistance: Number.POSITIVE_INFINITY, id: {t: 'port', i: i}}));
+  whole.push(portPts);
+
+  // every line of a layer in ONE piece of geometry: one draw call, whatever the number of lines
+  function lineBatch(lines, h, color) {
+    let n = 0; lines.forEach((l) => { n += l.length / 2; });
+    const pos = new Float64Array(n * 3), idx = new Uint32Array((n - lines.length) * 2), c = new C.Cartesian3();
+    let p = 0, q = 0;
+    lines.forEach((l) => {
+      for (let j = 0; j < l.length; j += 2) {
+        C.Cartesian3.fromDegrees(l[j], l[j + 1], h, C.Ellipsoid.WGS84, c);
+        pos[3 * p] = c.x; pos[3 * p + 1] = c.y; pos[3 * p + 2] = c.z;
+        if (j) { idx[q++] = p - 1; idx[q++] = p; }
+        p++;
+      }
+    });
+    const geom = new C.Geometry({
+      attributes: {position: new C.GeometryAttribute({componentDatatype: C.ComponentDatatype.DOUBLE, componentsPerAttribute: 3, values: pos})},
+      indices: idx, primitiveType: C.PrimitiveType.LINES, boundingSphere: C.BoundingSphere.fromVertices(pos)});
+    return scene.primitives.add(new C.Primitive({
+      geometryInstances: new C.GeometryInstance({geometry: geom, attributes: {color: C.ColorGeometryInstanceAttribute.fromColor(color)}}),
+      asynchronous: false, allowPicking: false,
+      appearance: new C.PerInstanceColorAppearance({flat: true, translucent: false,
+        renderState: {depthTest: {enabled: true}, depthMask: false, blending: C.BlendingState.ALPHA_BLEND}})}));
+  }
+  let air = [], conf = {cells: []};
+  const lazy = {
+    lanes: async () => [lineBatch(await get('lanes.json'), 2500, css('#4f7fd6', 0.75))],
+    rail: async () => [lineBatch(await get('rail.json'), 1500, css('#e0c07a', 0.85))],
+    dens: async () => {      // World Bank Global Shipping Traffic Density (CC BY 4.0), built by build_density.py
+      const e = await get('shipdensity.json');
+      const prov = await C.SingleTileImageryProvider.fromUrl('globe/data/shipdensity.png',
+        {rectangle: C.Rectangle.fromDegrees(e.west, e.south, e.east, e.north),
+         credit: new C.Credit('Ship traffic: World Bank, Global Shipping Traffic Density, CC BY 4.0', true)});
+      const lay = viewer.imageryLayers.addImageryProvider(prov);
+      return [lay];
+    },
+    air: async () => {
+      air = infra.airports;
+      const pts = scene.primitives.add(new C.PointPrimitiveCollection());
+      air.forEach((r, i) => pts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]), pixelSize: r[4] === 'major' ? 6 : 4,
+        color: css('#cbd5e1', 0.95), outlineColor: css('#1b2530'), outlineWidth: 1, scaleByDistance: fade,
+        disableDepthTestDistance: Number.POSITIVE_INFINITY, id: {t: 'air', i: i}}));
+      whole.push(pts);
+      return [pts];
+    },
+    conf: async () => {
+      conf = await get('conflict.json');
+      const pts = scene.primitives.add(new C.PointPrimitiveCollection());
+      conf.cells.forEach((r, i) => pts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]),
+        pixelSize: Math.min(22, 3.5 + Math.sqrt(r[3]) * 0.35), color: css('#ff2d75', 0.55), outlineColor: css('#ffd0df', 0.9), outlineWidth: 1,
+        scaleByDistance: new C.NearFarScalar(2e5, 2.2, 2.2e7, 0.7), disableDepthTestDistance: Number.POSITIVE_INFINITY, id: {t: 'conf', i: i}}));
+      whole.push(pts);
+      return [pts];
+    }
+  };
+
+  const chkPts = scene.primitives.add(new C.PointPrimitiveCollection());
+  const chkLabels = scene.primitives.add(new C.LabelCollection());
+  whole.push(chkLabels, chkPts);
+  infra.chokepoints.forEach((r, i) => {
+    const pos = C.Cartesian3.fromDegrees(r[0], r[1], 500);
+    chkPts.add({position: pos, pixelSize: 10, color: css('#ff6b6b'), outlineColor: C.Color.WHITE, outlineWidth: 1.5, disableDepthTestDistance: Number.POSITIVE_INFINITY, id: {t: 'chk', i: i}});
+    chkLabels.add(labelStyle({position: pos, text: r[2], font: '12px system-ui, sans-serif', showBackground: true, backgroundColor: css('#04141a', 0.72), backgroundPadding: new C.Cartesian2(5, 3), 
+      horizontalOrigin: C.HorizontalOrigin.LEFT, pixelOffset: new C.Cartesian2(13, 0),
+      distanceDisplayCondition: new C.DistanceDisplayCondition(0, 1.6e7), id: {t: 'chk', i: i}}));
+  });
+
+  // ---- layer switches -------------------------------------------------------------------------------
+  const layers = {arcs: [arcs], route: [routeLines], flag: [flagPts, flagLabels], orbit: [orbitPts], fac: [facPts],
+    ports: [portPts], chk: [chkPts, chkLabels]};
+  Object.keys(layers).forEach((k) => {
+    const box = $('L_' + k);
+    const apply = () => { layers[k].forEach((p) => { p.show = box.checked; }); redraw(); };
+    box.addEventListener('change', apply); apply();
+  });
+  $('N_flag').textContent = nf(flag.length); $('N_orbit').textContent = nf(orbit.length);
+  $('N_ports').textContent = nf(infra.ports.length); $('N_air').textContent = nf(infra.airports.length);
+  Object.keys(lazy).forEach((k) => {
+    const box = $('L_' + k); let made = null;
+    box.addEventListener('change', async () => {
+      if (box.checked && !made) made = lazy[k]().catch((e) => { made = null; box.checked = false; console.error(e); return []; });
+      if (!made) return;
+      (await made).forEach((p) => { p.show = box.checked; }); redraw();
+    });
+  });
+  $('N_chk').textContent = nf(infra.chokepoints.length);
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const my = (d) => MON[+d.slice(5, 7) - 1] + ' ' + d.slice(0, 4);
+  if (infra.conflict) $('N_conf').textContent = infra.conflict.from.slice(0, 4) === infra.conflict.to.slice(0, 4)
+    ? MON[+infra.conflict.from.slice(5, 7) - 1] + '\u2013' + my(infra.conflict.to) : my(infra.conflict.from) + '\u2013' + my(infra.conflict.to);
+
+  // ---- material, stage, background ------------------------------------------------------------------
+  const sel = $('mat');
+  atlas.materials.forEach((m, i) => { const o = document.createElement('option'); o.value = i; o.textContent = m.short; sel.appendChild(o); });
+  function refresh() {
+    const m = atlas.materials[state.mat];
+    recolor(); relabel(); rearc(); reroute(); refac();
+    $('tip').style.display = 'none';
+    const s = state.stage === 'mined' ? m.mined_source : state.stage === 'refined' ? m.refined_source : null;
+    const has = (m[state.stage] || []).length;
+    $('src').textContent = has ? (s ? 'Source: ' + s : '') : 'The atlas holds no ' + state.stage + ' shares for this material.';
+    redraw();
+  }
+  sel.addEventListener('change', () => { state.mat = +sel.value; refresh(); });
+  function seg(id, key, attr) {
+    $(id).addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      state[key] = b.dataset[attr];
+      $(id).querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+      if (key === 'base') sat.show = state.base === 'sat';
+      refresh();
+    });
+  }
+  seg('stage', 'stage', 's'); seg('base', 'base', 'b');
+  function setBase(b) { $('base').querySelector('[data-b="' + b + '"]').click(); }
+
+  // ---- hover and click ------------------------------------------------------------------------------
+  function describe(id) {
+    const m = atlas.materials[state.mat];
+    const find = (k, iso) => { const r = (m[k] || []).find((x) => x[0] === iso); return r ? r[1] : null; };
+    if (id.t === 'country') {
+      const rows = [['Mined', find('mined', id.iso)], ['Refined', find('refined', id.iso)],
+        ['Reserves', find('reserves', id.iso)], ['Share of EU purchases', find('origins', id.iso)]].filter((r) => r[1] != null);
+      return {title: id.name, kind: 'Country · ' + m.short,
+        html: rows.length ? '<table>' + rows.map((r) => '<tr><td>' + r[0] + '</td><td>' + r[1] + '%</td></tr>').join('') + '</table>'
+          : '<p>No share on file for this material.</p>'};
+    }
+    if (id.t === 'arc') return {title: cname(id.iso) + ' → EU', kind: 'Trade · ' + m.short,
+      html: '<p>' + id.v + '% of what the EU buys, by value' + (m.year ? ', ' + m.year : '') + '.</p>'};
+    if (id.t === 'route') {
+      const r = routes.materials[m.label], top = id.who.map((j) => r.flows[j]);
+      return {title: 'About ' + tn(id.v) + ' a year pass here', kind: 'Sea route, modelled · ' + m.short + ' · 2024',
+        html: '<p>Largest flows on this stretch:</p><table>' + top.map((f) => '<tr><td>' + esc(cname(f[0])) + ' &rarr; ' + esc(cname(f[1])) +
+          '</td><td>' + tn(f[2]) + '</td></tr>').join('') + '</table>' +
+          '<p style="color:#a9c3bf">' + top.map((f) => esc(f[4]) + ' &rarr; ' + esc(f[5]) + ', ' + nf(f[3]) + ' km' +
+            (f[6].length ? ' via ' + f[6].map((x) => PASS[x] || x).join(', ') : '')).join('<br>') + '</p>' +
+          '<p style="color:#a9c3bf">The route is the shortest sea path between the two countries&rsquo; main ports (IMF PortWatch), not a ship track.</p>'};
+    }
+    if (id.t === 'orbit') { const r = orbit[id.i]; return {title: 'Mine area', kind: 'Seen from orbit · ' + r[3],
+      html: '<p>' + r[2] + ' km² mapped from satellite pictures. The product mined is not known from orbit.</p>', lon: r[0], lat: r[1], h: 22000}; }
+    if (id.t === 'fac') { const r = fac[id.i]; return {title: r[2] || 'Unnamed site', kind: (r[6] || 'Site') + ' · ' + (r[5] || ''),
+      html: '<p>' + esc(r[4] || r[3] || '') + '</p>', lon: r[0], lat: r[1], h: 22000}; }
+    if (id.t === 'flag') { const r = flag[id.i]; return {title: r.name, kind: r.mat + ' · ' + cname(r.iso2),
+      html: '<p>' + esc(r.note) + '</p>' + (r.foot_km2 ? '<p>Footprint seen from orbit: ' + r.foot_km2 + ' km².</p>' : ''), lon: r.lon, lat: r.lat, h: 30000}; }
+    if (id.t === 'port') { const r = infra.ports[id.i]; return {title: r[2], kind: 'Port', html: '', lon: r[0], lat: r[1], h: 40000}; }
+    if (id.t === 'air') { const r = air[id.i]; return {title: r[2], kind: 'Airport' + (r[3] ? ' · ' + r[3] : ''), html: '', lon: r[0], lat: r[1], h: 40000}; }
+    if (id.t === 'conf') { const r = conf.cells[id.i]; return {title: 'Armed conflict', kind: r[4],
+      html: '<p>' + nf(r[2]) + (r[2] === 1 ? ' recorded event, ' : ' recorded events, ') + nf(r[3]) + ' deaths (best estimate) in this half-degree square, in events that began between ' +
+        esc(conf.from) + ' and ' + esc(conf.to) + '. Provisional counts.</p>', lon: r[0], lat: r[1], h: 600000}; }
+    if (id.t === 'chk') { const r = infra.chokepoints[id.i]; return {title: r[2], kind: 'Sea chokepoint', html: '', lon: r[0], lat: r[1], h: 900000}; }
+    return null;
+  }
+  const tip = $('tip'), info = $('info');
+  const handler = new C.ScreenSpaceEventHandler(scene.canvas);
+  let last = 0, held = false;
+  const hideTip = () => { tip.style.display = 'none'; scene.canvas.style.cursor = ''; };
+  scene.canvas.addEventListener('pointerdown', () => { held = true; hideTip(); });
+  addEventListener('pointerup', () => { held = false; });
+  scene.canvas.addEventListener('pointerleave', hideTip);
+  scene.canvas.addEventListener('wheel', hideTip, {passive: true});
+  handler.setInputAction((mv) => {
+    if (held) return;
+    const now = performance.now(); if (now - last < 60) return; last = now;
+    const p = scene.pick(mv.endPosition);
+    const d = p && p.id && p.id.t ? describe(p.id) : null;
+    if (!d) { tip.style.display = 'none'; scene.canvas.style.cursor = ''; return; }
+    tip.innerHTML = '<b>' + esc(d.title) + '</b><br><span style="color:#a9c3bf">' + esc(d.kind) + '</span>';
+    tip.style.display = 'block';
+    tip.style.left = Math.min(mv.endPosition.x + 14, scene.canvas.clientWidth - 290) + 'px';
+    tip.style.top = (mv.endPosition.y + 14) + 'px';
+    scene.canvas.style.cursor = 'pointer';
+  }, C.ScreenSpaceEventType.MOUSE_MOVE);
+  handler.setInputAction((ck) => {
+    const p = scene.pick(ck.position);
+    const d = p && p.id && p.id.t ? describe(p.id) : null;
+    if (!d) { info.style.display = 'none'; return; }
+    info.innerHTML = '<h3>' + esc(d.title) + '</h3><div class="k">' + esc(d.kind) + '</div>' + d.html +
+      '<div class="btns">' + (d.lon != null ? '<button id="zoom">See it from orbit</button>' : '') +
+      '<button class="ghost" id="close">Close</button></div>';
+    info.style.display = 'block';
+    $('close').onclick = () => { info.style.display = 'none'; };
+    if (d.lon != null) $('zoom').onclick = () => {
+      setBase('sat');
+      viewer.camera.flyTo({destination: C.Cartesian3.fromDegrees(d.lon, d.lat, d.h), duration: 2.2});
+    };
+  }, C.ScreenSpaceEventType.LEFT_CLICK);
+
+  // ---- start ----------------------------------------------------------------------------------------
+  viewer.camera.setView({destination: C.Cartesian3.fromDegrees(62, 22, scene.canvas.clientWidth < 720 ? 1.05e7 : 2.1e7)});
+  refresh();
+  $('load').remove();
+  window.__globe = {viewer: viewer, state: state, setBase: setBase, flag: flag, layers: layers};
+})().catch((e) => { document.getElementById('load').textContent = 'The globe could not start: ' + e.message; console.error(e); });
+</script>
+</body></html>
