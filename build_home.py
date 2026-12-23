@@ -185,6 +185,15 @@ PAGE = r'''<!doctype html>
  .top .go{margin:1.5rem 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem;font-size:.95rem}
  .top .go .btn{background:var(--navy);color:#fff;font-weight:600;padding:.62rem 1.15rem;border-radius:4px}
  .top .go .btn:hover{background:#1d4a52;text-decoration:none}
+ .top .go .btn.alt{background:#0e7c74}
+ .top .go .btn.alt:hover{background:#0b655e}
+ .gl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.2rem;align-items:center}
+ .gl img{display:block;width:100%;height:auto;border-radius:14px;background:#050d10}
+ .gl p{font-size:1.02rem;line-height:1.6;color:var(--ink-soft);max-width:48ch}
+ .gl ul{margin:.9rem 0 1.2rem;padding-left:1.1rem;color:var(--ink-soft);line-height:1.6}
+ .gl .btn{display:inline-block;background:#0e7c74;color:#fff;font-weight:600;padding:.62rem 1.15rem;border-radius:4px}
+ .gl .btn:hover{background:#0b655e;text-decoration:none}
+ @media(max-width:760px){.gl{grid-template-columns:1fr;gap:1.2rem}}
  .top .meta{font-size:.82rem;color:var(--mut);margin:1.4rem 0 0}
  @media(max-width:640px){.top h1{font-size:1.9rem}}
  section{padding:2.2rem 0;border-top:1px solid var(--rule)}
@@ -251,16 +260,32 @@ PAGE = r'''<!doctype html>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method" class="hideable">Method</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method" class="hideable">Method</a></nav>
 </div></header>
 <main id="main">
 
 <div class="top"><div class="wrap">
   <h1>Who mines critical raw materials, who refines them and who sells them</h1>
   <p class="deck">The atlas follows each material from reserves to mine, refinery and export market. Every figure comes from public statistics, and the sources are listed with the data.</p>
-  <div class="go"><a class="btn" href="explorer">Open the explorer</a><a href="findings">Read the findings</a><a href="data">Download the data</a></div>
+  <div class="go"><a class="btn" href="explorer">Open the explorer</a><a class="btn alt" href="globe">Open the globe</a><a href="findings">Read the findings</a><a href="data">Download the data</a></div>
   <p class="meta">Independent research, not affiliated with any institution. Updated @@UPDATED@@.</p>
 </div></div>
+
+<section><div class="wrap gl">
+  <a href="globe"><img src="assets/globe-preview.webp" width="1312" height="1312" loading="lazy" alt="The atlas globe: countries shaded by their share of world mining, sea routes of trade in amber, mines as points"></a>
+  <div>
+    <h2 style="border:0;margin-top:0;padding-top:0">The whole atlas on one globe</h2>
+    <p>Pick a material and turn the globe. It shows where the material is mined, refined, sold and bought, and how it travels.</p>
+    <ul>
+      <li>Each country&rsquo;s share of world mining, refining, reserves, exports and imports</li>
+      <li>Who sells to whom, in tonnes, and the sea routes the trade takes</li>
+      <li>Mines in their real shapes, seen from orbit, and whether they are growing</li>
+      <li>Ports, railways, sea chokepoints, stockpiles and armed conflict</li>
+      <li>Any part of the globe can be saved as a picture, with its legend and sources</li>
+    </ul>
+    <a class="btn" href="globe">Open the globe</a>
+  </div>
+</div></section>
 
 <section><div class="wrap">
   <h2>In @@YEAR@@ Germany was the largest exporter of strontium carbonate and mined none of it.</h2>
@@ -332,7 +357,7 @@ PAGE = r'''<!doctype html>
 <footer class="lftr"><div class="wrap">
   <div class="cols">
     <div><h4>Critical Materials Atlas</h4><p style="margin:0;max-width:46ch">Independent public-data research on critical raw materials. Not affiliated with, nor representing, any institution.</p></div>
-    <div><h4>Navigate</h4><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="reports">Reports</a><a href="method">Method</a></div>
+    <div><h4>Navigate</h4><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="reports">Reports</a><a href="method">Method</a></div>
     <div><h4>More</h4><a href="about">About</a><a href="updates">Updates</a><a href="data">Open data</a><a href="brief">One-page brief (PDF)</a><a href="https://github.com/materials-atlas/critical-materials-atlas">Source code</a><a href="mailto:contact@criticalmaterialsatlas.org">Contact</a></div>
   </div>
   <div class="fine">Sources: USGS Mineral Commodity Summaries, BGS World Mineral Statistics, World Mining Data, IEA Critical Minerals Outlook, UN Comtrade and CEPII BACI (Gaulier and Zignago 2010), Eurostat, World Bank. Figures are rounded.</div>

@@ -45,6 +45,37 @@ conflict data again on 23 December 2026).
   or the place are unsure), and only between sides whose clear events add up to at least 25 deaths over the
   period: the UCDP threshold for an active conflict, applied to the period held instead of the calendar year.
 
+## How mines are drawn (`build_mines.py`)
+
+- From far away a point per mine area; close up (under about 900 km) each area in its real shape, loaded from
+  one file per 5-degree square (`data/mines/`). The shapes are Maus et al., version 2: drawn by hand on
+  satellite pictures of about 2019, one date, worldwide. Simplified to about 90 m; passed on under CC BY-SA 4.0.
+- The colour is change over time, and it comes from a different source: Sepin, Vashold and Kuschnig (2025),
+  mining areas found by a model on satellite pictures of every year from 2016 to 2024, tropics only (Zenodo
+  10.5281/zenodo.17034288). The record states no licence, so their shapes are not passed on: what is published
+  (`data/mine_growth.json`) is the atlas's own sum of mapped area per quarter-degree square and year.
+- A mine is "expanding" when the area mapped over the squares it covers grew by a fifth or more from 2016 to
+  2023, "shrinking" when it fell by a fifth or more. Where nothing was mapped in 2016 it is "first mapped after
+  2016": a new mine, or one the model missed. 2024 is shown but not used: it is mapped less completely.
+- Seeing the change itself: on the satellite background the outline stays and the fill fades, and the picture
+  can be set to any year from 2016 to 2025 (2017 is left out: that year's picture covers only part of the
+  Earth). Ground worked outside the 2019 outline in a later picture is new ground. The pictures are EOX's
+  yearly cloud-free mosaics, loaded from EOX and not kept here.
+- Limits: a model's reading, not a survey; a square is about 27 km wide, so neighbouring mines share a reading;
+  nothing outside the tropics (no China, Australia, Canada, Europe).
+
+## How conflict is drawn
+
+- A shaded shape with an outline is the ground one pair of sides fought over during the period: its
+  half-degree squares joined and rounded off. It is where events were recorded, not who controls the ground.
+- A disc per square is darker where more people were killed; the month slider recolours them.
+- Close up, each recorded event of the month shown (the latest one unless a month is chosen) is an icon: the
+  place, the day, the sides, the deaths and the report are those of the dataset (`data/events_<month>.json`).
+- An event the dataset places only to a country, or in international waters or airspace, is counted in its
+  conflict's totals but not drawn: the dataset puts it at the centre of the country. Some are monthly totals
+  of a whole war, so most of a large war's deaths can be in the totals and not on the map.
+- City names: Natural Earth populated places; Ukrainian cities in their Ukrainian form.
+
 ## Borders
 
 Natural Earth's default country file follows de facto control and draws Crimea as part of Russia. The globe

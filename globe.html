@@ -49,7 +49,10 @@
   #left .src{color:var(--gmut);font-size:11.5px;margin-top:8px}
   #left .gnote{color:var(--gmut);font-size:11.5px;margin:.2rem 0 .4rem}
   #left .gnote .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
-  #confBox input[type=range]{width:100%;accent-color:var(--gteal);margin:4px 0 0}
+  #confBox input[type=range],#satBox input[type=range]{width:100%;accent-color:var(--gteal);margin:8px 0 0}
+  #info .yrs{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 2px}
+  #info .yrs button{background:#0c2228;color:var(--gink2);border:1px solid var(--gline);border-radius:5px;padding:3px 7px;font:inherit;font-size:12px;font-weight:400;cursor:pointer}
+  #info .yrs button[aria-pressed="true"]{background:var(--gteal);border-color:var(--gteal);color:#04201c;font-weight:600}
   #left details>summary{cursor:pointer;color:var(--gink2);font-size:12.5px;margin-top:12px;padding-top:10px;border-top:1px solid var(--gline)}
   #left details.srcs ul{margin:8px 0 0;padding-left:16px;color:var(--gmut);font-size:11.5px}
   #left details.srcs li{margin:0 0 6px}
@@ -64,9 +67,16 @@
   #info button.ghost{background:transparent;border:1px solid var(--gline);color:var(--gink2);font-weight:400}
   #tip{position:absolute;pointer-events:none;background:rgba(5,16,19,.95);border:1px solid var(--gline);
     border-radius:6px;padding:5px 8px;font-size:12.5px;display:none;max-width:280px;z-index:5}
-  #snap{position:absolute;top:14px;right:14px;z-index:4;background:var(--gpanel);color:var(--gink);border:1px solid var(--gline);
+  #tools{position:absolute;top:14px;right:14px;z-index:4;display:flex;gap:8px}
+  #tools button{background:var(--gpanel);color:var(--gink);border:1px solid var(--gline);
     border-radius:8px;padding:8px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-  #snap:hover{border-color:var(--gteal)} #snap[disabled]{opacity:.6;cursor:progress}
+  #tools button:hover{border-color:var(--gteal)} #tools button[disabled]{opacity:.6;cursor:progress}
+  #pick{position:absolute;inset:0;z-index:8;cursor:crosshair;background:rgba(0,0,0,.14);touch-action:none}
+  #pick[hidden]{display:none}
+  #pickBox{position:absolute;display:none;border:2px dashed var(--gteal-hi);background:rgba(127,245,225,.10)}
+  #pickHint{position:absolute;top:14px;left:50%;transform:translateX(-50%);background:var(--gpanel);border:1px solid var(--gline);border-radius:8px;padding:8px 12px;font-size:13px;white-space:nowrap;pointer-events:none}
+  #confBox img{width:17px;height:17px;vertical-align:-4px;margin-right:3px}
+  #info svg{display:block;margin:6px 0 2px}
   #load{position:absolute;inset:0;display:grid;place-items:center;color:var(--gink2);background:var(--gbg);z-index:9}
   #main .cesium-viewer-bottom{left:auto;right:10px;bottom:4px;text-align:right}
   #main .cesium-widget-credits{opacity:.75}
@@ -75,7 +85,8 @@
     #globe{inset:0 0 auto 0;height:54%}
     #left{top:54%;bottom:0;left:0;right:0;width:auto;max-height:none;border-radius:12px 12px 0 0;border-width:1px 0 0}
     #info{left:8px;right:8px;top:8px;bottom:auto;width:auto;max-height:50%;overflow:auto;z-index:6}
-    #snap{top:8px;right:8px;padding:6px 10px;font-size:12px}
+    #tools{top:8px;right:8px;gap:6px} #tools button{padding:6px 9px;font-size:12px}
+    #pickHint{white-space:normal;width:80%;text-align:center}
     #left .sub{display:none}
   }
 </style>
@@ -114,7 +125,8 @@
 
   <h2>Mines</h2>
   <label class="row"><input type="checkbox" id="L_flag" checked><span class="dot" style="background:#fff;box-shadow:0 0 0 2px #2bb8a8"></span>Flagship mines<span class="n" id="N_flag"></span></label>
-  <label class="row"><input type="checkbox" id="L_orbit" checked><span class="dot" style="background:#f59e42"></span>Mine areas seen from orbit<span class="n" id="N_orbit"></span></label>
+  <label class="row"><input type="checkbox" id="L_orbit" checked><span class="dot" style="background:#ff7a1a"></span>Mine areas seen from orbit<span class="n" id="N_orbit"></span></label>
+  <p class="gnote"><b>Zoom in</b> and each mine takes its real shape. Colour = how the mapped mining area around it changed from 2016 to 2023: <span class="dot" style="background:#ff7a1a"></span>grew &nbsp; <span class="dot" style="background:#cdb98a"></span>about stable &nbsp; <span class="dot" style="background:#4db6ff"></span>shrank &nbsp; <span class="dot" style="background:#ffd27a"></span>first mapped after 2016 &nbsp; <span class="dot" style="background:#8d7355"></span>no yearly record (outside the tropics). Click a mine for its years.</p>
   <label class="row"><input type="checkbox" id="L_fac"><span class="dot" style="background:#e879f9"></span>Mines, product named<span class="n" id="N_fac"></span></label>
 
   <h2>Stocks</h2>
@@ -134,13 +146,21 @@
   <div id="confBox" hidden>
     <input type="range" id="confMonth" min="0" max="0" value="0" aria-label="Month shown">
     <div class="rampl"><span id="confWhen">whole period</span><span>slide for one month</span></div>
-    <p class="gnote"><span class="dot" style="background:#ff3b4e"></span>war involving a state &nbsp; <span class="dot" style="background:#ff4fd8"></span>between armed groups &nbsp; <span class="dot" style="background:#ffe1ea"></span>against civilians. A zone is darker where more people were killed.</p>
+    <p class="gnote"><span class="dot" style="background:#ff3b4e"></span>war involving a state &nbsp; <span class="dot" style="background:#ff4fd8"></span>between armed groups &nbsp; <span class="dot" style="background:#ffe1ea"></span>against civilians.</p>
+    <p class="gnote">A shaded shape is the ground one conflict was fought over during the period: where fighting was recorded, not who holds the ground. It is darker where more people were killed. Click it for the sides and the months.</p>
+    <p class="gnote"><b>Zoom in</b> and each recorded event of the latest month appears, or of the month you choose with the slider: <img id="ik1" alt=""> battle or strike &nbsp; <img id="ik2" alt=""> armed groups &nbsp; <img id="ik3" alt=""> civilians killed. Click one for the place, the day and the report.</p>
   </div>
 
   <h2>Background</h2>
+  <label class="row"><input type="checkbox" id="L_places" checked><span class="dot" style="background:#dfe9e7"></span>City names, when zoomed in<span class="n" id="N_places"></span></label>
   <div class="seg" id="base" role="group" aria-label="Background">
     <button data-b="map" aria-pressed="true">Map</button>
     <button data-b="sat" aria-pressed="false">Satellite</button>
+  </div>
+  <div id="satBox" hidden>
+    <input type="range" id="satYear" min="0" max="8" value="8" aria-label="Year of the satellite picture">
+    <div class="rampl"><span id="satWhen">picture of 2025</span><span>slide for another year</span></div>
+    <p class="gnote">One cloud-free picture of the Earth for each year. Slide between years over a mine to see the ground change.</p>
   </div>
 
   <details class="srcs"><summary>Sources and licences</summary>
@@ -153,17 +173,23 @@
     <li>Sea chokepoints and port sizes: Source: International Monetary Fund, <a href="https://portwatch.imf.org" target="_blank" rel="noopener">PortWatch</a>. Only names and places are shown; each port&rsquo;s share of its country&rsquo;s sea trade is used to choose the country&rsquo;s main port.</li>
     <li>Ship traffic: World Bank, <a href="https://datacatalog.worldbank.org/search/dataset/0037580" target="_blank" rel="noopener">Global Shipping Traffic Density</a>, commercial ships, positions recorded from January 2015 to February 2021, CC BY 4.0. Averaged here to cells of about 14 km and drawn on a log scale.</li>
     <li>Countries, ports, airports, railways: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>, public domain. One border is changed: Crimea is drawn in Ukraine, as the United Nations General Assembly recognises it (resolution 68/262).</li>
-    <li>Armed conflict: <a href="https://ucdp.uu.se/downloads/" target="_blank" rel="noopener">UCDP Candidate Events Dataset</a>, monthly releases, CC BY 4.0. Hegre, H&aring;vard, Mihai Croicu, Kristine Eck and Stina H&ouml;gbladh (2020), Introducing the UCDP Candidate Events Dataset, <i>Research &amp; Politics</i>. The releases hold every event that may be organised violence, a gang shooting included. Shown here: the events the dataset marks as clear, between sides whose clear events add up to at least 25 deaths over the period. Events are added up on half-degree squares, drawn as zones coloured by the dataset&rsquo;s three kinds of violence (state-based, non-state, one-sided); the counts are provisional, and the latest month held is the last one released.</li>
-    <li>Mine areas seen from orbit: Maus et al. (2022), global-scale mining polygons, version 2, <a href="https://doi.pangaea.de/10.1594/PANGAEA.942325" target="_blank" rel="noopener">PANGAEA</a>, CC BY-SA 4.0. The points this page loads are derived from it and are passed on under the same licence.</li>
+    <li>Armed conflict: <a href="https://ucdp.uu.se/downloads/" target="_blank" rel="noopener">UCDP Candidate Events Dataset</a>, monthly releases, CC BY 4.0. Hegre, H&aring;vard, Mihai Croicu, Kristine Eck and Stina H&ouml;gbladh (2020), Introducing the UCDP Candidate Events Dataset, <i>Research &amp; Politics</i>. The releases hold every event that may be organised violence, a gang shooting included. Shown here: the events the dataset marks as clear, between sides whose clear events add up to at least 25 deaths over the period. Events are added up on half-degree squares, drawn as zones coloured by the dataset&rsquo;s three kinds of violence (state-based, non-state, one-sided); the counts are provisional, and the latest month held is the last one released. Each event keeps the place, the day and the report the dataset gives for it. Events placed only to a country are counted in a conflict&rsquo;s totals but not drawn.</li>
+    <li>City names: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a> populated places, public domain; Ukrainian cities are written in their Ukrainian form.</li>
+    <li>Mine areas seen from orbit, their shapes: Maus et al. (2022), global-scale mining polygons, version 2, <a href="https://doi.pangaea.de/10.1594/PANGAEA.942325" target="_blank" rel="noopener">PANGAEA</a>, CC BY-SA 4.0: areas drawn by hand on satellite pictures of about 2019. The outlines this page loads are simplified from it and are passed on under the same licence.</li>
+    <li>Mine areas, the change from year to year: the atlas&rsquo;s own sums, on quarter-degree squares, of the mining areas that Sepin, Vashold and Kuschnig (2025, <i>Nature Sustainability</i>; <a href="https://doi.org/10.5281/zenodo.17034288" target="_blank" rel="noopener">data</a>) found with a model on satellite pictures of 2016 to 2024, in the tropics only. Their shapes are not shown here; their own map is at <a href="https://www.layers.at/pages/mine_map.html" target="_blank" rel="noopener">layers.at</a>. A model&rsquo;s reading, not a survey; 2024 is mapped less completely, so change is measured to 2023.</li>
     <li>Mines with a named product: Jasansky et al. (2023), an open database on global coal and metal mine production, <i>Scientific Data</i>, CC BY 4.0.</li>
-    <li>Satellite picture: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY-NC-SA 4.0.</li>
+    <li>Satellite picture: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data of the year shown), CC BY-NC-SA 4.0. One cloud-free picture of the Earth per year, 2016 and 2018 to 2025; the year is chosen under Background or in a mine&rsquo;s box.</li>
     <li>Globe engine: <a href="https://cesium.com/platform/cesiumjs/" target="_blank" rel="noopener">CesiumJS</a>, Apache 2.0.</li>
   </ul>
   </details>
   </details>
 </div>
 
-<button id="snap" type="button" title="Save this view as a picture, with its title, legend and sources">Save picture</button>
+<div id="tools">
+  <button id="snapArea" type="button" title="Drag a rectangle on the globe and save just that part as a picture">Select an area</button>
+  <button id="snap" type="button" title="Save this view as a picture, with its title, legend and sources">Save picture</button>
+</div>
+<div id="pick" hidden><div id="pickBox"></div><div id="pickHint">Drag a rectangle over the part you want to save. Esc to cancel.</div></div>
 <div id="info" class="panel" aria-live="polite"></div>
 <div id="tip"></div>
 <noscript><p style="position:absolute;inset:0;display:grid;place-items:center;margin:0">The globe needs JavaScript. The same figures are on the <a href="explorer">explorer</a>.</p></noscript>
@@ -202,12 +228,25 @@
   scene.postRender.addEventListener(() => { if (settle > 0) { settle--; scene.requestRender(); } });
   viewer.camera.moveEnd.addEventListener(redraw);
 
-  const sat = viewer.imageryLayers.addImageryProvider(new C.UrlTemplateImageryProvider({
-    url: 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg',
-    maximumLevel: 14,
-    credit: new C.Credit('<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)', true)
-  }));
-  sat.show = false;
+  // the satellite picture: one cloud-free picture of the Earth per year (2017 covers only part of it and is left out)
+  const SAT_YEARS = [2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
+  let sat = null, satYear = SAT_YEARS[SAT_YEARS.length - 1];
+  function setSatYear(y) {
+    const show = sat ? sat.show : false;
+    if (sat) viewer.imageryLayers.remove(sat, true);
+    satYear = y;
+    sat = viewer.imageryLayers.addImageryProvider(new C.UrlTemplateImageryProvider({
+      url: 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless' + (y === 2016 ? '' : '-' + y) + '_3857/default/g/{z}/{y}/{x}.jpg',
+      maximumLevel: 14,
+      credit: new C.Credit('<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data ' + y + ')', true)
+    }), 0);
+    sat.show = show;
+    const sl = document.getElementById('satYear');
+    if (sl) { sl.value = SAT_YEARS.indexOf(y); document.getElementById('satWhen').textContent = 'picture of ' + y; }
+    document.querySelectorAll('#info [data-sy]').forEach((q) => q.setAttribute('aria-pressed', +q.dataset.sy === y ? 'true' : 'false'));
+    scene.requestRender();
+  }
+  setSatYear(satYear);
 
   // ---- data -----------------------------------------------------------------------------------------
   const get = (f) => fetch('globe/data/' + f).then((r) => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
@@ -383,11 +422,110 @@
 
   // ---- points: one batch per layer ------------------------------------------------------------------
   const fade = new C.NearFarScalar(2e5, 1.6, 2.2e7, 0.55);
+  const MINE_NEAR = 9e5;                      // closer than this, mines are drawn in their real shapes
   const orbitPts = scene.primitives.add(new C.PointPrimitiveCollection());
   orbit.forEach((r, i) => {
     orbitPts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]), pixelSize: Math.min(9, 2.2 + Math.sqrt(r[2]) * 0.55),
-      color: css('#f59e42', 0.72), scaleByDistance: fade, id: {t: 'orbit', i: i}});
+      color: css('#8d7355', 0.8), scaleByDistance: fade, distanceDisplayCondition: new C.DistanceDisplayCondition(MINE_NEAR * 1.25, Number.MAX_VALUE), id: {t: 'orbit', i: i}});
   });
+  // ---- mines: their real shapes close up, and how the mapped area around each changed (tropics, 2016-2023) -----
+  const GROW_C = {up: '#ff7a1a', flat: '#cdb98a', down: '#4db6ff', neu: '#ffd27a', none: '#8d7355'};
+  const GROW_N = {up: 'Expanding', flat: 'About stable', down: 'Shrinking', neu: 'First mapped after 2016'};
+  let growth = null; const growCell = {}, tileSet = {}, mineTiles = {};
+  const cellKey = (lon, lat) => (Math.floor(lon / 0.25) * 0.25 + 0.125).toFixed(3) + ',' + (Math.floor(lat / 0.25) * 0.25 + 0.125).toFixed(3);
+  // the yearly mapped area around a point, or over every quarter-degree square a shape covers
+  function growOf(lon, lat, ring) {
+    if (!growth) return null;
+    let x0 = lon, x1 = lon, y0 = lat, y1 = lat;
+    if (ring) for (let j = 0; j < ring.length; j += 2) { x0 = Math.min(x0, ring[j]); x1 = Math.max(x1, ring[j]); y0 = Math.min(y0, ring[j + 1]); y1 = Math.max(y1, ring[j + 1]); }
+    const a = growth.years.map(() => 0); let n = 0;
+    for (let x = Math.floor(x0 / 0.25) * 0.25; x <= x1; x += 0.25) for (let y = Math.floor(y0 / 0.25) * 0.25; y <= y1; y += 0.25) {
+      const r = growCell[cellKey(x + 0.01, y + 0.01)]; if (!r) continue;
+      n++; r[2].forEach((v, k) => { a[k] += v; });
+    }
+    const a0 = Math.round(100 * a[growth.from - growth.years[0]]) / 100, a1 = Math.round(100 * a[growth.to - growth.years[0]]) / 100;
+    if (!n || (a0 === 0 && a1 === 0)) return null;             // nothing mapped at either end: no reading
+    return {a: a.map((v) => Math.round(100 * v) / 100), a0: a0, a1: a1, n: n, cls: a0 === 0 ? 'neu' : a1 >= 1.2 * a0 ? 'up' : a1 <= 0.8 * a0 ? 'down' : 'flat'};
+  }
+  function growChart(g) {
+    const v = g.a, top = Math.max(0.01, ...v), W = 286, H = 54, bw = W / v.length;
+    return '<svg width="' + W + '" height="' + (H + 14) + '" role="img" aria-label="Mapped mining area each year">' + v.map((n, k) => {
+      const h = Math.max(n ? 2 : 0, Math.round(H * n / top)), yr = growth.years[k];
+      return '<rect x="' + (k * bw + 2).toFixed(1) + '" y="' + (H - h) + '" width="' + (bw - 4).toFixed(1) + '" height="' + h + '" rx="2" fill="' + GROW_C[g.cls] + '"' + (yr > growth.to ? ' opacity=".45"' : '') + '><title>' +
+        yr + ': ' + n + ' km\u00b2</title></rect><text x="' + (k * bw + bw / 2).toFixed(1) + '" y="' + (H + 11) + '" text-anchor="middle" font-size="9" fill="#7f9d99">' + String(yr).slice(2) + '</text>';
+    }).join('') + '</svg>';
+  }
+  function mineInfo(lon, lat, area, iso, ring) {
+    const g = growOf(lon, lat, ring);
+    let h = '<p>' + area + ' km\u00b2, drawn by hand on satellite pictures of about 2019. The product mined is not known from orbit.</p>';
+    if (g) {
+      const pct = g.a0 > 0 ? Math.round(100 * (g.a1 - g.a0) / g.a0) : null;
+      h += '<p><b>' + GROW_N[g.cls] + '.</b> Mining area mapped ' + (g.n > 1 ? 'in the ' + g.n + ' squares it covers' : 'in the square around it') + ': ' + g.a0 + ' km\u00b2 in ' + growth.from + ', ' + g.a1 + ' km\u00b2 in ' + growth.to +
+        (pct != null ? ' (' + (pct > 0 ? '+' : '') + pct + '%)' : '') + '.' + (g.cls === 'neu' ? ' Either a new mine, or one the model did not find in ' + growth.from + '.' : '') + '</p>' + growChart(g) +
+        '<p class="fine">Each year: mining areas found by a model on satellite pictures, added up on a square about 27 km wide, so neighbouring mines are included. A reading, not a survey; ' + (growth.to + 1) + ' is mapped less completely.</p>';
+    } else if (growth) h += '<p class="fine">No year-by-year record here: the yearly mapping in hand covers the tropics only, between ' + Math.abs(Math.round(growth.south)) + '\u00b0 south and ' + Math.round(growth.north) + '\u00b0 north.</p>';
+    // the years of the picture, to flip between: the outline stays, the ground under it changes
+    h += '<p class="fine" style="margin:10px 0 0">Satellite picture of:</p><div class="yrs">' + SAT_YEARS.map((y) =>
+      '<button type="button" data-sy="' + y + '" aria-pressed="' + (state.base === 'sat' && y === satYear ? 'true' : 'false') + '">' + y + '</button>').join('') + '</div>' +
+      '<p class="fine">The outline is the mine as drawn on pictures of about 2019. Choose 2016, then 2025: what lies outside the outline in the later picture is new ground.</p>';
+    let span = 0.03;
+    if (ring) { let x0 = 180, x1 = -180, y0 = 90, y1 = -90; for (let j = 0; j < ring.length; j += 2) { x0 = Math.min(x0, ring[j]); x1 = Math.max(x1, ring[j]); y0 = Math.min(y0, ring[j + 1]); y1 = Math.max(y1, ring[j + 1]); }
+      span = Math.max((x1 - x0) * Math.cos(lat * Math.PI / 180), y1 - y0); }
+    return {title: 'Mine area', kind: 'Seen from orbit \u00b7 ' + iso, html: h, lon: lon, lat: lat, h: Math.max(9000, Math.min(6e5, span * 111000 * 2.6))};
+  }
+  const flatFill = () => new C.PerInstanceColorAppearance({flat: true, translucent: false,
+    renderState: {depthTest: {enabled: true}, depthMask: false, blending: C.BlendingState.ALPHA_BLEND}});
+  const MINE_FILL = () => state.base === 'sat' ? 0.1 : 0.7;      // on the picture the ground must show through
+  function mineFill() {
+    const want = MINE_FILL();
+    Object.keys(mineTiles).forEach((k) => { const t = mineTiles[k];
+      if (!t.prim || !t.prim.ready || t.fill === want) return;
+      t.rows.forEach((r) => { const at = t.prim.getGeometryInstanceAttributes(r.id); if (at) at.color = C.ColorGeometryInstanceAttribute.toValue(css(GROW_C[r.g], want)); });
+      t.fill = want; });
+    redraw();
+  }
+  function loadMines() {
+    if (!growth || !$('L_orbit').checked) return;
+    const cam = viewer.camera.positionCartographic; if (cam.height > MINE_NEAR * 1.1) return;
+    const T = growth.tile, tx = Math.floor(C.Math.toDegrees(cam.longitude) / T) * T, ty = Math.floor(C.Math.toDegrees(cam.latitude) / T) * T;
+    for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) {
+      const k = (tx + dx * T) + '_' + (ty + dy * T);
+      if (!tileSet[k] || mineTiles[k]) continue;
+      mineTiles[k] = {rows: null, prim: null};
+      get('mines/t_' + k + '.json').then((rows) => {
+        const inst = rows.map((r, i) => {
+          let sx = 0, sy = 0; const n = r[2].length / 2;
+          for (let j = 0; j < r[2].length; j += 2) { sx += r[2][j]; sy += r[2][j + 1]; }
+          r.c = [sx / n, sy / n];
+          const g = growOf(r.c[0], r.c[1], r[2]);
+          r.g = g ? g.cls : 'none'; r.id = {t: 'mine', k: k, i: i};
+          return new C.GeometryInstance({id: r.id,
+            geometry: new C.PolygonGeometry({polygonHierarchy: new C.PolygonHierarchy(C.Cartesian3.fromDegreesArray(r[2])), height: 0,
+              vertexFormat: C.PerInstanceColorAppearance.FLAT_VERTEX_FORMAT}),
+            attributes: {color: C.ColorGeometryInstanceAttribute.fromColor(css(GROW_C[g ? g.cls : 'none'], MINE_FILL())),
+              distanceDisplayCondition: new C.DistanceDisplayConditionGeometryInstanceAttribute(0, MINE_NEAR * 1.6)}});
+        });
+        const prim = scene.primitives.add(new C.Primitive({geometryInstances: inst, asynchronous: true, appearance: flatFill()}));
+        // the outline of every mine of the square: it stays readable on the satellite picture, where the fill is faint
+        const edges = scene.primitives.add(new C.PolylineCollection());
+        const mats = {}; Object.keys(GROW_C).forEach((c) => { mats[c] = C.Material.fromType('Color', {color: css(GROW_C[c], 0.95)}); });
+        rows.forEach((r) => edges.add({positions: C.Cartesian3.fromDegreesArrayHeights((() => { const q = []; for (let j = 0; j < r[2].length; j += 2) q.push(r[2][j], r[2][j + 1], 30); q.push(r[2][0], r[2][1], 30); return q; })()),
+          width: 2, material: mats[r.g], distanceDisplayCondition: new C.DistanceDisplayCondition(0, MINE_NEAR * 1.6)}));
+        prim.show = edges.show = $('L_orbit').checked;
+        mineTiles[k] = {rows: rows, prim: prim, edges: edges, fill: MINE_FILL()};
+        let tries = 0; const iv = setInterval(() => { redraw(); if (prim.ready) mineFill(); if (prim.ready || prim.isDestroyed() || ++tries > 240) clearInterval(iv); }, 250);   // up to a minute on a slow machine
+      }).catch((e) => { delete mineTiles[k]; console.error(e); });
+    }
+  }
+  get('mine_growth.json').then((g) => {
+    g.cells.forEach((r) => { growCell[r[0].toFixed(3) + ',' + r[1].toFixed(3)] = r; });
+    g.tiles.forEach((t) => { tileSet[t[0] + '_' + t[1]] = t[2]; });
+    growth = g;
+    orbit.forEach((r, i) => { const q = growOf(r[0], r[1]); if (q) orbitPts.get(i).color = css(GROW_C[q.cls], 0.85); });
+    loadMines(); redraw();
+  }).catch((e) => console.error(e));
+  $('L_orbit').addEventListener('change', () => { Object.keys(mineTiles).forEach((k) => { if (mineTiles[k].prim) mineTiles[k].prim.show = mineTiles[k].edges.show = $('L_orbit').checked; }); loadMines(); redraw(); });
+  viewer.camera.moveEnd.addEventListener(loadMines);
 
   const FAC_KEYS = [[/rare-earth/i, /rare earth|monazite/i], [/lithium/i, /lithium|spodumene/i], [/cobalt/i, /cobalt/i],
     [/nickel/i, /nickel/i], [/copper/i, /copper|coper/i], [/manganese/i, /mangan/i], [/bauxite/i, /bauxite/i],
@@ -474,37 +612,110 @@
       return [pts];
     },
     conf: async () => {
-      // zones, as conflict maps draw them: one disc per half-degree square, coloured by the kind of violence and
-      // darker where more people were killed; all discs are ONE batch, recoloured in place when the month changes
       conf = await get('conflict.json');
+      const flatApp = () => new C.PerInstanceColorAppearance({flat: true, translucent: false,
+        renderState: {depthTest: {enabled: true}, depthMask: false, blending: C.BlendingState.ALPHA_BLEND}});
+      // 1. the ground each conflict was fought over: a shaded shape and its outline (all shapes in ONE batch)
+      confAreaIds = conf.areas.map((a, i) => ({t: 'area', i: i}));
+      confAreas = scene.primitives.add(new C.Primitive({
+        geometryInstances: conf.areas.map((a, i) => new C.GeometryInstance({id: confAreaIds[i],
+          geometry: new C.PolygonGeometry({polygonHierarchy: new C.PolygonHierarchy(C.Cartesian3.fromDegreesArray(a[1].flat())), height: 0,
+            vertexFormat: C.PerInstanceColorAppearance.FLAT_VERTEX_FORMAT}),
+          attributes: {color: C.ColorGeometryInstanceAttribute.fromColor(css(CONF_C[conf.dyads[a[0]][1]], 0.13))}})),
+        asynchronous: false, appearance: flatApp()}));
+      confEdges = scene.primitives.add(new C.PolylineCollection());
+      conf.areas.forEach((a) => confEdges.add({positions: C.Cartesian3.fromDegreesArrayHeights(a[1].concat([a[1][0]]).flatMap((q) => [q[0], q[1], 1200])),
+        width: 1.5, material: C.Material.fromType('Color', {color: css(CONF_C[conf.dyads[a[0]][1]], 0.75)})}));
+      // 2. how heavy it was, square by square: one disc per half-degree square, darker where more people were
+      //    killed; ONE batch, recoloured in place when the month changes
       confIds = conf.cells.map((r, i) => ({t: 'conf', i: i}));
       confZones = scene.primitives.add(new C.Primitive({
         geometryInstances: conf.cells.map((r, i) => new C.GeometryInstance({id: confIds[i],
           geometry: new C.CircleGeometry({center: C.Cartesian3.fromDegrees(r[0], r[1]), radius: 43000, granularity: 0.03,       // 126 points a disc: round enough, and the layer appears at once
             vertexFormat: C.PerInstanceColorAppearance.FLAT_VERTEX_FORMAT}),
           attributes: {color: C.ColorGeometryInstanceAttribute.fromColor(confColor(r[5], r[3]))}})),
-        asynchronous: false,
-        appearance: new C.PerInstanceColorAppearance({flat: true, translucent: false,
-          renderState: {depthTest: {enabled: true}, depthMask: false, blending: C.BlendingState.ALPHA_BLEND}})}));
+        asynchronous: false, appearance: flatApp()}));
+      // 3. from far away a dot per square; close up the dots give way to one icon per recorded event
       confPts = scene.primitives.add(new C.PointPrimitiveCollection());
       conf.cells.forEach((r, i) => confPts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]),
         pixelSize: confSize(r[3]), color: css(CONF_C[r[5]], 0.95), outlineColor: css('#2a0710', 0.9), outlineWidth: 1,
-        scaleByDistance: new C.NearFarScalar(2e5, 2.0, 2.2e7, 0.6), disableDepthTestDistance: Number.POSITIVE_INFINITY, id: confIds[i]}));
+        scaleByDistance: new C.NearFarScalar(2e5, 2.0, 2.2e7, 0.6), distanceDisplayCondition: new C.DistanceDisplayCondition(EV_NEAR, Number.MAX_VALUE),
+        disableDepthTestDistance: Number.POSITIVE_INFINITY, id: confIds[i]}));
       whole.push(confPts);
       const sl = $('confMonth');
       sl.max = conf.months.length;
       sl.addEventListener('input', () => { state.cmonth = +sl.value - 1; confApply(); });
-      return [confZones, confPts];
+      [1, 2, 3].forEach((k) => { $('ik' + k).src = evIcon(k).toDataURL(); });
+      nearCheck();
+      return [confAreas, confEdges, confZones, confPts];
+    },
+    places: async () => {
+      // city names, shown as the globe comes closer: the biggest first
+      const rows = await get('places.json');
+      const FAR = [1.3e7, 1.3e7, 1.3e7, 6.5e6, 6.5e6, 3.2e6, 3.2e6, 1.7e6];
+      const lab = scene.primitives.add(new C.LabelCollection());
+      rows.forEach((r) => lab.add(labelStyle({position: C.Cartesian3.fromDegrees(r[0], r[1], 300), text: r[2],
+        font: (r[3] <= 2 ? '600 12.5px' : '11.5px') + ' system-ui, sans-serif', fillColor: css('#dfe9e7', 0.96), outlineWidth: 3,
+        verticalOrigin: C.VerticalOrigin.BOTTOM, pixelOffset: new C.Cartesian2(0, -5),
+        distanceDisplayCondition: new C.DistanceDisplayCondition(0, FAR[Math.min(7, r[3])])})));
+      whole.push(lab);
+      return [lab];
     }
   };
   // ---- conflict: one month or the whole period ---------------------------------------------------------
   const CONF_C = {1: '#ff3b4e', 2: '#ff4fd8', 3: '#ffe1ea'};
   const CONF_N = {1: 'War involving a state', 2: 'Fighting between armed groups', 3: 'Violence against civilians'};
-  let confZones = null, confPts = null, confIds = [];
+  const EV_NEAR = 3.4e6;                      // closer than this, every event is drawn as an icon
+  let confZones = null, confPts = null, confIds = [], confAreas = null, confEdges = null, confAreaIds = [];
+  const evCols = {}, evRows = {};            // month number -> its icons / its events (loaded when first needed)
+  const evMonth = () => state.cmonth < 0 ? conf.months.length - 1 : state.cmonth;   // no month chosen: the latest one
   const confColor = (kind, deaths) => css(CONF_C[kind], deaths > 0 ? 0.2 + 0.5 * Math.min(1, Math.sqrt(deaths / 400)) : 0.12);
   const confSize = (deaths) => Math.min(13, 2.5 + Math.sqrt(deaths) * 0.3);
   const confCount = (r) => { if (state.cmonth < 0) return [r[2], r[3]]; const w = r[7].find((x) => x[0] === state.cmonth); return w ? [w[1], w[2]] : [0, 0]; };
   const confWhen = () => state.cmonth < 0 ? $('N_conf').dataset.all : MON[+conf.months[state.cmonth].slice(5, 7) - 1] + ' ' + conf.months[state.cmonth].slice(0, 4);
+  // one small picture per kind of event, drawn here (no picture file is loaded)
+  const evIconMade = {};
+  function evIcon(kind) {
+    if (evIconMade[kind]) return evIconMade[kind];
+    const c = document.createElement('canvas'); c.width = c.height = 48; const x = c.getContext('2d');
+    x.beginPath(); x.arc(24, 24, 21, 0, 7); x.fillStyle = kind === 1 ? '#d8242f' : kind === 2 ? '#c026a8' : '#1b2a30'; x.fill();
+    x.lineWidth = 3; x.strokeStyle = kind === 3 ? '#ff3b4e' : '#ffffff'; x.stroke();
+    x.strokeStyle = '#ffffff'; x.fillStyle = '#ffffff'; x.lineCap = 'round'; x.lineWidth = 4;
+    if (kind === 1) {                                  // crossed blades
+      [[14, 34, 34, 14], [14, 14, 34, 34]].forEach((l) => { x.beginPath(); x.moveTo(l[0], l[1]); x.lineTo(l[2], l[3]); x.stroke(); });
+      x.lineWidth = 3; [[11, 29, 19, 37], [29, 37, 37, 29]].forEach((l) => { x.beginPath(); x.moveTo(l[0], l[1]); x.lineTo(l[2], l[3]); x.stroke(); });
+    } else if (kind === 2) {                           // two sides facing each other
+      [[12, 15, 22, 24, 12, 33], [36, 15, 26, 24, 36, 33]].forEach((t) => { x.beginPath(); x.moveTo(t[0], t[1]); x.lineTo(t[2], t[3]); x.lineTo(t[4], t[5]); x.closePath(); x.fill(); });
+    } else {                                           // a person
+      x.beginPath(); x.arc(24, 16, 5.5, 0, 7); x.fill();
+      x.beginPath(); x.moveTo(24, 22); x.lineTo(34, 37); x.lineTo(14, 37); x.closePath(); x.fill();
+    }
+    return (evIconMade[kind] = c);
+  }
+  function evApply() {
+    if (!conf.months) return;                    // the layer is not loaded yet
+    const want = evMonth(), on = $('L_conf').checked;
+    Object.keys(evCols).forEach((k) => { evCols[k].show = on && +k === want; });
+  }
+  function loadEvents() {
+    const m = evMonth();
+    if (evRows[m]) { evApply(); redraw(); return; }
+    evRows[m] = 'loading';
+    get('events_' + conf.months[m] + '.json').then((rows) => {
+      const col = scene.primitives.add(new C.BillboardCollection());
+      rows.forEach((e, i) => col.add({position: C.Cartesian3.fromDegrees(e[0], e[1], 300), image: evIcon(e[3]),
+        scale: 0.4 + Math.min(0.3, Math.sqrt(e[4]) / 25), distanceDisplayCondition: new C.DistanceDisplayCondition(0, EV_NEAR),
+        disableDepthTestDistance: Number.POSITIVE_INFINITY, id: {t: 'ev', m: m, i: i}}));
+      evRows[m] = rows; evCols[m] = col; evApply(); redraw();
+    }).catch((e) => { evRows[m] = null; console.error(e); });
+  }
+  // when the globe comes close: the events of the conflict layer, and the city names
+  function nearCheck() {
+    const h = viewer.camera.positionCartographic.height;
+    if (conf.months && $('L_conf').checked && h < EV_NEAR * 1.15) loadEvents();
+    if ($('L_places').checked && !nearCheck.places && h < 1.35e7) { nearCheck.places = true; $('L_places').dispatchEvent(new Event('change')); }
+  }
+  viewer.camera.moveEnd.addEventListener(nearCheck);
   function confApply() {
     const none = C.ColorGeometryInstanceAttribute.toValue(css('#000000', 0));
     conf.cells.forEach((r, i) => {
@@ -512,10 +723,21 @@
       confZones.getGeometryInstanceAttributes(confIds[i]).color = on ? C.ColorGeometryInstanceAttribute.toValue(confColor(r[5], w[1])) : none;
       pt.pixelSize = on ? confSize(w[1]) : 0;
     });
+    if (viewer.camera.positionCartographic.height < EV_NEAR * 1.15) loadEvents(); else evApply();
     $('confWhen').textContent = state.cmonth < 0 ? 'whole period' : confWhen();
     $('N_conf').textContent = confWhen();
     $('info').style.display = 'none';
     redraw();
+  }
+  // deaths month by month for one pair of sides, as a small bar chart
+  function confChart(d) {
+    const v = d[4] || [], top = Math.max(1, ...v), W = 286, H = 54, bw = W / Math.max(1, v.length);
+    return '<p class="fine" style="margin:8px 0 0">Deaths each month, ' + esc(conf.months[0]) + ' to ' + esc(conf.months[conf.months.length - 1]) + ' (highest: ' + nf(top) + ')</p>' +
+      '<svg width="' + W + '" height="' + (H + 14) + '" role="img" aria-label="Deaths each month">' + v.map((n, k) => {
+        const h = Math.max(n ? 2 : 0, Math.round(H * n / top));
+        return '<rect x="' + (k * bw + 2).toFixed(1) + '" y="' + (H - h) + '" width="' + (bw - 4).toFixed(1) + '" height="' + h + '" rx="2" fill="' + (k === state.cmonth ? '#7ff5e1' : CONF_C[d[1]]) + '"><title>' +
+          esc(conf.months[k]) + ': ' + nf(n) + ' deaths</title></rect><text x="' + (k * bw + bw / 2).toFixed(1) + '" y="' + (H + 11) + '" text-anchor="middle" font-size="9" fill="#7f9d99">' + MON[+conf.months[k].slice(5, 7) - 1][0] + '</text>';
+      }).join('') + '</svg>';
   }
 
   const chkPts = scene.primitives.add(new C.PointPrimitiveCollection());
@@ -565,7 +787,7 @@
   if (infra.conflict) $('N_conf').textContent = infra.conflict.from.slice(0, 4) === infra.conflict.to.slice(0, 4)
     ? MON[+infra.conflict.from.slice(5, 7) - 1] + '\u2013' + my(infra.conflict.to) : my(infra.conflict.from) + '\u2013' + my(infra.conflict.to);
   $('N_conf').dataset.all = $('N_conf').textContent;
-  $('L_conf').addEventListener('change', () => { $('confBox').hidden = !$('L_conf').checked; });
+  $('L_conf').addEventListener('change', () => { $('confBox').hidden = !$('L_conf').checked; evApply(); if (conf.months) nearCheck(); });
 
   // ---- material, stage, background ------------------------------------------------------------------
   const sel = $('mat');
@@ -590,7 +812,8 @@
       const b = e.target.closest('button'); if (!b) return;
       state[key] = b.dataset[attr];
       $(id).querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
-      if (key === 'base') sat.show = state.base === 'sat';
+      if (key === 'base') { sat.show = state.base === 'sat'; $('satBox').hidden = state.base !== 'sat'; mineFill();
+        document.querySelectorAll('#info [data-sy]').forEach((q) => q.setAttribute('aria-pressed', state.base === 'sat' && +q.dataset.sy === satYear ? 'true' : 'false')); }
       refresh();
     });
   }
@@ -621,23 +844,35 @@
             (f[6].length ? ' via ' + f[6].map((x) => PASS[x] || x).join(', ') : '')).join('<br>') + '</p>' +
           '<p style="color:#a9c3bf">The route is the shortest sea path between the two countries&rsquo; main ports (IMF PortWatch), not a ship track.</p>'};
     }
-    if (id.t === 'orbit') { const r = orbit[id.i]; return {title: 'Mine area', kind: 'Seen from orbit · ' + r[3],
-      html: '<p>' + r[2] + ' km² mapped from satellite pictures. The product mined is not known from orbit.</p>', lon: r[0], lat: r[1], h: 22000}; }
+    if (id.t === 'orbit') { const r = orbit[id.i]; return mineInfo(r[0], r[1], r[2], r[3]); }
+    if (id.t === 'mine') { const r = mineTiles[id.k].rows[id.i]; return mineInfo(r.c[0], r.c[1], r[0], r[1], r[2]); }
     if (id.t === 'fac') { const r = fac[id.i]; return {title: r[2] || 'Unnamed site', kind: (r[6] || 'Site') + ' · ' + (r[5] || ''),
       html: '<p>' + esc(r[4] || r[3] || '') + '</p>', lon: r[0], lat: r[1], h: 22000}; }
     if (id.t === 'flag') { const r = flag[id.i]; return {title: r.name, kind: r.mat + ' · ' + cname(r.iso2),
       html: '<p>' + esc(r.note) + '</p>' + (r.foot_km2 ? '<p>Footprint seen from orbit: ' + r.foot_km2 + ' km².</p>' : ''), lon: r.lon, lat: r.lat, h: 30000}; }
     if (id.t === 'port') { const r = infra.ports[id.i]; return {title: r[2], kind: 'Port', html: '', lon: r[0], lat: r[1], h: 40000}; }
     if (id.t === 'air') { const r = air[id.i]; return {title: r[2], kind: 'Airport' + (r[3] ? ' · ' + r[3] : ''), html: '', lon: r[0], lat: r[1], h: 40000}; }
+    const DSM = '<p class="fine">The front line and the areas of control, day by day: <a href="https://deepstatemap.live/en" target="_blank" rel="noopener">DeepStateMAP</a>.</p>';
     if (id.t === 'conf') { const r = conf.cells[id.i], w = confCount(r), names = r[6].map((k) => conf.dyads[k]);
       if (!w[0]) return null;                      // nothing in this square in the month shown
-      return {title: names.length ? names[0][0] : 'Armed conflict', kind: CONF_N[r[5]] + ' · ' + r[4],
+      return {title: names.length ? names[0][0] : 'Armed conflict', kind: CONF_N[r[5]] + ' \u00b7 ' + r[4],
         html: '<p>' + nf(w[0]) + (w[0] === 1 ? ' recorded event, ' : ' recorded events, ') + nf(w[1]) + ' deaths (best estimate) in this half-degree square, ' +
           (state.cmonth < 0 ? 'in events that began between ' + esc(conf.from) + ' and ' + esc(conf.to) : 'in ' + esc(confWhen())) + '. Provisional counts.</p>' +
           (names.length > 1 ? '<p class="fine">Also fought here: ' + names.slice(1).map((d) => esc(d[0])).join('; ') + '.</p>' : '') +
-          (names.length ? '<p class="fine">' + esc(names[0][0]) + ', everywhere, over the whole period: ' + nf(names[0][2]) + ' events, ' + nf(names[0][3]) + ' deaths.</p>' : '') +
-          (names.some((d) => /Ukraine/.test(d[0])) ? '<p class="fine">The front line and the areas of control, day by day: <a href="https://deepstatemap.live/en" target="_blank" rel="noopener">DeepStateMAP</a>.</p>' : ''),
+          (names.length ? '<p class="fine">' + esc(names[0][0]) + ', everywhere, over the whole period: ' + nf(names[0][2]) + ' events, ' + nf(names[0][3]) + ' deaths.</p>' + confChart(names[0]) : '') +
+          (names.some((d) => /Ukraine/.test(d[0])) ? DSM : '') + '<p class="fine">Zoom in to see each event.</p>',
         lon: r[0], lat: r[1], h: 600000}; }
+    if (id.t === 'area') { const d = conf.dyads[conf.areas[id.i][0]];
+      return {title: d[0], kind: CONF_N[d[1]],
+        html: '<p>' + nf(d[2]) + ' recorded events and ' + nf(d[3]) + ' deaths (best estimate) between ' + esc(conf.from) + ' and ' + esc(conf.to) + '. Provisional counts.</p>' + confChart(d) +
+          '<p class="fine">The shape is the ground on which these events were recorded. It does not say who holds it.</p>' + (/Ukraine/.test(d[0]) ? DSM : '')}; }
+    if (id.t === 'ev') { const e = evRows[id.m][id.i], d = conf.dyads[e[5]], day = +e[2].slice(3, 5) + ' ' + MON[+e[2].slice(0, 2) - 1] + ' ' + conf.months[id.m].slice(0, 4);
+      return {title: e[6] || 'Recorded event', kind: CONF_N[e[3]] + ' \u00b7 ' + day,
+        html: '<p>' + esc(d[0]) + '</p><p>' + (e[4] ? nf(e[4]) + (e[4] === 1 ? ' death' : ' deaths') + ' (best estimate)' : 'No death recorded') + ' in this event.</p>' +
+          (e[7] ? '<p class="fine">Reported' + (e[8] ? ' by ' + esc(e[8]) : '') + ': \u201c' + esc(e[7]) + '\u201d</p>' : '') +
+          (e[9] >= 3 ? '<p class="fine">The place is known only to the ' + (e[9] >= 4 ? 'region' : 'district') + '; the icon stands at its centre.</p>' : '') +
+          '<p class="fine">One of ' + nf(d[2]) + ' events recorded for these sides over the period.</p>' + (/Ukraine/.test(d[0]) ? DSM : ''),
+        lon: e[0], lat: e[1], h: 60000}; }
     if (id.t === 'chk') { const r = infra.chokepoints[id.i]; return {title: r[2], kind: 'Sea chokepoint', html: '', lon: r[0], lat: r[1], h: 900000}; }
     return null;
   }
@@ -687,7 +922,7 @@
     dens: 'Ship traffic: World Bank, Global Shipping Traffic Density, 2015\u20132021 (CC BY 4.0).',
     chk: 'Sea chokepoints: Source: International Monetary Fund, PortWatch.',
     conf: 'Armed conflict: UCDP Candidate Events Dataset (CC BY 4.0), clear events of conflicts with 25 deaths or more over the period, provisional counts.',
-    orbit: 'Mine areas: Maus et al. 2022 (CC BY-SA 4.0).', fac: 'Named mines: Jasansky et al. 2023 (CC BY 4.0).',
+    orbit: 'Mine areas: Maus et al. 2022 (CC BY-SA 4.0); their change 2016\u20132023: the atlas\u2019s sums of the areas mapped by Sepin, Vashold and Kuschnig 2025, tropics only.', fac: 'Named mines: Jasansky et al. 2023 (CC BY 4.0).',
     ports: NE, air: NE, rail: NE, stock: 'Stockpiles: what each holder publishes.'};
   function wrapText(ctx, text, maxW) {
     const out = []; let line = '';
@@ -698,14 +933,21 @@
     if (line) out.push(line);
     return out;
   }
-  async function savePicture() {
+  async function savePicture(rect) {
+    rect = rect && rect.w ? rect : null;          // a rectangle dragged on the globe, in screen pixels of the canvas
     const m = atlas.materials[state.mat], cv = scene.canvas, btn = $('snap');
+    // the title is proposed and can be rewritten: a picture of a war zone is not about the material chosen
+    const autoTitle = m.short + ': ' + STAGE_T[state.stage] + (state.stage === 'exports' || state.stage === 'imports' ? ', ' + m.trade.year : '');
+    const asked = window.prompt('Title of the picture (change it if you wish):', $('L_conf').checked && viewer.camera.positionCartographic.height < 6e6 ? 'Armed conflict, ' + confWhen() : autoTitle);
+    if (asked === null) return;
+    const titleText = asked.trim() || autoTitle;
     btn.disabled = true;
     try {
       if (document.fonts && document.fonts.ready) await document.fonts.ready;
       // the globe itself, drawn sharper for the picture (the satellite background keeps the screen's own detail)
       const before = viewer.resolutionScale;
-      viewer.resolutionScale = state.base === 'sat' ? before : Math.max(before, Math.min(2, 3000 / cv.clientWidth));
+      // drawn sharper for the picture; a small rectangle is drawn sharper still, within what a graphics card takes
+      viewer.resolutionScale = state.base === 'sat' ? before : Math.max(before, Math.min(3, 4096 / cv.clientWidth, Math.max(2, rect ? 1500 / rect.w : 2)));
       viewer.resize();
       for (let i = 0; i < 4; i++) { scene.requestRender(); scene.render(); }   // drawn only when asked for
       const shot = new Image();
@@ -716,11 +958,12 @@
       const k = shot.width / cv.clientWidth, FONT = '"Inter", system-ui, sans-serif';
       const lp = $('left').getBoundingClientRect(), cr = cv.getBoundingClientRect();
       const cut = lp.top < cr.bottom - 40 && lp.height > cr.height * 0.5 && lp.right < cr.width * 0.5 ? Math.round((lp.right - cr.left + 6) * k) : 0;
-      const W = shot.width - cut, pad = 22 * k;
+      const sx = rect ? Math.round(rect.x * k) : cut, sy = rect ? Math.round(rect.y * k) : 0;
+      const W = rect ? Math.round(rect.w * k) : shot.width - cut, SH = rect ? Math.round(rect.h * k) : shot.height, pad = 22 * k;
       const c = document.createElement('canvas'), x = c.getContext('2d');
       const font = (px, w) => { x.font = (w || 400) + ' ' + Math.round(px * k) + 'px ' + FONT; };
       // what the footer has to say, measured before the canvas is sized
-      const rows = Array.from(document.querySelectorAll('#left label.row')).filter((l) => l.querySelector('input').checked);
+      const rows = Array.from(document.querySelectorAll('#left label.row')).filter((l) => l.querySelector('input').checked && l.querySelector('input').id !== 'L_places');
       const items = rows.map((l) => ({color: l.querySelector('.dot').style.backgroundColor,
         text: l.querySelector('input').id === 'L_conf' ? 'Armed conflict, ' + l.querySelector('.n').textContent + ': war involving a state' : l.childNodes[2].textContent.trim()}));
       if ($('L_conf').checked) items.push({color: '#ff4fd8', text: 'between armed groups'}, {color: '#ffe1ea', text: 'against civilians'});
@@ -731,7 +974,7 @@
       rows.forEach((l) => say(CREDIT[l.querySelector('input').id.slice(2)]));
       if (flowView) say('Trade partners: the atlas\u2019s reconciled trade, ' + m.trade.year + ', tonnes.');
       say('Countries: Natural Earth.');
-      if (state.base === 'sat') say('Satellite picture: EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016).');
+      if (state.base === 'sat') say('Satellite picture: EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data ' + satYear + ').');
       font(11.5);
       const creditLines = wrapText(x, credits.join('  '), W - 2 * pad);
       font(13);
@@ -743,18 +986,18 @@
       });
       const titleSize = W / k < 600 ? 19 : 26;
       font(titleSize, 700);
-      const titleLines = wrapText(x, m.short + ': ' + STAGE_T[state.stage] + (state.stage === 'exports' || state.stage === 'imports' ? ', ' + m.trade.year : ''), W - 2 * pad);
+      const titleLines = wrapText(x, titleText, W - 2 * pad);
       const headH = pad + titleLines.length * titleSize * 1.25 * k + 12 * k;
       const footH = 16 * k + legendRows * 24 * k + 8 * k + creditLines.length * 16 * k + 14 * k + 22 * k;
-      c.width = W; c.height = Math.round(headH + shot.height + footH);
+      c.width = W; c.height = Math.round(headH + SH + footH);
 
       x.fillStyle = '#071318'; x.fillRect(0, 0, c.width, c.height);
-      x.drawImage(shot, cut, 0, W, shot.height, 0, headH, W, shot.height);
+      x.drawImage(shot, sx, sy, W, SH, 0, headH, W, SH);
       // title
       x.textBaseline = 'top'; x.fillStyle = '#e9f4f2'; font(titleSize, 700);
       titleLines.forEach((t, i) => x.fillText(t, pad, pad * 0.8 + i * titleSize * 1.25 * k));
       // the country box, when a country is open
-      if (flowView && (flowView.sells.length || flowView.buys.length)) {
+      if (!rect && flowView && (flowView.sells.length || flowView.buys.length)) {      // a chosen rectangle is left clear
         const bw = Math.min(300 * k, W * 0.46), lh = 19 * k, sum = (l) => l.reduce((a, f) => a + f.qty, 0);
         const blocks = [['Sells to', flowView.sells, 'to', SELL], ['Buys from', flowView.buys, 'from', BUY]].filter((b) => b[1].length);
         const n = blocks.reduce((a, b) => a + 1 + Math.min(6, b[1].length), 0);
@@ -779,7 +1022,7 @@
         });
       }
       // footer: colour scale, the layers shown, sources and credits, the address
-      let y = headH + shot.height + 16 * k;
+      let y = headH + SH + 16 * k;
       const g = x.createLinearGradient(pad, 0, pad + 120 * k, 0); g.addColorStop(0, '#1f5a5c'); g.addColorStop(1, '#7ff5e1');
       x.fillStyle = g; x.fillRect(pad, y + 4 * k, 120 * k, 8 * k);
       font(11); x.fillStyle = '#7f9d99'; x.fillText('small', pad, y + 15 * k); x.textAlign = 'right'; x.fillText('large share', pad + 120 * k, y + 15 * k); x.textAlign = 'left';
@@ -806,11 +1049,32 @@
       console.error(e); btn.textContent = 'Could not save the picture'; setTimeout(() => { btn.textContent = 'Save picture'; }, 3000);
     } finally { btn.disabled = false; }
   }
-  $('snap').addEventListener('click', savePicture);
+  $('snap').addEventListener('click', () => savePicture());
+  $('satYear').addEventListener('input', () => setSatYear(SAT_YEARS[+$('satYear').value]));
+  $('info').addEventListener('click', (e) => { const q = e.target.closest('[data-sy]'); if (!q) return; if (state.base !== 'sat') setBase('sat'); setSatYear(+q.dataset.sy); });
+  // choose the part to save: drag a rectangle over the globe
+  const pick = $('pick'), pbox = $('pickBox'); let p0 = null;
+  const endPick = () => { pick.hidden = true; pbox.style.display = 'none'; p0 = null; };
+  const relPick = (e) => { const r = pick.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  const boxPick = (q) => { pbox.style.left = Math.min(p0[0], q[0]) + 'px'; pbox.style.top = Math.min(p0[1], q[1]) + 'px';
+    pbox.style.width = Math.abs(q[0] - p0[0]) + 'px'; pbox.style.height = Math.abs(q[1] - p0[1]) + 'px'; };
+  $('snapArea').addEventListener('click', () => { $('info').style.display = 'none'; pick.hidden = false; });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pick.hidden) endPick(); });
+  pick.addEventListener('pointerdown', (e) => { p0 = relPick(e); try { pick.setPointerCapture(e.pointerId); } catch (err) {} pbox.style.display = 'block'; boxPick(p0); e.preventDefault(); });
+  pick.addEventListener('pointermove', (e) => { if (p0) boxPick(relPick(e)); });
+  pick.addEventListener('pointerup', (e) => {
+    if (!p0) return;
+    const q = relPick(e), pr = pick.getBoundingClientRect(), cr = scene.canvas.getBoundingClientRect(), ox = pr.left - cr.left, oy = pr.top - cr.top;
+    const x0 = Math.max(0, Math.min(p0[0], q[0]) + ox), y0 = Math.max(0, Math.min(p0[1], q[1]) + oy);
+    const x1 = Math.min(cr.width, Math.max(p0[0], q[0]) + ox), y1 = Math.min(cr.height, Math.max(p0[1], q[1]) + oy);
+    endPick();
+    if (x1 - x0 >= 60 && y1 - y0 >= 60) savePicture({x: x0, y: y0, w: x1 - x0, h: y1 - y0});
+  });
 
   // ---- start ----------------------------------------------------------------------------------------
   viewer.camera.setView({destination: C.Cartesian3.fromDegrees(62, 22, scene.canvas.clientWidth < 720 ? 1.05e7 : 2.1e7)});
   refresh();
+  nearCheck();
   $('load').remove();
   window.__globe = {viewer: viewer, state: state, setBase: setBase, flag: flag, layers: layers};
 })().catch((e) => { document.getElementById('load').textContent = 'The globe could not start: ' + e.message; console.error(e); });

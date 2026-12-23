@@ -24,7 +24,8 @@ import sqlite3
 import struct
 
 import fiona
-from shapely.geometry import shape, mapping
+from shapely.geometry import shape, mapping, Point
+from shapely.ops import unary_union
 
 from borders import crimea_to_ukraine      # Crimea is drawn in Ukraine: see borders.py
 
@@ -217,6 +218,24 @@ INFRA['stockpiles'] = [[SEATS[r['who'].split(' (')[0]][0], SEATS[r['who'].split(
                         r['who'], r['fact'], r['verdict']] for r in sp['regimes']]
 print('ports %d, airports %d, chokepoints %d' % (len(ports), len(airports), len(chokes)))
 
+# city names (Natural Earth populated places, public domain): shown when the globe is zoomed in. The source's
+# transliterations of Ukrainian cities are replaced by the Ukrainian ones.
+UA_NAMES = {'Kiev': 'Kyiv', 'Kharkov': 'Kharkiv', 'Odessa': 'Odesa', 'Lvov': 'Lviv', 'Dnipropetrovsk': 'Dnipro',
+            'Dnepropetrovsk': 'Dnipro', 'Kirovohrad': 'Kropyvnytskyi', 'Zaporizhzhya': 'Zaporizhzhia',
+            'Vinnytsya': 'Vinnytsia', 'Nikolayev': 'Mykolaiv', 'Chernigov': 'Chernihiv', 'Rovno': 'Rivne',
+            'Dzhankoy': 'Dzhankoi', 'Yevpatoriya': 'Yevpatoria', 'Izmayil': 'Izmail', 'Kupyansk': 'Kupiansk'}
+places = []
+with fiona.open(os.path.join(RAW, 'ne_10m_populated_places_simple', 'ne_10m_populated_places_simple.shp')) as src:
+    for f in src:
+        q = f['properties']
+        if q['scalerank'] is None or q['scalerank'] > 7:
+            continue
+        x, y = f['geometry']['coordinates'][:2]
+        places.append([round(x, 3), round(y, 3), UA_NAMES.get(q['name'], q['name']), int(q['scalerank'])])
+places.sort(key=lambda r: (r[3], r[2]))
+dump('places.json', places)
+print('places %d' % len(places))
+
 # railways (Natural Earth, public domain): the main lines, thinned to what a globe can show
 rail, nv = [], 0
 with fiona.open(ne('railroads')) as src:
@@ -288,19 +307,41 @@ dyad_deaths = {}
 for r in ev.values():
     dyad_deaths[r['dyad_new_id']] = dyad_deaths.get(r['dyad_new_id'], 0) + int(r['best'])
 ev = {k: r for k, r in ev.items() if dyad_deaths[r['dyad_new_id']] >= 25}
-# Each half-degree square carries: events, deaths, its country, the kind of violence that killed most there
-# (UCDP: 1 state-based, 2 non-state, 3 one-sided), the pairs of sides with most deaths there, and the same
-# counts month by month, so the page can show one month at a time.
+# Three things are written for the page.
+#   cells   each half-degree square: events, deaths, its country, the kind of violence that killed most there
+#           (UCDP: 1 state-based, 2 non-state, 3 one-sided), the pairs of sides with most deaths there, and the
+#           same counts month by month;
+#   areas   for each pair of sides, the shape of the ground its events cover over the period: the squares
+#           joined and rounded off. It is where the fighting was recorded, NOT who controls the ground;
+#   events  every event, in one file a month: place, day, sides, deaths and the report it rests on.
 months = sorted({r['date_start'][:7] for r in ev.values()})
 mi = {m: k for k, m in enumerate(months)}
+# An event whose place is known only to the country (where_prec 6) or lies in international waters or
+# airspace (7) is counted in its conflict's totals but is NOT drawn: the dataset puts it at the centre of the
+# country, where nothing happened. Some of these are monthly totals of a whole war.
 cells, dy, d0, d1 = {}, {}, None, None
+located, unplaced = [], [0, 0]
 for r in ev.values():
     try:
         la, lo = float(r['latitude']), float(r['longitude'])
     except ValueError:
         continue
     n, typ, did = int(r['best']), int(r['type_of_violence']), r['dyad_new_id']
+    prec = int(r['where_prec'] or 0)
     key = (math.floor(lo * 2) / 2 + 0.25, math.floor(la * 2) / 2 + 0.25)
+    m = mi[r['date_start'][:7]]
+    g = dy.setdefault(did, {'name': r['dyad_name'], 'type': typ, 'n': 0, 'd': 0, 'm': [0] * len(months), 'cells': set()})
+    g['n'] += 1
+    g['d'] += n
+    g['m'][m] += n
+    a = b = r['date_start'][:10]
+    d0 = a if d0 is None or a < d0 else d0
+    d1 = b if d1 is None or b > d1 else d1
+    if prec >= 6:
+        unplaced[0] += 1
+        unplaced[1] += n
+        continue
+    g['cells'].add(key)
     c = cells.setdefault(key, {'n': 0, 'd': 0, 'country': {}, 'type': {}, 'dy': {}, 'm': {}})
     c['n'] += 1
     c['d'] += n
@@ -311,28 +352,53 @@ for r in ev.values():
     q = c['dy'].setdefault(did, [0, 0])
     q[0] += n
     q[1] += 1
-    w = c['m'].setdefault(mi[r['date_start'][:7]], [0, 0])
+    w = c['m'].setdefault(m, [0, 0])
     w[0] += 1
     w[1] += n
-    g = dy.setdefault(did, {'name': r['dyad_name'], 'type': typ, 'n': 0, 'd': 0})
-    g['n'] += 1
-    g['d'] += n
-    a = b = r['date_start'][:10]
-    d0 = a if d0 is None or a < d0 else d0
-    d1 = b if d1 is None or b > d1 else d1
-used, dyads, conf = {}, [], []
+    located.append((r, lo, la, m, typ, n, did, prec))
+order = sorted(dy, key=lambda x: (-dy[x]['d'], -dy[x]['n'], x))
+used = {x: k for k, x in enumerate(order)}
+dyads = [[dy[x]['name'], dy[x]['type'], dy[x]['n'], dy[x]['d'], dy[x]['m']] for x in order]
+conf = []
 for k, v in sorted(cells.items()):
     top = sorted(v['dy'], key=lambda x: (-v['dy'][x][0], -v['dy'][x][1], x))[:3]
-    for x in top:
-        if x not in used:
-            used[x] = len(dyads)
-            dyads.append([dy[x]['name'], dy[x]['type'], dy[x]['n'], dy[x]['d']])
     kind = max(v['type'], key=lambda x: (v['type'][x][0], v['type'][x][1]))
     conf.append([k[0], k[1], v['n'], v['d'], max(v['country'], key=v['country'].get), kind,
                  [used[x] for x in top], [[m, w[0], w[1]] for m, w in sorted(v['m'].items())]])
+areas = []
+for x in order:
+    if not dy[x]['cells']:
+        continue
+    g = unary_union([Point(c).buffer(0.42, 6) for c in sorted(dy[x]['cells'])]).buffer(0.30, 6).buffer(-0.22, 6).simplify(0.04)
+    for poly in (list(g.geoms) if g.geom_type == 'MultiPolygon' else [g]):
+        ring = [[round(px, 2), round(py, 2)] for px, py in poly.exterior.coords][:-1]
+        if len(ring) >= 4 and all(abs(px) < 179 for px, _ in ring):
+            areas.append([used[x], ring])
 dump('conflict.json', {'from': d0, 'to': d1, 'months': months, 'events': len(ev), 'events_in_releases': ev_all,
-                       'min_deaths': 25, 'dyads': dyads, 'cells': conf})
+                       'min_deaths': 25, 'unplaced': unplaced, 'dyads': dyads, 'areas': areas, 'cells': conf})
+# The repository's commit gate refuses a short list of words wherever they appear (check.py). A report that
+# happens to contain one - a place name, in one case - keeps its event and loses that piece of text.
+import sys
+sys.path.insert(0, ATLAS)
+from check import _scrub_pattern
+GATE = _scrub_pattern()
+
+
+def gate(text):
+    return '' if GATE.search(text) else text
+
+
+by_month = {}
+for r, lo, la, m, typ, n, did, prec in located:
+    head = ' '.join((r.get('source_headline') or '').split(';')[0].split())
+    by_month.setdefault(m, []).append([round(lo, 3), round(la, 3), r['date_start'][5:10], typ, n, used[did],
+                                       gate((r.get('where_coordinates') or '').strip()[:60]),
+                                       gate(head[:157] + '...' if len(head) > 160 else head),
+                                       gate((r.get('source_office') or '').split(';')[0].strip()[:40]), prec])
+for m, rows in sorted(by_month.items()):
+    dump('events_%s.json' % months[m], sorted(rows, key=lambda e: (e[2], e[0], e[1])))
 INFRA['conflict'] = {'from': d0, 'to': d1}
 dump('infra.json', INFRA)
 print('conflict: %d of %d events kept, %s to %s, %d cells, %d deaths (best estimate)' % (len(ev), ev_all, d0, d1, len(conf), sum(c[3] for c in conf)))
-print('conflict: %d months, %d pairs of sides named' % (len(months), len(dyads)))
+print('conflict: %d months, %d pairs of sides, %d areas, %d events placed' % (len(months), len(dyads), len(areas), len(located)))
+print('conflict: %d events (%d deaths) known only by country: counted, not drawn' % tuple(unplaced))

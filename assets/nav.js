@@ -8,6 +8,7 @@
 (function () {
   var LINKS = [
     ['explorer', 'Explore', false],
+    ['globe', 'Globe', false],           // the atlas on a globe (23 Dec 2026)
     ['value-chains', 'Value chains', false],
     ['analysis', 'Research', false],      // the analyses, with the reports listed at the top (23 Nov 2026)
     ['method', 'Method', true]

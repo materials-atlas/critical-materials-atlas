@@ -21,6 +21,7 @@ SOURCES = {
     'ne_10m_ports.zip': 'https://naciscdn.org/naturalearth/10m/cultural/ne_10m_ports.zip',
     'ne_10m_airports.zip': 'https://naciscdn.org/naturalearth/10m/cultural/ne_10m_airports.zip',
     'ne_10m_railroads.zip': 'https://naciscdn.org/naturalearth/10m/cultural/ne_10m_railroads.zip',
+    'ne_10m_populated_places_simple.zip': 'https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places_simple.zip',
     # Eurostat SeaRoute maritime network, 100 km generalisation - EUPL-1.2
     'marnet_plus_100km.gpkg': 'https://raw.githubusercontent.com/eurostat/searoute/master/modules/core/src/main/resources/marnet/marnet_plus_100km.gpkg',
     # IMF PortWatch chokepoints - data terms read 22 Nov 2026 at imf.org/en/about/copyright-and-terms: reuse allowed with attribution (see SOURCES.md)
