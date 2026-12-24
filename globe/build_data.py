@@ -79,6 +79,46 @@ for f in feats:
     f['geometry'] = rnd(mapping(f['geometry']))
 dump('countries.geojson', {'type': 'FeatureCollection', 'features': feats})
 
+# ---- territories whose status is disputed: left where the map source draws them, and hatched ---------------
+# A chosen list, not the source's whole file of 99 areas: the ones a reader of a world map of raw materials
+# meets. Crimea is NOT in it: it is drawn in Ukraine (borders.py). Each note says in one sentence what the
+# dispute is, without taking a side.
+DISPUTED = [
+    ('Western Sahara', 'On the United Nations list of non-self-governing territories. Morocco administers most of it; the Polisario Front holds the east.',
+     lambda q, c: q['NAME'] == 'W. Sahara' or (q['NAME'] == 'Morocco' and q['TYPE'] == 'Disputed')),
+    ('Golan Heights', 'Syrian territory administered by Israel since 1967; its annexation is not recognised by the United Nations.',
+     lambda q, c: q['NAME'] == 'Golan Heights'),
+    ('Northern Cyprus', 'Self-declared state recognised only by Turkey; the United Nations regards it as part of Cyprus.',
+     lambda q, c: q['NAME'] == 'N. Cyprus'),
+    ('Somaliland', 'Self-governing since 1991; not a member of the United Nations, which regards it as part of Somalia.',
+     lambda q, c: q['NAME'] == 'Somaliland'),
+    ('Kosovo', 'Declared independence from Serbia in 2008; recognised by many states, not by Serbia, and not a member of the United Nations.',
+     lambda q, c: q['NAME'] == 'Kosovo'),
+    ('Taiwan', 'Self-governing; claimed by China; not a member of the United Nations. Trade statistics report it separately.',
+     lambda q, c: q['NAME'] == 'Taiwan'),
+    ('Kashmir', 'Divided between India, Pakistan and China, each administering a part. The lines shown are lines of control, not agreed borders.',
+     lambda q, c: q['SOVEREIGNT'] in ('India', 'Pakistan', 'China', 'Kashmir') and 72.5 < c.x < 80.6 and 32.0 < c.y < 37.3),
+]
+with fiona.open(os.path.join(HERE, 'raw', 'ne_10m_admin_0_disputed_areas', 'ne_10m_admin_0_disputed_areas.shp')) as src:
+    _areas = [(dict(f['properties']), shape(f['geometry'])) for f in src]
+# The stripes must sit on the land as the globe draws it (the coarse country file), not on a finer coast:
+# a territory that is a shape of its own in that file is taken from it; the others are cut to its land.
+_own = {f['properties']['name']: shape(f['geometry']) for f in feats}
+_land = unary_union([g.buffer(0) for g in _own.values()])
+disputed = []
+for name, note, pick in DISPUTED:
+    parts = [g for q, g in _areas if pick(q, g.representative_point())]
+    assert parts, 'no shape found for ' + name
+    if name in ('Taiwan', 'Kosovo', 'Somaliland', 'Northern Cyprus'):      # Western Sahara is NOT: its shape there is only the eastern strip
+        u = _own[name]
+    else:
+        u = unary_union([g.buffer(0.01) for g in parts]).buffer(-0.01).simplify(0.02).intersection(_land)
+    rings = [[[round(x, 3), round(y, 3)] for x, y in poly.exterior.coords][:-1]
+             for poly in (list(u.geoms) if u.geom_type == 'MultiPolygon' else [u]) if poly.area >= 0.01]
+    disputed.append([name, note, rings])
+    print('disputed: %-16s %d source areas -> %d shapes, %d points' % (name, len(parts), len(rings), sum(len(r) for r in rings)))
+dump('disputed.json', disputed)
+
 # small places the 110m file has no shape for, but the atlas names as origins (label points only)
 EXTRA = {'SG': [103.82, 1.35, 'Singapore'], 'HK': [114.17, 22.32, 'Hong Kong'], 'BH': [50.55, 26.07, 'Bahrain'],
          'MT': [14.45, 35.9, 'Malta'], 'MU': [57.55, -20.25, 'Mauritius'], 'LI': [9.55, 47.16, 'Liechtenstein'],

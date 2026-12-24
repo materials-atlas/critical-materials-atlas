@@ -56,6 +56,8 @@
   #left label.row .n{margin-left:auto;padding-left:6px;white-space:nowrap;color:var(--gmut);font-size:12px;font-variant-numeric:tabular-nums}
   #left .ramp{height:8px;border-radius:4px;margin:8px 0 3px;background:linear-gradient(90deg,#1f5a5c,#7ff5e1)}
   #left .rampl{display:flex;justify-content:space-between;color:var(--gmut);font-size:11px}
+  #left .hatch{display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:-1px;border:1px solid var(--gline);border-radius:2px;
+    background:repeating-linear-gradient(45deg,rgba(255,255,255,.55) 0 2px,transparent 2px 5px),#1f5a5c}
   #left .src{color:var(--gmut);font-size:11.5px;margin-top:8px}
   #left .gnote{color:var(--gmut);font-size:11.5px;margin:.2rem 0 .4rem}
   #left .gnote .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
@@ -133,6 +135,7 @@
   </div>
   <div class="ramp"></div>
   <div class="rampl"><span>small share</span><span>large share of the world</span></div>
+  <div class="gnote" style="margin-top:6px"><span class="hatch"></span>striped: a territory whose status is disputed</div>
   <div class="src" id="src"></div>
 
   <details id="more" open><summary>Layers and sources</summary>
@@ -190,6 +193,7 @@
     <li>Sea chokepoints and port sizes: Source: International Monetary Fund, <a href="https://portwatch.imf.org" target="_blank" rel="noopener">PortWatch</a>. Only names and places are shown; each port&rsquo;s share of its country&rsquo;s sea trade is used to choose the country&rsquo;s main port.</li>
     <li>Ship traffic: World Bank, <a href="https://datacatalog.worldbank.org/search/dataset/0037580" target="_blank" rel="noopener">Global Shipping Traffic Density</a>, commercial ships, positions recorded from January 2015 to February 2021, CC BY 4.0. Averaged here to cells of about 14 km and drawn on a log scale.</li>
     <li>Countries, ports, airports, railways: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>, public domain. One border is changed: Crimea is drawn in Ukraine, as the United Nations General Assembly recognises it (resolution 68/262).</li>
+    <li id="dispList">Striped territories: their status is disputed. They are left where the map source draws them, and the stripes take no side.</li>
     <li>Armed conflict: <a href="https://ucdp.uu.se/downloads/" target="_blank" rel="noopener">UCDP Candidate Events Dataset</a>, monthly releases, CC BY 4.0. Hegre, H&aring;vard, Mihai Croicu, Kristine Eck and Stina H&ouml;gbladh (2020), Introducing the UCDP Candidate Events Dataset, <i>Research &amp; Politics</i>. The releases hold every event that may be organised violence, a gang shooting included. Shown here: the events the dataset marks as clear, between sides whose clear events add up to at least 25 deaths over the period. Events are added up on half-degree squares, drawn as zones coloured by the dataset&rsquo;s three kinds of violence (state-based, non-state, one-sided); the counts are provisional, and the latest month held is the last one released. Each event keeps the place, the day and the report the dataset gives for it. Events placed only to a country are counted in a conflict&rsquo;s totals but not drawn.</li>
     <li>City names: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a> populated places, public domain; Ukrainian cities are written in their Ukrainian form.</li>
     <li>Mine areas seen from orbit, their shapes: Maus et al. (2022), global-scale mining polygons, version 2, <a href="https://doi.pangaea.de/10.1594/PANGAEA.942325" target="_blank" rel="noopener">PANGAEA</a>, CC BY-SA 4.0: areas drawn by hand on satellite pictures of about 2019. The outlines this page loads are simplified from it and are passed on under the same licence.</li>
@@ -266,8 +270,8 @@
 
   // ---- data -----------------------------------------------------------------------------------------
   const get = (f) => fetch('globe/data/' + f).then((r) => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
-  const [world, atlas, orbit, fac, flag, infra] = await Promise.all(
-    ['countries.geojson', 'atlas.json', 'mines_orbit.json', 'facilities.json', 'flagship.json', 'infra.json'].map(get));
+  const [world, atlas, orbit, fac, flag, infra, disputed] = await Promise.all(
+    ['countries.geojson', 'atlas.json', 'mines_orbit.json', 'facilities.json', 'flagship.json', 'infra.json', 'disputed.json'].map(get));
   const routes = await get('routes.json');
   const cent = atlas.centroids;
   const cname = (c) => (cent[c] ? cent[c][2] : c);
@@ -306,6 +310,21 @@
       renderState: {depthTest: {enabled: true}, depthMask: false, blending: C.BlendingState.ALPHA_BLEND}})
   }));
   scene.primitives.lowerToBottom(land);
+
+  // territories whose status is disputed: drawn where the map source draws them, under fine diagonal lines.
+  // The lines are spaced in screen pixels, so they look the same from far and from near (stripes fixed to the
+  // ground turned into blotches from far away). They cannot be clicked: a click reaches the country underneath.
+  scene.primitives.add(new C.Primitive({
+    geometryInstances: disputed.flatMap((d) => d[2].map((ring) => new C.GeometryInstance({geometry: new C.PolygonGeometry({
+      polygonHierarchy: new C.PolygonHierarchy(C.Cartesian3.fromDegreesArray(ring.flat())), height: 2500,     // lifted off the land: on the same level the two fight and the lines come out in patches
+      vertexFormat: C.MaterialAppearance.MaterialSupport.BASIC.vertexFormat})}))),
+    asynchronous: false, allowPicking: false,
+    appearance: new C.MaterialAppearance({flat: true, translucent: false, materialSupport: C.MaterialAppearance.MaterialSupport.BASIC,
+      material: new C.Material({fabric: {uniforms: {color: css('#ffffff', 0.5), spacing: 7.0, width: 1.6},
+        source: 'czm_material czm_getMaterial(czm_materialInput materialInput) { czm_material m = czm_getDefaultMaterial(materialInput);' +
+          ' float v = mod(gl_FragCoord.x + gl_FragCoord.y, spacing * czm_pixelRatio);' +
+          ' m.diffuse = color.rgb; m.alpha = color.a * (1.0 - step(width * czm_pixelRatio, v)); return m; }'}}),
+      renderState: {depthTest: {enabled: true}, depthMask: false, blending: C.BlendingState.ALPHA_BLEND}})}));
 
   const LOW = css('#1f5a5c'), HIGH = css('#7ff5e1');
   function shareColor(v, a) {
@@ -798,6 +817,7 @@
     });
   });
   $('N_chk').textContent = nf(infra.chokepoints.length);
+  $('dispList').innerHTML += ' ' + disputed.map((d) => '<b>' + esc(d[0]) + '</b>: ' + esc(d[1])).join(' ');
   $('N_stock').textContent = nf((infra.stockpiles || []).length) + ' holders';
   const my = (d) => MON[+d.slice(5, 7) - 1] + ' ' + d.slice(0, 4);
   if (infra.conflict) $('N_conf').textContent = infra.conflict.from.slice(0, 4) === infra.conflict.to.slice(0, 4)
