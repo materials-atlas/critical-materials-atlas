@@ -313,12 +313,13 @@
 
   // territories whose status is disputed: drawn where the map source draws them, under fine diagonal lines.
   // The lines are spaced in screen pixels, so they look the same from far and from near (stripes fixed to the
-  // ground turned into blotches from far away). They cannot be clicked: a click reaches the country underneath.
+  // ground turned into blotches from far away). A click goes through them to what lies underneath (pickAt), and
+  // the box then says why the place is striped. (A shape that is simply not pickable swallows the click.)
   scene.primitives.add(new C.Primitive({
-    geometryInstances: disputed.flatMap((d) => d[2].map((ring) => new C.GeometryInstance({geometry: new C.PolygonGeometry({
+    geometryInstances: disputed.flatMap((d, di) => d[2].map((ring) => new C.GeometryInstance({id: {t: 'disp', i: di}, geometry: new C.PolygonGeometry({
       polygonHierarchy: new C.PolygonHierarchy(C.Cartesian3.fromDegreesArray(ring.flat())), height: 2500,     // lifted off the land: on the same level the two fight and the lines come out in patches
       vertexFormat: C.MaterialAppearance.MaterialSupport.BASIC.vertexFormat})}))),
-    asynchronous: false, allowPicking: false,
+    asynchronous: false,
     appearance: new C.MaterialAppearance({flat: true, translucent: false, materialSupport: C.MaterialAppearance.MaterialSupport.BASIC,
       material: new C.Material({fabric: {uniforms: {color: css('#ffffff', 0.5), spacing: 7.0, width: 1.6},
         source: 'czm_material czm_getMaterial(czm_materialInput materialInput) { czm_material m = czm_getDefaultMaterial(materialInput);' +
@@ -923,8 +924,7 @@
   handler.setInputAction((mv) => {
     if (held) return;
     const now = performance.now(); if (now - last < 60) return; last = now;
-    const p = scene.pick(mv.endPosition);
-    const d = p && p.id && p.id.t ? describe(p.id) : null;
+    const hit = pickAt(mv.endPosition), d = hit[0] ? describe(hit[0]) : null;
     if (!d) { tip.style.display = 'none'; scene.canvas.style.cursor = ''; return; }
     tip.innerHTML = '<b>' + esc(d.title) + '</b><br><span style="color:#a9c3bf">' + esc(d.kind) + '</span>';
     tip.style.display = 'block';
@@ -933,21 +933,36 @@
     scene.canvas.style.cursor = 'pointer';
   }, C.ScreenSpaceEventType.MOUSE_MOVE);
   // open the box of one thing on the globe: used by a click and by the question box
-  function openBox(id) {
-    const d = id ? describe(id) : null;
+  // what is under a point of the screen, looking through the lines of a disputed territory
+  function pickAt(pos) {
+    let p = scene.pick(pos), disp = null;
+    if (p && p.id && p.id.t === 'disp') p = scene.drillPick(pos, 6).find((h) => h.id && h.id.t && h.id.t !== 'disp') || null;
+    // is the point inside a striped territory? Asked of the shapes, not of the lines: between two lines a pick
+    // sees straight through to the country, and the answer must not depend on which pixel was hit
+    const e = viewer.camera.pickEllipsoid(pos, scene.globe.ellipsoid);
+    if (e) { const g = C.Cartographic.fromCartesian(e), x = C.Math.toDegrees(g.longitude), y = C.Math.toDegrees(g.latitude);
+      const inside = (r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+        if ((r[i][1] > y) !== (r[j][1] > y) && x < (r[j][0] - r[i][0]) * (y - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; } return c; };
+      disp = disputed.find((d) => d[2].some(inside)) || null; }
+    return [p && p.id && p.id.t ? p.id : null, disp];
+  }
+  function openBox(id, disp) {
+    let d = id ? describe(id) : null;
+    if (!d && disp) d = {title: disp[0], kind: 'Disputed territory', html: ''};
     if (!d) { info.style.display = 'none'; clearFlows(); return; }
+    if (disp && (!id || id.t === 'country')) d.html += '<p class="fine"><b>Striped on the globe: ' + esc(disp[0]) + '.</b> ' + esc(disp[1]) + ' The lines mark that its status is disputed; they take no side.</p>';
     info.innerHTML = '<h3>' + esc(d.title) + '</h3><div class="k">' + esc(d.kind) + '</div>' + d.html +
       '<div class="btns">' + (d.lon != null ? '<button id="zoom">See it from orbit</button>' : '') +
       '<button class="ghost" id="close">Close</button></div>';
     info.style.display = 'block';
     $('close').onclick = () => { info.style.display = 'none'; clearFlows(); };
-    if (id.t === 'country') showFlows(id.iso); else if (id.t !== 'flow') clearFlows();
+    if (id && id.t === 'country') showFlows(id.iso); else if (!id || id.t !== 'flow') clearFlows();
     if (d.lon != null) $('zoom').onclick = () => {
       setBase('sat');
       viewer.camera.flyTo({destination: C.Cartesian3.fromDegrees(d.lon, d.lat, d.h), duration: 2.2});
     };
   }
-  handler.setInputAction((ck) => { const p = scene.pick(ck.position); openBox(p && p.id && p.id.t ? p.id : null); }, C.ScreenSpaceEventType.LEFT_CLICK);
+  handler.setInputAction((ck) => { const hit = pickAt(ck.position); openBox(hit[0], hit[1]); }, C.ScreenSpaceEventType.LEFT_CLICK);
 
   // ---- the question box: a few words are matched to a material, a country and a subject, and the globe -------
   //      shows it. Every word of the answer is read from the data this page holds: nothing is made up.
