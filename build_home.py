@@ -49,7 +49,7 @@ import baci
 import duckdb
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-UPDATED = '23 December 2026'
+UPDATED = '24 December 2026'
 
 
 def load(*parts):
@@ -271,22 +271,6 @@ PAGE = r'''<!doctype html>
   <p class="meta">Independent research, not affiliated with any institution. Updated @@UPDATED@@.</p>
 </div></div>
 
-<section><div class="wrap gl">
-  <a href="globe"><img src="assets/globe-preview.webp" width="1312" height="1312" loading="lazy" alt="The atlas globe: countries shaded by their share of world mining, sea routes of trade in amber, mines as points"></a>
-  <div>
-    <h2 style="border:0;margin-top:0;padding-top:0">The whole atlas on one globe</h2>
-    <p>Pick a material and turn the globe. It shows where the material is mined, refined, sold and bought, and how it travels.</p>
-    <ul>
-      <li>Each country&rsquo;s share of world mining, refining, reserves, exports and imports</li>
-      <li>Who sells to whom, in tonnes, and the sea routes the trade takes</li>
-      <li>Mines in their real shapes, seen from orbit, and whether they are growing</li>
-      <li>Ports, railways, sea chokepoints, stockpiles and armed conflict</li>
-      <li>Any part of the globe can be saved as a picture, with its legend and sources</li>
-    </ul>
-    <a class="btn" href="globe">Open the globe</a>
-  </div>
-</div></section>
-
 <section><div class="wrap">
   <h2>In @@YEAR@@ Germany was the largest exporter of strontium carbonate and mined none of it.</h2>
   <p>It is not an exception. For most materials measured, the country that exports the most is not the country that mines the most. Often the seller is another mining country. In the cases below it is a refinery, a smelter or a trading hub in a country that mines almost none of the material.</p>
@@ -307,6 +291,22 @@ PAGE = r'''<!doctype html>
     <li><b>China&rsquo;s export controls of 2023 to 2025 left no clear mark in European and American import records.</b> That was the pre-registered test, and it is reported as filed. Antimony and bismuth are the exception, read as exploratory. <a href="export-controls">Export controls</a></li>
     <li><b>For most critical materials, no country publishes how many days of supply its stockpile would cover.</b> Japan does, for a few. The United States holds stocks but does not say how long they would last. <a href="stockpiles">Stockpiles</a></li>
   </ol>
+</div></section>
+
+<section><div class="wrap gl">
+  <a href="globe"><img src="assets/globe-preview.webp" width="1312" height="1312" loading="lazy" alt="The atlas globe: countries shaded by their share of world mining, sea routes of trade in amber, mines as points"></a>
+  <div>
+    <h2 style="border:0;margin-top:0;padding-top:0">The whole atlas on one globe</h2>
+    <p>Pick a material and turn the globe. It shows where the material is mined, refined, sold and bought, and how it travels.</p>
+    <ul>
+      <li>Each country&rsquo;s share of world mining, refining, reserves, exports and imports</li>
+      <li>Who sells to whom, in tonnes, and the sea routes the trade takes</li>
+      <li>Mines in their real shapes, seen from orbit, and whether they are growing</li>
+      <li>Ports, railways, sea chokepoints, stockpiles and armed conflict</li>
+      <li>Any part of the globe can be saved as a picture, with its legend and sources</li>
+    </ul>
+    <a class="btn" href="globe">Open the globe</a>
+  </div>
 </div></section>
 
 <section><div class="wrap">
