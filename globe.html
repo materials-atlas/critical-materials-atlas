@@ -103,7 +103,7 @@
 
 <div id="left" class="panel">
   <h1>The atlas on a globe</h1>
-  <p class="sub">Choose a material. The countries light up by their share of the world&rsquo;s mining, refining, reserves, exports or imports. Click a country to see who it sells to and buys from. &ldquo;Save picture&rdquo; keeps the view you made, with its legend and sources.</p>
+  <p class="sub">Choose a material. The countries light up by their share of the world&rsquo;s mining, refining, reserves, exports or imports. Click a country to see who it sells to and buys from. &ldquo;Select an area&rdquo; saves any part of the globe as a picture, with its legend and sources.</p>
 
   <h2>Material</h2>
   <select id="mat" aria-label="Material"></select>
@@ -187,7 +187,6 @@
 
 <div id="tools">
   <button id="snapArea" type="button" title="Drag a rectangle on the globe and save just that part as a picture">Select an area</button>
-  <button id="snap" type="button" title="Save this view as a picture, with its title, legend and sources">Save picture</button>
 </div>
 <div id="pick" hidden><div id="pickBox"></div><div id="pickHint">Drag a rectangle over the part you want to save. Esc to cancel.</div></div>
 <div id="info" class="panel" aria-live="polite"></div>
@@ -935,7 +934,7 @@
   }
   async function savePicture(rect) {
     rect = rect && rect.w ? rect : null;          // a rectangle dragged on the globe, in screen pixels of the canvas
-    const m = atlas.materials[state.mat], cv = scene.canvas, btn = $('snap');
+    const m = atlas.materials[state.mat], cv = scene.canvas, btn = $('snapArea');
     // the title is proposed and can be rewritten: a picture of a war zone is not about the material chosen
     const autoTitle = m.short + ': ' + STAGE_T[state.stage] + (state.stage === 'exports' || state.stage === 'imports' ? ', ' + m.trade.year : '');
     const asked = window.prompt('Title of the picture (change it if you wish):', $('L_conf').checked && viewer.camera.positionCartographic.height < 6e6 ? 'Armed conflict, ' + confWhen() : autoTitle);
@@ -1046,10 +1045,9 @@
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     } catch (e) {
-      console.error(e); btn.textContent = 'Could not save the picture'; setTimeout(() => { btn.textContent = 'Save picture'; }, 3000);
+      console.error(e); btn.textContent = 'Could not save the picture'; setTimeout(() => { btn.textContent = 'Select an area'; }, 3000);
     } finally { btn.disabled = false; }
   }
-  $('snap').addEventListener('click', () => savePicture());
   $('satYear').addEventListener('input', () => setSatYear(SAT_YEARS[+$('satYear').value]));
   $('info').addEventListener('click', (e) => { const q = e.target.closest('[data-sy]'); if (!q) return; if (state.base !== 'sat') setBase('sat'); setSatYear(+q.dataset.sy); });
   // choose the part to save: drag a rectangle over the globe
