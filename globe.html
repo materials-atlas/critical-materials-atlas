@@ -29,6 +29,16 @@
   #info .fine{color:var(--gmut);font-size:11.5px}
   #left h1{font-family:inherit;font-weight:700;font-size:16px;line-height:1.3;margin:0 0 4px;letter-spacing:.01em;color:var(--gink)}
   #left .sub{color:var(--gink2);font-size:12.5px;margin:0 0 12px}
+  #askForm{display:flex;gap:6px;margin:0 0 6px}
+  #askForm input{flex:1;min-width:0;background:#0c2228;color:var(--gink);border:1px solid var(--gline);border-radius:6px;padding:8px 9px;font:inherit}
+  #askForm input:focus{outline:none;border-color:var(--gteal)}
+  #askForm button{background:var(--gteal);color:#04201c;border:0;border-radius:6px;padding:0 12px;font:inherit;font-weight:600;cursor:pointer}
+  #askOut{color:var(--gink2);font-size:12.5px;margin:0 0 6px}
+  #askOut:empty{display:none}
+  #askOut b{color:var(--gink)}
+  #askTry{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 4px}
+  #askTry button{background:transparent;color:var(--gink2);border:1px solid var(--gline);border-radius:999px;padding:3px 9px;font:inherit;font-size:11.5px;cursor:pointer}
+  #askTry button:hover{border-color:var(--gteal);color:var(--gink)}
   #left h2{font-family:inherit;font-weight:600;font-size:11px;line-height:1.4;text-transform:uppercase;letter-spacing:.09em;color:var(--gmut);
     margin:14px 0 6px;padding:0;border:0}
   #left select{width:100%;background:#0c2228;color:var(--gink);border:1px solid var(--gline);border-radius:6px;
@@ -103,7 +113,14 @@
 
 <div id="left" class="panel">
   <h1>The atlas on a globe</h1>
-  <p class="sub">Choose a material. The countries light up by their share of the world&rsquo;s mining, refining, reserves, exports or imports. Click a country to see who it sells to and buys from. &ldquo;Select an area&rdquo; saves any part of the globe as a picture, with its legend and sources.</p>
+  <p class="sub">Choose a material. The countries light up by their share of the world&rsquo;s mining, refining, reserves, exports or imports. Ask a question below, or choose a material and click a country. &ldquo;Select an area&rdquo; saves any part of the globe as a picture.</p>
+
+  <form id="askForm" autocomplete="off">
+    <input id="ask" type="search" aria-label="Ask the globe" placeholder="Ask: who buys copper from Chile?">
+    <button type="submit" aria-label="Ask">Go</button>
+  </form>
+  <div id="askOut" aria-live="polite"></div>
+  <div id="askTry"></div>
 
   <h2>Material</h2>
   <select id="mat" aria-label="Material"></select>
@@ -895,21 +912,106 @@
     tip.style.top = (mv.endPosition.y + 14) + 'px';
     scene.canvas.style.cursor = 'pointer';
   }, C.ScreenSpaceEventType.MOUSE_MOVE);
-  handler.setInputAction((ck) => {
-    const p = scene.pick(ck.position);
-    const d = p && p.id && p.id.t ? describe(p.id) : null;
+  // open the box of one thing on the globe: used by a click and by the question box
+  function openBox(id) {
+    const d = id ? describe(id) : null;
     if (!d) { info.style.display = 'none'; clearFlows(); return; }
     info.innerHTML = '<h3>' + esc(d.title) + '</h3><div class="k">' + esc(d.kind) + '</div>' + d.html +
       '<div class="btns">' + (d.lon != null ? '<button id="zoom">See it from orbit</button>' : '') +
       '<button class="ghost" id="close">Close</button></div>';
     info.style.display = 'block';
     $('close').onclick = () => { info.style.display = 'none'; clearFlows(); };
-    if (p.id.t === 'country') showFlows(p.id.iso); else if (p.id.t !== 'flow') clearFlows();
+    if (id.t === 'country') showFlows(id.iso); else if (id.t !== 'flow') clearFlows();
     if (d.lon != null) $('zoom').onclick = () => {
       setBase('sat');
       viewer.camera.flyTo({destination: C.Cartesian3.fromDegrees(d.lon, d.lat, d.h), duration: 2.2});
     };
-  }, C.ScreenSpaceEventType.LEFT_CLICK);
+  }
+  handler.setInputAction((ck) => { const p = scene.pick(ck.position); openBox(p && p.id && p.id.t ? p.id : null); }, C.ScreenSpaceEventType.LEFT_CLICK);
+
+  // ---- the question box: a few words are matched to a material, a country and a subject, and the globe -------
+  //      shows it. Every word of the answer is read from the data this page holds: nothing is made up.
+  const norm = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const MAT_ALIAS = {'rare earth': 'magnets', 'rare earths': 'magnets', magnet: 'magnets', ree: 'magnets', aluminium: 'bauxite', aluminum: 'bauxite',
+    coal: 'cokingcoal', 'coking coal': 'cokingcoal', pgm: 'platinum', borates: 'boron', borate: 'boron', phosphates: 'phosphate', barite: 'baryte'};
+  const CTRY_ALIAS = {usa: 'US', america: 'US', 'united states': 'US', us: 'US', uk: 'GB', britain: 'GB', england: 'GB', drc: 'CD', 'dr congo': 'CD', congo: 'CD',
+    'democratic republic of congo': 'CD', russia: 'RU', 'south korea': 'KR', korea: 'KR', 'north korea': 'KP', uae: 'AE', emirates: 'AE', turkiye: 'TR', czechia: 'CZ',
+    vietnam: 'VN', 'viet nam': 'VN', laos: 'LA', 'ivory coast': 'CI', burma: 'MM', holland: 'NL', iran: 'IR', syria: 'SY', bolivia: 'BO', venezuela: 'VE', tanzania: 'TZ'};
+  const matWords = [], ctryWords = [];
+  atlas.materials.forEach((m, i) => { matWords.push([norm(m.label), i]); norm(m.short).split(' ').forEach((w) => {
+    if (w.length > 3 && !/^(unwrought|natural|refined|oxides|hydroxides|carbonate|ferro|rock|permanent|cathodes|ores)$/.test(w)) matWords.push([w, i]); }); });
+  Object.keys(MAT_ALIAS).forEach((k) => { const i = atlas.materials.findIndex((m) => m.label === MAT_ALIAS[k]); if (i >= 0) matWords.push([k, i]); });
+  Object.keys(cent).forEach((c) => { if (c.length === 2 && c !== 'EU' && cent[c][2]) ctryWords.push([norm(cent[c][2]), c]); });
+  Object.keys(CTRY_ALIAS).forEach((k) => { if (cent[CTRY_ALIAS[k]]) ctryWords.push([k, CTRY_ALIAS[k]]); });
+  [matWords, ctryWords].forEach((l) => l.sort((x, y) => y[0].length - x[0].length));          // the longest name wins
+  const findIn = (list, q) => { for (const [w, v] of list) { const k = (' ' + q + ' ').indexOf(' ' + w + ' '); if (k >= 0) return [v, w]; } return null; };
+  const setLayer = (k, on) => { const e = $('L_' + k); if (e && e.checked !== on) { e.checked = on; e.dispatchEvent(new Event('change')); } };
+  const setStage = (st) => { const q = $('stage').querySelector('[data-s="' + st + '"]'); if (q && state.stage !== st) q.click(); };
+  const fly = (lon, lat, h) => viewer.camera.flyTo({destination: C.Cartesian3.fromDegrees(lon, lat, h), duration: 1.8});
+  const pct = (v) => (v >= 10 ? Math.round(v) : v) + '%';
+  const STAGE_SAY = {mined: 'mining', refined: 'refining', reserves: 'reserves', exports: 'exports', imports: 'imports'};
+  const askOn = {};
+  async function ask(text, view) {
+    const q = norm(text), out = $('askOut');
+    if (!q) { out.textContent = ''; return; }
+    const mat = findIn(matWords, q), ctry = findIn(ctryWords, mat ? (' ' + q + ' ').replace(' ' + mat[1] + ' ', ' ').trim() : q);
+    const has = (re) => re.test(' ' + q + ' ');
+    let stage = has(/ (buy|buys|buying|bought|import|imports|importer|importers|get|gets) /) ? 'imports'
+      : has(/ (sell|sells|selling|sold|export|exports|exporter|exporters|supplier|suppliers|supplies) /) ? 'exports'
+      : has(/ (refine|refines|refining|refined|refiner|refiners|refinery|smelt|smelter|process|processing) /) ? 'refined'
+      : has(/ (reserve|reserves|deposit|deposits) /) ? 'reserves'
+      : has(/ (mine|mines|mined|mining|miner|miners|produce|produces|producer|producers|production) /) ? 'mined' : null;
+    const wantWar = has(/ (war|wars|conflict|conflicts|fighting|battle|battles|front) /), wantStock = has(/ (stockpile|stockpiles|stock|stocks) /);
+    const wantRoute = has(/ (route|routes|ship|ships|shipping|sea|travel|travels|transport) /), wantGrow = has(/ (grow|grows|growing|growth|expand|expanding|expansion|shrink|shrinking) /);
+    const wantShape = wantGrow || has(/ (mine|mines) /) && !!ctry && !mat, wantSat = has(/ (satellite|orbit|picture|pictures|photo|photos) /);
+    // "who buys copper FROM Chile" is about what Chile sells; "who sells TO Japan" is about what Japan buys
+    if (ctry && stage === 'imports' && has(new RegExp(' from (the )?' + ctry[1] + ' '))) stage = 'exports';
+    else if (ctry && stage === 'exports' && has(new RegExp(' to (the )?' + ctry[1] + ' '))) stage = 'imports';
+    if (!mat && !ctry && !stage && !wantWar && !wantStock && !wantRoute && !wantShape && !wantSat) {
+      out.innerHTML = 'No material, country or subject found in that. Try a material and a country: <b>cobalt Congo</b>, <b>who buys lithium</b>, <b>war Ukraine</b>.'; return; }
+    openBox(null);                                   // the box of the question before
+    if (mat && mat[0] !== state.mat) { sel.value = mat[0]; sel.dispatchEvent(new Event('change')); }
+    // no subject named: for a country, the stage where it weighs most; for a material alone, mining
+    if (!stage && !wantWar && !wantShape && !wantStock) { const mm = atlas.materials[state.mat]; let best = -1;
+      if (ctry) ['mined', 'refined', 'exports', 'imports', 'reserves'].forEach((k) => { const r = (mm[k] || []).find((x) => x[0] === ctry[0]); if (r && r[1] > best) { best = r[1]; stage = k; } });
+      else if (mat) stage = 'mined'; }
+    if (stage) setStage(stage);
+    // a layer switched on by a question goes off again when the next question is about something else
+    const want = {conf: wantWar, stock: wantStock};
+    Object.keys(want).forEach((k) => { if (want[k]) { if (!$('L_' + k).checked) askOn[k] = true; setLayer(k, true); } else if (askOn[k]) { askOn[k] = false; setLayer(k, false); } });
+    if (wantRoute) setLayer('route', true);
+    if (wantShape) setLayer('orbit', true);
+    if (wantSat && state.base !== 'sat') setBase('sat');
+    const m = atlas.materials[state.mat], st = state.stage, rows = (m[st] || []).slice().sort((x, y) => y[1] - x[1]);
+    const said = [];
+    if (ctry) {
+      const c = ctry[0], name = cname(c), r = rows.find((x) => x[0] === c);
+      if (view) fly(view[0], view[1], view[2]); else fly(cent[c][0], cent[c][1], wantWar ? 2.6e6 : wantShape ? 1.6e6 : 7.5e6);
+      if (wantWar) said.push('<b>' + esc(name) + '</b>: armed conflict, ' + esc($('N_conf').textContent) + '. Click a shaded area or an icon for the sides and the deaths.');
+      else if (wantShape) said.push('<b>' + esc(name) + '</b>: its mines. Zoom in until they take their shapes; orange ones grew since 2016. Click one for its years.');
+      else {
+        said.push('<b>' + esc(name) + '</b>, ' + esc(m.short) + ': ' + (r ? pct(r[1]) + ' of world ' + STAGE_SAY[st] + (r[2] ? ' (' + tn(r[2]) + ' in ' + m.trade.year + ')' : '') : 'no share of world ' + STAGE_SAY[st] + ' on file') + '.');
+        openBox({t: 'country', iso: c, name: name});
+        if (st === 'exports' || st === 'imports') { try { const F = await getFlows(), mine = (F.materials[m.label] || []).filter((f) => f.qty > 0 && (st === 'exports' ? f.from === c : f.to === c)).sort((x, y) => y.qty - x.qty).slice(0, 3);
+          if (mine.length) said.push((st === 'exports' ? 'It sells most to ' : 'It buys most from ') + mine.map((f) => esc(cname(st === 'exports' ? f.to : f.from)) + ' (' + tn(f.qty) + ')').join(', ') + '.'); } catch (e) {} }
+      }
+    } else {
+      if (view) fly(view[0], view[1], view[2]);
+      if (wantWar) said.push('Armed conflict, ' + esc($('N_conf').textContent) + ': the shaded areas. Zoom in for each event.');
+      if (wantStock) said.push('Strategic stockpiles: five holders are marked; click one for what it publishes.');
+      if (mat || stage) said.push('<b>' + esc(m.short) + '</b>, world ' + STAGE_SAY[st] + ': ' + (rows.length ? rows.slice(0, 4).map((x) => esc(cname(x[0])) + ' ' + pct(x[1])).join(', ') : 'no shares on file') + '.');
+      if (wantRoute && !wantWar) said.push('Sea routes of its trade are drawn in amber; thicker means more tonnes.');
+      if (wantShape) said.push('Mines: zoom into a mining region until they take their shapes.');
+    }
+    out.innerHTML = said.join(' ');
+    redraw();
+  }
+  $('askForm').addEventListener('submit', (e) => { e.preventDefault(); ask($('ask').value); });
+  // ready-made views: each is a question, some with the place to look at
+  [['Who buys copper', 'who buys copper', [105, 28, 1.25e7]], ['Cobalt from DR Congo', 'cobalt exports dr congo', null], ['Who refines lithium', 'who refines lithium', [100, 25, 1.5e7]],
+   ['Nickel mines growing in Indonesia', 'nickel mines growing indonesia', [121.9, -2.9, 3.2e5]], ['The war in Ukraine', 'war ukraine', [34.5, 48.3, 2.4e6]], ['Stockpiles', 'stockpiles', [80, 35, 1.9e7]]
+  ].forEach((v) => { const q = document.createElement('button'); q.type = 'button'; q.textContent = v[0]; q.addEventListener('click', () => { $('ask').value = v[0]; ask(v[1], v[2]); }); $('askTry').appendChild(q); });
+
 
   // ---- save the view as a picture: the globe as drawn, with its title, legend, sources and credits -------
   const STAGE_T = {mined: 'share of world mining', refined: 'share of world refining', reserves: 'share of world reserves',
