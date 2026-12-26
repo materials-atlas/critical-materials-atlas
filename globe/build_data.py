@@ -24,7 +24,7 @@ import sqlite3
 import struct
 
 import fiona
-from shapely.geometry import shape, mapping, Point
+from shapely.geometry import MultiPolygon, Point, box, mapping, shape
 from shapely.ops import unary_union
 
 from borders import crimea_to_ukraine      # Crimea is drawn in Ukraine: see borders.py
@@ -63,6 +63,24 @@ with fiona.open(shp) as src:
         if iso2 in ('-99', None) or len(iso2) != 2:
             iso2 = p.get('ISO_A2_EH')
         if p.get('ADM0_A3') == 'ATA':
+            # Antarctica: no mining, trade or reserves, but it is land and must be drawn. The source's shape closes
+            # through the South Pole, which a globe cannot fill in one piece: it is cut into twelve slices of 30
+            # degrees that stop just short of the pole, and its coast is drawn from the source's own outline.
+            g = shape(f['geometry'])
+            slices = [g.intersection(box(lo, -89.9, lo + 30, -55)) for lo in range(-180, 180, 30)]
+            parts = [q for s_ in slices for q in getattr(s_, 'geoms', [s_]) if q.geom_type == 'Polygon' and not q.is_empty]
+            coast = []
+            for poly in getattr(g, 'geoms', [g]):
+                run = []
+                for x, y in poly.exterior.coords:
+                    if y > -89.5:
+                        run.append([round(x, 2), round(y, 2)])
+                    elif run:
+                        coast.append(run); run = []
+                if len(run) > 1:
+                    coast.append(run)
+            feats.append({'type': 'Feature', 'properties': {'iso2': 'AQ', 'name': 'Antarctica', 'coast': coast},
+                          'geometry': MultiPolygon(parts)})
             continue
         if iso2 in ('-99', None):
             iso2 = None
