@@ -479,7 +479,10 @@
       const r = growCell[cellKey(x + 0.01, y + 0.01)]; if (!r) continue;
       n++; r[2].forEach((v, k) => { a[k] += v; });
     }
-    const a0 = Math.round(100 * a[growth.from - growth.years[0]]) / 100, a1 = Math.round(100 * a[growth.to - growth.years[0]]) / 100;
+    // each end is the MIDDLE value of three years (2016-18, 2021-23): the model maps some areas in one year only,
+    // and one odd year must not decide whether a place grew
+    const mid3 = (k) => a.slice(k, k + 3).sort((p, q) => p - q)[1], f = growth.from - growth.years[0], t = growth.to - growth.years[0];
+    const a0 = Math.round(100 * mid3(f)) / 100, a1 = Math.round(100 * mid3(t - 2)) / 100;
     if (!n || (a0 === 0 && a1 === 0)) return null;             // nothing mapped at either end: no reading
     return {a: a.map((v) => Math.round(100 * v) / 100), a0: a0, a1: a1, n: n, cls: a0 === 0 ? 'neu' : a1 >= 1.2 * a0 ? 'up' : a1 <= 0.8 * a0 ? 'down' : 'flat'};
   }
@@ -496,8 +499,8 @@
     let h = '<p>' + area + ' km\u00b2, drawn by hand on satellite pictures of about 2019. The product mined is not known from orbit.</p>';
     if (g) {
       const pct = g.a0 > 0 ? Math.round(100 * (g.a1 - g.a0) / g.a0) : null;
-      h += '<p><b>' + GROW_N[g.cls] + '.</b> Mining area mapped ' + (g.n > 1 ? 'in the ' + g.n + ' squares it covers' : 'in the square around it') + ': ' + g.a0 + ' km\u00b2 in ' + growth.from + ', ' + g.a1 + ' km\u00b2 in ' + growth.to +
-        (pct != null ? ' (' + (pct > 0 ? '+' : '') + pct + '%)' : '') + '.' + (g.cls === 'neu' ? ' Either a new mine, or one the model did not find in ' + growth.from + '.' : '') + '</p>' + growChart(g) +
+      h += '<p><b>' + GROW_N[g.cls] + '.</b> Mining area mapped ' + (g.n > 1 ? 'in the ' + g.n + ' squares it covers' : 'in the square around it') + ': ' + g.a0 + ' km\u00b2 in ' + growth.from + '-' + String(growth.from + 2).slice(2) + ', ' + g.a1 + ' km\u00b2 in ' + (growth.to - 2) + '-' + String(growth.to).slice(2) +
+        (pct != null ? ' (' + (pct > 0 ? '+' : '') + pct + '%)' : '') + '; each is the middle value of the three years, so one odd year does not decide.' + (g.cls === 'neu' ? ' Either a new mine, or one the model did not find in ' + growth.from + '-' + String(growth.from + 2).slice(2) + '.' : '') + '</p>' + growChart(g) +
         '<p class="fine">Each year: mining areas found by a model on satellite pictures, added up on a square about 27 km wide, so neighbouring mines are included. A reading, not a survey; ' + (growth.to + 1) + ' is mapped less completely.</p>';
     } else if (growth) h += '<p class="fine">No year-by-year record here: the yearly mapping in hand covers the tropics only, between ' + Math.abs(Math.round(growth.south)) + '\u00b0 south and ' + Math.round(growth.north) + '\u00b0 north.</p>';
     // the years of the picture, to flip between: the outline stays, the ground under it changes

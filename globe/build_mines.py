@@ -13,7 +13,8 @@ Atlas globe - the mines as they are seen from orbit: their real shapes, and how 
    from 2016 to 2024" (Nature Sustainability; Zenodo 10.5281/zenodo.17034288, raw/sepin/): mining areas found
    by a model on satellite pictures, every year, TROPICS ONLY. The Zenodo record states no licence, so the
    shapes themselves are NOT passed on. What is written here is the atlas's own sum: the mapped area, in
-   square kilometres, inside each quarter-degree square, year by year. It is a model's reading, not a survey;
+   square kilometres, inside each quarter-degree square, year by year (an area crossing squares is split
+   between them by the part inside each). It is a model's reading, not a survey;
    the authors' 2024 layer maps less than 2023 in most countries, so change is measured 2016 to 2023.
 """
 import io
@@ -25,7 +26,7 @@ import struct
 
 import fiona
 from shapely import wkb
-from shapely.geometry import shape
+from shapely.geometry import box, shape
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ATLAS = os.path.dirname(HERE)
@@ -77,13 +78,37 @@ print('shapes: %d areas, %d points, %d files, %.1f MB' % (sum(len(v) for v in ti
 # ---- 2. the change, tropics only ---------------------------------------------------------------------------
 con = sqlite3.connect(os.path.join(ATLAS, 'raw', 'sepin', 'sepin_precise.gpkg'))
 cells = {}
+# Each area is SPLIT over the quarter-degree squares it covers, in proportion to the part inside each one.
+# (Until 26 Dec 2026 the whole area went to the square holding its centre: large areas, up to ~1,400 km2,
+# then piled into one square - ten squares held more than their own size - and jumped from square to square
+# as the centre moved between years.)
+def key_of(i, j):
+    return (round(i * CELL + CELL / 2, 3), round(j * CELL + CELL / 2, 3))
+
+
 for blob, year, area in con.execute('select geom, year, area from "mine-predictions-precise-v1_4326"'):
     try:
-        c = gpkg_geom(blob).centroid
+        g = gpkg_geom(blob)
     except Exception:
         continue
-    key = (round(math.floor(c.x / CELL) * CELL + CELL / 2, 3), round(math.floor(c.y / CELL) * CELL + CELL / 2, 3))
-    cells.setdefault(key, [0.0] * len(YEARS))[int(year) - YEARS[0]] += area / 1e6
+    if g.is_empty:
+        continue
+    yi, km2 = int(year) - YEARS[0], area / 1e6
+    x0, y0, x1, y1 = g.bounds
+    i0, i1, j0, j1 = math.floor(x0 / CELL), math.floor(x1 / CELL), math.floor(y0 / CELL), math.floor(y1 / CELL)
+    if i0 == i1 and j0 == j1:
+        cells.setdefault(key_of(i0, j0), [0.0] * len(YEARS))[yi] += km2
+        continue
+    if not g.is_valid:
+        g = g.buffer(0)
+    whole = g.area
+    if whole <= 0:
+        continue
+    for i in range(i0, i1 + 1):
+        for j in range(j0, j1 + 1):
+            part = g.intersection(box(i * CELL, j * CELL, (i + 1) * CELL, (j + 1) * CELL)).area
+            if part > 0:
+                cells.setdefault(key_of(i, j), [0.0] * len(YEARS))[yi] += km2 * part / whole
 rows = [[k[0], k[1], [round(v, 2) for v in a]] for k, a in sorted(cells.items()) if max(a) >= 0.2]
 lat = [r[1] for r in rows]
 size = dump(os.path.join(OUT, 'mine_growth.json'), {'years': YEARS, 'cell': CELL, 'from': 2016, 'to': 2023,
