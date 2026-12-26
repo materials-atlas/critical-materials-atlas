@@ -16,7 +16,14 @@ Atlas globe - the mines as they are seen from orbit: their real shapes, and how 
    square kilometres, inside each quarter-degree square, year by year (an area crossing squares is split
    between them by the part inside each). It is a model's reading, not a survey;
    the authors' 2024 layer maps less than 2023 in most countries, so change is measured 2016 to 2023.
+
+3. CHECKS ON THE PICTURE (globe/sepin_checks.csv, the atlas's own work, 26 Dec 2026). Every model area larger than
+   50 km2 (707 area-years at 142 places) was looked at on the Sentinel-2 cloudless picture of its year. 19 places are
+   not mines (forest, farmland, desert, a city, a steelworks): their areas are left out of every sum and listed as
+   model errors. 15 places hold a real mine inside an outline much larger than it: they are counted as mapped and
+   flagged. The smaller areas were not checked one by one.
 """
+import csv
 import io
 import json
 import math
@@ -77,7 +84,12 @@ print('shapes: %d areas, %d points, %d files, %.1f MB' % (sum(len(v) for v in ti
 
 # ---- 2. the change, tropics only ---------------------------------------------------------------------------
 con = sqlite3.connect(os.path.join(ATLAS, 'raw', 'sepin', 'sepin_precise.gpkg'))
-cells = {}
+cells, flagged = {}, set()
+checks = {}
+with open(os.path.join(HERE, 'sepin_checks.csv'), encoding='utf-8') as f:
+    for r in csv.DictReader(f):
+        checks[int(r['fid'])] = r
+errors = {}
 # Each area is SPLIT over the quarter-degree squares it covers, in proportion to the part inside each one.
 # (Until 26 Dec 2026 the whole area went to the square holding its centre: large areas, up to ~1,400 km2,
 # then piled into one square - ten squares held more than their own size - and jumped from square to square
@@ -86,7 +98,12 @@ def key_of(i, j):
     return (round(i * CELL + CELL / 2, 3), round(j * CELL + CELL / 2, 3))
 
 
-for blob, year, area in con.execute('select geom, year, area from "mine-predictions-precise-v1_4326"'):
+for fid, blob, year, area in con.execute('select fid, geom, year, area from "mine-predictions-precise-v1_4326"'):
+    chk = checks.get(fid)
+    if chk and chk['verdict'] == 'not a mine':
+        e = errors.setdefault(chk['site'], {'note': chk['seen_on_picture'], 'years': {}, 'lon': float(chk['lon']), 'lat': float(chk['lat'])})
+        e['years'][int(year)] = round(area / 1e6, 1)
+        continue
     try:
         g = gpkg_geom(blob)
     except Exception:
@@ -94,10 +111,13 @@ for blob, year, area in con.execute('select geom, year, area from "mine-predicti
     if g.is_empty:
         continue
     yi, km2 = int(year) - YEARS[0], area / 1e6
+    over = bool(chk)               # the only other verdict: outline much larger than the mine
     x0, y0, x1, y1 = g.bounds
     i0, i1, j0, j1 = math.floor(x0 / CELL), math.floor(x1 / CELL), math.floor(y0 / CELL), math.floor(y1 / CELL)
     if i0 == i1 and j0 == j1:
         cells.setdefault(key_of(i0, j0), [0.0] * len(YEARS))[yi] += km2
+        if over:
+            flagged.add(key_of(i0, j0))
         continue
     if not g.is_valid:
         g = g.buffer(0)
@@ -109,10 +129,15 @@ for blob, year, area in con.execute('select geom, year, area from "mine-predicti
             part = g.intersection(box(i * CELL, j * CELL, (i + 1) * CELL, (j + 1) * CELL)).area
             if part > 0:
                 cells.setdefault(key_of(i, j), [0.0] * len(YEARS))[yi] += km2 * part / whole
-rows = [[k[0], k[1], [round(v, 2) for v in a]] for k, a in sorted(cells.items()) if max(a) >= 0.2]
+                if over:
+                    flagged.add(key_of(i, j))
+rows = [[k[0], k[1], [round(v, 2) for v in a]] + ([1] if k in flagged else []) for k, a in sorted(cells.items()) if max(a) >= 0.2]
+# the places checked on the picture and found not to be mines: where, the largest area the model gave, the years, why
+err = [[round(e['lon'], 3), round(e['lat'], 3), max(e['years'].values()), min(e['years']), max(e['years']), e['note']]
+       for e in sorted(errors.values(), key=lambda e: -max(e['years'].values()))]
 lat = [r[1] for r in rows]
 size = dump(os.path.join(OUT, 'mine_growth.json'), {'years': YEARS, 'cell': CELL, 'from': 2016, 'to': 2023,
-                                                    'south': min(lat), 'north': max(lat), 'tile': TILE, 'tiles': index, 'cells': rows})
+                                                    'south': min(lat), 'north': max(lat), 'tile': TILE, 'tiles': index, 'cells': rows, 'errors': err})
 i0, i1 = 0, 2023 - YEARS[0]
 up = sum(1 for r in rows if r[2][i0] > 0 and r[2][i1] >= 1.2 * r[2][i0])
 new = sum(1 for r in rows if r[2][i0] == 0 and r[2][i1] > 0)
@@ -120,3 +145,4 @@ down = sum(1 for r in rows if r[2][i0] > 0 and r[2][i1] <= 0.8 * r[2][i0])
 print('change: %d quarter-degree squares between %.1f and %.1f degrees of latitude, %.0f kB' % (len(rows), min(lat), max(lat), size / 1e3))
 print('        2016 -> 2023: %d grew by a fifth or more, %d appeared, %d shrank by a fifth or more' % (up, new, down))
 print('        mapped area %.0f km2 in 2016, %.0f km2 in 2023' % (sum(r[2][i0] for r in rows), sum(r[2][i1] for r in rows)))
+print('checks: %d places left out as not mines, %d squares flagged (outline much larger than the mine)' % (len(err), sum(1 for r in rows if len(r) > 3)))

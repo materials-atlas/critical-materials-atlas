@@ -197,7 +197,7 @@
     <li>Armed conflict: <a href="https://ucdp.uu.se/downloads/" target="_blank" rel="noopener">UCDP Candidate Events Dataset</a>, monthly releases, CC BY 4.0. Hegre, H&aring;vard, Mihai Croicu, Kristine Eck and Stina H&ouml;gbladh (2020), Introducing the UCDP Candidate Events Dataset, <i>Research &amp; Politics</i>. The releases hold every event that may be organised violence, a gang shooting included. Shown here: the events the dataset marks as clear, between sides whose clear events add up to at least 25 deaths over the period. Events are added up on half-degree squares, drawn as zones coloured by the dataset&rsquo;s three kinds of violence (state-based, non-state, one-sided); the counts are provisional, and the latest month held is the last one released. Each event keeps the place, the day and the report the dataset gives for it. Events placed only to a country are counted in a conflict&rsquo;s totals but not drawn.</li>
     <li>City names: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a> populated places, public domain; Ukrainian cities are written in their Ukrainian form.</li>
     <li>Mine areas seen from orbit, their shapes: Maus et al. (2022), global-scale mining polygons, version 2, <a href="https://doi.pangaea.de/10.1594/PANGAEA.942325" target="_blank" rel="noopener">PANGAEA</a>, CC BY-SA 4.0: areas drawn by hand on satellite pictures of about 2019. The outlines this page loads are simplified from it and are passed on under the same licence.</li>
-    <li>Mine areas, the change from year to year: the atlas&rsquo;s own sums, on quarter-degree squares, of the mining areas that Sepin, Vashold and Kuschnig (2025, <i>Nature Sustainability</i>; <a href="https://doi.org/10.5281/zenodo.17034288" target="_blank" rel="noopener">data</a>) found with a model on satellite pictures of 2016 to 2024, in the tropics only. Their shapes are not shown here; their own map is at <a href="https://www.layers.at/pages/mine_map.html" target="_blank" rel="noopener">layers.at</a>. A model&rsquo;s reading, not a survey; 2024 is mapped less completely, so change is measured to 2023.</li>
+    <li>Mine areas, the change from year to year: the atlas&rsquo;s own sums, on quarter-degree squares, of the mining areas that Sepin, Vashold and Kuschnig (2025, <i>Nature Sustainability</i>; <a href="https://doi.org/10.5281/zenodo.17034288" target="_blank" rel="noopener">data</a>) found with a model on satellite pictures of 2016 to 2024, in the tropics only. Their shapes are not shown here; their own map is at <a href="https://www.layers.at/pages/mine_map.html" target="_blank" rel="noopener">layers.at</a>. A model&rsquo;s reading, not a survey; 2024 is mapped less completely, so change is measured to 2023. Every model area larger than 50&nbsp;km&sup2; (142 places) was checked by the atlas on the satellite picture of its year: 19 places that are not mines (forest, farmland, desert, a city, a steelworks) are left out of every figure and shown as grey dots, and 15 places where a real mine sits inside a much larger outline are counted as mapped and flagged. Smaller areas were not checked one by one; a sample showed some are not mines either.</li>
     <li>Mines with a named product: Jasansky et al. (2023), an open database on global coal and metal mine production, <i>Scientific Data</i>, CC BY 4.0.</li>
     <li>Satellite picture: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data of the year shown), CC BY-NC-SA 4.0. One cloud-free picture of the Earth per year, 2016 and 2018 to 2025; the year is chosen under Background or in a mine&rsquo;s box.</li>
     <li>Globe engine: <a href="https://cesium.com/platform/cesiumjs/" target="_blank" rel="noopener">CesiumJS</a>, Apache 2.0.</li>
@@ -464,6 +464,8 @@
     orbitPts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]), pixelSize: Math.min(9, 2.2 + Math.sqrt(r[2]) * 0.55),
       color: css('#8d7355', 0.8), scaleByDistance: fade, distanceDisplayCondition: new C.DistanceDisplayCondition(MINE_NEAR * 1.25, Number.MAX_VALUE), id: {t: 'orbit', i: i}});
   });
+  // places the model maps as mining that are not mines (checked by the atlas on the satellite picture): grey, left out of every figure
+  const errPts = scene.primitives.add(new C.PointPrimitiveCollection()); let mineErr = [];
   // ---- mines: their real shapes close up, and how the mapped area around each changed (tropics, 2016-2023) -----
   const GROW_C = {up: '#ff7a1a', flat: '#cdb98a', down: '#4db6ff', neu: '#ffd27a', none: '#8d7355'};
   const GROW_N = {up: 'Expanding', flat: 'About stable', down: 'Shrinking', neu: 'First mapped after 2016'};
@@ -474,17 +476,17 @@
     if (!growth) return null;
     let x0 = lon, x1 = lon, y0 = lat, y1 = lat;
     if (ring) for (let j = 0; j < ring.length; j += 2) { x0 = Math.min(x0, ring[j]); x1 = Math.max(x1, ring[j]); y0 = Math.min(y0, ring[j + 1]); y1 = Math.max(y1, ring[j + 1]); }
-    const a = growth.years.map(() => 0); let n = 0;
+    const a = growth.years.map(() => 0); let n = 0, over = false;
     for (let x = Math.floor(x0 / 0.25) * 0.25; x <= x1; x += 0.25) for (let y = Math.floor(y0 / 0.25) * 0.25; y <= y1; y += 0.25) {
       const r = growCell[cellKey(x + 0.01, y + 0.01)]; if (!r) continue;
-      n++; r[2].forEach((v, k) => { a[k] += v; });
+      n++; r[2].forEach((v, k) => { a[k] += v; }); if (r[3]) over = true;
     }
     // each end is the MIDDLE value of three years (2016-18, 2021-23): the model maps some areas in one year only,
     // and one odd year must not decide whether a place grew
     const mid3 = (k) => a.slice(k, k + 3).sort((p, q) => p - q)[1], f = growth.from - growth.years[0], t = growth.to - growth.years[0];
     const a0 = Math.round(100 * mid3(f)) / 100, a1 = Math.round(100 * mid3(t - 2)) / 100;
     if (!n || (a0 === 0 && a1 === 0)) return null;             // nothing mapped at either end: no reading
-    return {a: a.map((v) => Math.round(100 * v) / 100), a0: a0, a1: a1, n: n, cls: a0 === 0 ? 'neu' : a1 >= 1.2 * a0 ? 'up' : a1 <= 0.8 * a0 ? 'down' : 'flat'};
+    return {a: a.map((v) => Math.round(100 * v) / 100), a0: a0, a1: a1, n: n, over: over, cls: a0 === 0 ? 'neu' : a1 >= 1.2 * a0 ? 'up' : a1 <= 0.8 * a0 ? 'down' : 'flat'};
   }
   function growChart(g) {
     const v = g.a, top = Math.max(0.01, ...v), W = 286, H = 54, bw = W / v.length;
@@ -501,7 +503,8 @@
       const pct = g.a0 > 0 ? Math.round(100 * (g.a1 - g.a0) / g.a0) : null;
       h += '<p><b>' + GROW_N[g.cls] + '.</b> Mining area mapped ' + (g.n > 1 ? 'in the ' + g.n + ' squares it covers' : 'in the square around it') + ': ' + g.a0 + ' km\u00b2 in ' + growth.from + '-' + String(growth.from + 2).slice(2) + ', ' + g.a1 + ' km\u00b2 in ' + (growth.to - 2) + '-' + String(growth.to).slice(2) +
         (pct != null ? ' (' + (pct > 0 ? '+' : '') + pct + '%)' : '') + '; each is the middle value of the three years, so one odd year does not decide.' + (g.cls === 'neu' ? ' Either a new mine, or one the model did not find in ' + growth.from + '-' + String(growth.from + 2).slice(2) + '.' : '') + '</p>' + growChart(g) +
-        '<p class="fine">Each year: mining areas found by a model on satellite pictures, added up on a square about 27 km wide, so neighbouring mines are included. A reading, not a survey; ' + (growth.to + 1) + ' is mapped less completely.</p>';
+        '<p class="fine">Each year: mining areas found by a model on satellite pictures, added up on a square about 27 km wide, so neighbouring mines are included. A reading, not a survey; ' + (growth.to + 1) + ' is mapped less completely.</p>' +
+        (g.over ? '<p class="fine"><b>Oversized outline.</b> Part of this area comes from a model outline that, on the satellite picture, is much larger than the mine inside it (mostly forest, plantation, salt flat or desert). The figures here overstate the mine.</p>' : '');
     } else if (growth) h += '<p class="fine">No year-by-year record here: the yearly mapping in hand covers the tropics only, between ' + Math.abs(Math.round(growth.south)) + '\u00b0 south and ' + Math.round(growth.north) + '\u00b0 north.</p>';
     // the years of the picture, to flip between: the outline stays, the ground under it changes
     h += '<p class="fine" style="margin:10px 0 0">Satellite picture of:</p><div class="yrs">' + SAT_YEARS.map((y) =>
@@ -560,6 +563,10 @@
     g.cells.forEach((r) => { growCell[r[0].toFixed(3) + ',' + r[1].toFixed(3)] = r; });
     g.tiles.forEach((t) => { tileSet[t[0] + '_' + t[1]] = t[2]; });
     growth = g;
+    mineErr = g.errors || [];
+    mineErr.forEach((r, i) => errPts.add({position: C.Cartesian3.fromDegrees(r[0], r[1]), pixelSize: 8, color: css('#9aa5a8', 0.9),
+      outlineColor: css('#04141a', 0.9), outlineWidth: 1, scaleByDistance: fade, id: {t: 'merr', i: i}}));
+    errPts.show = $('L_orbit').checked;
     orbit.forEach((r, i) => { const q = growOf(r[0], r[1]); if (q) orbitPts.get(i).color = css(GROW_C[q.cls], 0.85); });
     loadMines(); redraw();
   }).catch((e) => console.error(e));
@@ -803,7 +810,7 @@
   });
 
   // ---- layer switches -------------------------------------------------------------------------------
-  const layers = {route: [routeLines], flag: [flagPts, flagLabels], orbit: [orbitPts], fac: [facPts], stock: [stockPts, stockLabels],
+  const layers = {route: [routeLines], flag: [flagPts, flagLabels], orbit: [orbitPts, errPts], fac: [facPts], stock: [stockPts, stockLabels],
     ports: [portPts], chk: [chkPts, chkLabels]};
   Object.keys(layers).forEach((k) => {
     const box = $('L_' + k);
@@ -885,6 +892,11 @@
           '<p style="color:#a9c3bf">The route is the shortest sea path between the two countries&rsquo; main ports (IMF PortWatch), not a ship track.</p>'};
     }
     if (id.t === 'orbit') { const r = orbit[id.i]; return mineInfo(r[0], r[1], r[2], r[3]); }
+    if (id.t === 'merr') { const r = mineErr[id.i];
+      return {title: 'Not a mine (model error)', kind: 'Seen from orbit · checked on the satellite picture',
+        html: '<p>A model of mining areas maps up to ' + r[2] + ' km² here (' + (r[3] === r[4] ? r[3] : r[3] + '–' + r[4]) + ').</p><p><b>On the satellite picture:</b> ' + esc(r[5]) + '</p>' +
+          '<p class="fine">Left out of every mining figure on the globe. Checked by the atlas on the Sentinel-2 cloudless picture of that year.</p>',
+        lon: r[0], lat: r[1], h: Math.max(60000, Math.sqrt(r[2]) * 1000 * 4)}; }
     if (id.t === 'mine') { const r = mineTiles[id.k].rows[id.i]; return mineInfo(r.c[0], r.c[1], r[0], r[1], r[2]); }
     if (id.t === 'fac') { const r = fac[id.i]; return {title: r[2] || 'Unnamed site', kind: (r[6] || 'Site') + ' · ' + (r[5] || ''),
       html: '<p>' + esc(r[4] || r[3] || '') + '</p>', lon: r[0], lat: r[1], h: 22000}; }
