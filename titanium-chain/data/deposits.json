@@ -1,0 +1,1718 @@
+{
+  "version": "2026-12-18",
+  "note": "What kind of titanium ore and slag the EU imports, from which deposits, at what grade, and which pigment route can use it. Every quotation was checked word for word against the saved document, except those marked 'checked': 'page image' (scanned pages, read on the rendered page). Grades are as the operator, the geological survey or USGS states them; the class ranges and the assignment of each 2025 customs flow to a class are this study's reading and are labelled Modelled on the page. The producing countries' own official reports (geological surveys, mines ministries, statistical offices, EITI reports) were added on 18 December 2026 in 'official_quotes', 'official_figures', 'za_official' and 'fx'; figures read on page images are marked so in their notes.",
+  "sources": {
+    "pp1802t": {
+      "title": "USGS Professional Paper 1802-T, Critical Mineral Resources of the United States: Titanium (Woodruff and others)",
+      "url": "https://pubs.usgs.gov/pp/1802/t/pp1802t.pdf",
+      "vintage": "2017",
+      "class": "official (USGS)",
+      "short": "USGS Professional Paper 1802-T"
+    },
+    "bref": {
+      "title": "European Commission, European IPPC Bureau, Reference Document on Best Available Techniques for the Manufacture of Large Volume Inorganic Chemicals - Solids and Others industry (LVIC-S BREF), chapter 3, titanium dioxide",
+      "url": "https://eippcb.jrc.ec.europa.eu/sites/default/files/2019-11/lvic-s_bref_0907.pdf",
+      "vintage": "August 2007; plant data 2002, consumption data 1999, supplied by the industry association",
+      "class": "official reference document",
+      "short": "EU BREF (2007)"
+    },
+    "gazquez": {
+      "title": "Gázquez, Bolívar, García-Tenorio and Vaca, A Review of the Production Cycle of Titanium Dioxide Pigment, Materials Sciences and Applications 5, 441-458",
+      "url": "https://doi.org/10.4236/msa.2014.57048",
+      "vintage": "May 2014",
+      "class": "peer-reviewed review",
+      "short": "Gázquez and others (2014)"
+    },
+    "saimm": {
+      "title": "Maharajh, Muller and Zietsman, Value-in-use model for chlorination of titania feedstocks, Journal of the Southern African Institute of Mining and Metallurgy 115(5)",
+      "url": "https://scielo.org.za/pdf/jsaimm/v115n5/11.pdf",
+      "vintage": "May 2015",
+      "class": "peer-reviewed paper (authors from a feedstock producer and a university)",
+      "short": "Maharajh and others (2015)"
+    },
+    "qit_ep": {
+      "title": "European patent application EP 0 460 319 A1, Method of preparing a synthetic rutile from a titaniferous slag containing magnesium values (applicant QIT-Fer et Titane Inc.)",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP0460319NWA1/document.html",
+      "vintage": "11 December 1991",
+      "class": "patent text (the applicant's statement of the art)",
+      "short": "EP 0 460 319 (1991)"
+    },
+    "ngu_b436": {
+      "title": "Korneliussen and others, An overview of titanium deposits in Norway, NGU Bulletin 436, 27-38",
+      "url": "https://www.ngu.no/upload/Publikasjoner/Bulletin/Bulletin436_27-38.pdf",
+      "vintage": "2000",
+      "class": "official geological survey",
+      "short": "NGU Bulletin 436 (2000)"
+    },
+    "ngu": {
+      "title": "Geological Survey of Norway, NGU Focus No. 3, Titanium and iron-titanium deposits in Norway",
+      "url": "https://www.ngu.no/sites/default/files/2024-03/Focus_3_2022_TITANIUM_AND_IRON_TITANIUM.pdf",
+      "vintage": "May 2022",
+      "class": "official geological survey",
+      "short": "NGU Focus 3 (2022)"
+    },
+    "kronos_sr1718": {
+      "title": "Kronos, Sustainability Report 2017-2018",
+      "url": "https://www.kronosww.com/wp-content/uploads/2022/09/KRONOS_SustainabilityReport201718_layout_final_red.pdf",
+      "vintage": "2019",
+      "class": "company statement",
+      "short": "Kronos (2019)"
+    },
+    "kronos_esg25": {
+      "title": "Kronos, ESG Report 2025",
+      "url": "https://www.kronosww.com/wp-content/uploads/2022/09/ESG-Report-2025.pdf",
+      "vintage": "2025",
+      "class": "company statement",
+      "short": "Kronos (2025)"
+    },
+    "tronox_10k25": {
+      "title": "Tronox Holdings plc, 2025 Annual Report including Form 10-K (investor site copy)",
+      "url": "https://s1.q4cdn.com/960380961/files/doc_financials/2025/ar/2025_TROX_Annual_Report.pdf",
+      "vintage": "2026",
+      "class": "company statement",
+      "short": "Tronox (2026)"
+    },
+    "venator_20f22": {
+      "title": "Venator Materials PLC, Form 20-F for 2022 (company site copy)",
+      "url": "https://www.venatorcorp.com/~/media/Files/V/Venator/annual-report-and-proxy-statement/vntr-12-31-22-20-f.pdf",
+      "vintage": "2023",
+      "class": "company statement",
+      "short": "Venator 20-F (2022)"
+    },
+    "venator_ar23": {
+      "title": "Venator Materials PLC, Annual Report and Accounts 2023",
+      "url": "https://www.venatorcorp.com/~/media/Files/V/Venator/annual-report-and-proxy-statement/2023-annual-report-and-accounts.pdf",
+      "vintage": "2024",
+      "class": "company statement",
+      "short": "Venator (2024)"
+    },
+    "venator_sr24": {
+      "title": "Venator, Sustainability Report 2024",
+      "url": "https://www.venatorcorp.com/~/media/Files/V/Venator/Sustainability/sustainability-2025/30%2005%2025%20Venator%20Sustainability%20Report%20v30.pdf",
+      "vintage": "May 2025",
+      "class": "company statement",
+      "short": "Venator (2025)"
+    },
+    "rio_products": {
+      "title": "Rio Tinto, Titanium dioxide (product page)",
+      "url": "https://www.riotinto.com/en/products/titanium-dioxide",
+      "vintage": "read 18 December 2026",
+      "class": "company statement",
+      "short": "Rio Tinto, products"
+    },
+    "rio_ar25": {
+      "title": "Rio Tinto, Annual Report 2025",
+      "url": "https://www.riotinto.com/-/media/content/documents/invest/reports/annual-reports/2025-annual-report.pdf",
+      "vintage": "19 February 2026",
+      "class": "company statement",
+      "short": "Rio Tinto (2026)"
+    },
+    "kenmare_ar25": {
+      "title": "Kenmare Resources plc, Annual Report and Accounts 2025",
+      "url": "https://wp-kenmare-2024.lon1.cdn.digitaloceanspaces.com/media/2026/04/2026-04-10-Kenmare-Resources-AR-2025-book-interactive-spreads.pdf",
+      "vintage": "10 April 2026",
+      "class": "company statement",
+      "short": "Kenmare (2026)"
+    },
+    "kenmare_tzmi25": {
+      "title": "Kenmare Resources plc, TZMI Congress 2025 presentation",
+      "url": "https://wp-kenmare-2024.lon1.cdn.digitaloceanspaces.com/media/2025/11/TZMI-Congress-Final.pdf",
+      "vintage": "November 2025",
+      "class": "company statement",
+      "short": "Kenmare (2025)"
+    },
+    "eramet_urd23": {
+      "title": "Eramet, 2023 Universal Registration Document",
+      "url": "https://www.eramet.com/wp-content/uploads/2024/04/2024-04-17-Eramet-DEU-2023-EN.pdf.pdf",
+      "vintage": "17 April 2024",
+      "class": "company statement",
+      "short": "Eramet (2024)"
+    },
+    "sierrarutile_24": {
+      "title": "Sierra Rutile Holdings, Sierra Rutile Delivers 2023 Full Year Result (ASX release)",
+      "url": "https://announcements.asx.com.au/asxpdf/20240228/pdf/060wwbx0n9n869.pdf",
+      "vintage": "27 February 2024",
+      "class": "company statement",
+      "short": "Sierra Rutile (2024)"
+    },
+    "base_ar24": {
+      "title": "Base Resources, 2024 Annual Report (ASX)",
+      "url": "https://announcements.asx.com.au/asxpdf/20240826/pdf/0670gqb8nv5nfm.pdf",
+      "vintage": "26 August 2024",
+      "class": "company statement",
+      "short": "Base Resources (2024)"
+    },
+    "iluka_products": {
+      "title": "Iluka Resources, Titanium dioxide products (web page)",
+      "url": "https://iluka.com/products-markets/titanium-products/",
+      "vintage": "read 18 December 2026",
+      "class": "company statement",
+      "short": "Iluka, products"
+    },
+    "iluka_ar25": {
+      "title": "Iluka Resources, Annual Report 2025",
+      "url": "https://iluka.com/media/yhwn2hzi/iluka-ar25-final-single-pages-18226.pdf",
+      "vintage": "2026",
+      "class": "company statement",
+      "short": "Iluka (2026)"
+    },
+    "iluka_sds_sr": {
+      "title": "Iluka Resources, Safety data sheet, Synthetic rutile (Europe)",
+      "url": "https://sds.chemalert.com/ (company 10002061)",
+      "vintage": "27 October 2025",
+      "class": "company statement (safety data sheet ranges, not a specification)",
+      "short": "Iluka data sheet (2025)"
+    },
+    "ibm2023": {
+      "title": "Indian Bureau of Mines, Indian Minerals Yearbook 2023, chapter Ilmenite and Rutile",
+      "url": "https://ibm.gov.in/writereaddata/files/17454767536809dc9139ba8IMYB_BOOK_2023.pdf",
+      "vintage": "2025 (data 2022-23)",
+      "class": "official statistic",
+      "short": "Indian Bureau of Mines (2023 yearbook)"
+    },
+    "irel_eoi": {
+      "title": "IREL (India) Limited, Expression of Interest for spot sale of ilmenite to overseas buyers, January-February 2027",
+      "url": "https://www.irel.co.in/",
+      "vintage": "9 December 2026",
+      "class": "company statement (tender document of a state-owned company)",
+      "short": "IREL tender (2026)"
+    },
+    "irel_chavara": {
+      "title": "IREL (India) Limited, Chavara mineral division (web page)",
+      "url": "https://www.irel.co.in/",
+      "vintage": "read 18 December 2026",
+      "class": "company statement",
+      "short": "IREL, Chavara"
+    },
+    "kmml": {
+      "title": "The Kerala Minerals and Metals Ltd, Typical composition (web page)",
+      "url": "https://www.kmml.com/",
+      "vintage": "read 18 December 2026",
+      "class": "company statement",
+      "short": "KMML"
+    },
+    "spfu_teaser": {
+      "title": "State Property Fund of Ukraine, United Mining and Chemical Company, privatisation lot summary (English)",
+      "url": "https://privatization.gov.ua/wp-content/uploads/2024/07/UMCC_ENG.pdf",
+      "vintage": "July 2024",
+      "class": "official statement (the seller)",
+      "short": "State Property Fund of Ukraine (2024)"
+    },
+    "spfu_lot": {
+      "title": "State Property Fund of Ukraine, privatisation portal, lot page for 100% of the shares of United Mining and Chemical Company",
+      "url": "https://privatization.gov.ua/en/product/at-ob-yednana-girnycho-himichna-kompaniya/",
+      "vintage": "read 18 December 2026",
+      "class": "official statement (the seller)",
+      "short": "State Property Fund of Ukraine, lot page"
+    },
+    "bdo_umcc": {
+      "title": "BDO Corporate Finance, adviser of the State Property Fund of Ukraine, UMCC teaser (copy hosted by the Greek foreign ministry's aid site; linked from the Fund's lot page)",
+      "url": "https://hellenicaid.mfa.gr/wp-content/uploads/2024/08/BDO_CF_UMCC_Titanium_Teaser_March_2024_EN.pdf",
+      "vintage": "March 2024",
+      "class": "sale document of the seller's adviser",
+      "short": "BDO for the State Property Fund (2024)"
+    },
+    "geo_ua": {
+      "title": "State Service of Geology and Subsoil of Ukraine, Investment atlas of the subsoil user: Malyshevske placer deposit of titanium and zirconium ores, north-western site",
+      "url": "https://www.geo.gov.ua/wp-content/uploads/2020/11/",
+      "vintage": "2020",
+      "class": "official geological survey",
+      "short": "State geological service of Ukraine"
+    },
+    "usgs_myb3_ua": {
+      "title": "USGS 2024 Minerals Yearbook, volume III, Ukraine",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-ukraine.pdf",
+      "vintage": "2026",
+      "class": "official (USGS)",
+      "short": "USGS yearbook 2024, Ukraine"
+    },
+    "usgs_myb3_no": {
+      "title": "USGS 2024 Minerals Yearbook, volume III, Norway",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-norway.pdf",
+      "vintage": "2026",
+      "class": "official (USGS)",
+      "short": "USGS yearbook 2024, Norway"
+    },
+    "usgs_myb3_mz": {
+      "title": "USGS 2024 Minerals Yearbook, volume III, Mozambique",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-mozambique.pdf",
+      "vintage": "2026",
+      "class": "official (USGS)",
+      "short": "USGS yearbook 2024, Mozambique"
+    },
+    "usgs_myb3_za": {
+      "title": "USGS 2024 Minerals Yearbook, volume III, South Africa",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-south-africa.pdf",
+      "vintage": "2026",
+      "class": "official (USGS)",
+      "short": "USGS yearbook 2024, South Africa"
+    },
+    "usgs_myb3_sa": {
+      "title": "USGS 2024 Minerals Yearbook, volume III, Saudi Arabia",
+      "url": "https://pubs.usgs.gov/myb/vol3/2024/myb3-2024-saudi-arabia.pdf",
+      "vintage": "2026",
+      "class": "official (USGS)",
+      "short": "USGS yearbook 2024, Saudi Arabia"
+    },
+    "bgs_wmp": {
+      "title": "British Geological Survey, World Mineral Production 2020-24, Production of titanium minerals",
+      "url": "https://nora.nerc.ac.uk/id/eprint/541620/1/WMP_2020%20to%202024.pdf",
+      "vintage": "2026",
+      "class": "official statistic",
+      "short": "BGS World Mineral Production"
+    },
+    "precheza": {
+      "title": "Precheza a.s., History (web page)",
+      "url": "https://www.precheza.cz/en/history",
+      "vintage": "read 18 December 2026",
+      "class": "company statement",
+      "short": "Precheza"
+    },
+    "ied": {
+      "title": "Directive 2010/75/EU on industrial emissions, Annex VIII Part 1",
+      "url": "http://publications.europa.eu/resource/celex/32010L0075",
+      "vintage": "24 November 2010",
+      "class": "legal text",
+      "short": "Directive 2010/75/EU"
+    },
+    "eu_crm23": {
+      "title": "European Commission, Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs, Study on the Critical Raw Materials for the EU 2023, Final Report",
+      "url": "http://publications.europa.eu/resource/cellar/57318397-fdd4-11ed-a05c-01aa75ed71a1.0001.01/DOC_1",
+      "vintage": "2023",
+      "class": "official report (European Commission)",
+      "short": "EU CRM study (2023)"
+    },
+    "dmf25": {
+      "title": "Directorate of Mining with the Commissioner of Mines at Svalbard (Norway), Harde fakta om mineralnæringen 2025",
+      "url": "https://www.dirmin.no/arkiv/sites/default/files/harde_fakta_2025_0.pdf",
+      "vintage": "2026",
+      "class": "official statistic",
+      "short": "Norwegian Directorate of Mining (2026)"
+    },
+    "ngu_web": {
+      "title": "Geological Survey of Norway, Titanium and iron-titanium in Norway (fact sheet)",
+      "url": "https://www.ngu.no/node/11075",
+      "vintage": "read 18 December 2026",
+      "class": "official geological survey",
+      "short": "NGU, fact sheet"
+    },
+    "ngu_2024_023": {
+      "title": "Geological Survey of Norway, NGU Report 2024.023, Overview of critical metals and minerals in Norway",
+      "url": "https://static.ngu.no/upload/Publikasjoner/Rapporter/2024/2024_023.pdf",
+      "vintage": "25 June 2024",
+      "class": "official geological survey",
+      "short": "NGU Report 2024.023"
+    },
+    "ngu_2008_085": {
+      "title": "Geological Survey of Norway, NGU Report 2008.085, rutile at Engebøfjellet",
+      "url": "https://www.ngu.no/upload/Publikasjoner/Rapporter/2008/2008_085.pdf",
+      "vintage": "2008",
+      "class": "official geological survey",
+      "short": "NGU Report 2008.085"
+    },
+    "nrcan25": {
+      "title": "Natural Resources Canada, Annual Statistics of Mineral Production, 2025 (preliminary estimate), with Statistics Canada",
+      "url": "https://sead.nrcan-rncan.gc.ca/prod-prod/ann-ann-eng.aspx",
+      "vintage": "read 18 December 2026",
+      "class": "official statistic",
+      "short": "Natural Resources Canada (2025p)"
+    },
+    "nrcan24": {
+      "title": "Natural Resources Canada, Mineral production in Canada, 2024 (Table G01; source Statistics Canada)",
+      "url": "https://sead.nrcan-rncan.gc.ca/PDF/MIS2024TableG01-en.pdf",
+      "vintage": "25 February 2026",
+      "class": "official statistic",
+      "short": "Natural Resources Canada (2024)"
+    },
+    "ga_facts": {
+      "title": "Geoscience Australia, Australian Mineral Facts: Titanium",
+      "url": "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/titanium",
+      "vintage": "read 18 December 2026 (page marked by its publisher as being updated)",
+      "class": "official geological survey",
+      "short": "Geoscience Australia, Mineral Facts"
+    },
+    "aimr25": {
+      "title": "Geoscience Australia, Australia's Identified Mineral Resources 2025 (resources at 31 December 2024)",
+      "url": "https://www.ga.gov.au/aimr2025/australias-identified-mineral-resources",
+      "vintage": "2025",
+      "class": "official statistic",
+      "short": "Geoscience Australia, AIMR 2025"
+    },
+    "wa_mcd": {
+      "title": "Government of Western Australia, Department of Mines, Petroleum and Exploration, 2025-26 Major commodities resource data file",
+      "url": "https://www.wa.gov.au/system/files/2026-11/2025-26_major-commodities-resource-data-file.xlsx",
+      "vintage": "November 2026",
+      "class": "official statistic",
+      "short": "Western Australia, major commodities 2025-26"
+    },
+    "imyb22": {
+      "title": "Indian Bureau of Mines, Indian Minerals Yearbook 2022, Ilmenite and Rutile (advance release)",
+      "url": "https://ibm.gov.in/writereaddata/files/17125768836613d9733769fIlmenite_Rutile_2022.pdf",
+      "vintage": "March 2024 (data 2021-22)",
+      "class": "official statistic",
+      "short": "Indian Bureau of Mines (2022 yearbook)"
+    },
+    "sami23": {
+      "title": "Department of Mineral Resources and Energy (South Africa), South Africa's Mineral Industry 2022/2023",
+      "url": "https://www.dmpr.gov.za/Portals/0/Resources/SAMI-%20South%20Africa's%20Mineral%20Industry(SAMI)/SAMI%202022-2023.pdf",
+      "vintage": "2024 (data to 2023)",
+      "class": "official statistic",
+      "short": "South Africa's Mineral Industry 2022/23"
+    },
+    "dera_cgs14": {
+      "title": "DERA (Germany) and Council for Geoscience (South Africa), Investor's and Procurement Guide South Africa, Part 1: Heavy Minerals, Rare Earth Elements, Antimony",
+      "url": "https://opac.geologie.ac.at/ais312/dokumente/rohstoffinformationen-21.pdf",
+      "vintage": "2014",
+      "class": "official geological surveys",
+      "short": "DERA and Council for Geoscience (2014)"
+    },
+    "mz_eiti13": {
+      "title": "ITIE Moçambique (EITI), 13th report, fiscal years 2023 and 2024",
+      "url": "https://eiti.org/sites/default/files/ITIE%20Moc%CC%A7ambique_13o%20Relato%CC%81rio_I2A%20Consultoria_Final.pdf",
+      "vintage": "2026",
+      "class": "official report (EITI; government data not reconciled)",
+      "short": "EITI Mozambique (13th report)"
+    },
+    "mz_mireme24": {
+      "title": "Ministry of Mineral Resources and Energy (Mozambique), Extractive Industry Statistics Report 2024",
+      "url": "https://mireme.gov.mz/wp-content/uploads/2026/02/Relatorio-Estatistico-das-Industrias-Extractivas_2024-1.pdf",
+      "vintage": "2025",
+      "class": "official statistic",
+      "short": "Mozambique, extractive industry statistics 2024"
+    },
+    "sl_eiti": {
+      "title": "Sierra Leone EITI, Report 2022-2023 (data of the National Minerals Agency)",
+      "url": "https://blob.datopian.com/resources/8e8fc474-d935-4b6e-8250-7371fba04e88/2022-2023-Sierra-Leone-EITI-Report-a5df94.pdf",
+      "vintage": "2025",
+      "class": "official report (EITI)",
+      "short": "Sierra Leone EITI (2022-23)"
+    },
+    "sn_itie24": {
+      "title": "ITIE Sénégal (EITI), Rapport 2024",
+      "url": "https://eiti.org/sites/default/files/0.%20Rapport%20final%20ITIE-S%C3%A9n%C3%A9gal%202024%20-%20Version%20Finale%20-%20VF221225-1.pdf",
+      "vintage": "December 2025",
+      "class": "official report (EITI)",
+      "short": "EITI Senegal (2024)"
+    },
+    "ua_eiti23": {
+      "title": "Ukraine EITI, Report for 2023 (Ukrainian, with redactions)",
+      "url": "https://eiti.org/sites/default/files/ua-eiti-report-2023-with-limitations14.03.2024_compressed.pdf",
+      "vintage": "March 2025",
+      "class": "official report (EITI; State Statistics Service data)",
+      "short": "EITI Ukraine (2023)"
+    },
+    "ecb_fx": {
+      "title": "European Central Bank, euro foreign exchange reference rates (US dollar, South African rand, Australian dollar), annual means of daily rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "vintage": "read 18 December 2026",
+      "class": "official statistic",
+      "short": "ECB reference rates"
+    }
+  },
+  "classes": {
+    "rock_ilmenite": {
+      "label": "Hard-rock ilmenite concentrate (Tellnes)",
+      "route": "sulphate",
+      "low": 0.44,
+      "central": 0.445,
+      "high": 0.45,
+      "basis": "NGU: 44-45% TiO2; central the middle",
+      "sources": [
+        {
+          "source": "ngu",
+          "quote": "The yearly mine production is about 500.000 t ilmenite concentrate with 44-45 % TiO2.",
+          "locator": "map legend, note 2"
+        }
+      ]
+    },
+    "ilmenite_ua": {
+      "label": "Sand ilmenite, Ukraine",
+      "route": "sulphate (sulphate grade); chloride grade also sold",
+      "low": 0.54,
+      "central": 0.56,
+      "high": 0.63,
+      "basis": "State Property Fund: sulphate grade 54-58%, chloride grade 63%; central the middle of the sulphate range, because the flows entered at the unit value of the Norwegian ilmenite and went to member states with sulphate plants",
+      "sources": [
+        {
+          "source": "spfu_teaser",
+          "quote": "Ilmenite, TiO2 content: sulfate: 54-58%, chloride: 63%",
+          "locator": "p. 1, Main products"
+        }
+      ]
+    },
+    "ilmenite_mz": {
+      "label": "Sand ilmenite, Mozambique",
+      "route": "sulphate; also slag, synthetic rutile and chloride",
+      "low": 0.5,
+      "central": 0.55,
+      "high": 0.56,
+      "basis": "Central: USGS's 2022 ratio of TiO2 content (Mineral Commodity Summaries 2024, 1,408 thousand t) to gross weight (Minerals Yearbook 2022, 2,562,138 t). Low and high: the lowest and highest of Kenmare's three ilmenite grades, read off a company chart (about 50% and 55-56%); Kenmare prints no number in its text, and about two-thirds of Mozambique's 2024 ilmenite came from other producers (USGS)",
+      "sources": [
+        {
+          "source": "kenmare_tzmi25",
+          "quote": "Kenmare's ilmenite quality is preferred due to high TiO2, low CaO & MgO and coarse grain size",
+          "locator": "p. 8"
+        }
+      ]
+    },
+    "ilmenite_in": {
+      "label": "Sand ilmenite, India",
+      "route": "sulphate and slag",
+      "low": 0.5025,
+      "central": 0.5025,
+      "high": 0.6,
+      "basis": "IREL's export tender: OR grade 50.25%, MK 55%, Q 58%; the Indian Bureau of Mines: OSCOM ilmenite 50%, Chavara 60%, and most OSCOM ilmenite is exported. Central OR grade; high Chavara",
+      "sources": [
+        {
+          "source": "irel_eoi",
+          "quote": "Ilmenite having TiO2 Content of 50.25% (OR",
+          "locator": "p. 2, EoI schedule"
+        },
+        {
+          "source": "ibm2023",
+          "quote": "the majority of OSCOM ilmenite produced of late is routed to the international market as feedstock for production of both slag grade and anatase grade pigment",
+          "locator": "chapter 42, Mining"
+        }
+      ]
+    },
+    "ilmenite_au": {
+      "label": "Sand ilmenite, Australia",
+      "route": "chloride ilmenite, or feed for synthetic rutile",
+      "low": 0.55,
+      "central": 0.6,
+      "high": 0.65,
+      "basis": "Iluka: chloride ilmenite 58-62%; the ilmenite it upgrades holds about 55%; Geoscience Australia: ilmenite concentrate fed to the synthetic rutile kilns holds 55% to 65%. Central the middle of Iluka's 58-62; high Geoscience Australia's upper end",
+      "sources": [
+        {
+          "source": "iluka_products",
+          "quote": "Chloride ilmenite is a naturally occurring titanium dioxide feedstock with TiO2 content of 58-62%.",
+          "locator": "Ilmenite"
+        },
+        {
+          "source": "ga_facts",
+          "quote": "In the Becher process, ilmenite concentrate containing 55%-65% TiO2",
+          "locator": "Processing"
+        }
+      ]
+    },
+    "rutile": {
+      "label": "Natural rutile",
+      "route": "chloride",
+      "low": 0.92,
+      "central": 0.95,
+      "high": 0.96,
+      "basis": "Iluka 92-95%, Tronox 94-96%, UMCC 94-96%, the BREF 95-96%; central the BREF's 95%. Sierra Rutile prints no grade",
+      "sources": [
+        {
+          "source": "bref",
+          "quote": "The chloride process can treat a wide range of ores including natural rutile (95 % TiO2)",
+          "locator": "s. 3.2.2"
+        },
+        {
+          "source": "iluka_products",
+          "quote": "Natural rutile is a naturally occurring very high-grade titanium dioxide feedstock (TiO2 content of 92-95%).",
+          "locator": "Natural rutile"
+        }
+      ]
+    },
+    "rutile_sr": {
+      "label": "Natural or synthetic rutile (Australia)",
+      "route": "chloride",
+      "low": 0.88,
+      "central": 0.915,
+      "high": 0.95,
+      "basis": "Iluka: natural rutile 92-95%, synthetic rutile 88-95%; central the middle of 88-95",
+      "sources": [
+        {
+          "source": "iluka_products",
+          "quote": "It is a high grade titanium dioxide feedstock with typical TiO2 content of 88-95% TiO2.",
+          "locator": "Synthetic rutile"
+        }
+      ]
+    },
+    "unidentified": {
+      "label": "Not identified: unit value between ilmenite and rutile",
+      "route": "the importing member state's plant",
+      "low": null,
+      "central": null,
+      "high": 0.95,
+      "basis": "Modelled two-product mix: the flow is read as ilmenite plus rutile in the proportion that reproduces its unit value between the EU's 2025 unit values of sand ilmenite and of Sierra Leone's rutile; central with ilmenite at 55% and rutile at 95%, low with 44% and 92%; high: the whole flow at 95% (rutile, upgraded slag)",
+      "sources": []
+    },
+    "slag_ca": {
+      "label": "Titanium slag, Canada (Sorel-Tracy)",
+      "route": "sulphate (SORELSLAG); chloride (UGS, RTCS)",
+      "low": 0.75,
+      "central": 0.8,
+      "high": 0.95,
+      "basis": "Rio Tinto: SORELSLAG about 80% (sulphate), RTCS about 90%, UGS about 95% (chloride); low the BREF's lowest sulphate slag, 75%",
+      "sources": [
+        {
+          "source": "rio_products",
+          "quote": "SORELSLAG® has a titanium dioxide content of approximately 80%. It is sold primarily to pigment producers that use the sulphate process.",
+          "locator": "Canada products"
+        },
+        {
+          "source": "rio_products",
+          "quote": "UGS™ is an upgraded slag, with a titanium dioxide content of approximately 95%. It is sold primarily to titanium dioxide pigment producers that use the chloride process and to titanium metal producers.",
+          "locator": "Canada products"
+        }
+      ]
+    },
+    "slag_no": {
+      "label": "Titanium slag, Norway (Tyssedal)",
+      "route": "sulphate",
+      "low": 0.75,
+      "central": 0.775,
+      "high": 0.8,
+      "basis": "INEOS publishes no grade; the BREF's range for sulphate-route slag, 75-80%; central the middle",
+      "sources": []
+    },
+    "residual": {
+      "label": "Other flows (under 1,000 t each)",
+      "route": "not assigned",
+      "low": 0.44,
+      "central": 0.534,
+      "high": 0.95,
+      "basis": "SCRREEN's 32% titanium (53.4% TiO2) as central; the lowest and highest grades in this table as bounds",
+      "sources": []
+    }
+  },
+  "flows_2025": [
+    {
+      "origin": "NO",
+      "importer": "DE",
+      "line": "26140000",
+      "class": "rock_ilmenite"
+    },
+    {
+      "origin": "NO",
+      "importer": "PL",
+      "line": "26140000",
+      "class": "rock_ilmenite"
+    },
+    {
+      "origin": "NO",
+      "importer": "CZ",
+      "line": "26140000",
+      "class": "rock_ilmenite"
+    },
+    {
+      "origin": "NO",
+      "importer": "NL",
+      "line": "26140000",
+      "class": "unidentified",
+      "note": "unit value four times Tellnes ilmenite; Norway's Engebø mine produced its first rutile concentrate in December 2024 (USGS)"
+    },
+    {
+      "origin": "NO",
+      "importer": "BE",
+      "line": "26140000",
+      "class": "unidentified",
+      "note": "as above"
+    },
+    {
+      "origin": "ZA",
+      "importer": "BE",
+      "line": "26140000",
+      "class": "unidentified",
+      "note": "South Africa's producers smelt their own ilmenite to slag and sell rutile; the line does not say which product, and the mass exceeds USGS's estimate of South African rutile output"
+    },
+    {
+      "origin": "ZA",
+      "importer": "NL",
+      "line": "26140000",
+      "class": "unidentified"
+    },
+    {
+      "origin": "ZA",
+      "importer": "FR",
+      "line": "26140000",
+      "class": "unidentified"
+    },
+    {
+      "origin": "UA",
+      "importer": "CZ",
+      "line": "26140000",
+      "class": "ilmenite_ua"
+    },
+    {
+      "origin": "UA",
+      "importer": "PL",
+      "line": "26140000",
+      "class": "ilmenite_ua"
+    },
+    {
+      "origin": "UA",
+      "importer": "DE",
+      "line": "26140000",
+      "class": "ilmenite_ua"
+    },
+    {
+      "origin": "MZ",
+      "importer": "ES",
+      "line": "26140000",
+      "class": "ilmenite_mz"
+    },
+    {
+      "origin": "MZ",
+      "importer": "SI",
+      "line": "26140000",
+      "class": "ilmenite_mz"
+    },
+    {
+      "origin": "MZ",
+      "importer": "NL",
+      "line": "26140000",
+      "class": "unidentified"
+    },
+    {
+      "origin": "AU",
+      "importer": "BE",
+      "line": "26140000",
+      "class": "rutile_sr"
+    },
+    {
+      "origin": "AU",
+      "importer": "FR",
+      "line": "26140000",
+      "class": "ilmenite_au"
+    },
+    {
+      "origin": "SL",
+      "importer": "BE",
+      "line": "26140000",
+      "class": "rutile"
+    },
+    {
+      "origin": "SL",
+      "importer": "FR",
+      "line": "26140000",
+      "class": "rutile"
+    },
+    {
+      "origin": "SL",
+      "importer": "NL",
+      "line": "26140000",
+      "class": "rutile"
+    },
+    {
+      "origin": "CA",
+      "importer": "BE",
+      "line": "26140000",
+      "class": "slag_ca",
+      "note": "declared under the ore line; Natural Resources Canada reports no ilmenite output in 2024 and 2025 and publishes Canada's titanium output only as titanium dioxide (the slag chain); the unit value equals that of Canadian slag"
+    },
+    {
+      "origin": "CA",
+      "importer": "PL",
+      "line": "26140000",
+      "class": "slag_ca",
+      "note": "declared under the ore line; Natural Resources Canada reports no ilmenite output in 2024 and 2025 and publishes Canada's titanium output only as titanium dioxide (the slag chain); the unit value equals that of Canadian slag"
+    },
+    {
+      "origin": "IN",
+      "importer": "NL",
+      "line": "26140000",
+      "class": "ilmenite_in"
+    },
+    {
+      "origin": "IN",
+      "importer": "BE",
+      "line": "26140000",
+      "class": "ilmenite_in"
+    },
+    {
+      "origin": "SA",
+      "importer": "BE",
+      "line": "26140000",
+      "class": "unidentified",
+      "note": "Saudi Arabia has a slag smelter at Jazan and imported Mozambican concentrate (USGS)"
+    },
+    {
+      "origin": "CA",
+      "importer": "SI",
+      "line": "26209960",
+      "class": "slag_ca"
+    },
+    {
+      "origin": "CA",
+      "importer": "NL",
+      "line": "26209960",
+      "class": "slag_ca"
+    },
+    {
+      "origin": "CA",
+      "importer": "ES",
+      "line": "26209960",
+      "class": "slag_ca"
+    },
+    {
+      "origin": "NO",
+      "importer": "SI",
+      "line": "26209960",
+      "class": "slag_no"
+    }
+  ],
+  "anchors": {
+    "note": "Unit values of 2025 EU customs flows whose product the documents identify: sand ilmenite = flows of classes ilmenite_ua, ilmenite_mz, ilmenite_in and ilmenite_au together; rutile = Sierra Leone's flows (Sierra Rutile, the country's producer, sells rutile).",
+    "ilmenite_classes": [
+      "ilmenite_ua",
+      "ilmenite_mz",
+      "ilmenite_in",
+      "ilmenite_au"
+    ],
+    "rutile_classes": [
+      "rutile"
+    ],
+    "mix_central": {
+      "ilmenite": 0.55,
+      "rutile": 0.95
+    },
+    "mix_low": {
+      "ilmenite": 0.44,
+      "rutile": 0.92
+    },
+    "ilmenite_max_uv": 0.45,
+    "rutile_min_uv": 1.0
+  },
+  "member_states": {
+    "BE": {
+      "plants": "Kronos, Langerbrugge (chloride)",
+      "route": "chloride",
+      "sources": [
+        "kronos_esg25"
+      ]
+    },
+    "NL": {
+      "plants": "Tronox, Botlek (chloride; idled from March 2025); Rotterdam is also a transit port",
+      "route": "chloride",
+      "sources": [
+        "tronox_10k25"
+      ]
+    },
+    "DE": {
+      "plants": "Kronos, Leverkusen (chloride) and Nordenham (sulphate); Venator, Krefeld-Uerdingen (sulphate, closing)",
+      "route": "both",
+      "sources": [
+        "kronos_esg25"
+      ]
+    },
+    "PL": {
+      "plants": "Grupa Azoty, Police (sulphate)",
+      "route": "sulphate",
+      "sources": [
+        "bref"
+      ]
+    },
+    "CZ": {
+      "plants": "Precheza, Přerov (sulphate)",
+      "route": "sulphate",
+      "sources": [
+        "bref",
+        "precheza"
+      ]
+    },
+    "ES": {
+      "plants": "Venator, Huelva (sulphate)",
+      "route": "sulphate",
+      "sources": [
+        "venator_20f22"
+      ]
+    },
+    "SI": {
+      "plants": "Cinkarna, Celje (sulphate)",
+      "route": "sulphate",
+      "sources": [
+        "bref"
+      ]
+    },
+    "FR": {
+      "plants": "Tronox, Thann (sulphate pigment; also chlorinates feed to make titanium tetrachloride for sale)",
+      "route": "both",
+      "sources": [
+        "tronox_10k25"
+      ]
+    }
+  },
+  "origins": [
+    {
+      "origin": "NO",
+      "operation": "Tellnes mine, Hauge i Dalane (Titania AS, Kronos)",
+      "deposit_type": "hard rock",
+      "deposit": "Magmatic hemo-ilmenite ore in the Rogaland anorthosite province; the ore is mined and crushed and the ilmenite separated",
+      "products": "Ilmenite concentrate, 44-45% TiO2 (NGU, 2022)",
+      "coproducts": "none named",
+      "impurities": "Ilmenite grains (microprobe, not the concentrate as sold): MgO 3.46%, Cr2O3 0.08%, V2O3 0.16% (NGU, 2000)",
+      "route": "Sulphate: Kronos says the mine supplies its European sulphate plants; the grains' MgO is above the 1.5% that NGU gives as the limit for chloride-process ilmenite",
+      "sources": [
+        {
+          "source": "pp1802t",
+          "quote": "In magmatic hemo-ilmenite deposits, such as the deposit at Tellnes (Norway), ore has to be mined and crushed and the ilmenite separated from the waste rock",
+          "locator": "Geology, magmatic deposits"
+        },
+        {
+          "source": "kronos_sr1718",
+          "quote": "KRONOS owns and operates a rock ilmenite mine in Norway, which provides the raw input for our European sulfate process titanium dioxide plants.",
+          "locator": "p. 15 (printed p. 27)"
+        },
+        {
+          "source": "ngu_b436",
+          "quote": "In TiO2-pigment production, ilmenite used in the chloride process must have less than 1.5 % MgO. Chromium is a waste problem for the sulphate process, pigment producers; the less Cr in the raw material the better.",
+          "locator": "p. 29",
+          "checked": "page image"
+        }
+      ]
+    },
+    {
+      "origin": "NO",
+      "operation": "Engebø, Førde fjord (Engebo Rutile and Garnet)",
+      "deposit_type": "hard rock (eclogite)",
+      "deposit": "Rutile-bearing eclogite; first mineral concentrate on 23 December 2024; officially opened in May 2025 (Directorate of Mining)",
+      "products": "Natural rutile, about 35,000 t a year expected (USGS)",
+      "coproducts": "garnet",
+      "impurities": "not published in the documents read",
+      "route": "Chloride (natural rutile)",
+      "sources": [
+        {
+          "source": "usgs_myb3_no",
+          "quote": "expected to produce approximately 35,000 metric tons per year (t/yr) of natural rutile",
+          "locator": "p. 5, Titanium"
+        },
+        {
+          "source": "dmf25",
+          "quote": "Engebøprosjektet ble offisielt åpnet i mai 2025 for produksjon av rutil og granat.",
+          "locator": "PDF p. 20"
+        }
+      ]
+    },
+    {
+      "origin": "ZA",
+      "operation": "Richards Bay Minerals (Rio Tinto 74%), KwaZulu-Natal",
+      "deposit_type": "heavy-mineral beach and dune sand",
+      "deposit": "Coastal mineralised sands; dredging and dry mining",
+      "products": "Titania slag made on site (85% TiO2, from ilmenite averaging 49.7%: DERA and Council for Geoscience, 2014), rutile, zircon, pig iron; South Africa exports all its slag and about 0.1-0.2 Mt of concentrates a year (South Africa's Mineral Industry)",
+      "coproducts": "zircon, monazite",
+      "impurities": "not published",
+      "route": "Slag smelted on site; no route stated for RBM's products",
+      "sources": [
+        {
+          "source": "rio_ar25",
+          "quote": "RBM also has a smelter with furnaces to produce titania slag, pig iron in addition to rutile and zircon.",
+          "locator": "Mines and production facilities"
+        },
+        {
+          "source": "dera_cgs14",
+          "quote": "The grade of the ilmenite is too low (49.7 % TiO2 on average) to be marketable in its existing form and thus has to be upgraded by a smelting process to produce an 85 % TiO2 slag.",
+          "locator": "p. 53, Richards Bay Minerals"
+        }
+      ]
+    },
+    {
+      "origin": "ZA",
+      "operation": "Tronox Namakwa Sands (west coast) and KZN Sands (east coast)",
+      "deposit_type": "heavy-mineral beach and dune sand",
+      "deposit": "Heavy-mineral sand mines; free-flowing and lightly cemented sand",
+      "products": "Ilmenite, all smelted to slag of 86-89% TiO2 in South Africa; rutile and leucoxene (Tronox: rutile 94-96%); zircon",
+      "coproducts": "zircon, pig iron",
+      "impurities": "not published",
+      "route": "Chloride: Tronox's slag and rutile feed its own plants, 90% of whose capacity is chloride",
+      "sources": [
+        {
+          "source": "tronox_10k25",
+          "quote": "Ilmenite from our Namakwa and KZN Sands mines in South Africa is converted to titanium slag at our smelters at Saldanha Bay, Western Cape and Empangeni, KwaZulu-Natal, respectively.",
+          "locator": "p. 44"
+        },
+        {
+          "source": "tronox_10k25",
+          "quote": "which contains 86% to 89% titanium dioxide",
+          "locator": "p. 16"
+        }
+      ]
+    },
+    {
+      "origin": "UA",
+      "operation": "United Mining and Chemical Company: Vilnohirsk (Malyshevske deposit) and Irshansk; sold to Cemin Ukraine in 2024",
+      "deposit_type": "old coastal-marine placer (Vilnohirsk); placers and weathering crust (Irshansk)",
+      "deposit": "Malyshevske: placer in Miocene coastal-marine sands, ilmenite strongly altered to leucoxene (State geological service)",
+      "products": "Ilmenite: sulphate grade 54-58%, chloride grade 63%; rutile 94-96%; zircon (State Property Fund). Malyshevske ilmenite averages 62.23% TiO2",
+      "coproducts": "zircon; staurolite and kyanite-sillimanite concentrates",
+      "impurities": "not published; chromite and monazite listed among the heavy minerals of the Malyshevske sands",
+      "route": "Vilnohirsk sells chloride-grade, Irshansk sulphate-grade ilmenite",
+      "sources": [
+        {
+          "source": "spfu_teaser",
+          "quote": "Ilmenite, TiO2 content: sulfate: 54-58%, chloride: 63%",
+          "locator": "p. 1"
+        },
+        {
+          "source": "geo_ua",
+          "quote": "розсип пов'язаний з прибережно-морськими відкладами кварцових тонкозернистих пісків полтавської серії",
+          "translation": "a placer associated with coastal-marine deposits of fine-grained quartz sands of the Poltava series",
+          "locator": "p. 1, geological description"
+        },
+        {
+          "source": "geo_ua",
+          "quote": "Найбільш розповсюдженим мінералом титану є ільменіт, зерна якого сильно лейкоксенизовані. Середній вміст ТіО2 в ільменіті складає 62,23%",
+          "translation": "The most common titanium mineral is ilmenite, whose grains are strongly leucoxenised. The average TiO2 content of the ilmenite is 62.23%",
+          "locator": "p. 1"
+        }
+      ]
+    },
+    {
+      "origin": "MZ",
+      "operation": "Kenmare, Moma; other producers listed by USGS: Dingsheng Minerals (Chibuto), Haiyu (Sangage)",
+      "deposit_type": "heavy-mineral beach and dune sand",
+      "deposit": "Heavy mineral sands on the north-east coast, including high dunes (Kenmare)",
+      "products": "Kenmare: three ilmenite grades (no number in its text; about 50 to 56% on a company chart), rutile, zircon, concentrates with monazite. Other producers: mineral concentrates shipped to China (USGS)",
+      "coproducts": "zircon, monazite",
+      "impurities": "Kenmare: 'low CaO & MgO' (no figures)",
+      "route": "Kenmare: sulphate pigment, chloride slag, synthetic rutile and metal (25% of its ilmenite sales in 2025 went to metal)",
+      "sources": [
+        {
+          "source": "kenmare_ar25",
+          "quote": "a heavy mineral sands mine, processing facilities and associated infrastructure, which is located on the north-east coast of Mozambique",
+          "locator": "glossary"
+        },
+        {
+          "source": "usgs_myb3_mz",
+          "quote": "Mozambique exported heavy-mineral sands to China",
+          "locator": "p. 3"
+        }
+      ]
+    },
+    {
+      "origin": "AU",
+      "operation": "Iluka (Western Australia, Jacinth-Ambrosia); Tronox (Cooljarloo, Chandala)",
+      "deposit_type": "heavy-mineral beach and dune sand, including older strandlines",
+      "deposit": "Mineral sands; USGS: shoreline placers of the Eucla and Murray basins are major provinces",
+      "products": "Iluka: rutile 92-95%, synthetic rutile 88-95%, chloride ilmenite 58-62%; Tronox: synthetic rutile 89-92%; Geoscience Australia: ilmenite fed to synthetic rutile kilns 55-65%, synthetic rutile over 90%",
+      "coproducts": "zircon, rare earths",
+      "impurities": "Iluka synthetic rutile (European safety data sheet, ranges): Al2O3 0.7-2.5%, quartz 0.4-2.7%, V2O5 0.22-0.6%, thorium 0.004-0.047%, uranium 0.0006-0.003%",
+      "route": "Chloride: Iluka's European data sheets give chloride pigment as the main use of rutile and synthetic rutile",
+      "sources": [
+        {
+          "source": "iluka_products",
+          "quote": "Synthetic rutile is produced by upgrading ilmenite in a rotary kiln.",
+          "locator": "Synthetic rutile"
+        },
+        {
+          "source": "ga_facts",
+          "quote": "In the Becher process, ilmenite concentrate containing 55%-65% TiO2",
+          "locator": "Processing"
+        }
+      ]
+    },
+    {
+      "origin": "SL",
+      "operation": "Sierra Rutile (Gangama, Lanti), owned by Leonoil since 2024",
+      "deposit_type": "river (fluvial) sand from weathered rock",
+      "deposit": "USGS: fluvial heavy-mineral deposits dominated by rutile, eroded from deeply weathered garnet amphibolite and granulite",
+      "products": "Rutile (two grades, no TiO2 figure published), chloride ilmenite; 112.6 kt of rutile in 2023",
+      "coproducts": "zircon concentrates",
+      "impurities": "chromium is rejected magnetically to meet product specifications (company)",
+      "route": "Chloride (rutile)",
+      "sources": [
+        {
+          "source": "pp1802t",
+          "quote": "Fluvial heavy-mineral deposits in old drainage courses in the Ghangbama district in Sierra Leone (for example, Mogbwemo and Sherbo River) are dominated by rutile, and contain lesser amounts of zircon and ilmenite; the deposits have been eroded from deeply weathered garnet amphibolite and leucocratic garnet granulite highlands",
+          "locator": "Geology, fluvial deposits"
+        },
+        {
+          "source": "sierrarutile_24",
+          "quote": "Rutile production of 112.6 kt",
+          "locator": "p. 1"
+        }
+      ]
+    },
+    {
+      "origin": "CA",
+      "operation": "Rio Tinto Fer et Titane: Lac Tio mine (Havre-Saint-Pierre) and Sorel-Tracy smelter; also smelts ilmenite from QMM, Madagascar",
+      "deposit_type": "hard rock",
+      "deposit": "Magmatic intrusion (Rio Tinto); hemo-ilmenite in anorthosite (USGS)",
+      "products": "SORELSLAG about 80% (sulphate), RTCS about 90% and UGS about 95% (chloride); little ilmenite sold as such (BGS); no ilmenite output reported in 2024 and 2025, titanium output confidential (Natural Resources Canada)",
+      "coproducts": "pig iron",
+      "impurities": "not published; rock-ilmenite slag keeps the ore's calcium and magnesium unless upgraded (patent text of the slag producer, 1991)",
+      "route": "SORELSLAG sulphate; UGS and RTCS chloride",
+      "sources": [
+        {
+          "source": "rio_ar25",
+          "quote": "Type of mineralisation Magmatic intrusion.",
+          "locator": "Mines and production facilities, Lac Tio"
+        },
+        {
+          "source": "rio_ar25",
+          "quote": "there is no active market for QMM's ilmenite",
+          "locator": "note on cash-generating units"
+        },
+        {
+          "source": "bgs_wmp",
+          "quote": "(d) Canada produces some ilmenite which is sold as such and not processed into slag, but tonnages are small",
+          "locator": "p. 73, notes"
+        },
+        {
+          "source": "nrcan25",
+          "quote": "Starting in reference year 2019, titanium dioxide is reported as a metal to be consistent with Statistics Canada’s publication.",
+          "locator": "footnote 'Titanium dioxide'"
+        }
+      ]
+    },
+    {
+      "origin": "IN",
+      "operation": "IREL (Chavara, Manavalakurichi, OSCOM), KMML (Chavara)",
+      "deposit_type": "heavy-mineral beach sand; Chavara ilmenite weathered",
+      "deposit": "Beach sand deposits along the coast and inland placers (Indian Bureau of Mines)",
+      "products": "Ilmenite: OR 50.25%, MK 55%, Q 58% (IREL tender); Chavara 'weathered variety having 60% TiO2'; rutile over 94%",
+      "coproducts": "zircon, sillimanite, monazite (atomic mineral, regulated)",
+      "impurities": "KMML ilmenite, typical: TiO2 59.88%, CaO nil, MgO 0.79%, SiO2 0.83%, Al2O3 1.16%, Cr2O3 0.04%, V2O5 0.2%",
+      "route": "OSCOM ilmenite exported as feed for slag and sulphate (anatase) pigment",
+      "sources": [
+        {
+          "source": "irel_chavara",
+          "quote": "unique with weathered variety having 60% TiO2 Ilmenite",
+          "locator": "page body"
+        },
+        {
+          "source": "ibm2023",
+          "quote": "The ilmenite from OSCOM is inferior in grade in terms of TiO2 content (50%",
+          "locator": "chapter 42"
+        }
+      ]
+    },
+    {
+      "origin": "SN",
+      "operation": "Eramet Grande Côte",
+      "deposit_type": "heavy-mineral beach and dune sand",
+      "deposit": "Heavy mineral placer of coastal dunes",
+      "products": "Ilmenite 54%, 56% and 58% TiO2; rutile, leucoxene, zircon",
+      "coproducts": "zircon",
+      "impurities": "not published",
+      "route": "Ilmenite 54 mainly to the INEOS smelter at Tyssedal (Norway), whose slag reaches the EU on the slag line; ilmenite 58 to chloride pigment. Direct EU imports from Senegal were 1,500 t in 2025",
+      "sources": [
+        {
+          "source": "eramet_urd23",
+          "quote": "GCO produces three grades of ilmenite with 54, 56 or 58% TiO2: ilmenite 54 is produced in the greatest quantity and is mainly intended for the INEOS Tyssedal plant (formerly ETI), while ilmenite 58 is sold for direct production of pigments by chloride process.",
+          "locator": "p. 85"
+        }
+      ]
+    },
+    {
+      "origin": "SA",
+      "operation": "Advanced Metal Industries slag smelter, Jazan",
+      "deposit_type": "no mine: smelter fed with imported concentrate",
+      "deposit": "USGS: Saudi Arabia imported 172,000 t of titanium concentrates from Mozambique in 2024",
+      "products": "Titanium slag (capacity 500,000 t, USGS); grade not published",
+      "coproducts": "",
+      "impurities": "not published",
+      "route": "not stated",
+      "sources": [
+        {
+          "source": "usgs_myb3_sa",
+          "quote": "172,000 t of titanium concentrates from Mozambique",
+          "locator": "p. 4"
+        }
+      ]
+    }
+  ],
+  "route_requirements": [
+    {
+      "feed": "Ilmenite",
+      "route": "sulphate (chloride only for high grades, with waste problems)",
+      "tio2": "44-61% (BREF, sulphate feed)",
+      "limits": "Silica sets the digester residue; heavy metals such as chromium affect whiteness and the waste; the iron becomes iron sulphate (copperas, up to 4.5 t per t of TiO2)",
+      "source": "bref",
+      "quote": "A minimum quantity of iron is required to ensure a high conversion efficiency, thus 80 % TiO2 is the highest concentration that can be used without unacceptable losses.",
+      "locator": "s. 3.3.2"
+    },
+    {
+      "feed": "Sulphate slag (from rock ilmenite)",
+      "route": "sulphate",
+      "tio2": "75-80% (BREF); SORELSLAG about 80%",
+      "limits": "keeps the calcium and magnesium of the ore",
+      "source": "gazquez",
+      "quote": "The slag obtained from rock ilmenite is commercially supplied to TiO2 manufacturers as a feedstock for the sulphate process, but cannot be used for the chloride TiO2 manufacture due to its relatively high calcium and magnesium content",
+      "locator": "s. 2.2.1"
+    },
+    {
+      "feed": "Chloride slag, upgraded slag, synthetic rutile, natural rutile",
+      "route": "chloride",
+      "tio2": "slag 86-87%, synthetic rutile 90-93%, rutile 95-96% (BREF); UGS about 95% (Rio Tinto)",
+      "limits": "Typical chloride-feed specification: CaO under 0.13%, MgO under 1.20%, SiO2 under 2.00%, Al2O3 under 1.50%, Cr2O3 under 0.25%, V2O5 under 0.60%, U+Th under 100 ppm",
+      "source": "saimm",
+      "quote": "The alkali oxide content (MgO and CaO) must be very low since the alkali chlorides are liquid at chlorinator operating temperatures, and can cause clogging of the bed",
+      "locator": "p. 387, Material descriptions; Table II"
+    },
+    {
+      "feed": "Beach-sand ilmenite under 50% and at 50-55%",
+      "route": "sulphate; chloride only after upgrading",
+      "tio2": "under 50%; 50-55%",
+      "limits": "",
+      "source": "qit_ep",
+      "quote": "Medium grade (50-55 percent titanium dioxide) and low grade (less than 50 percent titanium dioxide) ilmenite beach sands are considerably more abundant than either rutile or high grade ilmenite beach sand, but neither can be used in the chloride process without being upgraded.",
+      "locator": "para. [0005]"
+    },
+    {
+      "feed": "Ilmenite in the chloride route",
+      "route": "chloride, rarely",
+      "tio2": "43-60%",
+      "limits": "large amounts of ferrous chloride",
+      "source": "bref",
+      "quote": "Currently, only some plants in the US are processing ilmenite and deep wells are used to dispose of the waste chlorides.",
+      "locator": "s. 3.4.2.1"
+    }
+  ],
+  "chloride_spec": {
+    "source": "saimm",
+    "locator": "Table II (typical specification from the literature, not a named buyer's contract)",
+    "cao_max": 0.13,
+    "mgo_max": 1.2,
+    "sio2_max": 2.0,
+    "al2o3_max": 1.5,
+    "cr2o3_max": 0.25,
+    "v2o5_max": 0.6,
+    "u_th_max_ppm": 100
+  },
+  "impurities": [
+    {
+      "product": "Typical chloride-process feed specification",
+      "origin": "literature",
+      "tio2": "",
+      "cao": "< 0.13",
+      "mgo": "< 1.20",
+      "sio2": "< 2.00",
+      "al2o3": "< 1.50",
+      "cr2o3": "< 0.25",
+      "v2o5": "< 0.60",
+      "u_th": "< 100 ppm",
+      "source": "saimm",
+      "basis": "specification",
+      "locator": "Table II"
+    },
+    {
+      "product": "Tellnes ilmenite grains (not the concentrate as sold)",
+      "origin": "Norway",
+      "tio2": "48.67",
+      "cao": "",
+      "mgo": "3.46",
+      "sio2": "",
+      "al2o3": "",
+      "cr2o3": "0.08",
+      "v2o5": "0.16 (as V2O3)",
+      "u_th": "",
+      "source": "ngu_b436",
+      "basis": "microprobe average of the mineral",
+      "locator": "p. 34, Table 2",
+      "checked": "page image"
+    },
+    {
+      "product": "KMML ilmenite, Chavara",
+      "origin": "India",
+      "tio2": "59.88",
+      "cao": "nil",
+      "mgo": "0.79",
+      "sio2": "0.83",
+      "al2o3": "1.16",
+      "cr2o3": "0.04",
+      "v2o5": "0.2",
+      "u_th": "",
+      "source": "kmml",
+      "basis": "typical analysis",
+      "locator": "Typical composition table"
+    },
+    {
+      "product": "KMML rutile, Chavara",
+      "origin": "India",
+      "tio2": "94.04",
+      "cao": "nil",
+      "mgo": "nil",
+      "sio2": "0.58",
+      "al2o3": "0.65",
+      "cr2o3": "nil",
+      "v2o5": "0.36",
+      "u_th": "",
+      "source": "kmml",
+      "basis": "typical analysis",
+      "locator": "Typical composition table"
+    },
+    {
+      "product": "Iluka synthetic rutile",
+      "origin": "Australia",
+      "tio2": "84-95.5",
+      "cao": "",
+      "mgo": "",
+      "sio2": "0.4-2.7 (quartz)",
+      "al2o3": "0.7-2.5",
+      "cr2o3": "",
+      "v2o5": "0.22-0.6",
+      "u_th": "Th 40-470 ppm, U 6-30 ppm",
+      "source": "iluka_sds_sr",
+      "basis": "safety data sheet ranges",
+      "locator": "section 3.1"
+    }
+  ],
+  "capacity_ip": {
+    "note": "Union capacity in the investigation period (October 2022 to September 2023), Regulation (EU) 2024/1923, Table 5, against the capacities that companies or the Commission state for single plants. Years differ; a floor for the sulphate plants, not a split.",
+    "sulphate": [
+      {
+        "plant": "Krefeld-Uerdingen (Venator)",
+        "t": 107000,
+        "basis": "Venator, end of 2022",
+        "source": "venator_20f22"
+      },
+      {
+        "plant": "Huelva (Venator)",
+        "t": 80000,
+        "basis": "Venator, end of 2022",
+        "source": "venator_20f22"
+      },
+      {
+        "plant": "Scarlino (Venator)",
+        "t": 80000,
+        "basis": "Venator, end of 2022",
+        "source": "venator_20f22"
+      },
+      {
+        "plant": "Duisburg-Homberg (Venator)",
+        "t": 50000,
+        "basis": "Venator, end of 2022",
+        "source": "venator_20f22"
+      },
+      {
+        "plant": "Thann (Tronox)",
+        "t": 32000,
+        "basis": "Tronox, 2025",
+        "source": "tronox_10k25"
+      },
+      {
+        "plant": "Přerov (Precheza)",
+        "t": 60000,
+        "basis": "production and sales in 2020 (company), a floor for capacity",
+        "source": "precheza"
+      },
+      {
+        "plant": "Police (Grupa Azoty)",
+        "share": 0.03,
+        "basis": "low end of the Commission's [3-8]% of Union capacity",
+        "source": "ad_def"
+      },
+      {
+        "plant": "Celje (Cinkarna)",
+        "share": 0.03,
+        "basis": "low end of the Commission's [3-8]% of Union capacity",
+        "source": "ad_def"
+      }
+    ],
+    "chloride": [
+      {
+        "plant": "Botlek (Tronox)",
+        "t": 90000,
+        "basis": "Tronox, March 2025",
+        "source": "tronox_10k25"
+      }
+    ],
+    "not_documented": [
+      "Leverkusen (Kronos, chloride)",
+      "Langerbrugge (Kronos, chloride)",
+      "Nordenham (Kronos, sulphate)"
+    ]
+  },
+  "bref_capacity_2002": {
+    "source": "bref",
+    "locator": "Table 3.5, EU-25 plus Norway, 2002, kt a year",
+    "chloride_kt": 465,
+    "sulphate_kt": 1062,
+    "plants": {
+      "Leverkusen": [
+        100,
+        30
+      ],
+      "Nordenham": [
+        0,
+        62
+      ],
+      "Krefeld-Uerdingen": [
+        0,
+        130
+      ],
+      "Duisburg-Homberg": [
+        0,
+        100
+      ],
+      "Grimsby": [
+        0,
+        80
+      ],
+      "Greatham": [
+        100,
+        0
+      ],
+      "Stallingborough": [
+        150,
+        0
+      ],
+      "Le Havre": [
+        0,
+        95
+      ],
+      "Thann": [
+        0,
+        30
+      ],
+      "Calais": [
+        0,
+        100
+      ],
+      "Pori": [
+        0,
+        120
+      ],
+      "Scarlino": [
+        0,
+        80
+      ],
+      "Langerbrugge": [
+        60,
+        0
+      ],
+      "Huelva": [
+        0,
+        80
+      ],
+      "Rotterdam": [
+        55,
+        0
+      ],
+      "Fredrikstad": [
+        0,
+        30
+      ],
+      "Prerov": [
+        0,
+        41
+      ],
+      "Police": [
+        0,
+        40
+      ],
+      "Celje": [
+        0,
+        44
+      ]
+    }
+  },
+  "feed_use": {
+    "source": "bref",
+    "locator": "Tables 3.35 and 3.8; Figure 3.6",
+    "sulphate_tio2_in_feed_kg": 1131,
+    "sulphate_ilmenite_kg": 1662,
+    "sulphate_slag_kg": 956,
+    "chloride_tio2_in_feed_kg": 1075,
+    "grimsby_ilmenite_kg": 2042,
+    "year": 1999
+  },
+  "huelva": {
+    "source": "gazquez",
+    "quote": "Annually, around 142,000 metric tonnes of raw material are processed (80% ilmenite and 20% slag)",
+    "locator": "s. 5.2",
+    "grades_quote": "ilmenite (around 50% of TiO2) and slag (around 75% of TiO2)"
+  },
+  "rock_note": {
+    "bref_quote": "there is a source of rock ilmenite in Norway, which is used by some companies",
+    "bref_locator": "s. 3.3.2.1",
+    "qit_quote": "Slags produced from rock ilmenites naturally high in alkaline earth metal values are generally only suitable as feedstocks for the sulfate process unless further upgraded to reduce the alkaline earth metal content.",
+    "qit_locator": "para. [0006]",
+    "ad_quote": "invariably used in the production process SP ilmenite with the TiO2 content below 47 %",
+    "ad_locator": "Regulation (EU) 2025/4, recital (165)"
+  },
+  "weathering_quote": {
+    "source": "pp1802t",
+    "quote": "enhances the conversion of ilmenite to leucoxene, causing an upgrade of the titanium content",
+    "locator": "Geology, heavy-mineral deposits"
+  },
+  "monazite_quote": {
+    "source": "pp1802t",
+    "quote": "monazite (a phosphate mineral that can contain rare-earth elements and thorium) can make a deposit more problematic because of potential radioactivity issues with waste disposal",
+    "locator": "Geology, heavy-mineral deposits"
+  },
+  "radioactive_quote": {
+    "source": "ibm2023",
+    "quote": "There is also a strong pressure to reduce the radioactive content of feedstocks because it affects the marketability of beach sand ilmenite.",
+    "locator": "chapter 42, substitutes and outlook"
+  },
+  "silica_quote": {
+    "source": "bref",
+    "quote": "The unit quantity of neutralised digester residue is primarily a function of the unsulphateable impurity content of the feedstock. This is usually mainly a function of the silica content.",
+    "locator": "s. 3.3.3.5.1"
+  },
+  "kronos_chloride_quote": {
+    "source": "kronos_sr1718",
+    "quote": "Our chloride process primarily uses either natural rutile or upgraded slag as the titanium-containing feedstock",
+    "locator": "p. 15"
+  },
+  "ad_majority": {
+    "source": "ad_def",
+    "quote": "as AkzoNobel itself stated, the majority of the Union industry production capacity is based on chloride process",
+    "locator": "Regulation (EU) 2025/4, recital (78)"
+  },
+  "ied_quote": {
+    "source": "ied",
+    "quote": "330 kg chloride per tonne of titanium dioxide produced using slag",
+    "locator": "Annex VIII, Part 1"
+  },
+  "welding_quote": {
+    "source": "eramet_urd23",
+    "quote": "These titanium ores are mainly intended for welding flux producers.",
+    "locator": "p. 85"
+  },
+  "za_slag_reading": {
+    "low": 0.85,
+    "central": 0.87,
+    "high": 0.89,
+    "basis": "South African slag: Richards Bay 85% (DERA and Council for Geoscience, 2014), Tronox 86% to 89% (Tronox, 2026); central the middle",
+    "sources": [
+      {
+        "source": "dera_cgs14",
+        "quote": "The grade of the ilmenite is too low (49.7 % TiO2 on average) to be marketable in its existing form and thus has to be upgraded by a smelting process to produce an 85 % TiO2 slag.",
+        "locator": "p. 53, Richards Bay Minerals"
+      },
+      {
+        "source": "tronox_10k25",
+        "quote": "which contains 86% to 89% titanium dioxide",
+        "locator": "p. 16"
+      }
+    ]
+  },
+  "za_official": {
+    "note": "South Africa's titanium concentrate (ilmenite, rutile and tiokwa) exports to all destinations, and slag, from the Department of Mineral Resources and Energy; tables read on the page images (SAMI 2022/23, Table 63, PDF p. 113, and Table 54, PDF p. 98). Rand per tonne as printed; euro at the ECB annual mean.",
+    "source": "sami23",
+    "concentrate_exports_kt": {
+      "2019": 233,
+      "2020": 233,
+      "2021": 209,
+      "2022": 166,
+      "2023": 114
+    },
+    "concentrate_export_zar_per_t": {
+      "2022": 10486,
+      "2023": 15167
+    },
+    "concentrate_local_sales_kt": {
+      "2022": 1629,
+      "2023": 1613
+    },
+    "slag_production_t": {
+      "2022": 873717,
+      "2023": 842723
+    },
+    "slag_exports_t": {
+      "2022": 881405,
+      "2023": 860448
+    },
+    "slag_export_zar_thousand": {
+      "2022": 10535911,
+      "2023": 12837750
+    },
+    "zar_per_eur": {
+      "2022": 17.2086,
+      "2023": 19.9551,
+      "2025": 20.1789
+    },
+    "quote": "Ilmenite accounted for over 90 percent of the overall titanium production from the mines.",
+    "locator": "PDF p. 114 (printed p. 98)",
+    "grade_quote": "South African beach sands contain ilmenites with some 48 % TiO2",
+    "grade_locator": "p. 31"
+  },
+  "fx": {
+    "usd_per_eur": {
+      "2022": 1.053,
+      "2023": 1.0813,
+      "2024": 1.0824,
+      "2025": 1.13
+    },
+    "aud_per_eur": {
+      "2025": 1.7518
+    },
+    "zar_per_eur": {
+      "2022": 17.2086,
+      "2023": 19.9551,
+      "2025": 20.1789
+    },
+    "note": "annual means of the ECB's daily reference rates, computed from the ECB's published series (read 18 December 2026)"
+  },
+  "official_figures": {
+    "wa_2025_sales": {
+      "ilmenite": [
+        469059,
+        202270911
+      ],
+      "leucoxene": [
+        40555,
+        45078413
+      ],
+      "rutile": [
+        133954,
+        115793643
+      ],
+      "synthetic rutile": [
+        242913,
+        415764443
+      ],
+      "note": "Western Australia, calendar 2025, sales quantity (t) and value (A$); sheet 'Q&V CY 2004 to Now'"
+    },
+    "aimr_2024_production_mt": {
+      "ilmenite": 0.51,
+      "rutile": 0.22
+    },
+    "india_exports_t": {
+      "2021-22": {
+        "BE": [
+          30000,
+          564140
+        ],
+        "NL": [
+          10000,
+          230296
+        ]
+      },
+      "2022-23": {
+        "NL": [
+          20000,
+          574130
+        ],
+        "BE": [
+          0,
+          0
+        ]
+      },
+      "all_2022-23": [
+        143607,
+        7288953
+      ],
+      "note": "ilmenite, tonnes and thousand rupees (Indian Minerals Yearbook 2023, Tables 6 and 7, printed pp. 519-520, read on the page image)"
+    },
+    "sl_rutile_exports_2023": [
+      108349,
+      153782685
+    ],
+    "mz_2024": {
+      "ilmenite_exports_t": 2447583,
+      "all_heavy_sand_exports_t": 2551700,
+      "heavy_sand_export_usd": 467700000.0,
+      "kenmare_ilmenite_t": 906334,
+      "africa_great_wall_ilmenite_t": 256548,
+      "note": "all heavy-sand exports: ilmenite 2,447,583 t, zircon 88,626 t, rutile 3,699 t, concentrate 11,792 t (EITI report, Table 25, p. 124); value from the central bank (MIREME report, Graph 2, p. 39, read on the page image)"
+    },
+    "sn_2024": {
+      "ilmenite_54_t": 387783,
+      "ilmenite_56_t": 20001,
+      "ilmenite_58_t": 153286,
+      "customs_to_norway_t": 244987,
+      "note": "company declarations (Table 10 and pp. 140-141) and customs (Table 27, p. 142), read on the page images"
+    },
+    "ua_2023": {
+      "exports_kt": 237.03,
+      "exports_musd": 82.06,
+      "czechia_kt": 123.9,
+      "czechia_musd": 33.03,
+      "mexico_kt": 87.2,
+      "usa_kt": 15.01,
+      "note": "State Statistics Service, relayed in the EITI report (p. 108, Figure 5.36, read on the page image; same figures rounded in the English summary, p. 9)"
+    },
+    "eu_crm23_sourcing_ores": {
+      "NO": 0.23,
+      "ZA": 0.15,
+      "CA": 0.14,
+      "MZ": 0.09,
+      "GB": 0.09,
+      "UA": 0.09,
+      "AU": 0.06,
+      "SL": 0.05,
+      "IN": 0.03,
+      "BR": 0.02,
+      "note": "Annex 8, PDF p. 118, 'Titanium ores', read on the page image; the factsheet behind it gives 2016-2020 averages"
+    }
+  },
+  "official_quotes": {
+    "eu_crm23": {
+      "source": "eu_crm23",
+      "quote": "Titanium in all forms, around 80% used as white pigment, is not critical.",
+      "locator": "Executive summary, PDF p. 7"
+    },
+    "dmf25": {
+      "source": "dmf25",
+      "quote": "Av konfidensialitetshensyn oppgis det ikke tall for produksjonen av metalliske malmer.",
+      "locator": "PDF p. 42, note to Table 1",
+      "translation": "For reasons of confidentiality no figures are given for the production of metallic ores."
+    },
+    "dmf25_engebo": {
+      "source": "dmf25",
+      "quote": "Engebøprosjektet ble offisielt åpnet i mai 2025 for produksjon av rutil og granat.",
+      "locator": "PDF p. 20",
+      "translation": "The Engebø project was officially opened in May 2025 for the production of rutile and garnet."
+    },
+    "ngu_2024_023": {
+      "source": "ngu_2024_023",
+      "quote": "TiZir A/S's production of titanium slag and iron in Tyssedal uses imported ilmenite from sand deposits in Senegal.",
+      "locator": "s. 3.2.15, PDF p. 23"
+    },
+    "nrcan25": {
+      "source": "nrcan25",
+      "quote": "Starting in reference year 2019, titanium dioxide is reported as a metal to be consistent with Statistics Canada’s publication.",
+      "locator": "footnote 'Titanium dioxide'"
+    },
+    "ga_facts": {
+      "source": "ga_facts",
+      "quote": "Ilmenite is upgraded to synthetic rutile (>90% TiO2)",
+      "locator": "Processing"
+    },
+    "ibm2023": {
+      "source": "ibm2023",
+      "quote": "Chavara ilmenite is the richest in TiO2 content (60% TiO2 Ilmenite)",
+      "locator": "chapter Ilmenite and Rutile, printed p. 514"
+    },
+    "imyb22": {
+      "source": "imyb22",
+      "quote": "Exports were mainly to China (35%), Japan (26%), Belgium (14%) Republic of Korea (13%), and Malaysia (2%).",
+      "locator": "p. 15-11"
+    },
+    "sami23": {
+      "source": "sami23",
+      "quote": "Ilmenite accounted for over 90 percent of the overall titanium production from the mines.",
+      "locator": "PDF p. 114"
+    },
+    "mz_eiti13": {
+      "source": "mz_eiti13",
+      "quote": "Em 2024, foram exportadas 906.334 toneladas de ilmenite",
+      "locator": "p. 147",
+      "translation": "In 2024, 906,334 tonnes of ilmenite were exported"
+    },
+    "mz_eiti13_warn": {
+      "source": "mz_eiti13",
+      "quote": "apresenta erros graves",
+      "locator": "p. 2",
+      "translation": "contains serious errors (of the information presented by the government)"
+    },
+    "sl_eiti": {
+      "source": "sl_eiti",
+      "quote": "The NMA did not provide the exports by destination.",
+      "locator": "p. 75"
+    },
+    "sl_eiti_ams": {
+      "source": "sl_eiti",
+      "quote": "stores industrial grade rutile (IGR) at its warehouse in Amsterdam for sale to a wide range of welding customers",
+      "locator": "section on rutile"
+    },
+    "ua_eiti23": {
+      "source": "ua_eiti23",
+      "quote": "найбільше всього сировини було направлено в Чехію (52,27% загального обсягу експорту)",
+      "locator": "p. 108, s. 5.4.4",
+      "translation": "most of the raw material was sent to Czechia (52.27% of total export volume)"
+    },
+    "ua_eiti23_secret": {
+      "source": "ua_eiti23",
+      "quote": "Дані про загальні балансові запаси руд титану не публікуються у вільному доступі",
+      "locator": "p. 105",
+      "translation": "Data on the total balance reserves of titanium ores are not published in open access"
+    }
+  }
+}
