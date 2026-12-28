@@ -184,12 +184,12 @@ out = f'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero">{motif}<div class="wrap">
   <nav class="related" aria-label="Related pages"><span>Related</span><a href="methodology">Methodology</a><a href="findings">Findings</a><a href="risk">Risk</a><a href="network">Network</a></nav>
   <div class="eyebrow">Method · established frameworks</div>
-  <h1>Concentration in risky places</h1>
+  <h1>Concentration in risky places</h1><!-- superseded:start --><p class="superseded" style="margin:.55rem 0 0;font-size:.85rem;font-weight:700">Superseded by <a href="risk-index" style="color:inherit;text-decoration:underline">the reweightable supply-risk index</a>.</p><!-- superseded:end -->
   <p style="margin:.55rem 0 0;font-size:.85rem;opacity:.92">Kept as a method reference. <a href="risk-index" style="color:inherit;text-decoration:underline">The adjustable risk index</a> now has governance weighting as a switch.</p>
   <p class="deck">The official criticality methods (EU/SCRREEN, Graedel/Yale) add the ingredient the atlas index leaves out: governance. The same concentration is more dangerous in a fragile state than in a stable democracy. Weighting by World Bank governance scores reorders the risk list and shows which materials move.</p>
 </div></section>

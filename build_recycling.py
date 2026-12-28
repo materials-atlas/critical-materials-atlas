@@ -151,12 +151,12 @@ HTML = r'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method · secondary supply</div>
   <h1>Some metals have almost no way out</h1>
-  <p class="deck">__TRAPPED__ are mined mostly or wholly as by-products and barely recycled; __HARD__ are also hard to substitute. By-product metals recycle at about half the rate of primary ones (__BY__% vs __PR__%). A by-product metal has only one supply lever of its own: recycling. New mines cannot respond (it is a <a href="companionality" style="color:#fff;text-decoration:underline">by-product</a>), and host output is outside its control (<a href="host-shock" style="color:#fff;text-decoration:underline">host shock</a>). This page asks which materials are by-product-locked and barely recycled, with neither a new mine nor a scrap stream to turn to.</p>
+  <p class="deck">__TRAPPED__ are mined mostly or wholly as by-products and barely recycled; __HARD__ are also hard to substitute. By-product metals recycle at about half the rate of primary ones (__BY__% vs __PR__%). A by-product metal has only one supply lever of its own: recycling. New mines cannot respond (it is a <a href="companionality" style="color:#fff;text-decoration:underline">by-product</a>), and host output is outside its control (<a href="cascade" style="color:#fff;text-decoration:underline">host shock</a>). This page asks which materials are by-product-locked and barely recycled, with neither a new mine nor a scrap stream to turn to.</p>
 </div></section>
 <article style="max-width:1000px">
   <div class="callout"><span id="lead"></span>
@@ -181,11 +181,11 @@ HTML = r'''<!doctype html>
   <div class="split2" id="split"></div>
 
   <h2 style="margin:1.8rem 0 .3rem">What this closes, and what it opens</h2>
-  <p>This page completes the supply-structure series that began with the <a href="commodity-attribution.html">satellite attribution gap</a>: primary geography (mines), supply elasticity (companionality), systemic exposure (host shock), and now the secondary buffer (recycling). Read together, they show that for a handful of metals the usual mitigations are not available, and the only levers are host-side recovery yield, stockpiles and substitution. The next step is demand: measuring which technologies draw most on these trapped metals.</p>
+  <p>This page completes the supply-structure series that began with the <a href="satellite.html">satellite attribution gap</a>: primary geography (mines), supply elasticity (companionality), systemic exposure (host shock), and now the secondary buffer (recycling). Read together, they show that for a handful of metals the usual mitigations are not available, and the only levers are host-side recovery yield, stockpiles and substitution. The next step is demand: measuring which technologies draw most on these trapped metals.</p>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>EU CRM 2023 (EOL-RIR) · UNEP/IRP 2011 &amp; IEA 2024 (recycling metrics) · dissipation from Ciacci/Reck/Graedel &ldquo;Lost by Design&rdquo; 2015 &amp; Nature Sustainability 2022 · companionality (USGS · Nassar 2015)</div>
   <div class="fineprint">EOL recycling is an EU-centric end-of-life estimate; the dissipative/recoverable split is a literature-based classification of dominant end-use.</div>
 </div></footer>

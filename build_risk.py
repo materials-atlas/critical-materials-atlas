@@ -160,12 +160,12 @@ def main():
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero">{motif}<div class="wrap">
-  <nav class="related" aria-label="Related pages"><span>Related</span><a href="methodology">Methodology</a><a href="findings">Findings</a><a href="profiles">Profiles</a><a href="scenarios">Scenarios</a></nav>
+  <nav class="related" aria-label="Related pages"><span>Related</span><a href="methodology">Methodology</a><a href="findings">Findings</a><a href="profiles">Profiles</a><a href="shock-builder">Scenarios</a></nav>
   <div class="eyebrow">Index · supply risk</div>
-  <h1>Supply-risk index</h1>
+  <h1>Supply-risk index</h1><!-- superseded:start --><p class="superseded" style="margin:.55rem 0 0;font-size:.85rem;font-weight:700">Superseded by <a href="risk-index" style="color:inherit;text-decoration:underline">the reweightable supply-risk index</a>.</p><!-- superseded:end -->
   {headline('modelled')}
   <p style="margin:.55rem 0 0;font-size:.85rem;opacity:.92">A fixed ranking, kept because the material profiles quote its score. <a href="risk-index" style="color:inherit;text-decoration:underline">The adjustable risk index</a> lets you choose the weights.</p>
   <p class="deck">One 0–100 score per material. It is an explicit weighted blend of four visible components, shown as a bar on every row. Readers can reweight them; the raw numbers are in the open data.</p>
@@ -186,7 +186,7 @@ def main():
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="./">Interactive atlas</a><br><a href="findings.html">The origin gap</a><br><a href="scenarios.html">Supply-shock scenarios</a><br><a href="countries.html">Dependency by country</a></div>
+  <div><h4>Navigate</h4><a href="./">Interactive atlas</a><br><a href="findings.html">The origin gap</a><br><a href="shock-builder.html">Supply-shock scenarios</a><br><a href="countries.html">Dependency by country</a></div>
   <div><h4>Sources</h4>UN Comtrade · CEPII BACI<br>USGS · IEA · World Bank</div>
   <div class="fineprint">A transparent heuristic, components visible. Not an official criticality score.</div>
 </div></footer>

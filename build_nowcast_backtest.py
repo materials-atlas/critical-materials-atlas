@@ -122,12 +122,12 @@ HTML = f'''<!doctype html>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method · rigor · out-of-sample validation</div>
-  <h1>Does last year predict this year?</h1>
+  <h1>Does last year predict this year?</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 18 · 29 Aug 2026 · working paper</p><!-- awp:end -->
   <p class="deck">The atlas nowcasts the newest trade year before the official data lands, on the premise that supply structure is <b>persistent</b>. That premise is testable. Predicting each year <b>2019&ndash;2024 from prior years only</b>, a naive persistence model recovers the top exporter <b>{HIT}%</b> of the time. But read that honestly: <b>{HIT}% is the naive benchmark, not a measure of skill</b> &mdash; and the verdict that matters is what persistence <i>can&rsquo;t</i> do (below), plus the fact that whether the atlas&rsquo;s engine beats this benchmark is <b>not yet proven</b>.</p>
 </div></section>
 <article>
@@ -180,7 +180,7 @@ HTML = f'''<!doctype html>
 </main>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>Public-data value-chain research.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>UN Comtrade · CEPII BACI</div>
   <div class="fineprint">Out-of-sample backtest of the nowcast premise; no model sees the year it predicts.</div>
 </div></footer>

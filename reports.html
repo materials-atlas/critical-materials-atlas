@@ -2,119 +2,357 @@
 <html lang="en"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://criticalmaterialsatlas.org/reports">
-<title>Reports — Critical Materials Atlas</title>
-<meta name="description" content="Dated, citable research reports from the Critical Materials Atlas — the decision layer, the origin gap, and the honest limits of the product-space method.">
-<meta property="og:title" content="Reports — Critical Materials Atlas">
+<title>Papers — Critical Materials Atlas</title>
+<meta name="description" content="The Atlas Working Papers, AWP 1 to 43, newest first: reports, studies, pre-registered tests, deep dives, validations and notes, each with its date, status, earlier label and one-line result.">
+<meta property="og:title" content="Papers — Critical Materials Atlas">
 <meta property="og:image" content="https://criticalmaterialsatlas.org/share/card1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css"><script src="assets/nav.js" defer></script>
 <style>
- article{max-width:900px}
- .rpt{display:grid;grid-template-columns:150px 1fr;gap:1.4rem;border-top:1px solid var(--line);padding:1.6rem 0}
- .rpt:first-of-type{border-top:0}
- .rpt .meta{font-size:.78rem;color:var(--faint)}
- .rpt .meta .no{font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:.03em}
- .rpt .meta .dt{display:block;margin-top:.3rem}
- .rpt .meta .tag{display:inline-block;margin-top:.5rem;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);background:var(--bg-soft);border:1px solid var(--line);border-radius:20px;padding:2px 9px}
- .rpt h3{margin:.1rem 0 .4rem;font-size:1.25rem;color:var(--navy);letter-spacing:-.01em}
- .rpt h3 a{color:inherit;text-decoration:none}.rpt h3 a:hover{color:var(--accent)}
- .rpt p{margin:.2rem 0 .7rem;color:var(--mut);line-height:1.55;font-size:.95rem}
- .rpt .go{font-size:.85rem;font-weight:700}
- .rpt .go a{margin-right:1.1rem}
- @media(max-width:640px){.rpt{grid-template-columns:1fr;gap:.4rem}}
+ article{max-width:960px}
+ .proves{margin:.5rem 0 2.4rem}
+ .proves h2{font-size:1.15rem;color:var(--navy);margin:0 0 .2rem}
+ .proves .sub{color:var(--mut);font-size:.9rem;margin:.1rem 0 1.1rem;max-width:70ch}
+ .pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+ @media(max-width:720px){.pgrid{grid-template-columns:1fr}}
+ .pcard{border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:12px;padding:1rem 1.1rem 1.1rem;background:var(--bg-soft);position:relative}
+ .pcard .pn{position:absolute;top:.9rem;right:1.1rem;font-size:1.6rem;font-weight:800;color:var(--line)}
+ .pcard h3{font-size:1.02rem;color:var(--navy);margin:.1rem 3rem .35rem 0;font-weight:800;line-height:1.2}
+ .pcard p{font-size:.86rem;color:var(--mut);line-height:1.5;margin:0}
+ .pcard .path{margin-top:.7rem;font-size:.82rem}
+ .pcard .path a{font-weight:600}
+ .awpnote{color:var(--mut);font-size:.9rem;max-width:72ch;margin:.2rem 0 1rem}
+ .kf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 1.2rem}
+ .kf button{font:inherit;font-size:.78rem;font-weight:600;border:1px solid var(--line);background:var(--bg);color:var(--navy);border-radius:20px;padding:.25rem .75rem;cursor:pointer}
+ .kf button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+ .pp{display:grid;grid-template-columns:150px 1fr;gap:1.3rem;border-top:1px solid var(--line);padding:1.3rem 0}
+ .pp .meta{font-size:.76rem;color:var(--faint);line-height:1.5}
+ .pp .meta .no{display:block;font-weight:800;color:var(--accent);font-size:.92rem;letter-spacing:.02em}
+ .pp .meta .tag{display:inline-block;margin-top:.35rem;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);background:var(--bg-soft);border:1px solid var(--line);border-radius:20px;padding:1px 8px}
+ .pp .meta .sup{color:var(--navy);font-weight:700}
+ .pp h3{margin:.05rem 0 .35rem;font-size:1.12rem;color:var(--navy);letter-spacing:-.01em;line-height:1.3}
+ .pp h3 a{color:inherit;text-decoration:none}.pp h3 a:hover{color:var(--accent)}
+ .pp p{margin:.15rem 0 .5rem;color:var(--mut);line-height:1.55;font-size:.93rem}
+ .pp .go{font-size:.82rem}
+ .pp .go a{margin-right:.2rem}
+ @media(max-width:640px){.pp{grid-template-columns:1fr;gap:.3rem}}
 </style>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <main id="main">
-
-<section class="hero"><svg class="hero-motif" viewBox="0 0 560 560" fill="none" aria-hidden="true"><g stroke="#7fd2c8" stroke-opacity=".15" stroke-width="1.1"><circle cx="280" cy="280" r="232"/><ellipse cx="280" cy="280" rx="232" ry="62"/><ellipse cx="280" cy="280" rx="232" ry="132"/><ellipse cx="280" cy="280" rx="232" ry="196"/><ellipse cx="280" cy="280" rx="62" ry="232"/><ellipse cx="280" cy="280" rx="132" ry="232"/><ellipse cx="280" cy="280" rx="196" ry="232"/></g><g stroke="#9be3da" stroke-opacity=".26" stroke-width="1.4" fill="none"><path d="M120 360 Q 300 110 472 248"/><path d="M158 196 Q 322 300 442 422"/><path d="M120 360 Q 268 430 442 422"/></g><g fill="#bff0e8" fill-opacity=".55"><circle cx="120" cy="360" r="4.2"/><circle cx="472" cy="248" r="4.2"/><circle cx="158" cy="196" r="4.2"/><circle cx="442" cy="422" r="4.2"/></g></svg><div class="wrap">
+<section class="hero"><div class="wrap">
   <div class="eyebrow">Publications</div>
-  <h1>Reports</h1>
-  <p class="deck">Self-contained, dated, citable write-ups of the atlas&rsquo;s core findings. Each has its method, its caveats and a downloadable version. Built on public data, and meant to be checked.</p>
+  <h1>Papers</h1>
+  <p class="deck">The Atlas Working Papers: dated, self-contained write-ups, each with its method, its limits and its result. One series, numbered by first publication, newest first. Built on public data, and meant to be checked.</p>
 </div></section>
 
-<!-- research-studies:start -->
 <article>
-      <div class="rno">Research studies · Dec 2026 · Fourteen questions</div>
-      <h3><a href="research-studies">What the record shows when Europe seems to have another supplier</a></h3>
-      <p>Fourteen studies test whether an apparent alternative supplier delivers: replacement after shocks, persistence of new suppliers, shared backup supply, mines against refineries, qualification and more. Working papers, not peer-reviewed.</p>
-      <ul style="line-height:1.7;margin:.4rem 0 .6rem 1.1rem"><li><a href="study-01-replacement">After a supply shock, EU imports of the line were lower in 18 of 27 falls; the other 9 were fully replaced</a></li><li><a href="study-02-export-leaders">World export leaders and the EU&#x27;s outside suppliers</a></li><li><a href="study-04-persistence">Which alternative suppliers last three years?</a></li><li><a href="study-05-embedded">Does more material arrive inside goods than in direct imports?</a></li><li><a href="study-06-forecast">Can concentration predict a sharp fall in imports?</a></li><li><a href="study-07-coverage">Do risk indices cover the stage that limits supply?</a></li><li><a href="study-08-shared-backup">Shared backup supply: which products fall short when the EU, the United States and Japan lose the same supplier</a></li><li><a href="study-09-reporting-member-states">How much of an EU import change rests on one declaring member state</a></li><li><a href="study-10-mine-refinery">Listed mines and refineries: cobalt and nickel in the EU-27</a></li><li><a href="study-11-plants-operators">Which plants and operators link several metals?</a></li><li><a href="study-12-chokepoints">Shared sea passages: when one route carries more than the largest supplier</a></li><li><a href="study-13-qualification">A plant that has opened is not a qualified supplier, and the Atlas records do not date any buyer&#x27;s approval</a></li><li><a href="study-14-growth-contributors">Largest producers and largest increases: mine output of 14 metals, 2019 to 2024</a></li></ul>
-      <p class="go"><a href="research-studies">Read the overview →</a></p>
-    </article>
-<!-- research-studies:end -->
-<article>
-      <div class="rno">Working paper 1 · Nov 2026 · Data quality</div>
-      <h3><a href="https://doi.org/10.5281/zenodo.24445173">How far a first-printed mineral production figure moves</a></h3>
-      <p>Mineral production figures are revised after they are first printed. This paper measures how far, edition against edition of the USGS Mineral Commodity Summaries, and then turns that measurement on the atlas’s own concentration findings: one of them sits close to the noise.</p>
-      <p class="go"><a href="https://doi.org/10.5281/zenodo.24445173">Read the paper (PDF, on Zenodo) →</a><a href="revisions" style="color:var(--mut)">The revisions study →</a><a href="self-audit" style="color:var(--mut)">The self-audit</a></p>
-    </article>
-    <article>
-      <div class="rno">Report 07 · Aug 2026 · Policy watch</div>
-      <h3><a href="report-november-cliff">The November 2026 cliff</a></h3>
-      <p>China’s October-2025 export-control wave (expanded rare earths and the battery supply chain) was suspended for one year, to November 2026. It is a scheduled snap-back, not a resolution. <b>Update, 23 Nov 2026:</b> on 9 November the suspension was extended to 10 January 2027. Three years of controls fall where the mechanism map places the leverage: by-product and built-capability chokepoints, never diffuse chains.</p>
-      <p class="go"><a href="report-november-cliff">Read the report →</a><a href="controls" style="color:var(--mut)">The tracker →</a><a href="chokepoint-map" style="color:var(--mut)">Chokepoint Map</a></p>
-    </article>
-    <article>
-      <div class="rno">Report 06 · Aug 2026 · Validation</div>
-      <h3><a href="report-iea-crosscheck">Does a public-data risk index recover the IEA’s?</a></h3>
-      <p>The atlas’s free, public-data supply-risk index passed a falsification test: it independently recovers the IEA’s proprietary-data high-risk list, with four of six discrete minerals in the top third. The two agree on the specifics; the atlas index differs only in casting a wider net.</p>
-      <p class="go"><a href="report-iea-crosscheck">Read the report →</a><a href="iea-risk-check" style="color:var(--mut)">Interactive →</a><a href="risk" style="color:var(--mut)">Risk index</a></p>
-    </article>
-    <article>
-      <div class="rno">Report 05 · Aug 2026 · Synthesis</div>
-      <h3><a href="report-chokepoints-in-motion">Chokepoints in motion: the mechanism predicts the trend</a></h3>
-      <p>Concentration changes over time, and the direction follows the mechanism. Built-capability chokepoints erode (rare-earth refining 84→73% by 2035), policy and thermodynamic ones entrench. Tested against the IEA GCMO 2026 projections for six minerals.</p>
-      <p class="go"><a href="report-chokepoints-in-motion">Read the report →</a><a href="trajectory" style="color:var(--mut)">Interactive →</a><a href="chokepoint-map" style="color:var(--mut)">Chokepoint Map</a></p>
-    </article>
-    <article>
-  <div class="rpt">
-    <div class="meta"><span class="no">Report 01</span><span class="dt">August 2026</span><span class="tag">Decision</span></div>
-    <div>
-      <h3><a href="report-decision-layer">Breaking the chokepoint: from finding to decision</a></h3>
-      <p>Knowing that China refines what it does not mine is only half an answer. This report turns the critical-material chokepoints into decisions: which kind of moat holds each one, who could realistically break it, and whether the world could absorb a cut. It also finds that for some materials, removing the leading exporter makes concentration worse.</p>
-      <p class="go"><a href="report-decision-layer">Read the report →</a><a href="report-decision-layer" onclick="window.print&&0" style="color:var(--mut)">Print / PDF</a><a href="breakout" style="color:var(--mut)">Interactive tools →</a></p>
-    </div>
+<section class="proves">
+  <h2>What these analyses collectively show</h2>
+  <p class="sub">Four conclusions the papers and data layers reach from different angles. Follow a thread, or browse the papers below.</p>
+  <div class="pgrid">
+    <div class="pcard"><span class="pn">1</span>
+      <h3>The top exporter is usually not the top miner</h3>
+      <p>For <a href="origin-gap-all">most materials</a> the top exporter is not the top miner. Often it is a refiner or a trading hub; sometimes it is another mining country. The result holds in tonnes as well as in dollars.</p>
+      <p class="path"><a href="origin-gap-all">every material</a> &rarr; <a href="refining">the refining wedge</a> &rarr; <a href="origin">origin trace</a> &rarr; <a href="complexity">why RCA misses it</a></p></div>
+    <div class="pcard"><span class="pn">2</span>
+      <h3>By-product metals are structurally trapped</h3>
+      <p>Metals pulled from a host ore cannot be out-mined. Their output is bounded by how much host is refined, not by their own price, and they recycle at half the rate of primary metals. No new mine answers this dependency. <span style="color:var(--faint);font-size:.9em">(Supply inelasticity, not price-coupling: the price claim was <a href="updates">tested and withdrawn</a>.)</span></p>
+      <p class="path"><a href="companionality">hostage metals</a> &rarr; <a href="smelters">the host-facility map</a> &rarr; <a href="recycling">no way out</a></p></div>
+    <div class="pcard"><span class="pn">3</span>
+      <h3>The concentration holds in tonnes and with governance weighting</h3>
+      <p>Measured in tonnes not dollars it holds for most materials; weighted by governance the ranking sharpens rather than dissolves.</p>
+      <p class="path"><a href="volume">value vs volume</a> &rarr; <a href="geopolrisk">tonnes + governance</a> &rarr; <a href="criticality">the governance flip</a></p></div>
+    <div class="pcard"><span class="pn">4</span>
+      <h3>Not every dependency is fixed the same way</h3>
+      <p>Some dependencies a stockpile can bridge; others need years of new capacity. Some chokepoints are easing and some are entrenching, and only a few are a mine that cannot be rebuilt.</p>
+      <p class="path"><a href="n1">N&minus;1 resilience</a> &rarr; <a href="trajectory">easing vs entrenching</a> &rarr; <a href="breakout">the decision layer</a></p></div>
   </div>
+</section>
+<h2 style="font-size:1.15rem;color:var(--navy);border-top:1px solid var(--line);padding-top:1.4rem;margin:0 0 .2rem">Atlas Working Papers, 43 to 1</h2>
+<p class="awpnote">Earlier labels are kept as aliases: Reports 01&ndash;07 are AWP 11&ndash;17, Research studies 01&ndash;14 are AWP 30&ndash;42 (02 and 03 share AWP 31), and Working paper 1 on Zenodo is AWP 28. Working papers are not peer-reviewed. Pages are kept as published; when the data move or a claim fails, a dated note is added in place. The tools and data layers the papers draw on are on <a href="analysis">Data &amp; tools</a>.</p>
+<div class="kf" id="kf" hidden><button type="button" data-k="" aria-pressed="true">All (43)</button><button type="button" data-k="report" aria-pressed="false">Report (7)</button><button type="button" data-k="study" aria-pressed="false">Study (14)</button><button type="button" data-k="pre-registered test" aria-pressed="false">Pre-registered test (4)</button><button type="button" data-k="deep dive" aria-pressed="false">Deep dive (4)</button><button type="button" data-k="validation" aria-pressed="false">Validation (10)</button><button type="button" data-k="note" aria-pressed="false">Note (4)</button></div>
+<div class="pp" id="awp-43" data-kind="study">
+  <div class="meta"><span class="no">AWP 43</span>28 Dec 2026<br>working paper<br><span class="tag">Study</span></div>
+  <div><h3><a href="research-studies">What the Atlas record shows when Europe seems to have another supplier</a></h3>
+    <p>No study estimates how often an apparent alternative supplier delivers what Europe needs, in the right form, at scale and in time: the records hold no denominator for that joint test. They answer four narrower questions.</p>
+    <p class="go">Related: <a href="study-01-replacement">Study 01</a> · <a href="study-08-shared-backup">Study 08</a> · <a href="study-10-mine-refinery">Study 10</a> · <a href="study-13-qualification">Study 13</a></p></div>
+</div>
+<div class="pp" id="awp-42" data-kind="study">
+  <div class="meta"><span class="no">AWP 42</span>28 Dec 2026<br>working paper<br>formerly Research study 14<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-14-growth-contributors">Largest producers and largest increases: mine output of 14 metals, 2019 to 2024</a></h3>
+    <p>For 8 of 14 metals the largest 2024 mine producer did not have the largest increase since 2019; the three largest producers missed 23 of 41 growth entries.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a> · <a href="production">Production</a></p></div>
+</div>
+<div class="pp" id="awp-41" data-kind="study">
+  <div class="meta"><span class="no">AWP 41</span>28 Dec 2026<br>working paper<br>formerly Research study 13<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-13-qualification">A plant that has opened is not a qualified supplier, and the Atlas records do not date any buyer’s approval</a></h3>
+    <p>Of 7 supplier histories in the Atlas records, none dates a named buyer’s approval, so no qualification time can be estimated. A plant’s age is not one.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-40" data-kind="study">
+  <div class="meta"><span class="no">AWP 40</span>28 Dec 2026<br>working paper<br>formerly Research study 12<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-12-chokepoints">Shared sea passages: when one route carries more than the largest supplier</a></h3>
+    <p>In the Atlas route model, one sea passage carries more of an EU-27 country’s imports than its largest supplier in 29 of 39 pairs; elsewhere in 41 of 136.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a> · <a href="globe">Globe</a></p></div>
+</div>
+<div class="pp" id="awp-39" data-kind="study">
+  <div class="meta"><span class="no">AWP 39</span>28 Dec 2026<br>working paper<br>formerly Research study 11<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-11-plants-operators">Which plants and operators link several metals?</a></h3>
+    <p>In the Atlas’s 2024 EU plant records, the largest operator holds more sites than the largest country in 3 of 18 processing steps, as many in 8, fewer in 7.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a> · <a href="smelters">Smelters</a></p></div>
+</div>
+<div class="pp" id="awp-38" data-kind="study">
+  <div class="meta"><span class="no">AWP 38</span>28 Dec 2026<br>working paper<br>formerly Research study 10<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-10-mine-refinery">Listed mines and refineries: cobalt and nickel in the EU-27</a></h3>
+    <p>In 2024 listed EU mines could have supplied at most 7.92% of listed cobalt refinery output and 63.25% of listed nickel refinery metal, under full allocation and recovery.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a> · <a href="cobalt-chain/cobalt-chain">Cobalt chain</a> · <a href="nickel-chain/nickel-chain">Nickel chain</a></p></div>
+</div>
+<div class="pp" id="awp-37" data-kind="study">
+  <div class="meta"><span class="no">AWP 37</span>28 Dec 2026<br>working paper<br>formerly Research study 09<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-09-reporting-member-states">How much of an EU import change rests on one declaring member state</a></h3>
+    <p>Leaving out the member state that declared most in 2024 reverses or shrinks to a fifth 736 of 1,317 matched EU import changes (55.9%); concentration alone predicts 780.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-36" data-kind="study">
+  <div class="meta"><span class="no">AWP 36</span>28 Dec 2026<br>working paper<br>formerly Research study 08<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-08-shared-backup">Shared backup supply: which products fall short when the EU, the United States and Japan lose the same supplier</a></h3>
+    <p>A scenario: if the EU, US and Japan lost their largest common supplier and other exporters could at most double 2024 sales, 20 of 102 customs codes fall short together.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-35" data-kind="study">
+  <div class="meta"><span class="no">AWP 35</span>28 Dec 2026<br>working paper<br>formerly Research study 07<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-07-coverage">Do risk indices cover the stage that limits supply?</a></h3>
+    <p>Risk scores measure every limiting operation in 15 to 16 of 27 links; the constraint itself, in 9 of 135 method-link evaluations under the pre-set rule, none strictly.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a> · <a href="risk-hub">Supply risk: where the methods agree</a></p></div>
+</div>
+<div class="pp" id="awp-34" data-kind="study">
+  <div class="meta"><span class="no">AWP 34</span>28 Dec 2026<br>working paper<br>formerly Research study 06<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-06-forecast">Can concentration predict a sharp fall in imports?</a></h3>
+    <p>In a retrospective test, adding the largest supplier’s share improved forecasts of sharp import falls slightly (Brier gain 0.00275), less under realistic conditions (0.00073, exploratory).</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-33" data-kind="study">
+  <div class="meta"><span class="no">AWP 33</span>28 Dec 2026<br>working paper<br>formerly Research study 05<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-05-embedded">Does more material arrive inside goods than in direct imports?</a></h3>
+    <p>Of ten element comparisons for EU-27 imports in 2025, only lithium is larger inside the counted goods in every documented scenario: 7.84 to 24.2 times direct lithium chemicals (modelled).</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-32" data-kind="study">
+  <div class="meta"><span class="no">AWP 32</span>28 Dec 2026<br>working paper<br>formerly Research study 04<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-04-persistence">Which alternative suppliers last three years?</a></h3>
+    <p>Of 1,985 crossings to 5% of a buyer’s imports (six markets), 444 (22%) held 5% in each of the next three years; 660 (33%) were at 5% in year three.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-31" data-kind="study">
+  <div class="meta"><span class="no">AWP 31</span>28 Dec 2026<br>working paper<br>formerly Research studies 02 and 03<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-02-export-leaders">World export leaders and the EU’s outside suppliers</a></h3>
+    <p>In 52 of 111 products the top world exporter is the EU’s first supplier (44 excluding EU sales); 20 of 57 EU-majority purchases were over half the seller’s exports.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-30" data-kind="study">
+  <div class="meta"><span class="no">AWP 30</span>28 Dec 2026<br>working paper<br>formerly Research study 01<br><span class="tag">Study</span></div>
+  <div><h3><a href="study-01-replacement">After a supply shock, EU imports of the line were lower in 18 of 27 falls; the other 9 were fully replaced</a></h3>
+    <p>In 18 of 27 falls of an affected supplier (strict panel, 19 events) total EU imports of the line were lower; other origins fully replaced the other 9.</p>
+    <p class="go">Related: <a href="research-studies">Studies overview</a></p></div>
+</div>
+<div class="pp" id="awp-29" data-kind="note">
+  <div class="meta"><span class="no">AWP 29</span>25 Nov 2026<br>working paper<br><span class="tag">Note</span></div>
+  <div><h3><a href="grid-exposure">Which parts of Europe’s grid come from China, on a supply basis?</a></h3>
+    <p>In 2024 China supplied 34% of the EU’s transformer imports and 9% of its transformer supply.</p>
+    <p class="go">Related: <a href="grid-chain/grid-chain">Grid chain</a> · <a href="grid-trade">Grid transformers and electrical steel</a></p></div>
+</div>
+<div class="pp" id="awp-28" data-kind="note">
+  <div class="meta"><span class="no">AWP 28</span>23 Sep 2026<br>working paper<br>formerly Working paper 1<br><span class="tag">Note</span></div>
+  <div><h3><a href="revisions">How firm is this year’s production figure?</a> and <a href="self-audit">Auditing our own claims</a></h3>
+    <p>Across USGS editions 1996–2026 the world total moved a median 1.5% from its first estimate for copper and 10.1% for antimony; pushed through the atlas’s concentration study, one claim sits close to the noise.</p>
+    <p class="go">Part 1: <a href="revisions">revisions</a> · Part 2: <a href="self-audit">self-audit</a><br>Related: <a href="production">Production</a> · <a href="comparison">Two counts of the same world</a> · <a href="concentration">How concentration has changed</a><br>On Zenodo: <a href="https://doi.org/10.5281/zenodo.24445173">10.5281/zenodo.24445173</a> (PDF)</p></div>
+</div>
+<div class="pp" id="awp-27" data-kind="pre-registered test">
+  <div class="meta"><span class="no">AWP 27</span>21 Sep 2026<br>working paper<br><span class="tag">Pre-registered test</span></div>
+  <div><h3><a href="export-controls">Did China’s export controls bite?</a></h3>
+    <p>As filed, no control is shown to bite; clear only for antimony and bismuth, as higher prices and new suppliers rather than a shortage.</p>
+    <p class="go">Related: <a href="controls">Export-control tracker</a> · <a href="report-november-cliff">The November 2026 cliff</a> · <a href="gallium-chain/gallium-chain">Gallium chain</a> · <a href="antimony-chain/antimony-chain">Antimony chain</a></p></div>
+</div>
+<div class="pp" id="awp-26" data-kind="pre-registered test">
+  <div class="meta"><span class="no">AWP 26</span>19 Sep 2026<br>working paper<br><span class="tag">Pre-registered test</span></div>
+  <div><h3><a href="scrap">Does scrap answer price?</a></h3>
+    <p>Two filed tests: no detectable rise in recycled metal in the two years after a price rise.</p>
+    <p class="go">Related: <a href="recycling">Secondary supply</a> · <a href="copper-chain/copper-chain">Copper chain</a></p></div>
+</div>
+<div class="pp" id="awp-25" data-kind="pre-registered test">
+  <div class="meta"><span class="no">AWP 25</span>18 Sep 2026<br>working paper<br><span class="tag">Pre-registered test</span></div>
+  <div><h3><a href="grid-trade">Grid transformers rose with all electrical equipment, and their steel moved to China</a></h3>
+    <p>From a filed study: transformers rose as part of a wider electrical-equipment boom, and grain-oriented electrical steel moved to China.</p>
+    <p class="go">Related: <a href="grid-chain/grid-chain">Grid chain</a> · <a href="grid-exposure">Grid supplier exposure</a> · <a href="ai-buildout">The AI build-out</a></p></div>
+</div>
+<div class="pp" id="awp-24" data-kind="pre-registered test">
+  <div class="meta"><span class="no">AWP 24</span>15 Sep 2026<br>working paper<br><span class="tag">Pre-registered test</span></div>
+  <div><h3><a href="grinding">Grinding-ball imports failed as a yearly mining gauge</a></h3>
+    <p>Filed in advance, failed as filed: in 10 countries the estimated response was 0.35 against an expected one-for-one.</p>
+    <p class="go">Related: <a href="production">Production</a> · <a href="satellite">Mine footprint</a></p></div>
+</div>
+<div class="pp" id="awp-23" data-kind="deep dive">
+  <div class="meta"><span class="no">AWP 23</span>12 Sep 2026<br>working paper<br><span class="tag">Deep dive</span></div>
+  <div><h3><a href="explosives">Explosives don’t travel</a></h3>
+    <p>World trade in prepared explosives was 445 kilotonnes in 2024, less than the consumption ceiling of Chile’s copper mines alone: customs data cannot see this stage.</p>
+    <p class="go">Related: <a href="copper-chain/copper-chain">Copper chain</a> · <a href="production">Production</a></p></div>
+</div>
+<div class="pp" id="awp-22" data-kind="validation">
+  <div class="meta"><span class="no">AWP 22</span>5 Sep 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="comparison">Two counts of the same world</a></h3>
+    <p>For 35 of 53 materials two public production compilations track within 10%; each disagreement points to how mineral statistics are made.</p>
+    <p class="go">Related: <a href="production">Production</a> · <a href="revisions">How firm is this year’s figure?</a></p></div>
+</div>
+<div class="pp" id="awp-21" data-kind="validation">
+  <div class="meta"><span class="no">AWP 21</span>4 Sep 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="concentration">How concentration has changed, material by material</a></h3>
+    <p>Over 1995–2024 cobalt concentrated sharply while antimony and graphite diversified; the cited critical-mineral average is essentially lithium and cobalt.</p>
+    <p class="go">Related: <a href="trends">Trends</a> · <a href="revisions">How firm is this year’s figure?</a> · <a href="self-audit">Auditing our own claims</a></p></div>
+</div>
+<div class="pp" id="awp-20" data-kind="deep dive">
+  <div class="meta"><span class="no">AWP 20</span>1 Sep 2026<br>working paper<br><span class="tag">Deep dive</span></div>
+  <div><h3><a href="pgm">Platinum-group metals, end to end</a></h3>
+    <p>Here the chokepoint is the mine: one ore body holds most reserves, and the rock fixes the ratio of platinum, palladium and rhodium.</p>
+    <p class="go">Related: <a href="pgm-catalyst-chain/pgm-catalyst-chain">PGM catalyst chain</a> · <a href="profile-platinum">Platinum profile</a> · <a href="profile-palladium">Palladium profile</a></p></div>
+</div>
+<div class="pp" id="awp-19" data-kind="deep dive">
+  <div class="meta"><span class="no">AWP 19</span>31 Aug 2026<br>working paper<br><span class="tag">Deep dive</span></div>
+  <div><h3><a href="cobalt">Cobalt, end to end</a></h3>
+    <p>Mined in one country and refined in another; the page measures where the atlas’s own reconciliation engine understated the DR Congo, and corrects it.</p>
+    <p class="go">Related: <a href="cobalt-chain/cobalt-chain">Cobalt chain</a> · <a href="profile-cobalt">Cobalt profile</a> · <a href="smelters">Smelters</a></p></div>
+</div>
+<div class="pp" id="awp-18" data-kind="validation">
+  <div class="meta"><span class="no">AWP 18</span>29 Aug 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="nowcast-backtest">Does last year predict this year? An out-of-sample nowcast backtest</a></h3>
+    <p>Predicting 2019–2024 from prior years, naive persistence recovers the top exporter 84% of the time: a benchmark, not a measure of skill.</p>
+    <p class="go">Related: <a href="technical-note">Technical note</a> · <a href="trends">Trends</a></p></div>
+</div>
+<div class="pp" id="awp-17" data-kind="report">
+  <div class="meta"><span class="no">AWP 17</span>29 Aug 2026<br>working paper<br>formerly Report 07<br><span class="tag">Report</span></div>
+  <div><h3><a href="report-november-cliff">The November 2026 cliff</a></h3>
+    <p>China’s October 2025 controls were suspended to November 2026. Update of 23 Nov 2026: the suspension was extended to 10 January 2027.</p>
+    <p class="go">Related: <a href="controls">Export-control tracker</a> · <a href="export-controls">Did the controls bite?</a> · <a href="chokepoint-map">Chokepoint map</a><br>Zenodo concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a></p></div>
+</div>
+<div class="pp" id="awp-16" data-kind="report">
+  <div class="meta"><span class="no">AWP 16</span>28 Aug 2026<br>working paper<br>formerly Report 06<br><span class="tag">Report</span></div>
+  <div><h3><a href="report-iea-crosscheck">Does a public-data risk index recover the IEA’s?</a></h3>
+    <p>With the index of August 2026, four of six discrete IEA high-risk minerals ranked in the atlas’s top third and all six in the upper half. The live check follows the current index.</p>
+    <p class="go">Related: <a href="iea-risk-check">IEA cross-check (live)</a> · <a href="risk-index">Risk index</a><br>Zenodo concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a></p></div>
+</div>
+<div class="pp" id="awp-15" data-kind="report">
+  <div class="meta"><span class="no">AWP 15</span>28 Aug 2026<br>working paper<br>formerly Report 05<br><span class="tag">Report</span></div>
+  <div><h3><a href="report-chokepoints-in-motion">Chokepoints in motion: the mechanism predicts the trend</a></h3>
+    <p>Against IEA projections to 2035, three refining chokepoints ease, two entrench and cobalt is flat. Consistent with the mechanism; six minerals make it an illustration, not a test (correction note, 28 Dec 2026).</p>
+    <p class="go">Related: <a href="trajectory">Easing or entrenching (interactive)</a> · <a href="chokepoint-map">Chokepoint map</a><br>Zenodo concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a></p></div>
+</div>
+<div class="pp" id="awp-14" data-kind="report">
+  <div class="meta"><span class="no">AWP 14</span>25 Aug 2026<br>working paper<br>formerly Report 04<br><span class="tag">Report</span></div>
+  <div><h3><a href="report-mechanism-taxonomy">Why stages concentrate: a mechanism taxonomy from 58 value chains</a></h3>
+    <p>Across 58 chains the bottleneck is rarely the mine: 4 of 58 were geological at publication, 5 of 58 on the chokepoint map since the addendum of 29 Aug 2026.</p>
+    <p class="go">Related: <a href="chokepoint-map">Chokepoint map</a> · <a href="value-chains">Value chains</a><br>Zenodo concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a></p></div>
+</div>
+<div class="pp" id="awp-13" data-kind="report">
+  <div class="meta"><span class="no">AWP 13</span>15 Aug 2026<br>working paper<br>formerly Report 03<br><span class="tag">Report</span></div>
+  <div><h3><a href="report-product-space">Does the product space predict the climb? An honest control</a></h3>
+    <p>Density looked predictive (AUC about 0.86) until controls: it is 95–98% a country’s overall diversity, and the residual falls toward chance. A negative result.</p>
+    <p class="go">Related: <a href="product-space">Product space</a> · <a href="complexity">Economic complexity</a> · <a href="out/avalidate.json">Data (JSON)</a><br>Zenodo concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a></p></div>
+</div>
+<div class="pp" id="awp-12" data-kind="report">
+  <div class="meta"><span class="no">AWP 12</span>15 Aug 2026<br><span class="sup">superseded</span><br>formerly Report 02<br><span class="tag">Report</span></div>
+  <div><h3><a href="report-origin-gap">The origin gap: the refiner is not the source</a></h3>
+    <p>In 17 of 32 materials the top exporter was not the top miner (2024). Superseded by the every-material measure.</p>
+    <p class="go">Related: <a href="origin-gap-all">The origin gap, every material</a> · <a href="findings">Origin gap: robustness tests</a> · <a href="origin">Origin trace</a> · <a href="explorer">Explorer</a><br>Zenodo concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a></p></div>
+</div>
+<div class="pp" id="awp-11" data-kind="report">
+  <div class="meta"><span class="no">AWP 11</span>15 Aug 2026<br>working paper<br>formerly Report 01<br><span class="tag">Report</span></div>
+  <div><h3><a href="report-decision-layer">Breaking the chokepoint: from finding to decision</a></h3>
+    <p>Sorts each chokepoint by the moat that holds it, who could break it and whether the world could absorb a cut; for some materials, removing the leading exporter makes concentration worse.</p>
+    <p class="go">Related: <a href="breakout">Break the chokepoint</a> · <a href="ot">Reallocation stress test</a> · <a href="leverage">Leverage map</a> · <a href="n1">N-1</a><br>Zenodo concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a></p></div>
+</div>
+<div class="pp" id="awp-10" data-kind="validation">
+  <div class="meta"><span class="no">AWP 10</span>15 Jul 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="price-volatility">Are by-product metal prices more volatile?</a></h3>
+    <p>Yes, but market size accounts for it: small primary metals swing as hard. The retest retracted a published claim.</p>
+    <p class="go">Related: <a href="price-squeeze">Price test</a> · <a href="companionality">By-product metals</a> · <a href="challenge">Claims that did not hold</a></p></div>
+</div>
+<div class="pp" id="awp-9" data-kind="note">
+  <div class="meta"><span class="no">AWP 9</span>12 Jul 2026<br>working paper<br><span class="tag">Note</span></div>
+  <div><h3><a href="shock-methods">Four ways to model a supply shock, and the one used here</a></h3>
+    <p>Of four model families, the static first-order shock is kept as the spine, labelled as exposure bounds rather than forecasts.</p>
+    <p class="go">Related: <a href="cascade">Supply-shock cascade</a> · <a href="shock-builder">Shock builder</a></p></div>
+</div>
+<div class="pp" id="awp-8" data-kind="deep dive">
+  <div class="meta"><span class="no">AWP 8</span>10 Jul 2026<br>working paper<br><span class="tag">Deep dive</span></div>
+  <div><h3><a href="gallium">Gallium, end to end</a></h3>
+    <p>A bounded mass balance from bauxite to chip: about 94% of the gallium in mined bauxite is discarded, so a by-product cannot scale to its own price.</p>
+    <p class="go">Related: <a href="gallium-chain/gallium-chain">Gallium chain</a> · <a href="profile-gallium">Gallium profile</a> · <a href="companionality">By-product metals</a> · <a href="smelters">Smelters</a></p></div>
+</div>
+<div class="pp" id="awp-7" data-kind="validation">
+  <div class="meta"><span class="no">AWP 7</span>10 Jul 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="uncertainty">Uncertainty in the risk scores</a></h3>
+    <p>The hardest-cases scorecard is run 20,000 times with uncertain inputs, and then with its design perturbed: pass/fail becomes a probability.</p>
+    <p class="go">Related: <a href="synthesis">Materials where most mitigations fail</a> · <a href="risk-index">Risk index</a></p></div>
+</div>
+<div class="pp" id="awp-6" data-kind="validation">
+  <div class="meta"><span class="no">AWP 6</span>10 Jul 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="host-coupling">By-product metals do not follow their host metal’s output</a></h3>
+    <p>The apparent companion-host link (mean correlation 0.27) falls to 0.03 once the shared commodity cycle is removed; 1 of 18 pairs survives. The earlier claim was withdrawn.</p>
+    <p class="go">Related: <a href="price-squeeze">Price test</a> · <a href="companionality">By-product metals</a> · <a href="challenge">Claims that did not hold</a></p></div>
+</div>
+<div class="pp" id="awp-5" data-kind="validation">
+  <div class="meta"><span class="no">AWP 5</span>10 Jul 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="price-squeeze">Do prices already reflect supply concentration?</a></h3>
+    <p>Same by-product structure, opposite prices: gallium and germanium spiked, cobalt fell. The page’s volatility claim was withdrawn in place.</p>
+    <p class="go">Related: <a href="demand">Demand and the squeeze</a> · <a href="price-volatility">Price volatility</a> · <a href="host-coupling">Host coupling</a> · <a href="volume">Value vs volume</a></p></div>
+</div>
+<div class="pp" id="awp-4" data-kind="validation">
+  <div class="meta"><span class="no">AWP 4</span>29 Jun 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="network-sensitivity">Does China’s network centrality depend on where the network is cut off?</a></h3>
+    <p>Each 2024 trade graph is rebuilt at top-6, top-10, top-20 and full; the capped graph’s fragility figures are an upper bound.</p>
+    <p class="go">Related: <a href="network">Trade-network chokepoints</a></p></div>
+</div>
+<div class="pp" id="awp-3" data-kind="validation">
+  <div class="meta"><span class="no">AWP 3</span>29 Jun 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="robustness">Do the findings survive a harder test?</a></h3>
+    <p>Every rising-concentration trend is re-run under an autocorrelation-robust test and across the 2017 data join; only what passes both is kept. An exploratory screen on 23 annual points.</p>
+    <p class="go">Related: <a href="trends">Trends</a></p></div>
+</div>
+<div class="pp" id="awp-2" data-kind="validation">
+  <div class="meta"><span class="no">AWP 2</span>29 Jun 2026<br>working paper<br><span class="tag">Validation</span></div>
+  <div><h3><a href="casestudies">Checks against well-documented supply chains</a></h3>
+    <p>The atlas agrees with the USGS/IEA picture on 4 of 5 well-documented chains; on lithium the check surfaced a stale mine-share vintage, since corrected.</p>
+    <p class="go">Related: <a href="production">Production</a> · <a href="comparison">Two counts of the same world</a> · <a href="lithium-chain/lithium-chain">Lithium chain</a> · <a href="cobalt-chain/cobalt-chain">Cobalt chain</a></p></div>
+</div>
+<div class="pp" id="awp-1" data-kind="note">
+  <div class="meta"><span class="no">AWP 1</span>27 Jun 2026<br>working paper<br><span class="tag">Note</span></div>
+  <div><h3><a href="technical-note">Share-faithful reconstruction of bilateral trade from raw UN Comtrade, and a pre-registered nowcast for critical materials</a></h3>
+    <p>On 2024 the reconstruction recovers the top exporter in 25 of 30 materials against CEPII BACI, with a 3.5-point mean share error; the 2025 nowcast is pre-registered.</p>
+    <p class="go">Related: <a href="data">Data download</a> · <a href="methodology">Methodology</a> · <a href="nowcast-backtest">Nowcast backtest</a></p></div>
+</div>
 
-  <div class="rpt">
-    <div class="meta"><span class="no">Report 02</span><span class="dt">August 2026</span><span class="tag">Finding</span></div>
-    <div>
-      <h3><a href="report-origin-gap">The origin gap: the refiner is not the source</a></h3>
-      <p>In 17 of the critical materials tracked here the top exporter is not the top miner; in several, a country that mines under 5% of world supply exports more than a quarter of it. Import-origin statistics systematically misidentify where supply is concentrated. The report measures this gap between reconciled trade and USGS mine production.</p>
-      <p class="go"><a href="report-origin-gap">Read the report →</a><a href="findings" style="color:var(--mut)">Short form</a><a href="explorer" style="color:var(--mut)">Explore the data →</a></p>
-    </div>
-  </div>
-
-  <div class="rpt">
-    <div class="meta"><span class="no">Report 03</span><span class="dt">August 2026</span><span class="tag">Method</span></div>
-    <div>
-      <h3><a href="report-product-space">Does the product space predict the climb? An honest control</a></h3>
-      <p>The report tests whether economic-complexity density forecasts which countries acquire downstream capability. It looked strong (AUC ~0.86) until controls were added: density is 95–98% a country&rsquo;s overall diversity, placebos like whisky score the same, and the residual falls toward chance. It is a negative result, and it is published as one.</p>
-      <p class="go"><a href="report-product-space">Read the report →</a><a href="product-space" style="color:var(--mut)">Interactive →</a><a href="out/avalidate.json" style="color:var(--mut)">Data</a></p>
-    </div>
-  </div>
-
-  <div class="rpt">
-    <div class="meta"><span class="no">Report 04</span><span class="dt">August 2026</span><span class="tag">Synthesis</span></div>
-    <div>
-      <h3><a href="report-mechanism-taxonomy">Why stages concentrate: a mechanism taxonomy from 58 value chains</a></h3>
-      <p>Across 58 end-use chains, the bottleneck is rarely the mine. At publication, 4 of the 58 chokepoints were geological and the other 54 were made. Since the report&rsquo;s addendum of 29 August 2026, 5 of 58 chains are geological on the chokepoint map. This report sorts them by the mechanism that concentrates each binding stage (thermodynamic, by-product, built capability, geological, governance, policy, or none), so the concentration can be predicted from the process and each mechanism points to its own fix.</p>
-      <p class="go"><a href="report-mechanism-taxonomy">Read the report →</a><a href="chokepoint-map" style="color:var(--mut)">Chokepoint map →</a><a href="value-chains" style="color:var(--mut)">Value Chains</a></p>
-    </div>
-  </div>
-
-  <p class="note" style="margin-top:1.8rem">Permanently archived on Zenodo under the concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a> (always resolves to the latest version). Each release also carries its own version DOI.</p>
+<p class="note" style="margin-top:1.8rem">Reports 01&ndash;07 (AWP 11&ndash;17) are archived on Zenodo under the concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a> (always resolves to the latest version); each release also carries its own version DOI. AWP 28 is on Zenodo as <a href="https://doi.org/10.5281/zenodo.24445173">10.5281/zenodo.24445173</a>. The full list is also in <a href="assets/papers.json">papers.json</a>.</p>
 </article>
-
+<script>
+(function () {  // filter by kind; without scripts every paper stays listed
+  var box = document.getElementById('kf'); if (!box) return; box.hidden = false;
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    box.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    var k = b.getAttribute('data-k');
+    document.querySelectorAll('.pp').forEach(function (el) { el.style.display = (!k || el.getAttribute('data-kind') === k) ? '' : 'none'; });
+  });
+})();
+</script>
 </main>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent, public-data demonstration of the critical raw-materials value chain. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>USGS · BGS · IEA · EU CRM<br>UN Comtrade · CEPII BACI</div>
   <div class="fineprint">Public-data research.<br>Found an error, or want to challenge a figure? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div>
 </div></footer>

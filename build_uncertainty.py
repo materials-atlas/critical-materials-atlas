@@ -284,11 +284,11 @@ HTML = r'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Rigor · uncertainty propagation</div>
-  <h1>Uncertainty in the risk scores</h1>
+  <h1>Uncertainty in the risk scores</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 7 · 10 Jul 2026 · working paper</p><!-- awp:end -->
   <p class="deck">The <a href="synthesis.html" style="color:#fff;text-decoration:underline">hardest-cases</a> scorecard uses hard cutoffs, and pass/fail hides a metal that sits just under a cutoff. This page puts an uncertainty on every input and runs the scorecard 20,000 times. The pass/fail line becomes a probability, and the &ldquo;only gallium and germanium&rdquo; headline is shown with its uncertainty.</p>
 </div></section>
 <article style="max-width:1040px">
@@ -324,7 +324,7 @@ HTML = r'''<!doctype html>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>Monte-Carlo (20,000 draws) over the five scorecard axes</div>
   <div class="fineprint">The five input spreads are explicit judgement calls; the aim is the ranking's shape and what survives perturbation, not a precise probability.</div>
 </div></footer>

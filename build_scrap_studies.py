@@ -21,14 +21,14 @@ HALF = math.log(1.5)                                  # the filings read a +50% 
 NAV = ('<header class="topbar"><div class="wrap">'
        '<a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>'
        '<nav class="topnav"><a href="explorer">Explore</a>'
-       '<a href="value-chains">Value chains</a><a href="analysis">Research</a>'
+       '<a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a>'
        '<a href="method">Method</a><a href="data">Download data</a></nav>'
        '</div></header>')
 FOOT = ('<footer class="siteftr"><div class="wrap">'
         '<div><h4>Critical Materials Atlas</h4>Public-data value-chain research. Not affiliated '
         'with, nor representing, any institution.</div>'
         '<div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value '
-        'chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br>'
+        'chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br>'
         '<a href="method">Method</a></div>'
         '<div><h4>Sources</h4>USGS historical statistics (DS 140) &middot; World Bank Pink Sheet'
         '<br>CEPII BACI</div>'
@@ -513,7 +513,7 @@ TEMPLATE = """<!doctype html>
 @@NAV@@
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Secondary supply &middot; two pre-registered tests</div>
-  <h1>Does scrap answer price?</h1>
+  <h1>Does scrap answer price?</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 26 · 19 Sep 2026 · working paper</p><!-- awp:end -->
   <p class="deck">A common hope in critical-materials policy is that when a metal gets expensive,
   recycling fills part of the gap. We tested it twice, each time filing the design before running it:
   on US recovery of scrap, and on world trade in scrap. <b>Neither shows a detectable increase in recycled metal in

@@ -343,11 +343,11 @@ HTML = r'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method &middot; mechanism &middot; falsification</div>
-  <h1>By-product metals do not follow their host metal’s output</h1>
+  <h1>By-product metals do not follow their host metal’s output</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 6 · 10 Jul 2026 · working paper</p><!-- awp:end -->
   <p class="deck">The atlas&rsquo;s <a href="price-squeeze" style="color:#fff;text-decoration:underline">price test</a> claimed that a by-product metal&rsquo;s price direction is set by its host&rsquo;s cycle. That is a mechanism, and a mechanism can be checked. Tested properly, it is not there. The apparent link (mean correlation @@MEAN_RAW@@) is the shared commodity cycle; once a partial correlation removes it, the link falls to @@MEAN_PARTIAL@@. Of @@N_PAIRS@@ pairs, only one survives (bismuth&larr;lead). The finding has been withdrawn. Companions track the commodity cycle in general, not the metal they are mined with.</p>
 </div></section>
 <article style="max-width:1040px">
@@ -386,7 +386,7 @@ HTML = r'''<!doctype html>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>USGS Historical Statistics (DS-140), constant 1998 US$ · World Bank Pink Sheet (coal, gas)</div>
   <div class="fineprint">~20 annual points per pair: only large effects are visible, and the 5% critical correlation is about 0.46. A null here is weak evidence of absence, but it is not evidence of presence, which is what this page originally claimed.</div>
 </div></footer>

@@ -22,14 +22,14 @@ FILING = 'usgs-revisions/PREREGISTRATION.md'
 NAV = ('<header class="topbar"><div class="wrap">'
        '<a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>'
        '<nav class="topnav"><a href="explorer">Explore</a>'
-       '<a href="value-chains">Value chains</a><a href="analysis">Research</a>'
+       '<a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a>'
        '<a href="method">Method</a><a href="data">Download data</a></nav>'
        '</div></header>')
 FOOT = ('<footer class="siteftr"><div class="wrap">'
         '<div><h4>Critical Materials Atlas</h4>Public-data value-chain research. Not affiliated '
         'with, nor representing, any institution.</div>'
         '<div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value '
-        'chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br>'
+        'chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br>'
         '<a href="method">Method</a></div>'
         '<div><h4>Sources</h4>USGS Mineral Commodity Summaries 1996&ndash;2026<br>'
         'BGS World Mineral Statistics</div>'
@@ -414,7 +414,7 @@ TEMPLATE = """<!doctype html>
 @@NAV@@
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method &middot; what a current-year figure is worth</div>
-  <h1>How firm is this year's production figure?</h1>
+  <h1>How firm is this year's production figure?</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 28, part 1 of 2 · 23 Sep 2026 · working paper · formerly Working paper 1</p><!-- awp:end -->
   <p class="deck">Every chart that shows the latest year shows an estimate, and the next edition
   quietly revises it. How big those revisions are is not published anywhere, because finding out takes
   every edition ever printed. We read @@ED0@@&ndash;@@ED1@@ of the US Geological Survey's annual

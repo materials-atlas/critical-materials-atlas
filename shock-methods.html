@@ -34,13 +34,13 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method study · how to model a shock</div>
-  <h1>Four ways to model a supply shock, and the one used here</h1>
-  <p class="deck">A fair challenge to the <a href="host-shock" style="color:#fff;text-decoration:underline">host-shock</a> layer is whether a static &ldquo;what if this host drops X%&rdquo; is the right tool, or whether it needs a network cascade, an input&ndash;output model or a dynamic VAR. This page compares the four families the literature offers for propagating a shock from a host commodity to the critical by-products recovered from it, under a strict open-data, reproducible constraint. The choice follows from that comparison.</p>
+  <h1>Four ways to model a supply shock, and the one used here</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 9 · 12 Jul 2026 · working paper</p><!-- awp:end -->
+  <p class="deck">A fair challenge to the <a href="cascade" style="color:#fff;text-decoration:underline">host-shock</a> layer is whether a static &ldquo;what if this host drops X%&rdquo; is the right tool, or whether it needs a network cascade, an input&ndash;output model or a dynamic VAR. This page compares the four families the literature offers for propagating a shock from a host commodity to the critical by-products recovered from it, under a strict open-data, reproducible constraint. The choice follows from that comparison.</p>
 </div></section>
 <article style="max-width:1040px">
   <div class="callout"><b>Verdict:</b> keep the static first-order shock as the spine. It answers the question a public atlas can answer on open data, and it uses the same logic as the official USGS and EU criticality methods. Supplement it with the trade-network and governance layers the atlas already has, label its outputs as exposure bounds rather than forecasts, and add sensitivity bands. A VAR is a category error here (it measures price co-movement, not physical propagation); input&ndash;output models cannot see by-product metals at all; and the structurally correct supply-curve model needs proprietary cost data. A transparent model is preferred to a dynamic one that cannot be reproduced.
@@ -125,7 +125,7 @@
     &nbsp;&nbsp;<span class="op">&times;</span> <b>governance &amp; concentration context</b> <span class="op">(risk / GeoPolRisk, already built)</span><br>
     &nbsp;&nbsp;<span class="op">=</span> a reproducible screening tool, with IO, VAR and structural PE cited as limitations and future work, to be added only when proprietary calibration is available.
   </div>
-  <p>The study prescribes three refinements for the host-shock layer. All three are now <b style="color:#0e7c74">live</b> on the <a href="host-shock">host-shock page</a>:</p>
+  <p>The study prescribes three refinements for the host-shock layer. All three are now <b style="color:#0e7c74">live</b> on the <a href="cascade">host-shock page</a>:</p>
   <div class="keyline">
     <b>1 · Bounds, not forecasts: <span style="color:#0e7c74">done.</span></b> The output is read as a companionality-bounded exposure bound (the maximum first-order supply at risk), never a predicted production loss. &nbsp; <b>2 · Sensitivity bands: <span style="color:#0e7c74">done.</span></b> Every loss now carries a low&ndash;high range from a &plusmn;15pp uncertainty on companionality, so no number is presented as a point estimate. &nbsp; <b>3 · Shock-stage labels: <span style="color:#0e7c74">done.</span></b> The simulator tags each scenario as a <i>mine</i>, <i>smelter/refinery</i> or <i>trade</i> shock, and routes a trade embargo to the cascade/network layers, since co-production does not model it.
   </div>
@@ -136,7 +136,7 @@
 </main>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Method sources</h4>USGS 2025 &amp; EU CRM (static) · Buldyrev et al. (cascade) · EXIOBASE/EORA (MRIO) · Diebold&ndash;Yilmaz (spillover) · Nature Comms 2025 (Cu&ndash;Co&ndash;Ni supply curves).</div>
 <div class="fineprint">Found an error, or want to challenge a figure? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div>
 </div></footer>

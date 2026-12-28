@@ -171,12 +171,12 @@ HTML = r'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method · demand · net trade</div>
   <h1>Which end uses drive demand for each metal</h1>
-  <p class="deck">The <a href="bloc-demand.html" style="color:#fff;text-decoration:underline">demand-by-bloc</a> page notes a flaw: gross imports count the metal China buys to refine and ship straight back out. This page nets it out. Imports minus exports removes the trans-shipment hubs and shows the refiner-exporters as net suppliers, not demanders, of the metals they dominate.</p>
+  <p class="deck">The <a href="apparent-consumption.html" style="color:#fff;text-decoration:underline">demand-by-bloc</a> page notes a flaw: gross imports count the metal China buys to refine and ship straight back out. This page nets it out. Imports minus exports removes the trans-shipment hubs and shows the refiner-exporters as net suppliers, not demanders, of the metals they dominate.</p>
 </div></section>
 <article style="max-width:1040px">
   <div class="callout"><span id="lead"></span>
@@ -201,7 +201,7 @@ HTML = r'''<!doctype html>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>Reconciled net trade (imports − exports) × USGS mine-production shares</div>
   <div class="fineprint">Net trade removes re-export hubs but is not consumption: apparent consumption misattributes by-products via mine tonnage, and demand embodied in finished goods needs a material-footprint/RME model that public MRIO resolves only by sector.</div>
 </div></footer>

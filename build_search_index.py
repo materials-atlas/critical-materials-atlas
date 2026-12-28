@@ -27,7 +27,14 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
 # share/ holds Open Graph card templates, not pages - see the header
 pages = [p for p in subprocess.run(['git', 'ls-files', '*.html'], capture_output=True, text=True).stdout.split()
-         if not p.startswith(('pipeline/', 'reconcile/', 'share/'))]
+         if not p.startswith(('pipeline/', 'reconcile/', 'share/')) and os.path.exists(p)]   # a page deleted but not yet committed is gone
+
+# The Atlas Working Papers (28 Dec 2026): one series, AWP 1-43. A paper is found under its title and under "AWP N".
+PAPERS = {}
+if os.path.exists('assets/papers.json'):
+    for _p in json.load(open('assets/papers.json', encoding='utf8'))['papers']:
+        for _s in _p['slugs']:
+            PAPERS[_s] = _p
 
 def clean_url(p):
     r = p[:-5]
@@ -66,8 +73,12 @@ for p in pages:
         g = 'Country'
     elif leaf.startswith('profile-'):
         g = 'Profile'
-    elif leaf.startswith('report-') or leaf == 'reports':
-        g = 'Report'
+    elif u in PAPERS:
+        g = 'Paper'
+        _p = PAPERS[u]
+        desc = ('AWP %d · %s · %s' % (_p['number'], _p['date_text'], desc or _p['result']))[:200]
+    elif leaf == 'reports':
+        g = 'Papers'
     else:
         g = 'Page'
     idx.append({'u': u, 't': title, 'd': desc, 'g': g})

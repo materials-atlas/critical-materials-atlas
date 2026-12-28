@@ -265,10 +265,10 @@ HTML = r'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
-  <nav class="related" aria-label="Related pages"><span>Related</span><a href="bloc-demand">Demand by bloc</a><a href="net-demand">Net demand</a><a href="limitations">Limitations</a></nav>
+  <nav class="related" aria-label="Related pages"><span>Related</span><a href="apparent-consumption">Demand by bloc</a><a href="net-demand">Net demand</a><a href="limitations">Limitations</a></nav>
   <div class="eyebrow">Method · demand · apparent consumption</div>
   <h1>Apparent consumption of each metal</h1>
   <p class="deck">Imports show who buys a metal; <a href="net-demand.html" style="color:#fff;text-decoration:underline">net trade</a> shows who keeps it. Both leave out the metal a country refines and consumes at home. Apparent consumption adds domestic production back in. It is the textbook measure. Every metal is graded A–D on a scorecard, and only the ones that earn it are published as measured.</p>
@@ -301,7 +301,7 @@ HTML = r'''<!doctype html>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="bloc-demand.html">Demand by bloc</a><br><a href="net-demand.html">Net demand</a><br><a href="refining.html">Refining wedge</a><br><a href="limitations.html">Limitations</a></div>
+  <div><h4>Navigate</h4><a href="apparent-consumption.html">Demand by bloc</a><br><a href="net-demand.html">Net demand</a><br><a href="refining.html">Refining wedge</a><br><a href="limitations.html">Limitations</a></div>
   <div><h4>Sources</h4>IEA Critical Minerals Dataset 2024 (CC BY) · Eurostat PRODCOM · USGS MCS 2025 · CEPII BACI 2023 · ICSG Copper Factbook</div>
   <div class="fineprint">Apparent consumption = refined-metal absorption, not final demand; graded A–D. Shown by bloc and, for the metals built so far, by country.</div>
 </div></footer>

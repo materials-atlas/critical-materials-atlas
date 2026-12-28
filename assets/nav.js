@@ -1,16 +1,23 @@
 /* Shared top navigation for the Critical Materials Atlas.
-   Phase-1 IA: four clear top-level destinations (23 Nov 2026: Atlas dropped, Analysis + Reports = Research), each a real hub page (no hover mega-menus).
-   Phase-2 IA: a persistent header SEARCH box over an index of ~168 pages — the true replacement
-   for a 58-link menu. The former dropdown links live as curated cards inside the Analysis/Method hubs.
-   Rebuilds any <nav class="topnav"> and marks the active page.
-   Included site-wide via <script src="assets/nav.js" defer></script>.
-   The homepage (index.html) mirrors the link menu inline; keep the two in sync. */
+   Menu (28 Dec 2026 reorganisation): Explore · Globe · Value chains · Papers · Data & tools · Method, then the
+   Download data link and the search box. "Papers" is /reports (the Atlas Working Paper series, AWP 1-43, newest
+   first); "Data & tools" is /analysis (the tools, the data layers and the profiles). Each is a real hub page
+   (no hover mega-menus).
+   Search: a persistent header SEARCH box over out/search-index.json (built by build_search_index.py).
+   Rebuilds any <nav class="topnav"> and marks the active page. Every page also carries the same menu as static
+   HTML, so readers without scripts and search engines see it; keep the static copies (pages, builders, chain
+   templates) and the inline menu of index.html / build_home.py in sync with LINKS below.
+   Paper label: every paper page shows "Atlas Working Paper N · date · status · formerly ..." under its title,
+   inserted statically between <!-- awp:start --> and <!-- awp:end -->. If a builder regenerates a paper page
+   without it, the same line is rendered here from assets/papers.json.
+   Included site-wide via <script src="assets/nav.js" defer></script>. */
 (function () {
   var LINKS = [
     ['explorer', 'Explore', false],
     ['globe', 'Globe', false],           // the atlas on a globe (23 Dec 2026)
     ['value-chains', 'Value chains', false],
-    ['analysis', 'Research', false],      // the analyses, with the reports listed at the top (23 Nov 2026)
+    ['reports', 'Papers', false],         // the Atlas Working Papers, AWP 1-43, newest first (28 Dec 2026)
+    ['analysis', 'Data & tools', false],  // tools, data layers, profiles, data download (28 Dec 2026)
     ['method', 'Method', true]
   ];
   var INDEX_URL = '/out/search-index.json';
@@ -106,10 +113,35 @@
     var here = (location.pathname.split('/').pop() || '').replace(/\.html$/, '');
     nav.querySelectorAll('a[href]').forEach(function (a) {
       var h = a.getAttribute('href');
-      if (h === here || (h === 'analysis' && (here === 'reports' || here.indexOf('report-') === 0))) a.classList.add('active');
+      if (h === here || (h === 'reports' && (here.indexOf('report-') === 0 || here.indexOf('study-') === 0
+          || here === 'research-studies' || document.querySelector('.awp')))) a.classList.add('active');
     });
+    paperLabel(nav);
     wireSearch();
     scrollTables();
+  }
+
+  // The AWP label line, for a paper page a builder regenerated without its static copy (see the header).
+  function paperLabel(nav) {
+    if (document.querySelector('.awp')) return;
+    var h1 = document.querySelector('h1');
+    if (!h1 || !window.fetch) return;
+    var here = location.pathname.replace(/^\/+|\/+$/g, '').replace(/\.html$/, '');
+    fetch('/assets/papers.json').then(function (r) { return r.json(); }).then(function (d) {
+      (d.papers || []).forEach(function (p) {
+        var i = p.slugs.indexOf(here);
+        if (i < 0 || document.querySelector('.awp')) return;
+        var t = 'Atlas Working Paper ' + p.number + (p.slugs.length > 1 ? ', part ' + (i + 1) + ' of ' + p.slugs.length : '')
+              + ' · ' + p.date_text + ' · ' + p.status + (p.old_label ? ' · formerly ' + p.old_label : '');
+        var el = document.createElement('p');
+        el.className = 'awp';
+        el.style.cssText = 'font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85';
+        el.textContent = t;
+        h1.parentNode.insertBefore(el, h1.nextSibling);
+        var a = nav.querySelector('a[href="reports"]');
+        if (a) a.classList.add('active');
+      });
+    }).catch(function () {});
   }
 
   // On a phone a table wider than its column scrolls inside its own box, never the page.

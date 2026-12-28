@@ -126,11 +126,11 @@ HTML = r'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Deep dive · one metal, followed to the bottom</div>
-  <h1>Gallium, end to end</h1>
+  <h1>Gallium, end to end</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 8 · 10 Jul 2026 · working paper</p><!-- awp:end --><!-- related:start --><p class="seealso" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">The living record: <a href="gallium-chain/gallium-chain" style="color:inherit;text-decoration:underline">Gallium value chain</a>. Material profile: <a href="profile-gallium" style="color:inherit;text-decoration:underline">Gallium</a>.</p><!-- related:end -->
   <p class="deck">Every other page compares metals. This one follows one metal physically, from the bauxite it occurs in to the chip it ends up in, and puts numbers, with bounds, on the claim the atlas rests on: that a by-product <a href="companionality" style="color:#fff;text-decoration:underline">can&rsquo;t scale to its own price</a>. For gallium the claim can be demonstrated, not only asserted.</p>
 </div></section>
 <article style="max-width:1040px">
@@ -162,7 +162,7 @@ HTML = r'''<!doctype html>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>World Mining Data 2026 · USGS/literature (Ga in bauxite, Bayer recovery) · reconciled trade · cross-checked against published gallium material-flow studies (Bayer loss ~95%)</div>
   <div class="fineprint">Gallium production statistics are contested (China unreported); constants (ppm, recovery) are literature ranges, shown with bounds. The ~94%-discarded finding is consistent with peer-reviewed gallium MFA work (~95&ndash;96% Bayer-liquor loss); this is a consistency check on shared constants, not an independent measurement.</div>
 </div></footer>

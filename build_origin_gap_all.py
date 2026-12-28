@@ -262,13 +262,13 @@ page = f'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Finding · every material</div>
   <h1>The origin gap, every material</h1>
   <p class="deck">For most materials, the country that sells a material to the world is not the country that digs it up. Sometimes the seller mines almost none of it: a refinery, a smelter or a trading hub stands between the mine and the buyer. Sometimes the seller is another mining country, and the largest miner sells a much smaller share abroad.</p>
-</div></section>
+<!-- related:start --><p class="seealso" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">The canonical page for the origin gap. The robustness tests are on <a href="findings" style="color:inherit;text-decoration:underline">the origin gap, short form</a>; the first report, <a href="report-origin-gap" style="color:inherit;text-decoration:underline">Atlas Working Paper 12</a> (formerly Report 02), is superseded by this page.</p><!-- related:end --></div></section>
 <article style="max-width:1000px">
   <div class="callout">The test is run on every material for which the atlas holds both world mine output and world customs trade, and it grows as the atlas does. Counted in tonnes instead of dollars the gap holds just as widely, so it is not an artifact of prices. {hub_sentence}</div>
   <p class="note">Two kinds of gap, told apart in the last column. <b>Seller mines almost none</b>: the top exporter mines under 5% of world output, so what it ships was mined elsewhere. <b>Seller is another miner</b>: the top exporter mines a real share itself, and the top miner exports less of this form, for reasons the table cannot see (it may process the material, use it at home, or sell it in another form). The two share columns let you judge each row. Neither kind says where a given shipment was mined.</p>
@@ -287,7 +287,7 @@ page = f'''<!doctype html>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>CEPII BACI · USGS · IEA<br>World Mining Data · BGS</div>
   <div class="fineprint">Top exporter against top miner, one traded form per material, {YEAR}.</div>
 </div></footer>

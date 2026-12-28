@@ -142,11 +142,11 @@ HTML = r'''<!doctype html>
 </head><body>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
-  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav>
 </div></header>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method · risk · supply elasticity</div>
-  <h1>Supply risk when supply cannot respond to price</h1>
+  <h1>Supply risk when supply cannot respond to price</h1><!-- superseded:start --><p class="superseded" style="margin:.55rem 0 0;font-size:.85rem;font-weight:700">Superseded by <a href="risk-index" style="color:inherit;text-decoration:underline">the reweightable supply-risk index</a>. Kept for reference.</p><!-- superseded:end -->
   <p class="deck">The atlas&rsquo;s supply-risk index implicitly assumes that the market can answer a shortage by producing more. For the <a href="companionality" style="color:#fff;text-decoration:underline">by-product metals</a> that assumption fails, because a gallium mine cannot be opened. This layer re-weights the <a href="risk" style="color:#fff;text-decoration:underline">risk index</a> by how elastic each material&rsquo;s supply is, and shows which materials are most under-rated when supply is assumed to respond.</p>
 </div></section>
 <article style="max-width:1000px">
@@ -172,7 +172,7 @@ HTML = r'''<!doctype html>
 </article>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent demonstration from public data. Not affiliated with, nor representing, any institution.</div>
-  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>
   <div><h4>Sources</h4>Risk index (USGS/IEA/trade) × companionality (USGS MCS 2024 · Nassar et al. 2015)</div>
   <div class="fineprint">A re-ordering lens: the supply-response amplitude (0.5) is a legible choice grounded in the elasticity literature (short-run supply inelastic for all minerals; long-run response low for by-products), not a per-material estimated elasticity.</div>
 </div></footer>

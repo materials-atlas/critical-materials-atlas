@@ -10,7 +10,7 @@ SHARE = os.path.join(ROOT, 'share'); os.makedirs(SHARE, exist_ok=True)
 def L(f): return json.load(open(os.path.join(ROOT, 'out', f), encoding='utf-8'))
 bo, ot, lv = L('breakout.json'), L('ot.json'), L('leverage.json')
 
-BASE = '''<!doctype html><html><head><meta charset="utf-8">
+BASE = '''<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
  *{margin:0;padding:0;box-sizing:border-box}
@@ -42,6 +42,8 @@ BASE = '''<!doctype html><html><head><meta charset="utf-8">
 </style></head><body>__BODY__</body></html>'''
 
 def card(n, body):
+    if n == 2:
+        return  # card 2 retired 28 Dec 2026: no page used its image
     open(os.path.join(SHARE, f'card{n}.html'), 'w', encoding='utf-8').write(BASE.replace('__BODY__', body))
 
 FOOT = '<div class="foot"><span>Critical Materials Atlas · public trade data 2018–2024</span><span class="u">criticalmaterialsatlas.org</span></div>'

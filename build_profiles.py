@@ -154,13 +154,13 @@ def topbar(active=''):
             # used any more. Checked before dropping the Profiles link: explorer.html links
             # to profiles.html and to individual profiles, so the index stays one click away
             # via Explore and nothing becomes unreachable.
-            '<nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav></div></header>')
+            '<nav class="topnav"><a href="explorer">Explore</a><a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a><a href="method">Method</a><a href="data">Download data</a></nav></div></header>')
 
 FOOTER = ('<footer class="siteftr"><div class="wrap">'
  '<div><h4>Critical Materials Atlas</h4>An independent, public-data demonstration of the critical '
  'raw-materials value chain. Not affiliated with, nor representing, any institution.</div>'
  '<div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br>'
- '<a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>'
+ '<a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br><a href="method">Method</a></div>'
  '<div><h4>Sources</h4>USGS · BGS World Mineral Statistics<br>IEA · EU CRM 2023<br>'
  'UN Comtrade · CEPII BACI · Eurostat</div>'
  f'<div class="fineprint">Figures computed from public data (trade year {YEAR}, reconciled CEPII BACI; '
@@ -399,6 +399,47 @@ def share_stat(kind, pt, src, basis, rng):
     return label
 
 
+
+# Profile -> value chain and deep dive links (site reorganisation, 28 Dec 2026). Kept as a literal table so the
+# profile pages and this builder say the same thing; the chain pages carry the reverse link.
+CHAIN_LINKS = {
+ "antimony": "<p class=\"byline seealso\">Value chain: <a href=\"antimony-chain/antimony-chain\">Antimony value chain</a></p>",
+ "arsenic": "<p class=\"byline seealso\">Value chain: <a href=\"arsenic-chain/arsenic-chain\">Arsenic value chain</a></p>",
+ "baryte": "<p class=\"byline seealso\">Value chain: <a href=\"baryte-chain/baryte-chain\">Baryte value chain</a></p>",
+ "bauxite": "<p class=\"byline seealso\">Value chain: <a href=\"aluminium-chain/aluminium-chain\">Aluminium value chain</a></p>",
+ "beryllium": "<p class=\"byline seealso\">Value chain: <a href=\"beryllium-chain/beryllium-chain\">Beryllium value chain</a></p>",
+ "boron": "<p class=\"byline seealso\">Value chain: <a href=\"boron-chain/boron-chain\">Boron value chain</a></p>",
+ "cobalt": "<p class=\"byline seealso\">Value chain: <a href=\"cobalt-chain/cobalt-chain\">Cobalt value chain</a> · Deep dive: <a href=\"cobalt\">Cobalt, end to end</a> (Atlas Working Paper 19)</p>",
+ "cokingcoal": "<p class=\"byline seealso\">Value chain: <a href=\"steel-chain/steel-chain\">Steel value chain</a></p>",
+ "copper": "<p class=\"byline seealso\">Value chain: <a href=\"copper-chain/copper-chain\">Copper value chain</a></p>",
+ "fluorspar": "<p class=\"byline seealso\">Value chain: <a href=\"fluorine-chain/fluorine-chain\">Fluorine value chain</a></p>",
+ "gallium": "<p class=\"byline seealso\">Value chain: <a href=\"gallium-chain/gallium-chain\">Gallium value chain</a> · Deep dive: <a href=\"gallium\">Gallium, end to end</a> (Atlas Working Paper 8)</p>",
+ "germanium": "<p class=\"byline seealso\">Value chain: <a href=\"germanium-chain/germanium-chain\">Germanium value chain</a></p>",
+ "graphite": "<p class=\"byline seealso\">Value chain: <a href=\"graphite-chain/graphite-chain\">Graphite value chain</a></p>",
+ "hafnium": "<p class=\"byline seealso\">Value chain: <a href=\"zirconium-chain/zirconium-chain\">Zirconium value chain</a></p>",
+ "helium": "<p class=\"byline seealso\">Value chain: <a href=\"helium-chain/helium-chain\">Helium value chain</a></p>",
+ "lithium": "<p class=\"byline seealso\">Value chain: <a href=\"lithium-chain/lithium-chain\">Lithium value chain</a></p>",
+ "magnesium": "<p class=\"byline seealso\">Value chain: <a href=\"magnesium-chain/magnesium-chain\">Magnesium value chain</a></p>",
+ "magnets": "<p class=\"byline seealso\">Value chain: <a href=\"magnet-chain/magnet-chain\">Magnet value chain</a></p>",
+ "manganese": "<p class=\"byline seealso\">Value chain: <a href=\"manganese-chain/manganese-chain\">Manganese value chain</a></p>",
+ "nickel": "<p class=\"byline seealso\">Value chain: <a href=\"nickel-chain/nickel-chain\">Nickel value chain</a></p>",
+ "niobium": "<p class=\"byline seealso\">Value chain: <a href=\"steel-alloys-chain/steel-alloys-chain\">Steel alloys value chain</a></p>",
+ "palladium": "<p class=\"byline seealso\">Value chain: <a href=\"pgm-catalyst-chain/pgm-catalyst-chain\">PGM catalyst value chain</a> · Deep dive: <a href=\"pgm\">Platinum-group metals, end to end</a> (Atlas Working Paper 20)</p>",
+ "phosphate": "<p class=\"byline seealso\">Value chain: <a href=\"phosphate-food-chain/phosphate-food-chain\">Phosphate and food value chain</a></p>",
+ "phosphorus": "<p class=\"byline seealso\">Value chain: <a href=\"phosphate-food-chain/phosphate-food-chain\">Phosphate and food value chain</a></p>",
+ "platinum": "<p class=\"byline seealso\">Value chain: <a href=\"pgm-catalyst-chain/pgm-catalyst-chain\">PGM catalyst value chain</a> · Deep dive: <a href=\"pgm\">Platinum-group metals, end to end</a> (Atlas Working Paper 20)</p>",
+ "silicon": "<p class=\"byline seealso\">Value chain: <a href=\"silicon-chip/silicon-chain\">Silicon to chips value chain</a></p>",
+ "strontium": "<p class=\"byline seealso\">Value chain: <a href=\"strontium-chain/strontium-chain\">Strontium value chain</a></p>",
+ "tantalum": "<p class=\"byline seealso\">Value chain: <a href=\"tantalum-chain/tantalum-chain\">Tantalum value chain</a></p>",
+ "titanium": "<p class=\"byline seealso\">Value chain: <a href=\"titanium-chain/titanium-chain\">Titanium value chain</a></p>",
+ "tungsten": "<p class=\"byline seealso\">Value chain: <a href=\"tungsten-chain/tungsten-chain\">Tungsten value chain</a></p>",
+ "vanadium": "<p class=\"byline seealso\">Value chain: <a href=\"vanadium-chain/vanadium-chain\">Vanadium value chain</a>, <a href=\"steel-alloys-chain/steel-alloys-chain\">Steel alloys value chain</a></p>"
+}
+
+def chain_links(label):
+    b = CHAIN_LINKS.get(label, '')
+    return '<!-- related:start -->' + b + '<!-- related:end -->' if b else ''
+
 def page(m):
     label = m['label']
     title = m['title'].split(' (')[0]
@@ -563,7 +604,7 @@ def page(m):
   <h1>{e(title)}</h1>
   <p class="deck">{deck}</p>
   <p class="byline">Trade year {YEAR} · reconciled CEPII BACI · mine/refine/reserves USGS &amp; IEA (approx.)</p>
-</div></section>
+{chain_links(label)}</div></section>
 <section class="stats"><div class="wrap">{stat_html}</div></section>
 <article>
   {('<p style="font-size:.96rem;color:var(--ink-soft)"><b>Primary uses.</b> ' + e(m.get("uses")) + '.</p>') if m.get('uses') else ''}

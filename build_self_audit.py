@@ -23,14 +23,14 @@ REVISIONS = 'out/usgs_revisions.json'
 NAV = ('<header class="topbar"><div class="wrap">'
        '<a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>'
        '<nav class="topnav"><a href="explorer">Explore</a>'
-       '<a href="value-chains">Value chains</a><a href="analysis">Research</a>'
+       '<a href="globe">Globe</a><a href="value-chains">Value chains</a><a href="reports">Papers</a><a href="analysis">Data &amp; tools</a>'
        '<a href="method">Method</a><a href="data">Download data</a></nav>'
        '</div></header>')
 FOOT = ('<footer class="siteftr"><div class="wrap">'
         '<div><h4>Critical Materials Atlas</h4>Public-data value-chain research. Not affiliated '
         'with, nor representing, any institution.</div>'
         '<div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value '
-        'chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br>'
+        'chains</a><br><a href="reports">Papers</a><br><a href="analysis">Data &amp; tools</a><br>'
         '<a href="method">Method</a></div>'
         '<div><h4>Sources</h4>BGS World Mineral Statistics<br>'
         'USGS Mineral Commodity Summaries 1996&ndash;2026</div>'
@@ -260,7 +260,7 @@ TEMPLATE = """<!doctype html>
 @@NAV@@
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Method &middot; testing our own work</div>
-  <h1>Auditing our own claims</h1>
+  <h1>Auditing our own claims</h1><!-- awp:start --><p class="awp" style="font-size:.8rem;letter-spacing:.01em;margin:.35rem 0 .45rem;opacity:.85">Atlas Working Paper 28, part 2 of 2 · 23 Sep 2026 · working paper · formerly Working paper 1</p><!-- awp:end -->
   <p class="deck">The atlas measured how far the US Geological Survey moves its own production figures
   between the first printing and the revision: a median @@CUREV@@% for copper's world total, @@SBREV@@% for
   antimony's, and once @@SBMAX@@%. That measurement was about other people's numbers. <b>This page pushes
