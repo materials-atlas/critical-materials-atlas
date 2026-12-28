@@ -123,3 +123,30 @@ footer.siteftr .fineprint{grid-column:1/-1;border-top:1px solid rgba(255,255,255
 .card .cg b{color:inherit}
 .stat .n,.stat .n *{color:var(--navy)!important}
 main b,main strong{font-weight:600}
+
+/* ---- Finder, 28 Dec 2026: the "way in" at the top of the three hubs (value-chains, reports, analysis).
+   Search box, filter buttons, live count and a line of links; logic in assets/finder.js. The controls carry the
+   hidden attribute and finder.js shows them, so without scripts every item stays listed. ---- */
+.finder{border:1px solid var(--line);border-radius:6px;background:#fff;padding:.95rem 1.1rem .85rem;margin:0 0 1.6rem}
+.finder-row{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem}
+.finder-label{flex:0 0 100%;font-weight:600;font-size:.9rem;color:var(--navy)}
+.finder-q{flex:1 1 15rem;min-width:0;font:inherit;font-size:.95rem;padding:.5rem .75rem;border:1px solid var(--line-strong);border-radius:6px;background:#fff;color:var(--ink)}
+.finder-q:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.finder-count{font-size:.85rem;color:var(--mut);font-variant-numeric:tabular-nums}
+.finder-reset{font:inherit;font-size:.85rem;font-weight:600;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.finder-btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.finder-btns button{font:inherit;font-size:.8rem;font-weight:600;border:1px solid var(--line-strong);background:#fff;color:var(--navy);border-radius:20px;padding:.28rem .8rem;cursor:pointer}
+.finder-btns button:hover{border-color:var(--navy)}
+.finder-btns button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.finder button:focus-visible,.finder a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.finder-az{font-size:.84rem;line-height:1.85;color:var(--faint)}
+.finder-controls:not([hidden])~.finder-az{margin-top:.8rem;padding-top:.7rem;border-top:1px solid var(--line)}
+.finder-az a{color:var(--accent)}
+.finder-az.names a{white-space:nowrap}
+.finder-h{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-right:.5rem}
+.finder-off{display:none!important}
+.finder-more{margin:-1.2rem 0 1.6rem}
+.finder-more summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:.92rem;display:inline-block}
+.finder-more summary:hover{text-decoration:underline}
+.finder-more[open] summary{margin-bottom:.5rem}
+@media(max-width:480px){ .finder{padding:.8rem .8rem .7rem} .finder-btns button{font-size:.78rem;padding:.26rem .65rem} }

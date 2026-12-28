@@ -8,11 +8,11 @@
 <meta property="og:image" content="https://criticalmaterialsatlas.org/share/card1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css"><script src="assets/nav.js" defer></script>
+<link rel="stylesheet" href="assets/site.css"><script src="assets/nav.js" defer></script><script src="assets/finder.js" defer></script>
 <style>
  article{max-width:960px}
- .proves{margin:.5rem 0 2.4rem}
- .proves h2{font-size:1.15rem;color:var(--navy);margin:0 0 .2rem}
+ .proves{margin:2.4rem 0 1rem}
+ .proves h2{font-size:1.15rem;color:var(--navy);margin:0 0 .2rem;border-top:1px solid var(--line);padding-top:1.4rem}
  .proves .sub{color:var(--mut);font-size:.9rem;margin:.1rem 0 1.1rem;max-width:70ch}
  .pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
  @media(max-width:720px){.pgrid{grid-template-columns:1fr}}
@@ -23,9 +23,6 @@
  .pcard .path{margin-top:.7rem;font-size:.82rem}
  .pcard .path a{font-weight:600}
  .awpnote{color:var(--mut);font-size:.9rem;max-width:72ch;margin:.2rem 0 1rem}
- .kf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 1.2rem}
- .kf button{font:inherit;font-size:.78rem;font-weight:600;border:1px solid var(--line);background:var(--bg);color:var(--navy);border-radius:20px;padding:.25rem .75rem;cursor:pointer}
- .kf button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
  .pp{display:grid;grid-template-columns:150px 1fr;gap:1.3rem;border-top:1px solid var(--line);padding:1.3rem 0}
  .pp .meta{font-size:.76rem;color:var(--faint);line-height:1.5}
  .pp .meta .no{display:block;font-weight:800;color:var(--accent);font-size:.92rem;letter-spacing:.02em}
@@ -52,31 +49,22 @@
 </div></section>
 
 <article>
-<section class="proves">
-  <h2>What these analyses collectively show</h2>
-  <p class="sub">Four conclusions the papers and data layers reach from different angles. Follow a thread, or browse the papers below.</p>
-  <div class="pgrid">
-    <div class="pcard"><span class="pn">1</span>
-      <h3>The top exporter is usually not the top miner</h3>
-      <p>For <a href="origin-gap-all">most materials</a> the top exporter is not the top miner. Often it is a refiner or a trading hub; sometimes it is another mining country. The result holds in tonnes as well as in dollars.</p>
-      <p class="path"><a href="origin-gap-all">every material</a> &rarr; <a href="refining">the refining wedge</a> &rarr; <a href="origin">origin trace</a> &rarr; <a href="complexity">why RCA misses it</a></p></div>
-    <div class="pcard"><span class="pn">2</span>
-      <h3>By-product metals are structurally trapped</h3>
-      <p>Metals pulled from a host ore cannot be out-mined. Their output is bounded by how much host is refined, not by their own price, and they recycle at half the rate of primary metals. No new mine answers this dependency. <span style="color:var(--faint);font-size:.9em">(Supply inelasticity, not price-coupling: the price claim was <a href="updates">tested and withdrawn</a>.)</span></p>
-      <p class="path"><a href="companionality">hostage metals</a> &rarr; <a href="smelters">the host-facility map</a> &rarr; <a href="recycling">no way out</a></p></div>
-    <div class="pcard"><span class="pn">3</span>
-      <h3>The concentration holds in tonnes and with governance weighting</h3>
-      <p>Measured in tonnes not dollars it holds for most materials; weighted by governance the ranking sharpens rather than dissolves.</p>
-      <p class="path"><a href="volume">value vs volume</a> &rarr; <a href="geopolrisk">tonnes + governance</a> &rarr; <a href="criticality">the governance flip</a></p></div>
-    <div class="pcard"><span class="pn">4</span>
-      <h3>Not every dependency is fixed the same way</h3>
-      <p>Some dependencies a stockpile can bridge; others need years of new capacity. Some chokepoints are easing and some are entrenching, and only a few are a mine that cannot be rebuilt.</p>
-      <p class="path"><a href="n1">N&minus;1 resilience</a> &rarr; <a href="trajectory">easing vs entrenching</a> &rarr; <a href="breakout">the decision layer</a></p></div>
-  </div>
-</section>
+<!-- finder:start -->
+  <section class="finder" aria-label="Find a paper" data-items=".pp" data-key="attr:data-kind" data-text=".meta, h3, h3 + p" data-quiet=".awpnote" data-noun="paper|papers">
+    <div class="finder-controls" hidden>
+      <div class="finder-row">
+        <label class="finder-label" for="finder-q">Search the papers</label>
+        <input class="finder-q" id="finder-q" type="search" placeholder="a material, a country, AWP 12…" autocomplete="off" spellcheck="false" aria-describedby="finder-count">
+        <span class="finder-count" id="finder-count" role="status" aria-live="polite"></span>
+        <button type="button" class="finder-reset" hidden>Show all</button>
+      </div>
+      <div class="finder-btns" role="group" aria-label="Show one kind of paper"><button type="button" data-match="" aria-pressed="true">All (43)</button><button type="button" data-match="report" aria-pressed="false">Report (7)</button><button type="button" data-match="study" aria-pressed="false">Study (14)</button><button type="button" data-match="pre-registered test" aria-pressed="false">Pre-registered test (4)</button><button type="button" data-match="deep dive" aria-pressed="false">Deep dive (4)</button><button type="button" data-match="validation" aria-pressed="false">Validation (10)</button><button type="button" data-match="note" aria-pressed="false">Note (4)</button></div>
+    </div>
+    <nav class="finder-az" aria-label="Key findings"><span class="finder-h">Key findings</span> <a href="#finding-1">The top exporter is usually not the top miner</a>&nbsp;· <a href="#finding-2">By-product metals are structurally trapped</a>&nbsp;· <a href="#finding-3">The concentration holds in tonnes and with governance weighting</a>&nbsp;· <a href="#finding-4">Not every dependency is fixed the same way</a></nav>
+  </section>
+<!-- finder:end -->
 <h2 style="font-size:1.15rem;color:var(--navy);border-top:1px solid var(--line);padding-top:1.4rem;margin:0 0 .2rem">Atlas Working Papers, 43 to 1</h2>
 <p class="awpnote">Earlier labels are kept as aliases: Reports 01&ndash;07 are AWP 11&ndash;17, Research studies 01&ndash;14 are AWP 30&ndash;42 (02 and 03 share AWP 31), and Working paper 1 on Zenodo is AWP 28. Working papers are not peer-reviewed. Pages are kept as published; when the data move or a claim fails, a dated note is added in place. The tools and data layers the papers draw on are on <a href="analysis">Data &amp; tools</a>.</p>
-<div class="kf" id="kf" hidden><button type="button" data-k="" aria-pressed="true">All (43)</button><button type="button" data-k="report" aria-pressed="false">Report (7)</button><button type="button" data-k="study" aria-pressed="false">Study (14)</button><button type="button" data-k="pre-registered test" aria-pressed="false">Pre-registered test (4)</button><button type="button" data-k="deep dive" aria-pressed="false">Deep dive (4)</button><button type="button" data-k="validation" aria-pressed="false">Validation (10)</button><button type="button" data-k="note" aria-pressed="false">Note (4)</button></div>
 <div class="pp" id="awp-43" data-kind="study">
   <div class="meta"><span class="no">AWP 43</span>28 Dec 2026<br>working paper<br><span class="tag">Study</span></div>
   <div><h3><a href="research-studies">What the Atlas record shows when Europe seems to have another supplier</a></h3>
@@ -337,18 +325,31 @@
 </div>
 
 <p class="note" style="margin-top:1.8rem">Reports 01&ndash;07 (AWP 11&ndash;17) are archived on Zenodo under the concept DOI <a href="https://doi.org/10.5281/zenodo.21948855">10.5281/zenodo.21948855</a> (always resolves to the latest version); each release also carries its own version DOI. AWP 28 is on Zenodo as <a href="https://doi.org/10.5281/zenodo.24445173">10.5281/zenodo.24445173</a>. The full list is also in <a href="assets/papers.json">papers.json</a>.</p>
+<!-- finder:keyfindings:start -->
+<section class="proves" id="key-findings">
+  <h2>What these analyses collectively show</h2>
+  <p class="sub">Four conclusions the papers and data layers reach from different angles. Follow a thread, or browse the papers above.</p>
+  <div class="pgrid">
+    <div class="pcard" id="finding-1"><span class="pn">1</span>
+      <h3>The top exporter is usually not the top miner</h3>
+      <p>For <a href="origin-gap-all">most materials</a> the top exporter is not the top miner. Often it is a refiner or a trading hub; sometimes it is another mining country. The result holds in tonnes as well as in dollars.</p>
+      <p class="path"><a href="origin-gap-all">every material</a> &rarr; <a href="refining">the refining wedge</a> &rarr; <a href="origin">origin trace</a> &rarr; <a href="complexity">why RCA misses it</a></p></div>
+    <div class="pcard" id="finding-2"><span class="pn">2</span>
+      <h3>By-product metals are structurally trapped</h3>
+      <p>Metals pulled from a host ore cannot be out-mined. Their output is bounded by how much host is refined, not by their own price, and they recycle at half the rate of primary metals. No new mine answers this dependency. <span style="color:var(--faint);font-size:.9em">(Supply inelasticity, not price-coupling: the price claim was <a href="updates">tested and withdrawn</a>.)</span></p>
+      <p class="path"><a href="companionality">hostage metals</a> &rarr; <a href="smelters">the host-facility map</a> &rarr; <a href="recycling">no way out</a></p></div>
+    <div class="pcard" id="finding-3"><span class="pn">3</span>
+      <h3>The concentration holds in tonnes and with governance weighting</h3>
+      <p>Measured in tonnes not dollars it holds for most materials; weighted by governance the ranking sharpens rather than dissolves.</p>
+      <p class="path"><a href="volume">value vs volume</a> &rarr; <a href="geopolrisk">tonnes + governance</a> &rarr; <a href="criticality">the governance flip</a></p></div>
+    <div class="pcard" id="finding-4"><span class="pn">4</span>
+      <h3>Not every dependency is fixed the same way</h3>
+      <p>Some dependencies a stockpile can bridge; others need years of new capacity. Some chokepoints are easing and some are entrenching, and only a few are a mine that cannot be rebuilt.</p>
+      <p class="path"><a href="n1">N&minus;1 resilience</a> &rarr; <a href="trajectory">easing vs entrenching</a> &rarr; <a href="breakout">the decision layer</a></p></div>
+  </div>
+</section>
+<!-- finder:keyfindings:end -->
 </article>
-<script>
-(function () {  // filter by kind; without scripts every paper stays listed
-  var box = document.getElementById('kf'); if (!box) return; box.hidden = false;
-  box.addEventListener('click', function (e) {
-    var b = e.target.closest('button'); if (!b) return;
-    box.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-    var k = b.getAttribute('data-k');
-    document.querySelectorAll('.pp').forEach(function (el) { el.style.display = (!k || el.getAttribute('data-kind') === k) ? '' : 'none'; });
-  });
-})();
-</script>
 </main>
 <footer class="siteftr"><div class="wrap">
   <div><h4>Critical Materials Atlas</h4>An independent, public-data demonstration of the critical raw-materials value chain. Not affiliated with, nor representing, any institution.</div>
