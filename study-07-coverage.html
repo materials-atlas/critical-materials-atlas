@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/study-07-coverage">
+<title>Do risk indices cover the stage that limits supply?: Research study 07: Critical Materials Atlas</title>
+<meta name="description" content="Do five risk scores measure the operation that limits supply in each Atlas value chain? A coding audit of 27 material-chain links.">
+<meta property="og:title" content="Do risk indices cover the stage that limits supply?: Research study 07: Critical Materials Atlas">
+<meta property="og:description" content="Do five risk scores measure the operation that limits supply in each Atlas value chain? A coding audit of 27 material-chain links.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css"><script src="assets/nav.js" defer></script>
+<style>
+ article{max-width:820px}
+ .rhead{border-bottom:2px solid var(--navy);padding-bottom:1rem;margin-bottom:1.4rem}
+ .rhead .no{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+ .rhead h1{font-size:2rem;line-height:1.1;margin:.4rem 0 .5rem;color:var(--navy)}
+ .rhead .by{font-size:.84rem;color:var(--mut)}
+ .abstract{background:var(--bg-soft);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:.9rem 1.2rem;margin:1.2rem 0;font-size:.96rem;line-height:1.6}
+ .abstract b{color:var(--navy)}
+ .keys{list-style:none;padding:0;margin:1rem 0}
+ .keys li{padding:.5rem 0 .5rem 1.7rem;position:relative;border-top:1px solid var(--line);line-height:1.5}
+ .keys li:first-child{border-top:0}.keys li::before{content:"→";position:absolute;left:0;color:var(--accent);font-weight:800}
+ .keys b{color:var(--navy)}
+ .eqn{background:var(--bg-soft);border:1px solid var(--line);border-radius:8px;padding:.9rem 1.2rem;margin:1.1rem 0;font-size:.98rem;color:var(--navy);text-align:center}
+ .tblwrap{overflow-x:auto;margin:1.3rem 0}
+ table.data{border-collapse:collapse;width:100%;font-size:.85rem;min-width:560px}
+ table.data caption{caption-side:bottom;font-size:.8rem;color:var(--faint);text-align:left;padding-top:.5rem;line-height:1.45}
+ table.data th,table.data td{padding:.5rem .55rem;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+ table.data thead th{color:var(--navy);font-weight:700;border-bottom:2px solid var(--navy)}
+ table.data td.n,table.data th.n{text-align:right;font-variant-numeric:tabular-nums}
+ table.data tbody tr:hover,table.data tr:hover{background:var(--bg-soft)}
+ .gap{color:var(--accent);font-weight:800}
+ .cite{background:#12272c;color:#cfe0dd;border-radius:10px;padding:1rem 1.2rem;font-size:.84rem;line-height:1.6;margin:1.4rem 0}
+ .cite code{color:#8fe0d4;font-size:.8rem;display:block;white-space:pre-wrap;margin-top:.4rem}
+ .toolbar{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
+ .toolbar button,.toolbar a{font:inherit;font-size:.84rem;font-weight:600;border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);border-radius:8px;padding:7px 14px;cursor:pointer;text-decoration:none}
+ .toolbar button:hover,.toolbar a:hover{border-color:var(--accent);color:var(--accent)}
+ @media print{
+   .topbar,.toolbar,.siteftr,.hero-motif{display:none!important}
+   body{padding:0}article{max-width:none}
+   .abstract,.cite,.eqn{background:#f4f7f6!important;color:#1a1f24!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+   .cite code{color:#0b6f66!important}
+   table.data{break-inside:avoid} h2{break-after:avoid}
+ }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap">
+  <a class="wordmark" href="./"><span class="mark"></span>Critical Materials Atlas</a>
+  <nav class="topnav"><a href="explorer">Explore</a><a href="value-chains">Value chains</a><a href="analysis">Research</a><a href="method">Method</a><a href="data">Download data</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<article class="study">
+<div class="rhead"><div class="no">Research study 07</div><h1>Do risk indices cover the stage that limits supply?</h1>
+<div class="by">Critical Materials Atlas · Working paper · December 2026 · not peer-reviewed</div></div>
+<style>
+.study .xp{max-width:62rem}
+.study .xp table{border-collapse:collapse;width:100%;font-size:.84rem;margin:.6rem 0}
+.study .xp th,.study .xp td{padding:.34rem .5rem;border-bottom:1px solid #e5e7eb;text-align:left;vertical-align:top}
+.study .xp td.n,.study .xp th.n{text-align:right;font-variant-numeric:tabular-nums}
+.study .xp td.n{white-space:nowrap}
+.study .tbl{overflow-x:auto}
+.study .dim{color:#6b675f}
+.study .src{font-size:.78rem;color:#6b7478;margin:-.1rem 0 1rem;line-height:1.5}
+.study .fig{margin:1.2rem 0}
+.study .fig svg{width:100%;height:auto;display:block}
+.study .fig figcaption{font-size:.86rem;color:#5a6468;margin-top:.4rem;max-width:46rem}
+.study .fig .ax{font:11px Inter,system-ui,sans-serif;fill:#5a6468}
+.study .fig .ax.row{font-size:12px;fill:#15323a}
+.study .fig .big{font:700 22px Inter,system-ui,sans-serif;fill:#15323a}
+.study .xp details{margin:.8rem 0}
+.study .xp summary{cursor:pointer;font-weight:600;color:#15323a}
+.study .xp ul{max-width:46rem}
+.study .xp li{margin:.35rem 0}
+.study .lab{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#0e7c74}
+.study .headline{font-family:var(--serif);font-size:1.32rem;line-height:1.35;color:var(--navy);margin:0 0 .8rem;max-width:52rem}
+.study .deck{font-size:1rem;line-height:1.6;color:var(--ink-soft);max-width:52rem;margin:0 0 1.6rem}
+</style>
+<p class="headline">The risk scores measure every limiting operation in about half of the 27 links that can be checked; the constraint itself, in 9 of 135 method-link evaluations under the rule fixed before counting and in none on a strict reading</p>
+<p class="deck">This compares the operation each Atlas value-chain record names as limiting supply with the inputs of five risk scores. Of 1,856 material-chain cells, 27 links qualify: a scored material takes part in the limiting operation (37 operations). Every limiting operation is measured directly in 15 to 16 of 27 links for the Atlas index, TOPSIS and the supply-response score, which share their stage inputs (one result, not three), and in 7 to 8 for GeoPolRisk and the simulated loss (mine field only). By operation: 22 and 11 of 37; 17 of 37 with six refining series read from source text. The constraint itself is measured directly in 9 of 135 method-link evaluations (7 links) under the rule fixed before counting, 6 of them the supply-response by-product share; 12 under a broad reading; none under a strict reading added after the first results were seen. One analyst coded everything; no second person has checked it.</p>
+<div class="xp">
+<h2>What was compared</h2>
+<p>Two parts of the Atlas. Each value-chain record names the operation where supply is limited and the reason (its "mechanism"). The risk hub ranks 32 materials by five methods. The question is narrow: for a material that takes part in a chain's limiting operation, does any input of a score measure that operation, and does any input measure the constraint itself? The chain text is the Atlas's own judgement, not an external fact: 24 of the 26 chains in the sample carry the confidence label "estimate". This audit can say what the inputs measure; it cannot say whether a score finds materials whose supply is at risk, or whether a stated bottleneck binds.</p>
+<p><span class="lab">Coding rules (fixed 25 Dec 2026 before counting)</span> Each chain's stage text is coded into operations from a fixed list: reserves, extraction, host-stream recovery, smelting or refining, chemical conversion or separation, component manufacture, qualification. (Magnet sintering is component manufacture.) Several operations named together are jointly required unless the text names alternatives. Each input field is coded to the operation its recorded source text describes. A stage is <b>direct</b> if an active input measures that operation for the material; <b>indirect</b> if an input measures a neighbouring operation of the same material, the neighbours being reserves-extraction, extraction-host recovery, host recovery-refining, refining-conversion and conversion-component, or if the traded form is the output of that operation; <b>unknown</b> if no input is direct and an input of unstated operation could be this one (extraction, refining or conversion); <b>absent</b> otherwise. A case with a known indirect input and a possibly direct unknown one is unknown.</p>
+<p><span class="lab">The five methods and their active inputs (from the scoring code)</span> Atlas index = 0.30 x mine share + 0.25 x refining share (export concentration where no refining figure exists) + 0.25 x export concentration + 0.20 x origin gap, cut by 0.4 x the end-of-life recycling rate. Entropy-TOPSIS = eight criteria with entropy weights: mine concentration, refining share (or mine concentration), export concentration, China's export share, origin gap, recycling, substitutability and governance of the miners. GeoPolRisk = mine concentration x governance of the producing countries. Simulated loss = miners failing with governance-based probabilities, cushioned by recycling and substitution. Supply response = Atlas index x a factor from the share of output recovered as a by-product. So the index, TOPSIS and the supply-response score read the same production fields and give identical stage verdicts on the 27 links; GeoPolRisk and the simulated loss read only the mine field. That is two stage families, not five independent judgements; the mechanism verdicts differ by method and are shown per method. The "mine" field is not always mining: for gallium it is recovered primary gallium (a host-recovery output), for germanium an estimate with no measured series.</p>
+<h2>From 1,856 cells to 27 links</h2>
+<figure class="fig"><svg aria-label="Sample flow from 1,856 cells to 27 links and 37 operations" role="img" viewbox="0 0 960 104">
+<rect fill="#eef4f3" height="96" rx="6" stroke="#0e7c74" width="148" x="0" y="2"></rect>
+<text class="big" x="10" y="30">1,856</text>
+<text class="ax row" x="10" y="48">material-chain cells</text>
+<text class="ax" x="10" y="64">32 scored materials x 58</text>
+<text class="ax" x="10" y="76">chain records</text>
+<rect fill="#eef4f3" height="96" rx="6" stroke="#0e7c74" width="148" x="160" y="2"></rect>
+<text class="big" x="170" y="30">51</text>
+<text class="ax row" x="170" y="48">chains name a limiting operation</text>
+<text class="ax" x="170" y="64">7 name none (diffuse or</text>
+<text class="ax" x="170" y="76">several) and are left out</text>
+<text class="ax" text-anchor="middle" x="154" y="52">→</text>
+<rect fill="#eef4f3" height="96" rx="6" stroke="#0e7c74" width="148" x="320" y="2"></rect>
+<text class="big" x="330" y="30">26</text>
+<text class="ax row" x="330" y="48">chains have a scored material taking part in it</text>
+<text class="ax" x="330" y="64">25 chains with an</text>
+<text class="ax" x="330" y="76">operation have none; 9 of</text>
+<text class="ax" x="330" y="88">them have a related link</text>
+<text class="ax" text-anchor="middle" x="314" y="52">→</text>
+<rect fill="#eef4f3" height="96" rx="6" stroke="#0e7c74" width="148" x="480" y="2"></rect>
+<text class="big" x="490" y="30">27</text>
+<text class="ax row" x="490" y="48">main links</text>
+<text class="ax" x="490" y="64">26 materials; 19 related</text>
+<text class="ax" x="490" y="76">links kept apart; 1,809</text>
+<text class="ax" x="490" y="88">cells with no documented</text>
+<text class="ax" x="490" y="100">link</text>
+<text class="ax" text-anchor="middle" x="474" y="52">→</text>
+<rect fill="#eef4f3" height="96" rx="6" stroke="#0e7c74" width="148" x="640" y="2"></rect>
+<text class="big" x="650" y="30">37</text>
+<text class="ax row" x="650" y="48">limiting operations</text>
+<text class="ax" x="650" y="64">one stage judgement each,</text>
+<text class="ax" x="650" y="76">per method</text>
+<text class="ax" text-anchor="middle" x="634" y="52">→</text>
+<rect fill="#eef4f3" height="96" rx="6" stroke="#0e7c74" width="148" x="800" y="2"></rect>
+<text class="big" x="810" y="30">27</text>
+<text class="ax row" x="810" y="48">mechanism judgements per method</text>
+<text class="ax" x="810" y="64">one per link, from the</text>
+<text class="ax" x="810" y="76">chain's primary mechanism</text>
+<text class="ax" text-anchor="middle" x="794" y="52">→</text>
+</svg><figcaption>Sample flow (observation, own coding). Main link: the scored material, or its identified form, is a feedstock, output or by-product of the chain's limiting operation.</figcaption></figure>
+<p><span class="lab">Why 27 of 1,856</span> Every cell of the 32 x 58 grid is accounted for below. A cell leaves the sample for one of two reasons fixed in the protocol: its chain names no single binding operation (224 cells), or its chain has an operation but no scored material takes part in it (800 cells). On the 26 remaining chains (832 cells) a cell is a main link only if the scored material, or its identified form, is a feedstock, output or by-product of the limiting operation: 20 are the material's own chain and 7 are another documented role. The candidate list in the blinded packet (366 cells where the material's name appears in the chain record) was built afterwards, on 27 December, as a lead for the second reader; it contains every link the first coder recorded, but it is not the selection rule. Unit: cells and links (observation, own coding).</p>
+<div class="tbl"><table><thead><tr><th>Step</th><th class="n">Cells</th><th class="n">Chains</th><th class="n">Main links</th><th class="n">Related</th><th class="n">Unresolved</th><th class="n">No documented link</th><th>Rule or reason</th></tr></thead><tbody>
+<tr><td>frame</td><td class="n">1,856</td><td class="n">58</td><td class="n">27</td><td class="n">19</td><td class="n">1</td><td class="n">1,809</td><td>32 scored materials x 58 chain records (every cell of the grid)</td></tr>
+<tr><td>out: chain names no single binding operation</td><td class="n">224</td><td class="n">7</td><td class="n">0</td><td class="n">5</td><td class="n">1</td><td class="n">218</td><td>diffuse chains or several alternatives with none named as binding: there is no operation to compare an input with</td></tr>
+<tr><td>out: chain has an operation but no scored material takes part in it</td><td class="n">800</td><td class="n">25</td><td class="n">0</td><td class="n">13</td><td class="n">0</td><td class="n">787</td><td>the materials limited by these chains are not among the 32 scored (indium, bismuth, rhenium, tellurium, sulfur, aluminium, zinc, tin and others)</td></tr>
+<tr><td>kept: chain has an operation and a scored material takes part in it</td><td class="n">832</td><td class="n">26</td><td class="n">27</td><td class="n">1</td><td class="n">0</td><td class="n">804</td><td>the 26 sample chains</td></tr>
+<tr><td>  main links: the material is the chain's own material</td><td class="n">20</td><td class="n">20</td><td class="n">20</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td>the chain record is the material's own chain and the material (or its scored form) is the output of the limiting operation</td></tr>
+<tr><td>  main links: another documented role</td><td class="n">7</td><td class="n">6</td><td class="n">7</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td>feedstock, by-product, co-product or mine supply of another chain's limiting operation</td></tr>
+<tr><td>check: candidate cells of the blinded packet (name screen built 27 Dec 2026, after the selection)</td><td class="n">366</td><td class="n">58</td><td class="n">27</td><td class="n">19</td><td class="n">1</td><td class="n">319</td><td>cells where the material name stem appears in the chain record; a lead for the second reader, not the selection rule; contains every first-coder link</td></tr>
+</tbody></table></div>
+<p>The 25 chains with a limiting operation but no scored material in it are mostly chains of materials outside the 32 scored (indium, bismuth, rhenium, tellurium, sulfur, aluminium, zinc, tin and others). They differ from the sample: 9 bind on by-product recovery and 5 on energy (thermodynamic), against 6 and 1 in the sample. The audit therefore under-represents by-product and energy-bound chains. Six scored materials have no main link: baryte (its own chain names no single operation), bauxite, coking coal, phosphorus and silicon (related links only), and feldspar (no chain record names it).</p>
+<div class="tbl"><table><thead><tr><th>Chain group</th><th class="n">Chains</th><th>Extraction or reserves only / both / downstream only</th><th>Primary mechanism</th><th>Confidence field</th><th class="n">Flagged for further research</th></tr></thead><tbody>
+<tr><td>main link</td><td class="n">26</td><td>6 / 4 / 16</td><td>capability 12, byproduct 6, geological 5, thermodynamic 1, policy 1, governance 1</td><td>estimate 24, measured 1, snapshot 1</td><td class="n">6</td></tr>
+<tr><td>operation, no scored material in it</td><td class="n">25</td><td>2 / 0 / 23</td><td>capability 9, byproduct 9, thermodynamic 5, fragility 1, governance 1</td><td>estimate 23, measured 2</td><td class="n">6</td></tr>
+<tr><td>no single operation</td><td class="n">7</td><td>0 / 0 / 0</td><td>diffuse 5, capability 2</td><td>estimate 4, measured 1, assessment 1, snapshot 1</td><td class="n">3</td></tr>
+</tbody></table></div>
+<details><summary>The six materials without a main link</summary><div class="tbl"><table><thead><tr><th>Material</th><th>Related links</th><th>Unresolved</th><th>Reason</th></tr></thead><tbody>
+<tr><td>baryte</td><td></td><td>baryte</td><td>own chain names no binding operation</td></tr>
+<tr><td>bauxite</td><td>aluminium (ore upstream of smelting)</td><td></td><td>related links only</td></tr>
+<tr><td>cokingcoal</td><td>steel (input to the blast furnace)</td><td></td><td>related links only</td></tr>
+<tr><td>feldspar</td><td></td><td></td><td>no chain record names it</td></tr>
+<tr><td>phosphorus</td><td>phosphate-food (elemental phosphorus is a different product)</td><td></td><td>related links only</td></tr>
+<tr><td>silicon</td><td>silicon-chip (low-purity silicon is not chip-fab capability); solar (silicon metal upstream of polysilicon and wafers)</td><td></td><td>related links only</td></tr>
+</tbody></table></div></details>
+<p>Two matches need a reason. Hafnium enters the zirconium chain because the chain binds on zirconium-hafnium separation and hafnium is the co-product that separation produces; the chain product is hafnium-free zirconium, so the match is a co-product match, not an exact one. Titanium enters the aerospace chain because the chain record says rotating engine parts need premium titanium sponge from qualified plants; the score covers unwrought titanium of any grade, so it is a narrower-grade match. Seven of the 27 links are of this kind (narrower grade or another role); the other 20 are exact.</p>
+<h2>The result</h2>
+<div class="tbl"><table><thead><tr><th>Stage family</th><th class="n">Links: every limiting operation direct</th><th class="n">Links: at least one direct</th><th class="n">Chains weighted equally</th><th class="n">Operations direct</th><th class="n">Operations direct, known cases</th><th class="n">Coding bound (unknowns non-direct to direct)</th></tr></thead><tbody>
+<tr><td>Atlas index, TOPSIS, supply response (mine + refining + trade inputs)</td><td class="n">15 to 16 of 27</td><td class="n">21 to 23 of 27</td><td class="n">14 to 15 of 26 (54% to 58%)</td><td class="n">22 of 37</td><td class="n">22 of 34 (65%)</td><td class="n">22 to 25 of 37</td></tr>
+<tr><td>GeoPolRisk, simulated loss (mine field only)</td><td class="n">7 to 8 of 27</td><td class="n">11 to 13 of 27</td><td class="n">6 to 7 of 26 (23% to 27%)</td><td class="n">11 of 37</td><td class="n">11 of 34 (32%)</td><td class="n">11 to 14 of 37</td></tr>
+</tbody></table></div>
+<p>Read the first column as the result: a link counts only if every operation its chain names is measured directly. Bounds come from the three unknown operations (titanium refining; hafnium conversion and refining) and are coding bounds, not a range of coverage. The operation count, 22 of 37, measures stage presence; it is a bare majority and is carried by extraction, which is measured directly in all 10 extraction operations of the sample. On known cases it is 22 of 34. For the mine-only methods, 11 of 37 and 11 of 34 known. 9 links name more than one operation; the protocol treats them as jointly required, and the "at least one" column gives the reading in which any one of them would do. Weighting each of the 26 chains equally gives 14 to 15 chains for the index family and 6 to 7 for the mine-only family.</p>
+<p><span class="lab">Units</span> Three units are used and are not interchangeable. A <b>link</b> is one scored material in one chain (27). An <b>operation</b> is one limiting operation of a link (37; 9 links name more than one). A <b>method-link evaluation</b> is one method's verdict on one link (5 x 27 = 135). The index, TOPSIS and the supply-response score read the same production fields and give identical stage verdicts on all 37 operations, so their three "15 to 16 of 27" are one result, not three validations; the same holds for the two mine-only methods. The 7 to 8 mine-only links are a subset of the index-family links, so across all five methods 15 to 16 unique links are fully direct.</p>
+<figure class="fig"><svg aria-label="Stage verdicts by operation for the two stage families" role="img" viewbox="0 0 960 288">
+<rect fill="#0e7c74" height="10" width="12" x="150" y="4"></rect><text class="ax row" x="166" y="13">direct</text>
+<rect fill="#7fb8b2" height="10" width="12" x="260" y="4"></rect><text class="ax row" x="276" y="13">indirect</text>
+<rect fill="#cfd6d4" height="10" width="12" x="370" y="4"></rect><text class="ax row" x="386" y="13">unknown</text>
+<rect fill="#15323a" height="10" width="12" x="480" y="4"></rect><text class="ax row" x="496" y="13">absent</text>
+<text class="ax row" font-weight="600" x="150" y="36">Atlas index, TOPSIS, supply response</text>
+<text class="ax row" text-anchor="end" x="140" y="59">extraction</text>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="150" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="164" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="178" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="192" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="206" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="220" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="234" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="248" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="262" y="46"><title>Atlas index, extraction: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="276" y="46"><title>Atlas index, extraction: direct</title></rect>
+<text class="ax" x="312" y="59">10 of 10 direct</text>
+<text class="ax row" text-anchor="end" x="140" y="85">reserves</text>
+<rect class="mk" data-m="Atlas index" data-op="reserves" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="150" y="72"><title>Atlas index, reserves: indirect</title></rect>
+<text class="ax" x="312" y="85">0 of 1 direct</text>
+<text class="ax row" text-anchor="end" x="140" y="111">host recovery</text>
+<rect class="mk" data-m="Atlas index" data-op="host recovery" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="150" y="98"><title>Atlas index, host recovery: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="host recovery" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="164" y="98"><title>Atlas index, host recovery: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="host recovery" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="178" y="98"><title>Atlas index, host recovery: indirect</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="host recovery" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="192" y="98"><title>Atlas index, host recovery: indirect</title></rect>
+<text class="ax" x="312" y="111">2 of 4 direct</text>
+<text class="ax row" text-anchor="end" x="140" y="137">refining</text>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="150" y="124"><title>Atlas index, refining: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="164" y="124"><title>Atlas index, refining: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="178" y="124"><title>Atlas index, refining: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="192" y="124"><title>Atlas index, refining: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="206" y="124"><title>Atlas index, refining: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="220" y="124"><title>Atlas index, refining: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="234" y="124"><title>Atlas index, refining: indirect</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="248" y="124"><title>Atlas index, refining: indirect</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="unknown" fill="#cfd6d4" height="16" rx="2" width="12" x="262" y="124"><title>Atlas index, refining: unknown</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="unknown" fill="#cfd6d4" height="16" rx="2" width="12" x="276" y="124"><title>Atlas index, refining: unknown</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="290" y="124"><title>Atlas index, refining: absent</title></rect>
+<text class="ax" x="312" y="137">6 of 11 direct</text>
+<text class="ax row" text-anchor="end" x="140" y="163">conversion</text>
+<rect class="mk" data-m="Atlas index" data-op="conversion" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="150" y="150"><title>Atlas index, conversion: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="conversion" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="164" y="150"><title>Atlas index, conversion: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="conversion" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="178" y="150"><title>Atlas index, conversion: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="conversion" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="192" y="150"><title>Atlas index, conversion: indirect</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="conversion" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="206" y="150"><title>Atlas index, conversion: indirect</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="conversion" data-v="unknown" fill="#cfd6d4" height="16" rx="2" width="12" x="220" y="150"><title>Atlas index, conversion: unknown</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="conversion" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="234" y="150"><title>Atlas index, conversion: absent</title></rect>
+<text class="ax" x="312" y="163">3 of 7 direct</text>
+<text class="ax row" text-anchor="end" x="140" y="189">component</text>
+<rect class="mk" data-m="Atlas index" data-op="component" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="150" y="176"><title>Atlas index, component: direct</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="component" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="164" y="176"><title>Atlas index, component: indirect</title></rect>
+<rect class="mk" data-m="Atlas index" data-op="component" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="178" y="176"><title>Atlas index, component: absent</title></rect>
+<text class="ax" x="312" y="189">1 of 3 direct</text>
+<text class="ax row" text-anchor="end" x="140" y="215">qualification</text>
+<rect class="mk" data-m="Atlas index" data-op="qualification" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="150" y="202"><title>Atlas index, qualification: absent</title></rect>
+<text class="ax" x="312" y="215">0 of 1 direct</text>
+<text class="ax row" font-weight="600" x="150" y="242">all operations: 22 of 37 direct</text>
+<text class="ax row" font-weight="600" x="560" y="36">GeoPolRisk, simulated loss</text>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="560" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="574" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="588" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="602" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="616" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="630" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="644" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="658" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="672" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="extraction" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="686" y="46"><title>GeoPolRisk, extraction: direct</title></rect>
+<text class="ax" x="722" y="59">10 of 10 direct</text>
+<rect class="mk" data-m="GeoPolRisk" data-op="reserves" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="560" y="72"><title>GeoPolRisk, reserves: indirect</title></rect>
+<text class="ax" x="722" y="85">0 of 1 direct</text>
+<rect class="mk" data-m="GeoPolRisk" data-op="host recovery" data-v="direct" fill="#0e7c74" height="16" rx="2" width="12" x="560" y="98"><title>GeoPolRisk, host recovery: direct</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="host recovery" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="574" y="98"><title>GeoPolRisk, host recovery: indirect</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="host recovery" data-v="indirect" fill="#7fb8b2" height="16" rx="2" width="12" x="588" y="98"><title>GeoPolRisk, host recovery: indirect</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="host recovery" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="602" y="98"><title>GeoPolRisk, host recovery: absent</title></rect>
+<text class="ax" x="722" y="111">1 of 4 direct</text>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="unknown" fill="#cfd6d4" height="16" rx="2" width="12" x="560" y="124"><title>GeoPolRisk, refining: unknown</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="unknown" fill="#cfd6d4" height="16" rx="2" width="12" x="574" y="124"><title>GeoPolRisk, refining: unknown</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="588" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="602" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="616" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="630" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="644" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="658" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="672" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="686" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="refining" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="700" y="124"><title>GeoPolRisk, refining: absent</title></rect>
+<text class="ax" x="722" y="137">0 of 11 direct</text>
+<rect class="mk" data-m="GeoPolRisk" data-op="conversion" data-v="unknown" fill="#cfd6d4" height="16" rx="2" width="12" x="560" y="150"><title>GeoPolRisk, conversion: unknown</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="conversion" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="574" y="150"><title>GeoPolRisk, conversion: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="conversion" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="588" y="150"><title>GeoPolRisk, conversion: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="conversion" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="602" y="150"><title>GeoPolRisk, conversion: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="conversion" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="616" y="150"><title>GeoPolRisk, conversion: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="conversion" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="630" y="150"><title>GeoPolRisk, conversion: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="conversion" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="644" y="150"><title>GeoPolRisk, conversion: absent</title></rect>
+<text class="ax" x="722" y="163">0 of 7 direct</text>
+<rect class="mk" data-m="GeoPolRisk" data-op="component" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="560" y="176"><title>GeoPolRisk, component: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="component" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="574" y="176"><title>GeoPolRisk, component: absent</title></rect>
+<rect class="mk" data-m="GeoPolRisk" data-op="component" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="588" y="176"><title>GeoPolRisk, component: absent</title></rect>
+<text class="ax" x="722" y="189">0 of 3 direct</text>
+<rect class="mk" data-m="GeoPolRisk" data-op="qualification" data-v="absent" fill="#15323a" height="16" rx="2" width="12" x="560" y="202"><title>GeoPolRisk, qualification: absent</title></rect>
+<text class="ax" x="722" y="215">0 of 1 direct</text>
+<text class="ax row" font-weight="600" x="560" y="242">all operations: 11 of 37 direct</text>
+<text class="ax" x="150" y="276">Unit: one limiting operation of one main link. Denominator: 37 operations of 27 links, the same for every method.</text>
+</svg><figcaption>Stage verdicts, one square per limiting operation; the printed totals are computed from the same verdict rows. Observation (own coding). Unknown is shown apart, never as zero.</figcaption></figure>
+<p>Beyond extraction, coverage depends on whether a material has a sourced figure for that operation. For the index family, 3 conversion operations (lithium, magnets, manganese) and 1 component operation (graphite) are direct; no qualification operation is. Under a stricter rule, which requires the input's own source text to name the operation or its product at the grade the chain names, only manganese of those four survives: the lithium and magnet figures are recorded only as "IEA 2026", and the graphite figure covers spherical natural graphite while the chain names synthetic anode material too. Across all operations, 14 of the 22 index-family direct calls survive that rule. A country share at the right operation still leaves plants, capacity, grade and energy unmeasured; that is the mechanism test below.</p>
+<h2>The constraint itself</h2>
+<div class="tbl"><table><thead><tr><th>Primary mechanism of the chain</th><th class="n">Chains</th><th class="n">Links</th><th>Chains</th></tr></thead><tbody>
+<tr><td>capability</td><td class="n">12</td><td class="n">12</td><td>aerospace, antimony, beryllium, copper, fluorine, graphite, lithium, magnet, manganese, titanium, tungsten, zirconium</td></tr>
+<tr><td>byproduct</td><td class="n">6</td><td class="n">6</td><td>arsenic, cobalt, gallium, germanium, helium, vanadium</td></tr>
+<tr><td>geological</td><td class="n">5</td><td class="n">6</td><td>boron, pgm-catalyst, phosphate-food, steel-alloys, strontium</td></tr>
+<tr><td>governance</td><td class="n">1</td><td class="n">1</td><td>tantalum</td></tr>
+<tr><td>policy</td><td class="n">1</td><td class="n">1</td><td>nickel</td></tr>
+<tr><td>thermodynamic</td><td class="n">1</td><td class="n">1</td><td>magnesium</td></tr>
+<tr><td>all</td><td class="n">26</td><td class="n">27</td><td></td></tr>
+</tbody></table></div>
+<p>The 26 chains bind on capability (12), by-product recovery (6), geology (5), energy (magnesium), policy (nickel) and governance (tantalum). No input of any method measures capacity, qualification, know-how, recovery yield or the energy a process needs. The protocol, fixed before counting, credits two proxies as direct: the by-product share in the supply-response score for by-product chains (6 links), and producers' country governance for the one governance chain (tantalum, 1 link, in TOPSIS, GeoPolRisk and the simulated loss). The strict rule treats both alike: the by-product share measures dependence on a host, not the recovery yield; a country governance index is not due diligence of the specific mines and smelters. Under it, every method has 0 direct. Qualification is a separate operation, not physical processing; the one qualification chain (aero-engine titanium) is absent in every method under both rules. Its stage text, "Qualified engine parts and supply", rests on qualified sponge plants; coding it as sponge refining plus qualification adds one unknown operation (index family 22 to 26 of 38) and changes no link result.</p>
+<div class="tbl"><table><thead><tr><th>Method</th><th class="n">Protocol rule (as fixed): direct / indirect / absent</th><th class="n">Strict rule</th><th class="n">Broad rule (boron reserve field read as geology)</th></tr></thead><tbody>
+<tr><td>Atlas index</td><td class="n">0 / 6 / 21</td><td class="n">0 / 6 / 21</td><td class="n">1 / 5 / 21</td></tr>
+<tr><td>Entropy-TOPSIS</td><td class="n">1 / 7 / 19</td><td class="n">0 / 8 / 19</td><td class="n">2 / 6 / 19</td></tr>
+<tr><td>GeoPolRisk</td><td class="n">1 / 7 / 19</td><td class="n">0 / 8 / 19</td><td class="n">1 / 7 / 19</td></tr>
+<tr><td>Simulated loss</td><td class="n">1 / 7 / 19</td><td class="n">0 / 8 / 19</td><td class="n">1 / 7 / 19</td></tr>
+<tr><td>Supply response</td><td class="n">6 / 6 / 15</td><td class="n">0 / 12 / 15</td><td class="n">7 / 5 / 15</td></tr>
+</tbody></table></div>
+<p><span class="lab">Stage and mechanism together</span> The strict zero is one reading, not the only one. The protocol rule, fixed on 25 December before any count, gives 9 direct calls in 135 method-link evaluations, on 7 unique links: the supply-response score's by-product share on the 6 by-product chains (arsenic, cobalt, gallium, germanium, helium, vanadium) and producer governance on the tantalum chain in TOPSIS, GeoPolRisk and the simulated loss. The broad rule, added after the first results were seen, reads boron's reserve field as geology and gives 12 (8 links). The strict rule, also added after the first results were seen, gives 0. A link with every limiting operation measured directly and its constraint measured directly occurs in 6 method-link evaluations on 4 links under the protocol rule (cobalt, gallium and helium in the supply-response score; tantalum in three methods) and in 0 under the strict rule. All three rules are coding choices; none is a measurement of whether the constraint binds. Observation (own coding).</p>
+<div class="tbl"><table><thead><tr><th>Method</th><th>Stage family</th><th class="n">Links: every limiting operation direct (of 27)</th><th class="n">Mechanism direct: strict / protocol / broad (links of 27)</th><th class="n">Both: every operation direct and mechanism direct (strict / protocol / broad)</th></tr></thead><tbody>
+<tr><td>Atlas index</td><td>mine + refining + trade</td><td class="n">15 to 16 of 27</td><td class="n">0 / 0 / 1</td><td class="n">0 / 0 / 0</td></tr>
+<tr><td>Entropy-TOPSIS</td><td>mine + refining + trade</td><td class="n">15 to 16 of 27</td><td class="n">0 / 1 / 2</td><td class="n">0 / 1 / 1</td></tr>
+<tr><td>Supply response</td><td>mine + refining + trade</td><td class="n">15 to 16 of 27</td><td class="n">0 / 6 / 7</td><td class="n">0 / 3 / 3</td></tr>
+<tr><td>GeoPolRisk</td><td>mine only</td><td class="n">7 to 8 of 27</td><td class="n">0 / 1 / 1</td><td class="n">0 / 1 / 1</td></tr>
+<tr><td>Simulated loss</td><td>mine only</td><td class="n">7 to 8 of 27</td><td class="n">0 / 1 / 1</td><td class="n">0 / 1 / 1</td></tr>
+<tr><td>all five, method-link evaluations</td><td></td><td class="n">per method, not summed</td><td class="n">0 / 9 / 12 of 135</td><td class="n">0 / 6 / 6 of 135</td></tr>
+<tr><td>all five, unique links</td><td></td><td class="n">15 to 16 of 27</td><td class="n">0 / 7 / 8 of 27</td><td class="n">0 / 4 / 4 of 27</td></tr>
+</tbody></table></div>
+<figure class="fig"><svg aria-label="Mechanism verdicts by method under the protocol rule and the strict rule" role="img" viewbox="0 0 960 320">
+<rect fill="#0e7c74" height="10" width="12" x="200" y="4"></rect><text class="ax row" x="216" y="13">direct</text>
+<rect fill="#7fb8b2" height="10" width="12" x="310" y="4"></rect><text class="ax row" x="326" y="13">indirect</text>
+<rect fill="#15323a" height="10" width="12" x="420" y="4"></rect><text class="ax row" x="436" y="13">absent</text>
+<text class="ax row" text-anchor="end" x="190" y="43">Atlas index, protocol rule</text>
+<rect fill="#7fb8b2" height="16" width="124.4" x="200.0" y="30"><title>Atlas index, protocol rule, indirect: 6 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="262.2" y="42">6</text>
+<rect fill="#15323a" height="16" width="435.6" x="324.4" y="30"><title>Atlas index, protocol rule, absent: 21 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="542.2" y="42">21</text>
+<text class="ax" x="770" y="43">direct 0 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="69">Atlas index, strict rule</text>
+<rect fill="#7fb8b2" height="16" width="124.4" x="200.0" y="56"><title>Atlas index, strict rule, indirect: 6 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="262.2" y="68">6</text>
+<rect fill="#15323a" height="16" width="435.6" x="324.4" y="56"><title>Atlas index, strict rule, absent: 21 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="542.2" y="68">21</text>
+<text class="ax" x="770" y="69">direct 0 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="95">Entropy-TOPSIS, protocol rule</text>
+<rect fill="#0e7c74" height="16" width="20.7" x="200.0" y="82"><title>Entropy-TOPSIS, protocol rule, direct: 1 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="210.4" y="94">1</text>
+<rect fill="#7fb8b2" height="16" width="145.2" x="220.7" y="82"><title>Entropy-TOPSIS, protocol rule, indirect: 7 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="293.3" y="94">7</text>
+<rect fill="#15323a" height="16" width="394.1" x="365.9" y="82"><title>Entropy-TOPSIS, protocol rule, absent: 19 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="563.0" y="94">19</text>
+<text class="ax" x="770" y="95">direct 1 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="121">Entropy-TOPSIS, strict rule</text>
+<rect fill="#7fb8b2" height="16" width="165.9" x="200.0" y="108"><title>Entropy-TOPSIS, strict rule, indirect: 8 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="283.0" y="120">8</text>
+<rect fill="#15323a" height="16" width="394.1" x="365.9" y="108"><title>Entropy-TOPSIS, strict rule, absent: 19 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="563.0" y="120">19</text>
+<text class="ax" x="770" y="121">direct 0 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="147">GeoPolRisk, protocol rule</text>
+<rect fill="#0e7c74" height="16" width="20.7" x="200.0" y="134"><title>GeoPolRisk, protocol rule, direct: 1 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="210.4" y="146">1</text>
+<rect fill="#7fb8b2" height="16" width="145.2" x="220.7" y="134"><title>GeoPolRisk, protocol rule, indirect: 7 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="293.3" y="146">7</text>
+<rect fill="#15323a" height="16" width="394.1" x="365.9" y="134"><title>GeoPolRisk, protocol rule, absent: 19 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="563.0" y="146">19</text>
+<text class="ax" x="770" y="147">direct 1 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="173">GeoPolRisk, strict rule</text>
+<rect fill="#7fb8b2" height="16" width="165.9" x="200.0" y="160"><title>GeoPolRisk, strict rule, indirect: 8 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="283.0" y="172">8</text>
+<rect fill="#15323a" height="16" width="394.1" x="365.9" y="160"><title>GeoPolRisk, strict rule, absent: 19 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="563.0" y="172">19</text>
+<text class="ax" x="770" y="173">direct 0 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="199">Simulated loss, protocol rule</text>
+<rect fill="#0e7c74" height="16" width="20.7" x="200.0" y="186"><title>Simulated loss, protocol rule, direct: 1 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="210.4" y="198">1</text>
+<rect fill="#7fb8b2" height="16" width="145.2" x="220.7" y="186"><title>Simulated loss, protocol rule, indirect: 7 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="293.3" y="198">7</text>
+<rect fill="#15323a" height="16" width="394.1" x="365.9" y="186"><title>Simulated loss, protocol rule, absent: 19 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="563.0" y="198">19</text>
+<text class="ax" x="770" y="199">direct 1 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="225">Simulated loss, strict rule</text>
+<rect fill="#7fb8b2" height="16" width="165.9" x="200.0" y="212"><title>Simulated loss, strict rule, indirect: 8 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="283.0" y="224">8</text>
+<rect fill="#15323a" height="16" width="394.1" x="365.9" y="212"><title>Simulated loss, strict rule, absent: 19 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="563.0" y="224">19</text>
+<text class="ax" x="770" y="225">direct 0 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="251">Supply response, protocol rule</text>
+<rect fill="#0e7c74" height="16" width="124.4" x="200.0" y="238"><title>Supply response, protocol rule, direct: 6 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="262.2" y="250">6</text>
+<rect fill="#7fb8b2" height="16" width="124.4" x="324.4" y="238"><title>Supply response, protocol rule, indirect: 6 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="386.7" y="250">6</text>
+<rect fill="#15323a" height="16" width="311.1" x="448.9" y="238"><title>Supply response, protocol rule, absent: 15 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="604.4" y="250">15</text>
+<text class="ax" x="770" y="251">direct 6 of 27</text>
+<text class="ax row" text-anchor="end" x="190" y="277">Supply response, strict rule</text>
+<rect fill="#7fb8b2" height="16" width="248.9" x="200.0" y="264"><title>Supply response, strict rule, indirect: 12 of 27</title></rect>
+<text class="ax" style="fill:#15323a" text-anchor="middle" x="324.4" y="276">12</text>
+<rect fill="#15323a" height="16" width="311.1" x="448.9" y="264"><title>Supply response, strict rule, absent: 15 of 27</title></rect>
+<text class="ax" style="fill:#fff" text-anchor="middle" x="604.4" y="276">15</text>
+<text class="ax" x="770" y="277">direct 0 of 27</text>
+<text class="ax" x="200" y="308">Unit: one main link (its chain's primary mechanism). Denominator: 27 links.</text>
+</svg><figcaption>Mechanism verdicts by method under the protocol and the strict rule (observation, own coding). The broad rule differs from the protocol only for boron, whose refining field is a reserve estimate.</figcaption></figure>
+<p>Boron is the one material with a reserve input: its "refining" field is a company estimate of Turkey's share of world borate reserves, used by the index, TOPSIS and the supply-response score as if it were refining. The protocol rationale "no reserve input" was wrong for boron and is corrected; the verdict stays indirect under the protocol, and reading that field as a measure of geological concentration (broad rule) gives one direct mechanism for those three methods. Boron is the only geological chain with such a field.</p>
+<h2>How far the count depends on the coding</h2>
+<div class="tbl"><table><thead><tr><th>Coding or selection</th><th class="n">Links / operations</th><th class="n">Index family: operations direct</th><th class="n">Index family: links all direct</th><th class="n">Index family: links one direct</th><th class="n">Mine-only: operations direct</th><th class="n">Mine-only: links all direct</th></tr></thead><tbody>
+<tr><td>headline coding</td><td class="n">27 / 37</td><td class="n">22 to 25</td><td class="n">15 to 16 of 27</td><td class="n">21 to 23 of 27</td><td class="n">11 to 14</td><td class="n">7 to 8 of 27</td></tr>
+<tr><td>first run, before the post-run decision on the BGS fields</td><td class="n">27 / 37</td><td class="n">21 to 25</td><td class="n">15 to 16 of 27</td><td class="n">20 to 23 of 27</td><td class="n">11 to 14</td><td class="n">7 to 8 of 27</td></tr>
+<tr><td>six BGS fields read from source text (lower bound of that decision)</td><td class="n">27 / 37</td><td class="n">17 to 25</td><td class="n">11 to 16 of 27</td><td class="n">17 to 23 of 27</td><td class="n">11 to 14</td><td class="n">7 to 8 of 27</td></tr>
+<tr><td>every field read from its source text alone (blind to label)</td><td class="n">27 / 37</td><td class="n">15 to 27</td><td class="n">10 to 17 of 27</td><td class="n">15 to 23 of 27</td><td class="n">11 to 14</td><td class="n">7 to 8 of 27</td></tr>
+<tr><td>unknown refining fields read by value match</td><td class="n">27 / 37</td><td class="n">23 to 25</td><td class="n">15 to 16 of 27</td><td class="n">22 to 23 of 27</td><td class="n">11 to 14</td><td class="n">7 to 8 of 27</td></tr>
+<tr><td>whole materials with an unknown dropped (the first-run sensitivity)</td><td class="n">23 / 30</td><td class="n">21 to 21</td><td class="n">15 of 23</td><td class="n">20 of 23</td><td class="n">11 to 11</td><td class="n">7 of 23</td></tr>
+<tr><td>exact material and grade matches only</td><td class="n">20 / 28</td><td class="n">17 to 18</td><td class="n">11 of 20</td><td class="n">17 to 18 of 20</td><td class="n">10 to 11</td><td class="n">7 of 20</td></tr>
+<tr><td>main and related links</td><td class="n">41 / 51</td><td class="n">25 to 28</td><td class="n">18 to 19 of 41</td><td class="n">24 to 26 of 41</td><td class="n">11 to 14</td><td class="n">7 to 8 of 41</td></tr>
+<tr><td>related links only</td><td class="n">14 / 14</td><td class="n">3 to 3</td><td class="n">3 of 14</td><td class="n">3 of 14</td><td class="n">0 to 0</td><td class="n">0 of 14</td></tr>
+<tr><td>chain judgement not an "estimate"</td><td class="n">3 / 3</td><td class="n">2 to 2</td><td class="n">2 of 3</td><td class="n">2 of 3</td><td class="n">2 to 2</td><td class="n">2 of 3</td></tr>
+<tr><td>chains not flagged for further research</td><td class="n">20 / 28</td><td class="n">18 to 21</td><td class="n">12 to 13 of 20</td><td class="n">17 to 19 of 20</td><td class="n">8 to 11</td><td class="n">4 to 5 of 20</td></tr>
+<tr><td>cobalt and lithium chains removed</td><td class="n">25 / 34</td><td class="n">19 to 22</td><td class="n">13 to 14 of 25</td><td class="n">19 to 21 of 25</td><td class="n">10 to 13</td><td class="n">7 to 8 of 25</td></tr>
+<tr><td>PGM chain counted once (platinum only)</td><td class="n">26 / 36</td><td class="n">21 to 24</td><td class="n">14 to 15 of 26</td><td class="n">20 to 22 of 26</td><td class="n">10 to 13</td><td class="n">6 to 7 of 26</td></tr>
+<tr><td>EU supplier stage in the 8 conflicting links</td><td class="n">27 / 37</td><td class="n">21 to 27</td><td class="n">14 to 18 of 27</td><td class="n">20 to 25 of 27</td><td class="n">13 to 16</td><td class="n">9 to 10 of 27</td></tr>
+<tr><td>aerospace: sponge refining + qualification</td><td class="n">27 / 38</td><td class="n">22 to 26</td><td class="n">15 to 16 of 27</td><td class="n">21 to 24 of 27</td><td class="n">11 to 14</td><td class="n">7 to 8 of 27</td></tr>
+</tbody></table></div>
+<p>One decision was taken after the first run (25 Dec 2026, 18:07). The recorded source text of six refining fields says only "BGS World Mineral Statistics 2024, share of N reporting countries"; the Atlas script that builds these fields names the series. The decision used that series name for arsenic and bauxite, which moved the index family from 21 to 22 of 37; the four other BGS metals were already coded refining in the first run. Reading all six from their source text alone, as the coding rule says, gives 17 of 37 (arsenic, cobalt, copper, magnesium and nickel each lose a direct call) and 11 to 16 of 27 links fully direct. Applying the same source check to every input gives 15 of 37, with 12 unknown, and 10 to 17 of 27 links. Both are reported as lower readings of the same evidence; the decision stays a post-run decision.</p>
+<details><summary>The six BGS fields, before and after</summary><div class="tbl"><table><thead><tr><th>Material</th><th>Recorded source text</th><th>Series named by the build script</th><th>First run</th><th>After the decision (headline)</th><th>Source text alone</th><th>Index-family verdicts that change</th></tr></thead><tbody>
+<tr><td>arsenic</td><td>BGS World Mineral Statistics 2024, share of 6 reporting countries</td><td>arsenic, white (trioxide)</td><td>unknown</td><td>host recovery</td><td>unknown</td><td>arsenic host recovery: direct -&gt; indirect; arsenic refining: indirect -&gt; unknown</td></tr>
+<tr><td>bauxite</td><td>BGS World Mineral Statistics 2024, share of 22 reporting countries</td><td>alumina</td><td>unknown</td><td>refining</td><td>unknown</td><td></td></tr>
+<tr><td>cobalt</td><td>BGS World Mineral Statistics 2024, share of 12 reporting countries</td><td>cobalt, refined</td><td>refining</td><td>refining</td><td>unknown</td><td>cobalt extraction: direct -&gt; direct; cobalt refining: direct -&gt; unknown</td></tr>
+<tr><td>copper</td><td>BGS World Mineral Statistics 2024, share of 40 reporting countries</td><td>copper, refined</td><td>refining</td><td>refining</td><td>unknown</td><td>copper refining: direct -&gt; unknown</td></tr>
+<tr><td>magnesium</td><td>BGS World Mineral Statistics 2024, share of 6 reporting countries</td><td>magnesium metal, primary</td><td>refining</td><td>refining</td><td>unknown</td><td>magnesium refining: direct -&gt; unknown</td></tr>
+<tr><td>nickel</td><td>BGS World Mineral Statistics 2024, share of 21 reporting countries</td><td>nickel, smelter/refinery</td><td>refining</td><td>refining</td><td>unknown</td><td>nickel refining: direct -&gt; unknown</td></tr>
+</tbody></table></div></details>
+<p>Other selections: exact matches only give 17 of 28 operations and 11 of 20 links; adding the 14 related links that reach a chain with an operation gives 25 of 51 (the related links alone: 3 of 14). Only 3 links rest on a chain judgement not labelled "estimate" (platinum, palladium, phosphate), too few for a rate. Dropping whole materials that have any unknown verdict (the first-run sensitivity, 21 of 30) removes germanium, hafnium and titanium and one direct call with them; it is not the same as excluding the 3 unknown operations (22 of 34).</p>
+<h2>The six refining fields with no stated operation</h2>
+<div class="tbl"><table><thead><tr><th>Material</th><th>Recorded source text</th><th>Basis</th><th>Value-match reading</th><th>Evidence (Atlas records)</th><th>Main links</th></tr></thead><tbody>
+<tr><td>hafnium</td><td>EU CRM 2023</td><td>dataset (basis not stated)</td><td>unknown</td><td>FR 49, US 44 (EU CRM 2023); no Atlas record names the operation; zirconium chain record: "no agency publishes its output by country"</td><td>zirconium</td></tr>
+<tr><td>niobium</td><td>No source recorded for this figure, and it cannot be sourced from BGS: BGS publishes "tantalum and niobium minerals" as ONE combined ore series (Brazil 94% of i</td><td>none (no source recorded)</td><td>refining</td><td>value 88 (Brazil) equals the Atlas refining table, row niobium: reported BRA 88, form "ferro-niobium" (curated IEA GCMO 2025 + USGS)</td><td>steel-alloys</td></tr>
+<tr><td>palladium</td><td>No source recorded for this figure, and it cannot be sourced from BGS: BGS publishes the platinum-group metals as ONE combined mine series (South Africa 52%, 20</td><td>none (no source recorded)</td><td>extraction</td><td>value 40 (Russia) is one point from the mine field (RU 41) and the PGM chain record "41% (Russia) of palladium mine output"; near match only</td><td>pgm-catalyst</td></tr>
+<tr><td>phosphorus</td><td>EU CRM 2023</td><td>dataset (basis not stated)</td><td>unknown</td><td>CN 78 (EU CRM 2023); no Atlas record names the operation</td><td>(no main link)</td></tr>
+<tr><td>platinum</td><td>No source recorded for this figure, and it cannot be sourced from BGS: BGS publishes the platinum-group metals as ONE combined mine series (South Africa 52%, 20</td><td>none (no source recorded)</td><td>extraction</td><td>value 70 (South Africa) equals the mine field (ZA 70) and the PGM chain record "70% of platinum ... mine output (2024)"</td><td>pgm-catalyst</td></tr>
+<tr><td>silicon</td><td>USGS MCS 2024</td><td>dataset (basis not stated)</td><td></td><td>coded refining in the protocol from outside knowledge; under the source-text rule it is unknown like titanium</td><td>(no main link)</td></tr>
+<tr><td>titanium</td><td>USGS MCS 2024</td><td>dataset (basis not stated)</td><td>refining</td><td>value 67 (China) equals "China produced 67% of the sponge in 2024 on USGS estimates" (titanium chain record); countries CN, JP, RU, KZ, SA are sponge producers, not TiO2 miners (mine field: CN, MZ, ZA, AU, CA, NO)</td><td>aerospace; titanium</td></tr>
+</tbody></table></div>
+<p>Six refining fields have no stated operation: three with no source recorded (niobium, palladium, platinum) and three whose source names no operation (hafnium, phosphorus, titanium). They produce only three unknown verdicts per method because platinum, palladium and niobium enter chains limited at extraction, which the mine field already measures directly. Their stored values can be matched to other Atlas records: titanium's 67% equals the titanium chain's sponge share and its countries are sponge producers; niobium's 88% equals the Atlas's ferro-niobium figure; platinum's equals its mine share. These are readings, not sources, and move the index family to at most 23 of 37. Silicon has the same source text as titanium ("USGS MCS 2024") but was coded refining; it has no main link, so no count moves.</p>
+<h2>Which inputs earn the direct calls</h2>
+<p>Of the 22 index-family direct calls, 10 rest on at least one input recorded as measured; the rest rest on estimates (antimony, gallium, germanium, graphite, manganese), on shares of BGS reporting countries (arsenic, cobalt refining, copper, magnesium, nickel) or on IEA figures with no basis stated (lithium, magnets). Where the index can be split (it is a weighted sum), the inputs that are direct for the limiting operation supply a known share of the score: for beryllium, first in the index, 46% of its score comes from the mine and "refining" fields, both of which measure mining; its conversion to hydroxide is reached only by the export concentration of beryllium metal, indirectly. TOPSIS, GeoPolRisk and the simulated loss cannot be split this way.</p>
+<details><summary>Every direct call, its input and basis</summary><div class="tbl"><table><thead><tr><th>Link</th><th>Operation</th><th>Input that earns the direct call</th><th>Basis of that input</th><th>Source text names the operation</th><th>Grade</th><th>Survives the strict rule</th></tr></thead><tbody>
+<tr><td>antimony, antimony</td><td>refining</td><td>refining share</td><td>estimate</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>arsenic, arsenic</td><td>host recovery</td><td>refining share</td><td>reporters (share of reporting countries)</td><td>no</td><td></td><td>no</td></tr>
+<tr><td>beryllium, beryllium</td><td>extraction</td><td>mine share &amp; refining share</td><td>measured &amp; measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>boron, boron</td><td>extraction</td><td>mine share</td><td>measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>cobalt, cobalt</td><td>extraction</td><td>mine share</td><td>measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>cobalt, cobalt</td><td>refining</td><td>refining share</td><td>reporters (share of reporting countries)</td><td>no</td><td></td><td>no</td></tr>
+<tr><td>copper, copper</td><td>refining</td><td>refining share</td><td>reporters (share of reporting countries)</td><td>no</td><td></td><td>no</td></tr>
+<tr><td>gallium, gallium</td><td>host recovery</td><td>mine share</td><td>estimate</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>germanium, germanium</td><td>refining</td><td>refining share</td><td>estimate (interval of two dated anchors; high end a 3-reporter share)</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>graphite, graphite</td><td>component</td><td>refining share</td><td>estimate</td><td>yes</td><td>source names spherical / coated natural graphite; the chain names spherical and synthetic anode material</td><td>no</td></tr>
+<tr><td>helium, helium</td><td>extraction</td><td>mine share</td><td>measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>lithium, lithium</td><td>conversion</td><td>refining share</td><td>dataset (basis not stated)</td><td>no</td><td></td><td>no</td></tr>
+<tr><td>magnesium, magnesium</td><td>refining</td><td>refining share</td><td>reporters (share of reporting countries)</td><td>no</td><td></td><td>no</td></tr>
+<tr><td>magnets, magnet</td><td>conversion</td><td>refining share</td><td>dataset (basis not stated)</td><td>no</td><td></td><td>no</td></tr>
+<tr><td>manganese, manganese</td><td>conversion</td><td>refining share</td><td>estimate</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>nickel, nickel</td><td>refining</td><td>refining share</td><td>reporters (share of reporting countries)</td><td>no</td><td></td><td>no</td></tr>
+<tr><td>platinum, pgm-catalyst</td><td>extraction</td><td>mine share</td><td>measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>palladium, pgm-catalyst</td><td>extraction</td><td>mine share</td><td>measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>niobium, steel-alloys</td><td>extraction</td><td>mine share</td><td>measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>strontium, strontium</td><td>extraction</td><td>mine share &amp; refining share</td><td>reporters (share of reporting countries) &amp; measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>tantalum, tantalum</td><td>extraction</td><td>mine share &amp; refining share</td><td>measured &amp; measured</td><td>yes</td><td></td><td>yes</td></tr>
+<tr><td>tungsten, tungsten</td><td>extraction</td><td>mine share &amp; refining share</td><td>measured &amp; measured</td><td>yes</td><td></td><td>yes</td></tr>
+</tbody></table></div></details>
+<h2>Ranks</h2>
+<p>Descriptive only; the top ten has 7 to 10 links per method, so one changed code moves a cell. Under the index, the top ten has every limiting operation direct in 5 of 8 links and ranks 11 to 32 in 10 to 11 of 19; under TOPSIS the order is the other way (3 to 4 of 7, against 12 of 20). Split by kind of link, the 7 extraction- or reserve-limited links are fully direct in 6 for both families (the exception is phosphate reserves); the 20 links with a downstream operation are fully direct in 9 to 10 for the index family and 1 to 2 for the mine-only family, at any rank. A caution rather than a result of this table: a low rank says nothing about safety.</p>
+<div class="tbl"><table><thead><tr><th>Method</th><th class="n">All links: top ten</th><th class="n">All links: ranks 11-32</th><th class="n">Extraction-limited: top ten</th><th class="n">Extraction-limited: 11-32</th><th class="n">Downstream: top ten</th><th class="n">Downstream: 11-32</th></tr></thead><tbody>
+<tr><td>Atlas index</td><td class="n">5 of 8</td><td class="n">10 to 11 of 19</td><td class="n">2 of 2</td><td class="n">4 of 5</td><td class="n">3 of 6</td><td class="n">6 to 7 of 14</td></tr>
+<tr><td>Entropy-TOPSIS</td><td class="n">3 to 4 of 7</td><td class="n">12 of 20</td><td class="n">1 of 1</td><td class="n">5 of 6</td><td class="n">2 to 3 of 6</td><td class="n">7 of 14</td></tr>
+<tr><td>GeoPolRisk</td><td class="n">2 of 8</td><td class="n">5 to 6 of 19</td><td class="n">1 of 1</td><td class="n">5 of 6</td><td class="n">1 of 7</td><td class="n">0 to 1 of 13</td></tr>
+<tr><td>Simulated loss</td><td class="n">3 of 8</td><td class="n">4 to 5 of 19</td><td class="n">2 of 2</td><td class="n">4 of 5</td><td class="n">1 of 6</td><td class="n">0 to 1 of 14</td></tr>
+<tr><td>Supply response</td><td class="n">6 of 10</td><td class="n">9 to 10 of 17</td><td class="n">2 of 2</td><td class="n">4 of 5</td><td class="n">4 of 8</td><td class="n">5 to 6 of 12</td></tr>
+</tbody></table></div>
+<details><summary>By rank band, all 32 published ranks</summary><div class="tbl"><table><thead><tr><th>Method</th><th>Ranks 1-10: materials with a main link; links all direct</th><th>Ranks 11-20</th><th>Ranks 21-32</th></tr></thead><tbody>
+<tr><td>Atlas index</td><td>8 of 10 have a main link; 5 of 8</td><td>10 of 10 have a main link; 5 of 11</td><td>8 of 12 have a main link; 5 to 6 of 8</td></tr>
+<tr><td>Entropy-TOPSIS</td><td>7 of 10 have a main link; 3 to 4 of 7</td><td>8 of 10 have a main link; 3 of 9</td><td>11 of 12 have a main link; 9 of 11</td></tr>
+<tr><td>GeoPolRisk</td><td>8 of 10 have a main link; 2 of 8</td><td>10 of 10 have a main link; 4 of 10</td><td>8 of 12 have a main link; 1 to 2 of 9</td></tr>
+<tr><td>Simulated loss</td><td>8 of 10 have a main link; 3 of 8</td><td>9 of 10 have a main link; 2 to 3 of 9</td><td>9 of 12 have a main link; 2 of 10</td></tr>
+<tr><td>Supply response</td><td>10 of 10 have a main link; 6 of 10</td><td>8 of 10 have a main link; 3 to 4 of 9</td><td>8 of 12 have a main link; 6 of 8</td></tr>
+</tbody></table></div></details>
+<h2>The EU list, as a comparison</h2>
+<p>The EU list gives one stage per material for its major global supplier: extraction or processing. That label answers a different question from where a chain binds. With every operation after the mine counted as processing, qualification as processing and reserves as extraction (the main mapping), it agrees with the chain in 14 of 22 links (14 of 21 with the PGM chain counted once). Restricted to links whose chain names one operation, 9 of 17. Leaving out the two cells whose mapping is contestable (qualification, reserves), 7 of 15. Taking the EU stage instead of the chain stage for the 8 links where they differ moves the index family to 21 to 27 of 37 and the mine-only family to 13 of 37; graphite is the sharpest case (chain: anode material; EU: extraction).</p>
+<details><summary>The EU comparison, link by link</summary><div class="tbl"><table><thead><tr><th>Material, chain</th><th>Chain operations</th><th>EU Table A stage of the major supplier</th><th>Main mapping</th><th>One named operation</th><th>Strict mapping</th><th>Contested</th></tr></thead><tbody>
+<tr><td>titanium, aerospace</td><td>qualification</td><td>processing</td><td>yes</td><td>yes</td><td></td><td>qualification mapped to processing</td></tr>
+<tr><td>antimony, antimony</td><td>refining</td><td>extraction</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>arsenic, arsenic</td><td>host recovery + refining</td><td>processing</td><td>yes</td><td></td><td></td><td>2 operations collapsed into processing</td></tr>
+<tr><td>beryllium, beryllium</td><td>extraction + conversion</td><td>extraction</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>boron, boron</td><td>extraction + refining</td><td>extraction</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>cobalt, cobalt</td><td>extraction + refining</td><td>extraction</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>copper, copper</td><td>refining</td><td>extraction</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>fluorspar, fluorine</td><td>conversion</td><td>extraction</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>gallium, gallium</td><td>host recovery</td><td>processing</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
+<tr><td>germanium, germanium</td><td>host recovery + refining</td><td>processing</td><td>yes</td><td></td><td></td><td>2 operations collapsed into processing</td></tr>
+<tr><td>graphite, graphite</td><td>component</td><td>extraction</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>helium, helium</td><td>extraction</td><td>(no row)</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>lithium, lithium</td><td>conversion</td><td>processing</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
+<tr><td>magnesium, magnesium</td><td>refining</td><td>processing</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
+<tr><td>magnets, magnet</td><td>conversion + refining + component</td><td>processing</td><td>yes</td><td></td><td></td><td>3 operations collapsed into processing</td></tr>
+<tr><td>manganese, manganese</td><td>conversion</td><td>processing</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
+<tr><td>nickel, nickel</td><td>refining</td><td>processing</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
+<tr><td>platinum, pgm-catalyst</td><td>extraction</td><td>processing</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>palladium, pgm-catalyst</td><td>extraction</td><td>processing</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>phosphate, phosphate-food</td><td>reserves</td><td>extraction</td><td>yes</td><td>yes</td><td></td><td>reserves mapped to extraction</td></tr>
+<tr><td>niobium, steel-alloys</td><td>extraction</td><td>processing</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>strontium, strontium</td><td>extraction</td><td>extraction</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
+<tr><td>tantalum, tantalum</td><td>extraction</td><td>extraction</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
+<tr><td>titanium, titanium</td><td>refining + component</td><td>processing</td><td>yes</td><td></td><td></td><td>2 operations collapsed into processing</td></tr>
+<tr><td>tungsten, tungsten</td><td>extraction + conversion</td><td>processing</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>vanadium, vanadium</td><td>host recovery</td><td>extraction</td><td>no</td><td>no</td><td>no</td><td></td></tr>
+<tr><td>hafnium, zirconium</td><td>conversion + refining</td><td>processing</td><td>yes</td><td></td><td></td><td>2 operations collapsed into processing</td></tr>
+</tbody></table></div></details>
+<p><b>Germanium and tungsten.</b> Report 06 (August 2026) puts germanium in the index's top third and tungsten below it; the interactive IEA page, which recomputes from the current score file, does the opposite. Both follow from the data they read: Report 06's ranks match the score file of 28 August 2026 exactly; germanium fell out of the top third on 5 September 2026, when its refining share became an interval, and tungsten entered it with the origin-gap change of 24 November. On the frozen file this study uses, germanium is 12th and tungsten 10th (top third: 1 to 11). Germanium is outside the hub's top ten on every version; tungsten is tied at tenth on the frozen file and enters only the top ten that includes ties. Every count in this study uses the frozen ranks.</p>
+<details><summary>Ranks of the six IEA materials by version of the score file</summary><div class="tbl"><table><thead><tr><th>IEA high-risk material</th><th class="n">Report 06 prints</th><th class="n">Score file, 28 Aug 2026</th><th class="n">Score file, 5 Sep 2026</th><th class="n">Score file used here (page rule)</th></tr></thead><tbody>
+<tr><td>gallium</td><td class="n">5</td><td class="n">5</td><td class="n">5</td><td class="n">4</td></tr>
+<tr><td>magnets</td><td class="n">8</td><td class="n">8</td><td class="n">8</td><td class="n">6</td></tr>
+<tr><td>graphite</td><td class="n">9</td><td class="n">9</td><td class="n">9</td><td class="n">7</td></tr>
+<tr><td>germanium</td><td class="n">11</td><td class="n">11</td><td class="n">16</td><td class="n">12</td></tr>
+<tr><td>tungsten</td><td class="n">13</td><td class="n">13</td><td class="n">12</td><td class="n">10</td></tr>
+<tr><td>cobalt</td><td class="n">17</td><td class="n">17</td><td class="n">17</td><td class="n">14</td></tr>
+</tbody></table></div></details>
+<h2>Every link: what is left to check</h2>
+<p>For each link, what the scores leave unmeasured, the next check an analyst would make and the decision it informs. The checks are recommendations for future work; no new evidence was collected for them.</p>
+<details open=""><summary>All 27 links</summary><div class="tbl"><table><thead><tr><th>Link</th><th>Chain stage text</th><th>Operations coded</th><th>Match</th><th>Chain confidence</th><th>Stage: index family</th><th>Stage: mine-only</th><th>What the scores leave unmeasured</th><th>Next check (recommendation)</th><th>Decision it informs</th></tr></thead><tbody>
+<tr><td>titanium, aerospace</td><td>Qualified engine parts and supply</td><td>qualification</td><td>narrower grade or other role: scored: unwrought titanium, any grade; chain: premium sponge for rotating engine parts</td><td>estimate</td><td>qualification: absent</td><td>qualification: absent</td><td>which sponge plants are approved for rotating engine parts, their premium-grade output, approval lead time</td><td>list the approved sponge and melt sources per engine programme (the chain names Japan, Russia, Kazakhstan) and the time to approve a new one (the chain cites a year or more)</td><td>whether a non-Russian source can be approved within the buffer-stock horizon</td></tr>
+<tr><td>antimony, antimony</td><td>Refining (oxide)</td><td>refining</td><td>exact</td><td>estimate</td><td>refining: direct</td><td>refining: absent</td><td>oxide and refinery capacity; the refining figure is a press / consultancy estimate</td><td>refinery and trioxide plant capacity by country</td><td>where flame-retardant and munitions grade trioxide can come from</td></tr>
+<tr><td>arsenic, arsenic</td><td>Arsenic trioxide recovery (by-product); arsenic metal</td><td>host recovery + refining</td><td>exact</td><td>estimate</td><td>host recovery: direct; refining: indirect</td><td>host recovery: indirect; refining: absent</td><td>recovery at copper and lead smelters; the series covers 6 reporting countries</td><td>trioxide recovery capacity by smelter, and whether the 6 reporters include the main producers</td><td>supply of high-purity arsenic metal for gallium arsenide</td></tr>
+<tr><td>beryllium, beryllium</td><td>Ore and its conversion to beryllium hydroxide and products</td><td>extraction + conversion</td><td>exact</td><td>estimate</td><td>extraction: direct; conversion: indirect</td><td>extraction: direct; conversion: absent</td><td>conversion of ore to hydroxide (one company)</td><td>hydroxide plant output and capacity, and its customers</td><td>whether beryllium-copper and oxide supply rests on one plant</td></tr>
+<tr><td>boron, boron</td><td>Borate mining and refining</td><td>extraction + refining</td><td>exact</td><td>estimate</td><td>extraction: direct; refining: absent</td><td>extraction: direct; refining: absent</td><td>refined borate output; the refining field is a reserve claim</td><td>boric acid and refined borate output by country</td><td>glass, fibreglass and fertiliser feed sourcing</td></tr>
+<tr><td>cobalt, cobalt</td><td>Mining (Congo) and refining (China)</td><td>extraction + refining</td><td>narrower grade or other role: scored: cobalt oxides and hydroxides; chain: battery cobalt</td><td>estimate</td><td>extraction: direct; refining: direct</td><td>extraction: direct; refining: absent</td><td>refinery output outside the 12 reporting countries; by-product dependence on copper and nickel</td><td>refinery output by country including non-reporters; cobalt recovered per tonne of copper and nickel</td><td>battery-grade cobalt sulphate sourcing</td></tr>
+<tr><td>copper, copper</td><td>Smelting and refining</td><td>refining</td><td>exact</td><td>estimate</td><td>refining: direct</td><td>refining: absent</td><td>smelter capacity and concentrate terms</td><td>smelter and refinery capacity by country, treatment charges</td><td>cathode supply diversification</td></tr>
+<tr><td>fluorspar, fluorine</td><td>Hydrogen fluoride and fluorochemicals</td><td>conversion</td><td>narrower grade or other role: feedstock: acid-grade fluorspar feeds hydrogen fluoride; the chain product is the fluorochemical</td><td>estimate</td><td>conversion: absent</td><td>conversion: absent</td><td>hydrogen fluoride and fluorochemical plant capacity</td><td>HF capacity by country and the acid-grade fluorspar feeding it</td><td>chip, battery and cooling fluorochemical sourcing</td></tr>
+<tr><td>gallium, gallium</td><td>By-product recovery at alumina refineries</td><td>host recovery</td><td>exact</td><td>estimate</td><td>host recovery: direct</td><td>host recovery: direct</td><td>recovery yield and recovery circuits at alumina refineries</td><td>refinery-by-refinery gallium recovery capacity outside China, idle circuits</td><td>whether recovery can restart outside China</td></tr>
+<tr><td>germanium, germanium</td><td>By-product recovery from zinc residues and coal ash, and refining</td><td>host recovery + refining</td><td>exact</td><td>estimate</td><td>host recovery: indirect; refining: direct</td><td>host recovery: absent; refining: unknown</td><td>residue and coal-ash recovery capacity; the refining share is an interval</td><td>residue-processing and refinery capacity by plant</td><td>fibre-optic and infrared germanium sourcing</td></tr>
+<tr><td>graphite, graphite</td><td>Spherical and synthetic anode material</td><td>component</td><td>narrower grade or other role: scored: natural graphite; chain: spherical and synthetic anode material</td><td>estimate</td><td>component: direct</td><td>component: absent</td><td>synthetic anode capacity; the refining figure covers spherical natural graphite only</td><td>spherical and synthetic anode capacity by country, and cell-maker qualification</td><td>anode material sourcing for EU cell plants</td></tr>
+<tr><td>helium, helium</td><td>Extraction from natural gas</td><td>extraction</td><td>exact</td><td>estimate</td><td>extraction: direct</td><td>extraction: direct</td><td>extraction plant capacity; the mine share is US sales including stored helium</td><td>plant-level extraction capacity and contract terms</td><td>MRI and cryogenic helium contracts</td></tr>
+<tr><td>lithium, lithium</td><td>Conversion into lithium carbonate and hydroxide</td><td>conversion</td><td>narrower grade or other role: scored: lithium carbonate, any grade; chain: battery lithium chemicals</td><td>estimate</td><td>conversion: direct</td><td>conversion: absent</td><td>hydroxide and carbonate conversion capacity; the IEA figure does not split them</td><td>conversion capacity by product and country, and battery-grade qualification</td><td>battery chemical sourcing</td></tr>
+<tr><td>magnesium, magnesium</td><td>Reduction</td><td>refining</td><td>exact</td><td>estimate</td><td>refining: direct</td><td>refining: absent</td><td>reduction capacity and its energy source</td><td>reduction capacity outside China and the energy it uses</td><td>magnesium for aluminium alloys and die casting</td></tr>
+<tr><td>magnets, magnet</td><td>Separation, metals and sintered magnets</td><td>conversion + refining + component</td><td>exact</td><td>estimate</td><td>conversion: direct; refining: indirect; component: indirect</td><td>conversion: absent; refining: absent; component: absent</td><td>metal-making and sintering capacity; the IEA figure covers separation</td><td>metal and sintered-magnet capacity outside China</td><td>magnet sourcing for motors and generators</td></tr>
+<tr><td>manganese, manganese</td><td>Sulphate / EMM</td><td>conversion</td><td>narrower grade or other role: scored: manganese ore; chain: battery-grade sulphate / EMM</td><td>estimate</td><td>conversion: direct</td><td>conversion: absent</td><td>high-purity sulphate / EMM capacity (industry estimate)</td><td>sulphate and EMM capacity by country, and qualification</td><td>battery manganese sourcing</td></tr>
+<tr><td>nickel, nickel</td><td>Smelting of laterite ore</td><td>refining</td><td>exact</td><td>estimate</td><td>refining: direct</td><td>refining: absent</td><td>Indonesian export policy and smelter capacity</td><td>policy instruments (export ban, quotas) and smelter capacity by owner</td><td>stainless and battery nickel sourcing</td></tr>
+<tr><td>platinum, pgm-catalyst</td><td>Mine supply, by metal</td><td>extraction</td><td>exact</td><td>measured</td><td>extraction: direct</td><td>extraction: direct</td><td>mine output by metal; the refining figure has no source</td><td>mine plans and refinery output by metal</td><td>autocatalyst platinum supply</td></tr>
+<tr><td>palladium, pgm-catalyst</td><td>Mine supply, by metal</td><td>extraction</td><td>exact</td><td>measured</td><td>extraction: direct</td><td>extraction: direct</td><td>Russian share and sanctions status; the refining figure has no source</td><td>Norilsk output and sanction status</td><td>autocatalyst palladium supply</td></tr>
+<tr><td>phosphate, phosphate-food</td><td>Reserve concentration</td><td>reserves</td><td>exact</td><td>snapshot</td><td>reserves: indirect</td><td>reserves: indirect</td><td>reserve concentration; no score input on reserves</td><td>reserve estimates and their revision history</td><td>long-term fertiliser security</td></tr>
+<tr><td>niobium, steel-alloys</td><td>Niobium mining</td><td>extraction</td><td>exact</td><td>estimate</td><td>extraction: direct</td><td>extraction: direct</td><td>mine and ferro-niobium capacity in Brazil</td><td>mine and ferro-niobium capacity by producer, contract terms</td><td>high-strength steel alloy sourcing</td></tr>
+<tr><td>strontium, strontium</td><td>Mine (celestite)</td><td>extraction</td><td>exact</td><td>estimate</td><td>extraction: direct</td><td>extraction: direct</td><td>celestite output; the mine series covers 6 reporting countries</td><td>celestite output by country including non-reporters; sanctions on Iran</td><td>ferrite magnet and drilling-fluid sourcing</td></tr>
+<tr><td>tantalum, tantalum</td><td>Mine (3TG)</td><td>extraction</td><td>exact</td><td>estimate</td><td>extraction: direct</td><td>extraction: direct</td><td>due diligence of the mine sources (3TG), not country governance</td><td>audit status of the mines and smelters supplying the buyer (conflict-minerals due diligence)</td><td>capacitor makers' sourcing compliance</td></tr>
+<tr><td>titanium, titanium</td><td>Sponge + mill</td><td>refining + component</td><td>exact</td><td>estimate</td><td>refining: unknown; component: absent</td><td>refining: absent; component: absent</td><td>sponge output by plant and grade; mill capacity</td><td>sponge output by plant and grade, and melt / mill capacity outside China</td><td>whether non-Chinese sponge and mill capacity covers EU mill-product demand</td></tr>
+<tr><td>tungsten, tungsten</td><td>Mining; APT, oxides and carbide under export licence</td><td>extraction + conversion</td><td>exact</td><td>estimate</td><td>extraction: direct; conversion: indirect</td><td>extraction: direct; conversion: absent</td><td>APT, oxide and carbide capacity outside China; export licences</td><td>APT conversion capacity outside China and licence status</td><td>carbide tool and defence sourcing</td></tr>
+<tr><td>vanadium, vanadium</td><td>Recovery</td><td>host recovery</td><td>exact</td><td>estimate</td><td>host recovery: indirect</td><td>host recovery: indirect</td><td>recovery from slag and its dependence on steel output</td><td>slag recovery capacity and steel output of the host plants</td><td>ferro-vanadium and flow-battery sourcing</td></tr>
+<tr><td>hafnium, zirconium</td><td>Zirconium-hafnium separation and metal</td><td>conversion + refining</td><td>narrower grade or other role: co-product: hafnium leaves zirconium-hafnium separation; the chain product is hafnium-free zirconium</td><td>estimate</td><td>conversion: unknown; refining: unknown</td><td>conversion: unknown; refining: unknown</td><td>zirconium-hafnium separation capacity; both hafnium fields have no stated operation</td><td>separation capacity (France, United States) for nuclear-grade zirconium</td><td>cladding and control-rod supply</td></tr>
+</tbody></table></div></details>
+<h2>A rule for the reader</h2>
+<ul><li><b>What a high score tells you at once:</b> which of the material's inputs are concentrated. Every method reads the mine field; the index, TOPSIS and the supply-response score add a refining field, which measures refining only where its source names the operation: six have no stated operation, and several are mine output or, for boron, a reserve estimate. For gallium the "mine" field is recovered output.</li><li><b>What to inspect next:</b> the operation the value-chain record names. If it is extraction, the score has measured it. If it is conversion, component manufacture or qualification, check whether that material has a sourced figure for it (only manganese does on a strict reading); if not, check plant output by grade, qualified suppliers and approval times.</li><li><b>When the Atlas must say it cannot tell:</b> where the refining figure has no stated operation (hafnium, niobium, palladium, phosphorus, platinum, titanium), where it is a share of a few reporting countries, or where the mine figure is an estimate without a series (germanium).</li></ul>
+<h2>Limits</h2>
+<ul><li>One analyst coded the chains, the inputs, the links and every verdict. No second person has coded them. A blinded recoding packet (records and rubric, no verdicts, ranks or counts) has been prepared and is kept unfilled for a separate human reader, who codes it before seeing any score; disagreements are then compared by link and by operation. Until a second reader completes it, agreement is unknown.</li><li>The benchmark is the Atlas's own chain text; 24 of the 26 chains in the sample carry the label "estimate".</li><li>The neighbouring-operation credit is a rule, not a measurement. The pass on all 160 published scores reproduces the scores; it does not check the coding of the verdicts.</li><li>The sample under-represents by-product and energy-bound chains, whose materials are mostly not scored.</li></ul>
+<h2>Every input, every verdict</h2>
+<details><summary>What each material's fields measure</summary><div class="tbl"><table><thead><tr><th>Material</th><th>"Mined" field measures</th><th>"Refined" field measures</th><th>Traded form is output of</th><th class="n">Companion share %</th><th class="n">Recycling input %</th></tr></thead><tbody>
+<tr><td>antimony</td><td>extraction (mine production)</td><td>refining (refining (press and consultancy estimate))</td><td>refining</td><td class="n">60</td><td class="n">28</td></tr>
+<tr><td>arsenic</td><td>extraction (mine production)</td><td>host recovery (BGS "arsenic, white" (trioxide), 6 reporting countries)</td><td>refining</td><td class="n">100</td><td class="n">0</td></tr>
+<tr><td>baryte</td><td>extraction (mine production)</td><td>substituted ()</td><td>extraction</td><td class="n">0</td><td class="n">1</td></tr>
+<tr><td>bauxite</td><td>extraction (mine production)</td><td>refining (BGS "alumina", 22 reporting countries)</td><td>extraction</td><td class="n">0</td><td class="n">32</td></tr>
+<tr><td>beryllium</td><td>extraction (mine production)</td><td>extraction (USGS world beryllium production (mine))</td><td>conversion</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>boron</td><td>extraction (mine production)</td><td>reserves (reserves estimate (company claim))</td><td>extraction</td><td class="n">0</td><td class="n">1</td></tr>
+<tr><td>cobalt</td><td>extraction (mine production)</td><td>refining (BGS "cobalt, refined", 12 reporting countries)</td><td>refining</td><td class="n">90</td><td class="n">22</td></tr>
+<tr><td>cokingcoal</td><td>extraction (mine production)</td><td>substituted ()</td><td>extraction</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>copper</td><td>extraction (mine production)</td><td>refining (BGS "copper, refined", 40 reporting countries)</td><td>refining</td><td class="n">5</td><td class="n">17</td></tr>
+<tr><td>feldspar</td><td>extraction (mine production)</td><td>extraction (BGS feldspar (mine))</td><td>extraction</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>fluorspar</td><td>extraction (mine production)</td><td>extraction (BGS fluorspar, all grades (mine))</td><td>extraction</td><td class="n">5</td><td class="n">1</td></tr>
+<tr><td>gallium</td><td>host recovery (primary low-purity gallium: recovered output (USGS estimate))</td><td>refining (USGS world estimate, refined gallium)</td><td>refining</td><td class="n">100</td><td class="n">0</td></tr>
+<tr><td>germanium</td><td>unknown (estimate; no measured series)</td><td>refining (interval 68-94%, two dated anchors)</td><td>refining</td><td class="n">100</td><td class="n">2</td></tr>
+<tr><td>graphite</td><td>extraction (mine production)</td><td>component (spherical/coated anode grade (industry estimate))</td><td>extraction</td><td class="n">0</td><td class="n">3</td></tr>
+<tr><td>hafnium</td><td>unknown (no source recorded)</td><td>unknown (EU CRM 2023; operation not stated)</td><td>refining</td><td class="n">100</td><td class="n">0</td></tr>
+<tr><td>helium</td><td>extraction (extraction from natural gas)</td><td>substituted ()</td><td>extraction</td><td class="n">100</td><td class="n">1</td></tr>
+<tr><td>lithium</td><td>extraction (mine production)</td><td>conversion (IEA refined lithium (chemicals))</td><td>conversion</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>magnesium</td><td>extraction (magnesite ore, not metal)</td><td>refining (BGS "magnesium metal, primary", 6 reporting countries)</td><td>refining</td><td class="n">0</td><td class="n">13</td></tr>
+<tr><td>magnets</td><td>extraction (mine production)</td><td>conversion (IEA refined magnet rare earths)</td><td>component</td><td class="n">40</td><td class="n">1</td></tr>
+<tr><td>manganese</td><td>extraction (mine production)</td><td>conversion (battery-grade sulphate/EMM (industry estimate))</td><td>extraction</td><td class="n">0</td><td class="n">9</td></tr>
+<tr><td>nickel</td><td>extraction (mine production)</td><td>refining (BGS "nickel, smelter/refinery", 21 reporting countries)</td><td>refining</td><td class="n">5</td><td class="n">16</td></tr>
+<tr><td>niobium</td><td>extraction (mine production)</td><td>unknown (no source recorded)</td><td>refining</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>palladium</td><td>extraction (mine production)</td><td>unknown (no source recorded)</td><td>refining</td><td class="n">50</td><td class="n">14</td></tr>
+<tr><td>phosphate</td><td>extraction (mine production)</td><td>extraction (BGS phosphate rock (mine))</td><td>extraction</td><td class="n">0</td><td class="n">17</td></tr>
+<tr><td>phosphorus</td><td>unknown (no source recorded)</td><td>unknown (EU CRM 2023; operation not stated)</td><td>conversion</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>platinum</td><td>extraction (mine production)</td><td>unknown (no source recorded)</td><td>refining</td><td class="n">25</td><td class="n">14</td></tr>
+<tr><td>silicon</td><td>unknown (no source recorded)</td><td>refining (USGS MCS 2024 silicon (operation as recorded: smelting))</td><td>refining</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>strontium</td><td>extraction (mine production)</td><td>extraction (celestite production (mine))</td><td>conversion</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>tantalum</td><td>extraction (mine production)</td><td>extraction (tantalum production (mine))</td><td>refining</td><td class="n">50</td><td class="n">1</td></tr>
+<tr><td>titanium</td><td>extraction (mine production)</td><td>unknown (USGS MCS 2024; operation not stated)</td><td>refining</td><td class="n">20</td><td class="n">19</td></tr>
+<tr><td>tungsten</td><td>extraction (mine production)</td><td>extraction (tungsten mine production)</td><td>refining</td><td class="n">10</td><td class="n">42</td></tr>
+<tr><td>vanadium</td><td>extraction (mine production)</td><td>extraction (vanadium production)</td><td>refining</td><td class="n">90</td><td class="n">2</td></tr>
+</tbody></table></div></details>
+<h2>Method</h2>
+<p>The coding rules were fixed on 25 December 2026 before counting. One decision, on six BGS refining fields, was taken after the first run; it is reported with its lower readings. Everything else listed here was added after the first results were seen and is reported beside the rule fixed in advance: the headline measure (links with every limiting operation measured directly; the operation count is reported beside it), the match class of each link, the strict and broad mechanism rules, the stricter source-and-grade rule for direct calls, the source-text and value-match readings of the refining fields, the selection table from 1,856 cells, the counts by unit, the three EU mappings, the aerospace recoding and the check of earlier score-file versions. The plan for the second reading was fixed before any second reading exists: a separate human reader codes the blinded packet before seeing any score, rank or count, and both sets of codes are then compared by link and by operation. One analyst; not yet independently replicated.</p>
+<p class="src">Data (main snapshot): 86 Atlas files of one fixed version: value-chain records and risk-score inputs (USGS, BGS, World Mining Data, IEA, EU CRM 2023, as recorded by the Atlas). Vintage checks, separate from the main snapshot and not part of that input count: 3 earlier versions of the Atlas risk-score file, read for the germanium and tungsten question only; no count in this study depends on them. Nothing was fetched.</p>
+</div>
+</article>
+<p class="go" style="margin:2rem 0 0"><a href="research-studies">All fourteen studies and the overview →</a><a href="reports" style="color:var(--mut)">Reports</a></p>
+</div></main>
+<footer class="siteftr"><div class="wrap">
+  <div><h4>Critical Materials Atlas</h4>An independent, public-data demonstration of the critical raw-materials value chain. Not affiliated with, nor representing, any institution.</div>
+  <div><h4>Navigate</h4><a href="explorer">Explore</a><br><a href="value-chains">Value chains</a><br><a href="analysis">Research</a><br><a href="reports">Reports</a><br><a href="method">Method</a></div>
+  <div><h4>Sources</h4>USGS · BGS · IEA · EU CRM<br>UN Comtrade · CEPII BACI</div>
+  <div class="fineprint">Public-data research. A synthesis of public-data layers offered for scrutiny.<br>Found an error, or want to challenge a figure? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div>
+</div></footer>
+</body></html>
