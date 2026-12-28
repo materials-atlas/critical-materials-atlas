@@ -21,14 +21,14 @@
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="draftbar">Value Chains — a research layer of the Critical Materials Atlas</div>
-<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../value-chains">Value chains</a><a href="../analysis">Research</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../globe">Globe</a><a href="../value-chains">Value chains</a><a href="../reports">Papers</a><a href="../analysis">Data &amp; tools</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Heat pumps · Components and assembly</div>
   <h1>$title</h1>
   <p class="deck">$deck</p>
   <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
-</div></section>
+<!-- related:start --><p class="byline seealso"><a href="library">Research library</a> (the reading list for this chain)</p><!-- related:end --></div></section>
 <article>
   <p>This page was rebuilt on $date_text on records: Eurostat customs and production statistics, the legal texts of the customs lines, published plant and company statements, national sales statistics and dated statements from the downturn of 2023–2024. The modelled compressor interruption of 25 November 2026 is kept, unchanged, in a <a href="#filed-2026-11-25">filed section</a> at the end, with a note on what replaced it.</p>
 
@@ -210,7 +210,11 @@ $f_recovery_rows
     </details>
   </section>
 
-  <h2>Evidence and reproduction</h2>
+  <!-- research-studies:start --><h2 id="research">Research on this chain</h2>
+  <ul><li>The three-month compressor qualification in this chain&#x27;s stress test is an assumption: the study found no public record of a compressor qualification time (observation: 0 dated approvals). <a href="../study-13-qualification">Study 13 →</a></li></ul>
+  <p class="sub">From the Atlas research studies (December 2026), working papers, not peer-reviewed. <a href="../research-studies">All fourteen studies</a>.</p>
+  <!-- research-studies:end -->
+<h2>Evidence and reproduction</h2>
   <p>The <a href="PRODUCTION.md">claim register</a> records how the pilot’s claims were checked and how this analysis relates to the IEA and JRC studies. The <a href="README.md">methods and commands</a>, <a href="evidence_inputs.json">inputs</a>, <a href="out/heat_pump_chain.json">calculated evidence</a> and <a href="out/heat_pump_trade.json">trade data</a> are available for reproduction. The customs, production, plant and size tables are in the <a href="data/README.md">data folder</a>.</p>
 </article>
 </main>
