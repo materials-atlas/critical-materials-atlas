@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://criticalmaterialsatlas.org/cement-chain/cement-chain">
+<title>$title — Critical Materials Atlas</title><meta name="description" content="$deck">
+<meta property="og:title" content="$title"><meta property="og:image" content="https://criticalmaterialsatlas.org/out/share.png"><meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../chain-assets/chainview.css">
+<style>
+  :root { --acc: #15323a; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  .table-wrap table { min-width: 30rem; }
+  caption { text-align: left; color: var(--mut); padding: .35rem .5rem; }
+  th[scope="row"] { font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #trade-slider { min-width: 0; }
+  #static-trade[hidden] { display: none; }
+  figure.plot { margin: 1.2rem 0; }
+  .plot-wrap { overflow-x: auto; }
+  .plot-wrap svg { display: block; width: 100%; min-width: 26rem; max-width: 44rem; height: auto; }
+  .table-wrap th, .table-wrap td { min-width: 4.5rem; vertical-align: top; }
+  section.note { border-left: 3px solid #0e7c74; padding: .2rem 0 .2rem 1rem; margin: 1.2rem 0; }
+  ul.findings li { margin: .45rem 0; }
+  .cls { color: var(--mut); font-size: .92em; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draftbar">Value Chains · A research layer of the Critical Materials Atlas</div>
+<header class="topbar"><div class="wrap"><a class="wordmark" href="../"><span class="mark"></span>Critical Materials Atlas</a><nav class="topnav"><a href="../explorer">Explore</a><a href="../globe">Globe</a><a href="../value-chains">Value chains</a><a href="../reports">Papers</a><a href="../analysis">Data &amp; tools</a><a href="../method">Method</a><a href="../data">Download data</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Cement and concrete · Research note</div>
+  <h1>$title</h1>
+  <p class="deck">$deck</p>
+  <p class="byline">Evidence review · <time datetime="$date">$date_text</time> · <a href="PRODUCTION.md">Claim register</a></p>
+<!-- related:start --><p class="byline seealso"><a href="library">Research library</a> (the reading list for this chain)</p><!-- related:end --></div></section>
+<article>
+  <section class="note" id="answer">
+    <p><strong>The question: where does the European Union depend on supply from outside for its cement, and what has changed since the carbon border charge began on 1 January 2026?</strong></p>
+    <p><strong>The answer in three sentences.</strong> The EU makes almost all the cement it uses, $cem_prod_2024 million tonnes of sold production in 2024 against $imp_2523_y million tonnes of clinker and cement imported from outside the EU in $y, but the kiln product, clinker, changed side: the EU exported $clk_net_0 million tonnes more clinker than it imported in 2019 and imported $clk_net_y million tonnes more than it exported in $y, with Türkiye, Algeria and Egypt shipping $clk_top3 of the mass of imported clinker, while the verified emissions of its own kilns fell $ets_fall from 2019 to 2024 against a fall of $prod_fall in cement output. The input whose outside supply grows fastest is the one that replaces clinker in cement: imports of granulated blast-furnace slag went from $slag_0 to $slag_y million tonnes between 2019 and $y, with China, which shipped almost none in 2019, the first origin in $y ($slag_cn of the mass), beside 17.8 million tonnes of blast-furnace slag produced in the EU in $y, 1.8 million less than in 2024. Since the carbon border charge began, clinker imports have fallen to $clk_jo_26 million tonnes in January to October 2026 from $clk_jo_25 million in the same months of 2025 ($clk_jo_ch less), after the largest month of the record in December 2025; grey cement fell $grey_jo_ch and slag $slag_jo_ch, and at the legal default values the charge on a tonne of Turkish clinker is Modelled at about EUR $cbam_tr_eur, more than its customs value per tonne in $y (EUR $uv_clk_tr).</p>
+    <p class="note">Mass of goods throughout, unless a figure says value, emissions or capacity. Trade figures are Eurostat's record of EU-27 trade with countries outside the EU, update of $comext_update, annual to $y and monthly to $last_month_text; shares of imports are shares of the declared mass of EU-27 imports from outside the EU under the customs line named. Cement output is Eurostat's PRODCOM sold production. Emissions are the verified emissions of the EU emissions trading system, in tonnes of CO2-equivalent.</p>
+  </section>
+
+  <h2 id="findings">Findings</h2>
+  <ul class="findings">
+$findings
+  </ul>
+
+  <h2 id="layers">Which stage is concentrated, and does the concentration reach the EU?</h2>
+  <p>This section answers the first part of the question stage by stage. Concentration of world production is not by itself dependence. For each stage the table sets side by side who makes the product in the world, who ships it to the EU, and how many statements in documents name a seller, a buyer or an owner (the <a href="data/sourcing_links.json">sourcing links file</a>).</p>
+$t_layers
+  <p>China made $cn_cem_share of the world's cement in 2025 and held $cn_cap_share of world clinker capacity on the estimates of the U.S. Geological Survey, and it shipped $cn_2523_share of the mass of clinker and cement that the EU imported in $y. The EU's own sold production of 2024 was $eu_world_share of the world total of 2024 in the same survey. Its clinker comes from three Mediterranean origins; its grey cement from Türkiye, Ukraine and Tunisia; its slag from China, Japan, Türkiye and Indonesia. Concentration of world production and dependence of the EU are two different maps for this chain. $s_usgs $s_comext</p>
+
+  <h2 id="trade">What the EU buys and sells: clinker, cement and the inputs</h2>
+  <p>This section measures the dependence in the question. Clinker is the product of the kiln, ground with gypsum and other constituents into cement; it travels by sea and is ground in the importing country. The EU's imports of clinker from outside the EU went from $clk_imp_0 million tonnes in 2019 to $clk_imp_y million in $y, while its clinker exports went from $clk_exp_0 to $clk_exp_y million. Grey cement imports went from $grey_imp_0 to $grey_imp_y million tonnes, while grey cement exports went from $grey_exp_0 to $grey_exp_y million. $s_comext</p>
+$t_annual
+  <p>Set against output, the imports are a margin of supply but not a small one: $imp_2523_y million tonnes of clinker and cement against $cem_prod_2024 million tonnes of cement sold by EU plants in 2024 (PRODCOM; $cem_prod_2025 million in $y, partly rounded by Eurostat). The cement association's figures agree with the customs record it cites: it gives EU-27 imports of cement and clinker of $ce_imp million tonnes in $y, with Türkiye at 42.9% of them, and the record gives Türkiye $tr_all of the mass of heading 2523 from outside the EU in $y. The association gives EU production of $ce_prod_ar million tonnes for 2024 in its activity report and $ce_prod_kf million in its key facts of May 2026, and consumption of $ce_cons million. $s_prodcom</p>
+$t_origins
+  <p>Value per tonne separates the products more than the origins. Imported clinker was worth EUR $uv_clk_all per tonne on average in $y (Türkiye $uv_clk_tr, Algeria $uv_clk_dz, Egypt $uv_clk_eg), grey cement EUR $uv_grey_all, white cement EUR $uv_white_all and aluminous cement EUR $uv_alu_all. Chinese slag was declared at EUR $slag_cn_uv per tonne and Japanese slag at EUR $slag_jp_uv: the customs line does not say whether the difference is grade, form or freight, and the value is a signal, not a measurement of either.</p>
+$t_members
+  <p>Clinker from outside the EU lands mainly in $mem_top_clk; cement other than clinker mainly in $mem_top_cem. Trade between member states, which the table leaves out, is larger than trade with countries outside the EU for grey cement; it is in <a href="data/eu_totals_annual.csv">the totals file</a>.</p>
+
+  <h2 id="episode">The record since 1 January 2026: what happened when the carbon border charge began?</h2>
+  <p>This section answers the second part of the question. The carbon border adjustment mechanism moved from reporting to payment on 1 January 2026 for clinker and every cement line. The monthly record shows the timing; it does not show the reason, and no document read states one.</p>
+  <figure class="plot"><div class="plot-wrap">
+$chart_months
+  </div><figcaption>EU-27 imports of cement clinker (2523 10 00) from outside the EU, thousand tonnes of goods by month. Eurostat Comext, update of $comext_update.</figcaption></figure>
+  <p>Clinker imports averaged $avg25 thousand tonnes a month from January to November 2025, reached $dec25 thousand tonnes in December 2025, the largest month of the record since January 2019, and fell to $jan26 thousand tonnes in January 2026, the smallest month since 2021. From January to October 2026 they were $clk_jo_26 million tonnes against $clk_jo_25 million in the same months of 2025, $clk_jo_ch less. Turkish clinker went from $clk_tr_jo thousand tonnes over those ten months, Egyptian from $clk_eg_jo and Algerian from $clk_dz_jo. Grey cement fell $grey_jo_ch in all: Ukrainian grey cement fell from $grey_ua_jo thousand tonnes while Turkish grey cement rose from $grey_tr_jo; white cement fell $white_jo_ch, and granulated slag, which the charge does not cover, fell $slag_jo_ch, with Chinese slag rising from $slag_cn_jo thousand tonnes. $s_comext</p>
+$t_episode
+  <p><strong>An earlier break in the record: Russia and Belarus.</strong> In 2019 Belarus shipped $by_grey_0 of the mass of EU grey cement imports ($by_grey_kt0 thousand tonnes) and Ukraine $ua_grey_0. The EU banned imports of cement and of articles of cement from Russia (Council Regulation (EU) No 833/2014 as amended by Regulation (EU) 2022/576, Annex XXI, with a wind-down to 10 July 2022; the annex also holds petroleum coke, and not granulated slag) and from Belarus (Regulation (EC) No 765/2006 as amended by Regulation (EU) 2022/355, Annex XI, wind-down to 4 June 2022). The last Belarusian cement in the monthly record is of $by_last; from Russia the record holds $ru_after_kg kilograms after July 2022. Ukrainian grey cement went from $ua_grey_kt_0 thousand tonnes in 2019 to $ua_grey_kt_y thousand in $y. The EU had no anti-dumping or safeguard measure on cement or clinker at the end of 2025 (the Commission's annual report on trade defence).</p>
+
+  <h2 id="slag">The materials that replace clinker: slag, fly ash, gypsum and clay</h2>
+  <p>This section asks whether the dependence moves to the inputs that are meant to cut the clinker in cement. The European cement association writes: “$q_ce_ratio” $s_ce_ratio Its own roadmap states: “$q_ce_scm” $s_ce_scm</p>
+  <p>The slag association reports for the EU: “$q_euroslag_2025” $s_euroslag_2025 For 2024: “$q_euroslag_2024” $s_euroslag_2024 It gives 17.5 million tonnes of granulated blast-furnace slag used in cement in 2025, against 20.0 million in 2024. Imports of granulated slag from outside the EU were $slag_y million tonnes in $y and exports $slag_exp_y million: set beside the association's production figure, the imported mass is about a third of what EU furnaces made, though the customs line also holds slag that is not used in cement. The U.S. Geological Survey writes of the same trade seen from the United States that “$q_usgs_slag”. $s_usgs_slag</p>
+  <p>Fly ash has no current European statistic in a public document: the coal combustion products association's last public table is for 2016 and the fifteen older member states, when it counted 25.7 million tonnes of fly ash, 1.9 million used as a raw material for cement, 1.9 million in blended cement and 4.6 million in concrete. The customs line that holds fly ash (2621 90 00) mixes it with every other slag and ash; its imports came mostly from Türkiye in $y. Gypsum, the set regulator ground with clinker, is mined in the EU; an EU-funded factsheet states that “$q_scrreen_fgd” $s_scrreen_fgd Natural gypsum imports came $gyp_ma from Morocco by mass in $y, and the EU exported $gyp_net_y million tonnes more than it imported. Calcined clay is the substitute being built: Holcim states that it launched a calcined clay line at Saint-Pierre-la-Cour in France in 2023, with a target (not a capacity) of 500,000 tonnes a year by 2030, and another at Čížkovice in Czechia in September 2026; Vicat states an activated-clay unit at Xeuilley in 2025; Cimpor states a calcined-clay line at Souselas completed in December 2026 with EU recovery funds.</p>
+
+  <h2 id="plants">The EU's kilns: what produces, what stopped, what is planned</h2>
+  <p>This section answers where clinker is still made in the EU. The register is the EU emissions trading system: every installation whose main activity is the production of cement clinker files verified emissions each year. A record with emissions is a kiln that operated that year; emissions are not output, and the register gives no capacity. The cement association counts $ce_plants plants and 60 companies in the EU without saying how many are grinding plants. $s_ets</p>
+$t_ets
+  <p>The April 2026 file printed $ets_april million tonnes for $y because $ets_derived_n installations had not yet filed; the October compliance file completes them, which gives $ets_y million tonnes. Eight records under the clinker code carry the name of a lime works or a sugar factory's lime kiln ($ets_lime_mt million tonnes in $y); they are kept in the totals because the register files them under clinker. $ets_stopped_n records emitted in 2019 and no longer in $y.</p>
+$t_stopped
+$t_events
+  <p>Capacity is published by few groups and on bases that differ: Heidelberg Materials gives cement capacity by country at 80% of calendar time, $hm_eu_cap million tonnes for its EU countries at the end of 2025 (the table prints no unit; million tonnes is read from its group total); Vicat gives $vicat_fr million tonnes of cement capacity in France; Cementir gives 2.1 million tonnes of grey and 0.85 million of white cement at Aalborg and 2.3 million of grey at Gaurain; Votorantim gives 6 million tonnes of installed cement capacity in Spain; CRH gives clinker tonnes per hour for regions that mix EU and other countries and states that its kilns ran at 72% of their capacity on average in 2025, group-wide. Holcim, Titan and Cemex give no EU capacity. Only one group publishes capacity and output on the same scope, by country:</p>
+$t_buzzi
+  <p>Buzzi's Italian plants made cement equal to $bz_it_util of the capacity it states for Italy. No member-state or EU figure of clinker capacity by status can be summed from the documents read; the register's count of installations emitting is the only complete status record.</p>
+$t_recon
+  <p>Kiln emissions fell faster than cement output: verified emissions per tonne of cement sold went from $ets_per_t_0 tonnes in 2019 to $ets_per_t_24 in 2024. The two scopes differ (the register counts kilns and their lime-named neighbours; PRODCOM counts cement ground from any clinker), and three things moved together: less clinker per tonne of cement, more clinker imported, and lower emissions per tonne of clinker. The record does not separate them. PRODCOM's clinker series cannot do it either: its EU total for 2024 is $pc_clk_24 million tonnes, $pc_clk_ratio of the mass of cement sold, far below the clinker ratio the association gives, because eight member states are confidential and France's figure fell from 9.5 million tonnes in 2021 to 1.5 million in 2024 with no explanation in the data. $s_prodcom</p>
+$t_projects
+  <p>Of $n_projects capture and low-clinker projects at EU cement plants in the Commission's fact sheets, $n_proj_announced are running grants and $n_proj_cancelled were terminated (Devnya in Bulgaria and Geseke in Germany, both Heidelberg Materials). For Geseke the company wrote on $gezero_date: “$q_gezero” $s_gezero Running grants are not plants under construction; where a company states construction (Obourg, Milaki, and a capture unit for use at Lengfurt) the events table and the documents say so.</p>
+
+  <h2 id="control">Declared origin and control: who owns the plants that ship to the EU?</h2>
+  <p>This section asks whether the origins in the customs record are independent suppliers. The answer differs by origin. Groups that run EU plants own large exporting plants in Egypt, Türkiye, Algeria and Morocco; OYAK Cimento and Cimsa, Turkish exporters, and the Algerian group GICA do not belong to one.</p>
+$t_owners
+$t_verdicts
+  <p>Türkiye's cement and clinker exports were $tr_exports_mt million tonnes in 2025 on the exporters' association's data cited by one company ($tr_exports_tuik million on the national statistics office's data cited by another); the EU's imports from Türkiye under heading 2523 were $eu_from_tr million tonnes in $y, about $eu_share_tr_exports of the first figure on a different source. Egypt's exports were about $eg_exports_mt million tonnes in 2025 as cited by Titan, and the EU's imports from Egypt $eu_from_eg million tonnes, about $eu_share_eg_exports of them. The Algerian group GICA states that it exported more than 6 million tonnes in 2024, to Spain, Italy, France and Poland among others; the EU imported $eu_from_dz_24 million tonnes of clinker and cement from Algeria in 2024. These are shares across two sources, not a record of one flow.</p>
+$t_links
+  <p>Of the $n_links links, $n_links_named_eu_buyer name a buyer or an owned plant inside the EU and $n_links_tr name a seller in Türkiye; $n_links_silent record that the seller names no customer. Two of the links are a Turkish exporter's own terminal in Romania and a Tunisian exporter's Italian affiliate; the Spanish plant of a Turkish group and the Portuguese plants of a Taiwanese group are EU plants under non-EU owners.</p>
+  <p><strong>What origin means for the charge.</strong> The CBAM regulation states: “$q_cbam_origin” $s_cbam_origin The non-preferential rules list no rule for heading 2523, so the general test of the Union Customs Code applies: “$q_ucc_60” $s_ucc_60 No binding origin decision on grinding clinker was found. For cement, the implementing act states that “$q_cbam_unit” $s_cbam_unit Clinker imported and ground in the EU pays the charge as clinker; the cement made from it in the EU is not an import (an inference from the texts quoted).</p>
+
+  <h2 id="carbon">The carbon rules: what the EU's kilns and the importers pay</h2>
+  <p>This section sets the two halves of the carbon rule side by side. EU kilns receive free allowances at a benchmark per tonne of clinker: 0.693 allowances per tonne of grey clinker for 2021 to 2025 and 0.656 for 2026 to 2030 (Implementing Regulations (EU) 2021/447 and 2026/1412). The CBAM benchmark for the same grey clinker is 0.666 (Implementing Regulation (EU) 2025/2620). Free allocation shrinks and the charge grows in the same steps; the CBAM factor, the share of free allocation kept, is $cbam_factors, and none from 2034 (Directive 2003/87/EC as amended by Directive (EU) 2023/959). At the average auction price of 2025, EUR 73.43, the free allowances of 2025 were worth about EUR $fa_value_25 per tonne of grey clinker made at the benchmark. On the register, the clinker installations received $ets_fa_y million free allowances for $y and verified $ets_y million tonnes of emissions.</p>
+  <p>For imports, the default values apply where an importer does not declare verified actual emissions. The implementing act gives cement values for Algeria, Egypt, Tunisia, Ukraine, Morocco, Albania, Bosnia and Herzegovina, Serbia, the United Kingdom, China and India among others, and none for Viet Nam or Saudi Arabia; it lists Türkiye but gives it no value for clinker or grey cement; its rule reads: “$q_dv_rule” $s_dv_rule Türkiye's clinker therefore takes $cbam_tr_dv tonnes of CO2-equivalent per tonne before the mark-up of 10% of that value in 2026.</p>
+$t_cbam
+  <p>The charge is Modelled, not observed: the declarations of 2026 are due by 30 September 2027 and are not public, and the certificate price of the fourth quarter is published on 4 January 2027. At the default values and the price of the third quarter, a tonne of clinker carries about EUR $cbam_tr_eur from Türkiye, EUR $cbam_dz_eur from Algeria, EUR $cbam_eg_eur from Egypt and EUR $cbam_tn_eur from Tunisia, whose own default value is far lower. In 2030, with the CBAM factor at 51.5% and the mark-up at 30% of the default value, the same arithmetic at the same price gives about EUR $cbam_tr_2030 per tonne of Turkish clinker.</p>
+
+  <h2 id="grades">Grades and specifications: what decides who can sell into the EU?</h2>
+  <p>This section asks whether the customs lines hide grades that only some suppliers can meet. Cement sold in the EU is declared against EN 197-1 (common cements), which the Commission lists, with EN 450-1 (fly ash for concrete) and EN 15167-1 (ground granulated blast-furnace slag), as a harmonised standard under the Construction Products Regulation; EN 197-5, which adds cements of lower clinker content, is not in that list. The table of the 27 common cements and their clinker ranges is in the paid standard and was not read. The draft revision prEN 197-1 defines “$q_pren_cem1” and “$q_pren_composite” $s_pren_cem1 The customs value per tonne is the only grade signal in the record: white cement, a specification of colour with few producers, was worth EUR $uv_white_all per tonne against EUR $uv_grey_all for grey cement in $y.</p>
+$t_lines
+
+  <h2 id="inside">Cement inside goods, and clinker inside cement</h2>
+  <p>This section asks whether the customs lines of cement miss a larger flow inside other goods. They do not: concrete is poured near where it is made and its goods travel little.</p>
+$t_inside
+  <p>Cement inside imported concrete articles, fibre-cement and mortars is Modelled at $in_ce thousand tonnes in $y (from $in_lo to $in_hi thousand on the low and high factors), $in_vs_direct of the mass of cement imported as cement; the EU exports more of these goods than it imports (cement inside exports about $out_ce thousand tonnes on the central factors). The factor that moves the result most is the one for concrete articles. The carbon border charge does not reach these goods: Annex I of the CBAM regulation lists calcined clay and the five lines of heading 2523, not headings 6810, 6811 or 3824, so cement that arrives inside concrete goods pays no charge; at the volumes of $y that route held $in_lo to $in_hi thousand tonnes of cement (Modelled), against $imp_2523_y million tonnes of clinker and cement that the charge covers. Goods without a sourced factor: prefabricated buildings (heading 9406), whose concrete share is not stated in any document read, and prepared additives (3824 40 00), which hold no cement.</p>
+  <p>The flow that customs hides is clinker inside cement. The EU imported $cem_imp_y million tonnes of cements other than clinker in $y. On three stated clinker shares (the world ratio of 2022 in the International Energy Agency's milestones, 0.71; the European ratio of 2021, 0.77; and the minimum of a primary cement in the draft standard, 0.95), they held $clk_in_cem_lo, $clk_in_cem_mid or $clk_in_cem_hi million tonnes of clinker (Modelled), so that clinker made outside the EU and entering it, as clinker or inside cement, was $clk_total_lo to $clk_total_hi million tonnes in $y. The share of primary cement in the imports moves the result most; no record gives it.</p>
+
+  <h2 id="reference">How this compares with the EU's reference sources</h2>
+  <p>This section checks the page against the EU's own assessments. Cement is not among the raw materials the Commission assesses; two of its raw materials are. The Commission's study of critical raw materials of 2023 assessed limestone (supply risk $crm_lime_sr, economic importance $crm_lime_ei, import reliance 0%, end-of-life recycling input rate 1%, with 32% of EU limestone use going to cement, mortar and concrete) and gypsum (supply risk $crm_gyp_sr, import reliance 0%); neither is critical. The record agrees: the EU exported $lime_net million tonnes more limestone for lime or cement than it imported in $y, against $lime_prod_24 million tonnes of limestone sold by EU quarries in 2024 (PRODCOM), and $gyp_prod_24 million tonnes of gypsum were sold in 2024. The EU-funded SCRREEN factsheet for limestone gives an end-of-life recycling input rate of 19% of EU limestone supply, against 1% in the Commission's study, and derives it as “~60% recycling times 31% share”; its gypsum factsheet's table of EU suppliers puts Morocco first, at 54%, beside $gyp_ma of the mass of natural gypsum imports from Morocco in $y in the customs record. The assessment method scores the rock: it does not see clinker, slag or the carbon rules, which is where the EU's dependence in this chain sits. The Joint Research Centre's Raw Materials Information System was unavailable when this note was written (a notice gave 3 January 2027 for its return), so its profiles were not compared.</p>
+  <p><strong>Parameters as practice.</strong> The clinker ratio in Europe was 77% of cement in 2021 (the cement association); the world ratio was 0.71 in 2022 (International Energy Agency) and 75% of cementitious products in 2024 for the companies reporting to the global association's database. Alternative fuels were 56% of the thermal energy of EU kilns in 2023: “$q_ce_af” $s_ce_af For the companies reporting to the global database they were 15% of kiln heat in 2024, beside about 10% of biomass. Of the direct emissions of cement making, the IPCC states “$q_ipcc_60” $s_ipcc_60</p>
+  <p><strong>Two claims of the earlier page.</strong> It stated that cement is “~8% of global CO₂ emissions”. The source that gives 8% of global CO2 emissions gives it as an upper bound that includes fuel and electricity: “$q_iea_old_8pct” $s_iea_old_8pct The Global Carbon Budget of 2025 counts the process emissions of cement, the calcination of limestone, as 4% of global fossil CO2 emissions in 2024; of fossil emissions it writes that they were “$q_gcb_4pct”. $s_gcb_4pct It also stated that concrete is “the most-used material on Earth after water”: the global cement association writes “$q_gcca_water” $s_gcca_water, and the IPCC calls concrete “$q_ipcc_concrete” $s_ipcc_concrete; no statistic of mass compared across materials was found.</p>
+
+  <h2 id="means">What this means for the EU</h2>
+  <ul class="findings">
+$means
+  </ul>
+
+  <h2 id="unknown">What is not known</h2>
+  <p>How much clinker each exporting company ships to the EU, and to whom: no company document read states it, and the CBAM declarations that will state embedded emissions by installation are not public. The clinker capacity of EU kilns by status: the register gives emissions, not capacity, and most groups publish no capacity by country. The grade of the clinker and slag imported, and the share of primary cement in imported cement. Current European statistics of fly ash. The grade of the limestone that EU kilns and the exporting kilns quarry: the producing countries' geological reports were not read, so no deposit table is given. Plant-level owners of Ukrainian exporters after 2024. The profiles of the Joint Research Centre, unavailable when this note was written.</p>
+
+  <h2>World trade by value</h2>
+  <p>The table below is the frozen extract of world trade by value that the earlier version of this page carried. It is world trade at six digits and counts trade between EU member states; the EU sections above use Eurostat's eight-digit record instead.</p>
+  <div class="panel">
+    <div class="control" id="static-trade" hidden><label class="note" for="trade-slider">Trade year</label><input id="trade-slider" type="range" min="0" max="0" value="0"><b id="trade-year">$value_year</b></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="BACI trade data">
+      <table>
+        <caption>World exports by customs code, by value, with the leading exporter and its share of the value of world exports. The latest year in the extract is $value_year. Values are nominal US dollars.</caption>
+        <thead><tr><th scope="col">Traded category</th><th scope="col">World trade</th><th scope="col">Leading exporter</th><th scope="col">Coverage</th></tr></thead>
+        <tbody id="trade-body">
+$trade_rows
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2>Note on this version · $date_text</h2>
+  <p>The earlier page was a short overview drawn from a typed record. It held that cement has no chokepoint because limestone and kilns are everywhere, gave cement “~8%” of global CO2 emissions and called concrete the second substance after water, and showed no EU figure, plant or legal text. This version is built on Eurostat's record of EU trade by customs line, origin, member state and month, on the register of the EU emissions trading system, on PRODCOM, on the legal texts of the carbon border charge, the allocation benchmarks and the sanctions, and on the company, association and official documents listed below. The <a href="PRODUCTION.md">claim register</a> lists what became of each earlier claim.</p>
+
+  <h2>Sources and downloads</h2>
+  <ul class="refs">
+$references
+  </ul>
+  <p>The <a href="PRODUCTION.md">claim register</a>, the <a href="README.md">methods and rebuild commands</a>, the <a href="data/README.md">data tables and their sources</a>, the <a href="data/sourcing_links.json">sourcing links</a>, the <a href="data/ets_installations.csv">register of clinker installations</a>, the <a href="data/plants_documents.json">plants, events and projects from company and official documents</a>, the <a href="data/ownership.json">ownership records</a>, the <a href="data/carbon_rules.json">carbon rules, sanctions and standards</a>, the <a href="data/references.json">reference sources and practice parameters</a>, the <a href="data/documents.json">list of documents</a>, the <a href="evidence_inputs.json">transcribed figures and quotations</a>, the <a href="out/cement_chain.json">evidence and calculations</a> and the <a href="out/cement_trade.json">frozen trade extract by value</a> give the underlying data. The earlier <a href="library">source library</a> is kept as a dated record.</p>
+</article>
+</main>
+<footer class="siteftr"><div class="wrap"><div><h4>Critical Materials Atlas</h4>Public-data research on materials and supply chains.</div><div><h4>Related</h4><a href="../value-chains">All value chains</a><br><a href="../steel-chain/steel-chain">Primary and low-emission steel</a><br><a href="../aluminium-chain/aluminium-chain">Aluminium chain</a></div><div><h4>Evidence</h4><a href="out/cement_chain.json">Evidence JSON</a><br><a href="PRODUCTION.md">Claim register</a></div><div class="fineprint">Found an error? Write to <a href="mailto:contact@criticalmaterialsatlas.org">contact@criticalmaterialsatlas.org</a>.</div></div></footer>
+<script>window.CHAIN_TRADE='out/cement_trade.json';</script>
+<script src="../chain-assets/chainview.js"></script>
+</body>
+</html>

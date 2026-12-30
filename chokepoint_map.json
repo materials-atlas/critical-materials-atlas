@@ -41,11 +41,15 @@
       "product": "Nitrogen fertilizer",
       "stage": "Haber–Bosch",
       "mechanism": "thermodynamic",
-      "physics": "Continuous high-temp, high-pressure synthesis; gas is feedstock + energy → sites at cheap gas",
-      "holder": "cheap-gas regions",
-      "share": "—",
+      "physics": "Ammonia is made from nitrogen of the air and hydrogen from natural gas (coal in China); a steam-reforming plant with the best available technology uses 32 GJ of gas per tonne of ammonia (IEA). Verified emissions of EU ammonia installations were 31% below their 2019-2021 average in 2025 (EU registry)",
+      "holder": "Egypt and Russia (the EU's imported nitrogen) · Russia, Algeria and Trinidad and Tobago (the EU's imported ammonia) · China (world ammonia production)",
+      "share": "Egypt 25%, Russia 24%, Algeria 15%, Trinidad and Tobago 10% of the nitrogen in EU-27 imports of ammonia and heading 3102 (2025, Eurostat); Russia 25%, Algeria 24%, Trinidad and Tobago 23% of the mass of EU ammonia imports (2025, Eurostat); China 31% of world ammonia production (2024, USGS, nitrogen content)",
       "control": "—",
-      "conf": "measured"
+      "conf": "estimate",
+      "basis": {
+        "kind": "computed",
+        "text": "Egypt 25%, Russia 24%, Algeria 15%, Trinidad and Tobago 10% of the nitrogen in EU-27 imports of ammonia and heading 3102 in 2025 (Eurostat Comext, declared kilograms of nitrogen; ammonia at 82.2% nitrogen by formula). China made 31% of world ammonia in 2024 (USGS, nitrogen content), mostly from coal, and is not a leading EU origin except for ammonium sulphate. Limits: compound fertilisers and feed carry no nitrogen unit (Modelled on the page); origin is the country of the plant, not of its owner."
+      }
     },
     {
       "chain": "antimony",
@@ -166,11 +170,15 @@
       "product": "Concrete",
       "stage": "Kiln (local)",
       "mechanism": "diffuse",
-      "physics": "Limestone + kilns are everywhere and cement is cheap + heavy → made locally; no chokepoint, only CO₂",
-      "holder": "local, everywhere",
-      "share": "—",
+      "physics": "Cement is still made where it is used: the EU sold 159.6 million tonnes in 2024 (PRODCOM) and imported 14.2 million tonnes of clinker and cement from outside the EU in 2025 (Eurostat). The kiln stage is moving out: net clinker imports went from -2.2 to 6.5 million tonnes between 2019 and 2025, and slag imports from 1.1 to 6.0 million",
+      "holder": "Türkiye, Algeria and Egypt (the EU's clinker imports) · China (world cement and the EU's slag imports)",
+      "share": "Türkiye 45%, Algeria 20%, Egypt 19% of the mass of EU-27 clinker imports from outside the EU (2025, Eurostat); China 45% of world cement production (2025, USGS estimate) and 29% of the mass of EU slag imports (2025, Eurostat)",
       "control": "—",
-      "conf": "measured"
+      "conf": "estimate",
+      "basis": {
+        "kind": "computed",
+        "text": "Eurostat Comext DS-045409 (update 16 Dec 2026): EU-27 imports of cement clinker (CN 2523 10 00) from outside the EU 7.16 Mt in 2025, of which Türkiye 45.4%, Algeria 20.4%, Egypt 18.9% by mass; clinker exports 0.64 Mt (2019: imports 2.17, exports 4.37). USGS MCS 2026: China 1,700 of 3,800 Mt world cement production in 2025 (45%, estimate), under 1% of the mass of EU clinker and cement imports. Limits: mass of goods, not clinker content of cement; declared origin is not control (EU groups own many Egyptian, Turkish and Moroccan exporting plants); EU kilns' status from the EU ETS register (259 records, 201 emitting in 2025), not capacity."
+      }
     },
     {
       "chain": "chromium",

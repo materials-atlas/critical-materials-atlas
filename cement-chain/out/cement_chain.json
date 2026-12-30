@@ -1,16 +1,20 @@
 {
   "title": "Cement chain",
+  "h1": "The EU makes its own cement but now imports its clinker",
+  "deck": "The EU makes almost all the cement it uses, but since 2019 it has turned from a net exporter into a net importer of clinker, the kiln product, and its imports of the slag that replaces clinker have grown fivefold. This note sets the EU's customs record, its kilns in the emissions register, the owners of the plants that ship to it and the carbon border charge in force since January 2026 side by side.",
+  "published": true,
+  "version": "2026-12-28",
+  "question": "Where does the European Union depend on supply from outside for its cement, and what has changed since the carbon border charge began on 1 January 2026?",
   "chokepoint": {
     "product": "Concrete",
     "stage": "Kiln (local)",
     "mechanism": "diffuse",
-    "physics": "Limestone + kilns are everywhere and cement is cheap + heavy → made locally; no chokepoint, only CO₂",
-    "holder": "local, everywhere",
-    "share": "—",
+    "physics": "Cement is still made where it is used: the EU sold 159.6 million tonnes in 2024 (PRODCOM) and imported 14.2 million tonnes of clinker and cement from outside the EU in 2025 (Eurostat). The kiln stage is moving out: net clinker imports went from -2.2 to 6.5 million tonnes between 2019 and 2025, and slag imports from 1.1 to 6.0 million",
+    "holder": "Türkiye, Algeria and Egypt (the EU's clinker imports) · China (world cement and the EU's slag imports)",
+    "share": "Türkiye 45%, Algeria 20%, Egypt 19% of the mass of EU-27 clinker imports from outside the EU (2025, Eurostat); China 45% of world cement production (2025, USGS estimate) and 29% of the mass of EU slag imports (2025, Eurostat)",
     "control": "—",
-    "conf": "measured"
+    "conf": "estimate"
   },
-  "published": true,
   "related": [
     {
       "href": "../steel-chain/steel-chain",
@@ -25,146 +29,781 @@
       "label": "Ammonia / nitrogen chain"
     }
   ],
-  "accent": "#8a8a8a",
-  "eyebrow": "Product-chain pilot · the counter-example",
-  "h1": "The most-used material on Earth has no chokepoint — only a carbon problem",
-  "deck": "Concrete is the second-most-consumed substance after water, and cement is what binds it. Yet it is the atlas's clean counter-example: limestone is everywhere, kilns are everywhere, and cement is too cheap and heavy to ship far — so there is no geographic chokepoint to find. The only binding constraint is carbon: cement alone is about 8% of global CO₂.",
-  "byline": "limestone (everywhere) ≠ clinker (kiln, ~1450°C) ≠ cement ≠ concrete — no chokepoint, only emissions",
-  "correction": "Every other chain in this atlas asks where the bottleneck is. Cement is the case that proves the rule by having none: its raw material (limestone) is one of the most abundant rocks on Earth, kilns are built wherever there is demand, and because cement is cheap and heavy it is made locally almost everywhere. China makes about half of it, but not as a chokepoint — everyone makes their own. The real problem is not supply security; it is that making it emits ~8% of the world's CO₂, most of it unavoidable chemistry.",
-  "stats": [
-    {
-      "v": "~8%",
-      "l": "of global CO₂ emissions come from cement",
-      "conf": "measured"
-    },
-    {
-      "v": "no chokepoint",
-      "l": "limestone and kilns are everywhere; cement is made locally — supply is diffuse",
-      "conf": "measured"
-    },
-    {
-      "v": "#2 substance",
-      "l": "concrete is the most-used material on Earth after water",
-      "conf": "measured"
-    },
-    {
-      "v": "~60% chemistry",
-      "l": "most cement CO₂ is calcination (limestone → lime), not fuel — hard to abate",
-      "conf": "measured"
-    }
-  ],
-  "hops": [
-    {
-      "n": "1 · Limestone",
-      "t": "quarried almost everywhere — one of Earth's most abundant rocks"
-    },
-    {
-      "n": "2 · Kiln → clinker",
-      "t": "heated to ~1450 °C; limestone calcines to lime, releasing CO₂"
-    },
-    {
-      "n": "3 · Cement",
-      "t": "clinker ground with gypsum and supplementary materials into cement"
-    },
-    {
-      "n": "4 · Concrete",
-      "t": "cement + aggregate + water — poured locally, near the site"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · Why there is nothing to concentrate",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "The diffuse case",
-          "big": "no chokepoint",
-          "conf": "measured",
-          "text": "Limestone, clay and aggregate are abundant and mined near demand; a cement kiln is mature, unglamorous technology built wherever there is construction; and cement is so cheap per tonne and so heavy that shipping it far makes no economic sense. Every condition that concentrates other chains — a scarce deposit, a hard-won capability, a by-product coupling — is simply absent. Cement spreads because nothing forces it to gather.",
-          "note": "USGS Cement 2026."
-        },
-        {
-          "kind": "text",
-          "h3": "China makes half — but not as a lever",
-          "text": "China produces roughly half the world's cement, but that reflects the scale of its construction, not control of anyone else's supply: the United States, India, Europe and every other region make their own. There is no export chokepoint to weaponise, because the material is intrinsically local. It is the mirror image of gallium or rare earths.",
-          "flag": "big producer, not a chokepoint"
-        }
-      ]
-    },
-    {
-      "h2": "2 · The real constraint is carbon",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "Cement's climate weight",
-          "big": "~8% of CO₂",
-          "conf": "measured",
-          "text": "Making cement emits about 8% of global CO₂ — more than aviation and shipping combined. Crucially, roughly 60% of that is not from burning fuel but from the chemistry itself: heating limestone (calcium carbonate) to make lime releases CO₂ that was locked in the rock. That process emission cannot be removed by switching fuels, which is what makes cement one of the hardest sectors to decarbonize.",
-          "note": "IEA Cement; GCCA."
-        },
-        {
-          "kind": "text",
-          "h3": "So the 'so what' is climate, not supply",
-          "text": "For cement, the decision layer is not diversification or stockpiles — it is emissions: clinker substitution (using less clinker per tonne), supplementary cementitious materials, carbon capture on kilns, and novel low-carbon binders. The chain matters enormously, but for a completely different reason than the rest of the atlas — which is exactly why it is worth including.",
-          "flag": "decarbonize, don't secure"
-        }
-      ]
-    },
-    {
-      "h2": "3 · What it teaches the layer",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "The rule, working in reverse",
-          "text": "Cement is the purest 'diffuse' chain in the Chokepoint Map: a cool-enough, switchable, everywhere-available process with no concentrating force, so it never gathered into a chokepoint. Setting it beside aluminium or ammonia — bulk materials that DO concentrate, because their key step is continuous-hot and power-bound — sharpens the mechanism: concentration is not about importance or tonnage, but about whether the binding process can be small and local. Cement can, so it is.",
-          "flag": "importance ≠ concentration"
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries cement clinker (252310) and portland cement (252329), but only a small share of cement is traded — it moves regionally at most, because it is cheap and heavy. Read the shares below as that thin traded margin, not the overwhelmingly local production that defines the chain.",
-  "method": [
-    {
-      "stage": "Limestone",
-      "lens": "USGS reserves/production",
-      "why": "ubiquitous — no scarcity, no chokepoint"
-    },
-    {
-      "stage": "Kiln",
-      "lens": "local clinker capacity",
-      "why": "built near demand; cheap, heavy, local"
-    },
-    {
-      "stage": "Carbon",
-      "lens": "IEA/GCCA emissions",
-      "why": "~8% of CO₂, ~60% process chemistry — the real constraint"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 252310 clinker + 252329 cement",
-      "why": "a thin traded margin; production is local — flagged"
-    }
-  ],
   "sources": {
-    "usgs_cement": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Cement",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf"
+    "comext": {
+      "title": "Eurostat, EU trade since 1988 by HS2-4-6 and CN8 (Comext dataset DS-045409)",
+      "publisher": "Eurostat",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/comext/newxtweb/",
+      "class": "official statistic",
+      "fetched": "2026-12-28"
     },
-    "iea_cement": {
-      "title": "IEA, Cement — tracking & net-zero roadmap",
-      "year": 2023,
-      "url": "https://www.iea.org/energy-system/industry/cement"
-    },
-    "gcca": {
-      "title": "Global Cement and Concrete Association — Concrete Future roadmap",
-      "year": 2024,
-      "url": "https://gccassociation.org/concretefuture/"
+    "prodcom": {
+      "title": "Eurostat, PRODCOM annual data (datasets DS-059358, DS-059359, DS-059367, DS-059368)",
+      "publisher": "Eurostat",
+      "date": "2026",
+      "url": "https://ec.europa.eu/eurostat/web/prodcom/database",
+      "class": "official statistic",
+      "fetched": "2026-12-28"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "publisher": "CEPII",
+      "date": "2026",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "class": "research database of official statistics",
+      "fetched": "2026-01"
+    },
+    "iea_cement_old": {
+      "title": "IEA, Cement (tracking page), as cited by the earlier page",
+      "publisher": "International Energy Agency",
+      "date": "2023",
+      "url": "https://www.iea.org/energy-system/industry/cement",
+      "class": "international agency",
+      "fetched": "earlier page"
+    },
+    "gcca_old": {
+      "title": "Global Cement and Concrete Association, Concrete Future roadmap, as cited by the earlier page",
+      "publisher": "Global Cement and Concrete Association",
+      "date": "2024",
+      "url": "https://gccassociation.org/concretefuture/",
+      "class": "industry association statement",
+      "fetched": "earlier page"
+    }
+  },
+  "documents": "data/documents.json",
+  "three_layers": {
+    "year": "2025",
+    "rows": [
+      {
+        "stage": "Limestone (2521 00 00)",
+        "layer1_world": "Not tabulated by country for cement-grade stone (USGS refers to its lime and crushed stone chapters).",
+        "layer2_eu_imports": "0.46 million tonnes imported and 1.43 million exported in 2025; the EU critical raw materials study of 2023 gives an import reliance of 0% for limestone.",
+        "layer3_links": 0
+      },
+      {
+        "stage": "Clinker (2523 10 00)",
+        "layer1_world": "China 47%, India 11%, Viet Nam 3% and Türkiye 2.6% of world clinker capacity, 2025 (USGS estimate)",
+        "layer2_eu_imports": "Türkiye 45%, Algeria 20%, Egypt 19%; China under 1%",
+        "layer3_links": 8
+      },
+      {
+        "stage": "Grey and other cements (2523 21 to 2523 90)",
+        "layer1_world": "China 45%, India 12%, Viet Nam 2.6% and Türkiye 2.3% of world cement production, 2025 (USGS estimate)",
+        "layer2_eu_imports": "Grey cement: Türkiye 42%, Ukraine 28%, Tunisia 12%; China under 1%",
+        "layer3_links": 9
+      },
+      {
+        "stage": "Granulated blast-furnace slag (2618 00 00)",
+        "layer1_world": "Not published by country; world iron slag 330 to 390 million tonnes in 2025 (USGS estimate)",
+        "layer2_eu_imports": "China 29%, Japan 20%, Türkiye 14%, Indonesia 13%",
+        "layer3_links": 1
+      },
+      {
+        "stage": "Natural gypsum (2520 10 00)",
+        "layer1_world": "Iran 10%, Oman 9%, China 7.5%, Spain 6.9% of world mine production, 2025 (USGS estimate)",
+        "layer2_eu_imports": "Morocco 60%, United Kingdom 11%, Türkiye 9%",
+        "layer3_links": 1
+      },
+      {
+        "stage": "Petroleum coke for kilns (2713 11 00)",
+        "layer1_world": "Not tabulated by USGS.",
+        "layer2_eu_imports": "United States 95%",
+        "layer3_links": 1
+      }
+    ]
+  },
+  "results": {
+    "year": "2025",
+    "comext_update": [
+      "2026-12-16T11:00:00+0100"
+    ],
+    "last_month": "2026-10",
+    "imports_t": {
+      "clinker": {
+        "2019": 2165648,
+        "2020": 2502570,
+        "2021": 4875644,
+        "2022": 5909527,
+        "2023": 4470427,
+        "2024": 5676247,
+        "2025": 7156046
+      },
+      "grey": {
+        "2019": 2314369,
+        "2020": 3052765,
+        "2021": 3768658,
+        "2022": 3251264,
+        "2023": 3871547,
+        "2024": 4663625,
+        "2025": 5767247
+      },
+      "white": {
+        "2019": 507767,
+        "2020": 542480,
+        "2021": 617512,
+        "2022": 597880,
+        "2023": 617455,
+        "2024": 665285,
+        "2025": 722446
+      },
+      "aluminous": {
+        "2019": 68123,
+        "2020": 57936,
+        "2021": 76961,
+        "2022": 71417,
+        "2023": 68796,
+        "2024": 72367,
+        "2025": 89908
+      },
+      "other_hydraulic": {
+        "2019": 176328,
+        "2020": 156213,
+        "2021": 367665,
+        "2022": 346109,
+        "2023": 304067,
+        "2024": 518156,
+        "2025": 508268
+      },
+      "slag": {
+        "2019": 1119228,
+        "2020": 2966741,
+        "2021": 2677788,
+        "2022": 2727741,
+        "2023": 4180705,
+        "2024": 5138298,
+        "2025": 6012818
+      },
+      "ash": {
+        "2019": 236425,
+        "2020": 323158,
+        "2021": 301165,
+        "2022": 151230,
+        "2023": 308123,
+        "2024": 591620,
+        "2025": 708214
+      },
+      "gypsum": {
+        "2019": 429724,
+        "2020": 466388,
+        "2021": 598554,
+        "2022": 560502,
+        "2023": 680008,
+        "2024": 1139706,
+        "2025": 858057
+      },
+      "plaster": {
+        "2019": 202437,
+        "2020": 262622,
+        "2021": 298088,
+        "2022": 241148,
+        "2023": 289979,
+        "2024": 228846,
+        "2025": 218945
+      },
+      "limestone": {
+        "2019": 267877,
+        "2020": 307253,
+        "2021": 576866,
+        "2022": 723081,
+        "2023": 860803,
+        "2024": 610761,
+        "2025": 462629
+      },
+      "petcoke": {
+        "2019": 5473287,
+        "2020": 4151668,
+        "2021": 4792613,
+        "2022": 4250652,
+        "2023": 3328064,
+        "2024": 4047742,
+        "2025": 3702553
+      },
+      "concrete_goods": {
+        "2019": 978152,
+        "2020": 1107470,
+        "2021": 1475889,
+        "2022": 1055521,
+        "2023": 791150,
+        "2024": 831877,
+        "2025": 953360
+      },
+      "fibre_cement": {
+        "2019": 62987,
+        "2020": 70188,
+        "2021": 78246,
+        "2022": 88297,
+        "2023": 67049,
+        "2024": 83332,
+        "2025": 102200
+      },
+      "mortars": {
+        "2019": 114711,
+        "2020": 98012,
+        "2021": 130914,
+        "2022": 159139,
+        "2023": 145948,
+        "2024": 149873,
+        "2025": 161703
+      },
+      "additives": {
+        "2019": 94064,
+        "2020": 104599,
+        "2021": 100499,
+        "2022": 106054,
+        "2023": 99522,
+        "2024": 107633,
+        "2025": 113347
+      },
+      "cement_all": {
+        "2019": 5232234,
+        "2020": 6311964,
+        "2021": 9706440,
+        "2022": 10176197,
+        "2023": 9332292,
+        "2024": 11595679,
+        "2025": 14243915
+      },
+      "cements": {
+        "2019": 3066586,
+        "2020": 3809393,
+        "2021": 4830796,
+        "2022": 4266670,
+        "2023": 4861865,
+        "2024": 5919432,
+        "2025": 7087870
+      }
+    },
+    "exports_t": {
+      "clinker": {
+        "2019": 4367318,
+        "2020": 3799136,
+        "2021": 2027533,
+        "2022": 1069864,
+        "2023": 988447,
+        "2024": 1125540,
+        "2025": 636279
+      },
+      "grey": {
+        "2019": 8972107,
+        "2020": 8213993,
+        "2021": 10164098,
+        "2022": 9828174,
+        "2023": 9165479,
+        "2024": 9095945,
+        "2025": 7329004
+      },
+      "white": {
+        "2019": 1110607,
+        "2020": 902669,
+        "2021": 655479,
+        "2022": 300900,
+        "2023": 214837,
+        "2024": 285207,
+        "2025": 344517
+      },
+      "aluminous": {
+        "2019": 71215,
+        "2020": 60452,
+        "2021": 76888,
+        "2022": 65463,
+        "2023": 72365,
+        "2024": 63634,
+        "2025": 69708
+      },
+      "other_hydraulic": {
+        "2019": 421749,
+        "2020": 243525,
+        "2021": 274040,
+        "2022": 387528,
+        "2023": 438234,
+        "2024": 458010,
+        "2025": 616871
+      },
+      "slag": {
+        "2019": 2388586,
+        "2020": 1414129,
+        "2021": 2241478,
+        "2022": 2544263,
+        "2023": 1808431,
+        "2024": 1840744,
+        "2025": 1645007
+      },
+      "ash": {
+        "2019": 1130336,
+        "2020": 931121,
+        "2021": 820967,
+        "2022": 998480,
+        "2023": 927229,
+        "2024": 817226,
+        "2025": 749052
+      },
+      "gypsum": {
+        "2019": 7418079,
+        "2020": 7649961,
+        "2021": 8464785,
+        "2022": 9526266,
+        "2023": 9378179,
+        "2024": 9532787,
+        "2025": 9735419
+      },
+      "plaster": {
+        "2019": 762713,
+        "2020": 600127,
+        "2021": 368059,
+        "2022": 367571,
+        "2023": 316607,
+        "2024": 326833,
+        "2025": 359388
+      },
+      "limestone": {
+        "2019": 1730526,
+        "2020": 1430759,
+        "2021": 1371388,
+        "2022": 1126693,
+        "2023": 1394440,
+        "2024": 1141696,
+        "2025": 1433012
+      },
+      "petcoke": {
+        "2019": 3004549,
+        "2020": 3351550,
+        "2021": 2751013,
+        "2022": 3614017,
+        "2023": 3571734,
+        "2024": 3095743,
+        "2025": 3721968
+      },
+      "concrete_goods": {
+        "2019": 2754019,
+        "2020": 2335931,
+        "2021": 2821240,
+        "2022": 2765329,
+        "2023": 2360732,
+        "2024": 2240130,
+        "2025": 2391671
+      },
+      "fibre_cement": {
+        "2019": 212548,
+        "2020": 177444,
+        "2021": 244320,
+        "2022": 186196,
+        "2023": 177199,
+        "2024": 179648,
+        "2025": 187173
+      },
+      "mortars": {
+        "2019": 1282151,
+        "2020": 1363122,
+        "2021": 1404830,
+        "2022": 1336521,
+        "2023": 1283467,
+        "2024": 1178530,
+        "2025": 1082576
+      },
+      "additives": {
+        "2019": 174422,
+        "2020": 161402,
+        "2021": 175018,
+        "2022": 161591,
+        "2023": 160390,
+        "2024": 183387,
+        "2025": 183517
+      },
+      "cement_all": {
+        "2019": 14942996,
+        "2020": 13219775,
+        "2021": 13198038,
+        "2022": 11651930,
+        "2023": 10879363,
+        "2024": 11028335,
+        "2025": 8996380
+      },
+      "cements": {
+        "2019": 10575678,
+        "2020": 9420639,
+        "2021": 11170505,
+        "2022": 10582066,
+        "2023": 9890916,
+        "2024": 9902796,
+        "2025": 8360101
+      }
+    },
+    "origins": {
+      "clinker": [
+        [
+          "TR",
+          3248586,
+          0.454
+        ],
+        [
+          "DZ",
+          1457054,
+          0.2036
+        ],
+        [
+          "EG",
+          1350005,
+          0.1887
+        ],
+        [
+          "SA",
+          205766,
+          0.0288
+        ],
+        [
+          "MA",
+          204617,
+          0.0286
+        ],
+        [
+          "UA",
+          149235,
+          0.0209
+        ],
+        [
+          "NO",
+          118382,
+          0.0165
+        ],
+        [
+          "CO",
+          88893,
+          0.0124
+        ]
+      ],
+      "grey": [
+        [
+          "TR",
+          2404487,
+          0.4169
+        ],
+        [
+          "UA",
+          1639912,
+          0.2843
+        ],
+        [
+          "TN",
+          710697,
+          0.1232
+        ],
+        [
+          "BA",
+          162683,
+          0.0282
+        ],
+        [
+          "DZ",
+          158387,
+          0.0275
+        ],
+        [
+          "EG",
+          141148,
+          0.0245
+        ],
+        [
+          "VN",
+          113610,
+          0.0197
+        ],
+        [
+          "AL",
+          100282,
+          0.0174
+        ]
+      ],
+      "white": [
+        [
+          "TR",
+          385091,
+          0.533
+        ],
+        [
+          "EG",
+          155662,
+          0.2155
+        ],
+        [
+          "DZ",
+          91262,
+          0.1263
+        ],
+        [
+          "TN",
+          79943,
+          0.1107
+        ],
+        [
+          "GB",
+          9366,
+          0.013
+        ],
+        [
+          "CH",
+          722,
+          0.001
+        ],
+        [
+          "PA",
+          162,
+          0.0002
+        ],
+        [
+          "NO",
+          101,
+          0.0001
+        ]
+      ],
+      "slag": [
+        [
+          "CN",
+          1766428,
+          0.2938
+        ],
+        [
+          "JP",
+          1203083,
+          0.2001
+        ],
+        [
+          "TR",
+          842772,
+          0.1402
+        ],
+        [
+          "ID",
+          762658,
+          0.1268
+        ],
+        [
+          "UA",
+          565927,
+          0.0941
+        ],
+        [
+          "BA",
+          529815,
+          0.0881
+        ],
+        [
+          "DZ",
+          205360,
+          0.0342
+        ],
+        [
+          "QW",
+          55643,
+          0.0093
+        ]
+      ],
+      "ash": [
+        [
+          "TR",
+          572534,
+          0.8084
+        ],
+        [
+          "BA",
+          56870,
+          0.0803
+        ],
+        [
+          "GB",
+          22414,
+          0.0316
+        ],
+        [
+          "CH",
+          16611,
+          0.0235
+        ],
+        [
+          "VN",
+          10586,
+          0.0149
+        ],
+        [
+          "IN",
+          10382,
+          0.0147
+        ],
+        [
+          "CN",
+          7443,
+          0.0105
+        ],
+        [
+          "UA",
+          2067,
+          0.0029
+        ]
+      ],
+      "gypsum": [
+        [
+          "MA",
+          516140,
+          0.6015
+        ],
+        [
+          "GB",
+          93346,
+          0.1088
+        ],
+        [
+          "TR",
+          80924,
+          0.0943
+        ],
+        [
+          "TN",
+          41270,
+          0.0481
+        ],
+        [
+          "MK",
+          38311,
+          0.0446
+        ],
+        [
+          "BA",
+          34238,
+          0.0399
+        ],
+        [
+          "XS",
+          15214,
+          0.0177
+        ],
+        [
+          "EG",
+          11446,
+          0.0133
+        ]
+      ],
+      "petcoke": [
+        [
+          "US",
+          3507239,
+          0.9472
+        ],
+        [
+          "MX",
+          44719,
+          0.0121
+        ],
+        [
+          "XS",
+          39989,
+          0.0108
+        ],
+        [
+          "GB",
+          34412,
+          0.0093
+        ],
+        [
+          "NO",
+          27921,
+          0.0075
+        ],
+        [
+          "AR",
+          16102,
+          0.0043
+        ],
+        [
+          "TR",
+          12343,
+          0.0033
+        ],
+        [
+          "CH",
+          10024,
+          0.0027
+        ]
+      ]
+    },
+    "jan_oct_t": {
+      "clinker": {
+        "2024": 4903893,
+        "2025": 5580142,
+        "2026": 3547583
+      },
+      "grey": {
+        "2024": 3893523,
+        "2025": 4759141,
+        "2026": 4367335
+      },
+      "white": {
+        "2024": 568201,
+        "2025": 589777,
+        "2026": 539429
+      },
+      "slag": {
+        "2024": 4295710,
+        "2025": 4937678,
+        "2026": 4816114
+      }
+    },
+    "cement_sold_production_t": {
+      "2019": 172505675,
+      "2020": 170881395,
+      "2021": 183487338,
+      "2022": 175101371,
+      "2023": 154100000,
+      "2024": 159605995,
+      "2025": 164639376
+    },
+    "ets": {
+      "records": 259,
+      "emitting": {
+        "2019": 215,
+        "2020": 212,
+        "2021": 209,
+        "2022": 207,
+        "2023": 205,
+        "2024": 204,
+        "2025": 201
+      },
+      "verified_emissions_t": {
+        "2019": 114643756,
+        "2020": 108743800,
+        "2021": 111740167,
+        "2022": 104766970,
+        "2023": 94990341,
+        "2024": 90531480,
+        "2025": 87328206,
+        "2025_april": 74482324
+      },
+      "stopped_2019_2025": [
+        "119 DE",
+        "95 DE",
+        "37 EE",
+        "11 ES",
+        "675 ES",
+        "12 ES",
+        "629 ES",
+        "357 FR",
+        "689 FR",
+        "1061 FR",
+        "593 FR",
+        "401 IT",
+        "431 IT",
+        "143 NL",
+        "404 SE"
+      ],
+      "free_allocation_2025": 89027069
+    },
+    "cbam_modelled_eur_per_t_2026": {
+      "label": "Modelled at default values, Q3 2026 certificate price",
+      "TR": 74.2,
+      "DZ": 62.5,
+      "EG": 61.5,
+      "UA": 70.6,
+      "TN": 26.2,
+      "MA": 28.0
     }
   }
 }

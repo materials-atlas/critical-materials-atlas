@@ -1,0 +1,196 @@
+{
+ "note": "Figures, parameters and quotations the page uses that are not in the Eurostat tables of data/. Figures taken from documents point to a record of data/references.json, data/specs.json or data/factors.json by its key; every document is listed in data/documents.json. Parameters marked 'assumption' are choices of this study, stated as such on the page.",
+ "page": {
+  "date": "2026-12-28",
+  "title": "Half of the EU's imported nitrogen comes from Egypt and Russia",
+  "title_tag": "Half of the EU's imported nitrogen comes from Egypt and Russia",
+  "deck": "Where the European Union gets the nitrogen for its fertilisers and its chemical industry: what its own ammonia plants make from natural gas, what it imports as ammonia, urea and nitrates and from whom, who owns the plants that ship it, and what the public record shows of the plants that stopped when gas prices rose.",
+  "question": "Where does the European Union get the nitrogen for its fertilisers and its chemical industry, who supplies it and owns the plants that ship it, and what does the record show of EU production since gas prices rose in 2021?"
+ },
+ "nitrogen_basis": {
+  "note": "Heading 3102 lines carry a supplementary unit, kilograms of nitrogen, which importers declare; the page uses it as the nitrogen content of those imports. Ammonia, nitric acid and the lines of heading 3105 have no nitrogen unit.",
+  "ammonia_n_share": {
+   "central": 0.82244,
+   "low": 0.82,
+   "class": "chemical formula; producer specification for the low value",
+   "refs": [
+    "factors: ammonia (pure NH3)",
+    "factors: anhydrous ammonia, commercial"
+   ]
+  },
+  "nitric_acid_n_share_max": {
+   "value": 0.22229,
+   "class": "chemical formula of the pure acid; the strength of the traded acid is not declared, so this is an upper bound"
+  }
+ },
+ "compound_scenarios": {
+  "note": "Nitrogen share of the mass of compound fertilisers (heading 3105), which carry no nitrogen unit. Low and high are the ends of a range; one line is moved at a time from the central set.",
+  "dap": {
+   "low": 0.18,
+   "central": 0.18,
+   "high": 0.21213,
+   "class": "low and central: a producer's data sheet (total nitrogen 18%, typical and guaranteed minimum, of the product mass); high: chemical formula of pure diammonium phosphate",
+   "source": "mosaic_dap"
+  },
+  "map": {
+   "low": 0.11,
+   "central": 0.11,
+   "high": 0.12177,
+   "class": "low and central: assumption (the common commercial grade with 11% nitrogen of the product mass); high: chemical formula of pure monoammonium phosphate"
+  },
+  "npk_hi": {
+   "low": 0.1,
+   "central": 0.15,
+   "high": 0.2,
+   "class": "low: the customs line's floor (more than 10% nitrogen by weight on the dry product); central and high: assumption"
+  },
+  "npk_lo": {
+   "low": 0.05,
+   "central": 0.08,
+   "high": 0.1,
+   "class": "high: the customs line's ceiling (10% nitrogen by weight or less); low and central: assumption"
+  },
+  "np_nitrate": {
+   "low": 0.1,
+   "central": 0.2,
+   "high": 0.26,
+   "class": "assumption"
+  },
+  "np_other": {
+   "low": 0.1,
+   "central": 0.15,
+   "high": 0.2,
+   "class": "assumption"
+  },
+  "nk_hi": {
+   "low": 0.1,
+   "central": 0.13,
+   "high": 0.15,
+   "class": "low: the customs line's floor; central and high: assumption"
+  }
+ },
+ "goods_factors": {
+  "note": "Nitrogen share of the mass of goods that hold nitrogen without a nitrogen line. Chemicals: chemical formula of the pure substance (traded grades are close to pure). Feed: crude protein of the feed tables, as fed, divided by a nitrogen-to-protein factor (6.25 general, 5.71 for soya).",
+  "melamine": {
+   "central": 0.66637,
+   "low": 0.66637,
+   "high": 0.66637,
+   "class": "chemical formula"
+  },
+  "caprolactam": {
+   "central": 0.12378,
+   "low": 0.12378,
+   "high": 0.12378,
+   "class": "chemical formula"
+  },
+  "acrylonitrile": {
+   "central": 0.26398,
+   "low": 0.26398,
+   "high": 0.26398,
+   "class": "chemical formula"
+  },
+  "soymeal": {
+   "central": 0.07406,
+   "low": 0.07406,
+   "high": 0.08106,
+   "class": "feed table and nitrogen-to-protein factor (6.25 for the low value, 5.71 for the high)"
+  },
+  "soybeans": {
+   "central": 0.0562,
+   "low": 0.0562,
+   "high": 0.06152,
+   "class": "feed table and nitrogen-to-protein factor (6.25 for the low value, 5.71 for the high)"
+  }
+ },
+ "no_factor": [
+  "maize",
+  "ddgs",
+  "sunflower_meal",
+  "rapeseed_meal",
+  "palm_kernel_meal",
+  "polyamide",
+  "isocyanates",
+  "amino_resins",
+  "aqueous_ammonia",
+  "c3105_other",
+  "c3105_packs"
+ ],
+ "gas_use": {
+  "note": "Natural gas used per tonne of ammonia, for a Modelled cost of the gas in a tonne of ammonia at the monthly European gas price.",
+  "central_gj_per_t": 32,
+  "central_class": "the IEA's figure for a steam-reforming plant using the best available technology, gross basis (IEA, Ammonia Technology Roadmap, 2021)",
+  "low_gj_per_t": 28,
+  "low_class": "the same plant on a net basis (IEA)",
+  "high_gj_per_t": 41,
+  "high_class": "the IEA's world average energy use per tonne of ammonia on a net basis, all routes, 2020 (coal plants included)"
+ },
+ "old_page": {
+  "h1": "Half the world eats because we pull nitrogen from the air with natural gas",
+  "claims": [
+   "~half of the world's food is grown with synthetic nitrogen fertilizer (measured)",
+   "natural gas: both the hydrogen feedstock and the energy, the real chokepoint (measured)",
+   "Haber-Bosch fixes inert N2 from the air; the raw material is free (measured)",
+   "~2% of world energy use goes to making ammonia (estimate)",
+   "gas is ~70-90% of the cost of making ammonia",
+   "production concentrates where gas is cheap (US, Middle East, Russia, Trinidad); China uses coal-based routes",
+   "when European gas prices spiked in 2022 many ammonia plants across Europe curtailed or closed",
+   "Russia and Belarus are major fertilizer exporters, so the same shock hit supply from two sides",
+   "ammonia is ~1.3% of global CO2 emissions",
+   "green ammonia ties nitrogen fertilizer to the electrolyser chain",
+   "ammonia is emerging as a shipping fuel, adding demand on top of fertilizer",
+   "raw material is 78% of the air",
+   "BACI carries 281410 and 310210; the gas market is separate"
+  ]
+ },
+ "extra_sources": {
+  "comext": {
+   "title": "Eurostat, EU trade since 1988 by HS2-4-6 and CN8 (Comext dataset DS-045409)",
+   "publisher": "Eurostat",
+   "date": "2026-12-16",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+   "class": "official statistic"
+  },
+  "prodcom": {
+   "title": "Eurostat, PRODCOM annual data: sold production, exports and imports (dataset DS-059358)",
+   "publisher": "Eurostat",
+   "date": "2026-12-15",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-059358/default/table",
+   "class": "official statistic"
+  },
+  "prodcom_guide": {
+   "title": "Eurostat, Quick guide on accessing PRODCOM data DS-059358 (meaning of the flags and rounding bases)",
+   "publisher": "Eurostat",
+   "date": "2025",
+   "url": "https://ec.europa.eu/eurostat/documents/120432/19597181/Quick+guide+on+accessing+PRODCOM+data+DS-059358.pdf",
+   "class": "official statistic"
+  },
+  "pink_sheet": {
+   "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices, updated 2 December 2026",
+   "publisher": "World Bank",
+   "date": "2026-12-02",
+   "url": "https://www.worldbank.org/en/research/commodity-markets",
+   "class": "official statistic"
+  },
+  "ecb_fx": {
+   "title": "ECB reference exchange rate, US dollar per euro, monthly average (EXR.M.USD.EUR.SP00.A)",
+   "publisher": "European Central Bank",
+   "date": "2026-12",
+   "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A",
+   "class": "official statistic"
+  },
+  "baci": {
+   "title": "CEPII BACI V202601, based on UN Comtrade",
+   "publisher": "CEPII",
+   "date": "2026",
+   "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+   "class": "official statistic (harmonised by a research centre)"
+  },
+  "mosaic_dap": {
+   "title": "The Mosaic Company, Diammonium Phosphate 18-46-0, technical data sheet (Total Nitrogen: typical 18%, guarantee minimum 18%)",
+   "publisher": "The Mosaic Company",
+   "date": "2022",
+   "url": "https://www.cropnutrition.com/wp-content/uploads/2023/03/Diammonium_Phosphate_Technical_Data_Sheet.pdf",
+   "class": "company statement"
+  }
+ }
+}

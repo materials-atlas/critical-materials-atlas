@@ -1,0 +1,77 @@
+{
+ "note": "Figures and quotations of the cement study that are transcribed from a document, with their source. Records of companies, authorities and associations sit in data/ (documents.json lists every document). Shares, sums and changes are computed by record_cement.py.",
+ "date": "2026-12-28",
+ "title": "The EU makes its own cement but now imports its clinker",
+ "deck": "The EU makes almost all the cement it uses, but since 2019 it has turned from a net exporter into a net importer of clinker, the kiln product, and its imports of the slag that replaces clinker have grown fivefold. This note sets the EU's customs record, its kilns in the emissions register, the owners of the plants that ship to it and the carbon border charge in force since January 2026 side by side.",
+ "sources": {
+  "comext": {"title": "Eurostat, EU trade since 1988 by HS2-4-6 and CN8 (Comext dataset DS-045409)", "publisher": "Eurostat", "date": "2026-12-16", "url": "https://ec.europa.eu/eurostat/comext/newxtweb/", "class": "official statistic", "fetched": "2026-12-28"},
+  "prodcom": {"title": "Eurostat, PRODCOM annual data (datasets DS-059358, DS-059359, DS-059367, DS-059368)", "publisher": "Eurostat", "date": "2026", "url": "https://ec.europa.eu/eurostat/web/prodcom/database", "class": "official statistic", "fetched": "2026-12-28"},
+  "baci": {"title": "CEPII BACI V202601, based on UN Comtrade", "publisher": "CEPII", "date": "2026", "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37", "class": "research database of official statistics", "fetched": "2026-01"},
+  "iea_cement_old": {"title": "IEA, Cement (tracking page), as cited by the earlier page", "publisher": "International Energy Agency", "date": "2023", "url": "https://www.iea.org/energy-system/industry/cement", "class": "international agency", "fetched": "earlier page"},
+  "gcca_old": {"title": "Global Cement and Concrete Association, Concrete Future roadmap, as cited by the earlier page", "publisher": "Global Cement and Concrete Association", "date": "2024", "url": "https://gccassociation.org/concretefuture/", "class": "industry association statement", "fetched": "earlier page"}
+ },
+ "usgs_cement": {
+  "source": "usgs_mcs2026_cement",
+  "unit": "thousand tonnes",
+  "note": "Cement production (estimated) and clinker capacity (estimated), World Production and Capacity table. The EU is not a row: its members are inside 'Other countries'.",
+  "production": {
+   "United States": [85000, 84000], "Brazil": [65000, 67000], "China": [1800000, 1700000], "Egypt": [53000, 64000],
+   "India": [440000, 470000], "Indonesia": [68000, 64000], "Iran": [71000, 68000], "Japan": [46000, 44000],
+   "Korea, Republic of": [44000, 37000], "Mexico": [44000, 42000], "Russia": [67000, 59000], "Saudi Arabia": [51000, 54000],
+   "Turkey": [85000, 89000], "Vietnam": [91000, 100000], "Other countries": [860000, 860000], "World total (rounded)": [3900000, 3800000]
+  },
+  "clinker_capacity": {
+   "United States": [100000, 100000], "Brazil": [60000, 61000], "China": [1900000, 1800000], "Egypt": [60000, 75000],
+   "India": [380000, 400000], "Indonesia": [79000, 83000], "Iran": [85000, 85000], "Japan": [50000, 50000],
+   "Korea, Republic of": [62000, 62000], "Mexico": [42000, 42000], "Russia": [80000, 80000], "Saudi Arabia": [75000, 75000],
+   "Turkey": [100000, 100000], "Vietnam": [110000, 110000], "Other countries": [650000, 650000], "World total (rounded)": [3800000, 3800000]
+  },
+  "years": [2024, 2025]
+ },
+ "usgs_gypsum": {
+  "source": "usgs_mcs2026_gypsum", "unit": "thousand tonnes", "year": 2025,
+  "production": {"Iran": 16000, "Oman": 14000, "China": 12000, "Spain": 11000, "Turkey": 10000, "Thailand": 8700, "United States": 20000, "World total (rounded)": 160000},
+  "note": "Mine production 2025 (estimated) for the largest producers in the table; Morocco is not a row."
+ },
+ "usgs_slag": {
+  "source": "usgs_mcs2026_slag",
+  "world_iron_slag_2025_mt": [330, 390],
+  "quote_world": "In 2025, world iron slag production was estimated to be between 330 million and 390 million tons",
+  "quote_imports": "the availability of imported granulated slag was expected to eventually decrease as foreign blast furnaces are shut down in decarbonization efforts",
+  "note": "USGS publishes no world production of slag by country."
+ },
+ "quotes": {
+  "iea_old_8pct": {"source": "andrew2019", "text": "Total emissions from the cement industry could therefore contribute as much as 8 % of global CO 2 emissions."},
+  "gcb_4pct": {"source": "gcb2025", "text": "distributed among coal (41 %), oil (32 %), natural gas (21 %), cement (4 %)"},
+  "ipcc_60": {"source": "ipcc_ch11", "text": "while 60% are process CO2 emissions from the calcium carbonate decomposition"},
+  "ipcc_concrete": {"source": "ipcc_ch11", "text": "the most consumed manufactured substance globally"},
+  "gcca_water": {"source": "gcca_gnr_list", "text": "As the most widely used material on earth after water, concrete is fundamental in shaping our world."},
+  "euroslag_2025": {"source": "euroslag_2025", "text": "In 2025, approximately 17.8 million tons of blast furnace slag (BFS) and 16.8 million tons of steel slag (SMS) were produced in the European Union."},
+  "euroslag_2024": {"source": "euroslag_2024", "text": "In 2024, approximately 19.6 million tons of blast furnace slag (BFS) and 16.5 million tons of steel slag (SMS) were produced in the European Union."},
+  "ce_scm": {"source": "cemeu_roadmap_2024", "text": "With the decarbonisation of the steel and energy sectors, granulated blast furnace slag and fly ash inevitably become less available over time."},
+  "ce_ratio": {"source": "cemeu_roadmap_2024", "text": "In Europe, the clinker to cement ratio stood at 77% in 2021."},
+  "ce_af": {"source": "cemeu_ar_2025", "text": "Alternative fuel use in the EU cement sector reached 56% in 2023"},
+  "scrreen_fgd": {"source": "scrreen_gypsum", "text": "approximately 38% of consumption was met by FGD gypsum, 3% by recycled gypsum and 2% by other synthetic gypsum, with the remaining 57% by natural gypsum."},
+  "gezero": {"source": "hm_pr_2026_10_22", "text": "Heidelberg Materials has decided to pause its GeZero project in Geseke, Germany, in its current form and to further optimise the project setup."},
+  "cbam_unit": {"source": "cbam_2547", "text": "the tonnes of clinker contained in the goods produced under the respective CN codes shall constitute the functional unit."},
+  "cbam_origin": {"source": "cbam", "text": "Imported goods shall be considered as originating in third countries in accordance with the rules for non-preferential origin as referred to in Article 59 of Regulation (EU) No 952/2013."},
+  "ucc_60": {"source": "ucc", "text": "Goods the production of which involves more than one country or territory shall be deemed to originate in the country or territory where they underwent their last, substantial, economically-justified processing or working, in an undertaking equipped for that purpose, resulting in the manufacture of a new product or representing an important stage of manufacture."},
+  "pren_cem1": {"source": "evs_pr197_1", "text": "a) primary cement (minimum of 95 % clinker);"},
+  "pren_composite": {"source": "evs_pr197_1", "text": "g) composite cement with a minimum of 50% of clinker"},
+  "dv_rule": {"source": "cbam_dv_corr", "text": "Where a country or territory is explicitly listed but no value is provided or the relevant field shows “–”, the default value for the respective good from the table “Other countries and territories” needs to be selected."}
+ },
+ "factors": {
+  "note": "Factors for the Modelled estimates, each from a document in data/references.json (inside_goods_factors) or data/carbon_rules.json.",
+  "concrete_goods_kg_cement_per_t": {"low": 66, "central": 139, "high": 174,
+   "basis": "low: concrete masonry blocks, 141 kg of cement per m3 at the block's stated mass (one producer outside the EU, environmental product declaration); central: ready-mixed concrete C20/25-C30/37, 328.1 kg per m3 in 2,366.6 kg (one producer in Greece, environmental product declaration); high: precast prestressed elements, 411.35 kg per m3 (one producer in Poland), put over the density of the Greek ready-mixed concrete because the declaration's own mass per m3 is not credible",
+   "sources": ["epd_emcon_blocks", "epd_acheron_rmc", "epd_goldbeck_precast"]},
+  "fibre_cement_share": {"low": 0.45, "central": 0.60, "high": 0.75, "basis": "Portland cement 45-65% of a Finnish fibre-cement board and 70-75% of Belgian sheets (environmental product declarations)", "sources": ["epd_cembrit", "epd_svk"]},
+  "mortar_share": {"low": 0.07, "central": 0.135, "high": 0.20, "basis": "cement 7-20% by mass of factory-made plaster mortar (sector declaration, Germany); the central value is the midpoint", "sources": ["epd_vdpm_plaster"]},
+  "clinker_in_cement": {"world_2022": 0.71, "europe_2021": 0.77, "cem1_min": 0.95, "basis": "IEA world clinker-to-cement ratio 2022; the European ratio of 2021 stated by the European cement association; the minimum clinker share of a primary cement (CEM I) in the draft revision prEN 197-1", "sources": ["iea_nze_cement", "cemeu_roadmap_2024", "evs_pr197_1"]}
+ },
+ "old_page": {
+  "h1": "The most-used material on Earth has no chokepoint — only a carbon problem",
+  "stats": ["~8% of global CO2 emissions come from cement", "no chokepoint: limestone and kilns are everywhere; cement is made locally — supply is diffuse", "#2 substance: concrete is the most-used material on Earth after water", "~60% chemistry: most cement CO2 is calcination (limestone to lime), not fuel — hard to abate"],
+  "china_half": "China produces roughly half the world's cement"
+ }
+}

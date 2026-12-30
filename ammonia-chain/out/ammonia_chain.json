@@ -1,16 +1,20 @@
 {
   "title": "Ammonia / nitrogen-fertilizer chain",
+  "h1": "Half of the EU's imported nitrogen comes from Egypt and Russia",
+  "deck": "Where the European Union gets the nitrogen for its fertilisers and its chemical industry: what its own ammonia plants make from natural gas, what it imports as ammonia, urea and nitrates and from whom, who owns the plants that ship it, and what the public record shows of the plants that stopped when gas prices rose.",
+  "published": true,
+  "version": "2026-12-28",
+  "question": "Where does the European Union get the nitrogen for its fertilisers and its chemical industry, who supplies it and owns the plants that ship it, and what does the record show of EU production since gas prices rose in 2021?",
   "chokepoint": {
     "product": "Nitrogen fertilizer",
     "stage": "Haber–Bosch",
     "mechanism": "thermodynamic",
-    "physics": "Continuous high-temp, high-pressure synthesis; gas is feedstock + energy → sites at cheap gas",
-    "holder": "cheap-gas regions",
-    "share": "—",
+    "physics": "Ammonia is made from nitrogen of the air and hydrogen from natural gas (coal in China); a steam-reforming plant with the best available technology uses 32 GJ of gas per tonne of ammonia (IEA). Verified emissions of EU ammonia installations were 31% below their 2019-2021 average in 2025 (EU registry)",
+    "holder": "Egypt and Russia (the EU's imported nitrogen) · Russia, Algeria and Trinidad and Tobago (the EU's imported ammonia) · China (world ammonia production)",
+    "share": "Egypt 25%, Russia 24%, Algeria 15%, Trinidad and Tobago 10% of the nitrogen in EU-27 imports of ammonia and heading 3102 (2025, Eurostat); Russia 25%, Algeria 24%, Trinidad and Tobago 23% of the mass of EU ammonia imports (2025, Eurostat); China 31% of world ammonia production (2024, USGS, nitrogen content)",
     "control": "—",
-    "conf": "measured"
+    "conf": "estimate"
   },
-  "published": true,
   "related": [
     {
       "href": "../phosphate-food-chain/phosphate-food-chain",
@@ -21,152 +25,1232 @@
       "label": "Electrolyser chain"
     }
   ],
-  "accent": "#5a7a4a",
-  "eyebrow": "Product-chain pilot · the other half of the food supply",
-  "h1": "Half the world eats because we pull nitrogen from the air with natural gas",
-  "deck": "Phosphate is one half of the fertilizer story (its own chain); nitrogen is the other. Synthetic nitrogen fertilizer is made by the Haber-Bosch process, which fixes inert nitrogen from the air into ammonia using hydrogen from natural gas. Roughly half of humanity is fed on the crops it enables — and its chokepoint is an energy price, not a mineral.",
-  "byline": "natural gas (feedstock + energy) ≠ Haber-Bosch ≠ ammonia ≠ urea / nitrate ≠ the harvest",
-  "correction": "Unlike most chains here, nitrogen has no scarce ore — its raw material is 78% of the air. The binding input is natural gas, used both as the hydrogen feedstock and as the energy to run Haber-Bosch, so ammonia's real chokepoint is the gas price and where cheap gas sits. When European gas prices spiked in 2022, ammonia plants across Europe simply shut down — a food-security shock driven by energy, not by a mine.",
-  "stats": [
-    {
-      "v": "~half",
-      "l": "of the world's food is grown with synthetic nitrogen fertilizer",
-      "conf": "measured"
-    },
-    {
-      "v": "natural gas",
-      "l": "both the hydrogen feedstock and the energy — the real chokepoint",
-      "conf": "measured"
-    },
-    {
-      "v": "Haber-Bosch",
-      "l": "fixes inert N2 from the air into ammonia — the raw material is free",
-      "conf": "measured"
-    },
-    {
-      "v": "~2%",
-      "l": "of world energy use goes to making ammonia",
-      "conf": "estimate"
-    }
-  ],
-  "hops": [
-    {
-      "n": "1 · Natural gas",
-      "t": "methane supplies hydrogen (via reforming) and the process energy"
-    },
-    {
-      "n": "2 · Haber-Bosch",
-      "t": "N2 from air + H2 → ammonia (NH3) at high temperature and pressure"
-    },
-    {
-      "n": "3 · Fertilizer",
-      "t": "ammonia → urea, ammonium nitrate and other nitrogen fertilizers"
-    },
-    {
-      "n": "4 · The harvest",
-      "t": "applied to crops — the yield that feeds roughly half the planet"
-    }
-  ],
-  "sections": [
-    {
-      "h2": "1 · The raw material is free; the energy is not",
-      "panels": [
-        {
-          "kind": "big",
-          "h3": "What feeds the world",
-          "big": "~half of food",
-          "conf": "measured",
-          "text": "Nitrogen is the nutrient that limits plant growth, and about half of the world's population is fed on crops grown with synthetic nitrogen fertilizer. The nitrogen itself is inexhaustible — it is the air — so this chain has no mine. What it has instead is a heavy dependence on natural gas, which supplies both the hydrogen and the energy for Haber-Bosch.",
-          "note": "IEA Ammonia Roadmap; FAO."
-        },
-        {
-          "kind": "text",
-          "h3": "So the chokepoint is the gas price",
-          "text": "Because gas is ~70-90% of the cost of making ammonia, the fertilizer map is really a cheap-gas map: production concentrates where gas is abundant and cheap (the US, the Middle East, Russia, Trinidad), and China uses coal-based routes. Nitrogen supply is therefore an energy-and-industrial story, the same shape as aluminium's electricity dependence.",
-          "flag": "a cheap-gas map, not an ore map"
-        }
-      ]
-    },
-    {
-      "h2": "2 · When energy breaks, food supply wobbles",
-      "panels": [
-        {
-          "kind": "text",
-          "h3": "The 2022 European shutdowns",
-          "conf": "measured",
-          "text": "When European natural-gas prices spiked in 2022, many ammonia plants across Europe curtailed or closed because making fertilizer was no longer economic — and Russia and Belarus are major fertilizer exporters, so the same shock hit supply from two sides. Fertilizer prices surged and food-security alarms followed. It was an energy crisis transmitted straight into agriculture.",
-          "note": "IEA; FAO.",
-          "flag": "an energy shock, felt as a food shock"
-        }
-      ]
-    },
-    {
-      "h2": "3 · The decarbonisation branch: green ammonia",
-      "panels": [
-        {
-          "kind": "cards",
-          "h3": "Two futures for a gas-bound chain",
-          "cards": [
-            {
-              "t": "Green ammonia",
-              "d": "Replace gas-derived hydrogen with electrolytic hydrogen from clean power — tying nitrogen fertilizer to the electrolyser chain."
-            },
-            {
-              "t": "Ammonia as fuel",
-              "d": "Ammonia is also emerging as a carbon-free shipping fuel and hydrogen carrier, adding new demand on top of fertilizer."
-            },
-            {
-              "t": "The CO2 cost",
-              "d": "Ammonia is ~1.3% of global CO2 emissions today; the transition matters for climate as much as for food security."
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "trade_intro": "BACI carries anhydrous ammonia (281410) and urea (310210), among other nitrogen products, but not the natural gas or the energy behind them, which is where the real cost and chokepoint sit. Read the shares below as the traded fertilizer forms; the binding input — cheap gas — is a separate energy market.",
-  "method": [
-    {
-      "stage": "Raw material",
-      "lens": "nitrogen from air (Haber-Bosch)",
-      "why": "no ore — the nitrogen is free"
-    },
-    {
-      "stage": "Energy",
-      "lens": "natural-gas feedstock + process energy",
-      "why": "~70-90% of cost — the real chokepoint"
-    },
-    {
-      "stage": "Shock",
-      "lens": "2022 EU plant shutdowns",
-      "why": "an energy crisis transmitted to food supply"
-    },
-    {
-      "stage": "Trade",
-      "lens": "BACI 281410 ammonia + 310210 urea",
-      "why": "fertilizer forms; the gas market is separate — flagged"
-    }
-  ],
   "sources": {
-    "usgs_nitrogen": {
-      "title": "USGS Mineral Commodity Summaries 2026 — Nitrogen (Fixed)–Ammonia",
-      "year": 2026,
-      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf"
+    "comext": {
+      "title": "Eurostat, EU trade since 1988 by HS2-4-6 and CN8 (Comext dataset DS-045409)",
+      "publisher": "Eurostat",
+      "date": "2026-12-16",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
+      "class": "official statistic"
     },
-    "iea_ammonia": {
-      "title": "IEA, Ammonia Technology Roadmap",
-      "year": 2021,
-      "url": "https://www.iea.org/reports/ammonia-technology-roadmap"
+    "prodcom": {
+      "title": "Eurostat, PRODCOM annual data: sold production, exports and imports (dataset DS-059358)",
+      "publisher": "Eurostat",
+      "date": "2026-12-15",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ds-059358/default/table",
+      "class": "official statistic"
     },
-    "fao": {
-      "title": "FAO, World fertilizer trends and outlook",
-      "year": 2022,
-      "url": "https://www.fao.org/documents/card/en/c/cc0088en"
+    "prodcom_guide": {
+      "title": "Eurostat, Quick guide on accessing PRODCOM data DS-059358 (meaning of the flags and rounding bases)",
+      "publisher": "Eurostat",
+      "date": "2025",
+      "url": "https://ec.europa.eu/eurostat/documents/120432/19597181/Quick+guide+on+accessing+PRODCOM+data+DS-059358.pdf",
+      "class": "official statistic"
+    },
+    "pink_sheet": {
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices, updated 2 December 2026",
+      "publisher": "World Bank",
+      "date": "2026-12-02",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "class": "official statistic"
+    },
+    "ecb_fx": {
+      "title": "ECB reference exchange rate, US dollar per euro, monthly average (EXR.M.USD.EUR.SP00.A)",
+      "publisher": "European Central Bank",
+      "date": "2026-12",
+      "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A",
+      "class": "official statistic"
     },
     "baci": {
       "title": "CEPII BACI V202601, based on UN Comtrade",
-      "year": 2026,
-      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
+      "publisher": "CEPII",
+      "date": "2026",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "class": "official statistic (harmonised by a research centre)"
+    },
+    "mosaic_dap": {
+      "title": "The Mosaic Company, Diammonium Phosphate 18-46-0, technical data sheet (Total Nitrogen: typical 18%, guarantee minimum 18%)",
+      "publisher": "The Mosaic Company",
+      "date": "2022",
+      "url": "https://www.cropnutrition.com/wp-content/uploads/2023/03/Diammonium_Phosphate_Technical_Data_Sheet.pdf",
+      "class": "company statement"
     }
+  },
+  "documents": "data/documents.json",
+  "three_layers": {
+    "ammonia": {
+      "world_production_2024_usgs": [
+        [
+          "china",
+          49000000,
+          0.3141
+        ],
+        [
+          "india",
+          15000000,
+          0.0962
+        ],
+        [
+          "russia",
+          15000000,
+          0.0962
+        ],
+        [
+          "united_states",
+          13600000,
+          0.0872
+        ],
+        [
+          "indonesia",
+          5700000,
+          0.0365
+        ],
+        [
+          "saudi_arabia",
+          5200000,
+          0.0333
+        ]
+      ],
+      "eu_imports": [
+        [
+          "RU",
+          682482,
+          0.2534
+        ],
+        [
+          "DZ",
+          647838,
+          0.2405
+        ],
+        [
+          "TT",
+          628063,
+          0.2332
+        ],
+        [
+          "US",
+          295586,
+          0.1097
+        ],
+        [
+          "EG",
+          146852,
+          0.0545
+        ],
+        [
+          "TR",
+          133589,
+          0.0496
+        ]
+      ],
+      "links_counted": 3
+    },
+    "urea": {
+      "eu_imports": [
+        [
+          "EG",
+          3297176,
+          0.4439
+        ],
+        [
+          "RU",
+          1904591,
+          0.2564
+        ],
+        [
+          "DZ",
+          1175622,
+          0.1583
+        ],
+        [
+          "UZ",
+          228250,
+          0.0307
+        ],
+        [
+          "NG",
+          214738,
+          0.0289
+        ],
+        [
+          "TM",
+          201471,
+          0.0271
+        ]
+      ],
+      "links_counted": 0
+    },
+    "uan": {
+      "eu_imports": [
+        [
+          "TT",
+          649647,
+          0.445
+        ],
+        [
+          "US",
+          490506,
+          0.336
+        ],
+        [
+          "RU",
+          247553,
+          0.1696
+        ],
+        [
+          "EG",
+          44001,
+          0.0301
+        ],
+        [
+          "TR",
+          24119,
+          0.0165
+        ],
+        [
+          "BY",
+          3541,
+          0.0024
+        ]
+      ],
+      "links_counted": 2
+    },
+    "ammonium_nitrate": {
+      "eu_imports": [
+        [
+          "UZ",
+          282461,
+          0.3917
+        ],
+        [
+          "GE",
+          209229,
+          0.2901
+        ],
+        [
+          "RU",
+          129079,
+          0.179
+        ],
+        [
+          "TR",
+          35688,
+          0.0495
+        ],
+        [
+          "US",
+          33037,
+          0.0458
+        ],
+        [
+          "KZ",
+          12361,
+          0.0171
+        ]
+      ],
+      "links_counted": 0
+    }
+  },
+  "results": {
+    "year": "2025",
+    "comext_update": "2026-12-16T11:00:00+0100",
+    "last_month": "2026-10",
+    "nitrogen_imports_t": {
+      "2019": {
+        "n3102_imp": 2966317,
+        "n3102_exp": 2336043,
+        "m3102_imp": 7517064,
+        "nh3_imp": 3253605,
+        "nh3_exp": 114416,
+        "nh3_n": 2675895,
+        "nh3_n_low": 2667956,
+        "direct_n": 5642212
+      },
+      "2020": {
+        "n3102_imp": 2818505,
+        "n3102_exp": 2334169,
+        "m3102_imp": 7258869,
+        "nh3_imp": 2585566,
+        "nh3_exp": 145365,
+        "nh3_n": 2126473,
+        "nh3_n_low": 2120164,
+        "direct_n": 4944977
+      },
+      "2021": {
+        "n3102_imp": 3040905,
+        "n3102_exp": 2232277,
+        "m3102_imp": 7635958,
+        "nh3_imp": 2965595,
+        "nh3_exp": 103379,
+        "nh3_n": 2439024,
+        "nh3_n_low": 2431788,
+        "direct_n": 5479929
+      },
+      "2022": {
+        "n3102_imp": 4521786,
+        "n3102_exp": 1924085,
+        "m3102_imp": 11415961,
+        "nh3_imp": 2645453,
+        "nh3_exp": 119973,
+        "nh3_n": 2175726,
+        "nh3_n_low": 2169271,
+        "direct_n": 6697512
+      },
+      "2023": {
+        "n3102_imp": 4054781,
+        "n3102_exp": 1729370,
+        "m3102_imp": 9885332,
+        "nh3_imp": 2043706,
+        "nh3_exp": 87354,
+        "nh3_n": 1680825,
+        "nh3_n_low": 1675839,
+        "direct_n": 5735606
+      },
+      "2024": {
+        "n3102_imp": 3732314,
+        "n3102_exp": 1967536,
+        "m3102_imp": 9379967,
+        "nh3_imp": 2081912,
+        "nh3_exp": 157960,
+        "nh3_n": 1712248,
+        "nh3_n_low": 1707168,
+        "direct_n": 5444562
+      },
+      "2025": {
+        "n3102_imp": 4761881,
+        "n3102_exp": 2027097,
+        "m3102_imp": 12309311,
+        "nh3_imp": 2693549,
+        "nh3_exp": 98694,
+        "nh3_n": 2215283,
+        "nh3_n_low": 2208711,
+        "direct_n": 6977163
+      }
+    },
+    "nitrogen_origins": {
+      "2021": [
+        [
+          "RU",
+          1660344,
+          0.303
+        ],
+        [
+          "DZ",
+          1285463,
+          0.2346
+        ],
+        [
+          "EG",
+          879833,
+          0.1606
+        ],
+        [
+          "TT",
+          519506,
+          0.0948
+        ],
+        [
+          "UA",
+          356181,
+          0.065
+        ],
+        [
+          "GB",
+          144631,
+          0.0264
+        ],
+        [
+          "TR",
+          113174,
+          0.0207
+        ],
+        [
+          "TM",
+          81109,
+          0.0148
+        ],
+        [
+          "GE",
+          72819,
+          0.0133
+        ],
+        [
+          "BY",
+          71928,
+          0.0131
+        ]
+      ],
+      "2024": [
+        [
+          "RU",
+          1495683,
+          0.2747
+        ],
+        [
+          "EG",
+          1461619,
+          0.2684
+        ],
+        [
+          "DZ",
+          730756,
+          0.1342
+        ],
+        [
+          "TT",
+          587924,
+          0.108
+        ],
+        [
+          "US",
+          281117,
+          0.0516
+        ],
+        [
+          "TR",
+          177241,
+          0.0326
+        ],
+        [
+          "UZ",
+          151556,
+          0.0278
+        ],
+        [
+          "CN",
+          109708,
+          0.0201
+        ],
+        [
+          "BY",
+          93499,
+          0.0172
+        ],
+        [
+          "TM",
+          58713,
+          0.0108
+        ]
+      ],
+      "2025": [
+        [
+          "EG",
+          1751737,
+          0.251
+        ],
+        [
+          "RU",
+          1685773,
+          0.2416
+        ],
+        [
+          "DZ",
+          1026445,
+          0.1471
+        ],
+        [
+          "TT",
+          727737,
+          0.1043
+        ],
+        [
+          "US",
+          414694,
+          0.0594
+        ],
+        [
+          "CN",
+          354679,
+          0.0508
+        ],
+        [
+          "UZ",
+          203582,
+          0.0292
+        ],
+        [
+          "TR",
+          201040,
+          0.0288
+        ],
+        [
+          "NG",
+          99118,
+          0.0142
+        ],
+        [
+          "TM",
+          93142,
+          0.0133
+        ]
+      ]
+    },
+    "straight_n_fertilisers": {
+      "2019": {
+        "prod": 13717426,
+        "base": 539050,
+        "imp": 2966317,
+        "exp": 2336043,
+        "app": 14347700,
+        "imp_share": 0.2067,
+        "net_share": 0.0439,
+        "with_nh3_share": 0.3333,
+        "nh3_sold": 2332317,
+        "nh3_sold_base": 60000,
+        "nh3_flag": ":R",
+        "flags": [
+          ":R"
+        ]
+      },
+      "2020": {
+        "prod": 13950195,
+        "base": 100000,
+        "imp": 2818505,
+        "exp": 2334169,
+        "app": 14434531,
+        "imp_share": 0.1953,
+        "net_share": 0.0336,
+        "with_nh3_share": 0.3008,
+        "nh3_sold": 2789691,
+        "nh3_sold_base": 0.0,
+        "nh3_flag": "",
+        "flags": [
+          ":R"
+        ]
+      },
+      "2021": {
+        "prod": 15862694,
+        "base": 2130000,
+        "imp": 3040905,
+        "exp": 2232277,
+        "app": 16671322,
+        "imp_share": 0.1824,
+        "net_share": 0.0485,
+        "with_nh3_share": 0.288,
+        "nh3_sold": 3000000,
+        "nh3_sold_base": 300000,
+        "nh3_flag": ":R",
+        "flags": [
+          ":E",
+          ":R"
+        ]
+      },
+      "2022": {
+        "prod": 13594291,
+        "base": 2020000,
+        "imp": 4521786,
+        "exp": 1924085,
+        "app": 16191992,
+        "imp_share": 0.2793,
+        "net_share": 0.1604,
+        "with_nh3_share": 0.3666,
+        "nh3_sold": 3000000,
+        "nh3_sold_base": 500000,
+        "nh3_flag": ":R",
+        "flags": [
+          ":E",
+          ":R"
+        ]
+      },
+      "2023": {
+        "prod": 11430486,
+        "base": 2070000,
+        "imp": 4054781,
+        "exp": 1729370,
+        "app": 13755897,
+        "imp_share": 0.2948,
+        "net_share": 0.169,
+        "with_nh3_share": 0.3733,
+        "nh3_sold": 2000000,
+        "nh3_sold_base": 500000,
+        "nh3_flag": ":R",
+        "flags": [
+          ":E",
+          ":R"
+        ]
+      },
+      "2024": {
+        "prod": 11765538,
+        "base": 920000,
+        "imp": 3732314,
+        "exp": 1967536,
+        "app": 13530316,
+        "imp_share": 0.2758,
+        "net_share": 0.1304,
+        "with_nh3_share": 0.3603,
+        "nh3_sold": 2700000,
+        "nh3_sold_base": 300000,
+        "nh3_flag": ":R",
+        "flags": [
+          ":E",
+          ":R"
+        ]
+      }
+    },
+    "ets_ammonia_code41_t": {
+      "2019": 19089851,
+      "2020": 19311954,
+      "2021": 17847547,
+      "2022": 12565232,
+      "2023": 12229575,
+      "2024": 13729025,
+      "2025": 12856052
+    },
+    "ets_base_2019_2021_t": 18749784,
+    "emissions_per_t_ammonia": {
+      "NL-sluiskil": {
+        "2021": 2.077,
+        "2022": 2.03,
+        "2023": 2.021,
+        "2024": 1.998
+      },
+      "IT-ferrara": {
+        "2021": 2.08,
+        "2022": 2.157,
+        "2023": 2.245,
+        "2024": 2.144
+      },
+      "BE-tertre": {
+        "2021": 2.198,
+        "2022": 2.112,
+        "2023": 2.448,
+        "2024": 2.19
+      },
+      "DE-brunsbuettel": {
+        "2021": 1.955,
+        "2022": 2.057,
+        "2023": 1.901,
+        "2024": 1.755
+      },
+      "FR-le-havre": {
+        "2021": 2.202,
+        "2022": 2.199,
+        "2023": 2.299,
+        "2024": 2.316
+      }
+    },
+    "gas_cost_modelled_eur_per_t": {
+      "2019-01": {
+        "central": 193,
+        "low": 169,
+        "high": 247,
+        "import_value_eur_per_t": 301
+      },
+      "2019-02": {
+        "central": 161,
+        "low": 141,
+        "high": 206,
+        "import_value_eur_per_t": 282
+      },
+      "2019-03": {
+        "central": 139,
+        "low": 122,
+        "high": 178,
+        "import_value_eur_per_t": 274
+      },
+      "2019-04": {
+        "central": 133,
+        "low": 116,
+        "high": 170,
+        "import_value_eur_per_t": 258
+      },
+      "2019-05": {
+        "central": 118,
+        "low": 103,
+        "high": 151,
+        "import_value_eur_per_t": 246
+      },
+      "2019-06": {
+        "central": 96,
+        "low": 84,
+        "high": 124,
+        "import_value_eur_per_t": 217
+      },
+      "2019-07": {
+        "central": 98,
+        "low": 86,
+        "high": 125,
+        "import_value_eur_per_t": 201
+      },
+      "2019-08": {
+        "central": 100,
+        "low": 88,
+        "high": 129,
+        "import_value_eur_per_t": 220
+      },
+      "2019-09": {
+        "central": 116,
+        "low": 102,
+        "high": 149,
+        "import_value_eur_per_t": 226
+      },
+      "2019-10": {
+        "central": 139,
+        "low": 121,
+        "high": 178,
+        "import_value_eur_per_t": 226
+      },
+      "2019-11": {
+        "central": 141,
+        "low": 124,
+        "high": 181,
+        "import_value_eur_per_t": 237
+      },
+      "2019-12": {
+        "central": 126,
+        "low": 110,
+        "high": 162,
+        "import_value_eur_per_t": 225
+      },
+      "2020-01": {
+        "central": 99,
+        "low": 87,
+        "high": 127,
+        "import_value_eur_per_t": 224
+      },
+      "2020-02": {
+        "central": 81,
+        "low": 71,
+        "high": 104,
+        "import_value_eur_per_t": 224
+      },
+      "2020-03": {
+        "central": 75,
+        "low": 65,
+        "high": 96,
+        "import_value_eur_per_t": 223
+      },
+      "2020-04": {
+        "central": 59,
+        "low": 52,
+        "high": 76,
+        "import_value_eur_per_t": 222
+      },
+      "2020-05": {
+        "central": 44,
+        "low": 38,
+        "high": 56,
+        "import_value_eur_per_t": 213
+      },
+      "2020-06": {
+        "central": 47,
+        "low": 41,
+        "high": 60,
+        "import_value_eur_per_t": 201
+      },
+      "2020-07": {
+        "central": 48,
+        "low": 42,
+        "high": 61,
+        "import_value_eur_per_t": 188
+      },
+      "2020-08": {
+        "central": 73,
+        "low": 64,
+        "high": 94,
+        "import_value_eur_per_t": 172
+      },
+      "2020-09": {
+        "central": 102,
+        "low": 89,
+        "high": 130,
+        "import_value_eur_per_t": 171
+      },
+      "2020-10": {
+        "central": 126,
+        "low": 110,
+        "high": 161,
+        "import_value_eur_per_t": 185
+      },
+      "2020-11": {
+        "central": 124,
+        "low": 109,
+        "high": 159,
+        "import_value_eur_per_t": 189
+      },
+      "2020-12": {
+        "central": 146,
+        "low": 128,
+        "high": 187,
+        "import_value_eur_per_t": 229
+      },
+      "2021-01": {
+        "central": 181,
+        "low": 159,
+        "high": 232,
+        "import_value_eur_per_t": 201
+      },
+      "2021-02": {
+        "central": 154,
+        "low": 135,
+        "high": 198,
+        "import_value_eur_per_t": 227
+      },
+      "2021-03": {
+        "central": 156,
+        "low": 137,
+        "high": 200,
+        "import_value_eur_per_t": 301
+      },
+      "2021-04": {
+        "central": 181,
+        "low": 158,
+        "high": 232,
+        "import_value_eur_per_t": 357
+      },
+      "2021-05": {
+        "central": 222,
+        "low": 195,
+        "high": 285,
+        "import_value_eur_per_t": 410
+      },
+      "2021-06": {
+        "central": 259,
+        "low": 227,
+        "high": 332,
+        "import_value_eur_per_t": 399
+      },
+      "2021-07": {
+        "central": 321,
+        "low": 281,
+        "high": 411,
+        "import_value_eur_per_t": 462
+      },
+      "2021-08": {
+        "central": 398,
+        "low": 348,
+        "high": 509,
+        "import_value_eur_per_t": 500
+      },
+      "2021-09": {
+        "central": 589,
+        "low": 515,
+        "high": 754,
+        "import_value_eur_per_t": 527
+      },
+      "2021-10": {
+        "central": 812,
+        "low": 710,
+        "high": 1040,
+        "import_value_eur_per_t": 567
+      },
+      "2021-11": {
+        "central": 734,
+        "low": 642,
+        "high": 940,
+        "import_value_eur_per_t": 615
+      },
+      "2021-12": {
+        "central": 1020,
+        "low": 893,
+        "high": 1307,
+        "import_value_eur_per_t": 646
+      },
+      "2022-01": {
+        "central": 758,
+        "low": 663,
+        "high": 971,
+        "import_value_eur_per_t": 1022
+      },
+      "2022-02": {
+        "central": 728,
+        "low": 637,
+        "high": 933,
+        "import_value_eur_per_t": 1079
+      },
+      "2022-03": {
+        "central": 1167,
+        "low": 1021,
+        "high": 1495,
+        "import_value_eur_per_t": 1077
+      },
+      "2022-04": {
+        "central": 903,
+        "low": 790,
+        "high": 1157,
+        "import_value_eur_per_t": 1428
+      },
+      "2022-05": {
+        "central": 836,
+        "low": 732,
+        "high": 1072,
+        "import_value_eur_per_t": 1356
+      },
+      "2022-06": {
+        "central": 963,
+        "low": 843,
+        "high": 1234,
+        "import_value_eur_per_t": 1110
+      },
+      "2022-07": {
+        "central": 1529,
+        "low": 1338,
+        "high": 1960,
+        "import_value_eur_per_t": 1055
+      },
+      "2022-08": {
+        "central": 2097,
+        "low": 1835,
+        "high": 2687,
+        "import_value_eur_per_t": 1238
+      },
+      "2022-09": {
+        "central": 1810,
+        "low": 1584,
+        "high": 2319,
+        "import_value_eur_per_t": 1286
+      },
+      "2022-10": {
+        "central": 1204,
+        "low": 1054,
+        "high": 1543,
+        "import_value_eur_per_t": 1533
+      },
+      "2022-11": {
+        "central": 1062,
+        "low": 929,
+        "high": 1361,
+        "import_value_eur_per_t": 1309
+      },
+      "2022-12": {
+        "central": 1032,
+        "low": 903,
+        "high": 1323,
+        "import_value_eur_per_t": 1052
+      },
+      "2023-01": {
+        "central": 568,
+        "low": 497,
+        "high": 728,
+        "import_value_eur_per_t": 1148
+      },
+      "2023-02": {
+        "central": 468,
+        "low": 410,
+        "high": 600,
+        "import_value_eur_per_t": 1032
+      },
+      "2023-03": {
+        "central": 391,
+        "low": 342,
+        "high": 501,
+        "import_value_eur_per_t": 790
+      },
+      "2023-04": {
+        "central": 374,
+        "low": 327,
+        "high": 479,
+        "import_value_eur_per_t": 661
+      },
+      "2023-05": {
+        "central": 282,
+        "low": 247,
+        "high": 362,
+        "import_value_eur_per_t": 414
+      },
+      "2023-06": {
+        "central": 290,
+        "low": 253,
+        "high": 371,
+        "import_value_eur_per_t": 434
+      },
+      "2023-07": {
+        "central": 262,
+        "low": 229,
+        "high": 336,
+        "import_value_eur_per_t": 345
+      },
+      "2023-08": {
+        "central": 311,
+        "low": 272,
+        "high": 399,
+        "import_value_eur_per_t": 302
+      },
+      "2023-09": {
+        "central": 328,
+        "low": 287,
+        "high": 420,
+        "import_value_eur_per_t": 424
+      },
+      "2023-10": {
+        "central": 418,
+        "low": 366,
+        "high": 536,
+        "import_value_eur_per_t": 518
+      },
+      "2023-11": {
+        "central": 407,
+        "low": 356,
+        "high": 521,
+        "import_value_eur_per_t": 723
+      },
+      "2023-12": {
+        "central": 320,
+        "low": 280,
+        "high": 410,
+        "import_value_eur_per_t": 648
+      },
+      "2024-01": {
+        "central": 266,
+        "low": 233,
+        "high": 341,
+        "import_value_eur_per_t": 573
+      },
+      "2024-02": {
+        "central": 229,
+        "low": 200,
+        "high": 293,
+        "import_value_eur_per_t": 504
+      },
+      "2024-03": {
+        "central": 239,
+        "low": 209,
+        "high": 306,
+        "import_value_eur_per_t": 493
+      },
+      "2024-04": {
+        "central": 257,
+        "low": 225,
+        "high": 329,
+        "import_value_eur_per_t": 479
+      },
+      "2024-05": {
+        "central": 284,
+        "low": 248,
+        "high": 364,
+        "import_value_eur_per_t": 430
+      },
+      "2024-06": {
+        "central": 306,
+        "low": 268,
+        "high": 393,
+        "import_value_eur_per_t": 461
+      },
+      "2024-07": {
+        "central": 289,
+        "low": 253,
+        "high": 371,
+        "import_value_eur_per_t": 498
+      },
+      "2024-08": {
+        "central": 341,
+        "low": 298,
+        "high": 437,
+        "import_value_eur_per_t": 585
+      },
+      "2024-09": {
+        "central": 322,
+        "low": 281,
+        "high": 412,
+        "import_value_eur_per_t": 523
+      },
+      "2024-10": {
+        "central": 359,
+        "low": 314,
+        "high": 460,
+        "import_value_eur_per_t": 636
+      },
+      "2024-11": {
+        "central": 397,
+        "low": 348,
+        "high": 509,
+        "import_value_eur_per_t": 663
+      },
+      "2024-12": {
+        "central": 401,
+        "low": 351,
+        "high": 514,
+        "import_value_eur_per_t": 676
+      },
+      "2025-01": {
+        "central": 429,
+        "low": 376,
+        "high": 550,
+        "import_value_eur_per_t": 593
+      },
+      "2025-02": {
+        "central": 447,
+        "low": 391,
+        "high": 573,
+        "import_value_eur_per_t": 548
+      },
+      "2025-03": {
+        "central": 372,
+        "low": 325,
+        "high": 476,
+        "import_value_eur_per_t": 569
+      },
+      "2025-04": {
+        "central": 313,
+        "low": 274,
+        "high": 402,
+        "import_value_eur_per_t": 561
+      },
+      "2025-05": {
+        "central": 314,
+        "low": 274,
+        "high": 402,
+        "import_value_eur_per_t": 425
+      },
+      "2025-06": {
+        "central": 326,
+        "low": 285,
+        "high": 417,
+        "import_value_eur_per_t": 380
+      },
+      "2025-07": {
+        "central": 302,
+        "low": 264,
+        "high": 387,
+        "import_value_eur_per_t": 433
+      },
+      "2025-08": {
+        "central": 291,
+        "low": 254,
+        "high": 373,
+        "import_value_eur_per_t": 472
+      },
+      "2025-09": {
+        "central": 287,
+        "low": 252,
+        "high": 368,
+        "import_value_eur_per_t": 530
+      },
+      "2025-10": {
+        "central": 284,
+        "low": 248,
+        "high": 364,
+        "import_value_eur_per_t": 568
+      },
+      "2025-11": {
+        "central": 273,
+        "low": 239,
+        "high": 350,
+        "import_value_eur_per_t": 692
+      },
+      "2025-12": {
+        "central": 246,
+        "low": 215,
+        "high": 315,
+        "import_value_eur_per_t": 683
+      },
+      "2026-01": {
+        "central": 304,
+        "low": 266,
+        "high": 389,
+        "import_value_eur_per_t": 641
+      },
+      "2026-02": {
+        "central": 288,
+        "low": 252,
+        "high": 369,
+        "import_value_eur_per_t": 669
+      },
+      "2026-03": {
+        "central": 470,
+        "low": 411,
+        "high": 602,
+        "import_value_eur_per_t": 674
+      },
+      "2026-04": {
+        "central": 399,
+        "low": 349,
+        "high": 512,
+        "import_value_eur_per_t": 758
+      },
+      "2026-05": {
+        "central": 420,
+        "low": 368,
+        "high": 538,
+        "import_value_eur_per_t": 750
+      },
+      "2026-06": {
+        "central": 399,
+        "low": 350,
+        "high": 512,
+        "import_value_eur_per_t": 838
+      },
+      "2026-07": {
+        "central": 480,
+        "low": 420,
+        "high": 615,
+        "import_value_eur_per_t": 959
+      },
+      "2026-08": {
+        "central": 552,
+        "low": 483,
+        "high": 708,
+        "import_value_eur_per_t": 670
+      },
+      "2026-09": {
+        "central": 670,
+        "low": 586,
+        "high": 858,
+        "import_value_eur_per_t": 647
+      },
+      "2026-10": {
+        "central": 772,
+        "low": 675,
+        "high": 989,
+        "import_value_eur_per_t": 589
+      }
+    },
+    "tariff_lines_ru_by_t": {
+      "before": 5621070,
+      "year1": 1677734,
+      "year2_sofar": 176653,
+      "last": "2026-10",
+      "h1_2025_ru3102": 330829,
+      "y1_ru3102": 67636,
+      "jun2025_ru3102": 470151,
+      "dec2025_ru3102": 300129,
+      "jan2026_ru3102": 5358
+    },
+    "russian_ammonia_t": {
+      "2019": 1154586,
+      "2021": 1053263,
+      "2022": 361497,
+      "2023": 244612,
+      "2024": 528022,
+      "2025": 682482,
+      "2026": 421149
+    },
+    "uan_review_period_eurostat_t": {
+      "US": 536569,
+      "RU": 323539,
+      "TT": 320434,
+      "EXT_EU27_2020": 1239959
+    },
+    "inside_goods_modelled_t_n": {
+      "compound_low": 525118,
+      "compound_central": 659081,
+      "compound_high": 826819,
+      "feed_low": 2343246,
+      "feed_high": 2564840,
+      "chemicals_central": 145835,
+      "moves_most": "npk_hi"
+    },
+    "capacity_by_status_t": {
+      "producing": {
+        "sites": 4,
+        "t_nh3": 3556888
+      },
+      "closed": {
+        "sites": 2,
+        "t_nh3": 747117
+      }
+    },
+    "reconciliation": {
+      "yara_cap": 3556888,
+      "yara_out_2024": 2845283,
+      "yara_sites": [
+        "Sluiskil",
+        "Ferrara",
+        "Brunsbuettel",
+        "Le Havre (Gonfreville-l'Orcher)"
+      ]
+    },
+    "links_counted": 6,
+    "links_from_trade": 8
   }
 }
