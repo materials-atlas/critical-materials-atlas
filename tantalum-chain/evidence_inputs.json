@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16",
+ "version": "2026-12-31",
  "note": "Figures transcribed from the source documents opened and saved on 29 November 2026 and checked against the saved copies the same day. Quotations are exact, with typographic apostrophes and quotation marks written as plain ones and words broken across lines rejoined. Where a share is this note's own division or sum of published numbers it is computed by the builder, not typed here. USGS and the yearbooks give tonnes of tantalum content; World Mining Data gives tonnes of tantalum oxide (Ta2O5); trade figures are gross (customs net) weight of the goods. The census block is written from the US Census Bureau records by a script kept with the sources.",
  "sources": {
   "mcs2026": {
@@ -191,6 +191,56 @@
    "title": "Global Witness, Who buys Rwanda’s smuggled coltan? The global journey of conflict coltan from DRC to the world's electronics (investigation)",
    "url": "https://globalwitness.org/en/campaigns/transition-minerals/who-buys-rwandas-smuggled-coltan-the-global-journey-of-conflict-coltan-from-drc-to-the-worlds-electronics/",
    "vintage": "published 10 June 2026, updated 28 October 2026; read 16 December 2026"
+  },
+  "iaea_ssr6_2018": {
+   "title": "International Atomic Energy Agency, Regulations for the Safe Transport of Radioactive Material, 2018 Edition, Specific Safety Requirements No. SSR-6 (Rev. 1)",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1798_web.pdf",
+   "vintage": "2018; read 31 December 2026"
+  },
+  "iaea_ssr6_2025": {
+   "title": "International Atomic Energy Agency, Regulations for the Safe Transport of Radioactive Material, 2025 Edition, Specific Safety Requirements No. SSR-6 (Rev. 2)",
+   "url": "https://www-pub.iaea.org/MTCD/publications/PDF/p15912-PUB2120_web.pdf",
+   "vintage": "December 2025; read 31 December 2026"
+  },
+  "tic_norm_guide_2016": {
+   "title": "Tantalum-Niobium International Study Center (T.I.C.), Transporting NORM: a guide to the transport of niobium and tantalum raw materials that are naturally occurring radioactive materials",
+   "url": "https://tanb.org/wp-content/uploads/2025/03/Transporting-NORM-A-guide-for-Nb-and-Ta-raw-materials-T_I_C_-December-20161.pdf",
+   "vintage": "December 2016; read 31 December 2026"
+  },
+  "tic_norm_page": {
+   "title": "T.I.C., Transporting NORM (Naturally Occurring Radioactive Materials)",
+   "url": "https://tanb.org/general-info/transporting-norm-naturally-occurring-radioactive-materials/",
+   "vintage": "page dated 11 March 2025; read 31 December 2026"
+  },
+  "tic_senes_2007": {
+   "title": "SENES Consultants Limited for the T.I.C., Radiological Risk Assessment of the Transport of Tantalum Raw Materials",
+   "url": "https://tanb.org/wp-content/uploads/2025/03/Radiological-risk-assessment-of-transport-of-tantalum-raw-materials-TIC-20072.pdf",
+   "vintage": "April 2007; read 31 December 2026"
+  },
+  "tic_bulletin_185": {
+   "title": "T.I.C. Bulletin No. 185, Difficulties in tantalum raw materials transport, and potential solutions",
+   "url": "https://tanb.org/wp-content/uploads/2025/03/T_I_C__Bulletin_no_185_April-2021.pdf",
+   "vintage": "April 2021; read 31 December 2026"
+  },
+  "tic_specs": {
+   "title": "T.I.C., Typical market specifications",
+   "url": "https://tanb.org/general-info/typical-market-specifications/",
+   "vintage": "page dated 10 March 2025; read 31 December 2026"
+  },
+  "us_patent_6641641": {
+   "title": "United States Patent 6,641,641 B2, Method for producing metal or metal compound comprising process of treating with fluorine and adjusted raw material used therein (Mitsui Mining & Smelting Co., Ltd.)",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6641641",
+   "vintage": "4 November 2003; read 31 December 2026"
+  },
+  "pilbara_2017": {
+   "title": "Pilbara Minerals, Pilbara signs off-take agreement with Global Advanced Metals for tantalum concentrates, ASX announcement",
+   "url": "https://announcements.asx.com.au/asxpdf/20171220/pdf/43qbj1vh1vjh0r.pdf",
+   "vintage": "20 December 2017; read 31 December 2026"
+  },
+  "ecb_exr": {
+   "title": "European Central Bank, euro foreign exchange reference rates, US dollar, annual average (series EXR.A.USD.EUR.SP00.A)",
+   "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.A.USD.EUR.SP00.A",
+   "vintage": "read 31 December 2026"
   }
  },
  "mine_mcs2026": {
@@ -3615,7 +3665,12 @@
    "central_source": "USGS assumption for Congolese coltan (myb_drc)",
    "class": "assumption (scenario bounds), central from USGS",
    "uv_threshold_eur_kg": 15,
-   "threshold_basis": "the USGS tantalite price of 180 US dollars a kilogram of Ta2O5 in 2025 puts a concentrate of 10% Ta2O5 at about 18 US dollars a kilogram; lines below 15 euros a kilogram are read as niobium, vanadium or low-grade material"
+   "threshold_basis": "the USGS tantalite price of 180 US dollars a kilogram of Ta2O5 in 2025 puts a concentrate of 10% Ta2O5 at about 18 US dollars a kilogram; lines below 15 euros a kilogram are read as niobium, vanadium or low-grade material",
+   "ta2o5_blended": 0.1,
+   "blended_class": "assumption (lower case): a concentrate blended below the transport exemption",
+   "blended_basis": "added 31 December 2026; the three grades above are kept. Reasons: the industry association's statement that consignors commonly blend tantalum raw materials below 10 Bq/g for transport (tic_bulletin_185); on the assays of 45 sampled shipments a 27% concentrate reaches 10 Bq/g at 11% or more in nine cases in ten (tic_senes_2007, Table B.5); three of the 45 were at 9% or 10%; and 10% is the lowest grade that the unit-value line still counts at the 2025 price",
+   "screen_alt_eur_kg": 8,
+   "screen_alt_basis": "the value of a 5% Ta2O5 concentrate at the USGS price of 2025 and the ECB rate of 2025, rounded to a whole euro"
   },
   "customs_split": [
    {
@@ -3750,6 +3805,117 @@
     "inputs": "own kaolin ore",
     "source": "scrreen_2023"
    }
-  ]
+  ],
+  "blending": {
+   "note": "Added 31 December 2026. Quotations read on the publishers' own files on 31 December 2026; subscripts written on the line and words broken across lines rejoined. The statistics under tic_2007.table_b5 are this note's own, computed from the assays of Table B.5 of the report (45 tantalite shipments) with the association's conversion factors by a script kept with the sources; the table itself is not reproduced here.",
+   "exemption": {
+    "table_value_bq_g": 1,
+    "factor": 10,
+    "source": "iaea_ssr6_2018",
+    "locator": "para. 107(f); Table 2, rows Th (nat) and U (nat), activity concentration limit for exempt material",
+    "quote": "Natural material and ores containing naturally occurring radionuclides, which may have been processed, provided the activity concentration of the material does not exceed 10 times the values specified in Table 2, or calculated in accordance with paras 403(a) and 404–407.",
+    "source_2025": "iaea_ssr6_2025",
+    "locator_2025": "para. 107(f); Appendix, rows Th (natural) and U (natural) (secular equilibrium)",
+    "quote_2025": "Naturally occurring radioactive material, provided the activity concentration of the material does not exceed 10 times the values specified in the Appendix, or as calculated in accordance with paras 405 and 406."
+   },
+   "tic_guide": {
+    "source": "tic_norm_guide_2016",
+    "locator": "Executive summary",
+    "quote": "Material below 10 Bq/g is exempt from radioactive transport (Class 7) regulations and can be shipped as general cargo, but material above this level must be transported fully Class 7 compliant."
+   },
+   "conversion": {
+    "bq_g_per_pct_u3o8": 104,
+    "bq_g_per_pct_tho2": 35.6,
+    "source": "tic_norm_page",
+    "locator": "Conversion factors",
+    "quote": "1% ThO2 = 35.6 Bq/g (1% Th = 40.6 Bq/g) 1% U3O8 = 104 Bq/g (1% U = 123 Bq/g)"
+   },
+   "tic_2007": {
+    "source": "tic_senes_2007",
+    "locator": "section 3.2.1 and Table 3.3 (activity); Table B.5 (assays of each shipment)",
+    "shipments_tantalite": 45,
+    "total_bq_g": {
+     "median": 14.2,
+     "mean": 17.7,
+     "min": 5.3,
+     "max": 68.3
+    },
+    "share_above_10": 0.78,
+    "quote": "The mean total activity concentrations were 17.7 and 25.3 Bq/g for tantalite and slag materials, respectively. The shipments of tantalite were more likely (i.e. 78% vs. 45%) to exceed 10 Bq/g of total activity than the shipments of slag.",
+    "table_b5": {
+     "ta2o5_pct": {
+      "min": 2,
+      "median": 28,
+      "mean": 26.6,
+      "max": 54
+     },
+     "below_10pct": 3,
+     "at_9_or_10pct": 3,
+     "below_20pct": 11,
+     "from_20_to_35pct": 28,
+     "above_35pct": 6,
+     "at_20pct_or_more": 34,
+     "bq_g_per_pct_ta2o5": {
+      "median": 0.502,
+      "p90": 0.922,
+      "max": 1.754
+     },
+     "basis": "shipments of 20% Ta2O5 or more; activity = 104 x U3O8 (%) + 35.6 x ThO2 (%), a value reported as below the reporting limit taken at the limit; p90 by linear interpolation"
+    }
+   },
+   "tic_2021": {
+    "source": "tic_bulletin_185",
+    "locator": "pages 8 and 13",
+    "quote": "Almost every consignor of tantalum raw materials no longer even attempts to ship Class 7, and instead dilutes the radioactivity concentration to <10 Bq/g by blending with low grade materials, in order to be able to transport as general goods reliably.",
+    "quote_sand": "valuable mineral with worthless sand or gravel",
+    "range_bq_g": [
+     5,
+     50
+    ],
+    "meeting": "IAEA Technical Meeting on Denials of Shipment, 23 to 26 March 2021"
+   },
+   "tic_specs": {
+    "source": "tic_specs",
+    "quote_grade": "Tantalite on the international market generally contains a minimum of 30% Ta2O5, while lower-grade material with a minimum of 20% Ta2O5 may also be of interest.",
+    "quote_payable": "The commercial payable value is based on the Ta2O5 content alone; any Nb2O5 is generally ignored."
+   },
+   "patent": {
+    "source": "us_patent_6641641",
+    "locator": "column 9, lines 12 to 22",
+    "filed": "18 December 2000",
+    "quote": "In such a case, other minerals have been added to the ore or the concentrate to satisfy the standard value of the said other country."
+   },
+   "usgs_trade_grade": {
+    "value": 0.32,
+    "source": "mcs2026",
+    "quote": "Tantalum ores and concentrates were assumed to contain 32% Ta2O5."
+   },
+   "primary_concentrate": {
+    "low_pct": 4,
+    "high_pct": 5,
+    "source": "pilbara_2017",
+    "quote": "The Off-take Agreement comprises 100,000 lbs of contained Ta2O5 as Primary 4-5% concentrates, over a two-year term."
+   },
+   "price_usd_kg_ta2o5": {
+    "years": {
+     "2019": 161,
+     "2020": 158
+    },
+    "source": "mcs2024",
+    "note": "2021 to 2025 are read from us.price_tantalite_usd_kg_ta2o5 (mcs2026)"
+   },
+   "usd_per_eur": {
+    "years": {
+     "2019": 1.1195,
+     "2020": 1.1422,
+     "2021": 1.1827,
+     "2022": 1.053,
+     "2023": 1.0813,
+     "2024": 1.0824,
+     "2025": 1.13
+    },
+    "source": "ecb_exr"
+   }
+  }
  }
 }

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import base64
 import csv
+from html import escape, unescape
 import importlib.util
 import json
 from pathlib import Path
@@ -41,6 +42,7 @@ def test_title_address_and_favicon_kept(built):
 def test_dated_notes_kept(built):
     page = built[2]
     assert "Revision note · 29 November 2026" in page and "Rebuild note · 16 December 2026" in page
+    assert "Revision note · 31 December 2026" in page
 
 
 def test_every_table_is_wrapped(built):
@@ -152,3 +154,114 @@ def test_link_counts_and_ngo_links(built):
     for link in d["links"]:
         if link["class"] == "NGO investigation":
             assert link.get("position") and link["source"] == "gw_2026" and not link["europe"]
+
+
+# --- lower case for ore, 31 December 2026: a concentrate blended below the transport exemption ---------------------------
+
+NEW_SOURCES = ("iaea_ssr6_2018", "iaea_ssr6_2025", "tic_norm_guide_2016", "tic_norm_page", "tic_senes_2007", "tic_bulletin_185", "tic_specs",
+               "us_patent_6641641", "pilbara_2017", "ecb_exr")
+NEW_QUOTES = (("exemption", "quote"), ("tic_guide", "quote"), ("tic_2021", "quote"), ("tic_2021", "quote_sand"), ("patent", "quote"),
+              ("tic_specs", "quote_payable"), ("tic_specs", "quote_grade"))
+
+
+def _text(fragment):
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", fragment)))
+
+
+def _between(page, start, end):
+    i = page.index(start)
+    return page[i:page.index(end, i + len(start))]
+
+
+def test_lower_case_for_ore_is_present(built):
+    """Fails if the lower case, its section, its row or its dated note is missing, or if the three earlier grades were changed."""
+    inputs, results, page = built
+    g = inputs["europe"]["ore_grade_scenarios"]
+    assert (g["ta2o5_low"], g["ta2o5_central"], g["ta2o5_high"]) == (0.2, 0.27, 0.35)
+    assert g["ta2o5_blended"] == 0.10 and g["uv_threshold_eur_kg"] == 15
+    eu = results["europe"]
+    ore, mat = eu["content"]["ore"], eu["content_as_material"]
+    assert [round(ore[k]) for k in ("blended", "low", "central", "high")] == [24, 48, 65, 84]
+    assert [round(mat[k]) for k in ("blended", "low", "central", "high")] == [98, 122, 139, 158]
+    assert eu["blending"]["exemption_bq_g"] == 10
+    assert '<h2 id="blending">' in page and '<h2 id="revision-2026-12-31">Revision note · 31 December 2026</h2>' in page
+    assert "Ore at concentrate unit values, lower case: blended for transport" in page
+    assert "48 / 65 / 84" in page  # the row of the three grades is kept as it was
+    assert 'href="#blending"' in page
+    for key in NEW_SOURCES:
+        assert escape(inputs["sources"][key]["url"], quote=True) in page, key
+    for block, key in NEW_QUOTES:
+        assert escape(inputs["europe"]["blending"][block][key]) in page, (block, key)
+
+
+def test_lower_case_recomputed_from_the_tables(built):
+    """Independent of the builder: tonnage, value, implied grade and lower-case content of 2025, from data/eu_annual.csv."""
+    inputs, results, page = built
+    kg = eur = low_kg = 0
+    with (HERE / "data" / "eu_annual.csv").open(encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r["cn8"] in ("26159000", "2615XXXX") and r["year"] == "2025" and r["flow"] == "import" and r["origin"] != "Extra-EU total" and int(r["kg"]) > 0:
+                uv = int(r["eur"]) / int(r["kg"])
+                if uv >= 15:
+                    kg, eur = kg + int(r["kg"]), eur + int(r["eur"])
+                elif uv >= 8:
+                    low_kg += int(r["kg"])
+    price = inputs["us"]["price_tantalite_usd_kg_ta2o5"]["2025"]
+    rate = inputs["europe"]["blending"]["usd_per_eur"]["years"]["2025"]
+    ta = kg * 0.10 * inputs["ta_in_ta2o5"] / 1000
+    implied = eur / kg * rate / price
+    b = results["europe"]["blending"]
+    assert abs(b["ore_t"] - ta) < 1e-9 and abs(b["years"]["2025"]["implied_grade"] - implied) < 1e-12 and b["years"]["2025"]["added_at_alt_kg"] == low_kg
+    section = _text(_between(page, '<h2 id="blending">', '<h2 id="plants">'))
+    assert f"At 10% the {kg / 1000:,.0f} tonnes of 2025 carried {ta:,.0f} tonnes of tantalum, against 48, 65 and 84 at the three grades" in section
+    assert f"That grade was {100 * implied:.0f}% in 2025" in section
+    assert f"the importer would have paid {implied / 0.10:.1f} times the USGS price" in section
+    assert f"such a concentrate is worth {0.10 * price / rate:,.1f} euros a kilogram, just above the line of 15" in section
+    assert f"would add {low_kg / 1000:,.0f} tonnes in 2025 ({100 * low_kg / kg:.1f}% of the tonnage counted)" in section
+    assert f'<td class="n">{kg / 1000:,.0f}</td><td class="n">{eur / kg:,.1f}</td><td class="n">{price:,.0f}</td>' in page
+
+
+def test_no_typed_number_in_the_lower_case_text(built):
+    """Every number in the new finding, section and note comes from the record; a figure typed into the text, which could
+    drift from the record, fails here. The few typed constants that are not results are listed."""
+    inputs, results, page = built
+    eu, E = results["europe"], inputs["europe"]
+    b, g, t = eu["blending"], E["ore_grade_scenarios"], E["blending"]["tic_2007"]
+    ore, mat, y = eu["content"]["ore"], eu["content_as_material"], b["years"]
+    t5 = t["table_b5"]
+    p = lambda x: f"{100 * x:.0f}%"  # noqa: E731
+    n = lambda x, d=0: f"{x:,.{d}f}"  # noqa: E731
+    A, lots = b["largest_alt_row"], b["low_lots_confidential"]
+    allowed = {p(g[k]) for k in ("ta2o5_low", "ta2o5_central", "ta2o5_high", "ta2o5_blended")}
+    allowed |= {n(ore[k]) for k in ore} | {n(mat[k]) for k in mat}
+    allowed |= {n(eu["content"]["capacitors"]["central"] + eu["inside"]["notebooks"]["t"]["central"]),
+                n(eu["content"]["capacitors"]["low"] + eu["inside"]["notebooks"]["t"]["low"])}
+    allowed |= {str(b["exemption_bq_g"]), str(E["blending"]["exemption"]["table_value_bq_g"]), str(g["uv_threshold_eur_kg"]), str(g["screen_alt_eur_kg"])}
+    allowed |= {str(t["shipments_tantalite"]), p(t["share_above_10"])} | {f"{v:g}" for v in t["total_bq_g"].values()}
+    allowed |= {f"{v:g}%" for v in t5["ta2o5_pct"].values()} | {str(v) for v in t5.values() if isinstance(v, int)}
+    allowed |= {f'{t5["bq_g_per_pct_ta2o5"]["median"]:.2f}', f'{b["activity_central_at_median_bq_g"]:.1f}'} | {p(v) for v in b["grade_at_exemption"].values()}
+    allowed |= {str(v) for v in E["blending"]["tic_2021"]["range_bq_g"]} | {p(E["blending"]["usgs_trade_grade"]["value"])}
+    allowed |= {f'{E["blending"]["primary_concentrate"][k]}%' for k in ("low_pct", "high_pct")}
+    for yr, v in y.items():
+        allowed |= {yr, n(v["kg"] / 1000), n(v["eur_kg"], 1), n(v["price_usd_kg_ta2o5"]), f'{v["usd_per_eur"]:.3f}', p(v["implied_grade"]), n(v["blended_eur_kg"], 1),
+                    p(v["screen_grade"]), n(v["added_at_alt_kg"] / 1000), f'{100 * v["added_at_alt_kg"] / v["kg"]:.1f}%'}
+        allowed |= {p(o["implied_grade"]) for o in v["origins"].values()}
+    allowed |= {f'{b["price_ratio_last"]:.1f}', p(b["screen_alt_grade"]), n(A["kg"] / 1000), n(A["eur_kg"], 1), n(A["months_low_kg"] / 1000), n(A["months_low_max_eur_kg"], 1),
+                n(A["months_high_kg"] / 1000), n(A["months_high_min_eur_kg"]), n(eu["ore_grade"]["visible_candidate_kg"]["2025"] / 1000),
+                n(b["low_lots_published_last"][0]["kg"] / 1000, 1), n(b["low_lots_published_last"][0]["eur_kg"], 1), str(len(lots)), n(sum(x["kg"] for x in lots) / 1000),
+                p(min(x["implied_grade"] for x in lots)), p(max(x["implied_grade"] for x in lots)), str(len(y))}
+    # typed constants: dates of documents and notes, Class 7, the isotopes, "9% or 10%", the numbers inside source labels, and the 27 of EU-27
+    typed = {"2007", "2021", "2026", "2000", "2016", "2017", "2018", "7", "238", "232", "9%", "10%", "16", "31", "20", "185", "6,641,641", "27"}
+    quotes = [E["blending"][block][key] for block, key in NEW_QUOTES]
+    finding = re.search(r"<li><strong>If the concentrate was blended down.*?</li>", page, re.S).group(0)
+    parts = {"finding": finding, "section": _between(page, '<h2 id="blending">', '<h2 id="plants">'),
+             "note": _between(page, '<h2 id="revision-2026-12-31">', "<!-- research-studies:start")}
+    token = re.compile(r"\d[\d,]*(?:\.\d+)?%?")
+    for name, fragment in parts.items():
+        text = _text(fragment)
+        for q in quotes:  # the words of a source are checked against the inputs by the test above, not against the results
+            text = text.replace(q, " ")
+        text = re.sub(r"(Ta|Nb)2O5|U3O8|ThO2", " ", text)
+        found = {m.group(0).rstrip(",") for m in token.finditer(text)}
+        stray = {x for x in found if x not in allowed and x not in typed}
+        assert not stray, (name, sorted(stray))

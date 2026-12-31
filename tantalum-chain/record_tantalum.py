@@ -3,7 +3,8 @@
 Inputs: evidence_inputs.json (USGS, World Mining Data, European Commission, US Census and legal texts, transcribed and
 checked against the saved sources on 29 November 2026), article.html.in (the page text), out/tantalum_exposure.json
 (trade by weight and by value and each market's suppliers, written by extract_exposure.py) and out/tantalum_trade.json
-(trade by value, written earlier by extract_baci.py, unchanged). No network access. Run from the repository root:
+(trade by value, written earlier by extract_baci.py, unchanged). The lower case for ore of 31 December 2026 (a concentrate
+blended below the transport exemption) reads the 'blending' block of the inputs. No network access. Run from the repository root:
     python tantalum-chain/record_tantalum.py
 """
 from __future__ import annotations
@@ -538,7 +539,7 @@ def render(inputs, r):
 
 
 # ---------------------------------------------------------------------------------------------------------------------
-# Europe's own record (added 16 December 2026): Eurostat Comext and PRODCOM tables in data/, the sourced figures of the
+# Europe's own record (added 16 December 2026; lower case for ore added 31 December 2026): Eurostat Comext and PRODCOM tables in data/, the sourced figures of the
 # 'europe' block of evidence_inputs.json and the documented sourcing links in data/sourcing_links.json.
 # ---------------------------------------------------------------------------------------------------------------------
 DATA = HERE / "data"
@@ -732,6 +733,56 @@ def evaluate_europe(inputs):
     r["last_month_drc_rw"] = lastm
     r["monthly_last"] = max(rr["month"] for rr in mon)
 
+    # 7b. lower case for ore (added 31 December 2026): a concentrate blended below the transport exemption, the grade that
+    # the customs values imply, and what a lower unit-value line would add. The three grades of step 5 are kept.
+    bl = eu_in["blending"]
+    thr, alt = g["uv_threshold_eur_kg"], g["screen_alt_eur_kg"]
+    content["ore"]["blended"] = og_kg * g["ta2o5_blended"] * inputs["ta_in_ta2o5"] / 1000
+    r["ore_grade"]["ta_t_scenarios"]["blended"] = content["ore"]["blended"]
+    r["content_as_material"]["blended"] = content["ore"]["blended"] + sum(content[x]["central"] for x in ("unwrought", "mill", "articles"))
+    limit = bl["exemption"]["table_value_bq_g"] * bl["exemption"]["factor"]
+    ratios = bl["tic_2007"]["table_b5"]["bq_g_per_pct_ta2o5"]
+    price = {**bl["price_usd_kg_ta2o5"]["years"], **inputs["us"]["price_tantalite_usd_kg_ta2o5"]}
+    fx = bl["usd_per_eur"]["years"]
+    implied = lambda eur_kg, y: eur_kg * fx[y] / price[y]  # noqa: E731  grade at which the value equals the USGS price of the content
+    years = {}
+    for y in EU_YEARS:
+        kg, eur = cand_kg[y], r["ore_grade"]["candidate_eur"][y]
+        rows_alt = [(code, o, v) for code in ORE_CODES for o, v in eu_trade(ann, (code,), y).items()
+                    if o != "Extra-EU total" and v[0] > 0 and alt <= v[1] / v[0] < thr]
+        years[y] = {"kg": kg, "eur_kg": eur / kg, "price_usd_kg_ta2o5": price[y], "usd_per_eur": fx[y], "implied_grade": implied(eur / kg, y),
+                    "blended_eur_kg": g["ta2o5_blended"] * price[y] / fx[y], "screen_grade": thr * fx[y] / price[y],
+                    "origins": {o: {"kg": v[0], "eur_kg": v[1] / v[0], "implied_grade": implied(v[1] / v[0], y)}
+                                for o, v in cand_by_origin[y].items() if v[0] >= 5000},
+                    "added_at_alt_kg": sum(v[0] for _, _, v in rows_alt),
+                    "added_at_alt_rows": sorted(([code, o, v[0], v[1] / v[0]] for code, o, v in rows_alt), key=lambda x: -x[2])}
+    # the largest row between the two lines, month by month: a blended concentrate, or a yearly average of two kinds of ore?
+    big_y = max(EU_YEARS, key=lambda y: years[y]["added_at_alt_kg"])
+    big_code, big_o, big_kg, big_uv = years[big_y]["added_at_alt_rows"][0]
+    big_months = [(int(rr["kg"]), int(rr["eur"]) / int(rr["kg"])) for rr in mon
+                  if rr["cn8"] == big_code and rr["flow"] == "import" and rr["origin"] == big_o and rr["month"][:4] == big_y and int(rr["kg"]) >= 1000]
+    # months of a tonne or more below the line, within the lines and origins counted for the year
+    counted = {y: {(code, o) for code in ORE_CODES for o, v in eu_trade(ann, (code,), y).items()
+                   if o != "Extra-EU total" and v[0] > 0 and v[1] / v[0] >= thr} for y in EU_YEARS}
+    low_lots = [{"month": rr["month"], "line": rr["cn8"], "origin": rr["origin"], "kg": int(rr["kg"]), "eur_kg": int(rr["eur"]) / int(rr["kg"]),
+                 "implied_grade": implied(int(rr["eur"]) / int(rr["kg"]), rr["month"][:4])}
+                for rr in mon if rr["flow"] == "import" and rr["month"][:4] in counted and (rr["cn8"], rr["origin"]) in counted[rr["month"][:4]]
+                and int(rr["kg"]) >= 1000 and int(rr["eur"]) / int(rr["kg"]) < thr]
+    low_conf = [x for x in low_lots if x["line"] == "2615XXXX"]
+    low_pub_last = [x for x in low_lots if x["line"] == "26159000" and x["month"][:4] == LAST]
+    r["blending"] = {
+        "grade": g["ta2o5_blended"], "exemption_bq_g": limit, "ore_t": content["ore"]["blended"], "material_t": r["content_as_material"]["blended"],
+        "grade_at_exemption": {k: limit / ratios[k] / 100 for k in ("median", "p90", "max")},
+        "activity_central_at_median_bq_g": 100 * g["ta2o5_central"] * ratios["median"],
+        "years": years, "price_ratio_last": years[LAST]["implied_grade"] / g["ta2o5_blended"],
+        "screen_alt_eur_kg": alt, "screen_alt_grade": implied(alt, LAST),
+        "largest_alt_row": {"year": big_y, "line": big_code, "origin": big_o, "kg": big_kg, "eur_kg": big_uv,
+                            "months_low_kg": sum(k for k, u in big_months if u < alt), "months_low_max_eur_kg": max(u for k, u in big_months if u < alt),
+                            "months_high_kg": sum(k for k, u in big_months if u >= thr), "months_high_min_eur_kg": min(u for k, u in big_months if u >= thr),
+                            "months_between_kg": sum(k for k, u in big_months if alt <= u < thr)},
+        "low_lots": low_lots, "low_lots_confidential": low_conf, "low_lots_published_last": low_pub_last,
+    }
+
     # 8. sourcing links: counts per stage
     L = links["links"]
     for l in L:
@@ -796,6 +847,25 @@ def evaluate_europe(inputs):
          "the links recording a stopped origin or stopped ore processing have changed"),
         (r["de_ore_exports"].get("Thailand", (0, 1))[1] / max(r["de_ore_exports"].get("Thailand", (1, 1))[0], 1) >= g["uv_threshold_eur_kg"],
          "Germany's ore exports to Thailand are no longer at a tantalum-concentrate unit value"),
+        # lower case for ore (31 December 2026)
+        (g["ta2o5_blended"] < g["ta2o5_low"] and limit == 10, "the lower case is no longer below the three grades, or the exemption is no longer 10 Bq/g"),
+        (r["blending"]["grade_at_exemption"]["max"] < g["ta2o5_blended"] <= r["blending"]["grade_at_exemption"]["p90"] < r["blending"]["grade_at_exemption"]["median"]
+         <= g["ta2o5_low"] + 0.005, "the lower case no longer lies at or under the grade that nine sampled shipments in ten would reach at the exemption"),
+        (thr <= years[LAST]["blended_eur_kg"] < thr + 2 and round(100 * years[LAST]["screen_grade"]) == 9,
+         "a concentrate at the lower case is no longer worth just above the unit-value line at the latest price"),
+        (all(g["ta2o5_low"] <= years[y]["implied_grade"] <= g["ta2o5_high"] + 0.02 for y in EU_YEARS),
+         "the grade that the customs values imply has left the range of the three grades in some year"),
+        (round(r["blending"]["price_ratio_last"]) == 3, "the customs value of the latest year is no longer about three times that of a concentrate at the lower case"),
+        (years[LAST]["added_at_alt_kg"] < 0.02 * cand_kg[LAST] and all(years[y]["added_at_alt_kg"] < 1000 for y in ("2020", "2021", "2022", "2023")),
+         "a lower unit-value line now adds 2% or more in the latest year, or a tonne or more in 2020 to 2023"),
+        (big_y == "2019" and big_o == "Australia" and big_kg > 0.99 * years["2019"]["added_at_alt_kg"]
+         and r["blending"]["largest_alt_row"]["months_between_kg"] == 0
+         and r["blending"]["largest_alt_row"]["months_low_kg"] + r["blending"]["largest_alt_row"]["months_high_kg"] > 0.999 * big_kg,
+         "the one large row between the two unit-value lines is no longer Australia in 2019, or its months no longer divide into two groups"),
+        (len(low_conf) == 3 and all(0.07 <= x["implied_grade"] <= 0.11 for x in low_conf) and {x["origin"] for x in low_conf} == {"Brazil", "Ethiopia"},
+         "the monthly entries below the line in the confidential heading, within the origins counted, have changed"),
+        (len(low_pub_last) == 1 and low_pub_last[0]["origin"] == "China" and low_pub_last[0]["kg"] > 0.5 * r["ore_grade"]["visible_candidate_kg"][LAST],
+         "the tonnage counted in the published line in the latest year is no longer mostly one low-valued monthly entry from China"),
     ]
     for ok, message in checks:
         if not ok:
@@ -904,6 +974,9 @@ def render_europe(inputs, eu, r):
         ("Ore at concentrate unit values", f'{t1(og["candidate_kg"][y0], 0)} t of concentrate (product mass)',
          f'Ta2O5 grade {pct(g["ta2o5_low"])} / {pct(g["ta2o5_central"])} / {pct(g["ta2o5_high"])} (assumption; {pct(g["ta2o5_central"])} is the grade USGS assumes for Congolese coltan); tantalum is {inputs["ta_in_ta2o5"]:.3f} of Ta2O5 by mass (stoichiometry)',
          lo_hi(content["ore"])),
+        ("Ore at concentrate unit values, lower case: blended for transport", f'{t1(og["candidate_kg"][y0], 0)} t of concentrate (product mass)',
+         f'Ta2O5 grade {pct(g["ta2o5_blended"])} (assumption: a concentrate blended below the transport exemption of {eu["blending"]["exemption_bq_g"]} Bq/g; basis in the next section); tantalum is {inputs["ta_in_ta2o5"]:.3f} of Ta2O5 by mass',
+         f'{content["ore"]["blended"]:,.0f}'),
         ("Unwrought tantalum and powder", f'{t1(L["unwrought"]["years"][y0]["kg"])} t', "product mass taken as tantalum mass (assumption: metal and powder)", f'{content["unwrought"]["central"]:,.0f}'),
         ("Bars, rods, wire, sheet, foil", f'{t1(L["mill"]["years"][y0]["kg"])} t', "product mass taken as tantalum mass (assumption; alloys would carry less)", f'{content["mill"]["central"]:,.0f}'),
         ("Other articles and crucibles", f'{t1(L["articles"]["years"][y0]["kg"])} t', "product mass taken as tantalum mass (assumption; articles may include other metals)", f'{content["articles"]["central"]:,.0f}'),
@@ -917,7 +990,7 @@ def render_europe(inputs, eu, r):
     ]
     v["conversion_table"] = table(
         f"How much tantalum did the EU's imports of {y0} carry? Modelled: conversion steps from the mass of the customs line to the mass of the element, each with its source and class. "
-        "Tonnes of tantalum; three figures are low / central / high, moving one input at a time.",
+        "Tonnes of tantalum; three figures are low / central / high, moving one input at a time; the lower case for ore is a fourth figure, on a row of its own.",
         "Conversion from customs mass to tantalum content", ["Good", f"Imported in {y0}", "Step and source", "Tantalum (t)"],
         ["<tr>" + f'<th scope="row">{escape(a)}</th>' + cell(escape(b), True) + cell(escape(c)) + cell(d, True) + "</tr>" for a, b, c, d in steps])
     # inside goods: goods with no sourced factor
@@ -1031,12 +1104,69 @@ def render_europe(inputs, eu, r):
          f'EU imports of tantalum waste and scrap {t1(L["scrap"]["years"][y0]["kg"])} t in {y0}, content unknown; US: "as much as 30%" of consumption by primary processors (USGS)',
          "Not comparable: the JRC rates are EU flows of 2016; no later EU figure was found."),
         ("Flows in 2016", f'{ms["input_primary"]} t of tantalum in primary and {ms["input_secondary"]} t in secondary material entered EU refining; {ms["processed_output"]} t of processed materials made (JRC)',
-         f'Modelled: {content["ore"]["low"]:,.0f} to {content["ore"]["high"]:,.0f} t of tantalum in ore at concentrate unit values in {y0}', "Differ in year and basis; the customs record read here does not reach back to 2016 for the confidential heading, so the two cannot be joined into a series."),
+         f'Modelled: {content["ore"]["low"]:,.0f} to {content["ore"]["high"]:,.0f} t of tantalum in ore at concentrate unit values in {y0} ({content["ore"]["blended"]:,.0f} t in the lower case of a blended concentrate)', "Differ in year and basis; the customs record read here does not reach back to 2016 for the confidential heading, so the two cannot be joined into a series."),
     ]
     v["crosscheck_table"] = table(
         "Do the EU's two reference sources agree with this record? Each figure with its source, year, unit and stage; where they differ, the reason found.",
         "Cross-check with SCRREEN and the JRC Raw Materials Information System", ["Indicator", "SCRREEN or RMIS", "This page", "Agreement and reason"],
         ["<tr>" + f'<th scope="row">{escape(a)}</th>' + cell(b) + cell(escape(c)) + cell(escape(d)) + "</tr>" for a, b, c, d in xrow])
+    # lower case for ore: the grade that the customs values imply, year by year
+    B, bl_in = eu["blending"], E["blending"]
+    t5 = bl_in["tic_2007"]["table_b5"]
+    brow = []
+    for y in EU_YEARS:
+        b = B["years"][y]
+        brow.append("<tr>" + f'<th scope="row">{y}</th>' + cell(t1(b["kg"], 0), True) + cell(f'{b["eur_kg"]:,.1f}', True) + cell(f'{b["price_usd_kg_ta2o5"]:,.0f}', True)
+                    + cell(f'{b["usd_per_eur"]:.3f}', True) + cell(pct(b["implied_grade"]), True) + cell(f'{b["blended_eur_kg"]:,.1f}', True) + "</tr>")
+    v["blending_table"] = table(
+        "Do the customs values fit a concentrate blended down to " + pct(g["ta2o5_blended"]) + " Ta2O5? EU-27 imports of ore at concentrate unit values: tonnes of product mass, "
+        "average customs value in euros a kilogram, the USGS annual average price of tantalite in US dollars a kilogram of Ta2O5 content, the ECB annual average "
+        "exchange rate, the grade at which the value equals the price of the Ta2O5 contained (Modelled: value x exchange rate / price), and the value that a concentrate of "
+        + pct(g["ta2o5_blended"]) + " would have at that price. Eurostat Comext; USGS Mineral Commodity Summaries 2024 (2019, 2020) and 2026 (2021 to 2025); European Central Bank.",
+        "Grade implied by the customs value of EU ore imports",
+        ["Year", "At concentrate unit values (t)", "Average value (EUR/kg)", "USGS price (USD/kg of Ta2O5)", "US dollars per euro", "Grade the value implies",
+         f"Value of a {pct(g['ta2o5_blended'])} concentrate (EUR/kg)"], brow)
+    A, lots = B["largest_alt_row"], B["low_lots_confidential"]
+    early, late = [y for y in EU_YEARS if y < "2022"], [y for y in EU_YEARS if y >= "2022"]  # the USGS price rose in 2022
+    if not min(B["years"][y]["screen_grade"] for y in early) >= g["ta2o5_blended"] > max(B["years"][y]["screen_grade"] for y in late):
+        raise SystemExit("tantalum page text no longer matches the data: the unit-value line no longer stands above the lower case before 2022 and below it since")
+    quiet = [y for y in EU_YEARS if B["years"][y]["added_at_alt_kg"] < 1000]
+    if quiet != ["2020", "2021", "2022", "2023"]:
+        raise SystemExit("tantalum page text no longer matches the data: the years in which a lower unit-value line adds under a tonne have changed")
+    v.update({
+        "bl_grade": pct(g["ta2o5_blended"]), "bl_limit": B["exemption_bq_g"], "bl_table_value": bl_in["exemption"]["table_value_bq_g"],
+        "bl_ore_t": f'{B["ore_t"]:,.0f}', "bl_mat_t": f'{B["material_t"]:,.0f}', "eu_ore_ta_c": f'{content["ore"]["central"]:,.0f}',
+        "bl_n": bl_in["tic_2007"]["shipments_tantalite"], "bl_min": f'{bl_in["tic_2007"]["total_bq_g"]["min"]:g}', "bl_max": f'{bl_in["tic_2007"]["total_bq_g"]["max"]:g}',
+        "bl_mean": f'{bl_in["tic_2007"]["total_bq_g"]["mean"]:g}', "bl_share_above": pct(bl_in["tic_2007"]["share_above_10"]),
+        "bl_g_min": pct(t5["ta2o5_pct"]["min"] / 100), "bl_g_max": pct(t5["ta2o5_pct"]["max"] / 100), "bl_g_median": pct(t5["ta2o5_pct"]["median"] / 100),
+        "bl_n_20_35": t5["from_20_to_35pct"], "bl_n_below20": t5["below_20pct"], "bl_n_below10": t5["below_10pct"], "bl_n_9_10": t5["at_9_or_10pct"],
+        "bl_n_hi": t5["at_20pct_or_more"], "bl_ratio_med": f'{t5["bq_g_per_pct_ta2o5"]["median"]:.2f}', "bl_act_med": f'{B["activity_central_at_median_bq_g"]:.1f}',
+        "bl_central": pct(g["ta2o5_central"]), "bl_low": pct(g["ta2o5_low"]), "bl_high": pct(g["ta2o5_high"]),
+        "bl_ex_med": pct(B["grade_at_exemption"]["median"]), "bl_ex_p90": pct(B["grade_at_exemption"]["p90"]), "bl_ex_max": pct(B["grade_at_exemption"]["max"]),
+        "bl_range_lo": bl_in["tic_2021"]["range_bq_g"][0], "bl_range_hi": bl_in["tic_2021"]["range_bq_g"][1],
+        "bl_uv_blended": f'{B["years"][y0]["blended_eur_kg"]:,.1f}', "bl_uv_25": f'{B["years"][y0]["eur_kg"]:,.0f}',
+        "bl_implied_25": pct(B["years"][y0]["implied_grade"]), "bl_implied_br": pct(B["years"][y0]["origins"]["Brazil"]["implied_grade"]),
+        "bl_implied_et": pct(B["years"][y0]["origins"]["Ethiopia"]["implied_grade"]),
+        "bl_implied_min": pct(min(b["implied_grade"] for b in B["years"].values())), "bl_implied_max": pct(max(b["implied_grade"] for b in B["years"].values())),
+        "bl_first_year": EU_YEARS[0], "bl_price_ratio": f'{B["price_ratio_last"]:.1f}', "bl_usgs_grade": pct(bl_in["usgs_trade_grade"]["value"]),
+        "bl_screen_grade_25": pct(B["years"][y0]["screen_grade"]), "bl_alt": B["screen_alt_eur_kg"], "bl_alt_grade": pct(B["screen_alt_grade"]),
+        "bl_add_25": t1(B["years"][y0]["added_at_alt_kg"], 0), "bl_add_25_share": pct(B["years"][y0]["added_at_alt_kg"] / og["candidate_kg"][y0], 1),
+        "bl_add_24": t1(B["years"]["2024"]["added_at_alt_kg"], 0), "bl_quiet_from": quiet[0], "bl_quiet_to": quiet[-1],
+        "bl_add_19": t1(B["years"][A["year"]]["added_at_alt_kg"], 0), "bl_au_year": A["year"], "bl_au_t": t1(A["kg"], 0), "bl_au_uv": f'{A["eur_kg"]:,.1f}',
+        "bl_au_low_t": t1(A["months_low_kg"], 0), "bl_au_low_max": f'{A["months_low_max_eur_kg"]:,.1f}', "bl_au_high_t": t1(A["months_high_kg"], 0),
+        "bl_au_high_min": f'{A["months_high_min_eur_kg"]:,.0f}',
+        "bl_pub_lot_t": t1(B["low_lots_published_last"][0]["kg"]), "bl_pub_lot_uv": f'{B["low_lots_published_last"][0]["eur_kg"]:,.1f}',
+        "bl_lots": len(lots), "bl_lots_t": t1(sum(x["kg"] for x in lots), 0), "bl_lots_min": pct(min(x["implied_grade"] for x in lots)),
+        "bl_lots_max": pct(max(x["implied_grade"] for x in lots)), "bl_years_n": len(EU_YEARS),
+        "bl_primary_lo": bl_in["primary_concentrate"]["low_pct"], "bl_primary_hi": bl_in["primary_concentrate"]["high_pct"],
+        "bl_patent_year": bl_in["patent"]["filed"][-4:],
+        "bl_early_from": early[0], "bl_early_to": early[-1], "bl_late_from": late[0],
+        "bl_early_min": pct(min(B["years"][y]["screen_grade"] for y in early)), "bl_early_max": pct(max(B["years"][y]["screen_grade"] for y in early)),
+        "bl_late_min": pct(min(B["years"][y]["screen_grade"] for y in late)), "bl_late_max": pct(max(B["years"][y]["screen_grade"] for y in late)),
+        "q_bl_rule": escape(bl_in["exemption"]["quote"]), "q_bl_guide": escape(bl_in["tic_guide"]["quote"]), "q_bl_2021": escape(bl_in["tic_2021"]["quote"]),
+        "q_bl_sand": escape(bl_in["tic_2021"]["quote_sand"]), "q_bl_patent": escape(bl_in["patent"]["quote"]), "q_bl_payable": escape(bl_in["tic_specs"]["quote_payable"]),
+        "q_bl_grade": escape(bl_in["tic_specs"]["quote_grade"]),
+    })
     # numbers for the prose
     bo25, bo22 = og["by_origin"][y0], og["by_origin"]["2022"]
     v.update({
@@ -1107,7 +1237,11 @@ LABELS_EU = {"scrreen_2023": "SCRREEN2, tantalum factsheet, 2023", "rmis": "JRC,
              "kavx_lanskroun": "KYOCERA AVX, Lanškroun", "etm_penouta": "Energy Transition Minerals, Penouta", "un_2024_969": "UN Group of Experts, S/2024/969",
              "un_2025_446": "UN Group of Experts, S/2025/446", "eu_2025_509": "Council Implementing Regulation (EU) 2025/509", "treasury_2025": "US Treasury, 12 August 2025",
              "chen_2019": "Chen et al. 2019", "chen_2022": "Chen et al. 2022", "oeko_2012": "Oeko-Institut 2012",
-             "gw_2026": "Global Witness, 10 June 2026"}
+             "gw_2026": "Global Witness, 10 June 2026",
+             "iaea_ssr6_2018": "IAEA transport regulations, 2018 edition", "iaea_ssr6_2025": "IAEA transport regulations, 2025 edition",
+             "tic_norm_guide_2016": "T.I.C., Transporting NORM, 2016", "tic_norm_page": "T.I.C., Transporting NORM", "tic_senes_2007": "SENES for the T.I.C., 2007",
+             "tic_bulletin_185": "T.I.C. Bulletin No. 185, April 2021", "tic_specs": "T.I.C., Typical market specifications",
+             "us_patent_6641641": "US Patent 6,641,641", "pilbara_2017": "Pilbara Minerals, 20 December 2017", "ecb_exr": "European Central Bank"}
 
 
 def build():

@@ -3,7 +3,7 @@
   "h1": "The DR Congo and Rwanda produced 66% of tantalum in 2024 on USGS figures; China bought most of what they shipped, and the United States bought its tantalum ore from Australia",
   "deck": "USGS raised its 2024 figure for the DR Congo from 880 to 1,270 tonnes on a government report, and about half of that figure is tantalum it estimates inside tin concentrate. The customs code for the ore also holds niobium and vanadium ores. Unwrought tantalum and powder are exported mainly by China, the United States, Japan, Kazakhstan, Thailand and Germany, and tantalum capacitors have a customs code of their own.",
   "published": true,
-  "version": "2026-12-16",
+  "version": "2026-12-31",
   "chokepoint": {
     "product": "Capacitors",
     "stage": "Mine (3TG)",
@@ -204,6 +204,56 @@
       "title": "Global Witness, Who buys Rwanda’s smuggled coltan? The global journey of conflict coltan from DRC to the world's electronics (investigation)",
       "url": "https://globalwitness.org/en/campaigns/transition-minerals/who-buys-rwandas-smuggled-coltan-the-global-journey-of-conflict-coltan-from-drc-to-the-worlds-electronics/",
       "vintage": "published 10 June 2026, updated 28 October 2026; read 16 December 2026"
+    },
+    "iaea_ssr6_2018": {
+      "title": "International Atomic Energy Agency, Regulations for the Safe Transport of Radioactive Material, 2018 Edition, Specific Safety Requirements No. SSR-6 (Rev. 1)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1798_web.pdf",
+      "vintage": "2018; read 31 December 2026"
+    },
+    "iaea_ssr6_2025": {
+      "title": "International Atomic Energy Agency, Regulations for the Safe Transport of Radioactive Material, 2025 Edition, Specific Safety Requirements No. SSR-6 (Rev. 2)",
+      "url": "https://www-pub.iaea.org/MTCD/publications/PDF/p15912-PUB2120_web.pdf",
+      "vintage": "December 2025; read 31 December 2026"
+    },
+    "tic_norm_guide_2016": {
+      "title": "Tantalum-Niobium International Study Center (T.I.C.), Transporting NORM: a guide to the transport of niobium and tantalum raw materials that are naturally occurring radioactive materials",
+      "url": "https://tanb.org/wp-content/uploads/2025/03/Transporting-NORM-A-guide-for-Nb-and-Ta-raw-materials-T_I_C_-December-20161.pdf",
+      "vintage": "December 2016; read 31 December 2026"
+    },
+    "tic_norm_page": {
+      "title": "T.I.C., Transporting NORM (Naturally Occurring Radioactive Materials)",
+      "url": "https://tanb.org/general-info/transporting-norm-naturally-occurring-radioactive-materials/",
+      "vintage": "page dated 11 March 2025; read 31 December 2026"
+    },
+    "tic_senes_2007": {
+      "title": "SENES Consultants Limited for the T.I.C., Radiological Risk Assessment of the Transport of Tantalum Raw Materials",
+      "url": "https://tanb.org/wp-content/uploads/2025/03/Radiological-risk-assessment-of-transport-of-tantalum-raw-materials-TIC-20072.pdf",
+      "vintage": "April 2007; read 31 December 2026"
+    },
+    "tic_bulletin_185": {
+      "title": "T.I.C. Bulletin No. 185, Difficulties in tantalum raw materials transport, and potential solutions",
+      "url": "https://tanb.org/wp-content/uploads/2025/03/T_I_C__Bulletin_no_185_April-2021.pdf",
+      "vintage": "April 2021; read 31 December 2026"
+    },
+    "tic_specs": {
+      "title": "T.I.C., Typical market specifications",
+      "url": "https://tanb.org/general-info/typical-market-specifications/",
+      "vintage": "page dated 10 March 2025; read 31 December 2026"
+    },
+    "us_patent_6641641": {
+      "title": "United States Patent 6,641,641 B2, Method for producing metal or metal compound comprising process of treating with fluorine and adjusted raw material used therein (Mitsui Mining & Smelting Co., Ltd.)",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6641641",
+      "vintage": "4 November 2003; read 31 December 2026"
+    },
+    "pilbara_2017": {
+      "title": "Pilbara Minerals, Pilbara signs off-take agreement with Global Advanced Metals for tantalum concentrates, ASX announcement",
+      "url": "https://announcements.asx.com.au/asxpdf/20171220/pdf/43qbj1vh1vjh0r.pdf",
+      "vintage": "20 December 2017; read 31 December 2026"
+    },
+    "ecb_exr": {
+      "title": "European Central Bank, euro foreign exchange reference rates, US dollar, annual average (series EXR.A.USD.EUR.SP00.A)",
+      "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.A.USD.EUR.SP00.A",
+      "vintage": "read 31 December 2026"
     }
   },
   "inputs": {
@@ -1012,7 +1062,12 @@
         "central_source": "USGS assumption for Congolese coltan (myb_drc)",
         "class": "assumption (scenario bounds), central from USGS",
         "uv_threshold_eur_kg": 15,
-        "threshold_basis": "the USGS tantalite price of 180 US dollars a kilogram of Ta2O5 in 2025 puts a concentrate of 10% Ta2O5 at about 18 US dollars a kilogram; lines below 15 euros a kilogram are read as niobium, vanadium or low-grade material"
+        "threshold_basis": "the USGS tantalite price of 180 US dollars a kilogram of Ta2O5 in 2025 puts a concentrate of 10% Ta2O5 at about 18 US dollars a kilogram; lines below 15 euros a kilogram are read as niobium, vanadium or low-grade material",
+        "ta2o5_blended": 0.1,
+        "blended_class": "assumption (lower case): a concentrate blended below the transport exemption",
+        "blended_basis": "added 31 December 2026; the three grades above are kept. Reasons: the industry association's statement that consignors commonly blend tantalum raw materials below 10 Bq/g for transport (tic_bulletin_185); on the assays of 45 sampled shipments a 27% concentrate reaches 10 Bq/g at 11% or more in nine cases in ten (tic_senes_2007, Table B.5); three of the 45 were at 9% or 10%; and 10% is the lowest grade that the unit-value line still counts at the 2025 price",
+        "screen_alt_eur_kg": 8,
+        "screen_alt_basis": "the value of a 5% Ta2O5 concentrate at the USGS price of 2025 and the ECB rate of 2025, rounded to a whole euro"
       },
       "customs_split": [
         {
@@ -1147,7 +1202,118 @@
           "inputs": "own kaolin ore",
           "source": "scrreen_2023"
         }
-      ]
+      ],
+      "blending": {
+        "note": "Added 31 December 2026. Quotations read on the publishers' own files on 31 December 2026; subscripts written on the line and words broken across lines rejoined. The statistics under tic_2007.table_b5 are this note's own, computed from the assays of Table B.5 of the report (45 tantalite shipments) with the association's conversion factors by a script kept with the sources; the table itself is not reproduced here.",
+        "exemption": {
+          "table_value_bq_g": 1,
+          "factor": 10,
+          "source": "iaea_ssr6_2018",
+          "locator": "para. 107(f); Table 2, rows Th (nat) and U (nat), activity concentration limit for exempt material",
+          "quote": "Natural material and ores containing naturally occurring radionuclides, which may have been processed, provided the activity concentration of the material does not exceed 10 times the values specified in Table 2, or calculated in accordance with paras 403(a) and 404–407.",
+          "source_2025": "iaea_ssr6_2025",
+          "locator_2025": "para. 107(f); Appendix, rows Th (natural) and U (natural) (secular equilibrium)",
+          "quote_2025": "Naturally occurring radioactive material, provided the activity concentration of the material does not exceed 10 times the values specified in the Appendix, or as calculated in accordance with paras 405 and 406."
+        },
+        "tic_guide": {
+          "source": "tic_norm_guide_2016",
+          "locator": "Executive summary",
+          "quote": "Material below 10 Bq/g is exempt from radioactive transport (Class 7) regulations and can be shipped as general cargo, but material above this level must be transported fully Class 7 compliant."
+        },
+        "conversion": {
+          "bq_g_per_pct_u3o8": 104,
+          "bq_g_per_pct_tho2": 35.6,
+          "source": "tic_norm_page",
+          "locator": "Conversion factors",
+          "quote": "1% ThO2 = 35.6 Bq/g (1% Th = 40.6 Bq/g) 1% U3O8 = 104 Bq/g (1% U = 123 Bq/g)"
+        },
+        "tic_2007": {
+          "source": "tic_senes_2007",
+          "locator": "section 3.2.1 and Table 3.3 (activity); Table B.5 (assays of each shipment)",
+          "shipments_tantalite": 45,
+          "total_bq_g": {
+            "median": 14.2,
+            "mean": 17.7,
+            "min": 5.3,
+            "max": 68.3
+          },
+          "share_above_10": 0.78,
+          "quote": "The mean total activity concentrations were 17.7 and 25.3 Bq/g for tantalite and slag materials, respectively. The shipments of tantalite were more likely (i.e. 78% vs. 45%) to exceed 10 Bq/g of total activity than the shipments of slag.",
+          "table_b5": {
+            "ta2o5_pct": {
+              "min": 2,
+              "median": 28,
+              "mean": 26.6,
+              "max": 54
+            },
+            "below_10pct": 3,
+            "at_9_or_10pct": 3,
+            "below_20pct": 11,
+            "from_20_to_35pct": 28,
+            "above_35pct": 6,
+            "at_20pct_or_more": 34,
+            "bq_g_per_pct_ta2o5": {
+              "median": 0.502,
+              "p90": 0.922,
+              "max": 1.754
+            },
+            "basis": "shipments of 20% Ta2O5 or more; activity = 104 x U3O8 (%) + 35.6 x ThO2 (%), a value reported as below the reporting limit taken at the limit; p90 by linear interpolation"
+          }
+        },
+        "tic_2021": {
+          "source": "tic_bulletin_185",
+          "locator": "pages 8 and 13",
+          "quote": "Almost every consignor of tantalum raw materials no longer even attempts to ship Class 7, and instead dilutes the radioactivity concentration to <10 Bq/g by blending with low grade materials, in order to be able to transport as general goods reliably.",
+          "quote_sand": "valuable mineral with worthless sand or gravel",
+          "range_bq_g": [
+            5,
+            50
+          ],
+          "meeting": "IAEA Technical Meeting on Denials of Shipment, 23 to 26 March 2021"
+        },
+        "tic_specs": {
+          "source": "tic_specs",
+          "quote_grade": "Tantalite on the international market generally contains a minimum of 30% Ta2O5, while lower-grade material with a minimum of 20% Ta2O5 may also be of interest.",
+          "quote_payable": "The commercial payable value is based on the Ta2O5 content alone; any Nb2O5 is generally ignored."
+        },
+        "patent": {
+          "source": "us_patent_6641641",
+          "locator": "column 9, lines 12 to 22",
+          "filed": "18 December 2000",
+          "quote": "In such a case, other minerals have been added to the ore or the concentrate to satisfy the standard value of the said other country."
+        },
+        "usgs_trade_grade": {
+          "value": 0.32,
+          "source": "mcs2026",
+          "quote": "Tantalum ores and concentrates were assumed to contain 32% Ta2O5."
+        },
+        "primary_concentrate": {
+          "low_pct": 4,
+          "high_pct": 5,
+          "source": "pilbara_2017",
+          "quote": "The Off-take Agreement comprises 100,000 lbs of contained Ta2O5 as Primary 4-5% concentrates, over a two-year term."
+        },
+        "price_usd_kg_ta2o5": {
+          "years": {
+            "2019": 161,
+            "2020": 158
+          },
+          "source": "mcs2024",
+          "note": "2021 to 2025 are read from us.price_tantalite_usd_kg_ta2o5 (mcs2026)"
+        },
+        "usd_per_eur": {
+          "years": {
+            "2019": 1.1195,
+            "2020": 1.1422,
+            "2021": 1.1827,
+            "2022": 1.053,
+            "2023": 1.0813,
+            "2024": 1.0824,
+            "2025": 1.13
+          },
+          "source": "ecb_exr"
+        }
+      }
     }
   },
   "three_layers": {
@@ -8043,7 +8209,8 @@
         "ta_t_scenarios": {
           "low": 48.1963845,
           "central": 65.065119075,
-          "high": 84.34367287500001
+          "high": 84.34367287500001,
+          "blended": 24.09819225
         }
       },
       "ore_history": {
@@ -9277,7 +9444,8 @@
         "ore": {
           "low": 48.1963845,
           "central": 65.065119075,
-          "high": 84.34367287500001
+          "high": 84.34367287500001,
+          "blended": 24.09819225
         },
         "unwrought": {
           "low": 32.918,
@@ -9303,7 +9471,8 @@
       "content_as_material": {
         "low": 121.6443845,
         "central": 138.513119075,
-        "high": 157.79167287500002
+        "high": 157.79167287500002,
+        "blended": 97.54619224999999
       },
       "inside": {
         "capacitors": {
@@ -9427,6 +9596,426 @@
         "DR Congo": "2022-10"
       },
       "monthly_last": "2026-10",
+      "blending": {
+        "grade": 0.1,
+        "exemption_bq_g": 10,
+        "ore_t": 24.09819225,
+        "material_t": 97.54619224999999,
+        "grade_at_exemption": {
+          "median": 0.199203187250996,
+          "p90": 0.10845986984815617,
+          "max": 0.05701254275940707
+        },
+        "activity_central_at_median_bq_g": 13.554,
+        "years": {
+          "2019": {
+            "kg": 639384,
+            "eur_kg": 34.24482001426373,
+            "price_usd_kg_ta2o5": 161,
+            "usd_per_eur": 1.1195,
+            "implied_grade": 0.23811848450911952,
+            "blended_eur_kg": 14.381420276909337,
+            "screen_grade": 0.10430124223602484,
+            "origins": {
+              "Brazil": {
+                "kg": 349002,
+                "eur_kg": 30.440771113059522,
+                "implied_grade": 0.2116673494476406
+              },
+              "DR Congo": {
+                "kg": 189960,
+                "eur_kg": 36.99629922088861,
+                "implied_grade": 0.2572506644582907
+              },
+              "Ethiopia": {
+                "kg": 33098,
+                "eur_kg": 44.85872258142486,
+                "implied_grade": 0.3119213660242554
+              },
+              "Rwanda": {
+                "kg": 63845,
+                "eur_kg": 41.28268462683061,
+                "implied_grade": 0.28705568596109854
+              }
+            },
+            "added_at_alt_kg": 1202931,
+            "added_at_alt_rows": [
+              [
+                "2615XXXX",
+                "Australia",
+                1199530,
+                8.821809375338674
+              ],
+              [
+                "2615XXXX",
+                "China",
+                3401,
+                10.504557483093208
+              ]
+            ]
+          },
+          "2020": {
+            "kg": 796417,
+            "eur_kg": 29.08355170720866,
+            "price_usd_kg_ta2o5": 158,
+            "usd_per_eur": 1.1422,
+            "implied_grade": 0.2102483086074287,
+            "blended_eur_kg": 13.832953948520398,
+            "screen_grade": 0.10843670886075951,
+            "origins": {
+              "Brazil": {
+                "kg": 439154,
+                "eur_kg": 28.810651844227767,
+                "implied_grade": 0.20827548440808202
+              },
+              "Burundi": {
+                "kg": 43278,
+                "eur_kg": 32.65513655899071,
+                "implied_grade": 0.23606770239037464
+              },
+              "DR Congo": {
+                "kg": 71470,
+                "eur_kg": 25.23916328529453,
+                "implied_grade": 0.18245678673711022
+              },
+              "Djibouti": {
+                "kg": 40552,
+                "eur_kg": 21.685366936279344,
+                "implied_grade": 0.15676598806720424
+              },
+              "Ethiopia": {
+                "kg": 68658,
+                "eur_kg": 25.106193014652334,
+                "implied_grade": 0.18149552950212594
+              },
+              "Rwanda": {
+                "kg": 130827,
+                "eur_kg": 35.19097739763199,
+                "implied_grade": 0.2543995847061726
+              }
+            },
+            "added_at_alt_kg": 4,
+            "added_at_alt_rows": [
+              [
+                "26159000",
+                "Sierra Leone",
+                4,
+                11.0
+              ]
+            ]
+          },
+          "2021": {
+            "kg": 1104906,
+            "eur_kg": 35.15194143212183,
+            "price_usd_kg_ta2o5": 158,
+            "usd_per_eur": 1.1827,
+            "implied_grade": 0.2631278552643702,
+            "blended_eur_kg": 13.359262703982413,
+            "screen_grade": 0.11228164556962025,
+            "origins": {
+              "Brazil": {
+                "kg": 310766,
+                "eur_kg": 27.17915409021579,
+                "implied_grade": 0.20344800976264696
+              },
+              "Burundi": {
+                "kg": 68920,
+                "eur_kg": 30.153656413232735,
+                "implied_grade": 0.22571347746791368
+              },
+              "DR Congo": {
+                "kg": 298424,
+                "eur_kg": 48.46040197839316,
+                "implied_grade": 0.36274757860661766
+              },
+              "Ethiopia": {
+                "kg": 138613,
+                "eur_kg": 23.685181043625057,
+                "implied_grade": 0.17729407354617313
+              },
+              "Rwanda": {
+                "kg": 225097,
+                "eur_kg": 36.95605450094848,
+                "implied_grade": 0.27663244087513783
+              },
+              "Tanzania": {
+                "kg": 58404,
+                "eur_kg": 33.58117594685296,
+                "implied_grade": 0.2513699796983734
+              }
+            },
+            "added_at_alt_kg": 29,
+            "added_at_alt_rows": [
+              [
+                "26159000",
+                "Ethiopia",
+                26,
+                14.346153846153847
+              ],
+              [
+                "26159000",
+                "Türkiye",
+                3,
+                11.0
+              ]
+            ]
+          },
+          "2022": {
+            "kg": 910525,
+            "eur_kg": 54.725245325499024,
+            "price_usd_kg_ta2o5": 196,
+            "usd_per_eur": 1.053,
+            "implied_grade": 0.29400858840689015,
+            "blended_eur_kg": 18.61348528015195,
+            "screen_grade": 0.08058673469387755,
+            "origins": {
+              "Nigeria": {
+                "kg": 60024,
+                "eur_kg": 25.611288817806212,
+                "implied_grade": 0.1375953424752548
+              },
+              "Rwanda": {
+                "kg": 182125,
+                "eur_kg": 46.04158133150309,
+                "implied_grade": 0.24735604664322833
+              },
+              "Burundi": {
+                "kg": 11230,
+                "eur_kg": 46.915048975957255,
+                "implied_grade": 0.25204870699838255
+              },
+              "Brazil": {
+                "kg": 205714,
+                "eur_kg": 27.239677416218633,
+                "implied_grade": 0.14634377713917457
+              },
+              "DR Congo": {
+                "kg": 395974,
+                "eur_kg": 76.09613004894261,
+                "implied_grade": 0.4088225762323294
+              },
+              "Ethiopia": {
+                "kg": 31992,
+                "eur_kg": 32.58942860715179,
+                "implied_grade": 0.17508504246597362
+              },
+              "Tanzania": {
+                "kg": 20000,
+                "eur_kg": 83.28145,
+                "implied_grade": 0.44742534107142856
+              }
+            },
+            "added_at_alt_kg": 0,
+            "added_at_alt_rows": []
+          },
+          "2023": {
+            "kg": 406871,
+            "eur_kg": 47.83911854125755,
+            "price_usd_kg_ta2o5": 170,
+            "usd_per_eur": 1.0813,
+            "implied_grade": 0.30428493458036343,
+            "blended_eur_kg": 15.721816332192732,
+            "screen_grade": 0.09540882352941177,
+            "origins": {
+              "Brazil": {
+                "kg": 305498,
+                "eur_kg": 45.936772090160986,
+                "implied_grade": 0.2921848921240651
+              },
+              "Ethiopia": {
+                "kg": 64200,
+                "eur_kg": 51.5857476635514,
+                "implied_grade": 0.32811569969763604
+              },
+              "Rwanda": {
+                "kg": 36508,
+                "eur_kg": 55.94823052481648,
+                "implied_grade": 0.35586365686167093
+              }
+            },
+            "added_at_alt_kg": 0,
+            "added_at_alt_rows": []
+          },
+          "2024": {
+            "kg": 273936,
+            "eur_kg": 56.69427895566848,
+            "price_usd_kg_ta2o5": 167,
+            "usd_per_eur": 1.0824,
+            "implied_grade": 0.36746040444081174,
+            "blended_eur_kg": 15.428677014042867,
+            "screen_grade": 0.09722155688622755,
+            "origins": {
+              "Brazil": {
+                "kg": 240008,
+                "eur_kg": 60.18806456451452,
+                "implied_grade": 0.3901051561953924
+              },
+              "Ethiopia": {
+                "kg": 33157,
+                "eur_kg": 30.82884458786983,
+                "implied_grade": 0.19981521785575032
+              }
+            },
+            "added_at_alt_kg": 8018,
+            "added_at_alt_rows": [
+              [
+                "26159000",
+                "China",
+                8018,
+                13.403467198802694
+              ]
+            ]
+          },
+          "2025": {
+            "kg": 294250,
+            "eur_kg": 49.87606457094308,
+            "price_usd_kg_ta2o5": 180,
+            "usd_per_eur": 1.13,
+            "implied_grade": 0.31311084980647597,
+            "blended_eur_kg": 15.92920353982301,
+            "screen_grade": 0.09416666666666666,
+            "origins": {
+              "Brazil": {
+                "kg": 203278,
+                "eur_kg": 58.850844656086736,
+                "implied_grade": 0.36945252478543333
+              },
+              "China": {
+                "kg": 5888,
+                "eur_kg": 46.44310461956522,
+                "implied_grade": 0.291559490111715
+              },
+              "Ethiopia": {
+                "kg": 85079,
+                "eur_kg": 28.669424887457538,
+                "implied_grade": 0.17998027846015008
+              }
+            },
+            "added_at_alt_kg": 4978,
+            "added_at_alt_rows": [
+              [
+                "26159000",
+                "Vietnam",
+                4973,
+                8.986527247134527
+              ],
+              [
+                "26159000",
+                "DR Congo",
+                3,
+                14.0
+              ],
+              [
+                "26159000",
+                "Singapore",
+                2,
+                12.0
+              ]
+            ]
+          }
+        },
+        "price_ratio_last": 3.1311084980647594,
+        "screen_alt_eur_kg": 8,
+        "screen_alt_grade": 0.05022222222222222,
+        "largest_alt_row": {
+          "year": "2019",
+          "line": "2615XXXX",
+          "origin": "Australia",
+          "kg": 1199530,
+          "eur_kg": 8.821809375338674,
+          "months_low_kg": 1119528,
+          "months_low_max_eur_kg": 5.268164473684211,
+          "months_high_kg": 80000,
+          "months_high_min_eur_kg": 35.3876,
+          "months_between_kg": 0
+        },
+        "low_lots": [
+          {
+            "month": "2020-08",
+            "line": "26159000",
+            "origin": "United Kingdom",
+            "kg": 1005,
+            "eur_kg": 6.998009950248756,
+            "implied_grade": 0.05058941117198816
+          },
+          {
+            "month": "2020-11",
+            "line": "26159000",
+            "origin": "United Kingdom",
+            "kg": 1002,
+            "eur_kg": 2.661676646706587,
+            "implied_grade": 0.019241563708026987
+          },
+          {
+            "month": "2025-11",
+            "line": "26159000",
+            "origin": "China",
+            "kg": 4678,
+            "eur_kg": 6.796921761436511,
+            "implied_grade": 0.04266956439124032
+          },
+          {
+            "month": "2020-03",
+            "line": "2615XXXX",
+            "origin": "Brazil",
+            "kg": 22248,
+            "eur_kg": 10.495640057533262,
+            "implied_grade": 0.07587417768173729
+          },
+          {
+            "month": "2021-04",
+            "line": "2615XXXX",
+            "origin": "Ethiopia",
+            "kg": 23600,
+            "eur_kg": 14.427838983050847,
+            "implied_grade": 0.10799876686869771
+          },
+          {
+            "month": "2021-10",
+            "line": "2615XXXX",
+            "origin": "Brazil",
+            "kg": 19511,
+            "eur_kg": 12.56311824099226,
+            "implied_grade": 0.09404050597228827
+          }
+        ],
+        "low_lots_confidential": [
+          {
+            "month": "2020-03",
+            "line": "2615XXXX",
+            "origin": "Brazil",
+            "kg": 22248,
+            "eur_kg": 10.495640057533262,
+            "implied_grade": 0.07587417768173729
+          },
+          {
+            "month": "2021-04",
+            "line": "2615XXXX",
+            "origin": "Ethiopia",
+            "kg": 23600,
+            "eur_kg": 14.427838983050847,
+            "implied_grade": 0.10799876686869771
+          },
+          {
+            "month": "2021-10",
+            "line": "2615XXXX",
+            "origin": "Brazil",
+            "kg": 19511,
+            "eur_kg": 12.56311824099226,
+            "implied_grade": 0.09404050597228827
+          }
+        ],
+        "low_lots_published_last": [
+          {
+            "month": "2025-11",
+            "line": "26159000",
+            "origin": "China",
+            "kg": 4678,
+            "eur_kg": 6.796921761436511,
+            "implied_grade": 0.04266956439124032
+          }
+        ]
+      },
       "links": {
         "total": 26,
         "europe": 20,

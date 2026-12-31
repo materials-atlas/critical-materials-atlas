@@ -10,3 +10,8 @@ Rebuilt on 16 December 2026: the world reading of 29 November is kept, and the p
 which shows that the EU's tantalum ore enters through Germany under a confidential customs heading and that ore from the
 DR Congo and Rwanda stopped after May 2023. A reading that takes world mine shares as Europe's suppliers is not carried
 forward.
+
+Revised on 31 December 2026: a lower case is added to the conversion of ore into tantalum, for a concentrate blended
+below the transport exemption for natural radioactivity (10% Ta2O5 beside the 20%, 27% and 35% already used). It is an
+assumption with stated reasons; the customs values, set against the USGS price, favour the earlier range. No tonnage of
+ore and no origin share changes.

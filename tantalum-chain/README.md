@@ -65,7 +65,7 @@ sentence that states a result in words no longer matches the data.
   line classified on its own, whose unit value is at least 15 euros a kilogram (a grade signal; basis in
   `evidence_inputs.json`, `europe.ore_grade_scenarios`). The DR Congo and Rwanda share = their tonnage over that total.
 - Last month of ore from the DR Congo or Rwanda = latest month of `eu_monthly.csv` with such a flow at that unit value.
-- Tantalum content (Modelled) = ore tonnage x Ta2O5 grade (20%, 27%, 35%) x 0.81897; metal, powder and articles = product
+- Tantalum content (Modelled) = ore tonnage x Ta2O5 grade (20%, 27%, 35%; lower case 10%, see below) x 0.81897; metal, powder and articles = product
   mass; capacitors = product mass x 22%, 36.7% or 42.6%; notebooks = supplementary units x 1.7 g (range: 4.63 g of
   capacitors x 24.4% to 42.6%). Each range moves one input at a time.
 - PRODCOM: sold production quantity by reporting country, with Eurostat's flags; EU aggregates left out.
@@ -77,3 +77,39 @@ Congo or Rwanda reappears in 2024 or 2025, if the last such month moves, if Braz
 Czechia is no longer the largest importer of 8103 20 00 or Japan its largest origin by value, if another country reports
 sold production of unwrought tantalum, if confidential trade grows to 2% of a product line, or if any other sentence of
 the Europe sections no longer matches the tables.
+
+## Calculations for the lower case for ore (31 December 2026)
+
+A concentrate can be blended with low-grade or barren material before shipment to bring its natural radioactivity under
+the transport exemption, so its grade on arrival can be lower than at the mine. The three grades above are kept; a fourth
+case is added. Inputs: `evidence_inputs.json`, `europe.ore_grade_scenarios` (`ta2o5_blended`, `screen_alt_eur_kg`) and
+`europe.blending` (the rule, the association's documents, prices and exchange rates, each with its source and quotation).
+
+- Transport exemption = the table value for natural uranium and natural thorium (1 Bq/g) x 10 for natural material (IAEA
+  transport regulations, paragraph 107(f)) = 10 Bq/g, uranium-238 and thorium-232 together.
+- Activity of a shipment = 104 x U3O8 (%) + 35.6 x ThO2 (%), the association's conversion factors, applied to the assays of
+  the 45 tantalite shipments in Table B.5 of the 2007 study made for it; a value reported as below the reporting limit is
+  taken at the limit. The table is not reproduced in this folder; the statistics in `europe.blending.tic_2007.table_b5`
+  (grades, counts, and becquerels a gram for each per cent of Ta2O5 over the 34 shipments of 20% Ta2O5 or more: median,
+  ninetieth percentile by linear interpolation, maximum) are computed from it. To reproduce them, open the report at the
+  address in the sources and read Table B.5 (pages B-7 and B-8) and Table B.3 (material type of each shipment).
+- Grade at the exemption = 10 Bq/g divided by the becquerels a gram for each per cent of Ta2O5.
+- Lower case = 10% Ta2O5 (assumption). Tantalum in ore = tonnage at concentrate unit values x 10% x 0.81897; ore, metal
+  and articles in the lower case = that figure plus the central figures for metal, powder, mill products and articles.
+- Grade that the customs value implies = average customs value of the tonnage counted (euros a kilogram) x US dollars per
+  euro (ECB annual average) / USGS annual average price of tantalite (US dollars a kilogram of Ta2O5 content). USGS prices:
+  2019 and 2020 from the 2024 edition, 2021 to 2025 from the 2026 edition.
+- Value of a concentrate of a given grade = grade x USGS price / US dollars per euro.
+- Tonnage that a lower unit-value line would add = tonnage of the origins, each line on its own, whose unit value for the
+  year lies between 8 and 15 euros a kilogram; 8 euros is the value of a 5% concentrate at the 2025 price.
+- Monthly entries below the line = months of a tonne or more, within a line and origin counted for the year, whose unit
+  value is under 15 euros a kilogram (`eu_monthly.csv`).
+
+The builder also stops if the lower case is no longer below the three grades and at or under the grade that nine sampled
+shipments in ten would reach at the exemption, if a concentrate of 10% is no longer worth just above the unit-value line at
+the 2025 price, if the grade that the customs values imply leaves the range of the three grades in any year, if a lower
+unit-value line adds 2% or more in 2025 or a tonne or more in 2020 to 2023, if the one large row between the two lines is no
+longer Australia in 2019 with months in two groups, or if the monthly entries below the line change. The tests add three
+checks: the lower case, its section, its row and its note are present and the three grades unchanged; the 2025 figures are
+recomputed from `data/eu_annual.csv` without the builder; and no number in the new finding, section or note is typed into
+the text.

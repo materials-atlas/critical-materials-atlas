@@ -259,3 +259,73 @@ that KYOCERA AVX is "likely" the main receiver of China's tantalum exports to El
 company, whose own sourcing policy is cited instead. Two links added, class "NGO investigation", each with the company's
 stated position; El Salvador's share of EU tantalum-capacitor imports (16% of value, 29% of mass, 2025) is set beside it.
 Links: 24 -> 26 (20 for plants in the EU, unchanged).
+
+## Revision of 31 December 2026: a lower case for ore
+
+The note of 16 December converted the ore at concentrate unit values to tantalum at three grades, 20%, 27% and 35% Ta2O5,
+that is, at the grade of a concentrate as it leaves the mine. This revision asks whether
+the grade on arrival can be lower. The public record says that it can: concentrate is blended with low-grade or barren
+material to bring its natural radioactivity under the transport exemption of 10 Bq/g. This revision adds a fourth, lower
+case and tests it against the customs values. The three grades and every figure built on them are kept.
+
+### Sources opened on 31 December 2026 (each on its publisher's own file)
+
+| Source | What it gives | Use |
+| --- | --- | --- |
+| IAEA, Regulations for the Safe Transport of Radioactive Material, SSR-6 (Rev. 1), 2018, paragraph 107(f) and Table 2 | Natural material and ores are outside the regulations up to 10 times the table values; natural uranium and natural thorium 1 Bq/g each | The exemption of 10 Bq/g; quoted |
+| The same, SSR-6 (Rev. 2), 2025 edition, paragraph 107(f) and Appendix | Same factor of ten, reworded for naturally occurring radioactive material | Stated as kept |
+| T.I.C., Transporting NORM, guide of December 2016, and web page of 11 March 2025 | The 10 Bq/g level in the association's words; conversion factors 104 Bq/g for 1% U3O8 and 35.6 Bq/g for 1% ThO2 | Quoted; factors used |
+| SENES Consultants for the T.I.C., Radiological Risk Assessment of the Transport of Tantalum Raw Materials, April 2007, Table 3.3 and Table B.5 | 45 tantalite shipments with assays: activity 5.3 to 68.3 Bq/g, mean 17.7, 78% above 10 Bq/g; grade of each shipment | Figures quoted; grade and activity-per-grade statistics computed (table not reproduced) |
+| T.I.C. Bulletin No. 185, April 2021, pages 8 and 13 | The association's statement that almost every consignor blends below 10 Bq/g, with low grades or with sand or gravel; most raw materials at 5 to 50 Bq/g | Quoted: the public basis for the lower case |
+| T.I.C., Typical market specifications, page of 10 March 2025 | Traded tantalite generally 30% Ta2O5 minimum, 20% of interest; payable value on Ta2O5 content alone | Quoted: basis of the value test |
+| United States Patent 6,641,641 B2 (Mitsui Mining & Smelting), 4 November 2003, column 9 | Other minerals added to ore or concentrate to meet the importing country's legal standard for radioactive substances | Quoted |
+| USGS Mineral Commodity Summaries 2026 and 2024, tantalum | Annual average price of tantalite, 2019 to 2025; US trade in tantalum ores and concentrates converted at 32% Ta2O5 | Value test |
+| European Central Bank, reference rate of the US dollar, annual average | 2019 to 2025 | Value test |
+| Pilbara Minerals, ASX announcement of 20 December 2017 | A supply contract for primary concentrates of 4% to 5% Ta2O5 | One sentence: grades below the unit-value line exist |
+
+### What changed, before and after
+
+| Statement | 16 December 2026 | 31 December 2026 |
+| --- | --- | --- |
+| Grades applied to ore | 20% / 27% / 35% Ta2O5 | The same three, and a lower case of 10% on a row of its own |
+| Tantalum in the ore of 2025 (294 t of concentrate) | 48 / 65 / 84 t | 48 / 65 / 84 t; lower case 24 t |
+| Tantalum in ore, metal and articles, 2025 | 122 to 158 t, central 139 t | 122 to 158 t, central 139 t; lower case 98 t |
+| Tantalum in imported capacitors, 2025 | 73 to 140 t, central 121 t | Unchanged |
+| Capacitors and notebooks against ore, metal and articles, central | 239 t against 139 t | Unchanged |
+| Overlap of the two ranges | Only between 151 and 158 t | Unchanged; the lower case (98 t) is below it |
+| Unit-value line for concentrate | 15 euros a kilogram | Unchanged, and tested: at 8 euros it would add 5 t in 2025, 8 t in 2024, under a tonne a year in 2020 to 2023 |
+| Tonnage of ore, origin shares, dates | 294 t in 2025, 911 t in 2022; DR Congo and Rwanda 63% in 2022, none after May 2023 | Unchanged |
+| Byline | 16 December 2026 | revised 31 December 2026 |
+
+### Findings of the revision
+
+1. The lower case is an assumption with stated reasons, not a measurement. No document read gives the grade of a blended
+   shipment, names a consignor that blends or says how much of the EU's ore is blended.
+2. On the assays of the 2007 study, a concentrate of 27% at the median activity for its grade would reach 10 Bq/g when
+   blended to 20%; at the activity that nine shipments in ten stayed under, to 11%; at the highest sampled, to 6%. Three
+   of the 45 sampled shipments were at 9% or 10%.
+3. The customs values do not favour the lower case as an average. At the USGS price the 2025 imports were worth what a
+   concentrate of 31% would be (Brazil 37%, Ethiopia 18%), and 21% to 37% in each year from 2019; at 10% the importer
+   would have paid 3.1 times the USGS price for the tantalum contained.
+4. The unit-value line of 15 euros a kilogram stands at a grade of 9% at the 2025 price (10% to 11% in 2019 to 2021).
+   Between 8 and 15 euros the record holds 5 t in 2025.
+5. Found while testing the line, and stated on the page: classifying each origin's year as a whole leaves 80 t from
+   Australia in 2019 outside the count (four months at 35 euros a kilogram or more inside a yearly average of 8.8), and
+   counts 6 t in the published line in 2025 of which one monthly entry of 4.7 t from China is at 6.8 euros a kilogram.
+   The counting rule is not changed in this revision.
+
+### Not found or not opened (31 December 2026)
+
+- No statement by a company that ships to the EU that it blends, and no grade of a blended shipment.
+- The road and sea rules that carry the IAEA level into law (ADR, the IMDG Code) were not opened; the association's guide
+  states that the IAEA regulations are their basis.
+- A price reporter's specification for traded tantalite (grade and limit on uranium and thorium oxides) could not be opened
+  at its publisher's address and is not used.
+- IAEA and EU texts on deliberate dilution concern the release of material from regulatory control, not the transport
+  exemption; they are not cited on the page.
+
+### Not done
+
+- The counting rule for 2019 and for the published line (finding 5) is left as it was.
+- The research-study line on this chain that compares goods with direct imports uses the earlier low end for ore; it
+  belongs to another study and is not changed here.
